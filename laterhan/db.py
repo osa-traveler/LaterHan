@@ -1,0 +1,294 @@
+"""データベースを作り、sources/ と data/ から投入する。
+
+- 何度投入しても増えない（番号で置き換える）。
+- 確認状態の高い行を、低い記録で上書きしない（機械抽出 < AI入力 < 人手確認済）。
+- 根拠の引用は、底本の文字列にそのままあることを確かめてから入れる。
+"""
+
+import hashlib
+import json
+import sqlite3
+import urllib.parse
+from pathlib import Path
+from typing import Dict, List, Optional
+
+from .wikitext import Volume, build_volume
+
+ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_DB = ROOT / "build" / "laterhan.sqlite"
+SOURCES_DIR = ROOT / "sources"
+DATA_DIR = ROOT / "data"
+SOURCE_ID = "wikisource-skqs"
+REVIEW_RANK = {"機械抽出": 0, "AI入力": 1, "人手確認済": 2}
+
+
+class DataError(ValueError):
+    """記録が底本や決まりに合わない。"""
+
+
+def connect(path: Path) -> sqlite3.Connection:
+    con = sqlite3.connect(str(path))
+    con.row_factory = sqlite3.Row
+    con.execute("PRAGMA foreign_keys = ON")
+    return con
+
+
+def init_db(path: Path, force: bool = False) -> None:
+    path = Path(path)
+    if path.exists():
+        if not force:
+            raise DataError("%s は既にある。作り直すなら --force" % path)
+        path.unlink()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    con = connect(path)
+    con.executescript((Path(__file__).parent / "schema.sql").read_text(encoding="utf-8"))
+    con.commit()
+    con.close()
+
+
+# ---- 底本 ----
+
+
+def load_volumes(sources_dir: Path = SOURCES_DIR) -> Dict[str, Volume]:
+    """sources/ のウィキテキストから、巻ごとの本文と注を組み立てる。"""
+    base = Path(sources_dir) / SOURCE_ID
+    manifest = json.loads((base / "manifest.json").read_text(encoding="utf-8"))
+    volumes = {}
+    for juan, v in manifest["volumes"].items():
+        pages = []
+        for n in range(v["first_page"], v["last_page"] + 1):
+            title = "Page:%s/%d" % (v["djvu"], n)
+            info = manifest["pages"][title]
+            text = (base / info["file"]).read_text(encoding="utf-8")
+            if hashlib.sha256(text.encode("utf-8")).hexdigest() != info["sha256"]:
+                raise DataError("取ってきたあとに変わっている: %s" % info["file"])
+            pages.append((title, text))
+        volumes[juan] = build_volume(pages, v["from_leaf"], v["to_leaf"])
+    return volumes
+
+
+def locate(volume: Volume, passage: dict) -> dict:
+    """引用が底本のどこにあるかを求める。無ければ止める。"""
+    quote, layer, bio = passage["quote"], passage["layer"], passage.get("biography")
+    hits = []
+    if layer == "本文":
+        start = volume.text.find(quote)
+        while start != -1:
+            if bio is None or volume.heading_at(start) == bio:
+                leaf_from, page = volume.leaf_at(start)
+                leaf_to, _ = volume.leaf_at(start + len(quote) - 1)
+                hits.append((start, leaf_from, leaf_to, page))
+            start = volume.text.find(quote, start + 1)
+    else:
+        for note in volume.notes:
+            if quote in note.text and (bio is None or volume.heading_at(note.anchor) == bio):
+                hits.append((note.anchor, note.leaf, note.leaf, note.page))
+    if not hits:
+        raise DataError("引用が底本に無い（%s）: %s" % (passage["id"], quote))
+    if len(hits) > 1:
+        raise DataError("引用が一つに決まらない（%s）。もっと長く引く: %s" % (passage["id"], quote))
+    offset, leaf_from, leaf_to, page = hits[0]
+    return {
+        "char_offset": offset,
+        "leaf_from": leaf_from,
+        "leaf_to": leaf_to,
+        "page_title": page,
+        "url": "https://zh.wikisource.org/wiki/" + urllib.parse.quote(page.replace(" ", "_")),
+    }
+
+
+# ---- 投入 ----
+
+
+def _protected(con, table: str, row_id: str, review: str, report: list) -> bool:
+    """既にある行のほうが確認状態が高ければ、上書きしない。"""
+    if review not in REVIEW_RANK:
+        raise DataError("確認状態が決まりに無い（%s）: %s" % (row_id, review))
+    old = con.execute("SELECT review FROM %s WHERE id = ?" % table, (row_id,)).fetchone()
+    if old and REVIEW_RANK[old["review"]] > REVIEW_RANK[review]:
+        report.append("%s %s は「%s」なので、「%s」の記録で上書きしない" % (table, row_id, old["review"], review))
+        return True
+    return False
+
+
+def _upsert(con, table: str, row: dict) -> None:
+    """同じ番号の行があれば書き換え、無ければ足す。子の行は消さない。"""
+    cols = list(row)
+    con.execute(
+        "INSERT INTO %s (%s) VALUES (%s) ON CONFLICT DO UPDATE SET %s"
+        % (
+            table,
+            ", ".join(cols),
+            ", ".join("?" for _ in cols),
+            ", ".join("%s = excluded.%s" % (c, c) for c in cols),
+        ),
+        [row[c] for c in cols],
+    )
+
+
+def load_sources(con, sources_dir: Path = SOURCES_DIR) -> None:
+    base = Path(sources_dir) / SOURCE_ID
+    info = json.loads((base / "source.json").read_text(encoding="utf-8"))
+    _upsert(con, "sources", dict(info, id=SOURCE_ID))
+    manifest = json.loads((base / "manifest.json").read_text(encoding="utf-8"))
+    for title, p in manifest["pages"].items():
+        _upsert(
+            con,
+            "source_pages",
+            {
+                "page_title": title,
+                "source_id": SOURCE_ID,
+                "revid": p["revid"],
+                "rev_timestamp": p["rev_timestamp"],
+                "retrieved_at": p["retrieved_at"],
+                "proofread": p["proofread"],
+                "sha256": p["sha256"],
+            },
+        )
+
+
+def load_records(con, records: dict, volumes: Dict[str, Volume], default_review: Optional[str] = None) -> List[str]:
+    """1 つのファイルぶんの記録を入れる。上書きしなかったものの一覧を返す。"""
+    report: List[str] = []
+    review_of = lambda r: r.get("review") or default_review or records.get("review")
+
+    for p in records.get("persons", []):
+        if _protected(con, "persons", p["id"], review_of(p), report):
+            continue
+        _upsert(con, "persons", {"id": p["id"], "name": p["name"], "note": p.get("note"), "review": review_of(p)})
+        con.execute("DELETE FROM person_names WHERE person_id = ?", (p["id"],))
+        for n in p.get("names", []):
+            _upsert(con, "person_names", {"person_id": p["id"], "name": n["name"], "kind": n["kind"]})
+
+    for p in records.get("passages", []):
+        if _protected(con, "passages", p["id"], review_of(p), report):
+            continue
+        juan = str(p["juan"])
+        if juan not in volumes:
+            raise DataError("巻 %s の底本が sources/ に無い（%s）" % (juan, p["id"]))
+        where = locate(volumes[juan], p)
+        _upsert(
+            con,
+            "passages",
+            dict(
+                where,
+                id=p["id"],
+                source_id=SOURCE_ID,
+                juan=juan,
+                juan_common=p.get("juan_common"),
+                biography=p.get("biography"),
+                layer=p["layer"],
+                cited_work=p.get("cited_work"),
+                quote=p["quote"],
+                scan_checked=1 if p.get("scan_checked") else 0,
+                review=review_of(p),
+            ),
+        )
+
+    links = []
+    for seq, e in enumerate(records.get("events", []), start=1):
+        if _protected(con, "events", e["id"], review_of(e), report):
+            continue
+        if not e.get("evidence"):
+            raise DataError("根拠の無い出来事は入れない: %s" % e["id"])
+        _upsert(
+            con,
+            "events",
+            {
+                "id": e["id"],
+                "person_id": e["person"],
+                "seq": seq,
+                "kind": e["kind"],
+                "category": e.get("category"),
+                "office": e.get("office"),
+                "institution": e.get("institution"),
+                "date_original": e.get("date_original"),
+                "layer": e["layer"],
+                "count_original": e.get("count_original"),
+                "count_status": e.get("count_status"),
+                "certainty": e.get("certainty", "明記"),
+                "summary": e["summary"],
+                "note": e.get("note"),
+                "review": review_of(e),
+            },
+        )
+        for t in ("event_participants", "event_evidence"):
+            con.execute("DELETE FROM %s WHERE event_id = ?" % t, (e["id"],))
+        con.execute("DELETE FROM event_links WHERE from_event = ?", (e["id"],))
+        for part in e.get("participants", []):
+            _upsert(
+                con,
+                "event_participants",
+                {
+                    "event_id": e["id"],
+                    "role": part["role"],
+                    "name": part["name"],
+                    "person_id": part.get("person"),
+                    "party_kind": "人物" if part.get("person") else "人物以外",
+                },
+            )
+        for pid in e["evidence"]:
+            _upsert(con, "event_evidence", {"event_id": e["id"], "passage_id": pid})
+        links += [(e["id"], l) for l in e.get("links", [])]
+    for from_event, l in links:  # 相手の出来事が入ってから付ける
+        _upsert(
+            con,
+            "event_links",
+            {
+                "from_event": from_event,
+                "to_event": l["to"],
+                "kind": l["kind"],
+                "certainty": l.get("certainty", "明記"),
+                "note": l.get("note"),
+            },
+        )
+
+    for r in records.get("relations", []):
+        if _protected(con, "relations", r["id"], review_of(r), report):
+            continue
+        if not r.get("evidence"):
+            raise DataError("根拠の無い関係は入れない: %s" % r["id"])
+        _upsert(
+            con,
+            "relations",
+            {
+                "id": r["id"],
+                "person_id": r["person"],
+                "kind": r["kind"],
+                "other_id": r["other"],
+                "layer": r["layer"],
+                "note": r.get("note"),
+                "review": review_of(r),
+            },
+        )
+        con.execute("DELETE FROM relation_evidence WHERE relation_id = ?", (r["id"],))
+        for pid in r["evidence"]:
+            _upsert(con, "relation_evidence", {"relation_id": r["id"], "passage_id": pid})
+
+    for s in records.get("surveys", []):
+        _upsert(
+            con,
+            "surveys",
+            {"person_id": s["person"], "topic": s["topic"], "status": s["status"], "note": s.get("note")},
+        )
+    return report
+
+
+def load_all(path: Path, data_dir: Path = DATA_DIR, sources_dir: Path = SOURCES_DIR) -> List[str]:
+    """sources/ と data/*.json を全部入れる。失敗したら何も入れない。"""
+    volumes = load_volumes(sources_dir)
+    con = connect(path)
+    report: List[str] = []
+    try:
+        con.execute("BEGIN")
+        con.execute("PRAGMA defer_foreign_keys = ON")  # ファイルの順によらず入れる
+        load_sources(con, sources_dir)
+        for f in sorted(Path(data_dir).glob("*.json")):
+            report += load_records(con, json.loads(f.read_text(encoding="utf-8")), volumes)
+        con.commit()
+    except Exception:
+        con.rollback()
+        raise
+    finally:
+        con.close()
+    return report

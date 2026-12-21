@@ -1,0 +1,220 @@
+"""照会のコマンド。
+
+  python3 -m laterhan init [--force]     データベースを作る
+  python3 -m laterhan load               sources/ と data/ から投入する（何度でも）
+  python3 -m laterhan people             人物の一覧
+  python3 -m laterhan timeline 胡廣      人物の履歴と根拠
+  python3 -m laterhan evidence hg-e06    出来事の根拠
+  python3 -m laterhan stats 孝廉         科目ごとの集計
+"""
+
+import argparse
+import sys
+from pathlib import Path
+
+from . import db
+
+
+def find_person(con, key: str):
+    rows = con.execute(
+        "SELECT DISTINCT p.* FROM persons p LEFT JOIN person_names n ON n.person_id = p.id "
+        "WHERE p.id = ? OR p.name = ? OR n.name = ?",
+        (key, key, key),
+    ).fetchall()
+    if not rows:
+        raise SystemExit("人物が見つからない: %s" % key)
+    if len(rows) > 1:  # 名前の一致だけで一人に決めない
+        raise SystemExit("一人に決まらない。番号で指す: " + "、".join(r["id"] for r in rows))
+    return rows[0]
+
+
+def passage_line(p) -> str:
+    where = p["leaf_from"] if p["leaf_from"] == p["leaf_to"] else "%s〜%s" % (p["leaf_from"], p["leaf_to"])
+    layer = p["layer"] + ("・" + p["cited_work"] if p["cited_work"] else "")
+    checked = "影印と照合済" if p["scan_checked"] else "影印と未照合"
+    return "「%s」\n        %s 巻%s（通行の巻%s）%s %s［%s］%s\n        %s" % (
+        p["quote"], p["title"], p["juan"], p["juan_common"], p["biography"], where, layer, checked, p["url"],
+    )
+
+
+def evidence_rows(con, table: str, key: str, row_id: str):
+    return con.execute(
+        "SELECT p.*, s.title FROM %s x JOIN passages p ON p.id = x.passage_id "
+        "JOIN sources s ON s.id = p.source_id WHERE x.%s = ? ORDER BY p.layer DESC, p.char_offset" % (table, key),
+        (row_id,),
+    ).fetchall()
+
+
+def event_head(e) -> str:
+    what = e["kind"]
+    if e["category"]:
+        what += "（%s）" % e["category"]
+    if e["office"]:
+        what += " " + e["office"]
+    when = " 時：%s" % e["date_original"] if e["date_original"] else ""
+    return "%s [%s] %s%s" % (e["id"], e["layer"], what, when)
+
+
+def print_event(con, e, with_evidence: bool = True) -> None:
+    print(event_head(e))
+    print("    " + e["summary"])
+    parts = con.execute("SELECT * FROM event_participants WHERE event_id = ? ORDER BY role, name", (e["id"],)).fetchall()
+    if parts:
+        print("    関わった者：" + "、".join(
+            "%s＝%s%s" % (p["role"], p["name"], "" if p["person_id"] else "（機関・集団）") for p in parts))
+    extra = [x for x in (
+        "回数の原文：%s" % e["count_original"] if e["count_original"] else None,
+        e["count_status"],
+        "確かさ：%s" % e["certainty"] if e["certainty"] != "明記" else None,
+        "確認：%s" % e["review"],
+    ) if x]
+    print("    " + " / ".join(extra))
+    for l in con.execute("SELECT * FROM event_links WHERE from_event = ? ORDER BY to_event", (e["id"],)):
+        print("    → %s：%s%s" % (l["kind"], l["to_event"], "（%s）" % l["certainty"] if l["certainty"] != "明記" else ""))
+    if e["note"]:
+        print("    注記：" + e["note"])
+    if with_evidence:
+        for p in evidence_rows(con, "event_evidence", "event_id", e["id"]):
+            print("    根拠 " + passage_line(p))
+
+
+def cmd_people(con, args) -> None:
+    for p in con.execute("SELECT * FROM persons ORDER BY id"):
+        n = con.execute("SELECT COUNT(*) FROM events WHERE person_id = ?", (p["id"],)).fetchone()[0]
+        names = [r["name"] for r in con.execute("SELECT name FROM person_names WHERE person_id = ? ORDER BY kind", (p["id"],))]
+        print("%-12s %s%s 出来事 %d 件" % (p["id"], p["name"], "（%s）" % "、".join(names) if names else "", n))
+
+
+def cmd_timeline(con, args) -> None:
+    person = find_person(con, args.person)
+    print("# %s（%s）" % (person["name"], person["id"]))
+    print("伝の中での順に並べる（年代の順ではない）。[注] は李賢注が引く別の書の伝え。\n")
+    print("## 家族")
+    for r in con.execute(
+        "SELECT r.*, o.name AS other_name FROM relations r JOIN persons o ON o.id = r.other_id "
+        "WHERE r.person_id = ? ORDER BY r.id", (person["id"],)):
+        print("%s [%s] %s＝%s" % (r["id"], r["layer"], r["kind"], r["other_name"]))
+        for e in con.execute("SELECT * FROM events WHERE person_id = ? AND kind = '官歴の記載'", (r["other_id"],)):
+            print("    官：%s（%s）%s" % (e["office"], e["id"], " " + e["note"] if e["note"] else ""))
+        if r["note"]:
+            print("    注記：" + r["note"])
+        for p in evidence_rows(con, "relation_evidence", "relation_id", r["id"]):
+            print("    根拠 " + passage_line(p))
+    print("\n## 履歴")
+    for e in con.execute("SELECT * FROM events WHERE person_id = ? ORDER BY seq", (person["id"],)):
+        print_event(con, e, not args.brief)
+
+
+def cmd_evidence(con, args) -> None:
+    e = con.execute("SELECT * FROM events WHERE id = ?", (args.event,)).fetchone()
+    if not e:
+        raise SystemExit("出来事が見つからない: %s" % args.event)
+    print_event(con, e)
+
+
+def outcome(con, event_id: str) -> str:
+    """推薦が、就任・辞退のどちらにつながったかを、つながりから求める。"""
+    declined = con.execute(
+        "SELECT 1 FROM event_links l JOIN events e ON e.id = l.from_event "
+        "WHERE l.to_event = ? AND l.kind = '応答' AND e.kind = '辞退'", (event_id,)).fetchone()
+    if declined:
+        return "辞退"
+    seen, todo = set(), [event_id]
+    while todo:
+        cur = todo.pop()
+        for l in con.execute(
+            "SELECT e.id, e.kind FROM event_links l JOIN events e ON e.id = l.to_event "
+            "WHERE l.from_event = ? AND l.kind = '経路'", (cur,)):
+            if l["kind"] == "任命":
+                return "就任"
+            if l["id"] not in seen:
+                seen.add(l["id"])
+                todo.append(l["id"])
+    return "不明"
+
+
+def cmd_stats(con, args) -> None:
+    topic = args.category
+    print("# %s の推薦の集計" % topic)
+    print("本文の記録だけを数える。注が引く別の伝えは、下に別に挙げる。\n")
+    surveyed = con.execute(
+        "SELECT p.id, p.name, s.status, s.note FROM surveys s JOIN persons p ON p.id = s.person_id "
+        "WHERE s.topic = ? ORDER BY p.id", (topic,)).fetchall()
+    excluded = con.execute(
+        "SELECT id, name FROM persons WHERE id NOT IN (SELECT person_id FROM surveys WHERE topic = ?) ORDER BY id",
+        (topic,)).fetchall()
+    print("## 分母（この科目について伝を調べた人物）：%d 人" % len(surveyed))
+    for s in surveyed:
+        print("  %s（%s）%s — %s" % (s["name"], s["id"], s["status"], s["note"] or ""))
+    print("\n## 除外：%d 人（理由：未調査。名前が出るだけで、本人の伝を調べていない）" % len(excluded))
+    print("  " + "、".join(e["name"] for e in excluded))
+
+    events = con.execute(
+        "SELECT e.*, p.name AS person_name FROM events e JOIN persons p ON p.id = e.person_id "
+        "WHERE e.kind = '推薦' AND e.category = ? AND e.person_id IN (SELECT person_id FROM surveys WHERE topic = ?) "
+        "ORDER BY e.person_id, e.seq", (topic, topic)).fetchall()
+    main = [e for e in events if e["layer"] == "本文"]
+    notes = [e for e in events if e["layer"] == "注"]
+    results = {e["id"]: outcome(con, e["id"]) for e in main}
+    persons = sorted({e["person_name"] for e in main})
+    unsure = [e for e in main if e["count_status"] != "1件"]
+
+    print("\n## 推薦（本文）")
+    for e in main:
+        print("  %s %s：%s → %s（%s）" % (e["id"], e["person_name"], e["summary"], results[e["id"]], e["count_status"]))
+    print("\n## 数")
+    print("  推薦を受けた人：%d 人 / 分母 %d 人（%s）" % (len(persons), len(surveyed), "、".join(persons)))
+    print("  推薦の記録：%d 件（うち回数を決められない記録 %d 件。推薦の回数は「少なくとも %d 回」）"
+          % (len(main), len(unsure), len(main)))
+    for label in ("就任", "辞退", "不明"):
+        who = sorted({e["person_name"] for e in main if results[e["id"]] == label})
+        print("  この推薦から%s：%d 人（%s）" % (label if label != "不明" else "の行き先が不明", len(who), "、".join(who) or "なし"))
+    missing = [s["name"] for s in surveyed if s["status"] == "記載あり" and s["name"] not in persons]
+    print("  欠損（記載ありとしたのに推薦の記録が無い）：%d 人%s" % (len(missing), "（%s）" % "、".join(missing) if missing else ""))
+
+    print("\n## 注が引く別の伝え（数に入れない）")
+    for e in notes:
+        print("  %s %s：%s%s" % (e["id"], e["person_name"], e["summary"],
+                                "［原文の回数：%s］" % e["count_original"] if e["count_original"] else ""))
+    print("\n根拠は evidence <番号> で見る。")
+
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(prog="laterhan", description="後漢社会データベース（第一段階）")
+    parser.add_argument("--db", type=Path, default=db.DEFAULT_DB, help="データベースの場所")
+    sub = parser.add_subparsers(dest="command", required=True)
+    p = sub.add_parser("init", help="データベースを作る")
+    p.add_argument("--force", action="store_true", help="既にあれば消して作り直す")
+    sub.add_parser("load", help="sources/ と data/ から投入する")
+    sub.add_parser("people", help="人物の一覧")
+    p = sub.add_parser("timeline", help="人物の履歴と根拠")
+    p.add_argument("person")
+    p.add_argument("--brief", action="store_true", help="根拠の原文を出さない")
+    p = sub.add_parser("evidence", help="出来事の根拠")
+    p.add_argument("event")
+    p = sub.add_parser("stats", help="科目ごとの推薦の集計")
+    p.add_argument("category", nargs="?", default="孝廉")
+    args = parser.parse_args(argv)
+
+    try:
+        if args.command == "init":
+            db.init_db(args.db, args.force)
+            print("作った: %s" % args.db)
+            return 0
+        if not args.db.exists():
+            raise SystemExit("データベースが無い。先に init と load を実行する。")
+        if args.command == "load":
+            report = db.load_all(args.db)
+            con = db.connect(args.db)
+            counts = ["%s %d" % (t, con.execute("SELECT COUNT(*) FROM %s" % t).fetchone()[0])
+                      for t in ("persons", "passages", "events", "relations", "event_links")]
+            print("投入した: " + "、".join(counts))
+            for line in report:
+                print("  保護: " + line)
+            return 0
+        con = db.connect(args.db)
+        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "stats": cmd_stats}[args.command](con, args)
+    except db.DataError as e:
+        print("エラー: %s" % e, file=sys.stderr)
+        return 1
+    return 0

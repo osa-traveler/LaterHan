@@ -1,0 +1,42 @@
+{
+ "review": "AI入力",
+ "passages": [
+  {"id": "hg-p01", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "本文", "scan_checked": true, "quote": "胡廣字伯始南郡華容人也"},
+  {"id": "hg-p02", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "本文", "scan_checked": true, "quote": "六世祖剛清高有志節平帝時大司農馬宫辟之值王莽居攝剛解其衣冠縣府門而去遂亡命交阯隠於屠肆之間後莽敗乃歸鄉里"},
+  {"id": "hg-p03", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "本文", "scan_checked": true, "quote": "父貢交阯都尉"},
+  {"id": "hg-p04", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "本文", "scan_checked": true, "quote": "廣少孤貧親執家苦"},
+  {"id": "hg-n01", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "注", "cited_work": "襄陽耆舊記", "scan_checked": true, "quote": "襄陽耆舊記廣父名寵寵妻生廣早卒寵更娶江陵黄氏生康字仲始"},
+  {"id": "hg-p05", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "本文", "scan_checked": true, "quote": "長大隨輩入郡爲散吏"},
+  {"id": "hg-p06", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "本文", "scan_checked": true, "quote": "太守法雄之子眞從家來省其父眞頗知人㑹歳終應舉雄勑眞助其求才雄因大㑹諸吏眞自於牗間密占察之乃指廣以白雄"},
+  {"id": "hg-p07", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "本文", "scan_checked": true, "quote": "乃指廣以白雄遂舉孝亷"},
+  {"id": "hg-p08", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "本文", "scan_checked": true, "quote": "既到京師試以章奏"},
+  {"id": "hg-p09", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "本文", "scan_checked": true, "quote": "安帝以廣為天下第一"},
+  {"id": "hg-n02", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "注", "cited_work": "謝承書", "scan_checked": true, "quote": "謝承書曰廣有雅才學究五經古今術蓺皆畢覧之年二十七舉孝亷"},
+  {"id": "hg-n03", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "注", "cited_work": "續漢書", "scan_checked": true, "quote": "續漢書曰故事孝亷高第三公及尚書輙優文特勞來其舉將於是公府下詔書勞來雄焉及拜郎恪勤職事所掌辨䕶也"},
+  {"id": "hg-p10", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "本文", "scan_checked": true, "quote": "旬月拜尚書郎"},
+  {"id": "hg-p11", "juan": 74, "juan_common": "44", "biography": "胡廣傳", "layer": "本文", "scan_checked": true, "quote": "五遷尚書僕射"}
+ ],
+ "events": [
+  {"id": "hg-e01", "person": "hu-guang", "kind": "出自", "layer": "本文", "summary": "字は伯始。南郡華容の人。", "evidence": ["hg-p01"]},
+  {"id": "hg-e02", "person": "hu-gong", "kind": "官歴の記載", "office": "交阯都尉", "layer": "本文", "summary": "胡廣の父の貢は交阯都尉。", "note": "いつの官かは書かれていない。胡廣が推薦されたときの父の官ではない（胡廣は幼くして父を失っている）。", "evidence": ["hg-p03"]},
+  {"id": "hg-e03", "person": "hu-guang", "kind": "境遇", "date_original": "少", "layer": "本文", "summary": "幼くして父を失い、貧しく、みずから家の苦労を担った。", "note": "父の官（交阯都尉）と本人の幼いときの貧しさは、どちらも本文にある。別々の記録として持つ。", "evidence": ["hg-p04"]},
+  {"id": "hg-e04", "person": "hu-guang", "kind": "地方属吏", "office": "散吏", "institution": "郡", "date_original": "長大", "layer": "本文", "summary": "成長して、仲間とともに郡に入り散吏となった。", "note": "孝廉に推薦される前の、地方での勤め。", "evidence": ["hg-p05"]},
+  {"id": "hg-e05", "person": "hu-guang", "kind": "発見", "date_original": "歳終", "layer": "本文", "summary": "太守法雄の子の眞が、父に頼まれて人材を探し、吏の集まりを窓の間からひそかに見て、胡廣を指して父に告げた。", "participants": [{"role": "発見者", "name": "眞", "person": "fa-zhen"}, {"role": "依頼者", "name": "雄", "person": "fa-xiong"}], "evidence": ["hg-p06"], "links": [{"to": "hg-e06", "kind": "経路", "note": "「乃指廣以白雄遂舉孝亷」"}]},
+  {"id": "hg-e06", "person": "hu-guang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "certainty": "文脈", "summary": "孝廉に推挙された。", "note": "「舉」の主語は書かれていない。直前の「白雄」と、注の『續漢書』が「舉將」として雄を挙げることから、推薦者は法雄と読む。", "participants": [{"role": "推薦者", "name": "雄", "person": "fa-xiong"}], "evidence": ["hg-p07", "hg-n03"], "links": [{"to": "hg-e07", "kind": "経路", "note": "「遂舉孝亷既到京師試以章奏」"}]},
+  {"id": "hg-e07", "person": "hu-guang", "kind": "試験", "category": "章奏", "institution": "京師", "layer": "本文", "summary": "都に着いて、章奏で試された。", "evidence": ["hg-p08"], "links": [{"to": "hg-e08", "kind": "経路"}]},
+  {"id": "hg-e08", "person": "hu-guang", "kind": "評価", "layer": "本文", "summary": "安帝は胡廣を天下第一とした。", "participants": [{"role": "評価者", "name": "安帝", "person": "an-di"}], "evidence": ["hg-p09"], "links": [{"to": "hg-e09", "kind": "経路", "certainty": "文脈", "note": "本文は「天下第一」の後に「旬月拜尚書郎」と続ける。評価の結果の任命と読む。"}]},
+  {"id": "hg-e09", "person": "hu-guang", "kind": "任命", "office": "尚書郎", "date_original": "旬月", "layer": "本文", "summary": "ひと月ほどで尚書郎に任じられた。", "evidence": ["hg-p10"]},
+  {"id": "hg-e10", "person": "hu-guang", "kind": "昇進", "office": "尚書僕射", "count_original": "五遷", "layer": "本文", "summary": "五たび遷って尚書僕射となった。", "note": "間の官は書かれていない。この後の官歴は未入力。", "evidence": ["hg-p11"]},
+  {"id": "hg-e11", "person": "hu-guang", "kind": "推薦", "category": "孝廉", "date_original": "年二十七", "layer": "注", "count_status": "1件", "summary": "『謝承書』：二十七歳で孝廉に挙げられた。", "note": "年齢の数え方は書かれていない。", "evidence": ["hg-n02"], "links": [{"to": "hg-e06", "kind": "異説", "note": "本文の推薦に、年齢を補う。"}]},
+  {"id": "hg-e12", "person": "fa-xiong", "kind": "褒賞", "layer": "注", "summary": "『續漢書』：孝廉が高第のときは推薦した者をねぎらう決まりで、公府が詔書を下して雄をねぎらった。", "participants": [{"role": "被推薦者", "name": "廣", "person": "hu-guang"}], "evidence": ["hg-n03"]},
+  {"id": "hg-e13", "person": "hu-guang", "kind": "任命", "office": "郎", "layer": "注", "summary": "『續漢書』：郎に拝され、職務に励んだ。", "note": "本文は郎を挙げずに「旬月拜尚書郎」とする。郎と尚書郎の前後は、ここからは決めていない。", "evidence": ["hg-n03"]}
+ ],
+ "relations": [
+  {"id": "hg-r01", "person": "hu-guang", "kind": "六世祖", "other": "hu-gang", "layer": "本文", "evidence": ["hg-p02"]},
+  {"id": "hg-r02", "person": "hu-guang", "kind": "父", "other": "hu-gong", "layer": "本文", "evidence": ["hg-p03"]},
+  {"id": "hg-r03", "person": "hu-guang", "kind": "父", "other": "hu-chong", "layer": "注", "note": "『襄陽耆舊記』は父の名を寵とする。本文の「貢」と食い違う。どちらも残す。", "evidence": ["hg-n01"]}
+ ],
+ "surveys": [
+  {"person": "hu-guang", "topic": "孝廉", "status": "記載あり", "note": "胡廣伝の冒頭から尚書僕射までを読んだ。"}
+ ]
+}
