@@ -1,5 +1,11 @@
 # LaterHan
 
+日本語 | [English](README.en.md) | [中文](README.cn.md)
+
+> **English** — A personal research database built from the *Hou Hanshu* (Book of the Later Han). It traces how people of the Later Han were noticed, recommended, and appointed to office, with every record linked back to its source passage. → [README.en.md](README.en.md)
+>
+> **中文** — 以《后汉书》为材料的个人研究用数据库，考察东汉人物如何被发现、被举荐而任官，每条记录都能回到所依据的原文。→ [README.cn.md](README.cn.md)
+
 『後漢書』から、人がどんな家に育ち、だれに見いだされ、どの推薦を受けたり断ったりして官に就いたかをたどる、個人研究用のデータベースをつくるプロジェクト。
 
 『後漢書』は、後漢（25〜220 年）の歴史を記した紀伝体の史書。本紀 10 巻と列伝 80 巻は南朝宋の范曄の撰。志 30 巻は西晋の司馬彪『続漢書』のものが後から合わせられた。あわせて 120 巻。
@@ -42,6 +48,7 @@ python3 -m unittest discover -s tests -t .
 | [Docs/PLAN.md](Docs/PLAN.md) | 計画（ねらい、決まったこと、これから決めること） |
 | [devlog/](devlog/) | 作業の記録（日ごと） |
 | [CLAUDE.md](CLAUDE.md) | 開発の決まりごと（Claude Code が読む） |
+| [README.en.md](README.en.md)・[README.cn.md](README.cn.md) | この README のおもな部分の英語訳・中国語訳。日本語が元。直すときは一緒に直す |
 
 ## 構成
 
@@ -61,7 +68,7 @@ build/     データベース（作り直せる。git に入れない）
 | 対象 | ライセンス |
 |---|---|
 | プログラム（`laterhan/`・`tools/`・`tests/`） | MIT（[LICENSE](LICENSE)） |
-| 記録と文書（`data/`・`Docs/`・`devlog/`・README） | CC BY 4.0（[data/LICENSE](data/LICENSE)）。使うときは「LaterHan（osa-traveler）」とこのリポジトリの場所を示す |
+| 記録と文書（`data/`・`Docs/`・`devlog/`・各 README） | CC BY 4.0（[data/LICENSE](data/LICENSE)）。使うときは「LaterHan（osa-traveler）」とこのリポジトリの場所を示す |
 | 取ってきた底本（`sources/`） | 対象外。出どころの条件に従う（[sources/README.md](sources/README.md)） |
 
 『後漢書』の本文そのものは著作権が切れているが、現代の校訂・句読・訳注には権利があることがある。収めるものの出どころは、入れる前に確かめる。
