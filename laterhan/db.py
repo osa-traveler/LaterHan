@@ -161,6 +161,7 @@ def load_records(con, records: dict, volumes: Dict[str, Volume], default_review:
             _upsert(con, "person_names", {"person_id": p["id"], "name": n["name"], "kind": n["kind"]})
 
     for p in records.get("passages", []):
+        p = dict(records.get("passage_defaults", {}), **p)  # 巻・伝など、ファイルで共通のもの
         if _protected(con, "passages", p["id"], review_of(p), report):
             continue
         juan = str(p["juan"])
@@ -224,7 +225,7 @@ def load_records(con, records: dict, volumes: Dict[str, Volume], default_review:
                     "role": part["role"],
                     "name": part["name"],
                     "person_id": part.get("person"),
-                    "party_kind": "人物" if part.get("person") else "人物以外",
+                    "party_kind": "人物" if part.get("person") else "未登録",
                 },
             )
         for pid in e["evidence"]:
@@ -274,6 +275,110 @@ def load_records(con, records: dict, volumes: Dict[str, Volume], default_review:
     return report
 
 
+def load_notes(con, records: dict, default_review: Optional[str] = None) -> List[str]:
+    """メモを入れる。指す先の記録があることを確かめるので、記録を全部入れた後に呼ぶ。"""
+    report: List[str] = []
+    ref_tables = {"出来事": ("events", "events"), "関係": ("relations", "relations"), "根拠": ("passages", "evidence")}
+    for n in records.get("notes", []):
+        review = n.get("review") or default_review or records.get("review")
+        if _protected(con, "notes", n["id"], review, report):
+            continue
+        persons = ([n["person"]] if n.get("person") else []) + list(n.get("persons", []))
+        if not persons:
+            raise DataError("メモに人物が無い: %s" % n["id"])
+        seq = con.execute("SELECT COALESCE(MAX(seq), 0) + 1 FROM notes WHERE id != ?", (n["id"],)).fetchone()[0]
+        old = con.execute("SELECT seq FROM notes WHERE id = ?", (n["id"],)).fetchone()
+        _upsert(
+            con,
+            "notes",
+            {
+                "id": n["id"],
+                "seq": old["seq"] if old else seq,
+                "kind": n["kind"],
+                "question": n.get("question"),
+                "title": n["title"],
+                "detail": n["detail"],
+                "author": n["author"],
+                "certainty": n.get("certainty"),
+                "status": n.get("status", "未着手"),
+                "next_step": n.get("next_step"),
+                "resolution": n.get("resolution"),
+                "noted_on": n["date"],
+                "review": review,
+            },
+        )
+        con.execute("DELETE FROM note_persons WHERE note_id = ?", (n["id"],))
+        con.execute("DELETE FROM note_refs WHERE note_id = ?", (n["id"],))
+        for pid in persons:
+            if not con.execute("SELECT 1 FROM persons WHERE id = ?", (pid,)).fetchone():
+                raise DataError("メモ %s が指す人物が無い: %s" % (n["id"], pid))
+            _upsert(con, "note_persons", {"note_id": n["id"], "person_id": pid})
+        for ref_kind, (table, key) in ref_tables.items():
+            for ref_id in n.get(key, []):
+                if not con.execute("SELECT 1 FROM %s WHERE id = ?" % table, (ref_id,)).fetchone():
+                    raise DataError("メモ %s が指す%sが無い: %s" % (n["id"], ref_kind, ref_id))
+                _upsert(con, "note_refs", {"note_id": n["id"], "ref_kind": ref_kind, "ref_id": ref_id})
+    return report
+
+
+def _identify(con, passage_id: str, name: str, person_id: str, spec: dict) -> str:
+    """登場と同定を 1 件入れる。呼び方が引用に無ければ止める。有効な同定なら登場の番号を返す。"""
+    row = con.execute("SELECT quote FROM passages WHERE id = ?", (passage_id,)).fetchone()
+    if not row:
+        raise DataError("登場が指す根拠が無い: %s" % passage_id)
+    if name not in row["quote"]:
+        raise DataError("呼び方「%s」が根拠 %s の引用に無い" % (name, passage_id))
+    person = con.execute("SELECT name FROM persons WHERE id = ?", (person_id,)).fetchone()
+    if not person:
+        raise DataError("同定の先の人物が無い: %s" % person_id)
+    names = [person["name"]] + [r["name"] for r in con.execute(
+        "SELECT name FROM person_names WHERE person_id = ? AND kind NOT LIKE '検索用%'", (person_id,))]
+    full = any(n in name for n in names)
+    certainty = spec.get("id_certainty") or spec.get("certainty") or ("明記" if full else "文脈")
+    reason = spec.get("id_reason") or spec.get("reason") or (
+        "姓名（または字）が書かれている。同姓同名の別人でないことは、伝の文脈による。" if full
+        else "名や官だけで書かれている。伝の文脈から。")
+    status = spec.get("id_status") or spec.get("status") or "有効"
+    mention_id = "%s:%s" % (passage_id, name)
+    _upsert(con, "mentions", {"id": mention_id, "passage_id": passage_id, "name": name})
+    _upsert(con, "identifications", {
+        "mention_id": mention_id, "person_id": person_id, "certainty": certainty, "reason": reason,
+        "author": spec.get("id_author") or spec.get("author") or "AI", "status": status})
+    return mention_id if status == "有効" else ""
+
+
+def load_mentions(con, records: dict) -> None:
+    """登場と同定を入れる。根拠と人物が全部入ってから呼ぶ。
+
+    出来事の「関わった者」で人物を指しているものは、その出来事の根拠の中から呼び方を探して登場にする。
+    同定を取り消したもの（id_status が「取り消し」）は、関わった者から人物を外す。同定の行は残す。
+    """
+    for e in records.get("events", []):
+        for part in e.get("participants", []):
+            if not part.get("person"):
+                continue
+            if not con.execute("SELECT 1 FROM event_participants WHERE event_id = ? AND role = ? AND name = ?",
+                               (e["id"], part["role"], part["name"])).fetchone():
+                continue  # 保護されて入らなかった出来事
+            if part.get("implied"):
+                continue  # 根拠に呼び方が無く、文脈だけで関わると読んだ者。登場は作らない
+            found = [pid for pid in e["evidence"] if part["name"] in con.execute(
+                "SELECT quote FROM passages WHERE id = ?", (pid,)).fetchone()["quote"]]
+            if not found:
+                raise DataError("出来事 %s の関わった者「%s」が、根拠の引用に無い。implied を付けるか、根拠を足す"
+                                % (e["id"], part["name"]))
+            mention_id = _identify(con, found[0], part["name"], part["person"], part)
+            if mention_id:
+                con.execute("UPDATE event_participants SET mention_id = ? WHERE event_id = ? AND role = ? AND name = ?",
+                            (mention_id, e["id"], part["role"], part["name"]))
+            else:
+                con.execute("UPDATE event_participants SET person_id = NULL, party_kind = '未登録', mention_id = ? "
+                            "WHERE event_id = ? AND role = ? AND name = ?",
+                            ("%s:%s" % (found[0], part["name"]), e["id"], part["role"], part["name"]))
+    for m in records.get("mentions", []):  # 出来事にしていない登場
+        _identify(con, m["passage"], m["name"], m["person"], m)
+
+
 def load_all(path: Path, data_dir: Path = DATA_DIR, sources_dir: Path = SOURCES_DIR) -> List[str]:
     """sources/ と data/*.json を全部入れる。失敗したら何も入れない。"""
     volumes = load_volumes(sources_dir)
@@ -283,8 +388,12 @@ def load_all(path: Path, data_dir: Path = DATA_DIR, sources_dir: Path = SOURCES_
         con.execute("BEGIN")
         con.execute("PRAGMA defer_foreign_keys = ON")  # ファイルの順によらず入れる
         load_sources(con, sources_dir)
-        for f in sorted(Path(data_dir).glob("*.json")):
-            report += load_records(con, json.loads(f.read_text(encoding="utf-8")), volumes)
+        files = [json.loads(f.read_text(encoding="utf-8")) for f in sorted(Path(data_dir).glob("*.json"))]
+        for records in files:
+            report += load_records(con, records, volumes)
+        for records in files:  # 登場とメモは、指す先の記録が全部入ってから
+            load_mentions(con, records)
+            report += load_notes(con, records)
         con.commit()
     except Exception:
         con.rollback()

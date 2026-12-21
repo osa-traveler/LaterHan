@@ -63,7 +63,7 @@ class DatabaseTest(unittest.TestCase):
     def counts(self):
         tables = ["sources", "source_pages", "persons", "person_names", "passages", "events",
                   "event_participants", "event_evidence", "event_links", "relations",
-                  "relation_evidence", "surveys"]
+                  "relation_evidence", "surveys", "notes", "note_persons", "note_refs", "mentions", "identifications"]
         return {t: self.con.execute("SELECT COUNT(*) FROM %s" % t).fetchone()[0] for t in tables}
 
     def run_cli(self, *argv):
@@ -149,13 +149,103 @@ class DatabaseTest(unittest.TestCase):
 
     def test_stats_separates_people_and_records(self):
         out = self.run_cli("stats", "孝廉")
-        self.assertIn("推薦を受けた人：2 人 / 分母 2 人", out)
+        # 李爕は伝を調べたが孝廉の記載が無い。分母には入り、推薦を受けた人には入らない。
+        self.assertIn("推薦を受けた人：2 人 / 分母 3 人", out)
+        self.assertIn("李爕（li-xie）記載なし", out)
         self.assertIn("推薦の記録：2 件（うち回数を決められない記録 1 件", out)
         self.assertIn("この推薦から就任：1 人（胡廣）", out)
         self.assertIn("この推薦から辞退：1 人（李固）", out)
-        self.assertIn("除外：14 人（理由：未調査", out)
+        self.assertRegex(out, r"除外：\d+ 人（理由：未調査")
         # 注（謝承書）の「五察孝廉」は数に入れず、別に挙げる。
         self.assertIn("lg-e08", out.split("注が引く別の伝え")[-1])
+
+    def test_notes_are_loaded_and_filtered(self):
+        out = self.run_cli("notes", "李固", "--kind", "未解決点")
+        self.assertIn("lg-q01 [未解決点・未着手] 孝廉に挙げられた回数", out)
+        self.assertIn("「謝承書曰五察孝亷益州再舉茂才不應五府連辟皆辭以疾」", out)
+        # 考察は、きっかけの問い・だれの考えか・確かさを持つ。
+        out = self.run_cli("notes", "胡廣", "--kind", "考察", "--brief")
+        self.assertIn("きっかけの問い：法眞が、窓の間から、何をみたんでしょうか", out)
+        self.assertIn("だれの考えか：AI / 確かさ：推測", out)
+        self.assertNotIn("[未解決点", out)
+        # 人物をまたぐメモは、どちらの人物からも引ける。
+        self.assertIn("th-q02", self.run_cli("notes", "李固", "--brief"))
+        self.assertIn("th-q02", self.run_cli("timeline", "胡廣", "--brief"))
+        self.assertIn("hg-q13", self.run_cli("notes", "--kind", "調べたいこと", "--status", "未着手", "--brief"))
+
+    def test_notes_do_not_change_records_or_stats(self):
+        # メモは記録を指すだけ。出来事・関係・集計の表に行を足さない。
+        tables = ("events", "relations", "event_links", "surveys")
+        before = {t: self.con.execute("SELECT COUNT(*) FROM %s" % t).fetchone()[0] for t in tables}
+        stats = self.run_cli("stats", "孝廉")
+        note = {"review": "AI入力", "notes": [{
+            "id": "x-q1", "kind": "考察", "person": "hu-guang", "title": "x", "detail": "x",
+            "author": "AI", "certainty": "推測", "date": "2026-12-22", "events": ["hg-e06"]}]}
+        try:
+            db.load_notes(self.con, note)
+            after = {t: self.con.execute("SELECT COUNT(*) FROM %s" % t).fetchone()[0] for t in tables}
+            self.assertEqual(after, before)
+            self.assertEqual(cli.outcome(self.con, "hg-e06"), "就任")
+        finally:
+            self.con.rollback()
+        self.assertEqual(self.run_cli("stats", "孝廉"), stats)
+
+    def test_note_pointing_to_missing_record_is_rejected(self):
+        bad = {"review": "AI入力", "notes": [{
+            "id": "x-q1", "kind": "考察", "person": "hu-guang", "title": "x", "detail": "x",
+            "author": "AI", "date": "2026-12-22", "events": ["無い番号"]}]}
+        with self.assertRaises(db.DataError):
+            db.load_notes(self.con, bad)
+        self.con.rollback()
+
+    def test_hu_guang_appears_in_li_gu_biography(self):
+        # 李固伝に出る胡廣が、同じ人物の番号に紐づく。呼び方と、そう見なした理由を持つ。
+        rows = self.con.execute(
+            "SELECT m.name, i.certainty FROM identifications i JOIN mentions m ON m.id = i.mention_id "
+            "JOIN passages p ON p.id = m.passage_id WHERE i.person_id = 'hu-guang' AND p.juan = '93' "
+            "AND i.status = '有効'").fetchall()
+        self.assertEqual({(r["name"], r["certainty"]) for r in rows}, {("胡廣", "明記"), ("廣", "文脈")})
+        out = self.run_cli("timeline", "胡廣", "--brief")
+        self.assertIn("lg-e48 [本文] 李固の議 太尉 に「胡廣」（離反者）として", out)
+        self.assertIn("同定：有効 / 確かさ：文脈", self.run_cli("mentions", "胡廣", "--brief"))
+
+    def test_mention_must_be_in_quote(self):
+        # 呼び方は、根拠の引用の中に無ければ入らない。
+        bad = {"mentions": [{"passage": "lg-p45", "name": "引用に無い名", "person": "hu-guang"}]}
+        with self.assertRaises(db.DataError):
+            db.load_mentions(self.con, bad)
+        bad = {"events": [{"id": "lg-e47", "evidence": ["lg-p45"],
+                           "participants": [{"role": "共同者", "name": "胡廣", "person": "hu-guang"},
+                                            {"role": "相手", "name": "冀", "person": "liang-ji"}]}]}
+        db.load_mentions(self.con, bad)  # 引用にあるものは通る
+        bad["events"][0]["evidence"] = ["lg-p01"]
+        with self.assertRaises(db.DataError):
+            db.load_mentions(self.con, bad)
+        self.con.rollback()
+
+    def test_revoked_identification_unlinks_person_but_keeps_records(self):
+        # 同定を取り消すと、出来事から人物が外れる。出来事・引用・登場・同定の行は残る。
+        revoked = {"events": [{"id": "lg-e52", "evidence": ["lg-p51", "lg-p52"], "participants": [
+            {"role": "相手", "name": "胡廣", "person": "hu-guang", "id_status": "取り消し",
+             "id_reason": "試験：別人と分かったとする"}]}]}
+        try:
+            db.load_mentions(self.con, revoked)
+            row = self.con.execute("SELECT person_id, party_kind, mention_id FROM event_participants "
+                                   "WHERE event_id = 'lg-e52' AND name = '胡廣'").fetchone()
+            self.assertEqual((row["person_id"], row["party_kind"], row["mention_id"]), (None, "未登録", "lg-p51:胡廣"))
+            ident = self.con.execute("SELECT status, reason FROM identifications WHERE mention_id = 'lg-p51:胡廣'").fetchone()
+            self.assertEqual((ident["status"], ident["reason"]), ("取り消し", "試験：別人と分かったとする"))
+            self.assertEqual(self.con.execute("SELECT COUNT(*) FROM events WHERE id = 'lg-e52'").fetchone()[0], 1)
+            self.assertEqual(self.con.execute("SELECT COUNT(*) FROM passages WHERE id = 'lg-p51'").fetchone()[0], 1)
+        finally:
+            self.con.rollback()
+
+    def test_hu_guang_office_summary_matches_appointments(self):
+        # 本文の総括「一履司空再作司徒三登太尉又爲太傅」と、本文の任命の数が合う。
+        rows = self.con.execute(
+            "SELECT office, COUNT(*) AS n FROM events WHERE person_id = 'hu-guang' AND layer = '本文' "
+            "AND kind IN ('任命', '昇進') AND office IN ('司空', '司徒', '太尉', '太傅') GROUP BY office").fetchall()
+        self.assertEqual({r["office"]: r["n"] for r in rows}, {"司空": 1, "司徒": 2, "太尉": 3, "太傅": 1})
 
     def test_timeline_shows_evidence(self):
         out = self.run_cli("timeline", "胡広")

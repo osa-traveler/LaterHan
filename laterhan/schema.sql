@@ -81,9 +81,30 @@ CREATE TABLE IF NOT EXISTS event_participants (
     event_id   TEXT NOT NULL REFERENCES events(id) ON DELETE CASCADE,
     role       TEXT NOT NULL,         -- 発見者、推薦者、評価者 など
     name       TEXT NOT NULL,         -- 底本の表記
-    person_id  TEXT REFERENCES persons(id), -- 機関・集団や、人物として登録していないときは空
-    party_kind TEXT NOT NULL CHECK (party_kind IN ('人物', '人物以外')),
+    person_id  TEXT REFERENCES persons(id), -- 機関・集団や、まだ登録していない人のときは空
+    party_kind TEXT NOT NULL CHECK (party_kind IN ('人物', '未登録')),
+    mention_id TEXT REFERENCES mentions(id), -- この者が、根拠のどこに、どう書かれているか
     PRIMARY KEY (event_id, role, name)
+);
+
+-- 登場。根拠の一節に、人がどんな呼び方で出たか（「司徒胡廣」「廣」など）。
+-- 呼び方は、その一節の引用の中にあることを投入のときに確かめる。
+CREATE TABLE IF NOT EXISTS mentions (
+    id         TEXT PRIMARY KEY,     -- 根拠の番号:呼び方
+    passage_id TEXT NOT NULL REFERENCES passages(id),
+    name       TEXT NOT NULL
+);
+
+-- 同定。登場を、どの人物と見なしたか。名前の一致だけで決めない。
+-- 誤りと分かったら status を「取り消し」にする。登場・出来事・引用は書き直さない。
+CREATE TABLE IF NOT EXISTS identifications (
+    mention_id TEXT NOT NULL REFERENCES mentions(id) ON DELETE CASCADE,
+    person_id  TEXT NOT NULL REFERENCES persons(id),
+    certainty  TEXT NOT NULL CHECK (certainty IN ('明記', '文脈', '推定')),
+    reason     TEXT NOT NULL,        -- そう見なした理由
+    author     TEXT NOT NULL CHECK (author IN ('利用者', 'AI', '先行研究')),
+    status     TEXT NOT NULL CHECK (status IN ('有効', '取り消し')),
+    PRIMARY KEY (mention_id, person_id)
 );
 
 CREATE TABLE IF NOT EXISTS event_evidence (
@@ -120,6 +141,40 @@ CREATE TABLE IF NOT EXISTS relation_evidence (
     relation_id TEXT NOT NULL REFERENCES relations(id) ON DELETE CASCADE,
     passage_id  TEXT NOT NULL REFERENCES passages(id),
     PRIMARY KEY (relation_id, passage_id)
+);
+
+-- メモ。史料の記録（出来事・関係）とは別に持ち、集計には入れない。
+--   未解決点：史料の上で決められないこと
+--   考察：読んで考えたこと、質問から分かったこと
+--   調べたいこと：あとで読む・確かめる予定
+CREATE TABLE IF NOT EXISTS notes (
+    id         TEXT PRIMARY KEY,
+    seq        INTEGER NOT NULL,
+    kind       TEXT NOT NULL CHECK (kind IN ('未解決点', '考察', '調べたいこと')),
+    question   TEXT,                  -- きっかけの問い（元の質問のまま）
+    title      TEXT NOT NULL,
+    detail     TEXT NOT NULL,
+    author     TEXT NOT NULL CHECK (author IN ('利用者', 'AI', '先行研究')), -- だれの考えか
+    certainty  TEXT CHECK (certainty IN ('明記', '文脈', '推測')),
+    status     TEXT NOT NULL CHECK (status IN ('未着手', '調べ中', '済み')),
+    next_step  TEXT,                  -- 次に見るもの
+    resolution TEXT,                  -- 済みのとき、何で分かったか
+    noted_on   TEXT NOT NULL,         -- 書いた日
+    review     TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS note_persons (
+    note_id   TEXT NOT NULL REFERENCES notes(id) ON DELETE CASCADE,
+    person_id TEXT NOT NULL REFERENCES persons(id),
+    PRIMARY KEY (note_id, person_id)
+);
+
+-- メモが指す出来事・関係・根拠。メモの側から指すだけで、記録の側は変えない。
+CREATE TABLE IF NOT EXISTS note_refs (
+    note_id  TEXT NOT NULL REFERENCES notes(id) ON DELETE CASCADE,
+    ref_kind TEXT NOT NULL CHECK (ref_kind IN ('出来事', '関係', '根拠')),
+    ref_id   TEXT NOT NULL,
+    PRIMARY KEY (note_id, ref_kind, ref_id)
 );
 
 -- 人物ごと・問いごとの調べの状態。無い行は「未調査」。
