@@ -36,6 +36,12 @@ class WikitextTest(unittest.TestCase):
         self.assertEqual(vol.notes[0].anchor, 2)
         self.assertEqual(vol.leaf_at(3)[0], "葉1b")
 
+    def test_note_on_heading_line_stays_in_heading(self):
+        page = '<section begin="葉1a" />{{gap|2em}}某紀{{DL|題の|注}}<br>甲<section end="葉1a" />'
+        vol = build_volume([("Page:x/1", page)], "葉1a", "葉1a")
+        self.assertEqual([h.text for h in vol.headings], ["某紀（題の注）"])
+        self.assertEqual(vol.text, "甲")
+
     def test_unknown_markup_stops(self):
         with self.assertRaises(UnknownMarkup):
             page_segments("Page:x/1", '<section begin="葉1a" />{{謎|甲}}<section end="葉1a" />')
@@ -63,7 +69,8 @@ class DatabaseTest(unittest.TestCase):
     def counts(self):
         tables = ["sources", "source_pages", "persons", "person_names", "passages", "events",
                   "event_participants", "event_evidence", "event_links", "relations",
-                  "relation_evidence", "surveys", "notes", "note_persons", "note_refs", "mentions", "identifications"]
+                  "relation_evidence", "surveys", "notes", "note_persons", "note_refs", "mentions", "identifications",
+                  "eras", "era_names", "era_evidence"]
         return {t: self.con.execute("SELECT COUNT(*) FROM %s" % t).fetchone()[0] for t in tables}
 
     def run_cli(self, *argv):
@@ -150,11 +157,16 @@ class DatabaseTest(unittest.TestCase):
     def test_stats_separates_people_and_records(self):
         out = self.run_cli("stats", "孝廉")
         # 李爕は伝を調べたが孝廉の記載が無い。分母には入り、推薦を受けた人には入らない。
-        self.assertIn("推薦を受けた人：2 人 / 分母 3 人", out)
+        self.assertIn("推薦を受けた人：4 人 / 分母 11 人", out)
         self.assertIn("李爕（li-xie）記載なし", out)
-        self.assertIn("推薦の記録：2 件（うち回数を決められない記録 1 件", out)
-        self.assertIn("この推薦から就任：1 人（胡廣）", out)
+        self.assertIn("推薦の記録：4 件（うち回数を決められない記録 1 件", out)
+        self.assertIn("この推薦から就任：3 人（李膺、第五倫、胡廣）", out)
         self.assertIn("この推薦から辞退：1 人（李固）", out)
+        # 宦者・女性・帝は、伝を調べても孝廉の分母に入れない。
+        na = out.split("## 対象外")[1].split("## 除外")[0]
+        for name in ("蔡倫", "班昭", "光武帝"):
+            self.assertIn(name, na)
+            self.assertNotIn(name + "（", out.split("## 対象外")[0])
         self.assertRegex(out, r"除外：\d+ 人（理由：未調査")
         # 注（謝承書）の「五察孝廉」は数に入れず、別に挙げる。
         self.assertIn("lg-e08", out.split("注が引く別の伝え")[-1])
@@ -171,7 +183,11 @@ class DatabaseTest(unittest.TestCase):
         # 人物をまたぐメモは、どちらの人物からも引ける。
         self.assertIn("th-q02", self.run_cli("notes", "李固", "--brief"))
         self.assertIn("th-q02", self.run_cli("timeline", "胡廣", "--brief"))
-        self.assertIn("hg-q13", self.run_cli("notes", "--kind", "調べたいこと", "--status", "未着手", "--brief"))
+        # 法眞の伝を読んで済みになった。分かったことは、メモの側に残る。
+        out = self.run_cli("notes", "--kind", "調べたいこと", "--status", "済み", "--brief")
+        self.assertIn("hg-q13", out)
+        self.assertIn("分かったこと：", out)
+        self.assertIn("hg-q16", self.run_cli("notes", "--kind", "調べたいこと", "--status", "調べ中", "--brief"))
 
     def test_notes_do_not_change_records_or_stats(self):
         # メモは記録を指すだけ。出来事・関係・集計の表に行を足さない。
@@ -246,6 +262,81 @@ class DatabaseTest(unittest.TestCase):
             "SELECT office, COUNT(*) AS n FROM events WHERE person_id = 'hu-guang' AND layer = '本文' "
             "AND kind IN ('任命', '昇進') AND office IN ('司空', '司徒', '太尉', '太傅') GROUP BY office").fetchall()
         self.assertEqual({r["office"]: r["n"] for r in rows}, {"司空": 1, "司徒": 2, "太尉": 3, "太傅": 1})
+
+    def test_eras_are_continuous_and_have_evidence(self):
+        rows = self.con.execute("SELECT * FROM eras ORDER BY seq").fetchall()
+        self.assertEqual(rows[0]["name"], "建武")
+        for a, b in zip(rows, rows[1:]):
+            self.assertLessEqual(a["start_year"], a["end_year"])
+            # 次の年号は、前の年号の最後の年か、その翌年に始まる
+            self.assertIn(b["start_year"] - a["end_year"], (0, 1), "%s → %s" % (a["name"], b["name"]))
+        missing = self.con.execute(
+            "SELECT id FROM eras WHERE id NOT IN (SELECT era_id FROM era_evidence)").fetchall()
+        self.assertEqual(missing, [])
+        # 通行の表記でも引ける
+        self.assertEqual(db.era_names(self.con)["建寧"], db.era_names(self.con)["建寜"])
+
+    def test_year_numbers(self):
+        self.assertEqual([db.year_number(x) for x in ("元", "九", "十", "十一", "二十", "二十五")], [1, 9, 10, 11, 20, 25])
+        self.assertIsNone(db.year_number("中"))
+
+    def test_western_year_is_added_without_changing_original(self):
+        e = self.con.execute("SELECT * FROM events WHERE id = 'hg-e32'").fetchone()
+        self.assertEqual((e["date_original"], e["era_year"], e["date_certainty"]), ("延熹二年", 2, "明記"))
+        self.assertIn("時：延熹二年（西暦159年）", self.run_cli("evidence", "hg-e32"))
+        # 年号の省かれた「九年」は、原文のまま。読みと理由を別に持つ
+        e = self.con.execute("SELECT * FROM events WHERE id = 'hg-e35'").fetchone()
+        self.assertEqual((e["date_original"], e["era_year"], e["date_certainty"]), ("九年", 9, "文脈"))
+        self.assertTrue(e["date_reason"])
+        self.assertIn("時：九年（延熹9年と読む・文脈。西暦166年）", self.run_cli("evidence", "hg-e35"))
+        # 年号の無い書き方には、西暦を付けない
+        self.assertIsNone(self.con.execute("SELECT era_id FROM events WHERE id = 'hg-e05'").fetchone()[0])
+        # 年代の合わない「初平中」は、引き当てないと決めて理由を残す
+        e = self.con.execute("SELECT * FROM events WHERE id = 'fx-e10'").fetchone()
+        self.assertIsNone(e["era_id"])
+        self.assertTrue(e["date_reason"])
+
+    def test_year_outside_era_is_rejected(self):
+        records = {"review": "AI入力", "events": [{"id": "hg-e32", "date_original": "延熹二十年"}]}
+        with self.assertRaises(db.DataError):
+            db.load_dates(self.con, records)
+        self.con.rollback()
+
+    def test_fa_zhen_declines_every_call(self):
+        # 法眞は、誘い・辟・挙・徴のどれにも就いていない。任命の記録は無い。
+        kinds = [r["kind"] for r in self.con.execute("SELECT kind FROM events WHERE person_id = 'fa-zhen'")]
+        self.assertNotIn("任命", kinds)
+        self.assertEqual(kinds.count("辞退"), 3)
+        self.assertEqual(cli.outcome(self.con, "fz-e08"), "辞退")
+        # 胡廣伝と法眞伝は、同じ人物の番号でつながる
+        self.assertIn("hg-e05", self.run_cli("timeline", "法眞", "--brief"))
+
+    def test_annals_mention_hu_guang(self):
+        rows = self.con.execute(
+            "SELECT p.juan FROM identifications i JOIN mentions m ON m.id = i.mention_id "
+            "JOIN passages p ON p.id = m.passage_id WHERE i.person_id = 'hu-guang' AND p.biography IS NULL").fetchall()
+        self.assertEqual(sorted({r["juan"] for r in rows}), ["6", "7", "8"])
+
+    def test_headings_without_zhuan_are_biographies(self):
+        # 見出しに「傳」の付かない伝（第五倫、曹世叔妻）も、伝として引ける。紀の題は伝にしない。
+        self.assertEqual(self.volumes["71"].heading_at(10), "第五倫（曾孫種）")
+        self.assertEqual(self.volumes["114"].heading_at(1000), "曹世叔妻")
+        self.assertIsNone(self.volumes["1上"].heading_at(10))
+        self.assertEqual(self.volumes["46"].heading_at(10), "鄧禹傳（子訓孫隲）")
+
+    def test_li_ying_was_summoned_by_hu_guang(self):
+        # 李膺伝の「為司徒胡廣所辟」が、胡廣の側からも引ける。
+        out = self.run_cli("timeline", "胡廣", "--brief")
+        self.assertIn("李膺の辟召", out.split("## ほかの人の記録での登場")[1])
+        self.assertEqual(cli.outcome(self.con, "ly-e05"), "就任")
+
+    def test_date_with_month_and_variant_era_name(self):
+        e = self.con.execute("SELECT era_year FROM events WHERE id = 'dy-e12'").fetchone()
+        self.assertEqual(e["era_year"], 1)  # 「建武元年正月」
+        names = db.era_names(self.con)
+        self.assertEqual(names["永夀"], names["永壽"])
+        # 王莽・更始の年号は一覧に無いので、引き当てない
+        self.assertIsNone(self.con.execute("SELECT era_id FROM events WHERE id = 'gw-e06'").fetchone()[0])
 
     def test_timeline_shows_evidence(self):
         out = self.run_cli("timeline", "胡広")

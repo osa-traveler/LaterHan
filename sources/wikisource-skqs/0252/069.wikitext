@@ -1,0 +1,27 @@
+<noinclude><pagequality level="1" user="CollationBot" /></noinclude><section begin="葉256a" />
+{{gap|1em}}{{DL|真以狩字為是故粗論之以曉學者○又案光武改|中元元年續漢志云改建武三十二年為建武中元}}<br>
+{{gap|1em}}{{DL|元年中元仍冠建武字今紀無建武字|誤脱之宋丞相作紀年譜亦常論此}}<br>
+<section end="葉256a" />
+<section begin="葉256b" />
+{{gap|1em}}後漢書卷一下<br>
+<section end="葉256b" />
+<section begin="葉257a" />
+{{gap|1em}}後漢書卷一下考證<br>
+光武帝紀下比豐沛注髙祖豐沛邑人○{{small|臣召南}}按應<br>
+{{gap|1em}}作沛豐邑人髙祖乃沛縣之豐邑人及即位後始置<br>
+{{gap|1em}}豐縣與沛縣並言豐沛也<br>
+與車駕㑹髙平下劉攽曰注案髙平縣名後改為髙平<br>
+{{gap|1em}}不成文理盖合有一郡字○{{small|臣承}}蒼按髙平本非郡<br>
+{{gap|1em}}名盖髙平縣後改為平髙見唐志<br>
+邵為樂成侯注樂成縣故城在今瀛州樂府縣西北○<br>
+<section end="葉257a" />
+<section begin="葉257b" />
+{{gap|1em}}{{small|臣召南}}按樂府縣當是樂夀縣之訛唐無樂府縣其<br>
+{{gap|1em}}深州樂夀縣初𨽻瀛州舊唐志曰樂夀漢樂成縣是<br>
+{{gap|1em}}其証也<br>
+焉為左翊公○{{small|臣召南}}按左翊公當作左馮翊公脱馮<br>
+{{gap|1em}}字以中山簡王焉傳証之可見<br>
+進幸葉章陵注葉縣故楚葉公邑屬南郡今許州縣也<br>
+{{gap|1em}}○{{small|臣召南}}按南郡當作南陽郡唐葉縣本𨽻許州至<br>
+{{gap|1em}}開元後改𨽻汝州也<br>
+<section end="葉257b" /><noinclude></noinclude>

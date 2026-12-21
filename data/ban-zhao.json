@@ -1,0 +1,74 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 114, "juan_common": "84", "biography": "曹世叔妻"},
+ "passages": [
+  {"id": "bz-p01", "layer": "本文", "quote": "扶風曹世叔妻者同郡班彪之女也名昭字惠班一名姬"},
+  {"id": "bz-p02", "layer": "本文", "quote": "博學高才世叔早卒有節行法度"},
+  {"id": "bz-p03", "layer": "本文", "quote": "凡固著漢書其八表及天文志未及竟而卒和帝詔昭就東觀藏書閣踵而成之"},
+  {"id": "bz-p04", "layer": "本文", "quote": "帝數召入宫令皇后諸貴人師事焉號曰大家"},
+  {"id": "bz-p05", "layer": "本文", "quote": "每有貢獻異物輙詔大家作賦頌"},
+  {"id": "bz-p06", "layer": "本文", "quote": "及鄧太后臨朝與聞政事"},
+  {"id": "bz-p07", "layer": "本文", "quote": "以出入之勤特封子成關内侯官至齊相"},
+  {"id": "bz-p08", "layer": "本文", "quote": "時漢書始出多未能通者同郡馬融伏於閣下從昭受讀"},
+  {"id": "bz-p09", "layer": "本文", "quote": "後又詔融兄續繼昭成之"},
+  {"id": "bz-n01", "layer": "注", "quote": "融兄名續見馬援傳"},
+  {"id": "bz-p10", "layer": "本文", "quote": "永初中太后兄大將軍鄧騭以母憂上書乞身太后不欲許以問昭昭因上疏曰"},
+  {"id": "bz-p11", "layer": "本文", "quote": "太后從而許之於是騭等各還里第焉"},
+  {"id": "bz-p12", "layer": "本文", "quote": "作女誡七篇有助内訓"},
+  {"id": "bz-p13", "layer": "本文", "quote": "年十有四執箕箒於曹氏"},
+  {"id": "bz-p14", "layer": "本文", "quote": "于今四十餘載矣"},
+  {"id": "bz-p15", "layer": "本文", "quote": "恒恐子穀負辱清朝"},
+  {"id": "bz-n02", "layer": "注", "cited_work": "三輔決錄注", "quote": "三輔決錄注曰齊相子穀頗隨時俗注云曹成壽之子也司徒掾察孝廉為長垣長母為太后師徵拜中散大夫子穀即成之字也"},
+  {"id": "bz-p16", "layer": "本文", "quote": "聖恩横加猥賜金紫實非鄙人庶幾所望也"},
+  {"id": "bz-p17", "layer": "本文", "quote": "吾今疾在沈滯性命無常念汝曹如此每用惆悵間作女誡七章願諸女各寫一通"},
+  {"id": "bz-p18", "layer": "本文", "quote": "馬融善之令妻女習焉"},
+  {"id": "bz-p19", "layer": "本文", "quote": "昭女妹曹豐生亦有才惠為書以難之辭有可觀"},
+  {"id": "bz-n03", "layer": "注", "quote": "昭壻之妹也"},
+  {"id": "bz-p20", "layer": "本文", "quote": "昭年七十餘卒皇太后素服舉哀使者監護喪事"},
+  {"id": "bz-p21", "layer": "本文", "quote": "所著賦頌銘誄問注哀辭書論上疏遺令凡十六篇子婦丁氏為撰集之又作大家讚焉"}
+ ],
+ "events": [
+  {"id": "bz-e01", "person": "ban-zhao", "kind": "出自", "layer": "本文", "summary": "扶風の曹世叔の妻。同郡の班彪の娘。名は昭、字は惠班、一名は姬。", "evidence": ["bz-p01"]},
+  {"id": "bz-e02", "person": "ban-zhao", "kind": "評価", "layer": "本文", "summary": "博学で才が高かった。世叔が早く卒したのちも、節行と法度があった。", "note": "評価者は書かれていない（伝の地の文）。", "evidence": ["bz-p02"]},
+  {"id": "bz-e03", "person": "ban-zhao", "kind": "詔命", "institution": "東觀藏書閣", "layer": "本文", "summary": "固が『漢書』の八表と天文志を仕上げないうちに卒したので、和帝が詔して、東觀の藏書閣で続けて完成させた。", "note": "底本の字は「凡固著漢書」。「兄固」の誤りに見えるが、底本のまま置く（bz-q01）。", "participants": [{"role": "命じた者", "name": "和帝", "person": "he-di"}, {"role": "前任者", "name": "固", "person": "ban-gu"}], "evidence": ["bz-p03"]},
+  {"id": "bz-e04", "person": "ban-zhao", "kind": "教授", "layer": "本文", "summary": "帝がたびたび宮中に召し、皇后と貴人たちに師事させた。「大家」と号された。", "participants": [{"role": "召した者", "name": "帝"}, {"role": "弟子", "name": "皇后諸貴人"}], "evidence": ["bz-p04"], "links": [{"to": "bz-e17", "kind": "作用", "note": "「母為太后師徵拜中散大夫」"}]},
+  {"id": "bz-e05", "person": "ban-zhao", "kind": "著作", "layer": "本文", "summary": "珍しい物が献上されるたびに、詔で賦・頌を作らせた。", "evidence": ["bz-p05"]},
+  {"id": "bz-e06", "person": "ban-zhao", "kind": "参政", "date_original": "及鄧太后臨朝", "layer": "本文", "summary": "鄧太后が朝に臨むと、政事にあずかり聞いた。", "participants": [{"role": "用いた者", "name": "鄧太后", "person": "deng-taihou"}], "evidence": ["bz-p06"], "links": [{"to": "bz-e07", "kind": "作用", "note": "「以出入之勤特封子成關内侯」"}]},
+  {"id": "bz-e07", "person": "cao-cheng", "kind": "封爵", "office": "關内侯", "layer": "本文", "summary": "母が宮中に出入りして勤めたことから、特に關内侯に封じられた。官は齊相に至った。", "note": "封じた者は書かれていない。直前は鄧太后の臨朝。", "participants": [{"role": "母", "name": "（班昭。この一節に名は無い）", "person": "ban-zhao", "implied": true}], "evidence": ["bz-p07"]},
+  {"id": "bz-e08", "person": "ban-zhao", "kind": "教授", "layer": "本文", "summary": "『漢書』が世に出たばかりで読める者が少なく、同郡の馬融が閣の下に伏して、班昭から読みを受けた。", "participants": [{"role": "弟子", "name": "馬融", "person": "ma-rong"}], "evidence": ["bz-p08"]},
+  {"id": "bz-e09", "person": "ban-zhao", "kind": "後任", "layer": "本文", "summary": "のちまた詔して、馬融の兄の續に、班昭を継いで完成させた。", "participants": [{"role": "後任者", "name": "續", "person": "ma-xu"}], "evidence": ["bz-p09", "bz-n01"], "links": [{"to": "bz-e03", "kind": "経路", "certainty": "文脈"}]},
+  {"id": "bz-e10", "person": "ban-zhao", "kind": "上疏", "date_original": "永初中", "layer": "本文", "summary": "太后の兄で大將軍の鄧騭が、母の喪で身を引くことを願った。太后は許したくなく、班昭に問うた。班昭は上疏して、許すよう勧めた。太后は従い、騭らは里第に帰った。", "note": "上疏の中身は入れていない。", "participants": [{"role": "問うた者", "name": "太后", "person": "deng-taihou"}, {"role": "対象", "name": "鄧騭", "person": "deng-zhi"}], "evidence": ["bz-p10", "bz-p11"]},
+  {"id": "bz-e11", "person": "ban-zhao", "kind": "著作", "layer": "本文", "summary": "『女誡』七篇を作った。", "note": "七篇の中身は入れていない。序に、病が重いこと、娘たちに写させたいことを書く。", "evidence": ["bz-p12", "bz-p17"]},
+  {"id": "bz-e12", "person": "ban-zhao", "kind": "婚姻", "date_original": "年十有四", "layer": "本文", "summary": "『女誡』の序の本人の言葉：十四歳で曹氏に嫁ぎ、いま四十余年になる。", "note": "本人の文の中の言葉。『女誡』を書いた年は書かれていない。", "evidence": ["bz-p13", "bz-p14"]},
+  {"id": "bz-e13", "person": "cao-cheng", "kind": "封爵", "layer": "本文", "summary": "『女誡』の序の班昭の言葉：子の穀が朝廷を辱めないかと恐れていたが、聖恩で金紫を賜った。", "note": "注の漢官儀によれば、金紫（金印紫綬）は二千石。", "evidence": ["bz-p15", "bz-p16"]},
+  {"id": "bz-e14", "person": "cao-cheng", "kind": "辟召", "office": "司徒掾", "layer": "注", "summary": "『三輔決錄注』：司徒掾となった。", "evidence": ["bz-n02"], "links": [{"to": "bz-e15", "kind": "経路", "certainty": "文脈"}]},
+  {"id": "bz-e15", "person": "cao-cheng", "kind": "推薦", "category": "孝廉", "layer": "注", "count_status": "1件", "summary": "『三輔決錄注』：孝廉に察せられた。", "evidence": ["bz-n02"], "links": [{"to": "bz-e16", "kind": "経路"}]},
+  {"id": "bz-e16", "person": "cao-cheng", "kind": "任命", "office": "長垣長", "layer": "注", "summary": "『三輔決錄注』：長垣長となった。", "evidence": ["bz-n02"]},
+  {"id": "bz-e17", "person": "cao-cheng", "kind": "徴召", "office": "中散大夫", "layer": "注", "summary": "『三輔決錄注』：母が太后の師であることから、徴されて中散大夫に拝された。", "evidence": ["bz-n02"]},
+  {"id": "bz-e18", "person": "ban-zhao", "kind": "評価", "layer": "本文", "summary": "馬融は『女誡』を善しとして、妻と娘に習わせた。", "participants": [{"role": "評価者", "name": "馬融", "person": "ma-rong"}], "evidence": ["bz-p18"], "links": [{"to": "bz-e11", "kind": "応答"}]},
+  {"id": "bz-e19", "person": "ban-zhao", "kind": "批判", "layer": "本文", "summary": "夫の妹の曹豐生も才があり、書を作って『女誡』を難じた。その辞は見るべきものがあった。", "participants": [{"role": "批判者", "name": "曹豐生", "person": "cao-fengsheng"}], "evidence": ["bz-p19", "bz-n03"], "links": [{"to": "bz-e11", "kind": "応答"}]},
+  {"id": "bz-e20", "person": "ban-zhao", "kind": "死", "date_original": "年七十餘", "layer": "本文", "summary": "七十余歳で卒した。皇太后は素服して哀を挙げ、使者に喪事を監護させた。", "participants": [{"role": "哀を挙げた者", "name": "皇太后"}], "evidence": ["bz-p20"]},
+  {"id": "bz-e21", "person": "ban-zhao", "kind": "著作", "layer": "本文", "summary": "賦・頌・銘・誄・問・注・哀辞・書・論・上疏・遺令、あわせて十六篇。子の妻の丁氏が集め、「大家讚」も作った。", "participants": [{"role": "編者", "name": "丁氏", "person": "ding-shi"}], "evidence": ["bz-p21"]}
+ ],
+ "relations": [
+  {"id": "bz-r01", "person": "ban-zhao", "kind": "父", "other": "ban-biao", "layer": "本文", "evidence": ["bz-p01"]},
+  {"id": "bz-r02", "person": "ban-zhao", "kind": "夫", "other": "cao-shishu", "layer": "本文", "evidence": ["bz-p01"]},
+  {"id": "bz-r03", "person": "ban-zhao", "kind": "子", "other": "cao-cheng", "layer": "本文", "evidence": ["bz-p07"]},
+  {"id": "bz-r04", "person": "ban-zhao", "kind": "弟子", "other": "ma-rong", "layer": "本文", "note": "『漢書』の読みを受けた。", "evidence": ["bz-p08"]},
+  {"id": "bz-r05", "person": "ban-zhao", "kind": "夫の妹", "other": "cao-fengsheng", "layer": "本文", "note": "本文は「昭女妹」。注に「昭壻之妹也」。", "evidence": ["bz-p19", "bz-n03"]},
+  {"id": "bz-r06", "person": "ban-zhao", "kind": "子の妻", "other": "ding-shi", "layer": "本文", "evidence": ["bz-p21"]}
+ ],
+ "mentions": [
+  {"passage": "bz-n02", "name": "曹成", "person": "cao-cheng", "certainty": "明記", "reason": "注の三輔決錄注。「齊相子穀」「曹成壽之子」「子穀即成之字也」。本文の「子成…官至齊相」と合う。"},
+  {"passage": "bz-p15", "name": "子穀", "person": "cao-cheng", "certainty": "文脈", "reason": "『女誡』の序。注が「子穀即成之字也」とする。"}
+ ],
+ "notes": [
+  {"id": "bz-q01", "kind": "未解決点", "person": "ban-zhao", "persons": ["ban-gu"], "title": "「凡固著漢書」の「凡」", "detail": "底本の文字起こしは「凡固著漢書」。「兄固」の誤りに見える。そうなら班昭は班固の妹と本文が書くことになるが、いまの底本の字からは兄妹の関係を取れないので、関係は入れていない。影印の字か、文字起こしの誤りかも確かめていない。", "author": "AI", "status": "未着手", "next_step": "影印の画像（葉2509b）でこの字を見る。班彪・班固の伝（巻は未確認）。", "date": "2026-12-22", "events": ["bz-e03"], "evidence": ["bz-p03"]},
+  {"id": "bz-q02", "kind": "未解決点", "person": "ban-zhao", "title": "生没年と、『女誡』を書いた年", "detail": "「年七十餘卒」「皇太后素服舉哀」とあり、鄧太后の存命中（建光元年三月より前）に卒したと読めるが、年は無い。『女誡』の序の「年十有四」「于今四十餘載」から、書いたのは五十代の半ば以後。和帝の詔、馬融の受読の年も無い。", "author": "AI", "status": "未着手", "next_step": "皇后紀の鄧皇后の記事（底本の巻10）。", "date": "2026-12-22", "evidence": ["bz-p13", "bz-p14", "bz-p20", "cl-a02"]},
+  {"id": "bz-q03", "kind": "未解決点", "person": "cao-cheng", "persons": ["ban-zhao", "cao-shishu"], "title": "曹成の關内侯と中散大夫の順", "detail": "本文は「特封子成關内侯官至齊相」。注の三輔決錄注は「司徒掾察孝廉為長垣長…徵拜中散大夫」。二つの記事の順、中散大夫と齊相の順は書かれていない。「曹成壽之子」の壽が世叔の名かどうかも、ここからは決められない。", "author": "AI", "status": "未着手", "date": "2026-12-22", "evidence": ["bz-p07", "bz-n02"]},
+  {"id": "bz-q04", "kind": "考察", "person": "ban-zhao", "persons": ["cao-cheng"], "title": "女性の経歴は、推薦でなく詔と召しで進む", "detail": "班昭には孝廉も辟召も無い。動かすのは「和帝詔」「帝數召入宫」「鄧太后臨朝與聞政事」で、帝と太后からの直接の召し。その働きが子の封（關内侯）と徴（中散大夫）に及んでいる。母の功で子が官を得る経路として、つながり（作用）で持った。子の曹成には、注に司徒掾・孝廉という士人の経路も書かれている。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["bz-e03", "bz-e04", "bz-e06", "bz-e07", "bz-e15", "bz-e17"], "evidence": ["bz-p03", "bz-p04", "bz-p07", "bz-n02"]}
+ ],
+ "surveys": [
+  {"person": "ban-zhao", "topic": "孝廉", "status": "該当なし", "note": "曹世叔妻の伝を終わりまで読んだ。女性で、郡国の推薦の経路に乗らない。上疏と『女誡』七篇の中身は入れていない。"}
+ ]
+}

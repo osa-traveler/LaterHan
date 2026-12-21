@@ -1,0 +1,82 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "法眞傳"},
+ "passages": [
+  {"id": "fz-p01", "layer": "本文", "quote": "法眞字髙卿"},
+  {"id": "fz-n01", "layer": "注", "quote": "髙一作喬"},
+  {"id": "fz-p02", "layer": "本文", "quote": "扶風郿人南郡太守雄之子也"},
+  {"id": "fz-p03", "layer": "本文", "quote": "好學而無常家博通内外圖典為關西大儒"},
+  {"id": "fz-p04", "layer": "本文", "quote": "弟子自逺方至者陳留范冉等數百人"},
+  {"id": "fz-p05", "layer": "本文", "quote": "性恬静寡欲不交人間事"},
+  {"id": "fz-p06", "layer": "本文", "quote": "太守請見之眞乃幅巾詣謁太守曰昔魯哀公雖為不肖而仲尼稱臣太守虛薄欲以功曹相屈光贊本朝何如"},
+  {"id": "fz-p07", "layer": "本文", "quote": "眞曰以明府見待有禮故敢自同賓末若欲吏之眞將在北山之北南山之南矣太守戄然不敢復言"},
+  {"id": "fz-p08", "layer": "本文", "quote": "辟公府舉賢良皆不就"},
+  {"id": "fz-p09", "layer": "本文", "quote": "同郡田羽薦眞曰處士法眞體兼四業學窮典奥幽居恬泊樂以忘憂將蹈老氏之髙蹤不為𤣥纁屈也臣願聖朝就加衮職必能唱清廟之歌致來儀之鳳矣"},
+  {"id": "fz-n02", "layer": "注", "quote": "毛詩曰衮職有闕謂三公也"},
+  {"id": "fz-p10", "layer": "本文", "quote": "會順帝西廵羽又薦之帝虚心欲致前後四徵"},
+  {"id": "fz-p11", "layer": "本文", "quote": "眞曰吾旣不能遯形逺世豈飲洗耳之水哉遂深自隱絶終不降屈"},
+  {"id": "fz-p12", "layer": "本文", "quote": "友人郭正稱之曰法眞名可得聞身難得而見逃名而名我隨避名而名我追可謂百世之師者矣"},
+  {"id": "fz-p13", "layer": "本文", "quote": "乃共刋石頌之號曰𤣥德先生"},
+  {"id": "fz-p14", "layer": "本文", "quote": "年八十九中平五年以壽終"},
+  {"id": "fx-p01", "layer": "本文", "quote": "法雄字文彊扶風郿人也", "juan": 68, "juan_common": "38", "biography": "法雄傳"},
+  {"id": "fx-p02", "layer": "本文", "quote": "齊襄王法章之後秦滅齊子孫不敢稱田姓故以法為氏宣帝時徙三輔世為二千石", "juan": 68, "juan_common": "38", "biography": "法雄傳"},
+  {"id": "fx-p03", "layer": "本文", "quote": "雄初仕郡功曹", "juan": 68, "juan_common": "38", "biography": "法雄傳"},
+  {"id": "fx-p04", "layer": "本文", "quote": "辟太傅張禹府舉雄髙第除平氏長", "juan": 68, "juan_common": "38", "biography": "法雄傳"},
+  {"id": "fx-p05", "layer": "本文", "quote": "南陽太守鮑得上其理狀遷宛陵令", "juan": 68, "juan_common": "38", "biography": "法雄傳"},
+  {"id": "fx-p06", "layer": "本文", "quote": "乃徴雄為青州刺史", "juan": 68, "juan_common": "38", "biography": "法雄傳"},
+  {"id": "fx-p07", "layer": "本文", "quote": "在州四年遷南郡太守", "juan": 68, "juan_common": "38", "biography": "法雄傳"},
+  {"id": "fx-p08", "layer": "本文", "quote": "在郡數嵗嵗常豐稔初平中卒官子真在逸人傳", "juan": 68, "juan_common": "38", "biography": "法雄傳"}
+ ],
+ "events": [
+  {"id": "fz-e01", "person": "fa-zhen", "kind": "出自", "layer": "本文", "summary": "字は髙卿。扶風郿の人。南郡太守の雄の子。", "note": "注に「髙一作喬」。字を喬卿とする本がある。", "evidence": ["fz-p01", "fz-p02", "fz-n01"]},
+  {"id": "fz-e02", "person": "fa-zhen", "kind": "学業", "layer": "本文", "summary": "学を好み、決まった師につかず、内外の図典に広く通じて、関西の大儒となった。", "evidence": ["fz-p03"]},
+  {"id": "fz-e03", "person": "fa-zhen", "kind": "教授", "layer": "本文", "summary": "遠方から来る弟子が、陳留の范冉ら数百人いた。", "participants": [{"role": "弟子", "name": "范冉", "person": "fan-ran"}], "evidence": ["fz-p04"]},
+  {"id": "fz-e04", "person": "fa-zhen", "kind": "評価", "layer": "本文", "summary": "性は恬静で欲が少なく、世間の事に交わらなかった。", "note": "評価者は書かれていない（伝の地の文）。", "evidence": ["fz-p05"]},
+  {"id": "fz-e05", "person": "fa-zhen", "kind": "招聘", "office": "功曹", "layer": "本文", "summary": "太守が会いたいと請い、功曹になって郡を助けてほしいと誘った。", "note": "太守の名は書かれていない。", "participants": [{"role": "招聘者", "name": "太守"}], "evidence": ["fz-p06"]},
+  {"id": "fz-e06", "person": "fa-zhen", "kind": "辞退", "layer": "本文", "summary": "賓客としてなら会うが、吏にするなら北山の北、南山の南に去ると答えた。太守はそれ以上言えなかった。", "evidence": ["fz-p07"], "links": [{"to": "fz-e05", "kind": "応答"}]},
+  {"id": "fz-e07", "person": "fa-zhen", "kind": "辟召", "institution": "公府", "layer": "本文", "count_status": "件数不定", "summary": "公府に辟された。", "note": "どの公の府か、何度かは書かれていない。", "evidence": ["fz-p08"]},
+  {"id": "fz-e08", "person": "fa-zhen", "kind": "推薦", "category": "賢良", "layer": "本文", "count_status": "件数不定", "summary": "賢良に挙げられた。", "note": "推薦者も回数も書かれていない。", "evidence": ["fz-p08"]},
+  {"id": "fz-e09", "person": "fa-zhen", "kind": "辞退", "layer": "本文", "summary": "辟にも賢良の挙にも、すべて就かなかった。", "evidence": ["fz-p08"], "links": [{"to": "fz-e07", "kind": "応答"}, {"to": "fz-e08", "kind": "応答"}]},
+  {"id": "fz-e10", "person": "fa-zhen", "kind": "推薦", "office": "衮職", "layer": "本文", "count_status": "1件", "summary": "同郡の田羽が、処士の法眞を三公の職に就けるよう朝廷に薦めた。", "note": "「衮職」は注に「謂三公也」。科目は書かれていない。", "participants": [{"role": "推薦者", "name": "田羽", "person": "tian-yu"}], "evidence": ["fz-p09", "fz-n02"]},
+  {"id": "fz-e11", "person": "fa-zhen", "kind": "推薦", "date_original": "會順帝西廵", "layer": "本文", "count_status": "1件", "summary": "順帝が西に巡ったとき、田羽がふたたび薦めた。", "participants": [{"role": "推薦者", "name": "羽", "person": "tian-yu"}, {"role": "推薦先", "name": "順帝", "person": "shun-di"}], "evidence": ["fz-p10"], "links": [{"to": "fz-e12", "kind": "経路"}]},
+  {"id": "fz-e12", "person": "fa-zhen", "kind": "徴召", "count_original": "四", "layer": "本文", "count_status": "1件", "summary": "順帝は招きたいと思い、前後四度、徴した。", "note": "四度の徴を一つの記録が書く。一度ごとの年は書かれていない。", "participants": [{"role": "徴した者", "name": "帝"}], "evidence": ["fz-p10"]},
+  {"id": "fz-e13", "person": "fa-zhen", "kind": "辞退", "layer": "本文", "summary": "世から姿を隠すことはできないが、洗耳の水を飲むこともしないと言い、深く隠れて、ついに屈しなかった。", "evidence": ["fz-p11"], "links": [{"to": "fz-e12", "kind": "応答"}]},
+  {"id": "fz-e14", "person": "fa-zhen", "kind": "評価", "layer": "本文", "summary": "友人の郭正が「名は聞けても身には会えない。名を逃げても名が追ってくる。百世の師というべきだ」とたたえた。", "participants": [{"role": "評価者", "name": "郭正", "person": "guo-zheng"}], "evidence": ["fz-p12"]},
+  {"id": "fz-e15", "person": "fa-zhen", "kind": "顕彰", "layer": "本文", "summary": "（郭正らが）ともに石に刻んで頌え、玄德先生と号した。", "note": "「共」の中身（だれと）は書かれていない。底本の字は「𤣥德先生」。", "evidence": ["fz-p13"]},
+  {"id": "fz-e16", "person": "fa-zhen", "kind": "死", "date_original": "中平五年", "layer": "本文", "summary": "八十九歳、天寿を全うして終わった。", "evidence": ["fz-p14"]},
+  {"id": "fx-e01", "person": "fa-xiong", "kind": "出自", "layer": "本文", "summary": "字は文彊。扶風郿の人。齊の襄王法章の後で、秦が齊を滅ぼしたのち田の姓を名のらず法を氏とした。宣帝のとき三輔に移り、代々二千石。", "evidence": ["fx-p01", "fx-p02"]},
+  {"id": "fx-e02", "person": "fa-xiong", "kind": "地方属吏", "office": "功曹", "layer": "本文", "summary": "はじめ郡に仕えて功曹となった。", "evidence": ["fx-p03"], "links": [{"to": "fx-e03", "kind": "経路", "certainty": "文脈"}]},
+  {"id": "fx-e03", "person": "fa-xiong", "kind": "辟召", "institution": "太傅張禹府", "layer": "本文", "summary": "太傅の張禹の府に辟された。", "participants": [{"role": "辟した者", "name": "太傅張禹"}], "evidence": ["fx-p04"], "links": [{"to": "fx-e04", "kind": "経路"}]},
+  {"id": "fx-e04", "person": "fa-xiong", "kind": "推薦", "category": "髙第", "layer": "本文", "count_status": "1件", "summary": "髙第に挙げられた。", "note": "挙げた者は書かれていない。文の流れでは張禹の府。", "evidence": ["fx-p04"], "links": [{"to": "fx-e05", "kind": "経路"}]},
+  {"id": "fx-e05", "person": "fa-xiong", "kind": "任命", "office": "平氏長", "layer": "本文", "summary": "平氏長に除された。", "evidence": ["fx-p04"]},
+  {"id": "fx-e06", "person": "fa-xiong", "kind": "評価", "layer": "本文", "summary": "南陽太守の鮑得が、その治績を上に報告した。", "participants": [{"role": "評価者", "name": "南陽太守鮑得"}], "evidence": ["fx-p05"], "links": [{"to": "fx-e07", "kind": "経路"}]},
+  {"id": "fx-e07", "person": "fa-xiong", "kind": "昇進", "office": "宛陵令", "layer": "本文", "summary": "宛陵令に遷った。", "evidence": ["fx-p05"]},
+  {"id": "fx-e08", "person": "fa-xiong", "kind": "任命", "office": "青州刺史", "layer": "本文", "summary": "海賊の張伯路らを討つため、徴されて青州刺史となった。", "note": "伝は「永初三年」に海賊が起こり、「明年」にふたたび起こったあとに、この徴を書く。徴の年そのものは書かれていない。", "evidence": ["fx-p06"]},
+  {"id": "fx-e09", "person": "fa-xiong", "kind": "昇進", "office": "南郡太守", "date_original": "在州四年", "layer": "本文", "summary": "青州に四年いて、南郡太守に遷った。", "evidence": ["fx-p07"]},
+  {"id": "fx-e10", "person": "fa-xiong", "kind": "死", "office": "南郡太守", "date_original": "初平中", "layer": "本文", "summary": "南郡に数年いて、官にあるまま卒した。", "note": "「初平中」は年代が合わない（fx-q01）。", "evidence": ["fx-p08"], "date_reading": {"era": null, "reason": "底本は「初平中」。初平は獻帝の年号で、伝の永初・元初のころと七十年あまり離れる。年号の一覧には引き当てない（fx-q01）。"}}
+ ],
+ "relations": [
+  {"id": "fz-r01", "person": "fa-zhen", "kind": "父", "other": "fa-xiong", "layer": "本文", "evidence": ["fz-p02"]},
+  {"id": "fz-r02", "person": "fa-zhen", "kind": "弟子", "other": "fan-ran", "layer": "本文", "evidence": ["fz-p04"]},
+  {"id": "fz-r03", "person": "fa-zhen", "kind": "友人", "other": "guo-zheng", "layer": "本文", "evidence": ["fz-p12"]},
+  {"id": "fx-r01", "person": "fa-xiong", "kind": "子", "other": "fa-zhen", "layer": "本文", "note": "底本はここで「真」と書く。", "evidence": ["fx-p08"]}
+ ],
+ "mentions": [
+  {"passage": "fz-p02", "name": "雄", "person": "fa-xiong", "certainty": "文脈", "reason": "「南郡太守雄之子」。姓は書かれないが、法眞の父。法雄伝に「遷南郡太守」「子真在逸人傳」とあり、両方の伝が指し合う。"},
+  {"passage": "fx-p08", "name": "子真", "person": "fa-zhen", "certainty": "文脈", "reason": "「子真在逸人傳」。逸民列傳の法眞伝に「南郡太守雄之子」とあり合う。底本はここで「真」「逸人傳」と書く。"}
+ ],
+ "notes": [
+  {"id": "fx-q01", "kind": "未解決点", "person": "fa-xiong", "title": "「初平中卒官」は年代が合わない", "detail": "法雄伝は、永初三年の海賊、青州刺史、「在州四年遷南郡太守」「在郡數嵗」と進み、「初平中卒官」で終わる。初平は獻帝の年号（年号の一覧では 190〜193）で、七十年あまり後になる。子の法眞は中平五年に八十九歳で終わっており、父がそのあとに官で卒したことになる。底本の字の誤りと見えるが、底本のまま置き、西暦には引き当てない。「元初」の誤りかもしれないというのは AI の推測で、ほかの版を見ていない。", "author": "AI", "status": "未着手", "next_step": "影印の画像でこの字を確かめる。ほかの版、『後漢書集解』の校語。", "date": "2026-12-22", "events": ["fx-e10"], "evidence": ["fx-p08", "fz-p14"]},
+  {"id": "fz-q01", "kind": "未解決点", "person": "fa-zhen", "title": "功曹に誘った太守はだれか", "detail": "「太守請見之」の太守は名が無い。法眞は扶風の人なので扶風の太守と読めるが、本文は郡も書かない。年も分からない。", "author": "AI", "status": "未着手", "next_step": "ほかの伝に法眞を招いた太守の話があるか。", "date": "2026-12-22", "events": ["fz-e05", "fz-e06"], "evidence": ["fz-p06"]},
+  {"id": "fz-q02", "kind": "未解決点", "person": "fa-zhen", "title": "順帝の西巡と四度の徴の年", "detail": "「會順帝西廵」の年は法眞伝に無い。「前後四徵」も一度ごとの年が無い。田羽の初めの薦めが順帝のときかどうかも書かれていない。", "author": "AI", "status": "未着手", "next_step": "孝順帝紀（底本の巻6）で、西への巡幸の条を探す。", "date": "2026-12-22", "events": ["fz-e10", "fz-e11", "fz-e12"], "evidence": ["fz-p10"]},
+  {"id": "fz-q03", "kind": "考察", "person": "fa-zhen", "persons": ["hu-guang", "fa-xiong"], "question": "法眞が、窓の間から、何をみたんでしょうか", "title": "窓の間から見たとき、法眞は何歳か", "detail": "数え年で数えると、法眞は中平五年（188）に八十九歳なので生まれは 100 年ごろ、胡廣は熹平元年（172）に八十二歳なので 91 年ごろ。法眞は胡廣より九つほど若い。『謝承書』は胡廣の孝廉を二十七歳とするので 117 年ごろ、そのとき法眞は十八歳ほどになる。法雄が南郡太守になったのは、永初三年（109）の翌年より後に青州刺史となって四年ののちなので 114 年ごろより後で、「在郡數嵗」と合う。十代の子に、年上の吏たちを窓の間から見させたことになる。西暦は年号の一覧からの換算、年齢は数え年という仮定、孝廉の年齢は注の伝えで、どれも確かではない。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "年齢の数え方の決まり。法雄が青州刺史になった年を孝安帝紀（底本の巻5）で確かめる。", "date": "2026-12-22", "events": ["fz-e16", "hg-e05", "hg-e11", "hg-e45", "fx-e08", "fx-e09"], "evidence": ["fz-p14", "hg-n02", "fx-p07"]},
+  {"id": "fz-q04", "kind": "考察", "person": "fa-zhen", "persons": ["hu-guang"], "title": "人を見いだした人が、自分は出なかった", "detail": "胡廣伝では、法眞は胡廣を見いだして孝廉への道を開いた人として出る。法眞伝では、本人は太守の功曹・公府の辟・賢良・順帝の四度の徴をすべて断っている。同じ人が、推薦の経路の入口に立つ役と、経路に乗らない役の両方で記録されている。胡廣は六人の帝に仕えて三公を重ねた。二つの伝は互いに触れない。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["hg-e05", "fz-e06", "fz-e09", "fz-e13"], "evidence": ["hg-p06", "fz-p08", "fz-p11"]},
+  {"id": "fz-q05", "kind": "考察", "person": "fa-zhen", "persons": ["fa-xiong", "hu-guang"], "question": "逸民扱いなんですね", "title": "逸民列傳に入れたことで、伝の中身が決まっている", "detail": "父の法雄は地方官として張法滕馮度楊列傳に、子の法眞は逸民列傳に入る。底本の逸民列傳（巻113）の見出しは、野王二老、向長、逢萌、周黨、王霸、嚴光、井丹、梁鴻、髙鳳、臺佟、韓康、喬愼、戴良、法眞、漢隂老父、陳留老父、龎公の順。法眞伝は、誘い・辟・挙・徴を断る話だけでできていて、任命の記録が無い。胡廣を見いだした話は法眞伝に無く、胡廣伝にある。官界の側の話なので胡廣伝に回った、というのは推測で、裏づけは無い。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "逸民列傳の序と、ほかの伝（嚴光など）を読んで、何を書き何を書かない巻かを見る。", "date": "2026-12-22", "events": ["fz-e06", "fz-e09", "fz-e13", "hg-e05"], "evidence": ["fz-p08", "fz-p11", "fx-p08"]},
+  {"id": "fz-q06", "kind": "調べたいこと", "person": "fa-xiong", "persons": ["fa-zhen"], "question": "逸民扱いなんですね", "title": "法雄伝はなぜ「逸人傳」と書くか", "detail": "法雄伝の末尾は「子真在逸人傳」。巻113 の題は「逸民列傳」で、字が違う。唐の太宗の諱（世民）を避けて「民」を「人」に改めた字が残ったものかもしれないが、AI の覚えで、確かめていない。 〔追記〕底本の巻1上の末に、劉攽の考證がある（葉185a）：「章懐注書避世字作代作葉民字作人治字作理作化所引他書亦皆易之後人不知或輙改還本字又不能都換之」。章懐太子の注が「民」を「人」に書き換え、後人が戻しきれなかったという。法雄伝の「逸人傳」は注でなく本文だが、同じ避諱の字が残ったものと読める。蔡倫伝の本文にも「並不便於人」とある。題の行の考證なので、根拠の引用としては入れていない。", "author": "AI", "certainty": "推測", "status": "調べ中", "next_step": "本文の「人」が避諱によるものかどうかを、ほかの版（避諱を戻した本）と見比べる。題の行・巻末の考證を、引用として入れられるようにする。", "date": "2026-12-22", "events": ["fx-e10"], "evidence": ["fx-p08"]},
+  {"id": "fz-q07", "kind": "調べたいこと", "person": "fa-zhen", "question": "史記の司馬遷は逸民みたいな人が大好きなのか、エピソードが豊富ですが、法眞については仕官の誘いを断った人くらいであっさりしていますね", "title": "法眞伝はあっさりしているか。『史記』の隠者の書き方と比べる", "detail": "利用者の感想。法眞伝の逸話は、太守との問答と、徴を断る言葉の二つくらいで、暮らしぶりや人との行き来の話が無い。底本の巻113 で本文の字数を数えると（注を除く）、法眞伝は 316 字。同じ巻では梁鴻 872 字、周黨 473 字、嚴光 393 字、髙鳳 340 字、戴良 298 字、韓康 219 字で、法眞は中ほどの長さ。長さより、逸話の種類が少ないのかもしれない。『史記』が隠者をどう書くかは、このデータベースにまだ無く、比べていない。", "author": "利用者", "status": "未着手", "next_step": "逸民列傳のほかの伝を読み、逸話の種類（問答・暮らし・交友・奇行）を数える。『史記』は底本と権利を確かめてから。", "date": "2026-12-22", "events": ["fz-e05", "fz-e06", "fz-e13"], "evidence": ["fz-p06", "fz-p11"]}
+ ],
+ "surveys": [
+  {"person": "fa-zhen", "topic": "孝廉", "status": "記載なし", "note": "法眞伝を終わりまで読んだ。孝廉の記載は無い。賢良の挙はある（就かず）。"},
+  {"person": "fa-xiong", "topic": "孝廉", "status": "記載なし", "note": "法雄伝を終わりまで読んだ。孝廉の記載は無い。髙第の挙はある。海賊・虎狼の記事の中身は入れていない。"}
+ ]
+}

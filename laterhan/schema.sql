@@ -67,6 +67,10 @@ CREATE TABLE IF NOT EXISTS events (
     office         TEXT,              -- 官名（底本の表記）
     institution    TEXT,
     date_original  TEXT,              -- 原文の時の書き方。西暦に置き換えない
+    era_id         TEXT REFERENCES eras(id), -- 時の読み：どの年号か（原文に年号が無ければ、読んだ結果）
+    era_year       INTEGER,           -- 時の読み：その年号の何年か。「永和中」のように年が無ければ空
+    date_certainty TEXT CHECK (date_certainty IN ('明記', '文脈', '推定')),
+    date_reason    TEXT,              -- 原文に年号が無いとき、そう読んだ理由
     layer          TEXT NOT NULL CHECK (layer IN ('本文', '注')),
     count_original TEXT,              -- 原文の回数の書き方（五、再 など）
     count_status   TEXT,              -- 1件 / 件数不定
@@ -175,6 +179,34 @@ CREATE TABLE IF NOT EXISTS note_refs (
     ref_kind TEXT NOT NULL CHECK (ref_kind IN ('出来事', '関係', '根拠')),
     ref_id   TEXT NOT NULL,
     PRIMARY KEY (note_id, ref_kind, ref_id)
+);
+
+-- 年号の一覧。出来事の「時」を西暦に引き当てるための別表。出来事の原文の書き方は変えない。
+-- 西暦は本文からは出ない。start_year・end_year は basis に書いた出どころによる。
+-- 根拠（era_evidence）は、本紀の改元・元年の記事。年号があったことと、改元の月日までを支える。
+CREATE TABLE IF NOT EXISTS eras (
+    id         TEXT PRIMARY KEY,
+    seq        INTEGER NOT NULL,      -- 年号の順
+    name       TEXT NOT NULL,         -- 底本の表記
+    start_year INTEGER NOT NULL,      -- 元年に当たる西暦の年
+    end_year   INTEGER NOT NULL,      -- 最後の年に当たる西暦の年
+    juan       TEXT,                  -- 改元・元年の記事のある本紀の巻（底本）
+    basis      TEXT NOT NULL,         -- 西暦の出どころ
+    note       TEXT,
+    review     TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS era_names (
+    era_id TEXT NOT NULL REFERENCES eras(id) ON DELETE CASCADE,
+    name   TEXT NOT NULL,
+    kind   TEXT NOT NULL,             -- 通行の表記、底本の別の表記 など
+    PRIMARY KEY (era_id, name)
+);
+
+CREATE TABLE IF NOT EXISTS era_evidence (
+    era_id     TEXT NOT NULL REFERENCES eras(id) ON DELETE CASCADE,
+    passage_id TEXT NOT NULL REFERENCES passages(id),
+    PRIMARY KEY (era_id, passage_id)
 );
 
 -- 人物ごと・問いごとの調べの状態。無い行は「未調査」。

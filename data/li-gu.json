@@ -83,7 +83,9 @@
   {"id": "lg-p68", "layer": "本文", "quote": "擢遷河南尹"},
   {"id": "lg-p69", "layer": "本文", "quote": "爕在職二年卒"},
   {"id": "lg-p70", "layer": "本文", "scan_checked": true, "quote": "固貌狀有竒表鼎角匿犀足履龜文"},
-  {"id": "lg-n12", "layer": "注", "scan_checked": true, "quote": "鼎角者頂有骨如鼎足也匿犀伏犀也謂骨當額上入髮際隐起也足履龜文者二千石見相書"}
+  {"id": "lg-n12", "layer": "注", "scan_checked": true, "quote": "鼎角者頂有骨如鼎足也匿犀伏犀也謂骨當額上入髮際隐起也足履龜文者二千石見相書"},
+  {"id": "lg-a01", "juan": "6", "juan_common": "6", "biography": null, "layer": "本文", "quote": "以太尉趙峻為太傳大司農李固為太尉參錄尚書事"},
+  {"id": "lg-a02", "juan": "7", "juan_common": "7", "biography": null, "layer": "本文", "quote": "前太尉李固杜喬皆下獄死"}
  ],
  "events": [
   {"id": "lg-e01", "person": "li-gu", "kind": "出自", "layer": "本文", "summary": "字は子堅。漢中南鄭の人。司徒の郃の子。", "evidence": ["lg-p01"]},
@@ -122,8 +124,8 @@
   {"id": "lg-e27", "person": "li-gu", "kind": "任命", "office": "大司農", "layer": "本文", "summary": "李固を大司農とした。", "evidence": ["lg-p16"]},
   {"id": "lg-e39", "person": "li-gu", "kind": "上疏", "office": "大司農", "layer": "本文", "summary": "廷尉の吳雄とともに上疏し、八使が糾した者をすぐ罰すること、選挙と任用を担当の官に返すことを求めた。帝は従い、特拝はまれになった。", "participants": [{"role": "共同者", "name": "吳雄"}], "evidence": ["lg-p34"]},
   {"id": "lg-e40", "person": "li-gu", "kind": "上言", "office": "大司農", "layer": "本文", "summary": "光禄勲の劉宣とともに、牧守の選び方を改め、遊びを止めて政に専心するよう上言した。帝は容れた。", "participants": [{"role": "共同者", "name": "劉宣"}], "evidence": ["lg-p35"]},
-  {"id": "lg-e28", "person": "li-gu", "kind": "任命", "office": "太尉", "date_original": "冲帝即位", "layer": "本文", "summary": "冲帝が即位すると、李固を太尉とし、梁冀とともに録尚書事に参じさせた。", "participants": [{"role": "同僚", "name": "梁冀", "person": "liang-ji"}], "evidence": ["lg-p17"]},
-  {"id": "lg-e41", "person": "li-gu", "kind": "議", "office": "太尉", "date_original": "明年", "layer": "本文", "summary": "冲帝が崩じ、梁太后が喪を伏せようとしたのに反対した。太后は従い、その夕に喪を発した。", "evidence": ["lg-p36", "lg-p37"]},
+  {"id": "lg-e28", "person": "li-gu", "kind": "任命", "office": "太尉", "date_original": "冲帝即位", "layer": "本文", "summary": "冲帝が即位すると、李固を太尉とし、梁冀とともに録尚書事に参じさせた。", "participants": [{"role": "同僚", "name": "梁冀", "person": "liang-ji"}], "evidence": ["lg-p17"], "date_reading": {"era": "建康", "year": 1, "certainty": "文脈", "reason": "伝は「冲帝即位」と書く。孝冲帝紀の建康元年の条、八月の即位の記事のあとに「大司農李固為太尉參錄尚書事」（lg-a01）。"}},
+  {"id": "lg-e41", "person": "li-gu", "kind": "議", "office": "太尉", "date_original": "明年", "layer": "本文", "summary": "冲帝が崩じ、梁太后が喪を伏せようとしたのに反対した。太后は従い、その夕に喪を発した。", "evidence": ["lg-p36", "lg-p37"], "date_reading": {"era": "永嘉", "year": 1, "certainty": "文脈", "reason": "伝は「明年帝崩」と書く。孝冲帝紀に「永嘉元年春正月戊戌帝崩於玉堂前殿」（era-p20）。底本の年号は「永嘉」。"}},
   {"id": "lg-e42", "person": "li-gu", "kind": "進言", "office": "太尉", "layer": "本文", "summary": "年長で徳のある清河王蒜を立てるよう梁冀に説いた。梁冀は従わず、樂安王の子の纘（八歳）を立てた。質帝である。", "participants": [{"role": "相手", "name": "梁冀", "person": "liang-ji"}], "evidence": ["lg-p38", "lg-p39"]},
   {"id": "lg-e43", "person": "li-gu", "kind": "議", "office": "太尉", "layer": "本文", "summary": "冲帝の陵を憲陵の域内に康陵の制で造り、費えを三分の一減らすよう議した。議は容れられた。", "evidence": ["lg-p40"]},
   {"id": "lg-e44", "person": "li-gu", "kind": "誣告", "office": "太尉", "layer": "本文", "summary": "李固が奏して免じた百余人が怨み、梁冀の意を迎えて、ともに飛章を作って李固の罪を誣いた。梁冀は太后に下させようとしたが、太后は聴かず、免れた。", "participants": [{"role": "誣告者", "name": "此等"}, {"role": "介入者", "name": "冀", "person": "liang-ji"}], "evidence": ["lg-p41", "lg-p42"]},
@@ -135,7 +137,7 @@
   {"id": "lg-e30", "person": "li-gu", "kind": "下獄", "layer": "本文", "summary": "梁冀が、李固は劉文・劉鮪と妖言をなしたと誣いて、獄に下した。", "participants": [{"role": "指示者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["lg-p19"]},
   {"id": "lg-e49", "person": "li-gu", "kind": "救済", "layer": "本文", "summary": "門生の王調が枷をつけて上書し、趙承ら数十人も斧鑕を帯びて闕に訴えた。太后は事を明らかにして赦した。", "participants": [{"role": "救済者", "name": "王調", "person": "wang-diao"}, {"role": "救済者", "name": "趙承", "person": "zhao-cheng"}], "evidence": ["lg-p49"]},
   {"id": "lg-e50", "person": "li-gu", "kind": "評価", "layer": "本文", "summary": "獄を出ると、都の市里はみな万歳を称えた。梁冀は驚き、その名徳が害になるのを恐れた。", "participants": [{"role": "評価者", "name": "京師市里"}], "evidence": ["lg-p50"], "links": [{"to": "lg-e31", "kind": "作用", "note": "「畏固名徳終為已害乃更據奏前事遂誅之」"}]},
-  {"id": "lg-e31", "person": "li-gu", "kind": "死", "date_original": "時年五十四", "layer": "本文", "summary": "（いったん赦されたのち）梁冀が前の件をもとに改めて奏し、誅された。五十四歳。", "note": "年齢の数え方は書かれていない。", "evidence": ["lg-p20"]},
+  {"id": "lg-e31", "person": "li-gu", "kind": "死", "date_original": "時年五十四", "layer": "本文", "summary": "（いったん赦されたのち）梁冀が前の件をもとに改めて奏し、誅された。五十四歳。", "note": "年齢の数え方は書かれていない。", "evidence": ["lg-p20"], "date_reading": {"era": "建和", "year": 1, "certainty": "文脈", "reason": "伝は年を書かず「時年五十四」と書く。孝桓帝紀の建和元年の条に「前太尉李固杜喬皆下獄死」（lg-a02）。"}},
   {"id": "lg-e51", "person": "li-gu", "kind": "遺命", "layer": "注", "summary": "『謝承書』：臨終に子孫に命じ、薄い棺で本郡のやせた地に葬らせ、先公の墓域に入れさせなかった。", "evidence": ["lg-n07"]},
   {"id": "lg-e52", "person": "li-gu", "kind": "書", "layer": "本文", "summary": "臨終に胡廣・趙戒に書を送り、梁氏に曲げて従ったことを責めた。二人は書を得て恥じ、長く嘆いて涙を流した。", "participants": [{"role": "相手", "name": "胡廣", "person": "hu-guang"}, {"role": "相手", "name": "趙戒", "person": "zhao-jie"}], "evidence": ["lg-p51", "lg-p52"]},
   {"id": "lg-e53", "person": "li-gu", "kind": "家族の被害", "layer": "本文", "summary": "州郡が二人の子の基・兹を捕らえ、ともに獄中で死んだ。末の子の爕は逃れた。", "note": "注の『續漢書』『袁宏記』は、基が偃師長、兹とともに長史で、父の策免を聞いて官を棄てて帰ったと言う。", "evidence": ["lg-p53", "lg-n08"]},
@@ -145,7 +147,7 @@
   {"id": "lx-e01", "person": "li-xie", "kind": "出自", "layer": "本文", "summary": "字は徳公。李固の末の子。父が策罷されたとき十三歳。", "evidence": ["lg-p58"]},
   {"id": "lx-e02", "person": "li-xie", "kind": "亡命", "layer": "本文", "summary": "姉の文姬が父の門生の王成に託した。王成は爕を連れて江を下り、徐州で名を変えさせて酒家の雇い人とし、自分は市で占いをして、ひそかに行き来した。爕は王成に学び、酒家の主人は娘をめあわせた。", "participants": [{"role": "依頼者", "name": "文姬", "person": "li-wenji"}, {"role": "庇護者", "name": "王成", "person": "wang-cheng"}], "evidence": ["lg-p59", "lg-p60", "lg-p61"]},
   {"id": "lx-e03", "person": "li-xie", "kind": "亡命", "layer": "注", "summary": "『謝承書』：北海の劇に逃れ、滕咨の家に身を寄せて免れた。", "note": "注みずから「與此不同」と言う。", "participants": [{"role": "庇護者", "name": "滕咨"}], "evidence": ["lg-n11"], "links": [{"to": "lx-e02", "kind": "異説"}]},
-  {"id": "lx-e04", "person": "li-xie", "kind": "帰郷", "date_original": "梁冀既誅…明年", "layer": "本文", "summary": "十余年して梁冀が誅され、翌年の大赦で李固の後嗣が求められた。爕は酒家に事情を告げ、贈り物を受けずに郷里に帰り、喪に服した。", "evidence": ["lg-p62"]},
+  {"id": "lx-e04", "person": "li-xie", "kind": "帰郷", "date_original": "梁冀既誅…明年", "layer": "本文", "summary": "十余年して梁冀が誅され、翌年の大赦で李固の後嗣が求められた。爕は酒家に事情を告げ、贈り物を受けずに郷里に帰り、喪に服した。", "evidence": ["lg-p62"], "date_reading": {"era": "延熹", "year": 3, "certainty": "文脈", "reason": "伝は「梁冀既誅…明年」と書く。孝桓帝紀は梁冀の誅を延熹二年の条に置き（hg-a09 の前後）、三年の条は「三年春正月丙申大赦天下」で始まる。"}},
   {"id": "lx-e05", "person": "li-xie", "kind": "辟召", "institution": "州郡・四府", "layer": "本文", "count_status": "件数不定", "summary": "州郡が礼をもって招き、四府がそろって辟した。", "note": "州郡の「禮命」の中身（孝廉などの科目）は書かれていない。", "evidence": ["lg-p63"]},
   {"id": "lx-e06", "person": "li-xie", "kind": "辞退", "layer": "本文", "summary": "いずれにも就かなかった。", "note": "理由は本文に無い。", "evidence": ["lg-p63"], "links": [{"to": "lx-e05", "kind": "応答"}]},
   {"id": "lx-e07", "person": "li-xie", "kind": "任命", "office": "議郎", "layer": "本文", "summary": "のち徴されて議郎に拝された。", "evidence": ["lg-p64"]},
@@ -174,7 +176,10 @@
   {"passage": "lg-n10", "name": "祖父郃", "person": "li-he", "certainty": "文脈", "reason": "爕の姉の言う「太公」への注。爕・文姬の祖父の郃。"},
   {"passage": "lg-p54", "name": "廣", "person": "hu-guang", "certainty": "文脈", "reason": "「冀乃封廣戒」。直前の「胡廣趙戒」を承ける。胡廣伝の「以定策立桓帝封育陽安樂鄉侯」と合う。"},
   {"passage": "lg-p54", "name": "戒", "person": "zhao-jie", "certainty": "文脈", "reason": "「冀乃封廣戒」。直前の「胡廣趙戒」を承ける。"},
-  {"passage": "lg-p52", "name": "廣", "person": "hu-guang", "certainty": "文脈", "reason": "「廣戒得書」。直前の「與胡廣趙戒書」を承ける。"}
+  {"passage": "lg-p52", "name": "廣", "person": "hu-guang", "certainty": "文脈", "reason": "「廣戒得書」。直前の「與胡廣趙戒書」を承ける。"},
+  {"passage": "lg-a01", "name": "李固", "person": "li-gu", "certainty": "明記", "reason": "孝順孝沖孝質帝紀（巻6）の建康元年の条（年は、条の書き出しから数えた）。姓名と官が書かれている。"},
+  {"passage": "lg-a02", "name": "李固", "person": "li-gu", "certainty": "明記", "reason": "孝桓帝紀（巻7）の建和元年の条（年は、条の書き出しから数えた）。姓名と官が書かれている。"},
+  {"passage": "lg-a02", "name": "杜喬", "person": "du-qiao", "certainty": "明記", "reason": "孝桓帝紀（巻7）の建和元年の条。姓名と官（前太尉）が書かれている。"}
  ],
  "notes": [
   {"id": "lg-q01", "kind": "未解決点", "person": "li-gu", "title": "孝廉に挙げられた回数", "detail": "本文は「司𨽻益州並命郡舉孝廉」とだけ書き、回数を言わない。注の『謝承書』は「五察孝亷」。命じた機関が二つあることと、推挙の回数は別のこと。本文の記録は「件数不定」とした。", "author": "AI", "status": "未着手", "next_step": "『謝承書』の佚文、『後漢書集解』。", "date": "2026-12-22", "events": ["lg-e05", "lg-e08"], "evidence": ["lg-p03", "lg-n02"]},
@@ -185,7 +190,7 @@
   {"id": "lg-q06", "kind": "未解決点", "person": "li-gu", "title": "梁商の從事中郎に就いたか", "detail": "「梁商請為從事中郎」とあるだけで、就いたとは書かれない。続けて梁商に奏記し、「況受顧遇」と言い、「商不能用」とあるので、府にいたと読める。推定にとどめ、任命の出来事は作っていない。", "author": "AI", "status": "未着手", "next_step": "梁統列傳（通行の巻34）の梁商の記事。", "date": "2026-12-22", "events": ["lg-e23", "lg-e33"], "evidence": ["lg-p12", "lg-p25", "lg-p26"]},
   {"id": "lg-q07", "kind": "未解決点", "person": "li-gu", "title": "対策は辟召を断った後の最初の官途か", "detail": "孝廉と司空掾を断った後、陽嘉二年の対策から議郎に進む。孝廉の経路では就任していない。永田（1965）の「最初の推薦」「最終的な登用」に当てはめると何になるかは、論文の定義を確かめていないので決めていない。", "author": "AI", "status": "未着手", "next_step": "永田英正 1965 の起家の定義。", "date": "2026-12-22", "events": ["lg-e05", "lg-e07", "lg-e13", "lg-e17"]},
   {"id": "lg-q08", "kind": "未解決点", "person": "li-gu", "title": "飛章を書いたのは馬融か", "detail": "本文は、免じられた百余人が「共作飛章」と書く。注は『吳祐傳』によって馬融の文とする。吳祐の伝を見ていない。", "author": "AI", "status": "未着手", "next_step": "吳延史盧趙列傳（通行の巻64）の吳祐、馬融蔡邕列傳（通行の巻60上）の馬融。", "date": "2026-12-22", "events": ["lg-e44", "lg-e45"], "evidence": ["lg-p41", "lg-n06"]},
-  {"id": "lg-q09", "kind": "未解決点", "person": "li-gu", "title": "策免・下獄・死の年", "detail": "「冲帝即位」「明年帝崩」「後嵗餘」とあるだけで、年号が無い。西暦に置いていない。「時年五十四」から生年を出すことも、していない。", "author": "AI", "status": "未着手", "next_step": "孝順孝沖孝質帝紀（通行の巻6）、孝桓帝紀（通行の巻7）。", "date": "2026-12-22", "events": ["lg-e28", "lg-e29", "lg-e30", "lg-e31"], "evidence": ["lg-p17", "lg-p20"]},
+  {"id": "lg-q09", "kind": "未解決点", "person": "li-gu", "title": "策免・下獄・死の年", "detail": "「冲帝即位」「明年帝崩」「後嵗餘」とあるだけで、年号が無い。西暦に置いていない。「時年五十四」から生年を出すことも、していない。", "author": "AI", "status": "済み", "date": "2026-12-22", "events": ["lg-e28", "lg-e29", "lg-e30", "lg-e31"], "evidence": ["lg-p17", "lg-p20", "lg-a01", "hg-a02", "lg-a02"], "resolution": "本紀で年が分かった。太尉は建康元年（lg-a01）、免は本初元年の閏月丁亥（hg-a02）、下獄して死んだのは建和元年（lg-a02）。出来事の原文の書き方は変えず、時の読みとして年号を付けた。生年は、年齢の数え方を決めていないので出していない。"},
   {"id": "lg-q10", "kind": "未解決点", "person": "li-gu", "title": "門生・弟子・故吏の範囲", "detail": "本文に名が出るのは、門生の王調、弟子の郭亮・趙承。注の『謝承書』は弟子を七十二人とし、杜訪・鄭遂の名を足す。飛章は、李固が薦めた者は「皆門徒及所辟召」で官牒に四十九人と言うが、これは誣告の文の中の言い分。董班を弟子とするのは注からの推定。", "author": "AI", "status": "未着手", "date": "2026-12-22", "events": ["lg-e44", "lg-e49", "lg-e54", "lg-e55", "lg-e56"], "relations": ["lg-r06", "lg-r07", "lg-r08", "lg-r09"], "evidence": ["lg-p49", "lg-p55", "lg-p57", "lg-n09"]},
   {"id": "lx-q01", "kind": "未解決点", "person": "li-xie", "title": "亡命した先", "detail": "本文は徐州で酒家の雇い人になったと書く。注の『謝承書』は北海の劇で滕咨の家に身を寄せたとし、注みずから「與此不同」と言う。両方を置いた。", "author": "AI", "status": "未着手", "date": "2026-12-22", "events": ["lx-e02", "lx-e03"], "evidence": ["lg-p61", "lg-n11"]},
   {"id": "lx-q02", "kind": "未解決点", "person": "li-xie", "title": "州郡の「禮命」に孝廉が含まれるか", "detail": "「州郡禮命四府並辟皆無所就」とあり、科目は書かれない。孝廉の推薦があったとは言えないので、孝廉については「記載なし」とした。", "author": "AI", "status": "未着手", "date": "2026-12-22", "events": ["lx-e05", "lx-e06"], "evidence": ["lg-p63"]}

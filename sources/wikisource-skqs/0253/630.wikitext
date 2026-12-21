@@ -1,0 +1,15 @@
+<noinclude><pagequality level="1" user="CollationBot" /></noinclude><section begin="葉2500a" />
+贊曰江海㝠滅山林長往遠性風疎逸情雲上道就虚<br>
+全事違塵枉{{DL|違逺|也}}<br>
+<section end="葉2500a" />
+<section begin="葉2500b" />
+{{gap|1em}}後漢書巻一百十三<br>
+<section end="葉2500b" />
+<section begin="葉2501a" />
+{{gap|1em}}後漢書卷一百十三考證<br>
+嚴光傳字子陵一名遵○何焯曰遵君平名也史家誤<br>
+{{gap|1em}}仍會稽典錄朱育對濮陽興之語不以前書校之耳<br>
+<section end="葉2501a" />
+<section begin="葉2501b" />
+{{gap|1em}}後漢書卷一百十三考證<br>
+<section end="葉2501b" /><noinclude></noinclude>

@@ -9,6 +9,8 @@
 - {{gap|…}}                 字下げ。行の頭にあれば、その行は題・見出し
 - {{SKchar|番号}}           文字コードの無い字。⟦SKchar:番号⟧ と書き換えて残す
                             （ほかの記号の中に入れ子で出るため）
+- {{?}}                     起こせなかった字。⟦?⟧ と書き換えて残す
+- {{DG|…}}                  本文の行（字間を詰めた行の印）。中身は本文
 """
 
 import re
@@ -19,10 +21,10 @@ SECTION_RE = re.compile(
     r'<section begin="?([^"/>]+?)"?\s*/>(.*?)<section end="?[^"/>]+?"?\s*/>', re.S
 )
 NOINCLUDE_RE = re.compile(r"<noinclude>.*?</noinclude>", re.S)
-TOKEN_RE = re.compile(r"\{\{(DL|small|gap)\|([^{}]*)\}\}")
+TOKEN_RE = re.compile(r"\{\{(DL|small|gap|DG)\|([^{}]*)\}\}")
 SKCHAR_RE = re.compile(r"\{\{SKchar\|(\d+)\}\}")
 ANY_TEMPLATE_RE = re.compile(r"\{\{([^|{}]+)")
-KNOWN_TEMPLATES = {"DL", "small", "gap", "SKchar"}
+KNOWN_TEMPLATES = {"DL", "small", "gap", "SKchar", "?", "DG"}
 
 
 class UnknownMarkup(ValueError):
@@ -76,9 +78,20 @@ class Volume:
         for h in self.headings:
             if h.offset > offset:
                 break
-            if "傳" in h.text and "列傳" not in h.text:
+            if is_biography_heading(h.text):
                 found = h.text
         return found
+
+
+FRONT_RE = re.compile(r"^(欽定四庫全書|後漢書[卷巻]|.*撰$|.*賢注$|（)|第[一二三四五六七八九十百]+[上下]?$")
+
+
+def is_biography_heading(text: str) -> bool:
+    """伝の見出しか。巻の題・撰者の行・「…列傳第六」「…紀第一上」・巻末の考證の行は除く。
+
+    見出しには「傳」の付かないものもある（「第五倫（曾孫種）」「曹世叔妻」）。
+    """
+    return not FRONT_RE.search(text.replace("\u3000", ""))
 
 
 def check_markup(wikitext: str) -> None:
@@ -93,6 +106,7 @@ def page_segments(page_title: str, wikitext: str) -> List[Segment]:
     body = NOINCLUDE_RE.sub("", wikitext)
     check_markup(body)
     body = SKCHAR_RE.sub(lambda m: "⟦SKchar:%s⟧" % m.group(1), body)
+    body = body.replace("{{?}}", "⟦?⟧")
     out: List[Segment] = []
     for leaf, content in SECTION_RE.findall(body):
         for line in content.split("<br>"):
@@ -100,7 +114,9 @@ def page_segments(page_title: str, wikitext: str) -> List[Segment]:
             if not line:
                 continue
             if line == "欽定四庫全書" or line.startswith("{{gap|"):
-                text = TOKEN_RE.sub(_heading_token, line)
+                text, before = line, None
+                while text != before:  # 副題の中に字下げが入れ子で出る
+                    before, text = text, TOKEN_RE.sub(_heading_token, text)
                 out.append(Segment("heading", leaf, page_title, text.strip()))
                 continue
             pos = 0
@@ -112,6 +128,8 @@ def page_segments(page_title: str, wikitext: str) -> List[Segment]:
                     out.append(Segment("note", leaf, page_title, arg.replace("|", "")))
                 elif name == "small":
                     out.append(Segment("note", leaf, page_title, arg))
+                elif name == "DG":
+                    out.append(Segment("text", leaf, page_title, arg))
                 pos = m.end()
             if pos < len(line):
                 out.append(Segment("text", leaf, page_title, line[pos:]))
@@ -124,7 +142,9 @@ def _heading_token(m: "re.Match") -> str:
         return ""
     if name == "small":
         return "（" + arg + "）"
-    return m.group(0)
+    if name == "DL":  # 題の行に付いた双行の注。題の中に括弧で残す
+        return "（" + arg.replace("|", "") + "）"
+    return arg
 
 
 def build_volume(pages: List[tuple], from_leaf: str, to_leaf: str) -> Volume:

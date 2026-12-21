@@ -1,0 +1,26 @@
+<noinclude><pagequality level="1" user="CollationBot" /></noinclude><section begin="葉724a" />
+{{gap|1em}}{{DL|氏不知文士聊如此云其亦實然也今書中華|隂之族從木從才相半未知所從學者辨之}}<br>
+<section end="葉724a" />
+<section begin="葉724b" />
+{{gap|1em}}後漢書巻八十四<br>
+<section end="葉724b" />
+<section begin="葉725a" />
+{{gap|1em}}後漢書卷八十四考證<br>
+楊震傳八世祖喜髙祖敞○何焯曰前書楊敞不云是<br>
+{{gap|1em}}喜之後<br>
+河間男子趙騰詣闕上書指陳得失帝發怒收考詔獄<br>
+{{gap|1em}}結以罔上不道震復上疏救之日至帝不省一叚○<br>
+{{gap|1em}}日知録曰此乃安帝時事而張晧傳以為清河趙騰<br>
+{{gap|1em}}上言災變譏刺朝政收騰擊考晧上疏諫帝悟减騰<br>
+{{gap|1em}}死罪一等又以為順帝事豈有兩趙騰耶<br>
+<section end="葉725a" />
+<section begin="葉725b" />
+於是柴門絶賓客○諸本同{{small|臣㑹汾}}按全書及他史言<br>
+{{gap|1em}}杜門絶賔客杜門謝客杜門稱疾者甚衆此柴字疑<br>
+{{gap|1em}}杜字之誤<br>
+行至城西夕陽亭○夕宋本作凡{{small|臣㑹汾}}按种暠傳亦<br>
+{{gap|1em}}有夕陽亭從監本是<br>
+楊震子秉唯人所召注閔子騫之詞○何焯曰注誤以<br>
+{{gap|1em}}閔子馬為子騫此傳寫致然文選注中亦如之<br>
+春秋不誅黎比而魯多盗注臣賢案黎比莒國之君恐<br>
+<section end="葉725b" /><noinclude></noinclude>

@@ -1,0 +1,26 @@
+<noinclude><pagequality level="1" user="CollationBot" /></noinclude><section begin="葉660a" />
+{{gap|1em}}誤<br>
+<section end="葉660a" />
+<section begin="葉660b" />
+{{gap|1em}}後漢書卷八十三考證<br>
+<section end="葉660b" />
+<section begin="葉661a" />
+欽定四庫全書<br>
+{{gap|1em}}後漢書卷八十四<br>
+{{gap|2em}}宋　　宣　　城　　太　　守范　煜撰<br>
+{{gap|2em}}唐　　章　　懷　　太　　子　　賢注<br>
+{{gap|1em}}楊震列傳第四十四<br>
+{{gap|2em}}楊震傳{{small|子秉{{gap|1em}}孫賜{{gap|1em}}曽孫彪{{gap|1em}}𤣥孫脩}}<br>
+楊震字伯起𢎞農華隂人也八世祖喜高祖時有功封<br>
+赤泉侯{{DL|史記曰喜追殺|項羽以功封}}高祖敞昭帝時為丞相封安平<br>
+<section end="葉661a" />
+<section begin="葉661b" />
+侯父寶{{DL|續齊諧記曰寶年九嵗時至華隂山北見一黄|雀為鴟梟所搏墜於樹下為螻蟻所困寳取之}}<br>
+{{DL|以歸置巾箱中唯食黄花百餘日毛羽成乃飛去其夜|有黄衣童子向寶再拜曰我西王母使者君仁愛救拯}}<br>
+{{DL|實感成濟以白環四枚與寶令君|子孫潔白位登三事當如此環矣}}習歐陽尚書哀平之<br>
+世隱居教授居攝二年與兩龔蒋詡俱徴遂遁逃不知<br>
+所處{{DL|龔勝字君賔龔舍字君倩{{SKchar|3583}}詡|字元卿並以高節著名見前書}}光武高其節建武<br>
+中公車特徴老病不到卒於家震少好學受歐陽尚書<br>
+於太常桓郁明經博覽無不窮究諸儒為之語曰關西<br>
+孔子楊伯起常客居於湖{{DL|今湖|城縣}}不答州郡禮命數十年<br>
+<section end="葉661b" /><noinclude></noinclude>

@@ -9,6 +9,7 @@
   python3 -m laterhan notes [胡廣]       メモ（未解決点・考察・調べたいこと）
                                         --kind 考察、--status 未着手 で絞る
   python3 -m laterhan stats 孝廉         科目ごとの集計
+  python3 -m laterhan eras [延熹]        年号と西暦の一覧（名を付けると根拠も）
 """
 
 import argparse
@@ -36,7 +37,7 @@ def passage_line(p) -> str:
     layer = p["layer"] + ("・" + p["cited_work"] if p["cited_work"] else "")
     checked = "影印と照合済" if p["scan_checked"] else "影印と未照合"
     return "「%s」\n        %s 巻%s（通行の巻%s）%s %s［%s］%s\n        %s" % (
-        p["quote"], p["title"], p["juan"], p["juan_common"], p["biography"], where, layer, checked, p["url"],
+        p["quote"], p["title"], p["juan"], p["juan_common"], p["biography"] or "", where, layer, checked, p["url"],
     )
 
 
@@ -48,19 +49,34 @@ def evidence_rows(con, table: str, key: str, row_id: str):
     ).fetchall()
 
 
-def event_head(e) -> str:
+def date_text(con, e) -> str:
+    """出来事の時。原文の書き方のあとに、年号の一覧から引いた西暦を括弧で添える。"""
+    text = e["date_original"] or ""
+    if not e["era_id"]:
+        return text
+    era = con.execute("SELECT * FROM eras WHERE id = ?", (e["era_id"],)).fetchone()
+    west = db.western(era, e["era_year"])
+    if e["date_reason"]:  # 原文に年号が無く、読んで補ったもの
+        read = era["name"] + ("%d年" % e["era_year"] if e["era_year"] else "")
+        return "%s（%sと読む・%s。%s）" % (text, read, e["date_certainty"], west)
+    return "%s（%s）" % (text, west)
+
+
+def event_head(con, e) -> str:
     what = e["kind"]
     if e["category"]:
         what += "（%s）" % e["category"]
     if e["office"]:
         what += " " + e["office"]
-    when = " 時：%s" % e["date_original"] if e["date_original"] else ""
+    when = " 時：%s" % date_text(con, e) if e["date_original"] else ""
     return "%s [%s] %s%s" % (e["id"], e["layer"], what, when)
 
 
 def print_event(con, e, with_evidence: bool = True) -> None:
-    print(event_head(e))
+    print(event_head(con, e))
     print("    " + e["summary"])
+    if e["date_reason"]:
+        print("    時の読み：" + e["date_reason"])
     parts = con.execute("SELECT * FROM event_participants WHERE event_id = ? ORDER BY role, name", (e["id"],)).fetchall()
     if parts:
         print("    関わった者：" + "、".join(
@@ -91,7 +107,9 @@ def cmd_people(con, args) -> None:
 def cmd_timeline(con, args) -> None:
     person = find_person(con, args.person)
     print("# %s（%s）" % (person["name"], person["id"]))
-    print("伝の中での順に並べる（年代の順ではない）。[注] は李賢注が引く別の書の伝え。\n")
+    print("伝の中での順に並べる（年代の順ではない）。[注] は李賢注が引く別の書の伝え。")
+    print("時は原文の書き方。括弧の西暦は年号の一覧（eras）から引いたもので、原文には無い。"
+          "年の終わりの月は、西暦では翌年に入ることがある。\n")
     print("## 家族")
     for r in con.execute(
         "SELECT r.*, o.name AS other_name FROM relations r JOIN persons o ON o.id = r.other_id "
@@ -173,7 +191,7 @@ def cmd_mentions(con, args) -> None:
         events = [r["event_id"] for r in con.execute(
             "SELECT event_id FROM event_participants WHERE mention_id = ? ORDER BY event_id", (m["id"],))]
         print("「%s」 %s 巻%s（通行の巻%s）%s %s［%s］" % (
-            m["name"], m["passage_id"], m["juan"], m["juan_common"], m["biography"], m["leaf_from"], m["layer"]))
+            m["name"], m["passage_id"], m["juan"], m["juan_common"], m["biography"] or "", m["leaf_from"], m["layer"]))
         print("    同定：%s / 確かさ：%s / 決めた者：%s" % (m["status"], m["certainty"], m["author"]))
         print("    理由：" + m["reason"])
         if events:
@@ -191,6 +209,33 @@ def cmd_notes(con, args) -> None:
         print("# %s（%s）のメモ" % (person["name"], person["id"]))
     n = print_notes(con, person["id"] if person else None, args.kind, args.status, not args.brief)
     print("\n%d 件" % n)
+
+
+def cmd_eras(con, args) -> None:
+    rows = con.execute("SELECT * FROM eras ORDER BY seq").fetchall()
+    if args.name:
+        names = db.era_names(con)
+        if args.name not in names:
+            raise SystemExit("年号が見つからない: %s" % args.name)
+        rows = [r for r in rows if r["id"] == names[args.name]]
+    else:
+        print("# 年号と西暦")
+        print("年号は底本（本紀）の表記。西暦は本文には無く、下の出どころによる。")
+        print("元年から数えて「元年の西暦＋年−1」で引き当てる。年の終わりの月は、西暦では翌年に入ることがある。\n")
+    for a in rows:
+        others = ["%s（%s）" % (r["name"], r["kind"]) for r in con.execute(
+            "SELECT * FROM era_names WHERE era_id = ? ORDER BY name", (a["id"],))]
+        span = "%d" % a["start_year"] if a["start_year"] == a["end_year"] else "%d〜%d" % (a["start_year"], a["end_year"])
+        print("%-4s %s 巻%s%s" % (a["name"], span, a["juan"], " 別の書き方：" + "、".join(others) if others else ""))
+        if a["note"]:
+            print("    注記：" + a["note"])
+        if args.name:
+            print("    西暦の出どころ：" + a["basis"])
+            print("    確認：" + a["review"])
+            for p in evidence_rows(con, "era_evidence", "era_id", a["id"]):
+                print("    根拠 " + passage_line(p))
+    if not args.name:
+        print("\n%d 件。西暦の出どころ：%s" % (len(rows), rows[0]["basis"] if rows else ""))
 
 
 def cmd_evidence(con, args) -> None:
@@ -225,21 +270,28 @@ def cmd_stats(con, args) -> None:
     topic = args.category
     print("# %s の推薦の集計" % topic)
     print("本文の記録だけを数える。注が引く別の伝えは、下に別に挙げる。\n")
-    surveyed = con.execute(
+    all_surveyed = con.execute(
         "SELECT p.id, p.name, s.status, s.note FROM surveys s JOIN persons p ON p.id = s.person_id "
         "WHERE s.topic = ? ORDER BY p.id", (topic,)).fetchall()
+    # 伝は調べたが、この科目の経路にそもそも乗らない人（宦者・女性・帝など）は、分母に入れない
+    surveyed = [s for s in all_surveyed if s["status"] != "該当なし"]
+    not_applicable = [s for s in all_surveyed if s["status"] == "該当なし"]
     excluded = con.execute(
         "SELECT id, name FROM persons WHERE id NOT IN (SELECT person_id FROM surveys WHERE topic = ?) ORDER BY id",
         (topic,)).fetchall()
     print("## 分母（この科目について伝を調べた人物）：%d 人" % len(surveyed))
     for s in surveyed:
         print("  %s（%s）%s — %s" % (s["name"], s["id"], s["status"], s["note"] or ""))
+    print("\n## 対象外：%d 人（伝は調べたが、この科目の経路に乗らない。分母に入れない）" % len(not_applicable))
+    for s in not_applicable:
+        print("  %s（%s）— %s" % (s["name"], s["id"], s["note"] or ""))
     print("\n## 除外：%d 人（理由：未調査。名前が出るだけで、本人の伝を調べていない）" % len(excluded))
     print("  " + "、".join(e["name"] for e in excluded))
 
     events = con.execute(
         "SELECT e.*, p.name AS person_name FROM events e JOIN persons p ON p.id = e.person_id "
-        "WHERE e.kind = '推薦' AND e.category = ? AND e.person_id IN (SELECT person_id FROM surveys WHERE topic = ?) "
+        "WHERE e.kind = '推薦' AND e.category = ? AND e.person_id IN "
+        "(SELECT person_id FROM surveys WHERE topic = ? AND status != '該当なし') "
         "ORDER BY e.person_id, e.seq", (topic, topic)).fetchall()
     main = [e for e in events if e["layer"] == "本文"]
     notes = [e for e in events if e["layer"] == "注"]
@@ -290,6 +342,8 @@ def main(argv=None) -> int:
     p.add_argument("--brief", action="store_true", help="根拠の原文を出さない")
     p = sub.add_parser("stats", help="科目ごとの推薦の集計")
     p.add_argument("category", nargs="?", default="孝廉")
+    p = sub.add_parser("eras", help="年号と西暦の一覧")
+    p.add_argument("name", nargs="?")
     args = parser.parse_args(argv)
 
     try:
@@ -303,13 +357,13 @@ def main(argv=None) -> int:
             report = db.load_all(args.db)
             con = db.connect(args.db)
             counts = ["%s %d" % (t, con.execute("SELECT COUNT(*) FROM %s" % t).fetchone()[0])
-                      for t in ("persons", "passages", "events", "relations", "event_links", "notes", "mentions")]
+                      for t in ("persons", "passages", "events", "relations", "event_links", "notes", "mentions", "eras")]
             print("投入した: " + "、".join(counts))
             for line in report:
                 print("  保護: " + line)
             return 0
         con = db.connect(args.db)
-        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats}[args.command](con, args)
+        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras}[args.command](con, args)
     except db.DataError as e:
         print("エラー: %s" % e, file=sys.stderr)
         return 1

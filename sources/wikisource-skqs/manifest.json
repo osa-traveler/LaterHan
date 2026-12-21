@@ -1,5 +1,1621 @@
 {
  "pages": {
+  "Page:文淵閣四庫全書 0252冊.djvu/100": {
+   "file": "0252/100.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:24Z",
+   "revid": 13122809,
+   "sha256": "cd40d3285fd847b435c56b52b9a41628895dfe075a8e286c09d529a36233f18a"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/101": {
+   "file": "0252/101.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:25Z",
+   "revid": 13122810,
+   "sha256": "e17a7e44b20f1cff83b4a169ca13111df2ab80b1125f5088ab3a3c8a66b48af6"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/102": {
+   "file": "0252/102.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:27Z",
+   "revid": 13122811,
+   "sha256": "750602a3859678825d786ff580555fca2feeee714f864053ea0d7abb703fb7cf"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/103": {
+   "file": "0252/103.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:28Z",
+   "revid": 13122812,
+   "sha256": "77dcd218f920f07e361d38376a8b20dc6a371faaf85886e04c1987f015da6f4c"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/104": {
+   "file": "0252/104.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:29Z",
+   "revid": 13122813,
+   "sha256": "d93f96179e35ff3f344a473c4f8353050653e8b14a0c512fa6da7b89c43dfb30"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/105": {
+   "file": "0252/105.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:30Z",
+   "revid": 13122814,
+   "sha256": "c28ef0982c0efa9db8bdaa3e71ba30cb51b3e0bc02801ed10f05aabb052faba8"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/106": {
+   "file": "0252/106.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:31Z",
+   "revid": 13122815,
+   "sha256": "5b02a4ff205a4a0336387946e8e354861240e1f588e5bbf2f42b6cab5e214ad4"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/107": {
+   "file": "0252/107.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:32Z",
+   "revid": 13122816,
+   "sha256": "1bbde1a31e44241c3352abf4e03ce3b1620cb7d079f31bea1edd36f9f48dcfb6"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/108": {
+   "file": "0252/108.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:33Z",
+   "revid": 13122817,
+   "sha256": "e92543c909015360fb6f5a806e8ed5669f719140e70edf2b7c0b086c834aa538"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/109": {
+   "file": "0252/109.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:34Z",
+   "revid": 13122818,
+   "sha256": "7da545b60558ddb30c2c616ef48491247a3d2468ff882b361fa03423b71e867c"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/110": {
+   "file": "0252/110.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:35Z",
+   "revid": 13122819,
+   "sha256": "d4e0030777fdfb3f115f140451df015a2e67b3f8fe6e23a627fec099712ce39a"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/111": {
+   "file": "0252/111.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:36Z",
+   "revid": 13122820,
+   "sha256": "362d42cb9f42ba734058bacfe2f8a85ce107e2d55933cbfa3b30ff43edcba617"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/112": {
+   "file": "0252/112.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:37Z",
+   "revid": 13122821,
+   "sha256": "2393094cfd3ab6014a3d5c3c3ad8c2f2fe6121a8b2c72438ac4b2453b9d9c658"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/113": {
+   "file": "0252/113.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:38Z",
+   "revid": 13122822,
+   "sha256": "7fab82a41d5446de505a67b84e3d455164b1579eb3fcb6af0f7ef80df3c5ccd3"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/114": {
+   "file": "0252/114.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:39Z",
+   "revid": 13122823,
+   "sha256": "6e6722a89bca48af0c2cc1eae079badee014151f10e5cf0f8c181b985169e62f"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/115": {
+   "file": "0252/115.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:40Z",
+   "revid": 13122824,
+   "sha256": "cfd1293121fad4fe64622916c416dba6473ebd50a196eeeb90780736326d01f6"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/116": {
+   "file": "0252/116.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:41Z",
+   "revid": 13122825,
+   "sha256": "ccd7ee6b27a8df55130bb9b095ccded93ff78324314c596472f300d79dce900a"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/117": {
+   "file": "0252/117.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:42Z",
+   "revid": 13122826,
+   "sha256": "a6f912f2b0a03f03301f46e7ca607a844cd7f2d9d98a313fee4379554f30b022"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/118": {
+   "file": "0252/118.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:43Z",
+   "revid": 13122827,
+   "sha256": "c8586066fe62f5d4b0b380815c580fe23f67f0b403a22f660cce5ca6b4536b5b"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/119": {
+   "file": "0252/119.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:44Z",
+   "revid": 13122828,
+   "sha256": "ce1471b0c229fa5797d67c91089f79b3ed55ca7ffb8479080752175e20fd97a7"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/120": {
+   "file": "0252/120.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:46Z",
+   "revid": 13122829,
+   "sha256": "601de5bbaceb5e9dae4a75139e5d65fff5017657808897723f57dbc5c0d7a954"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/121": {
+   "file": "0252/121.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:47Z",
+   "revid": 13122830,
+   "sha256": "86096467a5f6dbbe3193d2d8fee91718a113ee85df6c9901bca9459f1b3ce388"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/122": {
+   "file": "0252/122.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:48Z",
+   "revid": 13122831,
+   "sha256": "cec9d4c07506e868a89300935835480500bfbd6968e5a4840124e00a71fa30e1"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/123": {
+   "file": "0252/123.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:49Z",
+   "revid": 13122832,
+   "sha256": "80399fa43a20a17c96bce335069497eb35b27b294bd2d1febecb72b0c9988f98"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/124": {
+   "file": "0252/124.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:50Z",
+   "revid": 13122833,
+   "sha256": "1932d8951ba34248c22b928771203098727b3a585a47fb9828ac44f4be71803d"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/125": {
+   "file": "0252/125.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:51Z",
+   "revid": 13122834,
+   "sha256": "733e12232806a7488f7e068062c25e2ca7338d9266b3c57849873b088f131678"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/126": {
+   "file": "0252/126.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:52Z",
+   "revid": 13122835,
+   "sha256": "cc2da49c26dd84011421cf8f423872eface9c09de33c71b7836bf9b2127f7c8e"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/127": {
+   "file": "0252/127.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:53Z",
+   "revid": 13122836,
+   "sha256": "1cbb1dd6e2d6abb50b43d6dc03a941aa811d9882818d8f782817d36669f06654"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/129": {
+   "file": "0252/129.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:55Z",
+   "revid": 13122838,
+   "sha256": "3a5fc479c70aec089fb49473deac1dfe5cd7edbe21c17a8f1dc192c6730d1a2b"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/130": {
+   "file": "0252/130.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:56Z",
+   "revid": 13122839,
+   "sha256": "418bc41e800a3ef7a350520a7d1f6a83b8251027dd512694bd98fd242fcb45e0"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/131": {
+   "file": "0252/131.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:57Z",
+   "revid": 13122840,
+   "sha256": "ec8fe8abb9f884d8360863d57e0bd42818f9d7233c310af58b588184f12b585f"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/132": {
+   "file": "0252/132.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:58Z",
+   "revid": 13122841,
+   "sha256": "64144b30fdbd4350207983e139f6ca476a3b97e18663e127887d1742100f208f"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/133": {
+   "file": "0252/133.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:59Z",
+   "revid": 13122842,
+   "sha256": "a7a86b48d76761d4e8cec1bdf1fda6a706f23f5d244c885e24ce2eadb7ddd721"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/134": {
+   "file": "0252/134.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:01Z",
+   "revid": 13122843,
+   "sha256": "79b3a139259ce6cf9797f47c2e2c8a8d6a810dd5b840c3cdaa3469bdfb947a5e"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/135": {
+   "file": "0252/135.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:02Z",
+   "revid": 13122844,
+   "sha256": "d7349899e4cedc52ac1d58a313f252e165acaebcc31753dc7f491114f9eddbb2"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/136": {
+   "file": "0252/136.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:03Z",
+   "revid": 13122845,
+   "sha256": "430b3c1c122bce4fc42e1b26d9f6010805dc1e0560abc7ad7ef39cb7660e072d"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/137": {
+   "file": "0252/137.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:04Z",
+   "revid": 13122846,
+   "sha256": "f61f175e5e037352ac0f2264aa9747bfda213fac1e4058519854e7d7fdf39e32"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/138": {
+   "file": "0252/138.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:05Z",
+   "revid": 13122847,
+   "sha256": "72b4afafc766c9079206bde01e2b5a389d6c66d92b681976d84c4390540f88fc"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/139": {
+   "file": "0252/139.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:06Z",
+   "revid": 13122848,
+   "sha256": "ca34a91a753ee540f63e6c663e839e8081b51194492014325e4911a531e5fcc1"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/140": {
+   "file": "0252/140.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:07Z",
+   "revid": 13122849,
+   "sha256": "7c6ea12174e220ffb78a5506d298023cd73c4f51f96dc0af7d497e2dee66780b"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/141": {
+   "file": "0252/141.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:08Z",
+   "revid": 13122850,
+   "sha256": "8613822e96518deab1d5dd6681f24899aae110b00b982a258ab49c85f8a46064"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/142": {
+   "file": "0252/142.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:09Z",
+   "revid": 13122851,
+   "sha256": "e8b4e62d0dc11a0a32458765eec1248c466f0911e0b813b9c918d7d3287d01dc"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/143": {
+   "file": "0252/143.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:10Z",
+   "revid": 13122852,
+   "sha256": "732c3f43cbf1178dfd946c46ebf1389af65a3229e3feac24bf0046666e73bfe6"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/144": {
+   "file": "0252/144.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:11Z",
+   "revid": 13122853,
+   "sha256": "d63a3eabdfe68e895399f708c49ddb2463236e5f6ffb4c01199045a66a36fe9e"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/145": {
+   "file": "0252/145.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:12Z",
+   "revid": 13122854,
+   "sha256": "edff538c2c339324430a18b7bf713d7d948ec25bfc76e337176bce2c13796bd9"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/146": {
+   "file": "0252/146.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:13Z",
+   "revid": 13122855,
+   "sha256": "92ca3ea18d3e8ccbca19732245f2e59d1251fb08077e70ef0945de34323e6701"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/147": {
+   "file": "0252/147.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:14Z",
+   "revid": 13122856,
+   "sha256": "d6f910872fcd8f857fb8aba5bcfc749d54ed51c03940661dae43126e945ccdb2"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/148": {
+   "file": "0252/148.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:15Z",
+   "revid": 13122857,
+   "sha256": "222f19af13494576ed36feb803910741e2993f041362a9d5e2c40fa12a410dac"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/149": {
+   "file": "0252/149.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:16Z",
+   "revid": 13122858,
+   "sha256": "95c34567e69c8155a8c4cae00fb46e14fdb46f95e033250e12318dfd66113a91"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/150": {
+   "file": "0252/150.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:17Z",
+   "revid": 13122859,
+   "sha256": "514852beed790e9cb1ff8a9dcb4e0493c19467c7842811dafc25dcde6905ed31"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/151": {
+   "file": "0252/151.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:18Z",
+   "revid": 13122860,
+   "sha256": "7e981b870fc0c7badeaa1b46797a5a2d365cb739c9b8f2bb59a73566535896a8"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/152": {
+   "file": "0252/152.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:19Z",
+   "revid": 13122861,
+   "sha256": "7bb906f5124a3d1a85e92a19cfc74fdeb03c8426590a4935be785d201774295b"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/153": {
+   "file": "0252/153.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:20Z",
+   "revid": 13122862,
+   "sha256": "9cc4dad6f1259b446cc85b6e203fb5beb2bcbd96c92470180b40edf71dd3ea4b"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/154": {
+   "file": "0252/154.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:21Z",
+   "revid": 13122863,
+   "sha256": "b1de1dbe932c75c4cfca68d0c0e13190b73fb28aeee0edb3c12e2332dd9c8c15"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/155": {
+   "file": "0252/155.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:22Z",
+   "revid": 13122864,
+   "sha256": "030e6d856e4acd98a33082a2950ccdfc2a56caf17db7072eea8257d41c70d7ac"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/156": {
+   "file": "0252/156.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:23Z",
+   "revid": 13122866,
+   "sha256": "8486ce5914b652676e348332aad9cc500e0d31daaca4970d4594f8e9ea5ffaf9"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/157": {
+   "file": "0252/157.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:24Z",
+   "revid": 13122867,
+   "sha256": "e703a20fa10e2db49413b040a90dcbb86aa4ff6e03ec0158314ce6e5aa3cbeb4"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/158": {
+   "file": "0252/158.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:25Z",
+   "revid": 13122868,
+   "sha256": "f395ea6f7e1513810ea525476e7f938b474525827c01d80c0b153933b3f6951e"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/159": {
+   "file": "0252/159.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:26Z",
+   "revid": 13122869,
+   "sha256": "1896ac9465b419da760e0f2033802188943dcc813523c3a5262a4d48cb21648b"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/160": {
+   "file": "0252/160.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:27Z",
+   "revid": 13122870,
+   "sha256": "99e61016a9c12db9271fb6fd2dea08ae5dd50b569b3a18dd1d15213916976579"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/161": {
+   "file": "0252/161.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:28Z",
+   "revid": 13122871,
+   "sha256": "40ca6cb1a30573969a2d5901e6c7437b7d66a8710410be813ff6c1c2abcf8c74"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/162": {
+   "file": "0252/162.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:29Z",
+   "revid": 13122872,
+   "sha256": "b721db4b386954cf0dfea363bb3f0d729cd8e71cac2d696bfe11cc1755a346d1"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/163": {
+   "file": "0252/163.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:30Z",
+   "revid": 13122873,
+   "sha256": "bcd044d9327eadcd4e37c270231a213c88e229b9c983b2cbace8a240485029bc"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/164": {
+   "file": "0252/164.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:31Z",
+   "revid": 13122874,
+   "sha256": "f9aa7b0df5441598df02b4313ad4f7cad97c74bfac7d38aafe14a7d208cc3a82"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/165": {
+   "file": "0252/165.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:33Z",
+   "revid": 13122875,
+   "sha256": "8372dff2a73b1ef1105715b563b47e7338c12f2134366b37d13c6ad7e16c7f39"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/166": {
+   "file": "0252/166.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:34Z",
+   "revid": 13122876,
+   "sha256": "7c8008ac9ba8ca62213da6215f796056b1798dc455f64c2015e502897aa37339"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/167": {
+   "file": "0252/167.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:35Z",
+   "revid": 13122877,
+   "sha256": "336a89a3b56c90185353f8f331eceee3459b1fedd611b5d6d19619f4fee755f0"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/168": {
+   "file": "0252/168.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:36Z",
+   "revid": 13122878,
+   "sha256": "4308330116d7772018d480814368e727be3b2404e48ee3b6aa9d64ce1225c7d9"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/169": {
+   "file": "0252/169.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:37Z",
+   "revid": 13122879,
+   "sha256": "bab21d5f4c259ba2ecff8a70fc7393c22491b98eed400177a21ed0e8c217d18a"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/170": {
+   "file": "0252/170.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:38Z",
+   "revid": 13122880,
+   "sha256": "6bd028d69e5042a9433836af0b0c9ddf90b8be4a9125d1942e8929ca641832ce"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/171": {
+   "file": "0252/171.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:39Z",
+   "revid": 13122881,
+   "sha256": "ffa24a58b2fd5ebba53855d8b33450bf8f4b61224c7eab4aeae6c03e4116286e"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/172": {
+   "file": "0252/172.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:40Z",
+   "revid": 13122882,
+   "sha256": "230b1026dc8f9a105c39710105ef2cfab3b0feeddfc595f49a0bcd95d0237429"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/173": {
+   "file": "0252/173.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:41Z",
+   "revid": 13122883,
+   "sha256": "ce8e33d2df40a7e65be711426042e5b06e171997d7e82743d1e06f43c9628b69"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/174": {
+   "file": "0252/174.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:42Z",
+   "revid": 13122884,
+   "sha256": "db2e458b341b634b510fd05aa2ee064957d4a1835884e31b0cebb16826aa2e6f"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/175": {
+   "file": "0252/175.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:12:43Z",
+   "revid": 13122885,
+   "sha256": "d90f41f2319984c4a6677ea71cfbd518f70001ffa3e73a0e14e31271ffe0b424"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/35": {
+   "file": "0252/035.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:15Z",
+   "revid": 13122743,
+   "sha256": "cb1ec409632483566686e78b9ab06921bceb79c85d966b718e9ee039336d57d6"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/36": {
+   "file": "0252/036.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:16Z",
+   "revid": 13122744,
+   "sha256": "891daf6ac5fd7a7d0068a9d8a54901d21eb7f7d4e53468e6c7683dc39afcaedd"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/37": {
+   "file": "0252/037.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:17Z",
+   "revid": 13122745,
+   "sha256": "c7d7d0f124e949a10ba126a1424ff40827aefbc3b05c2895fb3ea439f856dd59"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/38": {
+   "file": "0252/038.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:18Z",
+   "revid": 13122746,
+   "sha256": "ef89ab3247df142ddacaa484b6ffb300aeab74aa4fe99ff970e02df0673dab5c"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/39": {
+   "file": "0252/039.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:19Z",
+   "revid": 13122747,
+   "sha256": "93ce04eb5aa02d4ad1664eebdeb72706785829975bb6876999e2f1676002324c"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/40": {
+   "file": "0252/040.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:20Z",
+   "revid": 13122748,
+   "sha256": "8f1b6701ad90d5f469d82ae6bfeab2b9fcb0de70cf1fc23ab2de1f7d53a42496"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/41": {
+   "file": "0252/041.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:21Z",
+   "revid": 13122749,
+   "sha256": "5857232417da6b6b1448d971743a6a2129fc8554378b7a5ee6371f62ef62a8ec"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/42": {
+   "file": "0252/042.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:22Z",
+   "revid": 13122750,
+   "sha256": "af76777a95c6424992f1f81c48b8ab5693957bb76b6c6b591a7b51cfae79e2ca"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/43": {
+   "file": "0252/043.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:24Z",
+   "revid": 13122751,
+   "sha256": "03798dc540309a5a3aea0884912a1a81dd9fb879463256916face49100860a84"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/44": {
+   "file": "0252/044.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:25Z",
+   "revid": 13122752,
+   "sha256": "e96ec119f40325999cd929b906e1c85b27331372d17a32bbde0da3063e2ec800"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/45": {
+   "file": "0252/045.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:26Z",
+   "revid": 13122753,
+   "sha256": "69ea361782e91bbbaa5f1f413be2f97502ca04b90443e27de0d53fd143d29ca8"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/46": {
+   "file": "0252/046.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:27Z",
+   "revid": 13122754,
+   "sha256": "46785b35442ecc044653f07b746f708747d4a536764c3cb40fa5ca561fe6c085"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/47": {
+   "file": "0252/047.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:28Z",
+   "revid": 13122755,
+   "sha256": "45cd140cc7870879c228f8e74acd7d13ec24d2e0d4601bcb17972fdbb50c9493"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/48": {
+   "file": "0252/048.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:29Z",
+   "revid": 13122756,
+   "sha256": "8355f3cd32ddfbe46502244a811599abc2706a5886b1fb97344236743e843770"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/49": {
+   "file": "0252/049.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:30Z",
+   "revid": 13122757,
+   "sha256": "2b269b682681c530b836fcc86fd5d2fe4698f2be53886d146a628055663718a4"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/50": {
+   "file": "0252/050.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:31Z",
+   "revid": 13122758,
+   "sha256": "44d2ae3a28a3e01289dfba67322e0cf4b70d784576326651d37e824b481cc6cc"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/51": {
+   "file": "0252/051.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:32Z",
+   "revid": 13122759,
+   "sha256": "42fc96fcb083af6c6d722ef8addd535ae9f77dd2132cb1c87404f9f09646f4a7"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/524": {
+   "file": "0252/524.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:18:56Z",
+   "revid": 13123235,
+   "sha256": "308c3456e96c0e9c909443ba9d6473985a45644c14606b5ff3143a12778b220e"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/525": {
+   "file": "0252/525.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:18:57Z",
+   "revid": 13123236,
+   "sha256": "151f650bab05e76bf444504697e59baed147df54f663cb061485cc441262c194"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/526": {
+   "file": "0252/526.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:18:58Z",
+   "revid": 13123237,
+   "sha256": "391c046f8fc2b6573158cbd3e8cfc9fc15312a82d3e5e00ed9286440e9e80e4a"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/527": {
+   "file": "0252/527.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:18:59Z",
+   "revid": 13123238,
+   "sha256": "07ab1f05f2ac064c68977f4a821c5d18b764aaaa886098478bb33d9613ecb594"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/528": {
+   "file": "0252/528.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:00Z",
+   "revid": 13123239,
+   "sha256": "2063fac41e970b436a566551fb623868e76c530104c1e7a23aff7986b891dba5"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/529": {
+   "file": "0252/529.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:01Z",
+   "revid": 13123240,
+   "sha256": "bf2193640bfef150531e7964fdbe7b1dfb48c0b69037f841d505264a4daaab02"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/53": {
+   "file": "0252/053.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:34Z",
+   "revid": 13122761,
+   "sha256": "607ddfadf06f6fbe682f88bd39d6d20b071980630a2cf86d276e8d0cc8786658"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/530": {
+   "file": "0252/530.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:02Z",
+   "revid": 13123241,
+   "sha256": "39f3e0e9789d115105447a94d8e061d8d7479387c2eb2c6d5b34cee1da4b5fe0"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/531": {
+   "file": "0252/531.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:03Z",
+   "revid": 13123242,
+   "sha256": "42218803a02dc0287c17c7149eabe51f5765a96e26fbec0963434a9857d89b67"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/532": {
+   "file": "0252/532.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:04Z",
+   "revid": 13123243,
+   "sha256": "eaef8be211c9091810f92f57c2df888accb3ce45cb86e7b574f0bb22f889480a"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/533": {
+   "file": "0252/533.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:05Z",
+   "revid": 13123244,
+   "sha256": "93d2d6e2158ed201c6d4f39c4ba0c40a72541406e9179fef279bdd3883fa0eaa"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/534": {
+   "file": "0252/534.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:06Z",
+   "revid": 13123245,
+   "sha256": "c77c4ae4511c0b34cdbf269b355f5d0838364465a5a4e92f1335de7e06d7bd99"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/535": {
+   "file": "0252/535.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:07Z",
+   "revid": 13123246,
+   "sha256": "9e4ebc6cfed4eb4b8c7cb8b57b9122903565d3ba97882b75bd625152686a9717"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/536": {
+   "file": "0252/536.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:08Z",
+   "revid": 13123247,
+   "sha256": "de8c103ee553c3553da4c2293aa51f68e09a0a2e0c45035d968a6af66ecbc151"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/537": {
+   "file": "0252/537.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:09Z",
+   "revid": 13123248,
+   "sha256": "1512fc4c0af4a7937328dbf33bcc168bbe251f411574eb310cb5b8a1ed7e9ee5"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/538": {
+   "file": "0252/538.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:11Z",
+   "revid": 13123249,
+   "sha256": "6233f11a7f7bd38154ee9297014b596b5ece0d9ef6e9b3145434b8fca975ea2a"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/539": {
+   "file": "0252/539.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:12Z",
+   "revid": 13123250,
+   "sha256": "a3bbfae34795ce20f311f26a79bb53672eb519c5da33f1c22131b98d23860f8e"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/54": {
+   "file": "0252/054.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:35Z",
+   "revid": 13122762,
+   "sha256": "f353482b96b062fd01ad096d1d61c082cbebc834936e701e208680b601b99e26"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/540": {
+   "file": "0252/540.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:13Z",
+   "revid": 13123251,
+   "sha256": "e55e874ebdb6774640243307978db35a43bd8c387aa1d9a410d2cb7e07b2c880"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/541": {
+   "file": "0252/541.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:19:14Z",
+   "revid": 13123252,
+   "sha256": "d90249541c98c97e6f6bc808aa0b14c002cb4806b8421e8aae492a22dc0f7898"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/55": {
+   "file": "0252/055.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:36Z",
+   "revid": 13122763,
+   "sha256": "76aab5b83444ebb9fef21f1573fcfd9e7e1c33adcc1c0cb6ab873a6376ad8abe"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/56": {
+   "file": "0252/056.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:37Z",
+   "revid": 13122764,
+   "sha256": "7b1c831aa7003df25733f1f1aa7db74eea537fc4e27aab851855862383e12eda"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/57": {
+   "file": "0252/057.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:39Z",
+   "revid": 13122765,
+   "sha256": "57cbd793b33b9d1494c27aed68b4d382284795d68e96046877aeabc43f7ea9b6"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/58": {
+   "file": "0252/058.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:40Z",
+   "revid": 13122766,
+   "sha256": "db8fca4064814bd21d47009453d28d85604e235f699d1acfe8bbdd04f0de6ef6"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/59": {
+   "file": "0252/059.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:41Z",
+   "revid": 13122767,
+   "sha256": "cb919365931d76278e23158c0c657d8fb9516670696b3a76b735bbf374150579"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/60": {
+   "file": "0252/060.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:42Z",
+   "revid": 13122768,
+   "sha256": "cf0c6aed5c67dcf6c7c881af1bad04cf1b62058272a4cb5e6b445d37f4fbdf25"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/61": {
+   "file": "0252/061.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:43Z",
+   "revid": 13122769,
+   "sha256": "86b49a0b898ad1a8db58b732ccbaa7eecd2a40da9ca33cfb35195a44abf6862d"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/62": {
+   "file": "0252/062.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:44Z",
+   "revid": 13122770,
+   "sha256": "faab8d1eba2c51c23f89c9569b935f28885d1308306b80013034cf92c43c1571"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/63": {
+   "file": "0252/063.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:45Z",
+   "revid": 13122771,
+   "sha256": "4b3eead644c7ce30adca86aee7c3eb30e026d825c677fc0d12842b3bea0002b2"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/64": {
+   "file": "0252/064.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:46Z",
+   "revid": 13122772,
+   "sha256": "ab07f44981e7d4cd36ffdfd83627b87b3ea891c2a9c56e455ba6bee39ddab2c7"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/65": {
+   "file": "0252/065.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:47Z",
+   "revid": 13122773,
+   "sha256": "1ef91f86b2274ce54d0910fccf5e1199bcf8d70ff8a38ab956c03f25b9963bb9"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/66": {
+   "file": "0252/066.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:48Z",
+   "revid": 13122774,
+   "sha256": "f968dc6926e29154d43b052c4255e9f0902033d99ed343200f753b44b43f25a6"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/67": {
+   "file": "0252/067.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:49Z",
+   "revid": 13122775,
+   "sha256": "44933cc78e8c083e5824eaa6406abea0d43ec3285c804c8fdd14c9632814ade0"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/68": {
+   "file": "0252/068.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:50Z",
+   "revid": 13122776,
+   "sha256": "e30d6eb59936d78d6c25fb265c6e209dfee236c489b9c3b27f135b902e27397f"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/69": {
+   "file": "0252/069.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:51Z",
+   "revid": 13122777,
+   "sha256": "ace77be9e789d8fe560a31bb1625c6924bb640cb8d6c298a2cdac85fe8995fe2"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/71": {
+   "file": "0252/071.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:53Z",
+   "revid": 13122779,
+   "sha256": "ae6f4462f84ae0aff5a8406da1c19b0631c56935b76bbed83512f560bfe5f96b"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/72": {
+   "file": "0252/072.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:54Z",
+   "revid": 13122780,
+   "sha256": "5551bcb2bafa6946d32623593ba4ebe9bc4f8275a93947a28789ed8cf2099a06"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/73": {
+   "file": "0252/073.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:56Z",
+   "revid": 13122781,
+   "sha256": "2d88d5f15168d19214e1062ec028f98be533bc4c34cba366b3e5e1dc43b02a07"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/74": {
+   "file": "0252/074.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:57Z",
+   "revid": 13122782,
+   "sha256": "cf4fefa0f1b5aecb0999e1202d3a6ea393c4ec2a741cfa2cd013eb26e3224fe8"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/75": {
+   "file": "0252/075.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:58Z",
+   "revid": 13122783,
+   "sha256": "3274d5b88980619f11e2d0b5d47436989a1e08b2f2859db113dcc10b450811e6"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/76": {
+   "file": "0252/076.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:10:59Z",
+   "revid": 13122784,
+   "sha256": "3d4636974c9d7704004fb6e196e8a9fed01cc35c08c8cb41b9a680a30c5fb06d"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/77": {
+   "file": "0252/077.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:00Z",
+   "revid": 13122785,
+   "sha256": "86a636faa35dcfaed996c900c518f6cb81273ad7c56dac512c6b04f562649893"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/772": {
+   "file": "0252/772.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:23:18Z",
+   "revid": 13123484,
+   "sha256": "319a7819b74131d406e3a22feaa26186f4494355d6aea74744c1f0f87581eb55"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/773": {
+   "file": "0252/773.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:23:19Z",
+   "revid": 13123485,
+   "sha256": "954629756f80cc76797248cf0e9fd3997bf6f36301d43cd67e3725df72cab413"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/774": {
+   "file": "0252/774.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:23:20Z",
+   "revid": 13123486,
+   "sha256": "2c3717a28a68d4ba6da86827bf678bd4f4e29138fba5483093186f9570df07b0"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/775": {
+   "file": "0252/775.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:23:21Z",
+   "revid": 13123487,
+   "sha256": "f853ecb550ddfcee4af17e85c88096662d2913f33e535cde77f8b1e14021fec5"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/776": {
+   "file": "0252/776.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:23:22Z",
+   "revid": 13123488,
+   "sha256": "5ac396a01ae91594d24c026295bea7dc091659ebacf6f23b12388aab76147b72"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/777": {
+   "file": "0252/777.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:23:23Z",
+   "revid": 13123489,
+   "sha256": "c09d28d0702279bc9d0b780ee161a8d5c46bc62e8a83a7f4bdf7cce8f9a79014"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/778": {
+   "file": "0252/778.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:23:24Z",
+   "revid": 13123490,
+   "sha256": "5ee445201c766ceb075c54a1569b2e1b60b67180cae6cc20803178267b214cd1"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/779": {
+   "file": "0252/779.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:23:25Z",
+   "revid": 13123491,
+   "sha256": "3d991dbd0b060c3981c76e9e355db3e421962a65df989a5756478dd259c22558"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/78": {
+   "file": "0252/078.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:01Z",
+   "revid": 13122786,
+   "sha256": "eef8e37935e892d11028c497ecbb24faf8c0344902672acf89144922f21c845f"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/780": {
+   "file": "0252/780.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:23:26Z",
+   "revid": 13123492,
+   "sha256": "28f8b9bf5f575ba5eada1945049330e8ed78acee095b3044b8f6f020067321e4"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/781": {
+   "file": "0252/781.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:23:27Z",
+   "revid": 13123493,
+   "sha256": "4eb8ab577dddf24a5a120c55eedf9b4b6d09155f90a18efc6644386ec7b5969f"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/782": {
+   "file": "0252/782.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:23:28Z",
+   "revid": 13123494,
+   "sha256": "dbe24be5a27d033455fe6632d7d325b12cf0f174bf28afcf46583bd0b162daa5"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/783": {
+   "file": "0252/783.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:23:30Z",
+   "revid": 13123495,
+   "sha256": "0f9a8932ad19888c7e611139a0ae82dbc3455cf73314d9db3d6f743f2f2795ae"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/79": {
+   "file": "0252/079.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:02Z",
+   "revid": 13122787,
+   "sha256": "666b0e1107533ef98e535fb99c7bf0c4a04d66240b8f9078285d0526426be50e"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/80": {
+   "file": "0252/080.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:03Z",
+   "revid": 13122788,
+   "sha256": "69975ba15339fe89223380a00461775063bf82b617a691dea3e9ba3515a75013"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/81": {
+   "file": "0252/081.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:04Z",
+   "revid": 13122789,
+   "sha256": "0462ac9fec0473a5a7a720db88c745aafebc361034e02106e78b30d567f5bb37"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/82": {
+   "file": "0252/082.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:05Z",
+   "revid": 13122790,
+   "sha256": "80c1c55ebb1400411a9d34e4c85efb7b87c6fa21169dcc7c940233a661659d47"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/824": {
+   "file": "0252/824.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:24:13Z",
+   "revid": 13123536,
+   "sha256": "1e0719577a1d769c4804791e68bfea6b85f9b5dcb44faa8c27deeb30ab556488"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/825": {
+   "file": "0252/825.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:24:14Z",
+   "revid": 13123537,
+   "sha256": "0d7173ec28d07f86e12f0e55920d60d8ba7d25a449a71f1cf2273450badce7a6"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/826": {
+   "file": "0252/826.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:24:15Z",
+   "revid": 13123538,
+   "sha256": "9fda57d2e40ee33dfcead148cc654bee3494539ce08d23be01234d91b46e4bbd"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/827": {
+   "file": "0252/827.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:24:16Z",
+   "revid": 13123539,
+   "sha256": "97f232e82a60e71075bc19c65d4afcd37556e89b97594615c91ec62416b67c9a"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/828": {
+   "file": "0252/828.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:24:18Z",
+   "revid": 13123540,
+   "sha256": "ae76334779a86c410600decb881425ac85a870ab0f5657cc7cf86fd4d3d48050"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/829": {
+   "file": "0252/829.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:24:19Z",
+   "revid": 13123541,
+   "sha256": "cd43d2ca8c3c8c3b7769e60c76d888b209a751b5025b91b25a0e52d7da0f550d"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/83": {
+   "file": "0252/083.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:07Z",
+   "revid": 13122791,
+   "sha256": "7ee9c903b087e4e225b8721e52bf503c4874260415cb6472c6a640b233e54bd2"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/830": {
+   "file": "0252/830.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:24:20Z",
+   "revid": 13123542,
+   "sha256": "d2eaa0893ec09b0d254b4392b0ff6c7d19acb17527ceae3a408fa46a45794c4f"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/831": {
+   "file": "0252/831.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:24:21Z",
+   "revid": 13123543,
+   "sha256": "95e0595cbfcecc0d347cdc10d75a23a4dd9e7799c8fc36d0841861627eabaf8e"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/84": {
+   "file": "0252/084.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:08Z",
+   "revid": 13122792,
+   "sha256": "a24f8dea06af4a0dc323e584ebf013fa10bfd3ad0b74d8474ec8a7b4fcf92ec1"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/85": {
+   "file": "0252/085.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:09Z",
+   "revid": 13122793,
+   "sha256": "0175325af2fd1b000d633256a2f99c90b41e4b6b0bb071207534861132f83305"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/86": {
+   "file": "0252/086.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:10Z",
+   "revid": 13122794,
+   "sha256": "b5e728c4be962be942a752a87312d448f585cfa4ee4a51722145f110ead4bcee"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/87": {
+   "file": "0252/087.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:11Z",
+   "revid": 13122796,
+   "sha256": "0ab89696b30a3ef8f7110365ebe7cff01541dadac56d174464c76fb8f767dc44"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/88": {
+   "file": "0252/088.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:12Z",
+   "revid": 13122797,
+   "sha256": "c31057cf0b591b843ab20edb858183e0509ca972a4238d651a82345140d6847f"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/89": {
+   "file": "0252/089.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:13Z",
+   "revid": 13122798,
+   "sha256": "31ec302f9d49233b90306d46da817e5f55100e18480f1e3213aa20072ce8fc6b"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/90": {
+   "file": "0252/090.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:14Z",
+   "revid": 13122799,
+   "sha256": "014ad039bcfda0492eb3da5c68557b813040103596e325e51bb95804d38bb95e"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/91": {
+   "file": "0252/091.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:15Z",
+   "revid": 13122800,
+   "sha256": "5ee22045ca43097c8c9e736c41ab9d56bb140fa5ed15391d432c6bbe056a794f"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/92": {
+   "file": "0252/092.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:16Z",
+   "revid": 13122801,
+   "sha256": "92c5870cdd0b7085399ecf92402ebab9a785f70174a430b3befa5bc6fab9e646"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/93": {
+   "file": "0252/093.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:17Z",
+   "revid": 13122802,
+   "sha256": "ce5f4960728b05fefdde8c332d3002a29bf9041dec17dd80938e8087e8e82bbc"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/94": {
+   "file": "0252/094.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:18Z",
+   "revid": 13122803,
+   "sha256": "19d8155573661a5303ce1ee5a832438970e0d63f78165c7294553ab29e79b417"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/95": {
+   "file": "0252/095.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:19Z",
+   "revid": 13122804,
+   "sha256": "1e886076e82a1fe46b24ea5c7e1b0df9dfb87b67ee46df730ed97433e2b48cea"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/96": {
+   "file": "0252/096.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:20Z",
+   "revid": 13122805,
+   "sha256": "194077e14d28642e7a586b3666de612ba0a069274605a87232d3b954a0bc67a9"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/97": {
+   "file": "0252/097.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:21Z",
+   "revid": 13122806,
+   "sha256": "1cd4ac277515f60cd406604a3aea43c6c88ae311f21166866a38f9c7307ec5f3"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/98": {
+   "file": "0252/098.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:22Z",
+   "revid": 13122807,
+   "sha256": "3d90c76e5af34d6b85f37a7a59242372d5ff3e03a5d7f3ccd3f19c6eb4e0160e"
+  },
+  "Page:文淵閣四庫全書 0252冊.djvu/99": {
+   "file": "0252/099.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:11:23Z",
+   "revid": 13122808,
+   "sha256": "8afd71f8d9fc42a55c7d48350d184b8c780daadb0ddb4f0a00ecd84de5727991"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/10": {
+   "file": "0253/010.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:25:23Z",
+   "revid": 13123591,
+   "sha256": "bda18675bf7c0c2f8f3e09c3423531db63ae25bb8b9713239b9b41e46e2a2dd4"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/11": {
+   "file": "0253/011.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:25:24Z",
+   "revid": 13123592,
+   "sha256": "1a515ef37e9e13f98eac1aa17fb65825d0efea5807224d9eb05cbbd1b6257b51"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/12": {
+   "file": "0253/012.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:25:25Z",
+   "revid": 13123593,
+   "sha256": "0e37438aac5676cbeb7dc5a101155856bb11b9a03a1d88d3a36d94d2352a080e"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/13": {
+   "file": "0253/013.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:25:26Z",
+   "revid": 13123594,
+   "sha256": "98fb05f6adbe7070ee32f6850b97d5c9d7dd4d6e7236176b6c8b119ffe0411fd"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/14": {
+   "file": "0253/014.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:25:27Z",
+   "revid": 13123595,
+   "sha256": "112e2ddc127ee2b96571df6ff69f9eff11c13323e7da31c9c329611e27c6129e"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/15": {
+   "file": "0253/015.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:25:28Z",
+   "revid": 13123596,
+   "sha256": "05917902d5d7f9699bda7db974d8bb2b8279659aa56d949b342d4817ab20e9f9"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/16": {
+   "file": "0253/016.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:25:29Z",
+   "revid": 13123597,
+   "sha256": "b68cf077cd1f788a174f09f47e9dd732d4da9abe778c37cf47412186daf5204d"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/17": {
+   "file": "0253/017.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:25:30Z",
+   "revid": 13123598,
+   "sha256": "779dc14c069f76ed99a4589300869f75878a5caf4a04db3fd2d4d6184f70a8e6"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/170": {
+   "file": "0253/170.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:12Z",
+   "revid": 13123751,
+   "sha256": "31e0a2b68be6c3876e424951defc705ed325187eb74b53eea688ef94fbd223ac"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/171": {
+   "file": "0253/171.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:13Z",
+   "revid": 13123752,
+   "sha256": "d60ca9107832a5dd90db50bc16886773155fa57ca94584a168379accb2f0bec8"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/172": {
+   "file": "0253/172.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:14Z",
+   "revid": 13123753,
+   "sha256": "901e1bd313312c94e8e855cda130a2f10bb04bf2ed0d4f48fdb995eb26ea64dd"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/173": {
+   "file": "0253/173.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:15Z",
+   "revid": 13123754,
+   "sha256": "60c1410a8649c654932186f2a668cac3e2ba802113d4a24388cc2812b2934ccb"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/174": {
+   "file": "0253/174.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:16Z",
+   "revid": 13123755,
+   "sha256": "85f6e0d2375a2259942c5eeae104df877fe32198058e204139c45073d4b88737"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/175": {
+   "file": "0253/175.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:17Z",
+   "revid": 13123756,
+   "sha256": "c1c3f7e76c6ef9e6d87da271507cc145c78d055ace7e13ce6d26d3fae18f2ad7"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/176": {
+   "file": "0253/176.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:18Z",
+   "revid": 13123757,
+   "sha256": "6108644e694abcc4534bfc6335bbb34ddc072510460ed4df8eef0030e56758b4"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/177": {
+   "file": "0253/177.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:19Z",
+   "revid": 13123758,
+   "sha256": "6bb776ff033a1de46ee0d1cf3b9a7151718e23953127bff892c43fec34c50fd7"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/178": {
+   "file": "0253/178.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:20Z",
+   "revid": 13123759,
+   "sha256": "556d58a9032ba035f1e9f3e2fbd9d3f0437d15bd8286a285c5b9c3775e32de66"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/179": {
+   "file": "0253/179.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:21Z",
+   "revid": 13123760,
+   "sha256": "9ee41b8906c263044eff893d8dfdba83c747249570ebf72160b10a5428c6a93c"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/18": {
+   "file": "0253/018.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:25:31Z",
+   "revid": 13123599,
+   "sha256": "939c9e5daae4db7aaeaac5b2f2f5547977b73fc9129f05d5f1634fc4b11caa77"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/180": {
+   "file": "0253/180.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:22Z",
+   "revid": 13123761,
+   "sha256": "e241be6c3d197f83d422f9f32d9c12a78160931a4786408615cea19f12f4aa44"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/181": {
+   "file": "0253/181.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:23Z",
+   "revid": 13123762,
+   "sha256": "8f06c42ac86b27e1ffb8d6c255b610d365f7cf3da842c56163077fcf029fa253"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/182": {
+   "file": "0253/182.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:24Z",
+   "revid": 13123763,
+   "sha256": "c7cd79e3908fd785bd13da98dc9981aa567e130afd6d60a2201ce8a1572e9176"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/183": {
+   "file": "0253/183.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:25Z",
+   "revid": 13123764,
+   "sha256": "ce6c2e8881ad6d41f3108c00b8ac7f61f3418aa24c297361a6b8b80db6621b18"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/184": {
+   "file": "0253/184.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:26Z",
+   "revid": 13123765,
+   "sha256": "2cdb414086e4f36e530cbf25201438b2ac023684520b3c2cde78db1d6854e461"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/185": {
+   "file": "0253/185.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:27Z",
+   "revid": 13123766,
+   "sha256": "a722e5ebde436456bced3d574da3c357891a0d22192acc2fd47e1c4fd61409d7"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/186": {
+   "file": "0253/186.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:28:28Z",
+   "revid": 13123767,
+   "sha256": "355d596521f3e3d8403bcd7238d53e8758a32e2af2e5a1e8c145be58d5c5e86c"
+  },
   "Page:文淵閣四庫全書 0253冊.djvu/310": {
    "file": "0253/310.wikitext",
    "proofread": "未校对",
@@ -96,6 +1712,166 @@
    "revid": 13123902,
    "sha256": "8e453398c6d42a8e7f11441c7b54213000ea53fa5995d9591015ad2b1e94a7e0"
   },
+  "Page:文淵閣四庫全書 0253冊.djvu/362": {
+   "file": "0253/362.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:35Z",
+   "revid": 13123943,
+   "sha256": "7253582cc831386d13497f584c1774ec5cfd6b9fd60a99768db33c80805c2347"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/363": {
+   "file": "0253/363.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:36Z",
+   "revid": 13123944,
+   "sha256": "8b4a006aefe3254d496d1134026f05682fda78a07df683cb064590e43394b2ce"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/364": {
+   "file": "0253/364.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:37Z",
+   "revid": 13123945,
+   "sha256": "fb9fada9e666ede248428d073a2eb157d1a73ada50de46cd89352673ceac072a"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/365": {
+   "file": "0253/365.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:38Z",
+   "revid": 13123946,
+   "sha256": "e8ca0eb44f3a576467b287f975f5929cbb06a90c29f21a21cb95814ee6bc945f"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/366": {
+   "file": "0253/366.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:39Z",
+   "revid": 13123947,
+   "sha256": "71c15b68480f983c48721306825d877b58812987636a70db3454e6f0ecf9db79"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/367": {
+   "file": "0253/367.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:40Z",
+   "revid": 13123948,
+   "sha256": "a7a3ff6579087f892446dbe7f9d81c2bb33838689065b1a1a7edf9bb2ac2babe"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/368": {
+   "file": "0253/368.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:41Z",
+   "revid": 13123949,
+   "sha256": "ff37d82ec80093fa1a63bf01cd177e0600712a749917ab715c419b5a8919243e"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/369": {
+   "file": "0253/369.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:42Z",
+   "revid": 13123950,
+   "sha256": "bc5a2c0b1d489dcd06793504fd263e4613762aee2f8715d7cfeff2ec7021f821"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/370": {
+   "file": "0253/370.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:43Z",
+   "revid": 13123951,
+   "sha256": "c621d05ab44681bd08153299c3cf43c68f83c31697a59ce64cc615f5d438a77a"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/371": {
+   "file": "0253/371.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:44Z",
+   "revid": 13123952,
+   "sha256": "d7dd44694f2163661557f5b4ee3185ef8f0fc0b73f32846d7da4299b6976d008"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/372": {
+   "file": "0253/372.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:45Z",
+   "revid": 13123953,
+   "sha256": "6505b136dba7fea998d6cd18f01c6b2e78c1ca135fe93643bf6b67d174ff009b"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/373": {
+   "file": "0253/373.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:46Z",
+   "revid": 13123954,
+   "sha256": "187afd4bcc49d9083a47630ee29707ca7ec7f451ab4a65192acd6b502a53e3ee"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/374": {
+   "file": "0253/374.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:47Z",
+   "revid": 13123955,
+   "sha256": "30d661edc7859d286e25a5f080165e43c2f70e5306e2c7dc85664bc51650db28"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/375": {
+   "file": "0253/375.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:48Z",
+   "revid": 13123956,
+   "sha256": "01994cded4403a08144ffa32050e07cb9c5ecb6c0e6f2559303ac06cca33c9bb"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/376": {
+   "file": "0253/376.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:50Z",
+   "revid": 13123957,
+   "sha256": "d1d0f61758eb190bdf520f8edfa6108698cb79b8dbee220c8c10fddc14671ea1"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/377": {
+   "file": "0253/377.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:51Z",
+   "revid": 13123958,
+   "sha256": "99d52895d3cd75616b233a34651ab76c7f477de4be3c47dd0fef1097a14c9060"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/378": {
+   "file": "0253/378.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:52Z",
+   "revid": 13123959,
+   "sha256": "f7de74e3a20164715b455af5db4359dd5e6d704b4de41def0a62846a928d0631"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/379": {
+   "file": "0253/379.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:31:53Z",
+   "revid": 13123960,
+   "sha256": "1dfa90d4d75d1dbefa228232ecd74970970925ad7013f109046795274e21b364"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/508": {
+   "file": "0253/508.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:08Z",
+   "revid": 13124091,
+   "sha256": "c9fb335b7d68dcb18583ecc66c512b71eada77410c6075eb9d5e59c890ec64c4"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/509": {
+   "file": "0253/509.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:10Z",
+   "revid": 13124092,
+   "sha256": "72bc02981b762fb15229bc337bee5a3baccb7a040a3851f709f780f3f398a83a"
+  },
   "Page:文淵閣四庫全書 0253冊.djvu/51": {
    "file": "0253/051.wikitext",
    "proofread": "未校对",
@@ -104,6 +1880,86 @@
    "revid": 13123632,
    "sha256": "8c4fe7f4fe965a47bebaa293f9bbb1a73c97e967bd038d1d47d0e412ea883b08"
   },
+  "Page:文淵閣四庫全書 0253冊.djvu/510": {
+   "file": "0253/510.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:11Z",
+   "revid": 13124093,
+   "sha256": "c3a396bf6406e4959415ebc437a30856041497e947c547160d4ab8248e183448"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/511": {
+   "file": "0253/511.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:12Z",
+   "revid": 13124094,
+   "sha256": "78b788cc090f86f370067334b4f75b7c101a54161fcd7d9b8df1a7b20c248392"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/512": {
+   "file": "0253/512.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:13Z",
+   "revid": 13124095,
+   "sha256": "e5f8a83b040cec01dd04da9dff696ed8f29f8c6490201b5f1d0e37dbfaedb92e"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/513": {
+   "file": "0253/513.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:14Z",
+   "revid": 13124096,
+   "sha256": "e21362e17d84d30146ef3f8d1b6a90de747ed0a95820863562f22b4d47d06665"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/514": {
+   "file": "0253/514.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:15Z",
+   "revid": 13124097,
+   "sha256": "86fac0f3d80e97b2b94d3ffc7bd2861aa2cb98022847198f4dc7021e90c424ca"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/515": {
+   "file": "0253/515.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:16Z",
+   "revid": 13124098,
+   "sha256": "7015ec8e1b32bf164b2b31f7673c8bbb3dcc53b336e38ed9a6bf50fad714fc49"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/516": {
+   "file": "0253/516.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:17Z",
+   "revid": 13124099,
+   "sha256": "8d8258513c8df080a75259e94b6cb906434084eab3bbf03c0fa2cd9cb2bf1255"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/517": {
+   "file": "0253/517.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:18Z",
+   "revid": 13124100,
+   "sha256": "aa82ffa05c98f646d7a83a3c07b51206669a7d48f089a7d193660e5786ae2fa0"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/518": {
+   "file": "0253/518.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:19Z",
+   "revid": 13124101,
+   "sha256": "eaacaa2b4ec26cd631399fe39ab7fd6a5c8c2be14efdaa584415414a3aae8567"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/519": {
+   "file": "0253/519.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:20Z",
+   "revid": 13124102,
+   "sha256": "8f82916cd4379afc5bb73f604cabf24c2c08b0bd4dcd1c3d64f374578a025819"
+  },
   "Page:文淵閣四庫全書 0253冊.djvu/52": {
    "file": "0253/052.wikitext",
    "proofread": "未校对",
@@ -111,6 +1967,46 @@
    "rev_timestamp": "2026-11-19T11:26:08Z",
    "revid": 13123633,
    "sha256": "eb44cf3804bf009ca5265f6c82253598debe2b80a96f0750d0a01446f79ba349"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/520": {
+   "file": "0253/520.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:21Z",
+   "revid": 13124103,
+   "sha256": "44a3a6788a9c0e65b60cec2616e2d6c4ff9d6986c7addd7d91e5b48a42cb8ddc"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/521": {
+   "file": "0253/521.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:22Z",
+   "revid": 13124104,
+   "sha256": "8d388e3d36e495409a278fd74746cc89fb5b5262d66d45c9967a771c36272c69"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/522": {
+   "file": "0253/522.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:23Z",
+   "revid": 13124105,
+   "sha256": "6fb47fa656ead552055eb1c90bbd29efe57e3d1a783f9d5105a3b23a7c931678"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/523": {
+   "file": "0253/523.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:24Z",
+   "revid": 13124106,
+   "sha256": "1f27bb60a6b7367731c2f2106acc296e097b19233f92a3b30b6dba1fa189da0e"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/524": {
+   "file": "0253/524.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:34:25Z",
+   "revid": 13124107,
+   "sha256": "2a389bc8f73f39c90c227d2505cfc4d57c9e42129b396dd97a8da236e55e2484"
   },
   "Page:文淵閣四庫全書 0253冊.djvu/53": {
    "file": "0253/053.wikitext",
@@ -167,9 +2063,428 @@
    "rev_timestamp": "2026-11-19T11:26:15Z",
    "revid": 13123640,
    "sha256": "5502a9aa9ad02e7b40c2901ea2aac042fa54b53239bfbde80c70a2bbfb7be725"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/6": {
+   "file": "0253/006.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:25:19Z",
+   "revid": 13123587,
+   "sha256": "ad309147400f76e167d7979e9bb451f9d0a90a2d81d32fc220dc499e0793de4c"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/619": {
+   "file": "0253/619.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:36:08Z",
+   "revid": 13124203,
+   "sha256": "c2a35e3ae73d1883113fa8303680c91699cbbe273dca5a7d579d5a57456773ff"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/620": {
+   "file": "0253/620.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:36:09Z",
+   "revid": 13124204,
+   "sha256": "0006445575c712ee14e09730b321c248503d805d242afe4bff368f79ee3b8484"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/621": {
+   "file": "0253/621.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:36:10Z",
+   "revid": 13124205,
+   "sha256": "ed5a7c1477cf2afbecd2b171344b44306316d4cfe9b1d71fe96387f4abe4fb69"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/622": {
+   "file": "0253/622.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:36:11Z",
+   "revid": 13124206,
+   "sha256": "4ad496d7bc1adafd4a831909d2f90d5d167822dc96d97f09b250bae2ec7d6f79"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/623": {
+   "file": "0253/623.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:36:12Z",
+   "revid": 13124207,
+   "sha256": "4fab4307349dd0b0399c398ac88b675e645f7da22e4d4642e4b021a477fcddc6"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/624": {
+   "file": "0253/624.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:36:13Z",
+   "revid": 13124208,
+   "sha256": "4e7d54e305b831ef7e7bdb64a90efeadb69baf61d034d406e85dbd01e4b434e1"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/625": {
+   "file": "0253/625.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:36:14Z",
+   "revid": 13124209,
+   "sha256": "8639e852d5019947d844406d8772fd0285e51212edfa5b18d34cfac75190d8a3"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/626": {
+   "file": "0253/626.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:36:15Z",
+   "revid": 13124210,
+   "sha256": "3a5ad7a392ad8e90ae75b5755a73c0fad6d44d66b41c6f0cd35ea04d2bebdf33"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/627": {
+   "file": "0253/627.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:36:16Z",
+   "revid": 13124211,
+   "sha256": "4082ac656dbe4e17e17b9fe5c24888936a8bbce62862c654d2cffcdbd3d94f28"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/628": {
+   "file": "0253/628.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:36:17Z",
+   "revid": 13124212,
+   "sha256": "a1937fe83c846efae0225ef94463bb66a780d29fa9a9bcafef8ccb2572aaee20"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/629": {
+   "file": "0253/629.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:36:18Z",
+   "revid": 13124213,
+   "sha256": "24b075fc3009d6d169f8ed668e524683d53c1b53008feb7d9bfa8f61b558f7a3"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/630": {
+   "file": "0253/630.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-11-19T11:36:19Z",
+   "revid": 13124214,
+   "sha256": "4595b1157dc3ab5f543cb19889824dcf003fdcec0ec9082c65251a656dc0b156"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/631": {
+   "file": "0253/631.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:36:20Z",
+   "revid": 13124215,
+   "sha256": "bd5a6135fdb3ae88c83849719c9ef8efb62adab05354c876f8dce4e54c0fc609"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/632": {
+   "file": "0253/632.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:36:21Z",
+   "revid": 13124216,
+   "sha256": "1437ecf06e3f2d2ee7026b2c164ae3e4368bda36ed1385cc78a8a0e75fe14595"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/633": {
+   "file": "0253/633.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:36:23Z",
+   "revid": 13124217,
+   "sha256": "b4c486dfe50575b5ebd6ea4d384ae582e91431c044b1ba896f6b79d16c3c8422"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/634": {
+   "file": "0253/634.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:36:24Z",
+   "revid": 13124218,
+   "sha256": "95447cebc0f5d265a3cb69e461636fd6b8ed6973058ea6fd4d52a266bf9bae3d"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/635": {
+   "file": "0253/635.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:36:25Z",
+   "revid": 13124219,
+   "sha256": "1fe78d8642576ca47a4bf8e8ac379e442b2b4c2bbef1831ef30ee78a2bc58196"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/636": {
+   "file": "0253/636.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:36:26Z",
+   "revid": 13124220,
+   "sha256": "b30f371bbf17f5a841712602c8356407978dda3dd2e9a28f9b442dc1343b72f5"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/637": {
+   "file": "0253/637.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:36:27Z",
+   "revid": 13124221,
+   "sha256": "a62d7ef398bd2f317e33423a44815adaade898e2bc98d45785f720ce6939d124"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/638": {
+   "file": "0253/638.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:36:28Z",
+   "revid": 13124222,
+   "sha256": "d7c8c5d0aecf8ac0bc8db1de73ee67c0564472f7081b85dd56e8952301f75204"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/639": {
+   "file": "0253/639.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:36:29Z",
+   "revid": 13124223,
+   "sha256": "f0612287da7dfb908f9564e2552adbe6ee1d310cf02ea5879aa77f86d4464676"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/640": {
+   "file": "0253/640.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:36:30Z",
+   "revid": 13124224,
+   "sha256": "5ab95ad0aa12567201dcca8097c25c5ca0a7c074da8a062728b8388b9548ad8c"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/641": {
+   "file": "0253/641.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:36:31Z",
+   "revid": 13124225,
+   "sha256": "5a61ff59cdb2c11f9e5f65befef56a415d3ced7f75780b57b1d0417c3c85a947"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/642": {
+   "file": "0253/642.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:36:32Z",
+   "revid": 13124226,
+   "sha256": "1067c6ca9385fad3b5883c952bd5c7585a14972c464418416cf2a9ce1c6b739a"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/7": {
+   "file": "0253/007.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:25:20Z",
+   "revid": 13123588,
+   "sha256": "6efc2468595924e660d43bc1f0c29c142ad4cd7a2ac1157ee095287cf4f2516d"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/8": {
+   "file": "0253/008.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:25:21Z",
+   "revid": 13123589,
+   "sha256": "872a6d7285dfae4b5a6fbf2e9cefa7f52a13be21aab78dc721bace5711f844cc"
+  },
+  "Page:文淵閣四庫全書 0253冊.djvu/9": {
+   "file": "0253/009.wikitext",
+   "proofread": "未校对",
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-11-19T11:25:22Z",
+   "revid": 13123590,
+   "sha256": "236c7ce380e124478ab62d0ab9488b5ad3b0c33d8691375aadeb88e9d70a585a"
   }
  },
  "volumes": {
+  "108": {
+   "djvu": "文淵閣四庫全書 0253冊.djvu",
+   "first_page": 508,
+   "from_leaf": "葉2013a",
+   "juan_common": "78",
+   "juan_skqs": "108",
+   "last_page": 524,
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-12-11T22:52:33Z",
+   "revid": 14154598,
+   "title": "後漢書 (四庫全書本)/卷108",
+   "to_leaf": "葉2076b"
+  },
+  "113": {
+   "djvu": "文淵閣四庫全書 0253冊.djvu",
+   "first_page": 619,
+   "from_leaf": "葉2457a",
+   "juan_common": "83",
+   "juan_skqs": "113",
+   "last_page": 630,
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-12-11T22:52:51Z",
+   "revid": 14154614,
+   "title": "後漢書 (四庫全書本)/卷113",
+   "to_leaf": "葉2500b"
+  },
+  "114": {
+   "djvu": "文淵閣四庫全書 0253冊.djvu",
+   "first_page": 631,
+   "from_leaf": "葉2504a",
+   "juan_common": "84",
+   "juan_skqs": "114",
+   "last_page": 642,
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-12-11T22:52:53Z",
+   "revid": 14154617,
+   "title": "後漢書 (四庫全書本)/卷114",
+   "to_leaf": "葉2549b"
+  },
+  "1上": {
+   "djvu": "文淵閣四庫全書 0252冊.djvu",
+   "first_page": 35,
+   "from_leaf": "葉121a",
+   "juan_common": "1上",
+   "juan_skqs": "1上",
+   "last_page": 51,
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-12-11T22:48:47Z",
+   "revid": 14154377,
+   "title": "後漢書 (四庫全書本)/卷001上",
+   "to_leaf": "葉185b"
+  },
+  "1下": {
+   "djvu": "文淵閣四庫全書 0252冊.djvu",
+   "first_page": 53,
+   "from_leaf": "葉193a",
+   "juan_common": "1下",
+   "juan_skqs": "1下",
+   "last_page": 69,
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-12-11T22:48:50Z",
+   "revid": 14154379,
+   "title": "後漢書 (四庫全書本)/卷001下",
+   "to_leaf": "葉256b"
+  },
+  "2": {
+   "djvu": "文淵閣四庫全書 0252冊.djvu",
+   "first_page": 71,
+   "from_leaf": "葉265a",
+   "juan_common": "2",
+   "juan_skqs": "2",
+   "last_page": 84,
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-12-11T22:48:52Z",
+   "revid": 14154381,
+   "title": "後漢書 (四庫全書本)/卷002",
+   "to_leaf": "葉316b"
+  },
+  "3": {
+   "djvu": "文淵閣四庫全書 0252冊.djvu",
+   "first_page": 85,
+   "from_leaf": "葉320a",
+   "juan_common": "3",
+   "juan_skqs": "3",
+   "last_page": 98,
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-12-11T22:48:54Z",
+   "revid": 14154383,
+   "title": "後漢書 (四庫全書本)/卷003",
+   "to_leaf": "葉372b"
+  },
+  "4": {
+   "djvu": "文淵閣四庫全書 0252冊.djvu",
+   "first_page": 99,
+   "from_leaf": "葉377a",
+   "juan_common": "4",
+   "juan_skqs": "4",
+   "last_page": 112,
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-12-11T22:48:56Z",
+   "revid": 14154385,
+   "title": "後漢書 (四庫全書本)/卷004",
+   "to_leaf": "葉429b"
+  },
+  "46": {
+   "djvu": "文淵閣四庫全書 0252冊.djvu",
+   "first_page": 524,
+   "from_leaf": "葉2077a",
+   "juan_common": "16",
+   "juan_skqs": "46",
+   "last_page": 541,
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-12-11T22:50:19Z",
+   "revid": 14154466,
+   "title": "後漢書 (四庫全書本)/卷046",
+   "to_leaf": "葉2144b"
+  },
+  "5": {
+   "djvu": "文淵閣四庫全書 0252冊.djvu",
+   "first_page": 113,
+   "from_leaf": "葉433a",
+   "juan_common": "5",
+   "juan_skqs": "5",
+   "last_page": 127,
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-12-11T22:48:59Z",
+   "revid": 14154387,
+   "title": "後漢書 (四庫全書本)/卷005",
+   "to_leaf": "葉489b"
+  },
+  "6": {
+   "djvu": "文淵閣四庫全書 0252冊.djvu",
+   "first_page": 129,
+   "from_leaf": "葉497a",
+   "juan_common": "6",
+   "juan_skqs": "6",
+   "last_page": 142,
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-12-11T22:49:01Z",
+   "revid": 14154389,
+   "title": "後漢書 (四庫全書本)/卷006",
+   "to_leaf": "葉548b"
+  },
+  "64": {
+   "djvu": "文淵閣四庫全書 0252冊.djvu",
+   "first_page": 772,
+   "from_leaf": "葉3069a",
+   "juan_common": "34",
+   "juan_skqs": "64",
+   "last_page": 783,
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-12-11T22:50:56Z",
+   "revid": 14154501,
+   "title": "後漢書 (四庫全書本)/卷064",
+   "to_leaf": "葉3113b"
+  },
+  "68": {
+   "djvu": "文淵閣四庫全書 0252冊.djvu",
+   "first_page": 824,
+   "from_leaf": "葉3276a",
+   "juan_common": "38",
+   "juan_skqs": "68",
+   "last_page": 831,
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-12-11T22:51:04Z",
+   "revid": 14154509,
+   "title": "後漢書 (四庫全書本)/卷068",
+   "to_leaf": "葉3305b"
+  },
+  "7": {
+   "djvu": "文淵閣四庫全書 0252冊.djvu",
+   "first_page": 143,
+   "from_leaf": "葉552a",
+   "juan_common": "7",
+   "juan_skqs": "7",
+   "last_page": 154,
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-12-11T22:49:03Z",
+   "revid": 14154391,
+   "title": "後漢書 (四庫全書本)/卷007",
+   "to_leaf": "葉596b"
+  },
+  "71": {
+   "djvu": "文淵閣四庫全書 0253冊.djvu",
+   "first_page": 6,
+   "from_leaf": "葉5a",
+   "juan_common": "41",
+   "juan_skqs": "71",
+   "last_page": 18,
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-12-11T22:51:12Z",
+   "revid": 14154518,
+   "title": "後漢書 (四庫全書本)/卷071",
+   "to_leaf": "葉53b"
+  },
   "74": {
    "djvu": "文淵閣四庫全書 0253冊.djvu",
    "first_page": 51,
@@ -183,6 +2498,45 @@
    "title": "後漢書 (四庫全書本)/卷074",
    "to_leaf": "葉217b"
   },
+  "8": {
+   "djvu": "文淵閣四庫全書 0252冊.djvu",
+   "first_page": 155,
+   "from_leaf": "葉600a",
+   "juan_common": "8",
+   "juan_skqs": "8",
+   "last_page": 165,
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-12-11T22:49:05Z",
+   "revid": 14154393,
+   "title": "後漢書 (四庫全書本)/卷008",
+   "to_leaf": "葉641b"
+  },
+  "84": {
+   "djvu": "文淵閣四庫全書 0253冊.djvu",
+   "first_page": 170,
+   "from_leaf": "葉661a",
+   "juan_common": "54",
+   "juan_skqs": "84",
+   "last_page": 186,
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-12-11T22:51:38Z",
+   "revid": 14154544,
+   "title": "後漢書 (四庫全書本)/卷084",
+   "to_leaf": "葉724b"
+  },
+  "9": {
+   "djvu": "文淵閣四庫全書 0252冊.djvu",
+   "first_page": 166,
+   "from_leaf": "葉645a",
+   "juan_common": "9",
+   "juan_skqs": "9",
+   "last_page": 175,
+   "retrieved_at": "2026-12-21T22:47:40Z",
+   "rev_timestamp": "2026-12-11T22:49:08Z",
+   "revid": 14154395,
+   "title": "後漢書 (四庫全書本)/卷009",
+   "to_leaf": "葉680b"
+  },
   "93": {
    "djvu": "文淵閣四庫全書 0253冊.djvu",
    "first_page": 310,
@@ -195,6 +2549,19 @@
    "revid": 14154564,
    "title": "後漢書 (四庫全書本)/卷093",
    "to_leaf": "葉1265b"
+  },
+  "97": {
+   "djvu": "文淵閣四庫全書 0253冊.djvu",
+   "first_page": 362,
+   "from_leaf": "葉1429a",
+   "juan_common": "67",
+   "juan_skqs": "97",
+   "last_page": 379,
+   "retrieved_at": "2026-12-21T23:22:56Z",
+   "rev_timestamp": "2026-12-11T22:52:08Z",
+   "revid": 14154572,
+   "title": "後漢書 (四庫全書本)/卷097",
+   "to_leaf": "葉1496b"
   }
  }
 }

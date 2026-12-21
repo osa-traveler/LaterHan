@@ -7,6 +7,7 @@
 
 import hashlib
 import json
+import re
 import sqlite3
 import urllib.parse
 from pathlib import Path
@@ -275,6 +276,110 @@ def load_records(con, records: dict, volumes: Dict[str, Volume], default_review:
     return report
 
 
+def load_eras(con, records: dict, default_review: Optional[str] = None) -> List[str]:
+    """年号の一覧を入れる。根拠（本紀の記事）が入ってから呼ぶ。"""
+    report: List[str] = []
+    basis = records.get("era_basis")
+    for seq, a in enumerate(records.get("eras", []), start=1):
+        review = a.get("review") or default_review or records.get("review")
+        if _protected(con, "eras", a["id"], review, report):
+            continue
+        if not a.get("evidence"):
+            raise DataError("根拠の無い年号は入れない: %s" % a["id"])
+        if a["end"] < a["start"]:
+            raise DataError("年号の終わりが始まりより前: %s" % a["id"])
+        _upsert(con, "eras", {
+            "id": a["id"], "seq": seq, "name": a["name"], "start_year": a["start"], "end_year": a["end"],
+            "juan": a.get("juan"), "basis": a.get("basis") or basis, "note": a.get("note"), "review": review})
+        con.execute("DELETE FROM era_names WHERE era_id = ?", (a["id"],))
+        con.execute("DELETE FROM era_evidence WHERE era_id = ?", (a["id"],))
+        for n in a.get("names", []):
+            _upsert(con, "era_names", {"era_id": a["id"], "name": n["name"], "kind": n["kind"]})
+        for pid in a["evidence"]:
+            row = con.execute("SELECT quote FROM passages WHERE id = ?", (pid,)).fetchone()
+            if not row:
+                raise DataError("年号 %s が指す根拠が無い: %s" % (a["id"], pid))
+            _upsert(con, "era_evidence", {"era_id": a["id"], "passage_id": pid})
+    return report
+
+
+NUMERALS = {"元": 1, "一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
+
+
+def year_number(text: str) -> Optional[int]:
+    """「元」「九」「十一」「二十三」を数にする。読めなければ None。"""
+    if text in NUMERALS:
+        return NUMERALS[text]
+    if "十" in text and all(c in NUMERALS or c == "十" for c in text) and "元" not in text:
+        tens, _, ones = text.partition("十")
+        if len(tens) <= 1 and len(ones) <= 1:
+            return (NUMERALS[tens] if tens else 1) * 10 + (NUMERALS[ones] if ones else 0)
+    return None
+
+
+def era_names(con) -> Dict[str, str]:
+    """年号の書き方（別の表記を含む）から、年号の番号を引く表。"""
+    names = {r["name"]: r["id"] for r in con.execute("SELECT id, name FROM eras")}
+    for r in con.execute("SELECT era_id, name FROM era_names"):
+        if names.setdefault(r["name"], r["era_id"]) != r["era_id"]:
+            raise DataError("同じ書き方の年号が二つある: %s" % r["name"])
+    return names
+
+
+def load_dates(con, records: dict) -> None:
+    """出来事の「時」を年号の一覧に引き当てる。年号が全部入ってから呼ぶ。
+
+    原文が「延熹二年」「永和中」のように年号で始まれば、そのまま引き当てる（明記）。
+    年号が省かれているものは、記録に date_reading（年号・年・確かさ・理由）があるときだけ引き当てる。
+    原文の書き方（date_original）は変えない。
+    """
+    names = era_names(con)
+    for e in records.get("events", []):
+        spec = e.get("date_reading")
+        text = e.get("date_original") or ""
+        era_id = year = certainty = reason = None
+        if spec and spec.get("era") is None:  # 原文は年号に見えるが、引き当てないと決めたもの
+            if not spec.get("reason"):
+                raise DataError("出来事 %s の時の読みに理由が無い" % e["id"])
+            reason = spec["reason"]
+        elif spec:
+            if spec["era"] not in names:
+                raise DataError("出来事 %s の時の読みが指す年号が無い: %s" % (e["id"], spec["era"]))
+            if not spec.get("reason"):
+                raise DataError("出来事 %s の時の読みに理由が無い" % e["id"])
+            era_id, year = names[spec["era"]], spec.get("year")
+            certainty, reason = spec.get("certainty", "文脈"), spec["reason"]
+        else:
+            for name in sorted(names, key=len, reverse=True):
+                if not text.startswith(name):
+                    continue
+                rest = text[len(name):]
+                if rest in ("中", "初", "末"):
+                    era_id, certainty = names[name], "明記"
+                else:  # 「建武元年正月」のように、年のあとに月などが続いてもよい
+                    m = re.match(r"(元|[一二三四五六七八九十]{1,3})年", rest)
+                    if m and year_number(m.group(1)):
+                        era_id, year, certainty = names[name], year_number(m.group(1)), "明記"
+                break
+        if era_id and year is not None:
+            a = con.execute("SELECT * FROM eras WHERE id = ?", (era_id,)).fetchone()
+            if not 1 <= year <= a["end_year"] - a["start_year"] + 1:
+                raise DataError("出来事 %s：%s に %d 年は無い" % (e["id"], a["name"], year))
+        con.execute(
+            "UPDATE events SET era_id = ?, era_year = ?, date_certainty = ?, date_reason = ? "
+            "WHERE id = ? AND review = ?",  # 保護されて入らなかった出来事には触らない
+            (era_id, year, certainty, reason, e["id"], e.get("review") or records.get("review")))
+
+
+def western(era, year: Optional[int]) -> str:
+    """年号と年から、西暦の書き方を作る。年が無ければ年号の範囲。"""
+    if year is None:
+        if era["start_year"] == era["end_year"]:
+            return "西暦%d年" % era["start_year"]
+        return "西暦%d〜%d年" % (era["start_year"], era["end_year"])
+    return "西暦%d年" % (era["start_year"] + year - 1)
+
+
 def load_notes(con, records: dict, default_review: Optional[str] = None) -> List[str]:
     """メモを入れる。指す先の記録があることを確かめるので、記録を全部入れた後に呼ぶ。"""
     report: List[str] = []
@@ -391,7 +496,10 @@ def load_all(path: Path, data_dir: Path = DATA_DIR, sources_dir: Path = SOURCES_
         files = [json.loads(f.read_text(encoding="utf-8")) for f in sorted(Path(data_dir).glob("*.json"))]
         for records in files:
             report += load_records(con, records, volumes)
-        for records in files:  # 登場とメモは、指す先の記録が全部入ってから
+        for records in files:  # 年号は、根拠が入ってから
+            report += load_eras(con, records)
+        for records in files:  # 時の読み・登場・メモは、指す先の記録が全部入ってから
+            load_dates(con, records)
             load_mentions(con, records)
             report += load_notes(con, records)
         con.commit()
