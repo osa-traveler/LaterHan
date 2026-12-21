@@ -1,0 +1,10 @@
+.DS_Store
+
+# 手元だけの設定
+.env
+.env.*
+
+# Python のキャッシュと仮想環境
+__pycache__/
+*.pyc
+.venv/
