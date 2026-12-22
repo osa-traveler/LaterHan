@@ -374,7 +374,7 @@ class DatabaseTest(unittest.TestCase):
         years = [int(m) for m in __import__("re").findall(r"^西暦(\d+)年", out, flags=8)]
         n = self.con.execute("SELECT COUNT(*) FROM events WHERE kind = '制度' "
                              "OR (kind = '詔命' AND category IS NOT NULL)").fetchone()[0]
-        self.assertEqual(len(years), n)
+        self.assertEqual(len(years) + out.count("\n年不明 "), n)  # 年の読めないものは末に並ぶ
         self.assertEqual(years, sorted(years))
         # 順帝の陽嘉元年の、孝廉の年齢の限りは西暦132年
         self.assertRegex(out, r"西暦132年 陽嘉元年 辛夘 順帝 制度（孝廉） ed-e\d+")
@@ -382,6 +382,45 @@ class DatabaseTest(unittest.TestCase):
         only = self.run_cli("edicts", "孝廉", "--full")
         self.assertIn("緣邊郡口十萬以上歲舉孝廉一人", only)
         self.assertNotIn("鴻都門", only)
+
+    def test_duplicate_ids_are_rejected(self):
+        files = [{"passages": [{"id": "x-p1"}]}, {"passages": [{"id": "x-p1"}]}]
+        with self.assertRaises(db.DataError):
+            db.check_unique_ids(files)
+        db.check_unique_ids([{"passages": [{"id": "x-p1"}], "events": [{"id": "x-p1"}]}])  # 種類が違えば別
+
+    def test_rules_outside_annals_and_zuo_xiong(self):
+        # 内郡の孝廉の人口比は丁鴻伝、茂才の決まりは百官志の注
+        out = self.run_cli("edicts", "--full")
+        self.assertIn("自今郡國率二十萬口嵗舉孝廉一人", out)
+        self.assertRegex(out, r"西暦36年 建武12年 建武十二年八月乙未 光武帝 制度（茂才） ex-e02")
+        self.assertIn("［注・漢官目錄］", out)
+        # 左雄伝の陽嘉二年の記事に、胡廣（免）と李膺（郎中）が出る
+        roles = {r["person_id"]: r["role"] for r in self.con.execute(
+            "SELECT person_id, role FROM event_participants WHERE event_id = 'zx-e10' AND person_id IS NOT NULL")}
+        self.assertEqual(roles["hu-guang"], "免じられた者")
+        self.assertEqual(roles["li-ying"], "郎中に拝された者")
+        # 李膺の孝廉は、原文に年が無く、左雄伝から陽嘉二年と読む
+        e = self.con.execute("SELECT date_original, era_year, date_certainty FROM events WHERE id = 'ly-e05'").fetchone()
+        self.assertEqual(tuple(e), ("初", 2, "文脈"))
+
+    def test_edicts_for_person(self):
+        out = self.run_cli("edicts", "--for", "李膺")
+        self.assertIn("ly-e05 西暦133年", out)
+        self.assertIn("決まり：西暦132年", out)
+        self.assertIn("zx-e09", out)
+        self.assertIn("年が読めず、当てられないもの：ly-e06", out)
+
+    def test_patrons_lists_from_the_recommending_side(self):
+        out = self.run_cli("patrons", "胡廣")
+        self.assertIn("辟した → 李膺", out)
+        self.assertIn("挙げた → 李咸", out)
+        self.assertNotIn("## 李固", out)
+        # 挙げた側は、関わった者の人物で引く（出来事の本人と取り違えない）
+        whole = self.run_cli("patrons", "--brief")
+        self.assertRegex(whole, r"## 魏文帝 1 件\n  徴した → 楊彪")
+        n = int(__import__("re").search(r"(\d+) 者、(\d+) 件", whole).group(2))
+        self.assertEqual(n, whole.count(" → "))
 
     def test_eunuchs_and_recluse(self):
         # 蔡倫は、清河孝王慶傳に取り調べの役で出る

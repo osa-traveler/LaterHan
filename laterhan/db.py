@@ -511,6 +511,17 @@ def load_mentions(con, records: dict) -> None:
         _identify(con, m["passage"], m["name"], m["person"], m)
 
 
+def check_unique_ids(files: List[dict]) -> None:
+    """記録の番号が、ファイルの中でも間でも重なっていないことを確かめる。重なると、後のものが前のものを黙って置き換える。"""
+    for key in ("passages", "events", "relations", "notes"):
+        seen = set()
+        for records in files:
+            for r in records.get(key, []):
+                if r["id"] in seen:
+                    raise DataError("番号が重なっている（%s）: %s" % (key, r["id"]))
+                seen.add(r["id"])
+
+
 def load_all(path: Path, data_dir: Path = DATA_DIR, sources_dir: Path = SOURCES_DIR) -> List[str]:
     """sources/ と data/*.json を全部入れる。失敗したら何も入れない。"""
     volumes = load_volumes(sources_dir)
@@ -521,6 +532,7 @@ def load_all(path: Path, data_dir: Path = DATA_DIR, sources_dir: Path = SOURCES_
         con.execute("PRAGMA defer_foreign_keys = ON")  # ファイルの順によらず入れる
         load_sources(con, sources_dir)
         files = [json.loads(f.read_text(encoding="utf-8")) for f in sorted(Path(data_dir).glob("*.json"))]
+        check_unique_ids(files)
         for records in files:
             load_kinds(con, records)
             report += load_records(con, records, volumes)

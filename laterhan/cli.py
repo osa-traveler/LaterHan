@@ -301,19 +301,64 @@ def cmd_kinds(con, args) -> None:
     print("\n%d 種類、%d 件" % (len(rows), sum(r["n"] for r in rows)))
 
 
+EDICT_SQL = (
+    "SELECT e.*, p.name AS person_name, r.name AS era_name, r.start_year + COALESCE(e.era_year, 1) - 1 AS west "
+    "FROM events e JOIN persons p ON p.id = e.person_id LEFT JOIN eras r ON r.id = e.era_id "
+    "WHERE e.kind = '制度' OR (e.kind = '詔命' AND e.category IS NOT NULL) "
+    "ORDER BY west IS NULL, west, e.rowid")
+# 登用の入口に当たる種類。年表と当てるのは、これらのうち年の読めるもの。
+ENTRY_KINDS = ("推薦", "試験", "辟召", "徴召", "招聘")
+
+
+def edict_line(e) -> str:
+    year = "%s%s年" % (e["era_name"], "元" if e["era_year"] == 1 else e["era_year"]) if e["era_year"] else "年不明"
+    return "%s %s %s %s（%s） %s" % (year, e["date_original"] or "", e["person_name"], e["kind"], e["category"] or "-", e["id"])
+
+
+def cmd_edicts_for(con, person) -> None:
+    """人物の、登用の入口の出来事に、同じ年・前の年の詔と、そのとき効いていた決まりを当てる。"""
+    edicts = [e for e in con.execute(EDICT_SQL) if e["west"] and e["era_year"]]
+    print("# %s（%s）の登用と、そのときの詔・制度" % (person["name"], person["id"]))
+    print("年の読める出来事だけを当てる。同じ年と前の年の詔、同じ科目でそれまでに出た最後の決まりを並べる。"
+          "並ぶのは年が近いというだけで、その詔による挙だと史料が書いているとは限らない。\n")
+    shown = 0
+    rows = con.execute(
+        "SELECT e.*, r.name AS era_name, r.start_year + e.era_year - 1 AS west FROM events e "
+        "LEFT JOIN eras r ON r.id = e.era_id WHERE e.person_id = ? AND e.kind IN (%s) ORDER BY e.seq"
+        % ",".join("?" * len(ENTRY_KINDS)), (person["id"],) + ENTRY_KINDS).fetchall()
+    for e in rows:
+        if not e["west"]:
+            continue
+        shown += 1
+        print("%s 西暦%d年 %s" % (e["id"], e["west"], event_head(con, e).split(" ", 1)[1]))
+        print("    " + e["summary"])
+        near = [x for x in edicts if x["kind"] == "詔命" and e["west"] - 1 <= x["west"] <= e["west"]]
+        for x in near:
+            print("    詔：%s%s" % (edict_line(x), "【同じ科目】" if e["category"] and x["category"] == e["category"] else ""))
+        rules = [x for x in edicts if x["kind"] == "制度" and x["category"] == e["category"] and x["west"] <= e["west"]] if e["category"] else []
+        for x in rules[-2:]:
+            print("    決まり：西暦%d年 %s" % (x["west"], edict_line(x)))
+        if not near and not rules:
+            print("    （当たる詔・決まりは、年表に無い）")
+    undated = [e["id"] for e in rows if not e["west"]]
+    if not shown:
+        print("（年の読める出来事が無い）")
+    if undated:
+        print("\n年が読めず、当てられないもの：" + "、".join(undated))
+
+
 def cmd_edicts(con, args) -> None:
     """推薦を命じる詔（詔命で科目のあるもの）と、制度の記事を、年の順に並べる。"""
-    rows = con.execute(
-        "SELECT e.*, p.name AS person_name, r.name AS era_name, r.start_year + COALESCE(e.era_year, 1) - 1 AS west "
-        "FROM events e JOIN persons p ON p.id = e.person_id LEFT JOIN eras r ON r.id = e.era_id "
-        "WHERE e.kind = '制度' OR (e.kind = '詔命' AND e.category IS NOT NULL) "
-        "ORDER BY west IS NULL, west, e.rowid").fetchall()
+    if args.person:
+        cmd_edicts_for(con, find_person(con, args.person))
+        return
+    rows = con.execute(EDICT_SQL).fetchall()
     if args.word:
         rows = [e for e in rows if args.word in (e["category"] or "") or args.word in e["summary"]]
         if not rows:
             raise SystemExit("当てはまる記事が無い: %s" % args.word)
     print("# 推薦を命じる詔と、選挙の制度の記事" + ("（%s）" % args.word if args.word else ""))
-    print("年の順。同じ年の中は、記録の順（紀の中での順）。西暦は年号の一覧（eras）から引いたもので、原文には無い。"
+    print("年の順。同じ年の中は記録の順で、月日の順とは限らない。本紀のほか、列伝と志の注の記事を含む。西暦は年号の一覧（eras）から引いたもので、原文には無い。"
           "年の終わりの月は、西暦では翌年に入ることがある。\n")
     for e in rows:
         if e["west"] and e["era_year"]:
@@ -333,6 +378,51 @@ def cmd_edicts(con, args) -> None:
     for e in rows:
         by[e["kind"]] = by.get(e["kind"], 0) + 1
     print("\n%d 件（%s）" % (len(rows), "、".join("%s %d" % kv for kv in sorted(by.items()))))
+
+
+# 人を挙げる・用いる側の役割（関わった者として書かれるもの）と、その出来事での本人の立場
+PATRON_ROLES = {"推薦者": "挙げた", "辟した者": "辟した", "徴した者": "徴した", "招聘者": "招いた", "招いた者": "招いた",
+                "発見者": "見いだした", "薦めさせた者": "薦めさせた", "用いた者": "用いた", "進言者": "用いるよう言った"}
+# 本人が挙げる側の出来事で、相手に当たる役割
+CLIENT_ROLES = ("被推薦者", "辟された者", "推し進められた者", "用いられた者")
+
+
+def cmd_patrons(con, args) -> None:
+    """だれが、だれを挙げ・辟し・徴し・薦めたかを、挙げた側から並べる。"""
+    acts = {}  # 挙げた側（人物番号か、未登録の名）→ [(動き, 相手, 出来事)]
+
+    def add(key, name, verb, target, e):
+        acts.setdefault((key, name), []).append((verb, target, e))
+
+    for x in con.execute(
+            "SELECT x.role, x.name AS written, x.person_id AS actor_id, a.name AS actor, e.*, s.name AS subject FROM event_participants x "
+            "JOIN events e ON e.id = x.event_id JOIN persons s ON s.id = e.person_id "
+            "LEFT JOIN persons a ON a.id = x.person_id WHERE x.role IN (%s) ORDER BY e.rowid"
+            % ",".join("?" * len(PATRON_ROLES)), tuple(PATRON_ROLES)):
+        add(x["actor_id"] or "未登録:" + x["written"], x["actor"] or x["written"], PATRON_ROLES[x["role"]], x["subject"], (x, True))
+    for x in con.execute(
+            "SELECT x.role, x.name AS target, e.*, s.name AS subject FROM event_participants x "
+            "JOIN events e ON e.id = x.event_id JOIN persons s ON s.id = e.person_id "
+            "WHERE x.role IN (%s) AND e.kind IN ('人物の推薦', '人選', '任用') ORDER BY e.rowid"
+            % ",".join("?" * len(CLIENT_ROLES)), CLIENT_ROLES):
+        add(x["person_id"], x["subject"], "薦めた・用いた", x["target"], (x, False))
+    if args.person:
+        person = find_person(con, args.person)
+        acts = {k: v for k, v in acts.items() if k[0] == person["id"]}
+        if not acts:
+            raise SystemExit("%s が人を挙げた・用いた記録は無い。" % person["name"])
+    print("# 人を挙げた側から見た一覧")
+    print("出来事の「関わった者」の役割（推薦者・辟した者・徴した者・発見者など）と、本人が人を薦めた出来事から拾う。"
+          "書かれた名のまま拾うので、「公卿」「州郡」のような集団も出る。（未登録）は人物として登録していない名。\n")
+    for (key, name), items in sorted(acts.items(), key=lambda kv: (-len(kv[1]), kv[0][1])):
+        print("## %s%s %d 件" % (name, "（未登録）" if str(key).startswith("未登録:") else "", len(items)))
+        for verb, target, (e, with_office) in items:
+            # 官名は、挙げられた側の出来事のときだけ出す（本人の出来事の官名は、本人のそのときの官）
+            what = e["kind"] + ("（%s）" % e["category"] if e["category"] else "") + (" " + e["office"] if e["office"] and with_office else "")
+            print("  %s → %s：%s [%s] %s" % (verb, target, what, e["layer"], e["id"]))
+            if not args.brief:
+                print("      " + e["summary"])
+    print("\n%d 者、%d 件" % (len(acts), sum(len(v) for v in acts.values())))
 
 
 def cmd_evidence(con, args) -> None:
@@ -449,6 +539,10 @@ def main(argv=None) -> int:
     p = sub.add_parser("edicts", help="推薦を命じる詔と、選挙の制度の年表")
     p.add_argument("word", nargs="?", help="科目か、要約に含まれる語")
     p.add_argument("--full", action="store_true", help="注記と根拠の原文を出す")
+    p.add_argument("--for", dest="person", help="人物の登用の出来事に、近い年の詔と決まりを当てる")
+    p = sub.add_parser("patrons", help="人を挙げた・用いた側から見た一覧")
+    p.add_argument("person", nargs="?")
+    p.add_argument("--brief", action="store_true", help="要約を出さない")
     args = parser.parse_args(argv)
 
     try:
@@ -468,7 +562,7 @@ def main(argv=None) -> int:
                 print("  保護: " + line)
             return 0
         con = db.connect(args.db)
-        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "check": cmd_check, "edicts": cmd_edicts}[args.command](con, args)
+        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "check": cmd_check, "edicts": cmd_edicts, "patrons": cmd_patrons}[args.command](con, args)
     except db.DataError as e:
         print("エラー: %s" % e, file=sys.stderr)
         return 1
