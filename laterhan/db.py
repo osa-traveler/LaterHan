@@ -304,6 +304,43 @@ def check_kinds(con) -> None:
             "%s（%s）" % (r["kind"], r["ids"]) for r in bad))
 
 
+def load_ties(con, records: dict) -> None:
+    """関わった者の役割と、関係の続柄の分類を入れる。"""
+    groups = records.get("tie_groups")
+    if not groups:
+        return
+    con.execute("DELETE FROM tie_kinds")
+    marks = records.get("tie_marks", {})
+    for seq, g in enumerate(groups, start=1):
+        for source, key in (("役割", "roles"), ("続柄", "relations")):
+            for name in g.get(key, []):
+                if con.execute("SELECT 1 FROM tie_kinds WHERE source = ? AND name = ?", (source, name)).fetchone():
+                    raise DataError("つながりの分類に二度出る（%s）: %s" % (source, name))
+                _upsert(con, "tie_kinds", {
+                    "source": source, "name": name, "grp": g["group"], "seq": seq,
+                    "living": 0 if source == "役割" and name in marks.get("not_living", []) else 1,
+                    "death": 1 if source == "役割" and name in marks.get("death", []) else 0})
+    for key, names in marks.items():
+        for name in names:
+            if not con.execute("SELECT 1 FROM tie_kinds WHERE source = '役割' AND name = ?", (name,)).fetchone():
+                raise DataError("つながりの印（%s）が、一覧に無い役割を指す: %s" % (key, name))
+
+
+def check_ties(con) -> None:
+    """一覧に無い役割・続柄があれば止める。足すときは data/ties.json に書く。"""
+    if not con.execute("SELECT 1 FROM tie_kinds").fetchone():
+        return  # 一覧を置いていないデータ（試験用など）では確かめない
+    for source, sql in (
+        ("役割", "SELECT role AS name, GROUP_CONCAT(event_id, ' ') AS ids FROM event_participants GROUP BY role"),
+        ("続柄", "SELECT kind AS name, GROUP_CONCAT(id, ' ') AS ids FROM relations GROUP BY kind"),
+    ):
+        known = {r["name"] for r in con.execute("SELECT name FROM tie_kinds WHERE source = ?", (source,))}
+        bad = [r for r in con.execute(sql) if r["name"] not in known]
+        if bad:
+            raise DataError("つながりの分類（data/ties.json）に無い%s: " % source + "、".join(
+                "%s（%s）" % (r["name"], r["ids"]) for r in bad))
+
+
 def load_eras(con, records: dict, default_review: Optional[str] = None) -> List[str]:
     """年号の一覧を入れる。根拠（本紀の記事）が入ってから呼ぶ。"""
     report: List[str] = []
@@ -536,8 +573,10 @@ def load_all(path: Path, data_dir: Path = DATA_DIR, sources_dir: Path = SOURCES_
         check_unique_ids(files)
         for records in files:
             load_kinds(con, records)
+            load_ties(con, records)
             report += load_records(con, records, volumes)
         check_kinds(con)
+        check_ties(con)
         for records in files:  # 年号は、根拠が入ってから
             report += load_eras(con, records)
         for records in files:  # 時の読み・登場・メモは、指す先の記録が全部入ってから

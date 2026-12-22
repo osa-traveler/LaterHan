@@ -12,7 +12,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from laterhan import cli, db
+from laterhan import cli, db, export
 from laterhan.wikitext import UnknownMarkup, build_volume, page_segments
 
 PAGE = (
@@ -506,6 +506,56 @@ class DatabaseTest(unittest.TestCase):
         self.assertIn("葉204b", out)
         out = self.run_cli("timeline", "李固")
         self.assertIn("「司𨽻益州並命郡舉孝廉辟司空掾皆不就」", out)
+
+
+    def test_ties_are_classified(self):
+        for source, sql in (("役割", "SELECT role FROM event_participants"), ("続柄", "SELECT kind FROM relations")):
+            self.assertEqual(self.con.execute(
+                "SELECT COUNT(*) FROM tie_kinds WHERE source = ? AND name NOT IN (%s)" % sql, (source,)).fetchone()[0], 0)
+        self.assertTrue(all(t["group"] for t in export.build(self.path)["ties"]))
+
+    def test_unclassified_role_stops(self):
+        self.con.execute("DELETE FROM tie_kinds WHERE name = '推薦者'")
+        try:
+            with self.assertRaisesRegex(db.DataError, "推薦者"):
+                db.check_ties(self.con)
+        finally:
+            self.con.rollback()
+
+    def test_viewer_data_points_to_existing_records(self):
+        data = export.build(self.path)
+        persons = {p["id"] for p in data["persons"]}
+        events = {e["id"] for e in data["events"]}
+        for t in data["ties"]:
+            self.assertTrue({t["a"], t["b"]} <= persons)
+            self.assertTrue(t["event"] in events if t["event"] else t["evidence"])
+        for e in data["events"]:
+            self.assertTrue(e["evidence"] and all(p in data["passages"] for p in e["evidence"]))
+
+    def test_spans_do_not_go_past_death(self):
+        spans = {p["id"]: p["span"] for p in export.build(self.path)["persons"]}
+        # 陳蕃は 168 年に死ぬ。189 年に名誉を戻された記録で、範囲を延ばさない
+        self.assertEqual((spans["chen-fan"]["last"], spans["chen-fan"]["death"]["year"]), (168, 168))
+        self.assertEqual(spans["dong-zhuo"]["death"], {"year": 192, "event": "dgz-e64"})
+        # 王允が董卓を誅した記事を、王允の死と取り違えない
+        self.assertEqual(spans["wang-yun"]["death"]["event"], "wy-e30")
+        for span in spans.values():
+            if span and span["death"]:
+                self.assertEqual(span["last"], span["death"]["year"])
+
+    def test_export_writes_site(self):
+        out = Path(self.tmp.name) / "site"
+        export.write_site(self.path, out)
+        export.write_site(self.path, out)  # 二度目は置き換える
+        self.assertTrue((out / "index.html").exists())
+        self.assertEqual(len(json.loads((out / "data.json").read_text(encoding="utf-8"))["events"]),
+                         self.con.execute("SELECT COUNT(*) FROM events").fetchone()[0])
+        other = Path(self.tmp.name) / "other"
+        other.mkdir()
+        (other / "x").write_text("x")
+        with self.assertRaises(db.DataError):  # 書き出し先でない場所は消さない
+            export.write_site(self.path, other)
+        self.assertTrue((other / "x").exists())
 
 
 if __name__ == "__main__":

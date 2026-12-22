@@ -32,8 +32,13 @@ python3 -m laterhan edicts          # 推薦を命じる詔と、選挙の制度
 python3 -m laterhan edicts --for 李膺  # 人物の登用の出来事に、近い年の詔と、そのときの決まりを当てる
 python3 -m laterhan patrons         # 人を挙げた・辟した・徴した・薦めた側から見た一覧（patrons 胡廣 で一人）
 python3 -m laterhan check 曹騰      # 影印と見比べるための一覧（ページごと。巻でも絞れる。--done で照合済み）
+python3 -m laterhan view            # ビューワを手元で開く（http://127.0.0.1:8025/。止めるのは Ctrl+C）
+python3 -m laterhan export          # ビューワを build/site/ に書き出す（置けばそのまま動く）
 python3 -m unittest discover -s tests -t .
 ```
+
+- ビューワ（`viewer/`）は、同じデータをいくつかの見方で見る画面。いまは「人の関係」と「人の年表」。選んだ人物と年は、ビューを切り替えても引き継ぐ。どこからでも根拠の原文に戻れる。ビューの足し方は [viewer/README.md](viewer/README.md)。
+- 関わった者の役割（「推薦者」「殺された者」など）と関係の続柄は、`data/ties.json` で分類する。一覧に無い書き方があれば、投入を止める。
 
 - 記録は `data/*.json` に書く。データベースはそこから作り直せる。人物ごとのファイルに、根拠の引用（`passages`）、出来事（`events`）、関係（`relations`）、メモ（`notes`）を置く。人物をまたぐメモは `data/themes.json` に置く。
 - ほかの伝に出てくる人は、同じ人物の番号で紐づく。史料での呼び方（「司徒胡廣」「廣」）と、それをだれと見なしたか（確かさ・理由）を分けて持つ。呼び方は根拠の引用の中に無ければ入らない。見なし方が誤りと分かったら取り消せる（出来事や引用は書き直さない）。
@@ -70,16 +75,17 @@ devlog/    作業の記録
 sources/   取ってきた底本の文字起こし（直さない）と、その出どころ
 data/      人物・根拠・出来事の記録、年号の一覧（手で書く。出どころは sources/ の引用）
 laterhan/  スキーマ、投入、照会のプログラム
+viewer/    ビューワ（素の JavaScript。ビルドは要らない）
 tools/     底本を取ってくる道具
 tests/     試験
-build/     データベース（作り直せる。git に入れない）
+build/     データベースと、書き出したビューワ（作り直せる。git に入れない）
 ```
 
 ## ライセンス
 
 | 対象 | ライセンス |
 |---|---|
-| プログラム（`laterhan/`・`tools/`・`tests/`） | MIT（[LICENSE](LICENSE)） |
+| プログラム（`laterhan/`・`viewer/`・`tools/`・`tests/`） | MIT（[LICENSE](LICENSE)） |
 | 記録と文書（`data/`・`Docs/`・`devlog/`・各 README） | CC BY 4.0（[data/LICENSE](data/LICENSE)）。使うときは「LaterHan（osa-traveler）」とこのリポジトリの場所を示す |
 | 取ってきた底本（`sources/`） | 対象外。出どころの条件に従う（[sources/README.md](sources/README.md)） |
 
@@ -89,7 +95,7 @@ build/     データベース（作り直せる。git に入れない）
 
 | 場所 | 中身 | 大きさの目安 | 消したあと |
 |---|---|---|---|
-| `build/` | `sources/` と `data/` から作ったデータベース | 2MB ほど | `python3 -m laterhan init` と `load` で作り直せる。ネットは要らない |
+| `build/` | `sources/` と `data/` から作ったデータベースと、書き出したビューワ（`build/site/`） | 4MB ほど | `python3 -m laterhan init` と `load`、`export` で作り直せる。ネットは要らない |
 
 消し方：`rm -rf build`
 

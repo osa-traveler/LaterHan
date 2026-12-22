@@ -12,13 +12,15 @@
   python3 -m laterhan eras [延熹]        年号と西暦の一覧（名を付けると根拠も）
   python3 -m laterhan check [曹騰|108]    影印と見比べるための一覧（ページごと。--done で照合済み）
   python3 -m laterhan kinds [官歴]       出来事の種類と分類、件数（分類か種類を付けると出来事も）
+  python3 -m laterhan view               ビューワを開く（http://127.0.0.1:8025/。止めるのは Ctrl+C）
+  python3 -m laterhan export             ビューワを build/site/ に書き出す（置けばそのまま動く）
 """
 
 import argparse
 import sys
 from pathlib import Path
 
-from . import db
+from . import db, export
 
 
 def find_person(con, key: str):
@@ -549,6 +551,10 @@ def main(argv=None) -> int:
     p = sub.add_parser("patrons", help="人を挙げた・用いた側から見た一覧")
     p.add_argument("person", nargs="?")
     p.add_argument("--brief", action="store_true", help="要約を出さない")
+    p = sub.add_parser("view", help="ビューワを手元で開く")
+    p.add_argument("--port", type=int, default=8025)
+    p = sub.add_parser("export", help="ビューワを、置けばそのまま動くファイルに書き出す")
+    p.add_argument("out", nargs="?", type=Path, default=export.DEFAULT_OUT)
     args = parser.parse_args(argv)
 
     try:
@@ -566,6 +572,13 @@ def main(argv=None) -> int:
             print("投入した: " + "、".join(counts))
             for line in report:
                 print("  保護: " + line)
+            return 0
+        if args.command == "view":
+            export.serve(args.db, args.port)
+            return 0
+        if args.command == "export":
+            export.write_site(args.db, args.out)
+            print("書き出した: %s" % args.out)
             return 0
         con = db.connect(args.db)
         {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "check": cmd_check, "edicts": cmd_edicts, "patrons": cmd_patrons}[args.command](con, args)

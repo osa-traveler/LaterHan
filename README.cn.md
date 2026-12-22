@@ -30,6 +30,8 @@ python3 -m laterhan edicts          # 命令荐举的诏书与选举制度的记
 python3 -m laterhan edicts --for 李膺  # 把某人入仕的记事与邻近年份的诏书、当时有效的制度对照
 python3 -m laterhan patrons         # 从荐举、辟召、征召一方列出“谁举了谁”（patrons 胡廣 只看一人）
 python3 -m laterhan check 曹騰      # 供与影印本逐页核对的清单（也可按卷筛选；--done 列出已核对者）
+python3 -m laterhan view            # 在本机打开浏览界面（http://127.0.0.1:8025/，按 Ctrl+C 停止）
+python3 -m laterhan export          # 将浏览界面以静态文件导出到 build/site/
 python3 -m unittest discover -s tests -t .
 ```
 
@@ -67,16 +69,17 @@ devlog/    工作记录
 sources/   取得的底本录文（不作改动）及其来源
 data/      人物、依据、事件的记录（手工编写，引文出自 sources/）
 laterhan/  数据库结构、导入与查询程序
+viewer/    浏览界面（纯 JavaScript，无需构建；人物关系、人物年表）
 tools/     取得底本的脚本
 tests/     测试
-build/     数据库（可重建，不纳入 git）
+build/     数据库与导出的浏览界面（可重建，不纳入 git）
 ```
 
 ## 许可
 
 | 对象 | 许可 |
 |---|---|
-| 程序（`laterhan/`、`tools/`、`tests/`） | MIT（[LICENSE](LICENSE)） |
+| 程序（`laterhan/`、`viewer/`、`tools/`、`tests/`） | MIT（[LICENSE](LICENSE)） |
 | 记录与文档（`data/`、`Docs/`、`devlog/`、各 README） | CC BY 4.0（[data/LICENSE](data/LICENSE)）。使用时请注明「LaterHan（osa-traveler）」及本仓库的地址 |
 | 取得的底本（`sources/`） | 不在上述许可之内，依其来源的条件（[sources/README.md](sources/README.md)） |
 

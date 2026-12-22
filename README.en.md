@@ -30,6 +30,8 @@ python3 -m laterhan edicts          # edicts ordering recommendations and entrie
 python3 -m laterhan edicts --for 李膺  # set a person's recruitment events beside the edicts of nearby years and the rules then in force
 python3 -m laterhan patrons         # who recommended, summoned or put forward whom, listed by the recommending side (patrons 胡廣 for one person)
 python3 -m laterhan check 曹騰      # checklist for comparing quotations with the facsimile, page by page (a chapter number also works; --done lists those already compared)
+python3 -m laterhan view            # open the viewer locally (http://127.0.0.1:8025/; Ctrl+C to stop)
+python3 -m laterhan export          # write the viewer to build/site/ as static files
 python3 -m unittest discover -s tests -t .
 ```
 
@@ -67,16 +69,17 @@ devlog/    work log
 sources/   transcriptions of the base text as retrieved (never edited), with their provenance
 data/      records of people, passages and events (written by hand; quotations come from sources/)
 laterhan/  schema, loader and query commands
+viewer/    viewer in plain JavaScript, no build step (relations between people; timeline of people)
 tools/     script that fetches the base text
 tests/     tests
-build/     database (rebuildable; not in git)
+build/     database and exported viewer (rebuildable; not in git)
 ```
 
 ## License
 
 | Covers | License |
 |---|---|
-| Programs (`laterhan/`, `tools/`, `tests/`) | MIT ([LICENSE](LICENSE)) |
+| Programs (`laterhan/`, `viewer/`, `tools/`, `tests/`) | MIT ([LICENSE](LICENSE)) |
 | Records and documents (`data/`, `Docs/`, `devlog/`, READMEs) | CC BY 4.0 ([data/LICENSE](data/LICENSE)). Credit "LaterHan (osa-traveler)" and give the location of this repository |
 | Retrieved base text (`sources/`) | Not covered. It follows the terms of its origin ([sources/README.md](sources/README.md)) |
 

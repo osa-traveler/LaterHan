@@ -1,0 +1,199 @@
+"""ビューワ（viewer/）のためのデータを作り、手元で開くか、ファイルに書き出す。
+
+データベースは読むだけ。ここで作るもの（つながりの束、記録に出る範囲）は見るためのもので、記録には戻さない。
+"""
+
+import http.server
+import json
+import shutil
+from pathlib import Path
+
+from . import db
+
+VIEWER_DIR = db.ROOT / "viewer"
+DEFAULT_OUT = db.ROOT / "build" / "site"
+
+# 本人が死んだあとのことを書く種類。本人が生きていた証しにはしない。
+POSTHUMOUS_KINDS = {"葬送", "遺跡", "顕彰"}
+
+
+def _rows(con, sql, *args):
+    return [dict(r) for r in con.execute(sql, args)]
+
+
+def _events(con) -> list:
+    eras = {r["id"]: r for r in con.execute("SELECT * FROM eras")}
+    parts, evidence = {}, {}
+    for r in con.execute("SELECT * FROM event_participants ORDER BY rowid"):
+        parts.setdefault(r["event_id"], []).append({"role": r["role"], "name": r["name"], "person": r["person_id"]})
+    for r in con.execute("SELECT x.* FROM event_evidence x JOIN passages p ON p.id = x.passage_id "
+                         "ORDER BY p.layer DESC, p.char_offset"):
+        evidence.setdefault(r["event_id"], []).append(r["passage_id"])
+    out = []
+    for e in con.execute("SELECT e.*, k.grp FROM events e LEFT JOIN event_kinds k ON k.kind = e.kind "
+                         "ORDER BY e.person_id, e.seq, e.id"):
+        era = eras.get(e["era_id"])
+        year = era["start_year"] + e["era_year"] - 1 if era and e["era_year"] is not None else None
+        read = None
+        if era:
+            read = era["name"] + (("元" if e["era_year"] == 1 else str(e["era_year"])) + "年" if e["era_year"] else "年間")
+        out.append({
+            "id": e["id"], "person": e["person_id"], "kind": e["kind"], "group": e["grp"],
+            "category": e["category"], "office": e["office"],
+            "date": e["date_original"], "year": year, "era": read,
+            "dateCertainty": e["date_certainty"], "dateReason": e["date_reason"],
+            "layer": e["layer"], "certainty": e["certainty"], "summary": e["summary"], "note": e["note"],
+            "review": e["review"], "participants": parts.get(e["id"], []), "evidence": evidence.get(e["id"], []),
+        })
+    return out
+
+
+def _ties(con, events: list) -> list:
+    """人と人のつながり。a は記録の主、b は関わった者（続柄なら、a から見た b の続柄）。
+
+    同じ記録に関わった者どうし（b と b）は、つながりにしない。
+    """
+    kinds = {(r["source"], r["name"]): r["grp"] for r in con.execute("SELECT * FROM tie_kinds")}
+    out = []
+    for r in con.execute("SELECT * FROM relations ORDER BY id"):
+        out.append({"a": r["person_id"], "b": r["other_id"], "source": "続柄", "label": r["kind"],
+                    "group": kinds.get(("続柄", r["kind"])), "year": None, "event": None, "note": r["note"],
+                    "evidence": [x["passage_id"] for x in con.execute(
+                        "SELECT passage_id FROM relation_evidence WHERE relation_id = ?", (r["id"],))]})
+    for e in events:
+        for p in e["participants"]:
+            if p["person"] and p["person"] != e["person"]:
+                out.append({"a": e["person"], "b": p["person"], "source": "役割", "label": p["role"],
+                            "group": kinds.get(("役割", p["role"])), "year": e["year"], "event": e["id"],
+                            "note": None, "evidence": []})
+    return out
+
+
+def _spans(con, events: list) -> dict:
+    """人物ごとの、年の分かる記録に出る範囲と、没年。生年は計算しない。
+
+    範囲は「その間は生きていた」と読める記録だけから作る。没年のあとの記録（追贈、名誉の回復など）と、
+    生きていたとは限らない役割（前任など）は除く。没年は、死の記事か、殺された者として書かれた記録から取る。
+    """
+    marks = {r["name"]: r for r in con.execute("SELECT * FROM tie_kinds WHERE source = '役割'")}
+    deaths, years, own_death = {}, {}, set()  # own_death：本人の死の記事の番号
+    for e in events:
+        if e["year"] is None:
+            continue
+        if e["kind"] == "死":
+            deaths.setdefault(e["person"], []).insert(0, (e["year"], e["id"]))  # 本人の記録を先にする
+            own_death.add(e["id"])
+        if e["kind"] not in POSTHUMOUS_KINDS:
+            years.setdefault(e["person"], []).append((e["year"], e["id"]))
+        for p in e["participants"]:
+            mark = marks.get(p["role"])
+            if not p["person"]:
+                continue
+            if mark and mark["death"]:
+                deaths.setdefault(p["person"], []).append((e["year"], e["id"]))
+            if not mark or mark["living"]:
+                years.setdefault(p["person"], []).append((e["year"], e["id"]))
+    for e in events:  # 本人の伝に、同じ年に誅された記事があれば、没年の根拠はそちらを指す
+        if e["kind"] == "誅" and e["year"] is not None and e["person"] in deaths:
+            first = deaths[e["person"]][0]
+            if first[0] == e["year"] and first[1] not in own_death:
+                deaths[e["person"]].insert(0, (e["year"], e["id"]))
+                own_death.add(e["id"])
+    out = {}
+    for pid in set(years) | set(deaths):
+        death = deaths.get(pid, [None])[0]
+        points = sorted({y for y, _ in years.get(pid, []) if not death or y <= death[0]} | ({death[0]} if death else set()))
+        if points:
+            out[pid] = {"first": points[0], "last": points[-1], "years": points,
+                        "death": {"year": death[0], "event": death[1]} if death else None}
+    return out
+
+
+def build(path: Path) -> dict:
+    """ビューワに渡すデータ。どのビューもこれだけを読む。"""
+    con = db.connect(path)
+    try:
+        if not con.execute("SELECT 1 FROM sqlite_master WHERE name = 'tie_kinds'").fetchone():
+            raise db.DataError("データベースが古い。init --force と load で作り直す。")
+        events = _events(con)
+        spans = _spans(con, events)
+        names, surveyed = {}, {r["person_id"] for r in con.execute("SELECT person_id FROM surveys")}
+        for r in con.execute("SELECT * FROM person_names ORDER BY rowid"):
+            names.setdefault(r["person_id"], []).append({"name": r["name"], "kind": r["kind"]})
+        return {
+            "persons": [{"id": p["id"], "name": p["name"], "note": p["note"], "names": names.get(p["id"], []),
+                         "surveyed": p["id"] in surveyed, "span": spans.get(p["id"])}
+                        for p in con.execute("SELECT * FROM persons ORDER BY id")],
+            "events": events,
+            "ties": _ties(con, events),
+            "tieGroups": [r["grp"] for r in con.execute("SELECT grp FROM tie_kinds GROUP BY grp ORDER BY MIN(seq)")],
+            "eras": _rows(con, "SELECT id, name, start_year AS start, end_year AS end FROM eras ORDER BY seq"),
+            "passages": {p["id"]: {
+                "quote": p["quote"], "juan": p["juan"], "common": p["juan_common"], "biography": p["biography"],
+                "layer": p["layer"], "work": p["cited_work"], "leaf": p["leaf_from"], "url": p["url"],
+                "checked": bool(p["scan_checked"])} for p in con.execute("SELECT * FROM passages")},
+            "sources": _rows(con, "SELECT title, edition, site, url, license FROM sources"),
+        }
+    finally:
+        con.close()
+
+
+def to_json(data: dict) -> bytes:
+    return json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+
+
+def write_site(path: Path, out: Path) -> None:
+    """viewer/ と data.json を out に置く。前に書き出したものだけを置き換える。"""
+    data = to_json(build(path))
+    out = Path(out)
+    if out.exists():
+        if any(out.iterdir()) and not (out / "data.json").exists():
+            raise db.DataError("%s は書き出し先ではないらしい（data.json が無い）。空の場所を指す。" % out)
+        shutil.rmtree(out)
+    shutil.copytree(VIEWER_DIR, out, ignore=shutil.ignore_patterns("*.md", ".*"))
+    (out / "data.json").write_bytes(data)
+
+
+def make_server(path: Path, port: int) -> http.server.ThreadingHTTPServer:
+    class Handler(http.server.SimpleHTTPRequestHandler):
+        def __init__(self, *args, **kwargs):
+            super().__init__(*args, directory=str(VIEWER_DIR), **kwargs)
+
+        def do_GET(self):
+            if self.path.split("?")[0] != "/data.json":
+                return super().do_GET()
+            try:  # 開くたびに作る。load し直したら、再読み込みで新しくなる
+                body, status, kind = to_json(build(path)), 200, "application/json"
+            except Exception as e:
+                body, status, kind = str(e).encode("utf-8"), 500, "text/plain"
+            self.send_response(status)
+            self.send_header("Content-Type", kind + "; charset=utf-8")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
+        def end_headers(self):
+            self.send_header("Cache-Control", "no-store")
+            super().end_headers()
+
+        def log_message(self, *args):
+            pass
+
+    class Server(http.server.ThreadingHTTPServer):
+        request_queue_size = 64  # 既定の 5 では、ブラウザが同時に開く接続があふれて止まることがある
+
+    return Server(("127.0.0.1", port), Handler)  # この Mac からだけ見える
+
+
+def serve(path: Path, port: int) -> None:
+    try:
+        server = make_server(path, port)
+    except OSError as e:
+        raise db.DataError("ポート %d で開けない（%s）。--port で変える。" % (port, e.strerror))
+    print("開いた: http://127.0.0.1:%d/（止めるのは Ctrl+C）" % port, flush=True)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        print()
+    finally:
+        server.server_close()

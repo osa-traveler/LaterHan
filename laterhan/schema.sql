@@ -190,6 +190,18 @@ CREATE TABLE IF NOT EXISTS event_kinds (
     note TEXT               -- どういう記事に付けるか
 );
 
+-- 人のつながりの分類。関わった者の役割（event_participants.role）と、関係の続柄（relations.kind）を、
+-- 見るためのまとまりに分ける。一覧は data/ties.json。役割と続柄の書き方そのものは変えない。
+CREATE TABLE IF NOT EXISTS tie_kinds (
+    source TEXT NOT NULL CHECK (source IN ('役割', '続柄')),
+    name   TEXT NOT NULL,
+    grp    TEXT NOT NULL,              -- 分類（血縁・婚姻、登用 など）
+    seq    INTEGER NOT NULL,           -- 分類の順
+    living INTEGER NOT NULL DEFAULT 1, -- 0：その記録の時に生きていたとは限らない役割（前任、編者 など）
+    death  INTEGER NOT NULL DEFAULT 0, -- 1：その記録で死んだと書かれる役割（殺された者 など）
+    PRIMARY KEY (source, name)
+);
+
 -- 年号の一覧。出来事の「時」を西暦に引き当てるための別表。出来事の原文の書き方は変えない。
 -- 西暦は本文からは出ない。start_year・end_year は basis に書いた出どころによる。
 -- 根拠（era_evidence）は、本紀の改元・元年の記事。年号があったことと、改元の月日までを支える。
