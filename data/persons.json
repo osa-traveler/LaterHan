@@ -281,7 +281,7 @@
   {"id": "zhao-jin", "name": "趙津", "note": "晉陽の人。宦者。小黄門。王允に殺された。"},
   {"id": "deng-sheng", "name": "鄧盛", "note": "刺史。王允を別駕從事に辟した。"},
   {"id": "shisun-rui", "name": "士孫瑞", "names": [{"name": "君䇿", "kind": "字"}], "note": "扶風の人。王允とともに董卓を謀った。"},
-  {"id": "lv-bu", "name": "吕布", "note": "董卓の将。董卓を刺した。本人の伝は未調査。"},
+  {"id": "lv-bu", "name": "吕布", "names": [{"name": "奉先", "kind": "字"}, {"name": "呂布", "kind": "底本の別の表記"}], "note": "五原九原の人。董卓を刺した。伝は劉袁呂列傳（底本の巻105、通行の巻75）。"},
   {"id": "li-jue", "name": "李傕", "note": "董卓の部曲の将。長安を陥とした。"},
   {"id": "zhao-jian", "name": "趙戩", "names": [{"name": "叔茂", "kind": "字"}], "note": "長陵の人。王允の故吏。平陵令。"},
   {"id": "zhang-huan", "name": "張奐", "note": "中郎將。董卓の上官。本人の伝は未調査。"},
@@ -308,6 +308,17 @@
   {"id": "fan-chou", "name": "樊稠", "note": "董卓の部曲の将。李傕に殺された。"},
   {"id": "zhang-ji-jiang", "name": "張濟", "note": "董卓の部曲の将。鎭東将軍。司空の張濟（zhang-ji）とは別の人。"},
   {"id": "jia-xu", "name": "賈詡", "note": "武威の人。李傕の軍にいた。本人の伝は未調査。"},
-  {"id": "duan-wei", "name": "段煨", "note": "中郎将。李傕を討った。"}
+  {"id": "duan-wei", "name": "段煨", "note": "中郎将。李傕を討った。"},
+  {"id": "zhang-yang", "name": "張楊", "names": [{"name": "稚叔", "kind": "字（注の魏志）"}], "note": "雲中の人（注の魏志）。河内に拠った。大司馬。"},
+  {"id": "zhang-yan", "name": "張燕", "note": "常山で袁紹・呂布と戦った。"},
+  {"id": "zhang-miao", "name": "張邈", "names": [{"name": "孟卓", "kind": "字"}], "note": "東平の人。陳留太守。伝は呂布伝の中にある（底本の巻105、通行の巻75）。"},
+  {"id": "zhang-chao", "name": "張超", "note": "張邈の弟。姓は文脈から補った。"},
+  {"id": "chen-gong", "name": "陳宮", "names": [{"name": "公臺", "kind": "字"}, {"name": "陳宫", "kind": "底本の別の表記"}], "note": "東郡の人。曹操の将から呂布に従った。"},
+  {"id": "liu-bei", "name": "劉備", "names": [{"name": "𤣥德", "kind": "字"}], "note": "徐州を領した。呂布伝に出る。本人の伝は未調査。"},
+  {"id": "chen-deng", "name": "陳登", "note": "陳珪の子。廣陵太守。"},
+  {"id": "gao-shun", "name": "高順", "names": [{"name": "髙順", "kind": "検索用（異体字）"}], "note": "呂布の督将。"},
+  {"id": "hou-cheng", "name": "侯成", "note": "呂布の将。背いて曹操に降った。"},
+  {"id": "han-xian", "name": "韓暹", "note": "もと白波の帥。獻帝の東帰を助けた。"},
+  {"id": "yang-feng-jiang", "name": "楊奉", "note": "もと白波の帥で李傕の将。獻帝の東帰を助けた。楊震の子の楊奉（yang-feng）とは別の人。"}
  ]
 }

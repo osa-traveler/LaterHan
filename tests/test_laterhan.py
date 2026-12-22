@@ -486,6 +486,13 @@ class DatabaseTest(unittest.TestCase):
         # 伍瓊と伍孚は、決めずに別の人のまま置く
         self.assertIn("dgz-q01", self.run_cli("notes", "伍孚", "--brief"))
 
+    def test_lv_bu(self):
+        # 底本は「吕布」と「呂布」の両方で書く。どちらでも同じ人が引ける
+        self.assertEqual(self.run_cli("timeline", "呂布", "--brief"), self.run_cli("timeline", "吕布", "--brief"))
+        # 楊震の子の楊奉と、李傕の将だった楊奉は別の人
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM persons WHERE name = '楊奉'").fetchone()[0], 2)
+        self.assertEqual(self.con.execute("SELECT status FROM notes WHERE id = 'dgz-q06'").fetchone()[0], "済み")
+
     def test_note_at_end_of_biography_belongs_to_it(self):
         # 伝の末の字に付く注は、次の伝の見出しの位置と重なるが、前の伝のもの
         p = {"id": "x", "layer": "注", "quote": "君公明易為郎"}
