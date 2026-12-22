@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "龎公傳"},
+ "passages": [
+  {"id": "pg-p01", "layer": "本文", "quote": "龎公者南郡襄陽人也居峴山之南未嘗入城府夫妻相敬如賔"},
+  {"id": "pg-p02", "layer": "本文", "quote": "荆州刺史劉表數延請不能屈乃就候之曰夫保全一身孰若保全天下乎"},
+  {"id": "pg-p03", "layer": "本文", "quote": "龎公笑曰鴻鵠巢於高林之上暮而得所棲黿鼉穴於深淵之下夕而得所宿夫趣舎行止亦人之巢穴也且各得其棲宿而已天下非所保也"},
+  {"id": "pg-p04", "layer": "本文", "quote": "因釋耕於壟上而妻子耘於前表指而問曰先生苦居畎畝而不肯官祿後世何以遺子孫乎"},
+  {"id": "pg-p05", "layer": "本文", "quote": "龎公曰世人皆遺之以危今獨遺之以安雖所遺不同未為無所遺也表歎息而去"},
+  {"id": "pg-p06", "layer": "本文", "quote": "後遂携其妻子登鹿門山因采藥不反"},
+  {"id": "pg-n01", "layer": "注", "cited_work": "襄陽記", "quote": "諸葛孔明每至德公家獨拜牀下德公初不令止"},
+  {"id": "pg-n02", "layer": "注", "cited_work": "襄陽記", "quote": "司馬德操嘗詣德公値其渡沔上先人墓德操徑入其室呼德公妻子使速作黍徐元直向云當來就我與德公談"},
+  {"id": "pg-n03", "layer": "注", "cited_work": "襄陽記", "quote": "德操年小德公十歲兄事之呼作龎公故俗人遂謂龎公是德公名非也"},
+  {"id": "pg-n04", "layer": "注", "cited_work": "襄陽記", "quote": "德公子字山人亦有令名娶諸葛孔明姊為魏黄門吏部郎子渙晉太康中為牂牁太守"}
+ ],
+ "events": [
+  {"id": "pg-e01", "person": "pang-gong", "kind": "出自", "layer": "本文", "summary": "南郡襄陽の人。峴山の南に住んだ。", "evidence": ["pg-p01"]},
+  {"id": "pg-e02", "person": "pang-gong", "kind": "行状", "layer": "本文", "summary": "城府に入ったことが無く、夫妻は賓のように敬い合った。", "evidence": ["pg-p01"]},
+  {"id": "pg-e03", "person": "pang-gong", "kind": "招聘", "count_original": "數", "layer": "本文", "count_status": "件数不定", "summary": "荆州刺史の劉表が、たびたび請うた。", "participants": [{"role": "招聘者", "name": "劉表", "person": "liu-biao"}], "evidence": ["pg-p02"]},
+  {"id": "pg-e04", "person": "pang-gong", "kind": "辞退", "layer": "本文", "summary": "屈させることができなかった。", "evidence": ["pg-p02"], "links": [{"to": "pg-e03", "kind": "応答"}]},
+  {"id": "pg-e05", "person": "pang-gong", "kind": "勧誘", "layer": "本文", "summary": "劉表がみずから訪ね、「一身を保つのと、天下を保つのと、どちらがよいか」と言った。", "participants": [{"role": "勧めた者", "name": "劉表", "person": "liu-biao"}], "evidence": ["pg-p02"]},
+  {"id": "pg-e06", "person": "pang-gong", "kind": "辞退", "layer": "本文", "summary": "笑って答えた。「鴻鵠は高い林に巣をかけ、黿鼉は深い淵に穴を掘って、夕べに宿る所を得る。人の進退も巣穴のようなもの。それぞれ宿る所を得るだけで、天下は保つものではない。」", "evidence": ["pg-p03"], "links": [{"to": "pg-e05", "kind": "応答"}]},
+  {"id": "pg-e07", "person": "pang-gong", "kind": "問答", "layer": "本文", "summary": "妻子が前で草を取っていた。劉表が「官禄を受けずに、子孫に何を遺すのか」と問うと、「世の人はみな危うさを遺す。わたしだけは安らぎを遺す。遺すものが違うだけで、遺さないのではない」と答えた。劉表は嘆いて去った。", "participants": [{"role": "問うた者", "name": "表", "person": "liu-biao", "id_certainty": "文脈", "id_reason": "「荆州刺史劉表」に続く「表」。"}], "evidence": ["pg-p04", "pg-p05"]},
+  {"id": "pg-e08", "person": "pang-gong", "kind": "行状", "layer": "本文", "summary": "のちに妻子を連れて鹿門山に登り、薬を採って帰らなかった。", "evidence": ["pg-p06"]},
+  {"id": "pg-e09", "person": "pang-gong", "kind": "交友", "layer": "注", "summary": "『襄陽記』：諸葛孔明は家に来るたびに、一人牀の下で拝し、德公は止めなかった。司馬德操は十歳若く、兄として仕え、龎公と呼んだ。留守に来て、妻子に徐元直が来ると言って黍を作らせたこともあった。", "participants": [{"role": "拝した者", "name": "諸葛孔明", "person": "zhuge-kongming"}, {"role": "弟分", "name": "司馬德操", "person": "sima-decao"}, {"role": "客", "name": "徐元直", "person": "xu-yuanzhi"}], "evidence": ["pg-n01", "pg-n02", "pg-n03"]},
+  {"id": "pg-e10", "person": "pang-shanren", "kind": "官歴の記載", "office": "魏黄門吏部郎", "layer": "注", "summary": "『襄陽記』：德公の子（字は山人）は、諸葛孔明の姉を娶り、魏の黄門吏部郎となった。その子の渙は、晉の太康中に牂牁太守となった。", "participants": [{"role": "姻戚", "name": "諸葛孔明", "person": "zhuge-kongming"}], "evidence": ["pg-n04"]}
+ ],
+ "relations": [
+  {"id": "pg-r01", "person": "pang-gong", "kind": "子", "other": "pang-shanren", "layer": "注", "evidence": ["pg-n04"]}
+ ],
+ "notes": [
+  {"id": "pg-q01", "kind": "考察", "person": "pang-gong", "persons": ["pang-shanren"], "title": "「安らぎを遺す」と言った人の子孫が、官に就いている", "detail": "本文は、龎公が「獨遺之以安」と言い、山に入って帰らなかったと書く。注の『襄陽記』は、子が魏の黄門吏部郎、孫が晉の太守になったと書く。本人は一代で断ち、家は次の代から官に戻っている。後漢から先の一族の変化を見るとき、逸民の家も「絶塵不反」とは限らない例になる。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["pg-e07", "pg-e10"], "evidence": ["pg-p05", "pg-p06", "pg-n04"]},
+  {"id": "pg-q02", "kind": "未解決点", "person": "pang-gong", "title": "「龎公」は名か", "detail": "注の『襄陽記』は、司馬德操が兄として仕えて「龎公」と呼んだので、世の人が龎公を德公の名と思ったが、違うと言う。名は「德公」とされるが、それが名か字かは、注からは分からない。伝の見出しのまま「龎公」で持ち、德公は別名とした。", "author": "AI", "status": "未着手", "date": "2026-12-22", "events": ["pg-e09"], "evidence": ["pg-p01", "pg-n03"]}
+ ],
+ "surveys": [
+  {"person": "pang-gong", "topic": "孝廉", "status": "記載なし", "group": "逸民列傳", "note": "龎公伝を終わりまで読んだ。孝廉の記載は無い。劉表の招きだけがある。"}
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "陳留老父傳"},
+ "passages": [
+  {"id": "cw-p01", "layer": "本文", "quote": "陳留老父者不知何許人也桓帝世黨錮事起守外黄令陳留張升去官歸鄉里道逢友人共班草而言"},
+  {"id": "cw-p02", "layer": "本文", "quote": "今宦豎日亂䧟害忠良賢人君子其去朝乎夫德之不建人之無援將性命之不免奈何因相抱而泣"},
+  {"id": "cw-p03", "layer": "本文", "quote": "老父趨而過之植其杖太息言曰吁二丈夫何泣之悲也夫龍不隱鱗鳳不藏羽網羅高懸去將安所雖泣何及乎"},
+  {"id": "cw-p04", "layer": "本文", "quote": "二人欲與之語不顧而去莫知所終"}
+ ],
+ "events": [
+  {"id": "cw-e01", "person": "chenliu-laofu", "kind": "出自", "layer": "本文", "summary": "どこの人か分からない。", "evidence": ["cw-p01"]},
+  {"id": "cw-e02", "person": "zhang-sheng-cl", "kind": "辞任", "office": "守外黄令", "date_original": "桓帝世黨錮事起", "date_reading": {"era": "延熹", "year": 9, "certainty": "文脈", "reason": "孝桓帝紀（巻7）の延熹九年十二月の後ろに、李膺ら二百余人が黨人として下獄したとある。伝は「桓帝世」と書くので、靈帝の建寜二年の鉤黨ではない。"}, "layer": "本文", "summary": "黨錮の事が起こり、守外黄令の陳留の張升は、官を去って郷里に帰った。", "evidence": ["cw-p01"]},
+  {"id": "cw-e03", "person": "zhang-sheng-cl", "kind": "問答", "layer": "本文", "summary": "道で友人に会い、草を敷いて語った。宦者が日ごとに乱し、忠良を害する。命を免れないだろう、どうしようもない、と言って抱き合って泣いた。", "note": "友人の名は書かれない。", "evidence": ["cw-p01", "cw-p02"], "links": [{"to": "cw-e04", "kind": "作用"}]},
+  {"id": "cw-e04", "person": "chenliu-laofu", "kind": "人物評", "layer": "本文", "summary": "通りかかり、杖を立てて嘆いた。「二人の男が、なぜそう悲しく泣くのか。龍が鱗を隠さず、鳳が羽を蔵さなければ、網が高く懸かって、どこへ去れよう。泣いても及ばない。」", "participants": [{"role": "評された者", "name": "二丈夫"}], "evidence": ["cw-p03"]},
+  {"id": "cw-e05", "person": "chenliu-laofu", "kind": "行状", "layer": "本文", "summary": "二人が話そうとしたが、顧みずに去り、終わりは知れない。", "evidence": ["cw-p04"]}
+ ],
+ "notes": [
+  {"id": "cw-q01", "kind": "考察", "person": "chenliu-laofu", "persons": ["li-ying", "zhang-sheng-cl"], "title": "黨錮を、逸民の側から見た記事", "detail": "宦者列傳は党人の禍を宦者の側の罪として書き、李膺伝は害される側を書く。ここでは名の無い老人が、捕えられる士に「隠さなかったからだ」と言う。逸民列傳の序が、三つめの時期について「抗憤而不顧多失其中行」と書くのと、同じ向きの見方。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["cw-e04"], "evidence": ["cw-p03", "ym-p01"]}
+ ],
+ "surveys": [
+  {"person": "chenliu-laofu", "topic": "孝廉", "status": "該当なし", "group": "逸民列傳", "note": "陳留老父傳を終わりまで読んだ。名も本貫も分からず、来歴が書かれないので、分母に入れない。"}
+ ]
+}

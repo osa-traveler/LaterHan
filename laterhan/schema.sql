@@ -223,6 +223,7 @@ CREATE TABLE IF NOT EXISTS surveys (
     person_id TEXT NOT NULL REFERENCES persons(id) ON DELETE CASCADE,
     topic     TEXT NOT NULL,
     status    TEXT NOT NULL CHECK (status IN ('記載あり', '記載なし', '明示的な否定', '該当なし')),
+    grp       TEXT,                   -- 集計で分けて出す組（逸民列傳 など）。無ければ「そのほか」
     note      TEXT,
     PRIMARY KEY (person_id, topic)
 );

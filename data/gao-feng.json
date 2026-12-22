@@ -1,0 +1,40 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "髙鳳傳"},
+ "passages": [
+  {"id": "gf-p01", "layer": "本文", "quote": "髙鳳字文通南陽葉人也少為書生家以農畝為業而專精誦讀晝夜不息"},
+  {"id": "gf-p02", "layer": "本文", "quote": "妻嘗之田曝麥於庭令鳳䕶鷄時天暴雨而鳳持竿誦經不覺潦水流麥妻還怪問鳳方悟之"},
+  {"id": "gf-p03", "layer": "本文", "quote": "其後遂為名儒乃教授業於西唐山中"},
+  {"id": "gf-p04", "layer": "本文", "quote": "鄰里有爭財者持兵而鬬鳳往解之不已乃脱巾叩頭固請曰仁義遜譲奈何棄之於是争者懐感投兵謝罪"},
+  {"id": "gf-p05", "layer": "本文", "quote": "鳳年老執志不倦名聲著聞太守連召請恐不得免自言本巫家不應為吏又詐與寡嫂訟田遂不仕"},
+  {"id": "gf-p06", "layer": "本文", "quote": "建初中將作大匠任隗舉鳳直言到公車託病逃歸"},
+  {"id": "gf-p07", "layer": "本文", "quote": "推其財産悉與孤兄子隐身漁釣終於家"},
+  {"id": "gf-p08", "layer": "本文", "quote": "論曰先大夫宣侯嘗以講道餘隙寓乎逸士之篇至髙文通傳輟而有感以為隐者也因著其行事而論之曰"},
+  {"id": "gf-n01", "layer": "注", "cited_work": "宋書", "quote": "諡宣侯即曄之父也"},
+  {"id": "gf-p09", "layer": "本文", "quote": "或髙棲以違行或疾物以矯情雖軌跡異區其去就一也"},
+  {"id": "gf-a01", "layer": "本文", "biography": null, "quote": "肅宗亦禮鄭均而徵高鳳以成其節"}
+ ],
+ "events": [
+  {"id": "gf-e01", "person": "gao-feng", "kind": "出自", "layer": "本文", "summary": "字は文通。南陽葉の人。家は農を業とし、若くして書生となり、昼夜休まず誦読した。", "evidence": ["gf-p01"]},
+  {"id": "gf-e02", "person": "gao-feng", "kind": "逸話", "layer": "本文", "summary": "妻が庭に麦を干し、鶏の番を頼んだ。大雨が来ても竿を持って経を誦し、麦が流れるのに気づかなかった。", "evidence": ["gf-p02"]},
+  {"id": "gf-e03", "person": "gao-feng", "kind": "教授", "layer": "本文", "summary": "のちに名儒となり、西唐山で教えた。", "note": "底本は「教授業」。劉攽は「業」を衍字とする。", "evidence": ["gf-p03"]},
+  {"id": "gf-e04", "person": "gao-feng", "kind": "逸話", "layer": "本文", "summary": "隣の者が財を争って武器で闘うのを、頭巾を脱ぎ叩頭して「仁義と遜讓をなぜ棄てるのか」と請い、止めさせた。", "evidence": ["gf-p04"]},
+  {"id": "gf-e05", "person": "gao-feng", "kind": "招聘", "count_original": "連", "layer": "本文", "count_status": "件数不定", "summary": "老いても志を守り、名声が聞こえ、太守が続けて召し請うた。", "participants": [{"role": "招聘者", "name": "太守"}], "evidence": ["gf-p05"]},
+  {"id": "gf-e06", "person": "gao-feng", "kind": "辞退", "layer": "本文", "summary": "免れられないのを恐れ、もとは巫の家で吏になるべきでないと言い、また偽って寡嫂と田を争って訴え、仕えなかった。", "evidence": ["gf-p05"], "links": [{"to": "gf-e05", "kind": "応答"}]},
+  {"id": "gf-e07", "person": "gao-feng", "kind": "推薦", "category": "直言", "date_original": "建初中", "layer": "本文", "count_status": "1件", "summary": "將作大匠の任隗が、直言に挙げた。", "note": "序は「肅宗…徵高鳳以成其節」と、帝の徴として書く。伝は任隗の挙として書く。年は gf-q01。", "participants": [{"role": "推薦者", "name": "任隗", "person": "ren-wei"}], "evidence": ["gf-p06", "gf-a01"], "links": [{"to": "gf-e08", "kind": "経路"}]},
+  {"id": "gf-e08", "person": "gao-feng", "kind": "辞退", "layer": "本文", "summary": "公車まで行き、病と言って逃げ帰った。", "evidence": ["gf-p06"], "links": [{"to": "gf-e07", "kind": "応答"}]},
+  {"id": "gf-e09", "person": "gao-feng", "kind": "行状", "layer": "本文", "summary": "財産をみな、父を亡くした兄の子に譲り、隠れて漁をした。", "evidence": ["gf-p07"]},
+  {"id": "gf-e10", "person": "gao-feng", "kind": "死", "layer": "本文", "summary": "家で終わった。", "evidence": ["gf-p07"]},
+  {"id": "gf-e11", "person": "gao-feng", "kind": "評価", "layer": "本文", "summary": "范曄の論：父の宣侯（范泰）が逸士の篇を読んで髙文通の伝に至り、手を止めて感じ、「隠者だ」と言って、行いを著して論じた。", "note": "伝の後ろの論。同じ伝を范曄の父が読んでいたことを書く。", "participants": [{"role": "評価者", "name": "宣侯"}], "evidence": ["gf-p08", "gf-n01"]}
+ ],
+ "mentions": [
+  {"passage": "gf-a01", "name": "高鳳", "person": "gao-feng", "certainty": "明記", "reason": "逸民列傳の序。姓の字は「高」。"}
+ ],
+ "notes": [
+  {"id": "gf-q01", "kind": "考察", "person": "gao-feng", "persons": ["ren-wei", "zhang-di"], "title": "髙鳳の「直言」の挙は、建初五年の詔に当たるか", "detail": "伝は「建初中…舉鳳直言到公車」と書く。孝章帝紀の建初五年二月の詔（ed-e06）は、公卿以下に直言極諫の者を一人ずつ挙げて「公車」に詣らせ、「其以巖穴為先勿取浮華」と、隠れた者を先にせよと言う。科目、行き先、隠者を求めることの三つが合う。ただし建初元年の詔（ed-e04）も「賢良方正能直言極諫」で、こちらを除けるだけの材料は無い。年は読まずに、出来事の時は「建初中」のままにした。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "任隗が將作大匠だった時期。", "date": "2026-12-22", "events": ["gf-e07", "ed-e06", "ed-e04"], "evidence": ["gf-p06", "ed-a08", "ed-a06"]},
+  {"id": "gf-q02", "kind": "考察", "person": "gao-feng", "persons": ["fa-zhen"], "title": "范曄の父も逸士の伝を読んでいた", "detail": "論は、父の范泰（宣侯）が「逸士之篇」を読み、髙文通の伝に感じて論を書いたと言う。范曄より前に、髙鳳の伝を含む逸士の篇があったことになる。それがどの書かは、論は書かない。法眞の話を誰が記録したか（hg-q16）という問いにも、先行の書から伝が作られたという筋の材料になる。", "author": "AI", "certainty": "文脈", "status": "未着手", "next_step": "論の続き（どこまでが父の論か）。先行の後漢史の逸士の篇。", "date": "2026-12-22", "events": ["gf-e11"], "evidence": ["gf-p08"]}
+ ],
+ "surveys": [
+  {"person": "gao-feng", "topic": "孝廉", "status": "記載なし", "group": "逸民列傳", "note": "髙鳳伝を終わりまで読んだ。孝廉の記載は無い。直言の挙はある（就かず）。論は、伝の由来を言う初めと一句だけを引いた。"}
+ ]
+}

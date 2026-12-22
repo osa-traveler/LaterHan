@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "漢隂老父傳"},
+ "passages": [
+  {"id": "hy-p01", "layer": "本文", "quote": "漢隂老父者不知何許人也桓帝延熹中幸竟陵過雲夢臨沔水百姓莫不觀者有老父獨耕不輟"},
+  {"id": "hy-p02", "layer": "本文", "quote": "尚書郎南陽張溫異之使問曰人皆來觀老父獨不輟何邪老父笑而不對"},
+  {"id": "hy-p03", "layer": "本文", "quote": "老父曰我野人耳不達斯語請問天下亂而立天子邪理而立天子邪立天子以父天下邪役天下以奉天子邪"},
+  {"id": "hy-p04", "layer": "本文", "quote": "今子之君勞人自縱逸遊無忌吾為子羞之子何忍欲人觀之乎溫大慙問其姓名不告而去"},
+  {"id": "hy-a01", "layer": "本文", "juan": 7, "juan_common": "7", "biography": null, "quote": "冬十月壬寅南廵狩庚申幸章陵祠舊宅遂有事于園廟賜守令以下各有差戊辰幸雲夢臨漢水"}
+ ],
+ "events": [
+  {"id": "hy-e01", "person": "hanyin-laofu", "kind": "行状", "date_original": "桓帝延熹中", "date_reading": {"era": "延熹", "year": 7, "certainty": "文脈", "reason": "孝桓帝紀（巻7）の延熹七年の条に「冬十月壬寅南廵狩…戊辰幸雲夢臨漢水」。伝の「過雲夢臨沔水」と合う（沔水を漢水のこととする）。"}, "layer": "本文", "summary": "どこの人か分からない。桓帝が竟陵に行き、雲夢を過ぎて沔水に臨んだとき、百姓がみな見に来るなかで、一人耕しやめなかった。", "participants": [{"role": "巡幸した帝", "name": "桓帝", "person": "huan-di"}], "evidence": ["hy-p01", "hy-a01"]},
+  {"id": "hy-e02", "person": "hanyin-laofu", "kind": "問答", "layer": "本文", "summary": "尚書郎の南陽の張溫が不思議に思って問わせたが、笑って答えなかった。", "participants": [{"role": "問うた者", "name": "張溫", "person": "zhang-wen"}], "evidence": ["hy-p02"]},
+  {"id": "hy-e03", "person": "hanyin-laofu", "kind": "批判", "layer": "本文", "summary": "張溫が自分で来ると、「天子を立てるのは天下の父とするためか、天下を役して天子に奉じるためか。いまの君は人を労して遊びほしいままにする。あなたのために恥じる」と言った。張溫は大いに恥じ、姓名を問うたが、告げずに去った。", "note": "帝への批判。", "participants": [{"role": "相手", "name": "溫", "person": "zhang-wen", "id_certainty": "文脈", "id_reason": "「尚書郎南陽張溫」に続く「溫」。"}], "evidence": ["hy-p03", "hy-p04"]}
+ ],
+ "notes": [
+  {"id": "hy-q01", "kind": "考察", "person": "hanyin-laofu", "persons": ["zhang-wen", "cao-teng"], "title": "問われた張溫は、曹騰の進めた「張温」と同じ人か", "detail": "曹騰伝は、曹騰が進めた海内の名人に「南陽延固張温」を挙げる。南陽の人で、桓帝のころと時も合うので、同じ人と読んだ（字は「溫」と「温」）。孝靈帝紀には、中平元年に大司農から司空、三年に太尉となる張温が出る。宦者に進められた尚書郎が、耕す老人に帝の遊びを恥じさせられる、という取り合わせになる。ただし、つながりを伝は書かない。", "author": "AI", "certainty": "文脈", "status": "未着手", "next_step": "孝靈帝紀の張温の本貫。", "date": "2026-12-22", "events": ["hy-e02", "hy-e03", "ct-e12"], "evidence": ["hy-p02", "ct-p07"]}
+ ],
+ "surveys": [
+  {"person": "hanyin-laofu", "topic": "孝廉", "status": "該当なし", "group": "逸民列傳", "note": "漢隂老父傳を終わりまで読んだ。名も本貫も分からず、来歴が書かれないので、分母に入れない。"}
+ ]
+}

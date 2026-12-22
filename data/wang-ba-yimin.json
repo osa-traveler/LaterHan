@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "王霸傳"},
+ "passages": [
+  {"id": "wb-p01", "layer": "本文", "quote": "王霸字儒仲太原廣武人也少有清節"},
+  {"id": "wb-p02", "layer": "本文", "quote": "及王莽簒位棄冠帶絕交宦"},
+  {"id": "wb-p03", "layer": "本文", "quote": "建武中徴到尚書拜稱名不稱臣有司問其故霸曰天子有所不臣諸侯有所不友"},
+  {"id": "wb-p04", "layer": "本文", "quote": "司徒侯霸譲位於霸閻陽毁之曰太原俗黨儒仲頗有其風遂止"},
+  {"id": "wb-n01", "layer": "注", "cited_work": "髙士傳", "quote": "故梁令閻陽也"},
+  {"id": "wb-p05", "layer": "本文", "quote": "以病歸隐居守志茅屋蓬戸連徴不至以壽終"},
+  {"id": "wb-a01", "layer": "本文", "biography": null, "quote": "嚴光周黨王霸至而不能屈羣方咸遂"},
+  {"id": "wb-a02", "layer": "本文", "juan": 114, "juan_common": "84", "biography": "王霸妻", "quote": "太原王霸妻者不知何氏之女也霸少立高節光武時連徵不仕霸已見逸人傳"},
+  {"id": "wb-a03", "layer": "本文", "juan": 114, "juan_common": "84", "biography": "王霸妻", "quote": "初霸與同郡令狐子伯為友後子伯為楚相而其子為郡功曹子伯乃令子奉書於霸車馬服從雍容如也"},
+  {"id": "wb-a04", "layer": "本文", "juan": 114, "juan_common": "84", "biography": "王霸妻", "quote": "霸子時方耕於野聞賓至投耒而歸見令狐子沮怍不能仰視霸目之有愧容客去而久臥不起"},
+  {"id": "wb-a05", "layer": "本文", "juan": 114, "juan_common": "84", "biography": "王霸妻", "quote": "妻曰君少脩清節不顧榮祿今子伯之貴孰與君之高奈何忘宿志而慚兒女子乎霸屈起而笑曰有是哉遂共終身隱遁"}
+ ],
+ "events": [
+  {"id": "wb-e01", "person": "wang-ba-yimin", "kind": "出自", "layer": "本文", "summary": "字は儒仲。太原廣武の人。若くして清節があった。", "note": "光武帝紀に偏将軍・捕虜将軍として出る「王覇」とは別の人（wb-q01）。", "evidence": ["wb-p01"]},
+  {"id": "wb-e02", "person": "wang-ba-yimin", "kind": "行状", "date_original": "及王莽簒位", "layer": "本文", "summary": "王莽が位を簒うと、冠帯を棄て、官との交わりを絶った。", "evidence": ["wb-p02"]},
+  {"id": "wb-e03", "person": "wang-ba-yimin", "kind": "徴召", "date_original": "建武中", "layer": "本文", "count_status": "1件", "summary": "徴されて尚書に至った。", "evidence": ["wb-p03"], "links": [{"to": "wb-e04", "kind": "経路"}]},
+  {"id": "wb-e04", "person": "wang-ba-yimin", "kind": "問答", "layer": "本文", "summary": "拝して名を称し、臣と称さなかった。有司が問うと、「天子にも臣としない者があり、諸侯にも友としない者がある」と答えた。", "participants": [{"role": "問うた者", "name": "有司"}], "evidence": ["wb-p03", "wb-a01"]},
+  {"id": "wb-e05", "person": "wang-ba-yimin", "kind": "推薦", "office": "司徒", "date_original": "司徒侯霸譲位", "date_reading": {"era": "建武", "year": null, "certainty": "文脈", "reason": "「司徒侯霸」とある。侯霸の大司徒の在任は、光武帝紀で建武五年十一月〜十三年正月（yg-a04、yg-a05）。年は決められない。"}, "layer": "本文", "count_status": "1件", "summary": "司徒の侯霸が、位を王霸に讓ろうとした。", "participants": [{"role": "推薦者", "name": "侯霸", "person": "hou-ba"}], "evidence": ["wb-p04"]},
+  {"id": "wb-e06", "person": "wang-ba-yimin", "kind": "妨害", "layer": "本文", "summary": "閻陽が「太原は俗に党をなす。儒仲にもその風がある」と毀り、讓ることは止んだ。", "note": "注の『髙士傳』は、閻陽を「故梁令」とする。", "participants": [{"role": "妨害者", "name": "閻陽", "person": "yan-yang"}], "evidence": ["wb-p04", "wb-n01"], "links": [{"to": "wb-e05", "kind": "応答"}]},
+  {"id": "wb-e07", "person": "wang-ba-yimin", "kind": "帰郷", "layer": "本文", "summary": "病で帰り、茅屋に隠れ住んで志を守った。", "evidence": ["wb-p05"]},
+  {"id": "wb-e08", "person": "wang-ba-yimin", "kind": "徴召", "count_original": "連", "layer": "本文", "count_status": "件数不定", "summary": "続けて徴された。", "evidence": ["wb-p05", "wb-a02"]},
+  {"id": "wb-e09", "person": "wang-ba-yimin", "kind": "辞退", "layer": "本文", "summary": "至らなかった。", "evidence": ["wb-p05", "wb-a02"], "links": [{"to": "wb-e08", "kind": "応答"}]},
+  {"id": "wb-e10", "person": "wang-ba-yimin", "kind": "逸話", "layer": "本文", "summary": "友の令狐子伯は楚の相となり、その子は郡の功曹となった。子が書を持って、立派な車馬で訪ねてきた。野で耕していた王霸の子は、恥じて顔を上げられず、王霸も恥じ入って、客が去ると臥して起きなかった。", "note": "列女傳（巻114）の王霸妻の伝。王霸伝には無い。", "participants": [{"role": "友", "name": "令狐子伯", "person": "linghu-zibo"}], "evidence": ["wb-a03", "wb-a04"], "links": [{"to": "wb-e11", "kind": "作用"}]},
+  {"id": "wb-e11", "person": "wang-ba-yimin", "kind": "進言", "layer": "本文", "summary": "妻が「あなたは若くから清節を修め、栄禄を顧みなかった。子伯の貴さとあなたの高さと、どちらが上か。宿志を忘れて子のことを恥じるのか」と言った。王霸は起きて笑い、「そのとおりだ」と言い、ともに終生隠れた。", "note": "説いたのは妻で、王霸は説かれる側。", "participants": [{"role": "説いた者", "name": "妻", "person": "wang-ba-qi", "id_certainty": "文脈", "id_reason": "王霸妻の伝の「妻曰」。"}], "evidence": ["wb-a05"]},
+  {"id": "wb-e12", "person": "wang-ba-yimin", "kind": "死", "layer": "本文", "summary": "天寿を全うして終わった。", "evidence": ["wb-p05"]}
+ ],
+ "relations": [
+  {"id": "wb-r01", "person": "wang-ba-yimin", "kind": "妻", "other": "wang-ba-qi", "layer": "本文", "evidence": ["wb-a02"]},
+  {"id": "wb-r02", "person": "wang-ba-yimin", "kind": "友人", "other": "linghu-zibo", "layer": "本文", "note": "「與同郡令狐子伯為友」。", "evidence": ["wb-a03"]}
+ ],
+ "mentions": [
+  {"passage": "wb-a01", "name": "王霸", "person": "wang-ba-yimin", "certainty": "明記", "reason": "逸民列傳の序。"},
+  {"passage": "wb-a02", "name": "王霸", "person": "wang-ba-yimin", "certainty": "明記", "reason": "「霸已見逸人傳」と、伝が指し合う。"}
+ ],
+ "notes": [
+  {"id": "wb-q01", "kind": "未解決点", "person": "wang-ba-yimin", "persons": ["hou-ba"], "title": "同姓同名：光武帝紀の「王覇」とは別の人", "detail": "光武帝紀（巻1上・1下）に、偏将軍・捕虜将軍の「王覇」が出る。建武四年・五年に垂惠を囲み、十年に賈覽を撃つ。逸民の王霸は、王莽のときから官と絶ち、徴されても仕えなかったので、同じ人ではない。将軍の王覇は、まだ人物として登録していない。司徒の「侯霸」とも名が同じで、「司徒侯霸譲位於霸」の後ろの霸が王霸。", "author": "AI", "status": "済み", "date": "2026-12-22", "events": ["wb-e01", "wb-e05"], "evidence": ["wb-p02", "wb-p04", "wb-p05"], "resolution": "別の人とした。"},
+  {"id": "wb-q02", "kind": "考察", "person": "wang-ba-yimin", "persons": ["wang-ba-qi", "fa-zhen"], "title": "隠れた人の迷いは、妻の伝に書かれる", "detail": "王霸伝は「隐居守志」とだけ書く。子のみすぼらしさを恥じて臥せる王霸は、列女傳の妻の伝にだけ出る。逸民の側の伝には、迷いを書かない。伝の役割によって、同じ人の書かれ方が変わる例（法眞が胡廣を見いだした話が、法眞伝に無いこと fz-q05 と似る）。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["wb-e10", "wb-e11"], "evidence": ["wb-p05", "wb-a04", "wb-a05"]}
+ ],
+ "surveys": [
+  {"person": "wang-ba-yimin", "topic": "孝廉", "status": "記載なし", "group": "逸民列傳", "note": "王霸伝と、列女傳の王霸妻の伝を終わりまで読んだ。孝廉の記載は無い。"}
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "韓康傳"},
+ "passages": [
+  {"id": "hk-p01", "layer": "本文", "quote": "韓康字伯休一名恬休京兆霸陵人家世著姓"},
+  {"id": "hk-p02", "layer": "本文", "quote": "常采藥名山賣於長安市口不二價三十餘年"},
+  {"id": "hk-p03", "layer": "本文", "quote": "時有女子從康買藥康守價不移女子怒曰公是韓伯休那乃不二價乎康歎曰我本欲避名今小女子皆知有我焉何用藥為乃遁入霸陵山中"},
+  {"id": "hk-p04", "layer": "本文", "quote": "博士公車連徴不至"},
+  {"id": "hk-p05", "layer": "本文", "quote": "桓帝乃備𤣥纁之禮以安車聘之使者奉詔造康康不得已乃許諾"},
+  {"id": "hk-p06", "layer": "本文", "quote": "辭安車自乘柴車冐晨先使者發至亭亭長以韓徴君當過方發人牛脩道橋及見康柴車幅巾以為田叟也使奪其牛康即釋駕與之"},
+  {"id": "hk-p07", "layer": "本文", "quote": "有頃使者至奪牛翁乃徴君也使者欲奏殺亭長康曰此自老子與之亭長何罪乃止"},
+  {"id": "hk-p08", "layer": "本文", "quote": "康因道逃遁以壽終"}
+ ],
+ "events": [
+  {"id": "hk-e01", "person": "han-kang", "kind": "出自", "layer": "本文", "summary": "字は伯休、一名は恬休。京兆霸陵の人。家は代々の著姓。", "evidence": ["hk-p01"]},
+  {"id": "hk-e02", "person": "han-kang", "kind": "行状", "layer": "本文", "summary": "名山で薬を採り、長安の市で売った。値を二つ言わないこと三十余年。", "evidence": ["hk-p02"]},
+  {"id": "hk-e03", "person": "han-kang", "kind": "逸話", "layer": "本文", "summary": "値を守る韓康に、買いに来た娘が怒って「あなたは韓伯休か、値を二つ言わないとは」と言った。「名を避けたかったのに、小娘までわたしを知っている。薬を売って何になる」と嘆いた。", "evidence": ["hk-p03"], "links": [{"to": "hk-e04", "kind": "作用"}]},
+  {"id": "hk-e04", "person": "han-kang", "kind": "亡命", "layer": "本文", "summary": "霸陵の山に逃れた。", "note": "罪ではなく、名を避けて隠れた。", "evidence": ["hk-p03"]},
+  {"id": "hk-e05", "person": "han-kang", "kind": "徴召", "office": "博士", "count_original": "連", "layer": "本文", "count_status": "件数不定", "summary": "博士として公車で続けて徴された。", "evidence": ["hk-p04"]},
+  {"id": "hk-e06", "person": "han-kang", "kind": "辞退", "layer": "本文", "summary": "至らなかった。", "evidence": ["hk-p04"], "links": [{"to": "hk-e05", "kind": "応答"}]},
+  {"id": "hk-e07", "person": "han-kang", "kind": "徴召", "layer": "本文", "count_status": "1件", "summary": "桓帝が玄纁の礼を備え、安車で聘した。使者が詔を奉じて訪ね、やむを得ず承知した。", "participants": [{"role": "徴した者", "name": "桓帝", "person": "huan-di"}], "evidence": ["hk-p05"], "links": [{"to": "hk-e08", "kind": "経路"}]},
+  {"id": "hk-e08", "person": "han-kang", "kind": "逸話", "layer": "本文", "summary": "安車を断り、粗末な車で使者より先に発った。亭長は、徴君が通るというので人と牛を集めて道と橋を直していて、田舎の老人と思って牛を取り上げた。すぐに渡した。", "participants": [{"role": "相手", "name": "亭長"}], "evidence": ["hk-p06"]},
+  {"id": "hk-e09", "person": "han-kang", "kind": "救済", "layer": "本文", "summary": "使者が亭長を殺すよう奏そうとすると、「わたしが自分で渡した。亭長に何の罪があるか」と言って止めた。", "participants": [{"role": "救われた者", "name": "亭長"}], "evidence": ["hk-p07"]},
+  {"id": "hk-e10", "person": "han-kang", "kind": "辞退", "layer": "本文", "summary": "道の途中で逃げた。", "evidence": ["hk-p08"], "links": [{"to": "hk-e07", "kind": "応答"}]},
+  {"id": "hk-e11", "person": "han-kang", "kind": "死", "layer": "本文", "summary": "天寿を全うして終わった。", "evidence": ["hk-p08"]}
+ ],
+ "notes": [
+  {"id": "hk-q01", "kind": "考察", "person": "han-kang", "persons": ["fa-zhen"], "title": "名を避けるほど、名が知られる", "detail": "韓康は「我本欲避名今小女子皆知有我焉」と嘆く。値を二つ言わない正直さが、そのまま名になった。法眞伝の郭正の評「逃名而名我隨避名而名我追」、序の「有類沽名者」と同じ仕組みを、市の娘との一言で書く。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["hk-e03", "fz-e14"], "evidence": ["hk-p03", "fz-p12", "ym-p06"]}
+ ],
+ "surveys": [
+  {"person": "han-kang", "topic": "孝廉", "status": "記載なし", "group": "逸民列傳", "note": "韓康伝を終わりまで読んだ。孝廉の記載は無い。"}
+ ]
+}

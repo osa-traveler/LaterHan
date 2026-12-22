@@ -1,0 +1,70 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "梁鴻傳"},
+ "passages": [
+  {"id": "lo-p01", "layer": "本文", "quote": "梁鴻字伯鸞扶風平陵人也父讓王莽時為城門校尉封脩遠伯使奉少昊後寓於北地而卒"},
+  {"id": "lo-p02", "layer": "本文", "quote": "鴻時尚㓜以遭亂世因卷席而葬"},
+  {"id": "lo-p03", "layer": "本文", "quote": "後受業太學家貧而尚節介博覽無不通而不為章句"},
+  {"id": "lo-p04", "layer": "本文", "quote": "學畢乃收豕於上林苑中曾誤遺火延及它舎鴻乃尋訪燒者問所去失悉以豕償之其主猶以為少鴻曰無它財願以身居作"},
+  {"id": "lo-p05", "layer": "本文", "quote": "隣家耆老見鴻非恒人乃共責讓主人而稱鴻長者於是始敬異焉悉還其豕鴻不受而去歸鄉里"},
+  {"id": "lo-p06", "layer": "本文", "quote": "勢家慕其髙節多欲女之鴻並絶不娶"},
+  {"id": "lo-p07", "layer": "本文", "quote": "同縣孟氏有女狀肥醜而黑力舉石臼擇對不嫁至年三十父母問其故女曰欲得賢如梁伯鸞者鴻聞而聘之"},
+  {"id": "lo-p08", "layer": "本文", "quote": "鴻曰吾欲裘褐之人可與俱隐深山者爾今乃衣綺縞傅粉墨豈鴻所願哉"},
+  {"id": "lo-p09", "layer": "本文", "quote": "乃更為椎䯻著布衣操作而前鴻大喜曰此眞梁鴻妻也能奉我矣字之曰徳曜名孟光"},
+  {"id": "lo-p10", "layer": "本文", "quote": "妻曰常聞夫子欲隐居避患今何為默默無乃欲低頭就之乎鴻曰諾乃共入霸陵山中以耕織為業詠詩書弹琴以自娛"},
+  {"id": "lo-p11", "layer": "本文", "quote": "仰慕前世高士而為四皓以來二十四人作頌"},
+  {"id": "lo-p12", "layer": "本文", "quote": "因東出闗過京師作五噫之歌曰陟彼北芒兮噫顧覽帝京兮噫宫室崔嵬兮噫人之劬勞兮噫遼遼未央兮噫"},
+  {"id": "lo-p13", "layer": "本文", "quote": "肅宗聞而非之求鴻不得乃易姓運期名燿字侯光與妻子居齊魯之間"},
+  {"id": "lo-p14", "layer": "本文", "quote": "有頃又去適吳將行作詩曰"},
+  {"id": "lo-p15", "layer": "本文", "quote": "競舉枉兮措直咸先佞兮唌唌固靡慙兮獨建冀異州兮尚賢"},
+  {"id": "lo-p16", "layer": "本文", "quote": "遂至吳依大家臯伯通居廡下為人賃舂每歸妻為具食不敢於鴻前仰視舉案齊眉"},
+  {"id": "lo-p17", "layer": "本文", "quote": "伯通察而異之曰彼傭能使其妻敬之如此非凡人也乃方舎之於家"},
+  {"id": "lo-p18", "layer": "本文", "quote": "鴻潛閉著書十餘篇"},
+  {"id": "lo-p19", "layer": "本文", "quote": "疾且困告主人曰昔延陵季子葬子於嬴博之間不歸鄉里愼勿令我子持喪歸去"},
+  {"id": "lo-p20", "layer": "本文", "quote": "及卒伯通等為求葬地於吳要離冢傍咸曰要離烈士而伯鸞清髙可令相近葬畢妻子歸扶風"},
+  {"id": "lo-p21", "layer": "本文", "quote": "初鴻友人京兆髙恢少好老子隐於華隂山中及鴻東遊思恢作詩曰"},
+  {"id": "lo-p22", "layer": "本文", "quote": "二人遂不復相見恢亦高抗終身不仕"},
+  {"id": "lo-n01", "layer": "注", "cited_work": "髙士傳", "quote": "恢字伯通"},
+  {"id": "lo-n02", "layer": "注", "biography": null, "quote": "梁鴻嚴光之流"},
+  {"id": "lo-a01", "layer": "本文", "juan": 114, "juan_common": "84", "biography": "袁隗妻", "quote": "君若欲慕鮑宣梁鴻之高者妾亦請從少君孟光之事矣"}
+ ],
+ "events": [
+  {"id": "lo-e01", "person": "liang-hong", "kind": "出自", "layer": "本文", "summary": "字は伯鸞。扶風平陵の人。父の讓は、王莽のとき城門校尉となり、脩遠伯に封じられて少昊の後を奉じ、北地に寓して卒した。", "participants": [{"role": "父", "name": "讓", "person": "liang-rang", "id_certainty": "文脈", "id_reason": "「父讓」。姓は文脈から補った。"}], "evidence": ["lo-p01"]},
+  {"id": "lo-e02", "person": "liang-hong", "kind": "境遇", "layer": "本文", "summary": "まだ幼く、乱世だったので、父を席に巻いて葬った。", "evidence": ["lo-p02"]},
+  {"id": "lo-e03", "person": "liang-hong", "kind": "学業", "layer": "本文", "summary": "太學に学んだ。貧しいが節を尚び、広く読んで通じないものは無く、章句はしなかった。", "evidence": ["lo-p03"]},
+  {"id": "lo-e04", "person": "liang-hong", "kind": "逸話", "layer": "本文", "summary": "上林苑で豚を飼い、誤って火を出して人の家に及んだ。焼けた者を尋ねて豚をみな償いに渡し、足りないと言われると、身をもって働いた。", "evidence": ["lo-p04"], "links": [{"to": "lo-e05", "kind": "作用"}]},
+  {"id": "lo-e05", "person": "liang-hong", "kind": "評価", "layer": "本文", "summary": "隣の老人たちが、ただの人ではないと見て主人を責め、梁鴻を長者と称えた。主人は豚を返そうとしたが、受けずに郷里に帰った。", "participants": [{"role": "評価者", "name": "耆老"}], "evidence": ["lo-p05"]},
+  {"id": "lo-e06", "person": "liang-hong", "kind": "謝絶", "layer": "本文", "summary": "勢いのある家の多くが、高節を慕って娘を嫁がせようとしたが、みな断った。", "participants": [{"role": "相手", "name": "勢家"}], "evidence": ["lo-p06"]},
+  {"id": "lo-e07", "person": "liang-hong", "kind": "婚姻", "layer": "本文", "summary": "同県の孟氏の娘は、容貌は醜く力が強く、三十まで嫁がず、「梁伯鸞のような賢者がほしい」と言った。梁鴻は聞いて娶った。", "participants": [{"role": "妻", "name": "孟氏", "person": "meng-guang", "id_certainty": "文脈", "id_reason": "のちに梁鴻が孟光と名づける（lo-p09）。"}], "evidence": ["lo-p07"]},
+  {"id": "lo-e08", "person": "liang-hong", "kind": "逸話", "layer": "本文", "summary": "着飾って嫁いだ妻に、七日答えなかった。ともに山に隠れられる人がほしいと言うと、妻は布の衣に替えて働いた。喜んで「これこそ梁鴻の妻だ」と言い、徳曜と字し、孟光と名づけた。", "participants": [{"role": "妻", "name": "孟光", "person": "meng-guang"}], "evidence": ["lo-p08", "lo-p09"]},
+  {"id": "lo-e09", "person": "liang-hong", "kind": "行状", "layer": "本文", "summary": "妻に「隠れて患いを避けたいと聞いていたのに、頭を低くして世に就くのか」と問われ、ともに霸陵の山に入って耕し織り、詩書を詠じ琴を弾いた。", "participants": [{"role": "説いた者", "name": "妻", "person": "meng-guang", "id_certainty": "文脈", "id_reason": "梁鴻の妻。"}], "evidence": ["lo-p10"]},
+  {"id": "lo-e10", "person": "liang-hong", "kind": "著作", "layer": "本文", "summary": "前世の高士を慕い、四皓からの二十四人のために頌を作った。", "evidence": ["lo-p11"]},
+  {"id": "lo-e11", "person": "liang-hong", "kind": "著作", "layer": "本文", "summary": "東に関を出て京師を過ぎ、五噫の歌を作った。宮室の高さと、人の苦労の果てしなさを嘆く歌。", "evidence": ["lo-p12"], "links": [{"to": "lo-e12", "kind": "作用"}]},
+  {"id": "lo-e12", "person": "liang-hong", "kind": "亡命", "layer": "本文", "summary": "肅宗は聞いて非とし、梁鴻を求めたが得られなかった。姓を運期、名を燿、字を侯光と変え、妻子と齊・魯の間に住んだ。", "note": "「求」は、罪に問うためか、召すためかを書かない。「非之」に続くので、逃れた記事とした。", "participants": [{"role": "求めた帝", "name": "肅宗", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "「肅宗」は章帝の廟號。"}], "evidence": ["lo-p13"]},
+  {"id": "lo-e13", "person": "liang-hong", "kind": "著作", "layer": "本文", "summary": "吳に去るとき詩を作った。枉がった者を挙げ直い者を措くことを嘆き、異州が賢を尚ぶことを願った。", "note": "詩は選挙に触れる句だけを引いた。", "evidence": ["lo-p14", "lo-p15"]},
+  {"id": "lo-e14", "person": "liang-hong", "kind": "境遇", "layer": "本文", "summary": "吳で大家の臯伯通の軒下に住み、賃舂をした。帰ると妻は食を整え、案を眉の高さに挙げて出した。", "participants": [{"role": "身を寄せた相手", "name": "臯伯通", "person": "gao-botong"}, {"role": "妻", "name": "妻", "person": "meng-guang", "id_certainty": "文脈", "id_reason": "梁鴻の妻。"}], "evidence": ["lo-p16"]},
+  {"id": "lo-e15", "person": "liang-hong", "kind": "発見", "layer": "本文", "summary": "臯伯通は、雇い人が妻にこれほど敬われるのは凡人でないと見て、家に住まわせた。", "note": "官への推薦にはつながらない。", "participants": [{"role": "発見者", "name": "伯通", "person": "gao-botong"}], "evidence": ["lo-p17"], "links": [{"to": "lo-e14", "kind": "応答", "certainty": "文脈"}]},
+  {"id": "lo-e16", "person": "liang-hong", "kind": "著作", "layer": "本文", "summary": "閉じこもって書十余篇を著した。", "evidence": ["lo-p18"]},
+  {"id": "lo-e17", "person": "liang-hong", "kind": "遺命", "layer": "本文", "summary": "病が重くなり、延陵の季子の例を引いて、子に喪を持って帰らせるなと頼んだ。", "evidence": ["lo-p19"]},
+  {"id": "lo-e18", "person": "liang-hong", "kind": "葬送", "layer": "本文", "summary": "臯伯通らが吳の要離の塚のそばに葬った。妻子は扶風に帰った。", "participants": [{"role": "葬った者", "name": "伯通", "person": "gao-botong"}], "evidence": ["lo-p20"]},
+  {"id": "lo-e19", "person": "liang-hong", "kind": "交友", "layer": "本文", "summary": "友人の京兆の髙恢は老子を好み、華隂の山に隠れた。東に行くとき、思って詩を作った。二人は二度と会わなかった。", "participants": [{"role": "友", "name": "髙恢", "person": "gao-hui"}], "evidence": ["lo-p21", "lo-p22"]},
+  {"id": "lo-e20", "person": "gao-hui", "kind": "行状", "layer": "本文", "summary": "高く抗して、終身仕えなかった。", "note": "字は注の『髙士傳』に「伯通」。臯伯通とは別の人。", "evidence": ["lo-p22", "lo-n01"]}
+ ],
+ "relations": [
+  {"id": "lo-r01", "person": "liang-hong", "kind": "父", "other": "liang-rang", "layer": "本文", "evidence": ["lo-p01"]},
+  {"id": "lo-r02", "person": "liang-hong", "kind": "妻", "other": "meng-guang", "layer": "本文", "evidence": ["lo-p09"]},
+  {"id": "lo-r03", "person": "liang-hong", "kind": "友人", "other": "gao-hui", "layer": "本文", "evidence": ["lo-p21"]}
+ ],
+ "mentions": [
+  {"passage": "lo-n02", "name": "梁鴻", "person": "liang-hong", "certainty": "明記", "reason": "逸民列傳の序の注（章懐注）。"},
+  {"passage": "lo-a01", "name": "梁鴻", "person": "liang-hong", "certainty": "明記", "reason": "列女傳の袁隗妻（馬融の娘）の言葉。"},
+  {"passage": "lo-a01", "name": "孟光", "person": "meng-guang", "certainty": "明記", "reason": "列女傳の袁隗妻（馬融の娘）の言葉。「少君」は鮑宣の妻のこと。"}
+ ],
+ "notes": [
+  {"id": "lo-q01", "kind": "考察", "person": "liang-hong", "persons": ["fa-zhen"], "title": "梁鴻伝には、推薦も辟も徴も無い", "detail": "872 字で巻の中で最も長いが、官への誘いの記事が一つも無い。帝との関わりは、歌を非とされて求められたことだけ。法眞伝が誘いと辞退でできているのと、ちょうど逆になる。長さを作っているのは、火事の償い、婚姻、賃舂、葬りの逸話と、三つの詩（208 字）。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["lo-e12"], "evidence": ["lo-p13", "fz-p08"]},
+  {"id": "lo-q02", "kind": "未解決点", "person": "liang-hong", "persons": ["zhang-di"], "title": "「肅宗聞而非之求鴻」の年", "detail": "肅宗（章帝）の在位の間としか分からない。底本は「求」とだけ書き、捕えるためか、召すためかも書かない。", "author": "AI", "status": "未着手", "next_step": "孝章帝紀に当たる記事があるか。", "date": "2026-12-22", "events": ["lo-e12"], "evidence": ["lo-p13"]}
+ ],
+ "surveys": [
+  {"person": "liang-hong", "topic": "孝廉", "status": "記載なし", "group": "逸民列傳", "note": "梁鴻伝を終わりまで読んだ。孝廉の記載は無い。推薦・辟・徴の記事が一つも無い。適吳の詩は二句、思恢の詩は中身を入れていない。"}
+ ]
+}

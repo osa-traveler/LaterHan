@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "戴良傳"},
+ "passages": [
+  {"id": "dl-p01", "layer": "本文", "quote": "戴良字叔鸞汝南愼陽人也"},
+  {"id": "dl-p02", "layer": "本文", "quote": "曾祖父遵字子高平帝時為侍御史王莽簒位稱病歸鄉里"},
+  {"id": "dl-p03", "layer": "本文", "quote": "家富好給施尚俠氣食客嘗三四百人時人為之語曰關東大豪戴子高"},
+  {"id": "dl-p04", "layer": "本文", "quote": "良少誕節母憙驢鳴良嘗學之以娛樂焉"},
+  {"id": "dl-p05", "layer": "本文", "quote": "及母卒兄伯鸞居廬啜粥非禮不行良獨食肉飲酒哀至乃哭而二人俱有毁容"},
+  {"id": "dl-p06", "layer": "本文", "quote": "或問良曰子之居喪禮乎良曰然禮所以制情佚也情茍不佚何禮之論"},
+  {"id": "dl-p07", "layer": "本文", "quote": "論者不能奪之"},
+  {"id": "dl-p08", "layer": "本文", "quote": "良才旣髙逹而論議尚竒多駭流俗"},
+  {"id": "dl-p09", "layer": "本文", "quote": "同郡謝季孝問曰子自視天下孰可為比良曰我若仲尼長東魯大禹出西羌獨歩天下誰與為偶"},
+  {"id": "dl-p10", "layer": "本文", "quote": "舉孝亷不就"},
+  {"id": "dl-p11", "layer": "本文", "quote": "再辟司空府彌年不到州郡迫之乃遯辭詣府悉將妻子既行在道因逃入江夏山中優游不仕以壽終"},
+  {"id": "dl-p12", "layer": "本文", "quote": "初良五女並賢每有求姻輙便許嫁疎裳布被竹笥木屐以遣之五女能遵其訓皆有隐者之風焉"}
+ ],
+ "events": [
+  {"id": "dl-e01", "person": "dai-liang", "kind": "出自", "layer": "本文", "summary": "字は叔鸞。汝南愼陽の人。", "evidence": ["dl-p01"]},
+  {"id": "dl-e02", "person": "dai-zun", "kind": "辞任", "office": "侍御史", "date_original": "王莽簒位", "layer": "本文", "summary": "曾祖父の遵（字は子高）は、平帝のとき侍御史となり、王莽が位を簒うと、病と言って郷里に帰った。", "evidence": ["dl-p02"]},
+  {"id": "dl-e03", "person": "dai-zun", "kind": "行状", "layer": "本文", "summary": "家は富み、施しを好み、俠氣を尚び、食客は三、四百人。時の人は「關東大豪戴子高」と言った。", "evidence": ["dl-p03"]},
+  {"id": "dl-e04", "person": "dai-liang", "kind": "逸話", "layer": "本文", "summary": "若くして気ままで、母が驢の鳴き声を好むので、まねて楽しませた。", "evidence": ["dl-p04"]},
+  {"id": "dl-e05", "person": "dai-liang", "kind": "行状", "layer": "本文", "summary": "母が卒すると、兄の伯鸞は廬に住んで粥をすすり礼を守った。戴良は肉を食い酒を飲み、哀しみが来れば哭いた。二人ともやつれた。", "participants": [{"role": "兄", "name": "伯鸞", "person": "dai-boluan"}], "evidence": ["dl-p05"]},
+  {"id": "dl-e06", "person": "dai-liang", "kind": "問答", "layer": "本文", "summary": "喪の礼を問われ、「礼は情の溢れるのを制するもの。情が溢れないなら、礼を論じることは無い」と答えた。論者は言い返せなかった。", "evidence": ["dl-p06", "dl-p07"]},
+  {"id": "dl-e07", "person": "dai-liang", "kind": "評価", "layer": "本文", "summary": "才は高く達していたが、論議は奇を尚び、世間を驚かせることが多かった。", "evidence": ["dl-p08"]},
+  {"id": "dl-e08", "person": "dai-liang", "kind": "問答", "layer": "本文", "summary": "同郡の謝季孝に、天下でだれが比べられるかと問われ、「わたしは東魯の仲尼、西羌の大禹のようなもの。天下に独歩し、並ぶ者は無い」と答えた。", "participants": [{"role": "問うた者", "name": "謝季孝", "person": "xie-jixiao"}], "evidence": ["dl-p09"]},
+  {"id": "dl-e09", "person": "dai-liang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "note": "推薦者も年も書かれていない。汝南の人なので汝南の太守の挙と考えられるが、書かれていない。", "evidence": ["dl-p10"]},
+  {"id": "dl-e10", "person": "dai-liang", "kind": "辞退", "layer": "本文", "summary": "就かなかった。", "evidence": ["dl-p10"], "links": [{"to": "dl-e09", "kind": "応答"}]},
+  {"id": "dl-e11", "person": "dai-liang", "kind": "辟召", "institution": "司空府", "count_original": "再", "layer": "本文", "count_status": "件数不定", "summary": "ふたたび、司空府に辟された。", "note": "「再辟」が、二度辟されたのか、孝廉に続く二つめの誘いなのかは、決められない。", "evidence": ["dl-p11"], "links": [{"to": "dl-e12", "kind": "経路"}]},
+  {"id": "dl-e12", "person": "dai-liang", "kind": "勧誘", "layer": "本文", "summary": "一年たっても行かず、州郡が迫った。言を低くして府に行くことにした。", "participants": [{"role": "迫った者", "name": "州郡"}], "evidence": ["dl-p11"]},
+  {"id": "dl-e13", "person": "dai-liang", "kind": "辞退", "layer": "本文", "summary": "妻子をみな連れて発ち、道の途中で江夏の山に逃げ込み、仕えなかった。", "evidence": ["dl-p11"], "links": [{"to": "dl-e11", "kind": "応答"}, {"to": "dl-e12", "kind": "応答"}]},
+  {"id": "dl-e14", "person": "dai-liang", "kind": "死", "layer": "本文", "summary": "天寿を全うして終わった。", "evidence": ["dl-p11"]},
+  {"id": "dl-e15", "person": "dai-liang", "kind": "婚姻", "layer": "本文", "summary": "五人の娘はみな賢く、求める者があればすぐ嫁がせ、粗い裳と布の被、竹の箱、木の屐で送り出した。みな隠者の風があった。", "evidence": ["dl-p12"]}
+ ],
+ "relations": [
+  {"id": "dl-r01", "person": "dai-liang", "kind": "曾祖父", "other": "dai-zun", "layer": "本文", "evidence": ["dl-p02"]},
+  {"id": "dl-r02", "person": "dai-liang", "kind": "兄", "other": "dai-boluan", "layer": "本文", "evidence": ["dl-p05"]}
+ ],
+ "notes": [
+  {"id": "dl-q01", "kind": "未解決点", "person": "dai-liang", "title": "戴良の孝廉と辟の年", "detail": "伝に年号が無い。曾祖父が平帝・王莽のときの人なので、三代あとの人としか言えない。孝廉の挙と、司空の辟が、どの帝のときかは分からない。", "author": "AI", "status": "未着手", "next_step": "謝季孝、または汝南の人の伝に、戴良と同じ時の記事があるか。", "date": "2026-12-22", "events": ["dl-e09", "dl-e11"], "evidence": ["dl-p02", "dl-p10", "dl-p11"]},
+  {"id": "dl-q02", "kind": "考察", "person": "dai-liang", "persons": ["dai-boluan"], "title": "隠者で孝廉に挙げられたのは、喪の礼を守らない人だった", "detail": "逸民列傳の十七の伝のうち、孝廉の記事があるのは戴良だけ。その戴良は、母の喪に肉を食い酒を飲んだ人として書かれる。礼を守った兄の伯鸞が挙げられたかどうかは、伝は書かない。伝は「二人俱有毁容」と、哀しみは同じだったとも言う。何が評価されて孝廉になったかは、書かれていない。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["dl-e05", "dl-e09"], "evidence": ["dl-p05", "dl-p06", "dl-p10"]}
+ ],
+ "surveys": [
+  {"person": "dai-liang", "topic": "孝廉", "status": "記載あり", "group": "逸民列傳", "note": "戴良伝を終わりまで読んだ。孝廉に挙げられ、就かなかった。"}
+ ]
+}

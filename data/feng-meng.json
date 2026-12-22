@@ -1,0 +1,62 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "逢萌傳"},
+ "passages": [
+  {"id": "pm-p01", "layer": "本文", "quote": "逢萌字子慶北海都昌人也"},
+  {"id": "pm-p02", "layer": "本文", "quote": "家貧給事縣為亭長"},
+  {"id": "pm-p03", "layer": "本文", "quote": "時尉行過亭萌候迎拜謁既而擲楯歎曰大丈夫安能為人役哉遂去之長安學通春秋經"},
+  {"id": "pm-p04", "layer": "本文", "quote": "時王莽殺其子宇萌謂友人曰三綱絶矣不去禍將及人即解冠掛東都城門歸將家屬浮海客於遼東"},
+  {"id": "pm-p05", "layer": "本文", "quote": "萌素明陰陽知莽將敗有頃乃首戴瓦盎哭於市曰新乎新乎因遂潛藏"},
+  {"id": "pm-p06", "layer": "本文", "quote": "及光武即位乃之琅邪勞山養志脩道人皆化其德"},
+  {"id": "pm-p07", "layer": "本文", "quote": "北海太守素聞其高遣吏奉謁致禮萌不荅"},
+  {"id": "pm-p08", "layer": "本文", "quote": "太守懐憤而使捕之吏叩頭曰子慶大賢天下共聞所在之處人敬如父往必不獲秪自毁辱太守怒收之繫獄更發它吏"},
+  {"id": "pm-p09", "layer": "本文", "quote": "行至勞山人果相率以兵弩捍禦吏被傷流血奔而還"},
+  {"id": "pm-p10", "layer": "本文", "quote": "後詔書徵萌託以老耄迷路東西語使者云朝廷所以徵我者以其有益於政尚不知方靣所在安能濟時乎即便駕歸"},
+  {"id": "pm-p11", "layer": "本文", "quote": "連徵不起以壽終"},
+  {"id": "pm-p12", "layer": "本文", "quote": "初萌與同郡徐房平原李子雲王君公相友善並曉陰陽懷德穢行"},
+  {"id": "pm-p13", "layer": "本文", "quote": "房與子雲養徒各千人"},
+  {"id": "pm-p14", "layer": "本文", "quote": "君公遭亂獨不去儈牛自隐時人謂之論曰避世牆東王君公"},
+  {"id": "pm-n01", "layer": "注", "cited_work": "髙士傳", "quote": "君公明易為郎數言事不用乃自汙與官婢通免歸詐狂儈牛口無二價也"},
+  {"id": "pm-a01", "layer": "本文", "biography": null, "quote": "若薛方逢萌聘而不肯至"},
+  {"id": "pm-n02", "layer": "注", "biography": null, "quote": "謂逢萌之類也"},
+  {"id": "pm-n03", "layer": "注", "juan": 97, "juan_common": "67", "biography": null, "quote": "謂逢萌嚴光周黨尚長之屬"}
+ ],
+ "events": [
+  {"id": "pm-e01", "person": "feng-meng", "kind": "出自", "layer": "本文", "summary": "字は子慶。北海都昌の人。", "note": "姓の字は底本のまま（pm-q01）。", "evidence": ["pm-p01"]},
+  {"id": "pm-e02", "person": "feng-meng", "kind": "地方属吏", "office": "亭長", "layer": "本文", "summary": "家が貧しく、県に給事して亭長になった。", "evidence": ["pm-p02"]},
+  {"id": "pm-e03", "person": "feng-meng", "kind": "辞任", "office": "亭長", "layer": "本文", "summary": "尉が亭を通り、出迎えて拝謁したあと、楯を投げ出して「大丈夫がどうして人に使われていられるか」と嘆き、去った。", "evidence": ["pm-p03"], "links": [{"to": "pm-e04", "kind": "作用", "certainty": "文脈"}]},
+  {"id": "pm-e04", "person": "feng-meng", "kind": "学業", "layer": "本文", "summary": "長安に行って学び、春秋経に通じた。", "evidence": ["pm-p03"]},
+  {"id": "pm-e05", "person": "feng-meng", "kind": "亡命", "date_original": "時王莽殺其子宇", "layer": "本文", "summary": "王莽が子の宇を殺すと、友人に「三綱は絶えた。去らなければ禍が及ぶ」と言い、冠を脱いで東都の城門に掛け、家族を連れて海を渡り遼東に身を寄せた。", "evidence": ["pm-p04"]},
+  {"id": "pm-e06", "person": "feng-meng", "kind": "逸話", "layer": "本文", "summary": "陰陽に明るく、王莽が敗れると知って、瓦の盆を頭に載せて市で「新よ、新よ」と哭き、そのまま隠れた。", "evidence": ["pm-p05"]},
+  {"id": "pm-e07", "person": "feng-meng", "kind": "行状", "date_original": "及光武即位", "layer": "本文", "summary": "光武が即位すると琅邪の勞山に行き、志を養い道を修めた。人はみなその徳に化した。", "participants": [{"role": "即位した者", "name": "光武", "person": "guangwu-di"}], "evidence": ["pm-p06"]},
+  {"id": "pm-e08", "person": "feng-meng", "kind": "招聘", "layer": "本文", "summary": "北海太守が、かねて評判を聞いて、吏を遣わし礼を致した。", "participants": [{"role": "招聘者", "name": "北海太守"}], "evidence": ["pm-p07"]},
+  {"id": "pm-e09", "person": "feng-meng", "kind": "謝絶", "layer": "本文", "summary": "答えなかった。", "note": "太守の礼が吏にする誘いかどうかは書かれないので、「謝絶」とした。", "evidence": ["pm-p07"], "links": [{"to": "pm-e08", "kind": "応答"}, {"to": "pm-e10", "kind": "作用"}]},
+  {"id": "pm-e10", "person": "feng-meng", "kind": "危難", "layer": "本文", "summary": "太守は怒って捕えさせた。止めた吏を獄に繋ぎ、別の吏を出したが、勞山の人が武器と弩で防ぎ、吏は傷ついて逃げ帰った。", "participants": [{"role": "捕えさせた者", "name": "太守"}], "evidence": ["pm-p08", "pm-p09"]},
+  {"id": "pm-e11", "person": "feng-meng", "kind": "評価", "layer": "本文", "summary": "止めた吏の言葉。「子慶は大賢で、天下が知っている。いる所の人は父のように敬う。行っても捕まえられず、自分が辱められるだけだ。」", "participants": [{"role": "評価者", "name": "吏"}], "evidence": ["pm-p08"]},
+  {"id": "pm-e12", "person": "feng-meng", "kind": "徴召", "layer": "本文", "count_status": "1件", "summary": "詔書で徴された。", "note": "帝の名は書かれない。序は光武のときの人として挙げる（pm-a01）。", "participants": [{"role": "徴した者", "name": "朝廷"}], "evidence": ["pm-p10"]},
+  {"id": "pm-e13", "person": "feng-meng", "kind": "辞退", "layer": "本文", "summary": "老いぼれて道の東西も分からないと言い、使者に「徴されるのは政に益があるからだろう。方角も分からない者が、どうして時を救えるか」と言って、車を返した。", "evidence": ["pm-p10", "pm-a01"], "links": [{"to": "pm-e12", "kind": "応答"}]},
+  {"id": "pm-e14", "person": "feng-meng", "kind": "徴召", "count_original": "連", "layer": "本文", "count_status": "件数不定", "summary": "続けて徴された。", "evidence": ["pm-p11"]},
+  {"id": "pm-e15", "person": "feng-meng", "kind": "辞退", "layer": "本文", "summary": "起たなかった。", "evidence": ["pm-p11"], "links": [{"to": "pm-e14", "kind": "応答"}]},
+  {"id": "pm-e16", "person": "feng-meng", "kind": "死", "layer": "本文", "summary": "天寿を全うして終わった。", "evidence": ["pm-p11"]},
+  {"id": "pm-e17", "person": "feng-meng", "kind": "交友", "layer": "本文", "summary": "同郡の徐房、平原の李子雲、王君公と親しかった。みな陰陽に明るく、徳を懐いて行いを穢した。", "participants": [{"role": "同志", "name": "徐房", "person": "xu-fang"}, {"role": "同志", "name": "李子雲", "person": "li-ziyun"}, {"role": "同志", "name": "王君公", "person": "wang-jungong"}], "evidence": ["pm-p12"]},
+  {"id": "pm-e18", "person": "xu-fang", "kind": "教授", "layer": "本文", "summary": "李子雲とともに、それぞれ千人の弟子を養った。", "participants": [{"role": "同志", "name": "子雲", "person": "li-ziyun"}], "evidence": ["pm-p13"]},
+  {"id": "pm-e19", "person": "wang-jungong", "kind": "行状", "layer": "本文", "summary": "乱にあっても一人去らず、牛の仲買をして身を隠した。時の人は「世を避けて牆東の王君公」と言った。", "evidence": ["pm-p14"]},
+  {"id": "pm-e20", "person": "wang-jungong", "kind": "逸話", "layer": "注", "summary": "『髙士傳』：易に明るく郎となったが、たびたび言った事が用いられず、官婢と通じて自ら汚し、免じられて帰り、狂ったふりをして牛を仲買いした。口に二つの値は無かった。", "note": "注が引く嵇康『髙士傳』。本文は官歴を書かない。", "evidence": ["pm-n01"]}
+ ],
+ "relations": [
+  {"id": "pm-r01", "person": "feng-meng", "kind": "友人", "other": "xu-fang", "layer": "本文", "evidence": ["pm-p12"]},
+  {"id": "pm-r02", "person": "feng-meng", "kind": "友人", "other": "li-ziyun", "layer": "本文", "evidence": ["pm-p12"]},
+  {"id": "pm-r03", "person": "feng-meng", "kind": "友人", "other": "wang-jungong", "layer": "本文", "evidence": ["pm-p12"]}
+ ],
+ "mentions": [
+  {"passage": "pm-a01", "name": "逢萌", "person": "feng-meng", "certainty": "明記", "reason": "逸民列傳の序。"},
+  {"passage": "pm-n02", "name": "逢萌", "person": "feng-meng", "certainty": "明記", "reason": "逸民列傳の序の注（章懐注）。"},
+  {"passage": "pm-n03", "name": "逢萌", "person": "feng-meng", "certainty": "明記", "reason": "党錮列傳の序の注（章懐注）。"}
+ ],
+ "notes": [
+  {"id": "pm-q01", "kind": "未解決点", "person": "feng-meng", "title": "姓は「逢」か「蓬」か", "detail": "底本は「逢萌」。注の後ろの劉攽の説は「案萌北海人則當是蓬非逢也」と言う。底本のまま「逢」で持つ。人物の番号（feng-meng）の読みも仮のもの。", "author": "AI", "status": "未着手", "next_step": "ほかの版の表記を見る。", "date": "2026-12-22", "events": ["pm-e01"], "evidence": ["pm-p01"]}
+ ],
+ "surveys": [
+  {"person": "feng-meng", "topic": "孝廉", "status": "記載なし", "group": "逸民列傳", "note": "逢萌伝を終わりまで読んだ。孝廉の記載は無い。亭長になって去り、のちの徴に応じなかった。"}
+ ]
+}

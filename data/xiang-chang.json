@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "向長傳"},
+ "passages": [
+  {"id": "xc-p01", "layer": "本文", "quote": "向長字子平河内朝歌人也"},
+  {"id": "xc-n01", "layer": "注", "cited_work": "髙士傳", "quote": "高士傳向字作尚"},
+  {"id": "xc-p02", "layer": "本文", "quote": "隱居不仕性尚中和好通老易"},
+  {"id": "xc-p03", "layer": "本文", "quote": "貧無資食好事者更饋焉受之取足而反其餘"},
+  {"id": "xc-p04", "layer": "本文", "quote": "王莽大司空王邑辟之連年乃至欲薦之於莽固辭乃止"},
+  {"id": "xc-p05", "layer": "本文", "quote": "潛隱於家讀易至損益卦喟然歎曰吾已知富不如貧貴不如賤但未知死何如生耳"},
+  {"id": "xc-p06", "layer": "本文", "quote": "建武中男女娶嫁既畢勅斷家事勿相關當如我死也"},
+  {"id": "xc-p07", "layer": "本文", "quote": "於是遂肆意與同好北海禽慶俱遊五嶽名山竟不知所終"},
+  {"id": "xc-n02", "layer": "注", "juan": 97, "juan_common": "67", "biography": null, "quote": "謂逢萌嚴光周黨尚長之屬"}
+ ],
+ "events": [
+  {"id": "xc-e01", "person": "xiang-chang", "kind": "出自", "layer": "本文", "summary": "字は子平。河内朝歌の人。", "note": "注は、『髙士傳』が姓の「向」を「尚」に作ると言う。巻97（党錮列傳）の序の注も「尚長」と書く。", "evidence": ["xc-p01", "xc-n01"]},
+  {"id": "xc-e02", "person": "xiang-chang", "kind": "行状", "layer": "本文", "summary": "隠れ住んで仕えなかった。中和を尊び、老子と易に通じるのを好んだ。", "evidence": ["xc-p02"]},
+  {"id": "xc-e03", "person": "xiang-chang", "kind": "境遇", "layer": "本文", "summary": "貧しくて食べるものが無く、物好きな者がかわるがわる贈った。足りるだけ受けて、余りは返した。", "evidence": ["xc-p03"]},
+  {"id": "xc-e04", "person": "xiang-chang", "kind": "辟召", "institution": "大司空府", "count_original": "連年", "layer": "本文", "count_status": "件数不定", "summary": "王莽の大司空の王邑が辟し、連年して、ようやく至った。", "note": "「連年乃至」。辟に応じて来た、と読んだ。官名は書かれない。", "participants": [{"role": "辟した者", "name": "王邑", "person": "wang-yi-mang"}], "evidence": ["xc-p04"], "links": [{"to": "xc-e05", "kind": "経路"}]},
+  {"id": "xc-e05", "person": "xiang-chang", "kind": "推薦", "layer": "本文", "count_status": "1件", "summary": "王邑が王莽に薦めようとした。", "note": "「欲薦」。固辞したので、薦めは行われなかった。科目は無い。", "participants": [{"role": "推薦者", "name": "王邑", "person": "wang-yi-mang"}, {"role": "推薦先", "name": "莽", "person": "wang-mang", "id_certainty": "文脈", "id_reason": "「王莽大司空王邑」に続けて「薦之於莽」。"}], "evidence": ["xc-p04"]},
+  {"id": "xc-e06", "person": "xiang-chang", "kind": "辞退", "layer": "本文", "summary": "固く断り、薦めは止んだ。", "evidence": ["xc-p04"], "links": [{"to": "xc-e05", "kind": "応答"}]},
+  {"id": "xc-e07", "person": "xiang-chang", "kind": "逸話", "layer": "本文", "summary": "家に隠れて易を読み、損・益の卦に至って嘆いた。「富は貧に及ばず、貴は賤に及ばないことは、もう分かった。ただ、死が生と比べてどうかは、まだ分からない。」", "evidence": ["xc-p05"]},
+  {"id": "xc-e08", "person": "xiang-chang", "kind": "行状", "date_original": "建武中", "layer": "本文", "summary": "子の嫁とりと嫁入りを終えると、家の事を断ち、「もう関わるな。わたしが死んだものと思え」と言いつけた。", "evidence": ["xc-p06"]},
+  {"id": "xc-e09", "person": "xiang-chang", "kind": "行状", "layer": "本文", "summary": "思いのままに、同好の北海の禽慶と五嶽の名山に遊び、終わりは知れない。", "participants": [{"role": "同志", "name": "禽慶", "person": "qin-qing"}], "evidence": ["xc-p07"]}
+ ],
+ "relations": [
+  {"id": "xc-r01", "person": "xiang-chang", "kind": "友人", "other": "qin-qing", "layer": "本文", "note": "「與同好北海禽慶」。", "evidence": ["xc-p07"]}
+ ],
+ "mentions": [
+  {"passage": "xc-n02", "name": "尚長", "person": "xiang-chang", "certainty": "文脈", "reason": "注の「逢萌嚴光周黨尚長之屬」。姓の字が違うが、向長伝の注に「高士傳向字作尚」とあり、逸民列傳の人と並ぶ。"}
+ ],
+ "notes": [
+  {"id": "xc-q01", "kind": "考察", "person": "xiang-chang", "title": "辟に来て、薦めで断る", "detail": "向長は、王邑の辟を連年受けて「乃至」と書かれる。断ったのは、その先の王莽への薦め。法眞・臺佟は辟そのものに就かない。同じ「隱居不仕」の伝でも、どの段で断るかが違う。王邑のもとで何をしたかは書かれない。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["xc-e04", "xc-e06"], "evidence": ["xc-p04"]}
+ ],
+ "surveys": [
+  {"person": "xiang-chang", "topic": "孝廉", "status": "記載なし", "group": "逸民列傳", "note": "向長伝を終わりまで読んだ。孝廉の記載は無い。登用の記事は王莽のときの辟と薦めだけで、後漢に入ってからは無い。"}
+ ]
+}

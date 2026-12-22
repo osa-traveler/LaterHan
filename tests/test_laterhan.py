@@ -440,6 +440,27 @@ class DatabaseTest(unittest.TestCase):
         out = self.run_cli("stats", "孝廉")
         self.assertIn("鄭衆", out.split("## 対象外")[1].split("## 除外")[0])
 
+    def test_yimin_liezhuan(self):
+        # 戴良は孝廉に挙げられて就かなかった
+        self.assertEqual(cli.outcome(self.con, "dl-e09"), "辞退")
+        self.assertEqual(cli.outcome(self.con, "gf-e07"), "辞退")
+        # 分母の偏りが見えるよう、逸民を分けて出す。名の無い老人は対象外
+        out = self.run_cli("stats", "孝廉")
+        self.assertIn("うち逸民列傳：1 人 / 14 人（戴良）", out)
+        self.assertIn("漢隂老父", out.split("## 対象外")[1].split("## 除外")[0])
+        n = {g: c for g, c in self.con.execute(
+            "SELECT grp, COUNT(*) FROM surveys WHERE topic = '孝廉' AND status != '該当なし' GROUP BY grp")}
+        self.assertIn("うちそのほか：6 人 / %d 人" % n[None], out)
+        # 同姓同名：李爕をかくまった王成と、周黨と並ぶ山陽の王成は別の人
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM persons WHERE name = '王成'").fetchone()[0], 2)
+
+    def test_note_at_end_of_biography_belongs_to_it(self):
+        # 伝の末の字に付く注は、次の伝の見出しの位置と重なるが、前の伝のもの
+        p = {"id": "x", "layer": "注", "quote": "君公明易為郎"}
+        self.assertTrue(db.locate(self.volumes["113"], dict(p, biography="逢萌傳")))
+        with self.assertRaises(db.DataError):
+            db.locate(self.volumes["113"], dict(p, biography="周黨傳"))
+
     def test_timeline_shows_evidence(self):
         out = self.run_cli("timeline", "胡広")
         self.assertIn("「廣少孤貧親執家苦」", out)

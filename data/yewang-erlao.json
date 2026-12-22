@@ -1,0 +1,24 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "野王二老傳"},
+ "passages": [
+  {"id": "yw-p01", "layer": "本文", "quote": "野王二老者不知何許人也"},
+  {"id": "yw-p02", "layer": "本文", "quote": "初光武貳於更始會關中擾亂遣前將軍鄧禹西征送之於道旣反因於野王獵路見二老者即禽"},
+  {"id": "yw-p03", "layer": "本文", "quote": "光武問曰禽何向並舉手西指言此中多虎臣每即禽虎亦即臣大王勿往也"},
+  {"id": "yw-p04", "layer": "本文", "quote": "光武曰茍有其備虎亦何患父曰何大王之謬邪昔湯即桀於鳴條而大城於亳武王亦即紂於牧野而大城於郟鄏彼二王者其備非不深也是以即人者人亦即之雖有其備庸可忽乎"},
+  {"id": "yw-p05", "layer": "本文", "quote": "光武悟其旨顧左右曰此隱者也將用之辭而去莫知所在"}
+ ],
+ "events": [
+  {"id": "yw-e01", "person": "yewang-erlao", "kind": "出自", "layer": "本文", "summary": "どこの人か分からない。", "note": "二人の老人。名も、どちらが答えたかも書かれない（「父曰」）。", "evidence": ["yw-p01"]},
+  {"id": "yw-e02", "person": "yewang-erlao", "kind": "問答", "date_original": "初光武貳於更始", "layer": "本文", "summary": "光武が鄧禹の西征を見送った帰り、野王で猟をして、獣を追う二人の老人に会った。獣の行き先を問うと、西を指し、「虎が多い。獣を追えば虎も追ってくる。大王は行くな」と言った。", "participants": [{"role": "問うた者", "name": "光武", "person": "guangwu-di"}, {"role": "見送られた者", "name": "鄧禹", "person": "deng-yu"}], "evidence": ["yw-p02", "yw-p03"]},
+  {"id": "yw-e03", "person": "yewang-erlao", "kind": "進言", "layer": "本文", "summary": "備えがあれば虎は怖くないと言う光武に、湯と武王の例を引き、「人を追う者は、人もまた追う。備えがあっても、ゆるがせにできようか」と説いた。", "participants": [{"role": "説かれた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["yw-p04"], "links": [{"to": "yw-e04", "kind": "作用"}]},
+  {"id": "yw-e04", "person": "yewang-erlao", "kind": "勧誘", "layer": "本文", "summary": "光武は意味を悟り、「これは隠者だ」と言って、用いようとした。", "participants": [{"role": "用いようとした者", "name": "光武", "person": "guangwu-di"}], "evidence": ["yw-p05"]},
+  {"id": "yw-e05", "person": "yewang-erlao", "kind": "辞退", "layer": "本文", "summary": "断って去り、行方は知れない。", "evidence": ["yw-p05"], "links": [{"to": "yw-e04", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "yw-q01", "kind": "未解決点", "person": "yewang-erlao", "persons": ["guangwu-di", "deng-yu"], "title": "野王の猟の年", "detail": "光武がまだ更始に属していたとき、鄧禹の西征を見送った帰り、と書くだけで、年は無い。鄧禹の西征の年は、鄧禹の伝と光武帝紀から読めるかもしれない。", "author": "AI", "status": "未着手", "next_step": "鄧禹伝（deng-yu）の西征の記事と、光武帝紀（巻1上）の野王の記事を見る。", "date": "2026-12-22", "events": ["yw-e02"], "evidence": ["yw-p02"]}
+ ],
+ "surveys": [
+  {"person": "yewang-erlao", "topic": "孝廉", "status": "該当なし", "group": "逸民列傳", "note": "野王二老傳を終わりまで読んだ。名も本貫も分からない二人で、来歴が書かれないので、人の数を数える分母に入れない。"}
+ ]
+}

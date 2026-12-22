@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "井丹傳"},
+ "passages": [
+  {"id": "jd-p01", "layer": "本文", "quote": "井丹字大春扶風郿人也"},
+  {"id": "jd-p02", "layer": "本文", "quote": "少受業太學通五經善談論故京師為之語曰五經紛綸井大春"},
+  {"id": "jd-p03", "layer": "本文", "quote": "性清高未嘗脩刺候人"},
+  {"id": "jd-p04", "layer": "本文", "quote": "建武末沛王輔等五王居北宫皆好賓客更遣請丹不能致"},
+  {"id": "jd-p05", "layer": "本文", "quote": "信陽侯隂就光烈皇后弟也以外戚貴盛乃詭説五王求錢千萬約能致丹而别使人要劫之丹不得已旣至"},
+  {"id": "jd-p06", "layer": "本文", "quote": "就故為設麥飯葱葉之食丹推去之曰以君侯能供甘旨故來相過何其薄乎更致盛饌乃食"},
+  {"id": "jd-p07", "layer": "本文", "quote": "及就起左右進輦丹笑曰吾聞桀駕人車豈此邪坐中皆失色就不得已而令去輦"},
+  {"id": "jd-p08", "layer": "本文", "quote": "自是隐閉不關人事以壽終"},
+  {"id": "jd-a01", "layer": "本文", "juan": "1下", "juan_common": "1下", "biography": null, "quote": "因詔郡縣捕王侯賔客坐死者數千人秋八月戊寅東海王彊沛王輔楚王英濟南王康淮陽王延始就國"}
+ ],
+ "events": [
+  {"id": "jd-e01", "person": "jing-dan", "kind": "出自", "layer": "本文", "summary": "字は大春。扶風郿の人。", "evidence": ["jd-p01"]},
+  {"id": "jd-e02", "person": "jing-dan", "kind": "学業", "layer": "本文", "summary": "若くして太學に学び、五經に通じ、談論がうまかった。", "evidence": ["jd-p02"]},
+  {"id": "jd-e03", "person": "jing-dan", "kind": "評価", "layer": "本文", "summary": "京師の語に「五經紛綸の井大春」。", "participants": [{"role": "評価者", "name": "京師"}], "evidence": ["jd-p02"]},
+  {"id": "jd-e04", "person": "jing-dan", "kind": "行状", "layer": "本文", "summary": "清高で、名刺を整えて人を訪ねたことが無かった。", "evidence": ["jd-p03"]},
+  {"id": "jd-e05", "person": "jing-dan", "kind": "招聘", "date_original": "建武末", "layer": "本文", "summary": "沛王輔ら五王が北宮にいて賓客を好み、かわるがわる使いをやって井丹を請うた。", "note": "官への誘いではなく、賓客としての招き。時は jd-q01。", "participants": [{"role": "招聘者", "name": "沛王輔"}], "evidence": ["jd-p04"]},
+  {"id": "jd-e06", "person": "jing-dan", "kind": "謝絶", "layer": "本文", "summary": "招くことができなかった。", "evidence": ["jd-p04"], "links": [{"to": "jd-e05", "kind": "応答"}, {"to": "jd-e07", "kind": "作用"}]},
+  {"id": "jd-e07", "person": "jing-dan", "kind": "危難", "layer": "本文", "summary": "光烈皇后の弟で信陽侯の隂就は、五王に井丹を来させると約して銭千万を求め、人をやって脅して連れ出した。井丹はやむを得ず行った。", "participants": [{"role": "脅して招いた者", "name": "隂就", "person": "yin-jiu"}], "evidence": ["jd-p05"]},
+  {"id": "jd-e08", "person": "jing-dan", "kind": "逸話", "layer": "本文", "summary": "隂就がわざと麦飯と葱の葉を出すと、押しのけて「うまい物が出ると思って来たのに、なんと薄いことか」と言い、ご馳走に替えさせて食べた。", "participants": [{"role": "相手", "name": "就", "person": "yin-jiu", "id_certainty": "文脈", "id_reason": "「信陽侯隂就」に続く「就」。"}], "evidence": ["jd-p06"]},
+  {"id": "jd-e09", "person": "jing-dan", "kind": "逸話", "layer": "本文", "summary": "隂就が立って輦が進められると、笑って「桀は人に車を引かせたと聞くが、これのことか」と言った。座の者は色を失い、隂就は輦を下げさせた。", "participants": [{"role": "相手", "name": "就", "person": "yin-jiu", "id_certainty": "文脈", "id_reason": "「信陽侯隂就」に続く「就」。"}], "evidence": ["jd-p07"]},
+  {"id": "jd-e10", "person": "jing-dan", "kind": "行状", "layer": "本文", "summary": "それから閉じこもって、世間の事に関わらなかった。", "evidence": ["jd-p08"]},
+  {"id": "jd-e11", "person": "jing-dan", "kind": "死", "layer": "本文", "summary": "天寿を全うして終わった。", "evidence": ["jd-p08"]}
+ ],
+ "notes": [
+  {"id": "jd-q01", "kind": "考察", "person": "jing-dan", "title": "「建武末、五王が北宮にいた」のはいつまでか", "detail": "井丹伝は「建武末沛王輔等五王居北宫皆好賓客」と書く。光武帝紀の建武二十八年（52 年）に、王侯の賓客を捕えて死ぬ者数千人とし、同じ年の八月に東海王彊・沛王輔・楚王英・濟南王康・淮陽王延が初めて国に就いたとある。ちょうど五人で、井丹伝の「五王」に当たると読める。そうなら、招きは二十八年八月より前。井丹が王たちの賓客にならなかったことは、賓客が捕えられたときの禍を避けたことにもなるが、井丹伝はそう書かない。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["jd-e05", "jd-e06"], "evidence": ["jd-p04", "jd-a01"]}
+ ],
+ "surveys": [
+  {"person": "jing-dan", "topic": "孝廉", "status": "記載なし", "group": "逸民列傳", "note": "井丹伝を終わりまで読んだ。孝廉の記載は無い。推薦・辟・徴の記事も無く、王と外戚の招きだけが書かれる。"}
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "喬愼傳"},
+ "passages": [
+  {"id": "qs-p01", "layer": "本文", "quote": "喬愼字仲彦扶風茂陵人也少學黄老隐遯山谷因穴為室仰慕松喬導引之術"},
+  {"id": "qs-p02", "layer": "本文", "quote": "與馬融蘇章鄉里並時融以才博顯名章以亷直為稱然皆推先於愼"},
+  {"id": "qs-p03", "layer": "本文", "quote": "汝南吳蒼甚重之因遺書以觀其志曰"},
+  {"id": "qs-p04", "layer": "本文", "quote": "盖聞黄老之言乘虛入㝠藏身逺遯亦有理國養人施於為政"},
+  {"id": "qs-p05", "layer": "本文", "quote": "方今明明四海開闢巢許無為箕山夷齊悔入首陽"},
+  {"id": "qs-p06", "layer": "本文", "quote": "愼不荅年七十餘竟不肯娶後忽歸家自言死日及期果卒"},
+  {"id": "qs-p07", "layer": "本文", "quote": "後人有見愼於敦煌者故前世異之或云神仙焉"},
+  {"id": "qs-p08", "layer": "本文", "quote": "愼同郡馬瑶隐於汧山以"},
+  {"id": "qs-p09", "layer": "本文", "quote": "所居俗化百姓美之號馬牧先生焉"}
+ ],
+ "events": [
+  {"id": "qs-e01", "person": "qiao-shen", "kind": "出自", "layer": "本文", "summary": "字は仲彦。扶風茂陵の人。", "evidence": ["qs-p01"]},
+  {"id": "qs-e02", "person": "qiao-shen", "kind": "行状", "layer": "本文", "summary": "若くして黄老を学び、山谷に隠れて穴に住み、赤松子・王子喬の導引の術を慕った。", "note": "「松喬」を赤松子・王子喬と取ったのは AI の読み。", "evidence": ["qs-p01"]},
+  {"id": "qs-e03", "person": "qiao-shen", "kind": "評価", "layer": "本文", "summary": "馬融・蘇章と同じ郷里で同じ時の人。馬融は才の博さで、蘇章は廉直で名があったが、二人とも喬愼を先に推した。", "participants": [{"role": "評価者", "name": "馬融", "person": "ma-rong"}, {"role": "評価者", "name": "蘇章", "person": "su-zhang"}], "evidence": ["qs-p02"]},
+  {"id": "qs-e04", "person": "qiao-shen", "kind": "書", "layer": "本文", "summary": "汝南の吳蒼が重んじ、書を贈って志を見ようとした。黄老にも国を治め人を養い政に施すことがある、いまは四海が明らかで、巢父・許由も箕山にいる理由が無い、と説いた。", "note": "仕えるよう勧める書。中身は要点だけ。", "participants": [{"role": "書の送り手", "name": "吳蒼", "person": "wu-cang"}], "evidence": ["qs-p03", "qs-p04", "qs-p05"]},
+  {"id": "qs-e05", "person": "qiao-shen", "kind": "謝絶", "layer": "本文", "summary": "答えなかった。", "evidence": ["qs-p06"], "links": [{"to": "qs-e04", "kind": "応答"}]},
+  {"id": "qs-e06", "person": "qiao-shen", "kind": "行状", "layer": "本文", "summary": "七十を過ぎても、ついに娶らなかった。", "evidence": ["qs-p06"]},
+  {"id": "qs-e07", "person": "qiao-shen", "kind": "死", "layer": "本文", "summary": "ふいに家に帰り、死ぬ日を言い、その日に卒した。", "evidence": ["qs-p06"]},
+  {"id": "qs-e08", "person": "qiao-shen", "kind": "逸話", "layer": "本文", "summary": "のちに敦煌で見た者があり、神仙だと言う人もいた。", "evidence": ["qs-p07"]},
+  {"id": "qs-e09", "person": "ma-yao", "kind": "行状", "layer": "本文", "summary": "同郡の馬瑶は汧山に隠れた。住む所の風俗が化し、百姓は馬牧先生と号した。", "note": "罝を業としたことの字は、文字起こしに外字の番号があるので、引用に入れていない。", "evidence": ["qs-p08", "qs-p09"]}
+ ],
+ "surveys": [
+  {"person": "qiao-shen", "topic": "孝廉", "status": "記載なし", "group": "逸民列傳", "note": "喬愼伝を終わりまで読んだ。孝廉の記載は無い。推薦・辟・徴の記事も無く、吳蒼の書だけがある。書は要点だけ。"}
+ ]
+}

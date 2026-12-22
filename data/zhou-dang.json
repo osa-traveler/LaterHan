@@ -1,0 +1,61 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "周黨傳"},
+ "passages": [
+  {"id": "zd-p01", "layer": "本文", "quote": "周黨字伯况太原廣武人也"},
+  {"id": "zd-p02", "layer": "本文", "quote": "家産千金少孤為宗人所養而遇之不以理及長又不還其財黨詣鄉縣訟主乃歸之"},
+  {"id": "zd-p03", "layer": "本文", "quote": "旣而散與宗族悉免遣奴婢遂至長安遊學"},
+  {"id": "zd-p04", "layer": "本文", "quote": "初鄉佐嘗衆中辱黨黨久懐之後讀春秋聞復讐之義便輟講而還與鄉佐相聞期剋鬬日"},
+  {"id": "zd-p05", "layer": "本文", "quote": "旣交刃而黨爲鄉佐所傷困頓鄉佐服其義輿歸養之數日方蘇既悟而去"},
+  {"id": "zd-p06", "layer": "本文", "quote": "自此勅身脩志州里稱其高"},
+  {"id": "zd-p07", "layer": "本文", "quote": "及王莽竊位託疾杜門自後賊暴從横殘滅郡縣唯至廣武過城不入"},
+  {"id": "zd-p08", "layer": "本文", "quote": "建武中徴為議郎以病去職遂將妻子居黽池"},
+  {"id": "zd-p09", "layer": "本文", "quote": "復被徴不得已乃著短布單衣榖皮綃頭待見尚書"},
+  {"id": "zd-p10", "layer": "本文", "quote": "及光武引見黨伏而不謁自陳願守所志帝乃許焉"},
+  {"id": "zd-p11", "layer": "本文", "quote": "博士范升奏毁黨曰"},
+  {"id": "zd-p12", "layer": "本文", "quote": "伏見太原周黨東海王良山陽王成等蒙受厚恩使者三聘乃肯就車及陛見帝廷黨不以禮屈伏而不謁"},
+  {"id": "zd-p13", "layer": "本文", "quote": "黨等文不能演義武不能死君釣采華名庻㡬三公之位臣願與坐雲臺之下考試圖國之道"},
+  {"id": "zd-p14", "layer": "本文", "quote": "不如臣言伏虛妄之罪而敢私竊虛名誇上求髙皆大不敬"},
+  {"id": "zd-p15", "layer": "本文", "quote": "書奏天子以示公卿詔曰自古明王聖主必有不賓之士伯夷叔齊不食周粟太原周黨不受朕祿亦各有志焉其賜帛四十匹"},
+  {"id": "zd-p16", "layer": "本文", "quote": "黨遂隐居黽池著書上下篇而終邑人賢而祠之"},
+  {"id": "zd-p17", "layer": "本文", "quote": "初黨與同郡譚賢伯升鴈門殷謨君長俱守節不仕王莽世建武中徴並不到"},
+  {"id": "zd-a01", "layer": "本文", "biography": null, "quote": "嚴光周黨王霸至而不能屈"},
+  {"id": "zd-n01", "layer": "注", "juan": 97, "juan_common": "67", "biography": null, "quote": "謂逢萌嚴光周黨尚長之屬"}
+ ],
+ "events": [
+  {"id": "zd-e01", "person": "zhou-dang", "kind": "出自", "layer": "本文", "summary": "字は伯况。太原廣武の人。家産は千金。", "evidence": ["zd-p01", "zd-p02"]},
+  {"id": "zd-e02", "person": "zhou-dang", "kind": "境遇", "layer": "本文", "summary": "幼くして孤となり、養った宗人は扱いが悪く、大きくなっても財を返さなかった。鄉と県に訴えて、取り戻した。", "evidence": ["zd-p02"]},
+  {"id": "zd-e03", "person": "zhou-dang", "kind": "行状", "layer": "本文", "summary": "財を宗族に分け与え、奴婢をみな放った。", "evidence": ["zd-p03"]},
+  {"id": "zd-e04", "person": "zhou-dang", "kind": "学業", "layer": "本文", "summary": "長安に行って遊学した。", "evidence": ["zd-p03"]},
+  {"id": "zd-e05", "person": "zhou-dang", "kind": "逸話", "layer": "本文", "summary": "前に鄉佐に人前で辱められたのを忘れず、春秋の復讐の義を聞くと講を止めて帰り、日を決めて闘った。傷ついて倒れ、鄉佐はその義に服して連れ帰り養った。数日で気がつき、去った。", "participants": [{"role": "相手", "name": "鄉佐"}], "evidence": ["zd-p04", "zd-p05"]},
+  {"id": "zd-e06", "person": "zhou-dang", "kind": "評価", "layer": "本文", "summary": "それから身を慎み志を修め、州里はその高さを称えた。", "participants": [{"role": "評価者", "name": "州里"}], "evidence": ["zd-p06"]},
+  {"id": "zd-e07", "person": "zhou-dang", "kind": "行状", "date_original": "及王莽竊位", "layer": "本文", "summary": "王莽が位を盗むと、病と言って門を閉ざした。賊が郡県を荒らしても、廣武だけは城を過ぎて入らなかった。", "evidence": ["zd-p07"]},
+  {"id": "zd-e08", "person": "zhou-dang", "kind": "徴召", "date_original": "建武中", "layer": "本文", "count_status": "1件", "summary": "徴された。", "evidence": ["zd-p08"], "links": [{"to": "zd-e09", "kind": "経路"}]},
+  {"id": "zd-e09", "person": "zhou-dang", "kind": "任命", "office": "議郎", "date_original": "建武中", "layer": "本文", "summary": "議郎となった。", "note": "「徴為議郎以病去職」。職を去ったと書くので、就いたと読んだ。", "evidence": ["zd-p08"]},
+  {"id": "zd-e10", "person": "zhou-dang", "kind": "辞任", "office": "議郎", "layer": "本文", "summary": "病で職を去り、妻子を連れて黽池に住んだ。", "evidence": ["zd-p08"]},
+  {"id": "zd-e11", "person": "zhou-dang", "kind": "徴召", "layer": "本文", "count_status": "1件", "summary": "ふたたび徴され、やむを得ず、短い布の単衣と榖皮の綃頭の姿で、尚書に見えるのを待った。", "evidence": ["zd-p09"], "links": [{"to": "zd-e12", "kind": "経路"}]},
+  {"id": "zd-e12", "person": "zhou-dang", "kind": "召見", "layer": "本文", "summary": "光武が引見した。伏したまま謁を述べなかった。", "participants": [{"role": "会った帝", "name": "光武", "person": "guangwu-di"}], "evidence": ["zd-p10", "zd-a01"]},
+  {"id": "zd-e13", "person": "zhou-dang", "kind": "辞退", "layer": "本文", "summary": "志すところを守りたいと願い、帝は許した。", "evidence": ["zd-p10"], "links": [{"to": "zd-e11", "kind": "応答"}]},
+  {"id": "zd-e14", "person": "zhou-dang", "kind": "弾劾", "layer": "本文", "summary": "博士の范升が奏して毀った。周黨・王良・王成らは厚恩を受け、使者が三たび聘してようやく車に乗り、帝の前で礼に屈しない。名を釣って三公の位を望んでいる。雲臺の下で国を図る道を試したい。言うとおりでなければ自分が罪に伏す。みな大不敬だ、と。", "note": "「使者三聘」は、周黨ら三人をまとめて言う。周黨だけの回数としては取らない。", "participants": [{"role": "弾劾した者", "name": "范升", "person": "fan-sheng"}, {"role": "ともに弾劾された者", "name": "王良", "person": "wang-liang-donghai"}, {"role": "ともに弾劾された者", "name": "王成", "person": "wang-cheng-shanyang"}], "evidence": ["zd-p11", "zd-p12", "zd-p13", "zd-p14"], "links": [{"to": "zd-e15", "kind": "作用"}]},
+  {"id": "zd-e15", "person": "zhou-dang", "kind": "赦免", "layer": "本文", "summary": "帝は奏を公卿に示し、詔した。「昔から明王聖主には、必ず賓しない士がいる。伯夷・叔齊は周の粟を食わず、太原の周黨は朕の祿を受けない。それぞれに志がある。」帛四十匹を賜った。", "participants": [{"role": "詔した者", "name": "天子"}], "evidence": ["zd-p15"]},
+  {"id": "zd-e16", "person": "zhou-dang", "kind": "著作", "layer": "本文", "summary": "黽池に隠れ住み、書の上下篇を著して終わった。", "evidence": ["zd-p16"]},
+  {"id": "zd-e17", "person": "zhou-dang", "kind": "顕彰", "layer": "本文", "summary": "邑の人は賢として祠った。", "participants": [{"role": "祠った者", "name": "邑人"}], "evidence": ["zd-p16"]},
+  {"id": "zd-e18", "person": "tan-xian", "kind": "徴召", "date_original": "建武中", "layer": "本文", "count_status": "1件", "summary": "周黨と同郡の譚賢（伯升）と、鴈門の殷謨（君長）は、ともに節を守って王莽の世に仕えなかった。建武中に徴された。", "participants": [{"role": "ともに徴された者", "name": "殷謨", "person": "yin-mo"}], "evidence": ["zd-p17"]},
+  {"id": "zd-e19", "person": "tan-xian", "kind": "辞退", "layer": "本文", "summary": "二人とも行かなかった。", "participants": [{"role": "ともに断った者", "name": "殷謨", "person": "yin-mo"}], "evidence": ["zd-p17"], "links": [{"to": "zd-e18", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "zd-r01", "person": "zhou-dang", "kind": "同志", "other": "tan-xian", "layer": "本文", "note": "「俱守節不仕王莽世」。", "evidence": ["zd-p17"]},
+  {"id": "zd-r02", "person": "zhou-dang", "kind": "同志", "other": "yin-mo", "layer": "本文", "note": "「俱守節不仕王莽世」。", "evidence": ["zd-p17"]}
+ ],
+ "mentions": [
+  {"passage": "zd-a01", "name": "周黨", "person": "zhou-dang", "certainty": "明記", "reason": "逸民列傳の序。"},
+  {"passage": "zd-n01", "name": "周黨", "person": "zhou-dang", "certainty": "明記", "reason": "党錮列傳の序の注（章懐注）。"}
+ ],
+ "notes": [
+  {"id": "zd-q01", "kind": "考察", "person": "zhou-dang", "persons": ["fan-sheng", "guangwu-di"], "title": "断る者への批判と、帝の答えが、並んで残る", "detail": "范升は、断ることを「釣采華名庻㡬三公之位」（名を釣って三公を望む）と言い、試して確かめよと迫る。帝は伯夷・叔齊を引いて退け、帛を賜る。序の「有類沽名者」という断り（ym-q03）と同じ疑いを、同時代の人の奏として書く記事。帝の側には、断る士を許すことが明王のしるしになる、という理屈がある。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["zd-e14", "zd-e15"], "evidence": ["zd-p13", "zd-p14", "zd-p15", "ym-p06"]},
+  {"id": "zd-q02", "kind": "考察", "person": "zhou-dang", "persons": ["feng-meng", "wang-jungong"], "title": "逸民にも官に就いた人がいる", "detail": "周黨は「徴為議郎以病去職」で、一度は議郎になっている。逢萌は若いとき亭長、王君公は注の伝えでは郎。序の「絶塵不反」は、一度も仕えなかったという意味ではない。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["zd-e09", "pm-e02", "pm-e20"], "evidence": ["zd-p08", "pm-p02", "pm-n01", "ym-p02"]}
+ ],
+ "surveys": [
+  {"person": "zhou-dang", "topic": "孝廉", "status": "記載なし", "group": "逸民列傳", "note": "周黨伝を終わりまで読んだ。孝廉の記載は無い。徴されて議郎となり、病で去った。范升の奏は要点だけ。"}
+ ]
+}

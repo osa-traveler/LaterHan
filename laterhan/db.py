@@ -82,7 +82,8 @@ def locate(volume: Volume, passage: dict) -> dict:
             start = volume.text.find(quote, start + 1)
     else:
         for note in volume.notes:
-            if quote in note.text and (bio is None or volume.heading_at(note.anchor) == bio):
+            # 注は直前の字に付く。伝の末の注を、次の伝のものとしない
+            if quote in note.text and (bio is None or volume.heading_at(max(note.anchor - 1, 0)) == bio):
                 hits.append((note.anchor, note.leaf, note.leaf, note.page))
     if not hits:
         raise DataError("引用が底本に無い（%s）: %s" % (passage["id"], quote))
@@ -271,7 +272,7 @@ def load_records(con, records: dict, volumes: Dict[str, Volume], default_review:
         _upsert(
             con,
             "surveys",
-            {"person_id": s["person"], "topic": s["topic"], "status": s["status"], "note": s.get("note")},
+            {"person_id": s["person"], "topic": s["topic"], "status": s["status"], "grp": s.get("group"), "note": s.get("note")},
         )
     return report
 

@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "臺佟傳"},
+ "passages": [
+  {"id": "tt-p01", "layer": "本文", "quote": "臺佟字孝威魏郡鄴人也隐於武安山鑿穴為居采藥自給"},
+  {"id": "tt-p02", "layer": "本文", "quote": "建初中州辟不就"},
+  {"id": "tt-p03", "layer": "本文", "quote": "刺史行部乃使從事致謁佟載病往謝刺史乃執贄見佟曰孝威居身如是甚苦如何"},
+  {"id": "tt-p04", "layer": "本文", "quote": "佟曰佟幸得保終性命存神養和如明使君奉宣詔書夕惕庻事反不苦邪遂去隐逸終不見"}
+ ],
+ "events": [
+  {"id": "tt-e01", "person": "tai-tong", "kind": "出自", "layer": "本文", "summary": "字は孝威。魏郡鄴の人。", "evidence": ["tt-p01"]},
+  {"id": "tt-e02", "person": "tai-tong", "kind": "行状", "layer": "本文", "summary": "武安山に隠れ、穴を掘って住み、薬を採って暮らした。", "evidence": ["tt-p01"]},
+  {"id": "tt-e03", "person": "tai-tong", "kind": "辟召", "institution": "州", "date_original": "建初中", "layer": "本文", "count_status": "1件", "summary": "州が辟した。", "participants": [{"role": "辟した者", "name": "州"}], "evidence": ["tt-p02"]},
+  {"id": "tt-e04", "person": "tai-tong", "kind": "辞退", "layer": "本文", "summary": "就かなかった。", "evidence": ["tt-p02"], "links": [{"to": "tt-e03", "kind": "応答"}]},
+  {"id": "tt-e05", "person": "tai-tong", "kind": "問答", "layer": "本文", "summary": "刺史が部を巡り、從事に謁を致させた。臺佟は病をおして行き、謝した。刺史は贄を執って会い、「そのような暮らしは、はなはだ苦しいだろう」と言った。「命を保ち、神を存し和を養えている。使君が詔書を奉じて夕べまで事を恐れるほうが、かえって苦しくはないか」と答えた。", "participants": [{"role": "問うた者", "name": "刺史"}], "evidence": ["tt-p03", "tt-p04"]},
+  {"id": "tt-e06", "person": "tai-tong", "kind": "行状", "layer": "本文", "summary": "去って隠れ、ついに現れなかった。", "evidence": ["tt-p04"]}
+ ],
+ "surveys": [
+  {"person": "tai-tong", "topic": "孝廉", "status": "記載なし", "group": "逸民列傳", "note": "臺佟伝を終わりまで読んだ。孝廉の記載は無い。"}
+ ]
+}

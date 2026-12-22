@@ -458,7 +458,7 @@ def cmd_stats(con, args) -> None:
     print("# %s の推薦の集計" % topic)
     print("本文の記録だけを数える。注が引く別の伝えは、下に別に挙げる。\n")
     all_surveyed = con.execute(
-        "SELECT p.id, p.name, s.status, s.note FROM surveys s JOIN persons p ON p.id = s.person_id "
+        "SELECT p.id, p.name, s.status, s.grp, s.note FROM surveys s JOIN persons p ON p.id = s.person_id "
         "WHERE s.topic = ? ORDER BY p.id", (topic,)).fetchall()
     # 伝は調べたが、この科目の経路にそもそも乗らない人（宦者・女性・帝など）は、分母に入れない
     surveyed = [s for s in all_surveyed if s["status"] != "該当なし"]
@@ -491,6 +491,12 @@ def cmd_stats(con, args) -> None:
         print("  %s %s：%s → %s（%s）" % (e["id"], e["person_name"], e["summary"], results[e["id"]], e["count_status"]))
     print("\n## 数")
     print("  推薦を受けた人：%d 人 / 分母 %d 人（%s）" % (len(persons), len(surveyed), "、".join(persons)))
+    # 断った人ばかりの巻などを入れると分母が偏るので、組ごとにも出す
+    groups = sorted({s["grp"] or "" for s in surveyed}, reverse=True)
+    for g in groups if len(groups) > 1 else []:
+        members = {s["name"] for s in surveyed if (s["grp"] or "") == g}
+        got = [n for n in persons if n in members]
+        print("    うち%s：%d 人 / %d 人（%s）" % (g or "そのほか", len(got), len(members), "、".join(got) or "なし"))
     print("  推薦の記録：%d 件（うち回数を決められない記録 %d 件。推薦の回数は「少なくとも %d 回」）"
           % (len(main), len(unsure), len(main)))
     for label in ("就任", "辞退", "不明"):
