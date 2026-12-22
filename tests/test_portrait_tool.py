@@ -4,6 +4,7 @@ import contextlib
 import importlib.util
 import io
 import json
+import re
 import shutil
 import tempfile
 import unittest
@@ -67,6 +68,30 @@ class PortraitToolTests(unittest.TestCase):
             self.assertTrue(tool.LOOKS.search(quote), quote)
         for quote in ("服闋刺史周景辟别駕從事", "宦官由此疾蕃彌甚"):
             self.assertFalse(tool.LOOKS.search(quote), quote)
+
+    def test_clothing_quotes_are_in_the_text(self):
+        """スキルの衣冠の決まりに引いた「」が、輿服志下の本文か注にそのままある。"""
+        base = ROOT / "sources" / "wikisource-skqs"
+        volume = json.loads((base / "manifest.json").read_text(encoding="utf-8"))["volumes"]["40"]
+        body, notes = "", ""
+        for n in range(volume["first_page"], volume["last_page"] + 1):
+            page = (base / "0252" / ("%03d.wikitext" % n)).read_text(encoding="utf-8")
+            page = re.sub(r"<noinclude>.*?</noinclude>|<[^>]+>|\s", "", page, flags=re.S)
+            page = re.sub(r"\{\{(?:gap|SKchar)[^{}]*\}\}", "", page)
+            page = re.sub(r"\{\{(?:DG|small)\|([^{}]*)\}\}", r"\1", page)
+            notes += "".join("".join(m) for m in re.findall(r"\{\{DL\|([^|{}]*)\|([^{}]*)\}\}", page))
+            body += re.sub(r"\{\{DL\|[^{}]*\}\}", "", page)
+        rules = (ROOT / ".claude" / "skills" / "portrait" / "clothing.md").read_text(encoding="utf-8")
+        found = 0
+        for line in rules.splitlines():
+            if not line.startswith("- "):
+                continue
+            for quote in re.findall(r"「([^」]+)」", line):
+                if len(quote) < 5 or quote == "公侯":
+                    continue
+                found += 1
+                self.assertTrue(quote in (notes if "注（" in line else body), quote)
+        self.assertGreater(found, 25)
 
 
 if __name__ == "__main__":

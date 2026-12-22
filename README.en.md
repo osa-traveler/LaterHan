@@ -47,11 +47,11 @@ python3 -m unittest discover -s tests -t .
 | | |
 |---|---|
 | Base text | *Hou Hanshu*, Siku Quanshu edition (文淵閣四庫全書; facsimile, vols. 252–253) |
-| Retrieved from | Chinese Wikisource, 「後漢書 (四庫全書本)」, the annals (chapters 1上 to 9), the annals of the empresses (10上, 10下) and chapter 34 (treatise on officials), and biography chapters 46, 64, 67, 68, 71, 74, 84, 85, 86, 88, 91, 93, 96, 97, 99, 102, 105, 108, 113 and 114 (retrieved 2026-12-21 and 22; revision ids are in `sources/wikisource-skqs/manifest.json`) |
+| Retrieved from | Chinese Wikisource, 「後漢書 (四庫全書本)」, the annals (chapters 1上 to 9), the annals of the empresses (10上, 10下) and chapters 34 (treatise on officials), 39 and 40 (treatise on carriages and dress), and biography chapters 46, 64, 67, 68, 71, 74, 84, 85, 86, 88, 91, 93, 96, 97, 99, 102, 105, 108, 113 and 114 (retrieved 2026-12-21 and 22; revision ids are in `sources/wikisource-skqs/manifest.json`) |
 | Rights | The text and commentary are in the public domain. The Wikisource transcription is used under CC BY-SA 4.0 |
 | Caveats | The transcription was made by a bot and is marked "not proofread" on Wikisource. It has no punctuation. No characters have been corrected. Chapter numbers differ from the common edition: the annals are the same, but biographies are numbered 30 higher, so common chapter 44 is chapter 74, 63 is 93, and so on |
 
-To fetch the text again: `python3 tools/fetch_wikisource.py 1上 1下 2 3 4 5 6 7 8 9 10上 10下 34 46 64 67 68 71 74 84 85 86 88 91 93 96 97 99 102 105 108 113 114` (needs network access; pages already fetched are not fetched again).
+To fetch the text again: `python3 tools/fetch_wikisource.py 1上 1下 2 3 4 5 6 7 8 9 10上 10下 34 39 40 46 64 67 68 71 74 84 85 86 88 91 93 96 97 99 102 105 108 113 114` (needs network access; pages already fetched are not fetched again).
 
 ## Documents
 
