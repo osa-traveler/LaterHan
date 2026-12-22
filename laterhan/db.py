@@ -276,6 +276,33 @@ def load_records(con, records: dict, volumes: Dict[str, Volume], default_review:
     return report
 
 
+def load_kinds(con, records: dict) -> None:
+    """出来事の種類の一覧を入れる。"""
+    groups = records.get("kind_groups")
+    if not groups:
+        return
+    con.execute("DELETE FROM event_kinds")
+    seq = 0
+    for g in groups:
+        for k in g["kinds"]:
+            seq += 1
+            if con.execute("SELECT 1 FROM event_kinds WHERE kind = ?", (k["kind"],)).fetchone():
+                raise DataError("出来事の種類が二度出る: %s" % k["kind"])
+            _upsert(con, "event_kinds", {"kind": k["kind"], "grp": g["group"], "seq": seq, "note": k.get("note")})
+
+
+def check_kinds(con) -> None:
+    """一覧に無い種類の出来事があれば止める。種類を足すときは data/kinds.json に書く。"""
+    if not con.execute("SELECT 1 FROM event_kinds").fetchone():
+        return  # 一覧を置いていないデータ（試験用など）では確かめない
+    bad = con.execute(
+        "SELECT e.kind, GROUP_CONCAT(e.id, ' ') AS ids FROM events e "
+        "WHERE e.kind NOT IN (SELECT kind FROM event_kinds) GROUP BY e.kind").fetchall()
+    if bad:
+        raise DataError("種類の一覧（data/kinds.json）に無い種類: " + "、".join(
+            "%s（%s）" % (r["kind"], r["ids"]) for r in bad))
+
+
 def load_eras(con, records: dict, default_review: Optional[str] = None) -> List[str]:
     """年号の一覧を入れる。根拠（本紀の記事）が入ってから呼ぶ。"""
     report: List[str] = []
@@ -495,7 +522,9 @@ def load_all(path: Path, data_dir: Path = DATA_DIR, sources_dir: Path = SOURCES_
         load_sources(con, sources_dir)
         files = [json.loads(f.read_text(encoding="utf-8")) for f in sorted(Path(data_dir).glob("*.json"))]
         for records in files:
+            load_kinds(con, records)
             report += load_records(con, records, volumes)
+        check_kinds(con)
         for records in files:  # 年号は、根拠が入ってから
             report += load_eras(con, records)
         for records in files:  # 時の読み・登場・メモは、指す先の記録が全部入ってから

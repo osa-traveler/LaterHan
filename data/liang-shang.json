@@ -1,0 +1,78 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 64, "juan_common": "34", "biography": "梁統傳　（子松竦曾孫商𤣥孫冀）"},
+ "passages": [
+  {"id": "ls-p01", "layer": "本文", "quote": "商字伯夏雍之子也"},
+  {"id": "ls-p02", "layer": "本文", "quote": "少以外戚拜郎中遷黄門侍郎"},
+  {"id": "ls-p03", "layer": "本文", "quote": "永建元年襲父封乘氏侯"},
+  {"id": "ls-p04", "layer": "本文", "quote": "三年順帝選商女及妹入掖庭遷侍中屯騎校尉"},
+  {"id": "ls-p05", "layer": "本文", "quote": "陽嘉元年女立為皇后妹為貴人加商位特進更増國土賜安車駟馬"},
+  {"id": "ls-p06", "layer": "本文", "quote": "其嵗拜執金吾"},
+  {"id": "ls-p07", "layer": "本文", "quote": "二年封子冀為襄邑侯商讓不受"},
+  {"id": "ls-p08", "layer": "本文", "quote": "三年以商為大將軍固稱疾不起"},
+  {"id": "ls-p09", "layer": "本文", "quote": "四年使太常桓焉奉策就第即拜商乃詣闕受命"},
+  {"id": "ls-p10", "layer": "本文", "quote": "明年夫人隂氏薨追號開封君贈印綬"},
+  {"id": "ls-p11", "layer": "本文", "quote": "商自以戚屬居大位每存謙柔虚已進賢"},
+  {"id": "ls-p12", "layer": "本文", "quote": "辟漢陽巨覽上黨陳龜為掾屬李固周舉為從事中郎"},
+  {"id": "ls-p13", "layer": "本文", "quote": "於是京師翕然稱為良輔帝委重焉"},
+  {"id": "ls-n01", "layer": "注", "cited_work": "東觀漢記", "quote": "東觀漢記商少持韓詩兼讀衆書傳記天資聰敏昭逹萬情舉措動作直推雅性務在誠實不為華飾"},
+  {"id": "ls-p14", "layer": "本文", "quote": "每有飢饉輒載租榖於城門賑與貧餒不宣已恵"},
+  {"id": "ls-p15", "layer": "本文", "quote": "檢御門族未嘗以權盛干法"},
+  {"id": "ls-p16", "layer": "本文", "quote": "而性慎弱無威斷頗溺於内豎以小黄門曹節等用事於中遂遣子冀不疑與為交友"},
+  {"id": "ls-p17", "layer": "本文", "quote": "然宦者忌商寵任反欲陷之"},
+  {"id": "ls-p18", "layer": "本文", "quote": "永和四年中常侍張逵蘧政内者令石光尚方令傅福冗從僕射杜永連謀共譛商及中常侍曹騰孟賁云欲徵諸王子圖議廢立請收商等案罪"},
+  {"id": "ls-p19", "layer": "本文", "quote": "帝曰大將軍父子我所親騰賁我所愛必無是但汝曹共妒之耳"},
+  {"id": "ls-p20", "layer": "本文", "quote": "逵等知言不用懼廹遂出矯詔收縳騰賁於省中帝聞震怒敇宦者李歙急呼騰賁釋之收逵等悉伏誅"},
+  {"id": "ls-p21", "layer": "本文", "quote": "辭所連染及在位大臣商懼多侵枉乃上疏曰春秋之義功在元帥罪止首惡"},
+  {"id": "ls-p22", "layer": "本文", "quote": "宜早訖竟以止逮捕之煩帝乃納之罪止坐者"},
+  {"id": "ls-p23", "layer": "本文", "quote": "六年秋商病篤勅子冀等曰吾以不德享受多福生無以輔益朝廷死必耗費帑藏"},
+  {"id": "ls-p24", "layer": "本文", "quote": "及薨帝親臨喪諸子欲從其誨朝廷不聽"},
+  {"id": "ls-p25", "layer": "本文", "quote": "賜諡忠侯中宫親送帝幸宣陽亭瞻望車騎"},
+  {"id": "ls-p26", "layer": "本文", "quote": "子冀嗣"},
+  {"id": "ls-a01", "layer": "本文", "juan": "6", "juan_common": "6", "biography": null, "quote": "陽嘉元年春正月乙巳立皇后梁氏"},
+  {"id": "ls-a02", "layer": "本文", "juan": "6", "juan_common": "6", "biography": null, "quote": "戊寅執金吾梁商為大將軍"}
+ ],
+ "events": [
+  {"id": "ls-e01", "person": "liang-shang", "kind": "出自", "layer": "本文", "summary": "字は伯夏。雍の子。", "note": "梁統の曾孫（伝の見出し）。", "participants": [{"role": "父", "name": "雍", "person": "liang-yong"}], "evidence": ["ls-p01"]},
+  {"id": "ls-e02", "person": "liang-shang", "kind": "任命", "office": "郎中", "layer": "本文", "summary": "若くして、外戚であることから郎中に拝された。", "note": "登用の理由が「以外戚」と書かれる。推薦・辟召の記事は無い。", "evidence": ["ls-p02"], "links": [{"to": "ls-e03", "kind": "経路"}]},
+  {"id": "ls-e03", "person": "liang-shang", "kind": "昇進", "office": "黄門侍郎", "layer": "本文", "summary": "黄門侍郎に遷った。", "evidence": ["ls-p02"], "links": [{"to": "ls-e05", "kind": "経路"}]},
+  {"id": "ls-e04", "person": "liang-shang", "kind": "封爵", "office": "乘氏侯", "date_original": "永建元年", "layer": "本文", "summary": "父の封を継いで乘氏侯となった。", "evidence": ["ls-p03"]},
+  {"id": "ls-e05", "person": "liang-shang", "kind": "昇進", "office": "侍中・屯騎校尉", "date_original": "三年", "layer": "本文", "summary": "順帝が梁商の娘と妹を掖庭に選び入れた。侍中・屯騎校尉に遷った。", "participants": [{"role": "選んだ者", "name": "順帝", "person": "shun-di"}], "date_reading": {"era": "永建", "year": 3, "certainty": "文脈", "reason": "前の記事が「永建元年」、後ろが「陽嘉元年」。年号を省いた「三年」は永建と読める。"}, "evidence": ["ls-p04"], "links": [{"to": "ls-e07", "kind": "経路", "certainty": "文脈"}]},
+  {"id": "ls-e06", "person": "liang-shang", "kind": "褒賞", "date_original": "陽嘉元年", "layer": "本文", "summary": "娘が皇后に、妹が貴人に立てられた。特進の位を加えられ、国土を増し、安車駟馬を賜った。", "note": "孝順帝紀は陽嘉元年正月乙巳に「立皇后梁氏」（ls-a01）。", "evidence": ["ls-p05", "ls-a01"], "links": [{"to": "ls-e07", "kind": "作用", "certainty": "文脈", "note": "娘の立后と同じ年に執金吾になった。"}]},
+  {"id": "ls-e07", "person": "liang-shang", "kind": "任命", "office": "執金吾", "date_original": "其嵗", "layer": "本文", "summary": "その年、執金吾に拝された。", "date_reading": {"era": "陽嘉", "year": 1, "certainty": "文脈", "reason": "「其嵗」は前の記事の陽嘉元年を受ける。"}, "evidence": ["ls-p06"], "links": [{"to": "ls-e11", "kind": "経路"}]},
+  {"id": "ls-e08", "person": "liang-shang", "kind": "辞退", "date_original": "二年", "layer": "本文", "summary": "子の冀が襄邑侯に封じられたが、商は譲って受けなかった。", "note": "子への封を、父が辞した。", "participants": [{"role": "封じられた者", "name": "冀", "person": "liang-ji"}], "date_reading": {"era": "陽嘉", "year": 2, "certainty": "文脈", "reason": "前の記事が陽嘉元年。続く「二年」は陽嘉と読める。"}, "evidence": ["ls-p07"]},
+  {"id": "ls-e09", "person": "liang-shang", "kind": "任命", "office": "大將軍", "date_original": "三年", "layer": "本文", "summary": "大將軍とされた。", "date_reading": {"era": "陽嘉", "year": 3, "certainty": "文脈", "reason": "陽嘉元年・二年に続く「三年」。"}, "evidence": ["ls-p08"], "links": [{"to": "ls-e11", "kind": "経路", "certainty": "文脈", "note": "一度辞し、翌年、邸で拝されて受けた。"}]},
+  {"id": "ls-e10", "person": "liang-shang", "kind": "辞退", "layer": "本文", "summary": "固く病と称して起たなかった。", "evidence": ["ls-p08"], "links": [{"to": "ls-e09", "kind": "応答"}]},
+  {"id": "ls-e11", "person": "liang-shang", "kind": "任命", "office": "大將軍", "date_original": "四年", "layer": "本文", "summary": "太常の桓焉が策を奉じて邸に就き、その場で拝した。商は闕に詣でて命を受けた。", "note": "本紀は陽嘉四年四月戊寅に大將軍とする。伝の「三年」の任命と辞退は、本紀には書かれない。", "participants": [{"role": "遣わされた者", "name": "桓焉", "person": "huan-yan"}], "date_reading": {"era": "陽嘉", "year": 4, "certainty": "文脈", "reason": "陽嘉三年に続く「四年」。孝順帝紀の陽嘉四年四月の条に「戊寅執金吾梁商為大將軍」（ls-a02）。"}, "evidence": ["ls-p09", "ls-a02"]},
+  {"id": "ls-e12", "person": "liang-shang", "kind": "境遇", "date_original": "明年", "layer": "本文", "summary": "翌年、夫人の隂氏が薨じ、開封君と追号され、印綬を贈られた。", "evidence": ["ls-p10"]},
+  {"id": "ls-e13", "person": "liang-shang", "kind": "行状", "layer": "本文", "summary": "外戚として大位にいることから、常に謙り、己を虚しくして賢を進めた。", "evidence": ["ls-p11"]},
+  {"id": "ls-e14", "person": "liang-shang", "kind": "人物の推薦", "layer": "本文", "summary": "漢陽の巨覽、上黨の陳龜を辟して掾屬とし、李固・周舉を從事中郎とした。", "note": "辟した側の記事。李固伝は「梁商請為從事中郎」とだけ書き、就いたかどうかを書かない（lg-q06）。梁商伝は「為從事中郎」と書く。", "participants": [{"role": "辟された者", "name": "巨覽", "person": "ju-lan"}, {"role": "辟された者", "name": "陳龜", "person": "chen-gui"}, {"role": "用いられた者", "name": "李固", "person": "li-gu"}, {"role": "用いられた者", "name": "周舉", "person": "zhou-ju"}], "evidence": ["ls-p12"], "links": [{"to": "ls-e15", "kind": "作用", "note": "「於是」。賢を辟したことが評判の理由として書かれる。"}]},
+  {"id": "ls-e15", "person": "liang-shang", "kind": "評価", "layer": "本文", "summary": "京師はこぞって良輔とたたえ、帝は重んじて任せた。", "participants": [{"role": "評価者", "name": "京師"}, {"role": "評価者", "name": "帝"}], "evidence": ["ls-p13"]},
+  {"id": "ls-e16", "person": "liang-shang", "kind": "評価", "layer": "注", "summary": "『東觀漢記』：若くして韓詩を修め、衆書を読み、聡く、ふるまいは飾らず誠実だった。", "note": "注が引く『東觀漢記』。引用は初めの部分。", "evidence": ["ls-n01"]},
+  {"id": "ls-e17", "person": "liang-shang", "kind": "行状", "layer": "本文", "summary": "飢饉のたびに租の穀を城門に運んで貧しい者に与え、自分の恵みと言わなかった。", "evidence": ["ls-p14"]},
+  {"id": "ls-e18", "person": "liang-shang", "kind": "行状", "layer": "本文", "summary": "一族を引き締め、権勢で法を犯させなかった。", "evidence": ["ls-p15"]},
+  {"id": "ls-e19", "person": "liang-shang", "kind": "評価", "layer": "本文", "summary": "性は慎み弱く、威断が無く、宦者に溺れた。小黄門の曹節らが中で事を執っていたので、子の冀・不疑を遣わして交わらせた。", "note": "伝の地の文の評。良輔という評（ls-e15）と並べて書かれる。「小黄門曹節」は、宦者列傳に伝の立つ曹節と同じ人か、まだ確かめていない。", "participants": [{"role": "交わらせた子", "name": "冀", "person": "liang-ji"}, {"role": "交わらせた子", "name": "不疑", "person": "liang-buyi"}, {"role": "宦者", "name": "曹節"}], "evidence": ["ls-p16"]},
+  {"id": "ls-e20", "person": "liang-shang", "kind": "誣告", "date_original": "永和四年", "layer": "本文", "summary": "宦者は商の寵任を忌み、陥れようとした。中常侍の張逵らが、商と中常侍の曹騰・孟賁が諸王子を徴して廃立を図っていると譖り、捕らえて罪を案じるよう請うた。", "participants": [{"role": "譖った者", "name": "張逵", "person": "zhang-kui"}, {"role": "ともに譖られた者", "name": "曹騰", "person": "cao-teng"}], "evidence": ["ls-p17", "ls-p18"], "links": [{"to": "ls-e21", "kind": "応答"}]},
+  {"id": "ls-e21", "person": "liang-shang", "kind": "赦免", "layer": "本文", "summary": "帝は「大將軍父子は我が親しむ者、騰・賁は我が愛する者、必ずそのことは無い。汝らが妬んでいるだけだ」と言った。張逵らは詔を偽って騰・賁を縛り、帝は怒って釈かせ、逵らを誅した。", "participants": [{"role": "退けた者", "name": "帝"}, {"role": "誅された者", "name": "逵", "person": "zhang-kui"}], "evidence": ["ls-p19", "ls-p20"], "links": [{"to": "ls-e22", "kind": "経路", "certainty": "文脈"}]},
+  {"id": "ls-e22", "person": "liang-shang", "kind": "上疏", "layer": "本文", "summary": "供述が在位の大臣にまで及んだ。商は無実の者が多く巻き込まれるのを恐れ、「罪は首悪に止める」のが春秋の義だと上疏し、早く終えるよう請うた。帝は納れ、罪は坐した者に止めた。", "note": "自分を陥れようとした事件で、連坐を広げないよう求めた。", "participants": [{"role": "納れた者", "name": "帝"}], "evidence": ["ls-p21", "ls-p22"]},
+  {"id": "ls-e23", "person": "liang-shang", "kind": "遺命", "date_original": "六年秋", "layer": "本文", "summary": "病が篤くなり、子の冀らに、死んだら古着で殮め、すぐに葬り、供え物も質素にするよう言いつけた。", "participants": [{"role": "言いつけられた者", "name": "冀", "person": "liang-ji"}], "date_reading": {"era": "永和", "year": 6, "certainty": "文脈", "reason": "前の記事が永和四年。孝順帝紀の永和六年八月の条に「大將軍梁商薨」（lj-a01）。"}, "evidence": ["ls-p23"]},
+  {"id": "ls-e24", "person": "liang-shang", "kind": "死", "layer": "本文", "summary": "薨じた。帝はみずから喪に臨んだ。子らは言いつけに従おうとしたが、朝廷が許さなかった。忠侯と諡された。皇后がみずから送り、帝は宣陽亭に幸して車騎を望んだ。子の冀が嗣いだ。", "note": "賜り物の細目（東園の器、銭、布）は入れていない。", "participants": [{"role": "継いだ子", "name": "冀", "person": "liang-ji"}], "date_reading": {"era": "永和", "year": 6, "certainty": "文脈", "reason": "伝は「六年秋…及薨」。孝順帝紀は永和六年八月丙辰（lj-a01）。"}, "evidence": ["ls-p24", "ls-p25", "ls-p26"]}
+ ],
+ "relations": [
+  {"id": "ls-r01", "person": "liang-shang", "kind": "父", "other": "liang-yong", "layer": "本文", "evidence": ["ls-p01"]},
+  {"id": "ls-r02", "person": "liang-shang", "kind": "子", "other": "liang-ji", "layer": "本文", "note": "「子冀嗣」。", "evidence": ["ls-p26"]},
+  {"id": "ls-r03", "person": "liang-shang", "kind": "故吏", "other": "li-gu", "layer": "本文", "note": "從事中郎とした。李固伝の側は「請」とだけ書く。", "evidence": ["ls-p12"]}
+ ],
+ "mentions": [
+  {"passage": "ls-a02", "name": "梁商", "person": "liang-shang", "certainty": "明記", "reason": "孝順帝紀（巻6）の陽嘉四年四月の条。官（執金吾→大將軍）が梁商伝と合う。"}
+ ],
+ "notes": [
+  {"id": "ls-q01", "kind": "未解決点", "person": "liang-shang", "title": "大將軍になったのは陽嘉三年か四年か", "detail": "伝は「三年以商為大將軍固稱疾不起四年使太常桓焉奉策就第即拜」と、一度辞して翌年に受けたと書く。孝順帝紀は陽嘉四年四月戊寅の一度だけを書く。本紀は受けた時だけを記した、と読めば合う。", "author": "AI", "status": "済み", "resolution": "本紀の任命（陽嘉四年四月戊寅）は、伝の「四年…受命」に当たる。三年の任命と辞退は伝だけが書く。", "date": "2026-12-22", "events": ["ls-e09", "ls-e10", "ls-e11"], "evidence": ["ls-p08", "ls-p09", "ls-a02"]},
+  {"id": "ls-q02", "kind": "考察", "person": "liang-shang", "persons": ["liang-ji"], "title": "外戚は推薦の経路を通らない", "detail": "梁商の登用は「少以外戚拜郎中」。昇進は、娘と妹の入宮（永建三年）と立后（陽嘉元年）に合わせて書かれる。孝廉・辟召・徴の記事は無い。梁冀伝も推薦の記事が無い（lj-q03）。一方で、商は辟す側として巨覽・陳龜・李固・周舉を用い、それが「良輔」の評の理由になる。経路を通らずに上がった人が、経路を回す側に立つ。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["ls-e02", "ls-e14", "ls-e15"], "evidence": ["ls-p02", "ls-p12", "ls-p13"]},
+  {"id": "ls-q03", "kind": "考察", "person": "liang-shang", "title": "良輔の評と「溺於内豎」の評が並ぶ", "detail": "伝は、賢を辟して良輔とたたえられたと書いた直後に、性は慎弱で威断が無く、宦者に溺れ、子を宦者と交わらせたと書く。李固伝は、商への奏記が「商不能用」だったと書く（lg-e33）。同じ人の評が、一つの伝の中で分かれる。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["ls-e15", "ls-e19"], "evidence": ["ls-p13", "ls-p16"]},
+  {"id": "ls-q04", "kind": "未解決点", "person": "liang-shang", "title": "「小黄門曹節」はだれか", "detail": "梁商伝は永和（順帝）のころの宦者として「小黄門曹節等用事於中」と書く。宦者列傳に伝の立つ曹節（靈帝のときに権を握る）と同じ人かは、曹節伝をまだ読んでいないので分からない。人物にはつないでいない。", "author": "AI", "status": "未着手", "next_step": "宦者列傳の曹節伝を読む。", "date": "2026-12-22", "events": ["ls-e19"], "evidence": ["ls-p16"]}
+ ],
+ "surveys": [
+  {"person": "liang-shang", "topic": "孝廉", "status": "記載なし", "note": "梁統伝の附伝のうち、商の部分（「商字伯夏」から「子冀嗣」まで）を読んだ。孝廉・辟召の記載は無い。外戚として郎中に拝された。上疏は要点だけ、遺命と賜り物の細目は入れていない。"}
+ ]
+}

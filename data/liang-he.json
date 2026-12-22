@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 108, "juan_common": "78", "biography": "孫程傳"},
+ "passages": [
+  {"id": "lh-p01", "layer": "本文", "quote": "初帝見廢監太子家小黄門籍建傳高梵長秋長趙熹丞良賀藥長夏珍皆以無過獲罪建等坐徙朔方及帝即位並擢為中常侍"},
+  {"id": "lh-p02", "layer": "本文", "scan_checked": true, "quote": "賀清儉退厚位至大長秋"},
+  {"id": "lh-p03", "layer": "本文", "scan_checked": true, "quote": "陽嘉中詔九卿舉武猛賀獨無所薦帝引問其故"},
+  {"id": "lh-p04", "layer": "本文", "scan_checked": true, "quote": "對曰臣生自草茅長於宫掖既無知人之明又未嘗交動士類昔衛鞅因景監以見有識知其不終今得臣舉者匪榮伊辱固辭之"},
+  {"id": "lh-p05", "layer": "本文", "scan_checked": true, "quote": "及卒帝思賀忠封其養子為都鄉侯三百户"},
+  {"id": "lh-a01", "layer": "本文", "biography": null, "scan_checked": true, "quote": "或敏才給對飾巧亂實"},
+  {"id": "lh-n01", "layer": "注", "biography": null, "scan_checked": true, "quote": "若良賀對順帝不舉人也"}
+ ],
+ "events": [
+  {"id": "lh-e01", "person": "liang-he", "kind": "昇進", "office": "中常侍", "date_original": "及帝即位", "layer": "本文", "summary": "順帝が太子を廃されたとき、太子の家の丞として、罪なくして罪を得た。帝が即位すると、籍建らとともに中常侍に抜擢された。", "note": "「帝」は順帝（孫程伝の文脈）。「丞」は「長秋長趙熹」に続く官で、何の丞かは読み切れない。", "evidence": ["lh-p01"]},
+  {"id": "lh-e02", "person": "liang-he", "kind": "昇進", "office": "大長秋", "layer": "本文", "summary": "清く倹しく、へりくだって重厚で、位は大長秋に至った。", "evidence": ["lh-p02"]},
+  {"id": "lh-e03", "person": "liang-he", "kind": "謝絶", "category": "武猛", "date_original": "陽嘉中", "layer": "本文", "summary": "九卿に武猛を挙げよと詔があったとき、ひとり薦めなかった。帝が訳を問うと、「草茅に生まれ宮中で育ち、人を知る明が無く、士人と交わったことも無い。衛鞅は景監によって見え、識者はその終わりを全うしないと知った。いま臣に挙げられる者は、栄ではなく辱である」と答え、固く辞した。", "note": "推薦する側が、推薦を断った記事。景監の故事は、同じ巻の序にも出る。論の「敏才給對飾巧亂實」を、注は良賀のこととする（lh-a01、lh-n01）。伝の書きぶり（清儉退厚、忠）と、注の当てはめは向きが合わない。", "participants": [{"role": "問うた者", "name": "帝"}], "evidence": ["lh-p03", "lh-p04"]},
+  {"id": "lh-e04", "person": "liang-he", "kind": "死", "layer": "本文", "summary": "卒した。帝は忠を思い、養子を都鄉侯に封じた。三百戸。", "participants": [{"role": "封じた者", "name": "帝"}], "evidence": ["lh-p05"]}
+ ],
+ "notes": [
+  {"id": "lh-q01", "kind": "未解決点", "person": "liang-he", "title": "論の「飾巧亂實」を良賀に当てる注", "detail": "孫程伝は良賀を「清儉退厚」「帝思賀忠」と書く。論は宦者の型として「或敏才給對飾巧亂實」を挙げ、章懐注は「若良賀對順帝不舉人也」とする。伝では美談、注では巧みに実を乱す例になる。論の本文は名を挙げていないので、范曄が誰を指したかは分からない。", "author": "AI", "status": "未着手", "next_step": "ほかの版の注、先行研究の読みを見る。", "date": "2026-12-22", "events": ["lh-e03"], "evidence": ["lh-p04", "lh-a01", "lh-n01"]}
+ ],
+ "surveys": [
+  {"person": "liang-he", "topic": "孝廉", "status": "該当なし", "note": "孫程伝の後ろの良賀の記事を読んだ。宦者。推薦する側として、薦めなかった記事がある（lh-e03）。"}
+ ]
+}

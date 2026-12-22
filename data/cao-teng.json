@@ -1,0 +1,75 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 108, "juan_common": "78", "biography": "曹騰傳"},
+ "passages": [
+  {"id": "ct-p01", "layer": "本文", "scan_checked": true, "quote": "曹騰字季興沛國譙人也"},
+  {"id": "ct-p02", "layer": "本文", "scan_checked": true, "quote": "安帝時除黄門從官"},
+  {"id": "ct-p03", "layer": "本文", "scan_checked": true, "quote": "順帝在東宫鄧太后以騰年少謹厚使侍皇太子書特見親愛"},
+  {"id": "ct-p04", "layer": "本文", "scan_checked": true, "quote": "及帝即位騰為小黄門遷中常侍"},
+  {"id": "ct-p05", "layer": "本文", "scan_checked": true, "quote": "桓帝得立騰與長樂太僕州輔等七人以定策功皆封亭侯騰為費亭侯遷大長秋加位特進"},
+  {"id": "ct-p06", "layer": "本文", "scan_checked": true, "quote": "騰用事省闥三十餘年奉事四帝未嘗有過"},
+  {"id": "ct-p07", "layer": "本文", "scan_checked": true, "quote": "其所進逹皆海内名人陳留虞放邉韶南陽延固張温𢎞農張奐潁川堂谿趙典等"},
+  {"id": "ct-p08", "layer": "本文", "scan_checked": true, "quote": "時蜀郡太守因計吏賂遺於騰益州刺史种暠於斜谷關搜得其書上奏太守并以劾騰請下廷尉案罪"},
+  {"id": "ct-p09", "layer": "本文", "scan_checked": true, "quote": "帝曰書自外來非騰之過遂寢暠奏"},
+  {"id": "ct-p10", "layer": "本文", "scan_checked": true, "quote": "騰不為纖介常稱暠為能吏時人嗟美之"},
+  {"id": "ct-p11", "layer": "本文", "scan_checked": true, "quote": "騰卒養子嵩嗣"},
+  {"id": "ct-p12", "layer": "本文", "scan_checked": true, "quote": "种暠後為司徒告賔客曰今身為公乃曹常侍力焉"},
+  {"id": "ct-p13", "layer": "本文", "scan_checked": true, "quote": "嵩靈帝時貨賂中官及輸西園錢一億萬故位至太尉"},
+  {"id": "ct-n01", "layer": "注", "scan_checked": true, "quote": "嵩具袁紹傳"},
+  {"id": "ct-p14", "layer": "本文", "scan_checked": true, "quote": "及子操起兵不肯相隨乃與少子疾避亂琅邪為徐州刺史陶謙所殺"},
+  {"id": "ct-a01", "layer": "本文", "biography": "孫程傳", "quote": "又誣罔中常侍曹騰孟賁等永和二年發覺並遣就國減租四分之一"},
+  {"id": "ct-a02", "layer": "本文", "juan": 64, "juan_common": "34", "biography": "梁統傳　（子松竦曾孫商𤣥孫冀）", "quote": "永和四年中常侍張逵蘧政内者令石光尚方令傅福冗從僕射杜永連謀共譛商及中常侍曹騰孟賁云欲徵諸王子圖議廢立請收商等案罪"},
+  {"id": "ct-a03", "layer": "本文", "juan": 64, "juan_common": "34", "biography": "梁統傳　（子松竦曾孫商𤣥孫冀）", "quote": "帝曰大將軍父子我所親騰賁我所愛必無是但汝曹共妒之耳"},
+  {"id": "ct-a04", "layer": "本文", "juan": 93, "juan_common": "63", "biography": "李固傳（子爕）", "quote": "中常侍曹騰等聞而夜徃說冀曰將軍累世有椒房之親秉攝萬機賔客縱横多有過差清河王嚴明若果立則將軍受禍不乆矣"},
+  {"id": "ct-a05", "layer": "本文", "juan": "7", "juan_common": "7", "biography": null, "quote": "大司農种暠為司徒"},
+  {"id": "ct-a06", "layer": "本文", "biography": null, "quote": "其後孫程定立順之功曹騰參建桓之䇿續以五侯合謀梁冀受龯"},
+  {"id": "ct-a07", "layer": "本文", "biography": null, "quote": "自曹騰説梁冀竟立昬弱魏武因之遂遷龜鼎"},
+  {"id": "ct-a08", "layer": "本文", "biography": null, "scan_checked": true, "quote": "或借譽貞良先時薦譽"},
+  {"id": "ct-n02", "layer": "注", "biography": null, "scan_checked": true, "quote": "曹騰進邉韶延周等也"}
+ ],
+ "events": [
+  {"id": "ct-e01", "person": "cao-teng", "kind": "出自", "layer": "本文", "summary": "字は季興。沛國譙の人。", "note": "家・父祖は書かれていない。", "evidence": ["ct-p01"]},
+  {"id": "ct-e02", "person": "cao-teng", "kind": "任命", "office": "黄門從官", "date_original": "安帝時", "layer": "本文", "summary": "安帝のとき、黄門從官に除された。", "participants": [{"role": "時の帝", "name": "安帝", "person": "an-di"}], "evidence": ["ct-p02"], "links": [{"to": "ct-e03", "kind": "経路", "certainty": "文脈"}]},
+  {"id": "ct-e03", "person": "cao-teng", "kind": "任用", "layer": "本文", "summary": "順帝が東宮にいたとき、鄧太后が、年若く謹み厚いことから、皇太子の書に侍らせた。とくに親しまれ愛された。", "note": "選んだ理由が「年少謹厚」と書かれる。", "participants": [{"role": "用いた者", "name": "鄧太后", "person": "deng-taihou"}, {"role": "仕えた相手", "name": "順帝", "person": "shun-di"}], "evidence": ["ct-p03"], "links": [{"to": "ct-e04", "kind": "経路", "certainty": "文脈", "note": "東宮で侍った皇太子が即位して、小黄門になった。"}]},
+  {"id": "ct-e04", "person": "cao-teng", "kind": "任命", "office": "小黄門", "date_original": "及帝即位", "layer": "本文", "summary": "帝（順帝）が即位すると小黄門となった。", "evidence": ["ct-p04"], "links": [{"to": "ct-e05", "kind": "経路"}]},
+  {"id": "ct-e05", "person": "cao-teng", "kind": "昇進", "office": "中常侍", "layer": "本文", "summary": "中常侍に遷った。", "evidence": ["ct-p04"]},
+  {"id": "ct-e06", "person": "cao-teng", "kind": "誣告", "date_original": "永和二年", "layer": "本文", "summary": "孫程伝：黄龍ら九人の宦者と阿母の宋娥が、中常侍の曹騰・孟賁らを誣いた。発覚して九人は国に就かされた。", "note": "孫程伝の記事。曹騰は誣いられた側。「永和二年」は発覚の年。", "evidence": ["ct-a01"]},
+  {"id": "ct-e07", "person": "cao-teng", "kind": "誣告", "date_original": "永和四年", "layer": "本文", "summary": "梁統伝（梁商の部分）：中常侍の張逵らが、梁商と曹騰・孟賁が諸王子を徴して廃立を図っていると譖った。帝は「騰・賁は我が愛する者、必ずそのことは無い」と退けた。", "note": "梁統伝の記事。曹騰は譖られた側。「帝」は順帝（永和は順帝の年号）。", "participants": [{"role": "ともに譖られた者", "name": "商", "person": "liang-shang"}, {"role": "退けた者", "name": "帝"}], "evidence": ["ct-a02", "ct-a03"]},
+  {"id": "ct-e08", "person": "cao-teng", "kind": "進言", "layer": "本文", "summary": "李固伝：清河王を立てる議が出たとき、曹騰らは夜に梁冀を訪ね、清河王が立てば将軍は禍を受けると説いた。", "note": "曹騰伝はこの夜の説得を書かず、「以定策功」とだけ書く。序は「曹騰説梁冀竟立昬弱」と書く（ct-a08）。", "participants": [{"role": "説かれた者", "name": "冀", "person": "liang-ji"}], "date_reading": {"era": "本初", "year": 1, "certainty": "文脈", "reason": "李固伝の、質帝が崩じたあとの議の記事。孝桓帝紀は本初元年に質帝崩・桓帝即位と書く。"}, "evidence": ["ct-a04"], "links": [{"to": "ct-e09", "kind": "作用", "certainty": "文脈", "note": "李固伝の説得と、曹騰伝の「定策功」を、同じ事とみてつないだ。"}]},
+  {"id": "ct-e09", "person": "cao-teng", "kind": "封爵", "office": "費亭侯", "date_original": "桓帝得立", "layer": "本文", "summary": "桓帝が立つと、長樂太僕の州輔ら七人とともに、策を定めた功で亭侯に封じられた。曹騰は費亭侯。", "participants": [{"role": "ともに封じられた者", "name": "州輔", "person": "zhou-fu"}, {"role": "立てられた者", "name": "桓帝", "person": "huan-di"}], "evidence": ["ct-p05", "ct-a06"], "links": [{"to": "ct-e10", "kind": "経路"}]},
+  {"id": "ct-e10", "person": "cao-teng", "kind": "昇進", "office": "大長秋", "layer": "本文", "summary": "大長秋に遷り、特進の位を加えられた。", "evidence": ["ct-p05"]},
+  {"id": "ct-e11", "person": "cao-teng", "kind": "官歴の総括", "count_original": "三十餘年・四帝", "layer": "本文", "summary": "宮中で事に当たること三十余年、四帝に仕えて、過ちが無かった。", "note": "四帝がどの帝かは書かれていない。安帝・順帝・（沖帝・質帝）・桓帝のうちの四人と読めるが、決められない。", "evidence": ["ct-p06"]},
+  {"id": "ct-e12", "person": "cao-teng", "kind": "人物の推薦", "layer": "本文", "summary": "曹騰が進めた者は、みな海内の名人だった。陳留の虞放・邉韶、南陽の延固・張温、𢎞農の張奐、潁川の堂谿趙典ら。", "note": "宦者が士人を進めた記事。どの官にどう進めたか（孝廉・辟召など）は書かれていない。底本は「堂谿趙典」。一人か二人（堂谿典と趙典）かは、底本からは決められない。論は「或借譽貞良先時薦譽」と書き、注がそれを「曹騰進邉韶延周等」と説く。注は「延周」、伝は「延固」。", "participants": [{"role": "被推薦者", "name": "虞放"}, {"role": "被推薦者", "name": "邉韶"}, {"role": "被推薦者", "name": "延固"}, {"role": "被推薦者", "name": "張温"}, {"role": "被推薦者", "name": "張奐"}, {"role": "被推薦者", "name": "堂谿趙典"}], "evidence": ["ct-p07", "ct-a08", "ct-n02"]},
+  {"id": "ct-e13", "person": "cao-teng", "kind": "弾劾", "layer": "本文", "summary": "蜀郡太守が計吏に託して曹騰に賂を贈った。益州刺史の种暠が斜谷關でその書を得て、太守を奏し、曹騰も劾して廷尉に下すよう請うた。", "participants": [{"role": "弾劾した者", "name": "种暠", "person": "chong-gao"}, {"role": "賂を贈った者", "name": "蜀郡太守"}], "evidence": ["ct-p08"], "links": [{"to": "ct-e14", "kind": "応答"}]},
+  {"id": "ct-e14", "person": "cao-teng", "kind": "赦免", "layer": "本文", "summary": "帝は「書は外から来たもので、騰の過ちではない」と言い、种暠の奏を取り上げなかった。", "participants": [{"role": "退けた者", "name": "帝"}], "evidence": ["ct-p09"], "links": [{"to": "ct-e15", "kind": "作用", "certainty": "文脈"}]},
+  {"id": "ct-e15", "person": "cao-teng", "kind": "評価", "layer": "本文", "summary": "曹騰は少しも根に持たず、常に种暠を能吏とほめた。時の人はこれをたたえた。", "participants": [{"role": "評価者", "name": "時人"}, {"role": "ほめられた者", "name": "暠", "person": "chong-gao"}], "evidence": ["ct-p10"], "links": [{"to": "ct-e17", "kind": "作用", "certainty": "文脈", "note": "弾劾した相手をほめたことが、种暠の言葉につながると読める。"}]},
+  {"id": "ct-e16", "person": "cao-teng", "kind": "死", "layer": "本文", "summary": "卒した。養子の嵩が嗣いだ。", "note": "年は書かれていない。", "participants": [{"role": "継いだ子", "name": "嵩", "person": "cao-song"}], "evidence": ["ct-p11"]},
+  {"id": "ct-e17", "person": "cao-teng", "kind": "評価", "layer": "本文", "summary": "种暠はのち司徒となり、賓客に「いま公となったのは、曹常侍の力だ」と告げた。", "note": "孝桓帝紀の延熹四年二月の条に「大司農种暠為司徒」（ct-a05）。伝は、曹騰が何をしたかは書かない（ほめたこと以外）。", "participants": [{"role": "評価者", "name": "种暠", "person": "chong-gao"}], "evidence": ["ct-p12", "ct-a05"]},
+  {"id": "ct-e18", "person": "cao-song", "kind": "任命", "office": "太尉", "date_original": "靈帝時", "layer": "本文", "summary": "靈帝のとき、中官に賂し、西園に銭一億万を入れて、太尉に至った。", "note": "銭で官を得た記事。注は「嵩具袁紹傳」。", "evidence": ["ct-p13", "ct-n01"]},
+  {"id": "ct-e19", "person": "cao-song", "kind": "死", "layer": "本文", "summary": "子の操が兵を起こしたとき従わず、末の子の疾と琅邪に乱を避け、徐州刺史の陶謙に殺された。", "participants": [{"role": "子", "name": "操", "person": "cao-cao"}, {"role": "殺した者", "name": "陶謙"}], "evidence": ["ct-p14"]}
+ ],
+ "relations": [
+  {"id": "ct-r01", "person": "cao-teng", "kind": "養子", "other": "cao-song", "layer": "本文", "evidence": ["ct-p11"]},
+  {"id": "ct-r02", "person": "cao-song", "kind": "子", "other": "cao-cao", "layer": "本文", "note": "「子操」。", "evidence": ["ct-p14"]}
+ ],
+ "mentions": [
+  {"passage": "ct-a01", "name": "曹騰", "person": "cao-teng", "certainty": "明記", "reason": "孫程伝の記事。官（中常侍）と時（順帝の永和）が曹騰伝と合う。"},
+  {"passage": "ct-a02", "name": "曹騰", "person": "cao-teng", "certainty": "明記", "reason": "梁統伝（梁商の部分）の記事。官（中常侍）と時が曹騰伝と合う。"},
+  {"passage": "ct-a04", "name": "曹騰", "person": "cao-teng", "certainty": "明記", "reason": "李固伝の記事。官（中常侍）と、桓帝を立てる策という事が曹騰伝と合う。"},
+  {"passage": "ct-a05", "name": "种暠", "person": "chong-gao", "certainty": "明記", "reason": "孝桓帝紀（巻7）の延熹四年二月の条。"},
+  {"passage": "ct-a06", "name": "孫程", "person": "sun-cheng", "certainty": "明記", "reason": "宦者列傳の序。"},
+  {"passage": "ct-a06", "name": "梁冀", "person": "liang-ji", "certainty": "明記", "reason": "宦者列傳の序。"},
+  {"passage": "ct-a07", "name": "曹騰", "person": "cao-teng", "certainty": "明記", "reason": "宦者列傳の序。"},
+  {"passage": "ct-a07", "name": "梁冀", "person": "liang-ji", "certainty": "明記", "reason": "宦者列傳の序。"},
+  {"passage": "ct-n02", "name": "曹騰", "person": "cao-teng", "certainty": "明記", "reason": "宦者列傳の論の注（章懐注）。"}
+ ],
+ "notes": [
+  {"id": "ct-q01", "kind": "考察", "person": "cao-teng", "title": "宦者が士人を進める：曹騰伝の推薦の記事", "detail": "曹騰伝は「其所進逹皆海内名人」として六つ（または七つ）の名を挙げる。論は宦者の型の一つに「借譽貞良先時薦譽」を挙げ、注はこれを曹騰のこととする。同じ孫程伝の良賀は、九卿に武猛を挙げよと詔があったとき一人も薦めず、「得臣舉者匪榮伊辱」と答える（lh-e03）。宦者の推薦を、伝は「名人を進めた」と書き、論は「誉れを借りた」と書き、良賀は「挙げられた者の辱になる」と言う。三つの見方が同じ巻に並ぶ。", "author": "AI", "certainty": "文脈", "status": "未着手", "next_step": "虞放・邉韶・延固・張温・張奐の伝や記事で、曹騰とのつながりが書かれるかを見る（張奐は底本の巻95、邉韶は巻110上）。", "date": "2026-12-22", "events": ["ct-e12"], "evidence": ["ct-p07", "ct-a08", "ct-n02"]},
+  {"id": "ct-q02", "kind": "未解決点", "person": "cao-teng", "title": "「堂谿趙典」と、注の「延周」", "detail": "底本の曹騰伝は「潁川堂谿趙典等」、論の注は「曹騰進邉韶延周等也」。伝の「延固」と注の「延周」は字が合わない。「堂谿趙典」が一人の名か、堂谿典と趙典の二人か、衍字かは、底本だけでは決められない。底本のまま置いた。", "author": "AI", "status": "調べ中", "next_step": "ほかの版（通行本）と見比べる。出どころを決めてから。", "date": "2026-12-22", "events": ["ct-e12"], "evidence": ["ct-p07", "ct-n02"], "resolution": "影印（文淵閣本。第253冊の 514・523 ページ）を見た。伝は「南陽延固」「潁川堂谿趙典等」、論の注は「曹騰進邊韶延周等也」で、文字起こしのとおり。食い違いは文字起こしの誤りではなく、底本そのものにある。一人か二人か、どちらの字が正しいかは、底本だけでは決められない。"},
+  {"id": "ct-q03", "kind": "未解決点", "person": "cao-teng", "title": "曹騰の死の年と「四帝」", "detail": "死の年は書かれていない。「奉事四帝」がどの帝を指すかも書かれていない。", "author": "AI", "status": "未着手", "date": "2026-12-22", "events": ["ct-e11", "ct-e16"], "evidence": ["ct-p06", "ct-p11"]},
+  {"id": "ct-q04", "kind": "考察", "person": "cao-teng", "title": "曹騰伝と李固伝で、桓帝を立てる策の書き方が違う", "detail": "曹騰伝は「以定策功皆封亭侯」とだけ書く。李固伝は、曹騰らが夜に梁冀を訪ねて、清河王を立てれば禍を受けると説いたと書く。序は「曹騰説梁冀竟立昬弱魏武因之遂遷龜鼎」と、漢の滅びにつなげる。同じ出来事が、本人の伝では功、他人の伝と序では禍の始まりとして書かれる（th-q02 と同じ型）。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["ct-e08", "ct-e09"], "evidence": ["ct-p05", "ct-a04", "ct-a07"]}
+ ],
+ "surveys": [
+  {"person": "cao-teng", "topic": "孝廉", "status": "該当なし", "note": "曹騰伝を終わりまで読んだ。宦者で、郡国の推薦の経路に乗らない。本人が推薦された記事は無い。人を進めた記事がある（ct-e12）。"}
+ ]
+}

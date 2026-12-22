@@ -1,0 +1,76 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 113, "juan_common": "83", "biography": "嚴光傳"},
+ "passages": [
+  {"id": "yg-p01", "layer": "本文", "quote": "嚴光字子陵一名遵會稽餘姚人也"},
+  {"id": "yg-p02", "layer": "本文", "quote": "少有高名與光武同遊學"},
+  {"id": "yg-p03", "layer": "本文", "quote": "及光武即位光乃變名姓隐身不見"},
+  {"id": "yg-p04", "layer": "本文", "quote": "帝思其賢乃令以物色訪之"},
+  {"id": "yg-n01", "layer": "注", "quote": "以其形貎求之"},
+  {"id": "yg-p05", "layer": "本文", "quote": "後齊國上言有一男子披羊裘釣澤中帝疑其光乃備安車𤣥纁遣使聘之三反而後至"},
+  {"id": "yg-p06", "layer": "本文", "quote": "舎於北軍給牀褥太官朝夕進膳"},
+  {"id": "yg-p07", "layer": "本文", "quote": "司徒侯霸與光素舊遣使奉書"},
+  {"id": "yg-n02", "layer": "注", "cited_work": "髙士傳", "quote": "皇甫謐髙士傳曰霸使西曹屬侯子道奉書光不起於牀上箕踞抱膝發書讀訖問子道曰君房素癡今為三公寕小差否"},
+  {"id": "yg-p08", "layer": "本文", "quote": "使人因謂光曰公聞先生至區區欲即詣造迫於典司是以不獲願因日暮自屈語言"},
+  {"id": "yg-p09", "layer": "本文", "quote": "光不荅乃投札與之口授曰君房足下位至鼎足甚善懷仁輔義天下悅阿諛順旨要領絶"},
+  {"id": "yg-p10", "layer": "本文", "quote": "霸得書封奏之帝笑曰狂奴故態也"},
+  {"id": "yg-p11", "layer": "本文", "quote": "車駕即日幸其館光臥不起帝即其臥所撫光腹曰咄咄子陵不可相助為理邪"},
+  {"id": "yg-p12", "layer": "本文", "quote": "光又眠不應良久乃張目熟視曰昔唐堯著德巢父洗耳士故有志何至相迫乎"},
+  {"id": "yg-p13", "layer": "本文", "quote": "帝曰子陵我竟不能下汝邪於是升輿歎息而去"},
+  {"id": "yg-p14", "layer": "本文", "quote": "復引光入論道舊故相對累日"},
+  {"id": "yg-p15", "layer": "本文", "quote": "帝從容問光曰朕何如昔時對曰陛下差增於往"},
+  {"id": "yg-p16", "layer": "本文", "quote": "因共偃臥光以足加帝腹上明日太史奏客星犯御座甚急帝笑曰朕故人嚴子陵共臥耳"},
+  {"id": "yg-p17", "layer": "本文", "quote": "除為諫議大夫不屈乃耕於富春山"},
+  {"id": "yg-p18", "layer": "本文", "quote": "後人名其釣處為嚴陵瀨焉"},
+  {"id": "yg-p19", "layer": "本文", "quote": "建武十七年復特徵不至"},
+  {"id": "yg-p20", "layer": "本文", "quote": "年八十終於家帝傷惜之詔下郡縣賜錢百萬穀千斛"},
+  {"id": "yg-a01", "layer": "本文", "biography": null, "quote": "光武側席幽人求之若不及"},
+  {"id": "yg-a02", "layer": "本文", "biography": null, "quote": "嚴光周黨王霸至而不能屈"},
+  {"id": "yg-a03", "layer": "本文", "biography": null, "quote": "或疵物以激其清"},
+  {"id": "yg-n03", "layer": "注", "biography": null, "quote": "梁鴻嚴光之流"},
+  {"id": "yg-a04", "layer": "本文", "juan": "1上", "juan_common": "1上", "biography": null, "quote": "十一月壬寅大司徒伏湛免尚書令侯覇為大司徒"},
+  {"id": "yg-a05", "layer": "本文", "juan": "1下", "juan_common": "1下", "biography": null, "quote": "十三年春正月庚申大司徒侯覇薨"}
+ ],
+ "events": [
+  {"id": "yg-e01", "person": "yan-guang", "kind": "出自", "layer": "本文", "summary": "字は子陵。一名は遵。會稽餘姚の人。", "note": "家・父祖は書かれていない。", "evidence": ["yg-p01"]},
+  {"id": "yg-e02", "person": "yan-guang", "kind": "交友", "layer": "本文", "summary": "若くして高い名があり、光武とともに遊学した。", "note": "光武帝紀（巻1上）は長安での受学を書くが、嚴光の名は出さない。", "participants": [{"role": "同学", "name": "光武", "person": "guangwu-di"}], "evidence": ["yg-p02"], "links": [{"to": "yg-e04", "kind": "作用", "certainty": "文脈", "note": "昔の同学であることが、探す理由として読める。"}]},
+  {"id": "yg-e03", "person": "yan-guang", "kind": "亡命", "date_original": "及光武即位", "layer": "本文", "summary": "光武が即位すると、名姓を変え、身を隠して現れなかった。", "note": "罪を避けたのではなく、召されるのを避けて隠れた。", "participants": [{"role": "即位した者", "name": "光武", "person": "guangwu-di"}], "evidence": ["yg-p03"]},
+  {"id": "yg-e04", "person": "yan-guang", "kind": "発見", "layer": "本文", "summary": "帝はその賢を思い、姿かたちを手がかりに探させた。", "note": "「物色」を注は「以其形貎求之」と説く。見た目で人を探す記事（th-q01）。", "participants": [{"role": "探させた者", "name": "帝"}], "evidence": ["yg-p04", "yg-n01", "yg-a01"], "links": [{"to": "yg-e05", "kind": "経路"}]},
+  {"id": "yg-e05", "person": "yan-guang", "kind": "発見", "layer": "本文", "summary": "齊國が、羊の皮衣で沢に釣りをする男がいると上言した。帝は嚴光ではないかと思った。", "participants": [{"role": "知らせた者", "name": "齊國"}], "evidence": ["yg-p05"], "links": [{"to": "yg-e06", "kind": "経路"}]},
+  {"id": "yg-e06", "person": "yan-guang", "kind": "徴召", "count_original": "三反", "layer": "本文", "summary": "帝は安車と玄纁を備え、使者を遣わして聘した。三たび往復して、ようやく至った。", "note": "「三反而後至」。応じて都には来たが、官には就かない（yg-e13）。", "participants": [{"role": "徴した者", "name": "帝"}], "evidence": ["yg-p05"]},
+  {"id": "yg-e07", "person": "yan-guang", "kind": "境遇", "layer": "本文", "summary": "北軍に泊められ、寝具を給され、太官が朝夕に膳を進めた。", "evidence": ["yg-p06"]},
+  {"id": "yg-e08", "person": "yan-guang", "kind": "書", "layer": "本文", "summary": "司徒の侯霸は嚴光と旧知で、使いに書を持たせ、「役目に迫られて伺えない、日暮れに来て話してほしい」と言わせた。", "participants": [{"role": "書の送り手", "name": "侯霸", "person": "hou-ba"}], "evidence": ["yg-p07", "yg-p08"]},
+  {"id": "yg-e09", "person": "yan-guang", "kind": "逸話", "layer": "注", "summary": "『髙士傳』：侯霸は西曹屬の侯子道に書を持たせた。嚴光は床から起きず、膝を抱えて読み、「君房はもとから癡だった。いま三公になって少しは良くなったか」と問うた。", "note": "注が引く皇甫謐『髙士傳』の伝え。引用は初めの一問まで。", "participants": [{"role": "使い", "name": "侯子道"}, {"role": "書の送り手", "name": "霸", "person": "hou-ba"}], "evidence": ["yg-n02"]},
+  {"id": "yg-e10", "person": "yan-guang", "kind": "謝絶", "layer": "本文", "summary": "嚴光は答えず、札を投げ与えて口で言わせた。「君房足下。位は鼎足に至り、はなはだ善い。仁を懐き義を輔ければ天下は悦ぶ。へつらって旨に従えば首が絶える。」", "participants": [{"role": "相手", "name": "君房", "person": "hou-ba"}], "evidence": ["yg-p09"], "links": [{"to": "yg-e08", "kind": "応答"}, {"to": "yg-e11", "kind": "作用"}]},
+  {"id": "yg-e11", "person": "yan-guang", "kind": "評価", "layer": "本文", "summary": "侯霸は書を封じて奏した。帝は笑って「狂奴のいつもの態度だ」と言った。", "participants": [{"role": "評価者", "name": "帝"}, {"role": "奏した者", "name": "霸", "person": "hou-ba"}], "evidence": ["yg-p10"]},
+  {"id": "yg-e12", "person": "yan-guang", "kind": "勧誘", "layer": "本文", "summary": "帝はその日のうちに館に行った。嚴光は臥したまま起きない。帝は腹をなでて「子陵、助けて政をしてくれないか」と言った。", "participants": [{"role": "勧めた者", "name": "帝"}], "evidence": ["yg-p11"]},
+  {"id": "yg-e13", "person": "yan-guang", "kind": "辞退", "layer": "本文", "summary": "嚴光は眠って応えず、しばらくして目を開き、「昔、堯は徳を著し、巢父は耳を洗った。士にはもとより志がある。なぜここまで迫るのか」と言った。帝は「子陵、ついに汝を下せないのか」と嘆いて去った。", "evidence": ["yg-p12", "yg-p13", "yg-a02"], "links": [{"to": "yg-e12", "kind": "応答"}, {"to": "yg-e06", "kind": "応答", "certainty": "文脈", "note": "徴には応じて来たが、仕えることは断った。"}]},
+  {"id": "yg-e14", "person": "yan-guang", "kind": "問答", "layer": "本文", "summary": "また嚴光を引き入れ、昔を語って日を重ねた。帝が「朕は昔と比べてどうか」と問うと、「陛下は少し増した」と答えた。", "participants": [{"role": "問うた者", "name": "帝"}], "evidence": ["yg-p14", "yg-p15"]},
+  {"id": "yg-e15", "person": "yan-guang", "kind": "逸話", "layer": "本文", "summary": "ともに横になり、嚴光は足を帝の腹に乗せた。翌日、太史が「客星が御座を犯した」と奏した。帝は笑って「朕の故人の嚴子陵とともに臥しただけだ」と言った。", "participants": [{"role": "奏した者", "name": "太史"}, {"role": "故人", "name": "嚴子陵", "person": "yan-guang"}], "evidence": ["yg-p16"]},
+  {"id": "yg-e16", "person": "yan-guang", "kind": "任命", "office": "諫議大夫", "layer": "本文", "summary": "諫議大夫に除された。", "note": "「除為諫議大夫不屈」。任命はされたが、受けなかった（yg-e17）。", "evidence": ["yg-p17"]},
+  {"id": "yg-e17", "person": "yan-guang", "kind": "辞退", "institution": "富春山", "layer": "本文", "summary": "屈せず、富春山で耕した。", "evidence": ["yg-p17"], "links": [{"to": "yg-e16", "kind": "応答"}]},
+  {"id": "yg-e18", "person": "yan-guang", "kind": "遺跡", "layer": "本文", "summary": "後の人は、釣りをしたところを嚴陵瀨と名づけた。", "evidence": ["yg-p18"]},
+  {"id": "yg-e19", "person": "yan-guang", "kind": "徴召", "date_original": "建武十七年", "layer": "本文", "summary": "ふたたび特に徴された。", "participants": [{"role": "徴した者", "name": "帝"}], "evidence": ["yg-p19"]},
+  {"id": "yg-e20", "person": "yan-guang", "kind": "辞退", "layer": "本文", "summary": "至らなかった。", "evidence": ["yg-p19"], "links": [{"to": "yg-e19", "kind": "応答"}]},
+  {"id": "yg-e21", "person": "yan-guang", "kind": "死", "count_original": "年八十", "layer": "本文", "summary": "八十歳で家で終わった。帝は傷み惜しみ、郡県に詔して銭百万・穀千斛を賜った。", "note": "死の年は書かれていない。「帝」が光武なら、死は建武十七年より後、光武の崩（中元二年）より前。", "participants": [{"role": "賜った者", "name": "帝"}], "evidence": ["yg-p20"]}
+ ],
+ "relations": [
+  {"id": "yg-r01", "person": "yan-guang", "kind": "同学", "other": "guangwu-di", "layer": "本文", "note": "「與光武同遊學」。", "evidence": ["yg-p02"]},
+  {"id": "yg-r02", "person": "yan-guang", "kind": "旧知", "other": "hou-ba", "layer": "本文", "note": "「司徒侯霸與光素舊」。", "evidence": ["yg-p07"]}
+ ],
+ "mentions": [
+  {"passage": "yg-a01", "name": "光武", "person": "guangwu-di", "certainty": "明記", "reason": "逸民列傳の序。"},
+  {"passage": "yg-a02", "name": "嚴光", "person": "yan-guang", "certainty": "明記", "reason": "逸民列傳の序。"},
+  {"passage": "yg-n03", "name": "嚴光", "person": "yan-guang", "certainty": "明記", "reason": "逸民列傳の序の注（章懐注）。"},
+  {"passage": "yg-a04", "name": "侯覇", "person": "hou-ba", "certainty": "文脈", "reason": "光武帝紀（巻1上）の建武五年十一月の条。伝の「司徒侯霸」と、官と時が合う。字は「覇」。"},
+  {"passage": "yg-a05", "name": "侯覇", "person": "hou-ba", "certainty": "文脈", "reason": "光武帝紀（巻1下）の建武十三年正月の条。字は「覇」。"}
+ ],
+ "notes": [
+  {"id": "yg-q01", "kind": "未解決点", "person": "yan-guang", "title": "嚴光が都に来た年、死の年", "detail": "最初の聘の年は書かれていない。伝は「司徒侯霸」と書く。光武帝紀は、建武五年十一月に「尚書令侯覇為大司徒」、十三年正月に「大司徒侯覇薨」と書く（yg-a01、yg-a02）。聘はこの間（建武五年十一月〜十三年正月）と読める。本紀は「大司徒」「覇」、伝は「司徒」「霸」で、官名と字が違う。「建武十七年復特徵」は年がある。「年八十終於家」は年が無い。", "author": "AI", "status": "調べ中", "next_step": "侯霸の伝（底本の巻56）で、嚴光との旧知が書かれるかを見る。", "resolution": "聘の時期は、侯霸の大司徒の在任（建武五年十一月〜十三年正月）の間に絞れる。死の年は分からない。", "date": "2026-12-22", "events": ["yg-e06", "yg-e21"], "evidence": ["yg-p07", "yg-p19", "yg-p20", "yg-a04", "yg-a05"]},
+  {"id": "yg-q02", "kind": "考察", "person": "yan-guang", "persons": ["fa-zhen", "guangwu-di"], "title": "帝の旧友が、帝の誘いを断る", "detail": "嚴光伝 393 字のうち、官歴は「除為諫議大夫不屈」の七字だけ。残りは、探し出される経緯、侯霸への返事、帝との問答、足を腹に乗せる話。推薦・辟召の経路は無く、帝がじかに探し、じかに誘う。法眞伝（帝は会えずに終わる）と比べると、同じ「至らない」でも、嚴光は帝の旧友なので、断る場面そのものが書ける。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["yg-e04", "yg-e12", "yg-e13"], "evidence": ["yg-p02", "yg-p11", "yg-p12"]},
+  {"id": "yg-q03", "kind": "調べたいこと", "person": "yan-guang", "title": "光武帝紀は嚴光を書くか", "detail": "底本の巻1上・1下・2 の本文と注に「嚴光」「子陵」は出ない（機械で探した）。光武の旧友という関係は、嚴光伝の側だけが書く。", "author": "AI", "status": "済み", "resolution": "本紀の本文・注には出ない。同学の関係は嚴光伝だけによる。", "date": "2026-12-22", "evidence": ["yg-p02"]}
+ ],
+ "surveys": [
+  {"person": "yan-guang", "topic": "孝廉", "status": "記載なし", "note": "嚴光伝を終わりまで読んだ。孝廉の記載は無い。帝がじかに聘し、諫議大夫に除したが、受けなかった。"}
+ ]
+}

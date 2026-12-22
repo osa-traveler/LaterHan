@@ -10,6 +10,8 @@
                                         --kind 考察、--status 未着手 で絞る
   python3 -m laterhan stats 孝廉         科目ごとの集計
   python3 -m laterhan eras [延熹]        年号と西暦の一覧（名を付けると根拠も）
+  python3 -m laterhan check [曹騰|108]    影印と見比べるための一覧（ページごと。--done で照合済み）
+  python3 -m laterhan kinds [官歴]       出来事の種類と分類、件数（分類か種類を付けると出来事も）
 """
 
 import argparse
@@ -238,6 +240,67 @@ def cmd_eras(con, args) -> None:
         print("\n%d 件。西暦の出どころ：%s" % (len(rows), rows[0]["basis"] if rows else ""))
 
 
+def cmd_check(con, args) -> None:
+    """影印と見比べるための一覧。ページ（影印の画像）ごとに、そこに載る引用を並べる。"""
+    where, params, label = ["p.scan_checked = ?"], [1 if args.done else 0], "全部"
+    if args.target:
+        if con.execute("SELECT 1 FROM passages WHERE juan = ?", (args.target,)).fetchone():
+            where.append("p.juan = ?")
+            params.append(args.target)
+            label = "巻" + args.target
+        else:
+            person = find_person(con, args.target)
+            label = person["name"]
+            where.append(
+                "p.id IN (SELECT x.passage_id FROM event_evidence x JOIN events e ON e.id = x.event_id WHERE e.person_id = ? "
+                "UNION SELECT x.passage_id FROM relation_evidence x JOIN relations r ON r.id = x.relation_id WHERE r.person_id = ?)")
+            params += [person["id"], person["id"]]
+    rows = con.execute(
+        "SELECT p.* FROM passages p WHERE %s ORDER BY p.page_title, p.char_offset, p.id" % " AND ".join(where), params).fetchall()
+    pages = []
+    for p in rows:
+        if not pages or pages[-1][0] != p["page_title"]:
+            pages.append((p["page_title"], p["url"], []))
+        pages[-1][2].append(p)
+    print("# 影印との照合：%s（%s %d 件、%d ページ）" % (label, "照合済み" if args.done else "未照合", len(rows), len(pages)))
+    print("ページを開くと、右に影印の画像、左に文字起こしが出る。引用の字を画像と見比べる。")
+    print("合っていたら、data/ の記録のその引用に \"scan_checked\": true を足して load する。")
+    print("違っていたら、引用は直さず、メモ（未解決点）に書く。\n")
+    for title, url, items in pages:
+        print("## 巻%s %s　%s" % (items[0]["juan"], title.split("/")[-1] + " ページ", url))
+        for p in items:
+            leaf = p["leaf_from"] if p["leaf_from"] == p["leaf_to"] else "%s〜%s" % (p["leaf_from"], p["leaf_to"])
+            mark = "[x]" if p["scan_checked"] else "[ ]"
+            print("  %s %s %s［%s］「%s」" % (mark, p["id"], leaf, p["layer"], p["quote"]))
+
+
+def cmd_kinds(con, args) -> None:
+    rows = con.execute(
+        "SELECT k.*, (SELECT COUNT(*) FROM events e WHERE e.kind = k.kind) AS n FROM event_kinds k ORDER BY k.seq").fetchall()
+    if args.name:
+        picked = [r for r in rows if args.name in (r["grp"], r["kind"])]
+        if not picked:
+            raise SystemExit("分類・種類が見つからない: %s" % args.name)
+        for r in picked:
+            print("## %s（分類：%s）%d 件 — %s" % (r["kind"], r["grp"], r["n"], r["note"] or ""))
+            for e in con.execute(
+                    "SELECT e.id, e.summary, p.name FROM events e JOIN persons p ON p.id = e.person_id "
+                    "WHERE e.kind = ? ORDER BY e.id", (r["kind"],)):
+                print("  %s %s：%s" % (e["id"], e["name"], e["summary"]))
+        return
+    print("# 出来事の種類")
+    print("種類は data/kinds.json に登録したものだけを使う。分類は見るためのまとまり。")
+    print("集計が頼る種類は、推薦・辞退・任命。\n")
+    group = None
+    for r in rows:
+        if r["grp"] != group:
+            group = r["grp"]
+            total = sum(x["n"] for x in rows if x["grp"] == group)
+            print("## %s（%d 件）" % (group, total))
+        print("  %s %d — %s" % (r["kind"], r["n"], r["note"] or ""))
+    print("\n%d 種類、%d 件" % (len(rows), sum(r["n"] for r in rows)))
+
+
 def cmd_evidence(con, args) -> None:
     e = con.execute("SELECT * FROM events WHERE id = ?", (args.event,)).fetchone()
     if not e:
@@ -344,6 +407,11 @@ def main(argv=None) -> int:
     p.add_argument("category", nargs="?", default="孝廉")
     p = sub.add_parser("eras", help="年号と西暦の一覧")
     p.add_argument("name", nargs="?")
+    p = sub.add_parser("check", help="影印と見比べるための一覧")
+    p.add_argument("target", nargs="?", help="人物か、底本の巻")
+    p.add_argument("--done", action="store_true", help="照合済みのものを出す")
+    p = sub.add_parser("kinds", help="出来事の種類と分類")
+    p.add_argument("name", nargs="?")
     args = parser.parse_args(argv)
 
     try:
@@ -363,7 +431,7 @@ def main(argv=None) -> int:
                 print("  保護: " + line)
             return 0
         con = db.connect(args.db)
-        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras}[args.command](con, args)
+        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "check": cmd_check}[args.command](con, args)
     except db.DataError as e:
         print("エラー: %s" % e, file=sys.stderr)
         return 1

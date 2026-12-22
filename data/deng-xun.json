@@ -1,0 +1,56 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 46, "juan_common": "16", "biography": "鄧禹傳（子訓孫隲）"},
+ "passages": [
+  {"id": "dx-p01", "layer": "本文", "quote": "訓字平叔禹第六子也少有大志不好文學禹常非之"},
+  {"id": "dx-p02", "layer": "本文", "quote": "顯宗即位初以為郎中"},
+  {"id": "dx-p03", "layer": "本文", "quote": "訓樂施下士士大夫多歸之"},
+  {"id": "dx-p04", "layer": "本文", "quote": "建初三年拜訓謁者使監領其事"},
+  {"id": "dx-p05", "layer": "本文", "quote": "訓考量隠括知大功難立具以上言肅宗従之遂罷其役更用驢輦嵗省費億萬計全活徒士數千人"},
+  {"id": "dx-p06", "layer": "本文", "quote": "詔訓將黎陽營兵屯狐奴以防其變訓撫接邊民為幽部所歸"},
+  {"id": "dx-p07", "layer": "本文", "quote": "六年遷護烏桓校尉黎陽故人多攜將老幼樂随訓徙邊"},
+  {"id": "dx-p08", "layer": "本文", "quote": "八年舞隂公主子梁扈有罪訓坐私與扈通書徴免歸閭里"},
+  {"id": "dx-p09", "layer": "本文", "quote": "元和三年盧水胡反畔以訓為謁者乗傳到武威拜張掖太守"},
+  {"id": "dx-p10", "layer": "本文", "quote": "章和二年護羌校尉張紆誘誅燒當種羌迷吾等由是諸羌大怒謀欲報怨朝廷憂之公卿舉訓代紆為校尉"},
+  {"id": "dx-p11", "layer": "本文", "quote": "由是湟中諸胡皆言漢家常欲鬭我曹今鄧使君待我以恩信開門内我妻子乃得父母"},
+  {"id": "dx-p12", "layer": "本文", "quote": "於是綏接歸附威信大行遂罷屯兵各令歸郡"},
+  {"id": "dx-p13", "layer": "本文", "quote": "永元二年大將軍竇憲將兵鎮武威憲以訓曉羌胡方略上求俱行"},
+  {"id": "dx-p14", "layer": "本文", "quote": "訓初厚扵馬氏不為諸竇所親及憲誅故不離其禍"},
+  {"id": "dx-p15", "layer": "本文", "quote": "訓雖寛中容衆而於閨門甚嚴兄弟莫不敬惮諸子進見未甞賜席接以温色"},
+  {"id": "dx-p16", "layer": "本文", "quote": "四年冬病卒官時年五十三"},
+  {"id": "dx-p17", "layer": "本文", "quote": "遂家家為訓立祠每有疾病輙此請禱求福"},
+  {"id": "dx-p18", "layer": "本文", "quote": "元興元年和帝以訓皇后之父使謁者持節至訓墓賜䇿追封諡曰平夀敬侯"},
+  {"id": "dx-p19", "layer": "本文", "quote": "訓五子騭京悝𢎞閶"}
+ ],
+ "events": [
+  {"id": "dx-e01", "person": "deng-xun", "kind": "出自", "layer": "本文", "summary": "字は平叔。鄧禹の第六子。若くして大志があり、文学を好まず、禹は常にこれを非とした。", "participants": [{"role": "父", "name": "禹", "person": "deng-yu"}], "evidence": ["dx-p01"]},
+  {"id": "dx-e02", "person": "deng-xun", "kind": "任命", "office": "郎中", "date_original": "顯宗即位初", "layer": "本文", "summary": "顯宗（明帝）が即位した初め、郎中とされた。", "note": "理由は書かれていない。鄧禹伝に、帝が見舞って「以子男二人為郎」とある（dy-e28）。その二人の一人かは決められない。", "evidence": ["dx-p02"], "links": [{"to": "dx-e04", "kind": "経路"}]},
+  {"id": "dx-e03", "person": "deng-xun", "kind": "評価", "layer": "本文", "summary": "下の者に施すことを楽しみ、士大夫は多く帰した。", "evidence": ["dx-p03"]},
+  {"id": "dx-e04", "person": "deng-xun", "kind": "任命", "office": "謁者", "date_original": "建初三年", "layer": "本文", "summary": "謁者に拝され、虖沱・石臼河の漕運の工事を監督した。", "evidence": ["dx-p04"], "links": [{"to": "dx-e07", "kind": "経路"}]},
+  {"id": "dx-e05", "person": "deng-xun", "kind": "治績", "layer": "本文", "summary": "調べて大功は成り難いと知り、つぶさに上言した。肅宗は従い、役を罷めて驢の車に替えた。年に億万を省き、徒士数千人を生かした。", "participants": [{"role": "従った者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["dx-p05"]},
+  {"id": "dx-e06", "person": "deng-xun", "kind": "治績", "layer": "本文", "summary": "詔で黎陽営の兵を率いて狐奴に屯し、烏桓の変に備えた。辺民をいたわり、幽部に帰された。", "evidence": ["dx-p06"]},
+  {"id": "dx-e07", "person": "deng-xun", "kind": "昇進", "office": "護烏桓校尉", "date_original": "六年", "layer": "本文", "summary": "護烏桓校尉に遷った。黎陽の故人は、老幼を連れて、喜んで訓に従って辺に移った。", "date_reading": {"era": "建初", "year": 6, "certainty": "文脈", "reason": "建初三年の記事に続く「六年」。"}, "evidence": ["dx-p07"]},
+  {"id": "dx-e08", "person": "deng-xun", "kind": "免職", "date_original": "八年", "layer": "本文", "summary": "舞隂公主の子の梁扈に罪があり、訓はひそかに扈と書を通じたことに坐して、徴されて免じられ、閭里に帰った。", "note": "書のやりとりで連坐した。梁統伝は梁松の子の扈を書く。", "participants": [{"role": "連坐のもと", "name": "梁扈", "person": "liang-hu"}], "date_reading": {"era": "建初", "year": 8, "certainty": "文脈", "reason": "「六年」に続く「八年」。"}, "evidence": ["dx-p08"], "links": [{"to": "dx-e09", "kind": "経路", "certainty": "文脈", "note": "免じられて三年のち、辺の変で用いられた。"}]},
+  {"id": "dx-e09", "person": "deng-xun", "kind": "任命", "office": "謁者・張掖太守", "date_original": "元和三年", "layer": "本文", "summary": "盧水胡が反くと、謁者とされ、伝車で武威に至り、張掖太守に拝された。", "evidence": ["dx-p09"], "links": [{"to": "dx-e10", "kind": "経路", "certainty": "文脈"}]},
+  {"id": "dx-e10", "person": "deng-xun", "kind": "推薦", "office": "護羌校尉", "date_original": "章和二年", "layer": "本文", "summary": "護羌校尉の張紆が燒當羌の迷吾らを誘って誅し、諸羌が怒って報いようとした。朝廷はこれを憂え、公卿が訓を挙げて紆に代えた。", "note": "科目ではなく、特定の官への公卿の挙。", "participants": [{"role": "推薦者", "name": "公卿"}, {"role": "前任", "name": "張紆", "person": "zhang-yu-qiang"}], "evidence": ["dx-p10"], "links": [{"to": "dx-e11", "kind": "経路"}]},
+  {"id": "dx-e11", "person": "deng-xun", "kind": "任命", "office": "護羌校尉", "layer": "本文", "summary": "護羌校尉となった。", "evidence": ["dx-p10"]},
+  {"id": "dx-e12", "person": "deng-xun", "kind": "治績", "layer": "本文", "summary": "城門を開いて月氏胡の妻子を入れて守った。湟中の諸胡は「漢家は常に我らを闘わせようとした。いま鄧使君は恩信で待つ」と言って従った。", "note": "羌との戦いの経過（迷唐を破る、義従の兵）は入れていない。", "evidence": ["dx-p11"]},
+  {"id": "dx-e13", "person": "deng-xun", "kind": "治績", "layer": "本文", "summary": "帰附する者を安んじ、威信が大いに行われた。屯兵を罷めて郡に帰した。", "evidence": ["dx-p12"]},
+  {"id": "dx-e14", "person": "deng-xun", "kind": "任用", "date_original": "永元二年", "layer": "本文", "summary": "大將軍の竇憲が武威に鎮し、訓が羌胡の方略に明るいことから、ともに行くことを上に求めた。", "participants": [{"role": "求めた者", "name": "竇憲", "person": "dou-xian"}], "evidence": ["dx-p13"]},
+  {"id": "dx-e15", "person": "deng-xun", "kind": "境遇", "layer": "本文", "summary": "もとは馬氏に厚く、諸竇には親しまれなかった。竇憲が誅されても、禍にかからなかった。", "note": "外戚の家どうしの親疎が、連坐を分けた記事。", "participants": [{"role": "誅された者", "name": "憲", "person": "dou-xian"}], "evidence": ["dx-p14"]},
+  {"id": "dx-e16", "person": "deng-xun", "kind": "行状", "layer": "本文", "summary": "心が寛く衆を容れたが、家の中ではたいへん厳しく、子らが進見しても席を賜らず、温かい顔を見せなかった。", "evidence": ["dx-p15"]},
+  {"id": "dx-e17", "person": "deng-xun", "kind": "死", "date_original": "四年冬", "count_original": "年五十三", "layer": "本文", "summary": "病で官に卒した。五十三歳。", "date_reading": {"era": "永元", "year": 4, "certainty": "文脈", "reason": "永元二年の記事に続く「四年冬」。"}, "evidence": ["dx-p16"]},
+  {"id": "dx-e18", "person": "deng-xun", "kind": "顕彰", "layer": "本文", "summary": "家ごとに訓のために祠を立て、病のたびに祈った。", "note": "羌胡と吏人の哀悼の記事は入れていない。", "evidence": ["dx-p17"]},
+  {"id": "dx-e19", "person": "deng-xun", "kind": "追贈", "date_original": "元興元年", "layer": "本文", "summary": "和帝が、皇后の父であることから、謁者に節を持たせて墓に至らせ、平夀敬侯と追封し諡した。", "note": "追封の理由が「以訓皇后之父」と書かれる。", "participants": [{"role": "封じた者", "name": "和帝", "person": "he-di"}], "evidence": ["dx-p18"]}
+ ],
+ "relations": [
+  {"id": "dx-r01", "person": "deng-xun", "kind": "父", "other": "deng-yu", "layer": "本文", "evidence": ["dx-p01"]},
+  {"id": "dx-r02", "person": "deng-xun", "kind": "子", "other": "deng-zhi", "layer": "本文", "note": "五子（騭・京・悝・𢎞・閶）の一人。", "evidence": ["dx-p19"]}
+ ],
+ "notes": [
+  {"id": "dx-q01", "kind": "考察", "person": "deng-xun", "persons": ["deng-yu", "deng-zhi"], "title": "功臣の子：入口は郎中、あとは辺の実務", "detail": "鄧訓は「以為郎中」で始まり、推薦・辟の記事は無い。昇進は、漕運の工事、烏桓、羌と、実務の記事に付いて書かれる。護羌校尉は「公卿舉訓」。死後に、娘が皇后になったことで追封される。子の騭の代からは、外戚として上がる（dz-q01）。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["dx-e02", "dx-e10", "dx-e18"], "evidence": ["dx-p02", "dx-p10", "dx-p18"]}
+ ],
+ "surveys": [
+  {"person": "deng-xun", "topic": "孝廉", "status": "記載なし", "note": "鄧禹伝の附伝のうち、訓の部分（「訓字平叔」から「訓五子」まで）を読んだ。孝廉・辟の記載は無い。公卿の挙（護羌校尉）がある。漕運と羌胡との戦いの経過、哀悼の記事は入れていない。"}
+ ]
+}

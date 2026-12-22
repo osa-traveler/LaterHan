@@ -157,11 +157,21 @@ class DatabaseTest(unittest.TestCase):
     def test_stats_separates_people_and_records(self):
         out = self.run_cli("stats", "孝廉")
         # 李爕は伝を調べたが孝廉の記載が無い。分母には入り、推薦を受けた人には入らない。
-        self.assertIn("推薦を受けた人：4 人 / 分母 11 人", out)
+        # 人を足すたびに数は変わるので、数は記録から数え直して比べる。
+        denom = self.con.execute(
+            "SELECT COUNT(*) FROM surveys WHERE topic = '孝廉' AND status != '該当なし'").fetchone()[0]
+        got = self.con.execute(
+            "SELECT COUNT(DISTINCT e.person_id) FROM events e JOIN surveys s ON s.person_id = e.person_id "
+            "WHERE e.kind = '推薦' AND e.category = '孝廉' AND e.layer = '本文' "
+            "AND s.topic = '孝廉' AND s.status != '該当なし'").fetchone()[0]
+        self.assertIn("推薦を受けた人：%d 人 / 分母 %d 人" % (got, denom), out)
+        self.assertGreater(denom, got)
         self.assertIn("李爕（li-xie）記載なし", out)
-        self.assertIn("推薦の記録：4 件（うち回数を決められない記録 1 件", out)
-        self.assertIn("この推薦から就任：3 人（李膺、第五倫、胡廣）", out)
-        self.assertIn("この推薦から辞退：1 人（李固）", out)
+        self.assertRegex(out, r"推薦の記録：\d+ 件（うち回数を決められない記録 \d+ 件")
+        took = out.split("この推薦から就任：")[1].split("\n")[0]
+        for name in ("李膺", "第五倫", "胡廣"):
+            self.assertIn(name, took)
+        self.assertIn("李固", out.split("この推薦から辞退：")[1].split("\n")[0])
         # 宦者・女性・帝は、伝を調べても孝廉の分母に入れない。
         na = out.split("## 対象外")[1].split("## 除外")[0]
         for name in ("蔡倫", "班昭", "光武帝"):
@@ -337,6 +347,45 @@ class DatabaseTest(unittest.TestCase):
         self.assertEqual(names["永夀"], names["永壽"])
         # 王莽・更始の年号は一覧に無いので、引き当てない
         self.assertIsNone(self.con.execute("SELECT era_id FROM events WHERE id = 'gw-e06'").fetchone()[0])
+
+    def test_event_kinds_are_registered(self):
+        groups = {r["grp"] for r in self.con.execute("SELECT grp FROM event_kinds")}
+        self.assertIn("登用の入口", groups)
+        self.assertEqual(self.con.execute(
+            "SELECT COUNT(*) FROM events WHERE kind NOT IN (SELECT kind FROM event_kinds)").fetchone()[0], 0)
+        out = self.run_cli("kinds")
+        self.assertIn("## 応じ方", out)
+        self.assertIn("lh-e03", self.run_cli("kinds", "謝絶"))
+        # 一覧に無い種類は止める
+        self.con.execute("UPDATE events SET kind = '無い種類' WHERE id = 'hg-e01'")
+        with self.assertRaises(db.DataError):
+            db.check_kinds(self.con)
+        self.con.rollback()
+
+    def test_check_lists_pages(self):
+        out = self.run_cli("check", "曹騰", "--done")
+        self.assertIn("[x] ct-p07", out)
+        self.assertNotIn("ct-a01", out)  # 孫程伝の引用は、まだ見比べていない
+        self.assertIn("[ ] ct-a01", self.run_cli("check", "曹騰"))
+        self.assertRegex(self.run_cli("check", "108"), r"未照合 \d+ 件")
+
+    def test_eunuchs_and_recluse(self):
+        # 蔡倫は、清河孝王慶傳に取り調べの役で出る
+        m = self.con.execute("SELECT p.juan, p.biography FROM mentions m JOIN passages p ON p.id = m.passage_id "
+                             "JOIN identifications i ON i.mention_id = m.id "
+                             "WHERE i.person_id = 'cai-lun' AND p.juan = '85'").fetchone()
+        self.assertEqual(m["biography"], "清河孝王慶傳")
+        e = self.con.execute("SELECT era_year, date_certainty FROM events WHERE id = 'cl-e14'").fetchone()
+        self.assertEqual((e["era_year"], e["date_certainty"]), (7, "文脈"))
+        # 曹騰は推薦する側。良賀は薦めなかった
+        self.assertEqual(self.con.execute("SELECT kind FROM events WHERE id = 'ct-e12'").fetchone()[0], "人物の推薦")
+        self.assertEqual(self.con.execute("SELECT category FROM events WHERE id = 'lh-e03'").fetchone()[0], "武猛")
+        # 嚴光は、任命を受けなかった
+        self.assertEqual(self.con.execute(
+            "SELECT e.kind FROM event_links l JOIN events e ON e.id = l.from_event "
+            "WHERE l.to_event = 'yg-e16' AND l.kind = '応答'").fetchone()[0], "辞退")
+        out = self.run_cli("stats", "孝廉")
+        self.assertIn("鄭衆", out.split("## 対象外")[1].split("## 除外")[0])
 
     def test_timeline_shows_evidence(self):
         out = self.run_cli("timeline", "胡広")

@@ -1,0 +1,54 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 108, "juan_common": "78", "biography": "鄭衆傳"},
+ "passages": [
+  {"id": "zz-p01", "layer": "本文", "quote": "鄭衆字季産南陽犨人也"},
+  {"id": "zz-p02", "layer": "本文", "quote": "為人謹敏有心幾"},
+  {"id": "zz-p03", "layer": "本文", "quote": "永平中初給事太子家"},
+  {"id": "zz-p04", "layer": "本文", "quote": "肅宗即位拜小黄門遷中常侍"},
+  {"id": "zz-p05", "layer": "本文", "quote": "和帝初加位鉤盾令"},
+  {"id": "zz-p06", "layer": "本文", "quote": "時竇太后秉政后兄大將軍憲等並竊威權朝臣上下莫不附之而衆獨一心王室不事豪黨帝親信焉"},
+  {"id": "zz-p07", "layer": "本文", "quote": "及憲兄弟圖作不軌衆遂首謀誅之以功遷大長秋"},
+  {"id": "zz-p08", "layer": "本文", "quote": "䇿勲班賞每辭多受少由是常與議事"},
+  {"id": "zz-p09", "layer": "本文", "quote": "中官用權自衆始焉"},
+  {"id": "zz-p10", "layer": "本文", "quote": "十四年帝念衆功美封為鄛鄉侯食邑千五百戸"},
+  {"id": "zz-p11", "layer": "本文", "quote": "永初元年和熹皇后益封三百戸"},
+  {"id": "zz-p12", "layer": "本文", "quote": "元初元年卒"},
+  {"id": "zz-p13", "layer": "本文", "quote": "養子閎嗣閎卒子安嗣後國絶"},
+  {"id": "zz-p14", "layer": "本文", "quote": "桓帝延熹二年紹封衆曽孫石讎為關内侯"},
+  {"id": "zz-a01", "layer": "本文", "juan": "4", "juan_common": "4", "biography": null, "quote": "竇憲濳圗弑逆庚申幸北宮詔收捕憲黨"},
+  {"id": "zz-a02", "layer": "本文", "juan": 85, "juan_common": "55", "biography": "清河孝王慶傳", "quote": "又令慶傳語中常侍鄭衆求索故事"},
+  {"id": "zz-a03", "layer": "本文", "biography": null, "quote": "故鄭衆得專謀禁中終除大憝遂享分土之封超登宫卿之位於是中官始盛焉"}
+ ],
+ "events": [
+  {"id": "zz-e01", "person": "zheng-zhong", "kind": "出自", "layer": "本文", "summary": "字は季産。南陽犨の人。", "note": "家・父祖は書かれていない。", "evidence": ["zz-p01"]},
+  {"id": "zz-e02", "person": "zheng-zhong", "kind": "評価", "layer": "本文", "summary": "人となりは謹み深く機敏で、心の働きがあった。", "note": "評価者は書かれていない（伝の地の文）。", "evidence": ["zz-p02"]},
+  {"id": "zz-e03", "person": "zheng-zhong", "kind": "出仕", "institution": "太子家", "date_original": "永平中", "layer": "本文", "summary": "太子の家に給事しはじめた。", "evidence": ["zz-p03"], "links": [{"to": "zz-e04", "kind": "経路", "certainty": "文脈", "note": "太子（のちの章帝）の家に仕え、その即位で小黄門になった。"}]},
+  {"id": "zz-e04", "person": "zheng-zhong", "kind": "任命", "office": "小黄門", "date_original": "肅宗即位", "layer": "本文", "summary": "肅宗（章帝）が即位すると小黄門に拝された。", "participants": [{"role": "時の帝", "name": "肅宗", "person": "zhang-di"}], "evidence": ["zz-p04"], "links": [{"to": "zz-e05", "kind": "経路"}]},
+  {"id": "zz-e05", "person": "zheng-zhong", "kind": "昇進", "office": "中常侍", "layer": "本文", "summary": "中常侍に遷った。", "evidence": ["zz-p04"]},
+  {"id": "zz-e06", "person": "zheng-zhong", "kind": "任命", "office": "鉤盾令", "date_original": "和帝初", "layer": "本文", "summary": "和帝の初め、鉤盾令の位を加えられた。", "participants": [{"role": "時の帝", "name": "和帝", "person": "he-di"}], "evidence": ["zz-p05"]},
+  {"id": "zz-e07", "person": "zheng-zhong", "kind": "行状", "layer": "本文", "summary": "竇太后が政を執り、兄の大將軍・竇憲らが権を握って朝臣がみな付き従ったとき、ひとり王室に心を寄せ、豪党に仕えなかった。帝はこれを親しみ信じた。", "participants": [{"role": "時の権臣", "name": "憲", "person": "dou-xian"}, {"role": "臨朝した者", "name": "竇太后", "person": "dou-taihou"}, {"role": "評価者", "name": "帝"}], "evidence": ["zz-p06"], "links": [{"to": "zz-e08", "kind": "作用", "certainty": "文脈", "note": "帝に親しまれ信じられたことが、謀に加わる前提として書かれる。"}]},
+  {"id": "zz-e08", "person": "zheng-zhong", "kind": "事績", "layer": "本文", "summary": "竇憲の兄弟が不軌を図ると、まっさきに謀って誅した。", "note": "清河孝王慶傳は、帝が慶を使って中常侍の鄭衆に故事を求めさせたと書く（zz-a02）。序は「鄭衆得專謀禁中終除大憝」と書く（zz-a03）。", "participants": [{"role": "誅された者", "name": "憲", "person": "dou-xian"}], "date_reading": {"era": "永元", "year": 4, "certainty": "文脈", "reason": "伝に年は無い。孝和帝紀の永元四年六月の条に「竇憲濳圗弑逆庚申幸北宮詔收捕憲黨」（zz-a01）。本紀に鄭衆の名は出ない。"}, "evidence": ["zz-p07", "zz-a01", "zz-a02", "zz-a03"], "links": [{"to": "zz-e09", "kind": "経路", "note": "「以功遷大長秋」。"}, {"to": "zz-e12", "kind": "作用", "note": "「帝念衆功美」。"}]},
+  {"id": "zz-e09", "person": "zheng-zhong", "kind": "昇進", "office": "大長秋", "layer": "本文", "summary": "功によって大長秋に遷った。", "evidence": ["zz-p07"]},
+  {"id": "zz-e10", "person": "zheng-zhong", "kind": "行状", "layer": "本文", "summary": "功を記して賞を分けるたびに、多くを辞して少なく受けた。これによって常に議に与った。", "evidence": ["zz-p08"]},
+  {"id": "zz-e11", "person": "zheng-zhong", "kind": "評価", "layer": "本文", "summary": "中官（宦者）が権を用いるのは、鄭衆から始まった。", "note": "伝の地の文。序も「於是中官始盛焉」と書く。", "evidence": ["zz-p09", "zz-a03"]},
+  {"id": "zz-e12", "person": "zheng-zhong", "kind": "封爵", "office": "鄛鄉侯", "date_original": "十四年", "layer": "本文", "summary": "帝が功を思い、鄛鄉侯に封じた。食邑は千五百戸。", "participants": [{"role": "封じた者", "name": "帝"}], "date_reading": {"era": "永元", "year": 14, "certainty": "文脈", "reason": "年号が省かれている。前の記事が和帝のときで、後ろに「永初元年」が続く。和帝の年号で十四年があるのは永元だけ。"}, "evidence": ["zz-p10"]},
+  {"id": "zz-e13", "person": "zheng-zhong", "kind": "封爵", "date_original": "永初元年", "layer": "本文", "summary": "和熹皇后（鄧太后）が三百戸を益封した。", "note": "「和熹皇后」は鄧太后（皇后紀の和熹鄧皇后）と読めるが、人物にはつないでいない。", "participants": [{"role": "封じた者", "name": "和熹皇后"}], "evidence": ["zz-p11"]},
+  {"id": "zz-e14", "person": "zheng-zhong", "kind": "死", "date_original": "元初元年", "layer": "本文", "summary": "卒した。養子の閎が嗣ぎ、閎が卒して子の安が嗣ぎ、のち国は絶えた。", "participants": [{"role": "継いだ子", "name": "閎", "person": "zheng-hong-yz"}], "evidence": ["zz-p12", "zz-p13"]},
+  {"id": "zz-e15", "person": "zheng-zhong", "kind": "顕彰", "date_original": "延熹二年", "layer": "本文", "summary": "桓帝が、曾孫の石讎を關内侯に紹封した。", "note": "延熹二年は、單超ら五人の宦者が梁冀を誅して侯になった年（孝桓帝紀）。伝は理由を書かない。", "participants": [{"role": "封じた者", "name": "桓帝", "person": "huan-di"}], "evidence": ["zz-p14"]}
+ ],
+ "relations": [
+  {"id": "zz-r01", "person": "zheng-zhong", "kind": "養子", "other": "zheng-hong-yz", "layer": "本文", "evidence": ["zz-p13"]}
+ ],
+ "mentions": [
+  {"passage": "zz-a01", "name": "竇憲", "person": "dou-xian", "certainty": "明記", "reason": "孝和帝紀（巻4）の永元四年六月の条。"},
+  {"passage": "zz-a02", "name": "慶", "person": "liu-qing", "certainty": "文脈", "reason": "清河孝王慶傳の中の記事。"}
+ ],
+ "notes": [
+  {"id": "zz-q01", "kind": "考察", "person": "zheng-zhong", "title": "鄭衆伝は、官歴と一つの功だけでできている", "detail": "195 字。出自、出仕、小黄門・中常侍・鉤盾令、竇憲を誅す謀、大長秋、封侯、死と後嗣。上疏・逸話・人物評の引用は無い。推薦・辟召の記事も無い。伝の地の文は「中官用權自衆始焉」と位置づけ、序も鄭衆を「中官始盛」の起点に置く。蔡倫伝・曹騰伝と同じ長さで、どれも「何をしたから載ったか」を一つ二つの記事で示す形に見える。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["zz-e08", "zz-e11"], "evidence": ["zz-p09", "zz-a03"]},
+  {"id": "zz-q02", "kind": "未解決点", "person": "zheng-zhong", "title": "竇憲を誅す謀での鄭衆の役", "detail": "伝は「首謀誅之」、序は「專謀禁中」。清河孝王慶傳は、帝が外戚傳を求め、慶を通じて鄭衆に故事を求めさせたと書く。孝和帝紀は鄭衆の名を出さない。誰が何をしたかは、三つの記事を合わせても細かくは分からない。", "author": "AI", "status": "未着手", "next_step": "竇憲の伝（竇融列傳の附伝。底本の巻53）、丁鴻の伝を読む。", "date": "2026-12-22", "events": ["zz-e08"], "evidence": ["zz-p07", "zz-a01", "zz-a02"]}
+ ],
+ "surveys": [
+  {"person": "zheng-zhong", "topic": "孝廉", "status": "該当なし", "note": "鄭衆伝を終わりまで読んだ。宦者で、郡国の推薦の経路に乗らない。推薦・辟召の記載は無い。"}
+ ]
+}

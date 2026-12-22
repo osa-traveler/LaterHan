@@ -110,7 +110,8 @@ def page_segments(page_title: str, wikitext: str) -> List[Segment]:
     out: List[Segment] = []
     for leaf, content in SECTION_RE.findall(body):
         for line in content.split("<br>"):
-            line = line.strip()
+            # 行の途中の改行は、文字起こしで <br> が落ちたところ。底本の字ではないので除く
+            line = line.strip().replace("\n", "")
             if not line:
                 continue
             if line == "欽定四庫全書" or line.startswith("{{gap|"):

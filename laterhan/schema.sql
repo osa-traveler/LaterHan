@@ -181,6 +181,15 @@ CREATE TABLE IF NOT EXISTS note_refs (
     PRIMARY KEY (note_id, ref_kind, ref_id)
 );
 
+-- 出来事の種類の一覧と分類。events.kind はここに登録した名だけを使う（投入のときに確かめる）。
+-- 分類（grp）は見るためのまとまり。集計が頼る名（推薦・辞退・任命）は、種類のほうで持つ。
+CREATE TABLE IF NOT EXISTS event_kinds (
+    kind TEXT PRIMARY KEY,
+    grp  TEXT NOT NULL,     -- 分類（人となり、登用の入口、官歴 など）
+    seq  INTEGER NOT NULL,  -- 一覧での順
+    note TEXT               -- どういう記事に付けるか
+);
+
 -- 年号の一覧。出来事の「時」を西暦に引き当てるための別表。出来事の原文の書き方は変えない。
 -- 西暦は本文からは出ない。start_year・end_year は basis に書いた出どころによる。
 -- 根拠（era_evidence）は、本紀の改元・元年の記事。年号があったことと、改元の月日までを支える。
