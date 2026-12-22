@@ -11,6 +11,7 @@ from pathlib import Path
 from . import db
 
 VIEWER_DIR = db.ROOT / "viewer"
+PORTRAITS_DIR = db.ROOT / "portraits"
 DEFAULT_OUT = db.ROOT / "build" / "site"
 
 # 本人が死んだあとのことを書く種類。本人が生きていた証しにはしない。
@@ -109,6 +110,34 @@ def _spans(con, events: list) -> dict:
     return out
 
 
+def load_portraits(persons: set, events: set, base: Path = PORTRAITS_DIR) -> list:
+    """肖像（想像図）の一覧。史料の記録ではないので、データベースには入れず、ここで読む。"""
+    index = Path(base) / "index.json"
+    if not index.exists():
+        return []
+    records = json.loads(index.read_text(encoding="utf-8"))
+    out = []
+    for p in records["portraits"]:
+        name = p["file"]
+        if p["person"] not in persons:
+            raise db.DataError("肖像が指す人物が無い: %s" % p["person"])
+        if ".." in Path(name).parts or Path(name).is_absolute() or not (Path(base) / name).is_file():
+            raise db.DataError("肖像の絵が無い: %s" % name)
+        for key in ("style", "made_with", "basis", "imagined"):  # 作り方の分からない絵は出さない
+            if not p.get(key):
+                raise db.DataError("肖像 %s に %s が無い" % (name, key))
+        for e in p.get("related_events", []):
+            if e not in events:
+                raise db.DataError("肖像 %s が指す出来事が無い: %s" % (name, e))
+        if p.get("prompt") and p["prompt"] not in records["prompts"]:
+            raise db.DataError("肖像 %s が指す指示文が無い: %s" % (name, p["prompt"]))
+        out.append({"person": p["person"], "src": "portraits/" + name, "style": p["style"],
+                    "madeWith": p["made_with"], "receivedOn": p.get("received_on"),
+                    "prompt": records["prompts"].get(p.get("prompt")), "basis": p["basis"], "imagined": p["imagined"],
+                    "relatedEvents": p.get("related_events", []), "face": p.get("face", [0.5, 0.5, 0.5])})
+    return out
+
+
 def build(path: Path) -> dict:
     """ビューワに渡すデータ。どのビューもこれだけを読む。"""
     con = db.connect(path)
@@ -126,6 +155,7 @@ def build(path: Path) -> dict:
                         for p in con.execute("SELECT * FROM persons ORDER BY id")],
             "events": events,
             "ties": _ties(con, events),
+            "portraits": load_portraits({r["id"] for r in con.execute("SELECT id FROM persons")}, {e["id"] for e in events}),
             "tieGroups": [r["grp"] for r in con.execute("SELECT grp FROM tie_kinds GROUP BY grp ORDER BY MIN(seq)")],
             "eras": _rows(con, "SELECT id, name, start_year AS start, end_year AS end FROM eras ORDER BY seq"),
             "passages": {p["id"]: {
@@ -144,7 +174,8 @@ def to_json(data: dict) -> bytes:
 
 def write_site(path: Path, out: Path) -> None:
     """viewer/ と data.json を out に置く。前に書き出したものだけを置き換える。"""
-    data = to_json(build(path))
+    built = build(path)
+    data = to_json(built)
     out = Path(out)
     if out.exists():
         if any(out.iterdir()) and not (out / "data.json").exists():
@@ -152,12 +183,27 @@ def write_site(path: Path, out: Path) -> None:
         shutil.rmtree(out)
     shutil.copytree(VIEWER_DIR, out, ignore=shutil.ignore_patterns("*.md", ".*"))
     (out / "data.json").write_bytes(data)
+    for p in built["portraits"]:  # 一覧にある絵だけ。元の画像（originals/）は出さない
+        (out / p["src"]).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(db.ROOT / p["src"], out / p["src"])
 
 
 def make_server(path: Path, port: int) -> http.server.ThreadingHTTPServer:
+    def listed() -> set:  # 一覧にある絵だけを見せる
+        index = PORTRAITS_DIR / "index.json"
+        if not index.exists():
+            return set()
+        return {"portraits/" + p["file"] for p in json.loads(index.read_text(encoding="utf-8"))["portraits"]}
+
     class Handler(http.server.SimpleHTTPRequestHandler):
         def __init__(self, *args, **kwargs):
             super().__init__(*args, directory=str(VIEWER_DIR), **kwargs)
+
+        def translate_path(self, url):
+            name = url.split("?")[0].lstrip("/")
+            if name in listed():
+                return str(db.ROOT / name)
+            return super().translate_path(url)
 
         def do_GET(self):
             if self.path.split("?")[0] != "/data.json":

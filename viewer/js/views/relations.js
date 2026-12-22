@@ -1,6 +1,7 @@
 // 人の関係。選んだ人を中心に、つながりのある人を輪に並べる。輪は分類ごとに固まる。
 
 import { h, s, pressable, tip, hideTip } from "../dom.js";
+import { PORTRAIT_LABEL, portraitCircle, portraitThumb } from "../portrait.js";
 import { UNGROUPED, tieLine, tiesUntil } from "../data.js";
 
 const CELL = 46, STEP = 40;   // 名前 1 つの幅と、輪を重ねるときの間
@@ -70,11 +71,16 @@ export default {
       return { near, radius: far ? r2 + 2 * STEP : r1 + (rows - 1) * STEP };
     };
 
-    const node = (n, cls, action) => s("g", { class: "node " + cls, color: data.color(n.group), transform: `translate(${n.x} ${n.y})`,
+    const node = (n, cls, action) => {
+      const face = cls !== "far" && data.portrait(n.id);   // 絵のある人は、丸を顔にする
+      const r = cls === "center" ? (face ? 34 : 9) : cls === "far" ? 4 : face ? 17 : 6;
+      return s("g", { class: "node " + cls, color: data.color(n.group), transform: `translate(${n.x} ${n.y})`,
         ...pressable(`${data.name(n.id)} を中心にする`, action),
-        ...tip(() => [data.name(n.id), ...(n.list ?? []).slice(0, 5).map((t) => tieLine(data, t)), (n.list?.length ?? 0) > 5 && `ほか${n.list.length - 5}件`].filter(Boolean)) },
-      s("circle", { r: cls === "center" ? 9 : cls === "far" ? 4 : 6 }),
-      s("text", { y: cls === "center" ? 28 : 20 }, data.name(n.id)));
+        ...tip(() => [portraitThumb(data, n.id), data.name(n.id), ...(n.list ?? []).slice(0, 5).map((t) => tieLine(data, t)), (n.list?.length ?? 0) > 5 && `ほか${n.list.length - 5}件`].filter(Boolean)) },
+      s("circle", { r }),
+      face && portraitCircle(data, n.id, r - 1),
+      s("text", { y: r + (cls === "center" ? 19 : 14) }, data.name(n.id)));
+    };
 
     const draw = (state) => {
       hideTip();
@@ -115,6 +121,7 @@ export default {
         ? `${data.name(state.person)}とつながる${near.length}人${second ? `、その先の${second}人` : ""}。`
           + (state.year === null ? "" : `${state.year}年までの記録。破線は、年の分からない記録だけのつながり。`)
           + "名を押すと中心が移り、線を押すと根拠が出る。"
+          + ([state.person, ...near.map((n) => n.id)].some((id) => data.portrait(id)) ? `顔は${PORTRAIT_LABEL}。` : "")
         : `${data.name(state.person)}には、いまの絞り込みで出せるつながりが無い。`;
     };
 

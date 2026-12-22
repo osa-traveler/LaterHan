@@ -25,7 +25,7 @@ export function pressable(label, action) {
   };
 }
 
-// 吹き出し。lines は文字列の並び。
+// 吹き出し。lines は文字列か要素の並び。
 export function tip(lines) {
   const el = document.getElementById("tip");
   const place = (x, y) => {
@@ -33,7 +33,7 @@ export function tip(lines) {
     el.style.top = (y + 18 + el.offsetHeight > innerHeight ? y - el.offsetHeight - 10 : y + 18) + "px";
   };
   const show = (x, y) => {
-    el.replaceChildren(...lines().map((t) => h("p", null, t)));
+    el.replaceChildren(...lines().map((t) => (t instanceof Node ? t : h("p", null, t))));
     el.hidden = false;
     place(x, y);
   };

@@ -75,6 +75,7 @@ devlog/    作業の記録
 sources/   取ってきた底本の文字起こし（直さない）と、その出どころ
 data/      人物・根拠・出来事の記録、年号の一覧（手で書く。出どころは sources/ の引用）
 laterhan/  スキーマ、投入、照会のプログラム
+portraits/ 人物の想像図（AI生成。史料ではない）と、その作り方
 viewer/    ビューワ（素の JavaScript。ビルドは要らない）
 tools/     底本を取ってくる道具
 tests/     試験
@@ -87,6 +88,7 @@ build/     データベースと、書き出したビューワ（作り直せる
 |---|---|
 | プログラム（`laterhan/`・`viewer/`・`tools/`・`tests/`） | MIT（[LICENSE](LICENSE)） |
 | 記録と文書（`data/`・`Docs/`・`devlog/`・各 README） | CC BY 4.0（[data/LICENSE](data/LICENSE)）。使うときは「LaterHan（osa-traveler）」とこのリポジトリの場所を示す |
+| 肖像（`portraits/` の絵） | AI が描いた想像図。上の CC BY 4.0 の対象外で、使う条件はまだ決めていない（[portraits/README.md](portraits/README.md)） |
 | 取ってきた底本（`sources/`） | 対象外。出どころの条件に従う（[sources/README.md](sources/README.md)） |
 
 『後漢書』の本文そのものは著作権が切れているが、現代の校訂・句読・訳注には権利があることがある。収めるものの出どころは、入れる前に確かめる。
@@ -114,6 +116,7 @@ Mac を移すときやバックアップを取るときに、どれを残し、�
 |---|---|---|
 | まだプッシュしていないコミット、`git stash`、コミットしていない変更 | 作業の途中のもの | 戻らない。バックアップの前にプッシュするか、利用者に確かめる |
 | `Docs/concepts/` | 構想の元の文書。git で除外していて、GitHub には無い | 戻らない。`Docs/PLAN.md` に要点はあるが、元の文は残らない |
+| `portraits/originals/` | 肖像の元の画像。大きいので git で除外している | 戻らない。縮めた絵は GitHub にあるが、元の画質には戻せない |
 
 ### リポジトリの外で、あわせて残すもの
 

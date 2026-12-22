@@ -17,6 +17,7 @@ python3 -m laterhan export    # build/site/ に書き出す
 | `js/data.js` | `data.json` を番号から引ける表にする |
 | `js/yearbar.js` | 下の年の目盛り |
 | `js/panel.js` | 横の欄（記録・つながり・この年と、根拠の原文） |
+| `js/portrait.js` | 肖像（想像図）。置き方は `portraits/README.md` |
 | `js/views/` | ビュー。`index.js` に並べた順に、上の切り替えに出る |
 
 `data.json` は `laterhan/export.py` がデータベースから作る。

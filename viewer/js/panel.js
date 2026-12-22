@@ -2,6 +2,7 @@
 
 import { h } from "./dom.js";
 import { tieLine } from "./data.js";
+import { portraitFigure } from "./portrait.js";
 
 const TABS = [["events", "記録"], ["ties", "つながり"], ["year", "この年"]];
 
@@ -102,6 +103,7 @@ export function createPanel(el, { data, store }) {
     const span = p.span;
     const content = { events: eventsTab, ties: tiesTab, year: yearTab }[state.tab](state);
     el.replaceChildren(...[
+      portraitFigure(data, p.id),
       h("h2", null, p.name),
       p.names.length > 0 && h("p", { class: "meta" }, p.names.map((n) => `${n.name}（${n.kind}）`).join("、")),
       h("p", { class: "meta" }, span

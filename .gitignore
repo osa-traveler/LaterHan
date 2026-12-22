@@ -12,5 +12,8 @@ __pycache__/
 # 作り直せるデータベース
 build/
 
+# 肖像の元の画像（大きいので手元だけ）
+portraits/originals/
+
 # 構想の元の文書（手元だけ。公開しない）
 Docs/concepts/

@@ -69,6 +69,7 @@ devlog/    工作记录
 sources/   取得的底本录文（不作改动）及其来源
 data/      人物、依据、事件的记录（手工编写，引文出自 sources/）
 laterhan/  数据库结构、导入与查询程序
+portraits/ 人物想象图（AI 生成，并非史料）及其制作说明
 viewer/    浏览界面（纯 JavaScript，无需构建；人物关系、人物年表）
 tools/     取得底本的脚本
 tests/     测试
@@ -81,6 +82,7 @@ build/     数据库与导出的浏览界面（可重建，不纳入 git）
 |---|---|
 | 程序（`laterhan/`、`viewer/`、`tools/`、`tests/`） | MIT（[LICENSE](LICENSE)） |
 | 记录与文档（`data/`、`Docs/`、`devlog/`、各 README） | CC BY 4.0（[data/LICENSE](data/LICENSE)）。使用时请注明「LaterHan（osa-traveler）」及本仓库的地址 |
+| 肖像（`portraits/` 中的图像） | AI 生成的想象图；不适用上述 CC BY 4.0，使用条件尚未确定 |
 | 取得的底本（`sources/`） | 不在上述许可之内，依其来源的条件（[sources/README.md](sources/README.md)） |
 
 《后汉书》的正文本身已进入公有领域，但现代的校勘、标点、译注可能仍有权利。收入本仓库的材料，都先确认来源。

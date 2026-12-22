@@ -69,6 +69,7 @@ devlog/    work log
 sources/   transcriptions of the base text as retrieved (never edited), with their provenance
 data/      records of people, passages and events (written by hand; quotations come from sources/)
 laterhan/  schema, loader and query commands
+portraits/ imagined portraits of people (AI-generated, not historical sources) and how each was made
 viewer/    viewer in plain JavaScript, no build step (relations between people; timeline of people)
 tools/     script that fetches the base text
 tests/     tests
@@ -81,6 +82,7 @@ build/     database and exported viewer (rebuildable; not in git)
 |---|---|
 | Programs (`laterhan/`, `viewer/`, `tools/`, `tests/`) | MIT ([LICENSE](LICENSE)) |
 | Records and documents (`data/`, `Docs/`, `devlog/`, READMEs) | CC BY 4.0 ([data/LICENSE](data/LICENSE)). Credit "LaterHan (osa-traveler)" and give the location of this repository |
+| Portraits (images in `portraits/`) | AI-generated imagined portraits; not covered by CC BY 4.0, terms of reuse not yet decided |
 | Retrieved base text (`sources/`) | Not covered. It follows the terms of its origin ([sources/README.md](sources/README.md)) |
 
 The text of the *Hou Hanshu* itself is in the public domain, but modern collations, punctuation and annotated translations may carry rights. The provenance of anything added here is checked before it goes in.

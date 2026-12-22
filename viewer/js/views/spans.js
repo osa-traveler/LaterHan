@@ -2,6 +2,7 @@
 // 棒は生涯ではない。生まれた年は出さず、記録の最初と最後（没年が分かれば没年）の間だけを描く。
 
 import { h, s, pressable, tip } from "../dom.js";
+import { portraitThumb } from "../portrait.js";
 
 const ROW = 22, LEFT = 96, RIGHT = 20, HEAD = 26;
 
@@ -42,7 +43,7 @@ export default {
           const { first, last, years, death } = p.span;
           const cls = ["row", state.year !== null && (covers(p) ? "in" : "out"), p.id === state.person && "selected"].filter(Boolean).join(" ");
           return s("g", { class: cls, ...pressable(`${p.name} ${first}〜${last}年`, () => store.set({ person: p.id })),
-              ...tip(() => [p.name, `記録に出る年：${first}〜${last}年（${years.length}か年）`, death ? `没年：${death.year}年` : "没年の分かる記事は無い"]) },
+              ...tip(() => [portraitThumb(data, p.id), p.name, `記録に出る年：${first}〜${last}年（${years.length}か年）`, death ? `没年：${death.year}年` : "没年の分かる記事は無い"].filter(Boolean)) },
             s("rect", { class: "bg", x: 0, y: y - ROW / 2, width, height: ROW }),
             s("text", { x: 12, y: y + 4 }, p.name),
             s("line", { class: "bar", x1: x(first), x2: x(last), y1: y, y2: y }),

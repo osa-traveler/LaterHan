@@ -28,6 +28,9 @@ export function indexData(raw) {
     }
   }
 
+  const portraits = new Map();   // 人物 → 肖像（一覧で先のもの）
+  for (const p of raw.portraits) if (!portraits.has(p.person)) portraits.set(p.person, p);
+
   const groups = raw.tieGroups;
   const colors = new Map(groups.map((g, i) => [g, g === UNGROUPED || i > 6 ? "var(--g0)" : `var(--g${i + 1})`]));
   const years = [...byYear.keys()];
@@ -39,6 +42,7 @@ export function indexData(raw) {
     name: (id) => persons.get(id)?.name ?? id,
     event: (id) => events.get(id),
     passage: (id) => raw.passages[id],
+    portrait: (id) => portraits.get(id),
     ownEvents: (id) => own.get(id) ?? [],
     appearances: (id) => appears.get(id) ?? [],
     eventsIn: (year) => byYear.get(year) ?? [],

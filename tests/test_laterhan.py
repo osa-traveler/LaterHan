@@ -543,6 +543,27 @@ class DatabaseTest(unittest.TestCase):
             if span and span["death"]:
                 self.assertEqual(span["last"], span["death"]["year"])
 
+    def test_portraits(self):
+        data = export.build(self.path)
+        self.assertIn("yang-biao", {p["person"] for p in data["portraits"]})
+        out = Path(self.tmp.name) / "site-portraits"
+        export.write_site(self.path, out)
+        written = {str(f.relative_to(out)) for f in (out / "portraits").rglob("*") if f.is_file()}
+        self.assertEqual(written, {p["src"] for p in data["portraits"]})  # 元の画像は出さない
+        # 絵は史料ではない。指す先の無いもの、作り方の書かれていないものは止める
+        base = Path(self.tmp.name) / "portraits"
+        base.mkdir()
+        (base / "a.jpg").write_bytes(b"x")
+        good = {"person": "p", "file": "a.jpg", "style": "水墨", "made_with": "x", "basis": "x", "imagined": "x"}
+        for change, ok in (({}, True), ({"person": "q"}, False), ({"file": "b.jpg"}, False), ({"file": "../a.jpg"}, False),
+                           ({"basis": ""}, False), ({"related_events": ["e9"]}, False), ({"prompt": "無い"}, False)):
+            (base / "index.json").write_text(json.dumps({"prompts": {}, "portraits": [dict(good, **change)]}), encoding="utf-8")
+            if ok:
+                self.assertEqual(len(export.load_portraits({"p"}, {"e1"}, base)), 1)
+            else:
+                with self.assertRaises(db.DataError):
+                    export.load_portraits({"p"}, {"e1"}, base)
+
     def test_export_writes_site(self):
         out = Path(self.tmp.name) / "site"
         export.write_site(self.path, out)
