@@ -71,7 +71,7 @@ data/      人物、依据、事件的记录（手工编写，引文出自 sourc
 laterhan/  数据库结构、导入与查询程序
 portraits/ 人物想象图（AI 生成，并非史料）及其制作说明
 viewer/    浏览界面（纯 JavaScript，无需构建；人物关系、人物年表）
-tools/     取得底本的脚本
+tools/     取得底本的脚本，以及制作想象肖像的脚本
 tests/     测试
 build/     数据库与导出的浏览界面（可重建，不纳入 git）
 ```

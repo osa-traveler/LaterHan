@@ -9,8 +9,14 @@
 | `index.json` | 絵の一覧。ここに書いた絵だけが、ビューワに出る |
 | `<人物の番号>/<画風>.jpg` | 公開する絵。長い辺 1000px まで、200KB ほどまで |
 | `originals/` | 元の画像。大きいので git に入れない（手元だけ） |
+| `originals/drafts/` | 描いた案と、その指示文（`<人物の番号>-<n>`）。登録したあとは消してよい |
+| `prompt-common.txt` | 画風と、どの人にも共通の指示。道具が、人物ごとの指示の前に付ける |
 
 標準の画風は水墨。並べたときに揃うよう、同じ人に何枚あっても、一覧で先に書いた 1 枚を出す。
+
+## 作り方
+
+Claude Code で「〇〇の肖像を作って」と頼む（スキル `.claude/skills/portrait/`）。描くのは ChatGPT のアプリに入っている Codex で、ChatGPT にログインした Mac が要る。道具だけを使うときは `python3 tools/portrait.py --help`。
 
 ## `index.json` の項目
 

@@ -34,7 +34,7 @@ python3 -m unittest discover -s tests -t .
 - 底本を取る：`python3 tools/fetch_wikisource.py <巻…>`（ネットが要る）。取った巻は README の「取ってきた場所」と取り直しのコマンドにも書く。
 - 考察・推測は記録に混ぜず、メモ（`notes`）に書く。利用者の推測は「だれの考えか」を利用者にする。本文を覚えで書かない。
 
-- 肖像（想像図）の足し方は `portraits/README.md`。史料の記録と混ぜない。
+- 肖像（想像図）は、スキル `portrait`（`.claude/skills/portrait/`）で足す。決まりは `portraits/README.md`。史料の記録と混ぜない。
 
 ## 途中のこと・次の候補
 

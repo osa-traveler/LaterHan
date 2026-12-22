@@ -71,7 +71,7 @@ data/      records of people, passages and events (written by hand; quotations c
 laterhan/  schema, loader and query commands
 portraits/ imagined portraits of people (AI-generated, not historical sources) and how each was made
 viewer/    viewer in plain JavaScript, no build step (relations between people; timeline of people)
-tools/     script that fetches the base text
+tools/     scripts that fetch the base text and make the imagined portraits
 tests/     tests
 build/     database and exported viewer (rebuildable; not in git)
 ```
