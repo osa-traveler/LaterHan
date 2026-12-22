@@ -1,0 +1,48 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 97, "juan_common": "67", "biography": "何顒傳"},
+ "passages": [
+  {"id": "hx-p01", "layer": "本文", "quote": "何顒字伯求南陽襄鄉人也少逰學洛陽顒雖後進而郭林宗賈偉節等與之相好顯名太學"},
+  {"id": "hx-p02", "layer": "本文", "quote": "友人虞偉髙有父讐未報而篤病將終顒往𠉀之偉髙泣而訴顒感其義為復讐以頭醊其墓"},
+  {"id": "hx-p03", "layer": "本文", "quote": "及陳蕃李膺之敗顒以與蕃膺善遂為宦官所陷乃變姓名亡匿汝南間所至皆親其豪傑有聲荆豫之域"},
+  {"id": "hx-p04", "layer": "本文", "quote": "袁紹慕之私與往來結為奔走之友是時黨事起天下多離其難顒常私入洛陽從紹計議"},
+  {"id": "hx-p05", "layer": "本文", "quote": "其窮困閉戹者為求援救以濟其患有被掩捕者則廣設權計使得逃隠全免者甚衆"},
+  {"id": "hx-p06", "layer": "本文", "quote": "及黨錮觧顒辟司空府每三府㑹議莫不推顒之長累遷"},
+  {"id": "hx-p07", "layer": "本文", "quote": "及董卓秉政逼顒以為長史託疾不就"},
+  {"id": "hx-p08", "layer": "本文", "quote": "乃與司空荀爽司徒王允等共謀卓㑹爽薨顒以它事為卓所繫憂憤而卒"},
+  {"id": "hx-p09", "layer": "本文", "quote": "初顒見曹操歎曰漢家將亡安天下者必此人也操以是嘉之"},
+  {"id": "hx-p10", "layer": "本文", "quote": "嘗稱潁川荀彧王佐之噐及彧為尚書令遣人西迎叔父爽并致顒屍而𦵏之爽之冡傍"},
+  {"id": "hx-a01", "layer": "本文", "juan": 9, "juan_common": "9", "biography": null, "quote": "夏五月司空荀爽薨"},
+  {"id": "hx-a02", "layer": "本文", "juan": 8, "juan_common": "8", "biography": null, "quote": "壬子大赦天下黨人還諸徙者唯張角不赦"},
+  {"id": "hx-a03", "layer": "本文", "juan": 99, "juan_common": "69", "biography": "何進傳", "quote": "用其從弟虎賁中郎將術亦尚氣侠故並厚待之因復博徴智謀之士龎紀何顒荀攸等與同腹心"}
+ ],
+ "events": [
+  {"id": "hx-e01", "person": "he-yong", "kind": "出自", "layer": "本文", "summary": "字は伯求。南陽襄鄉の人。", "evidence": ["hx-p01"]},
+  {"id": "hx-e02", "person": "he-yong", "kind": "学業", "layer": "本文", "summary": "若くして洛陽に遊学し、後輩でありながら郭林宗・賈偉節らに親しまれ、太學に名が顕れた。", "participants": [{"role": "友", "name": "郭林宗", "person": "guo-linzong"}, {"role": "友", "name": "賈偉節", "person": "jia-weijie"}], "evidence": ["hx-p01"]},
+  {"id": "hx-e03", "person": "he-yong", "kind": "逸話", "layer": "本文", "summary": "友の虞偉髙が、父の讐を報いないまま死のうとして泣いて訴えた。何顒は義に感じて讐を討ち、その首を墓に供えて祭った。", "participants": [{"role": "友", "name": "虞偉髙", "person": "yu-weigao"}], "evidence": ["hx-p02"]},
+  {"id": "hx-e04", "person": "he-yong", "kind": "亡命", "date_original": "及陳蕃李膺之敗", "layer": "本文", "summary": "陳蕃・李膺が敗れると、二人と親しかったために宦官に陥れられ、姓名を変えて汝南のあたりに隠れた。行く先々で豪傑と親しみ、荆・豫の地に名が聞こえた。", "participants": [{"role": "親しかった者", "name": "陳蕃", "person": "chen-fan"}, {"role": "親しかった者", "name": "李膺", "person": "li-ying"}], "evidence": ["hx-p03"], "links": [{"to": "hx-e05", "kind": "作用"}]},
+  {"id": "hx-e05", "person": "he-yong", "kind": "交友", "layer": "本文", "summary": "袁紹が慕い、ひそかに往き来して「奔走の友」となった。何顒はしばしばひそかに洛陽に入り、袁紹と計った。", "participants": [{"role": "友", "name": "袁紹", "person": "yuan-shao"}], "evidence": ["hx-p04"], "links": [{"to": "hx-e06", "kind": "経路"}]},
+  {"id": "hx-e06", "person": "he-yong", "kind": "救済", "layer": "本文", "summary": "追い詰められた者のために援けを求め、捕えられそうな者には計を設けて逃がした。免れた者は多かった。", "participants": [{"role": "救われた者", "name": "被掩捕者"}], "evidence": ["hx-p05"]},
+  {"id": "hx-e07", "person": "he-yong", "kind": "辟召", "institution": "司空府", "date_original": "及黨錮觧", "date_reading": {"era": "中平", "year": 1, "certainty": "推定", "reason": "孝靈帝紀の中平元年三月の条に「大赦天下黨人」。伝はその後としか書かない。"}, "layer": "本文", "count_status": "1件", "summary": "黨錮が解けて、司空府に辟された。", "evidence": ["hx-p06", "hx-a02"]},
+  {"id": "hx-e08", "person": "he-yong", "kind": "評価", "layer": "本文", "summary": "三府の会議では、みな何顒の長所を推した。", "participants": [{"role": "評価者", "name": "三府"}], "evidence": ["hx-p06"]},
+  {"id": "hx-e09", "person": "he-yong", "kind": "任用", "layer": "本文", "summary": "大將軍の何進が智謀の士を集め、龎紀・荀攸らとともに腹心とした。", "note": "何進伝。何顒伝には書かれない。", "participants": [{"role": "用いた者", "name": "何進", "person": "he-jin", "implied": true}, {"role": "ともに用いられた者", "name": "荀攸", "person": "xun-you"}], "evidence": ["hx-a03"]},
+  {"id": "hx-e10", "person": "he-yong", "kind": "任命", "office": "長史", "layer": "本文", "summary": "董卓が政を執り、長史になるよう逼った。", "participants": [{"role": "命じた者", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["hx-p07"]},
+  {"id": "hx-e11", "person": "he-yong", "kind": "辞退", "layer": "本文", "summary": "病と言って就かなかった。", "evidence": ["hx-p07"], "links": [{"to": "hx-e10", "kind": "応答"}]},
+  {"id": "hx-e12", "person": "he-yong", "kind": "事件", "date_original": "㑹爽薨", "date_reading": {"era": "初平", "year": 1, "certainty": "文脈", "reason": "孝獻帝紀の初平元年に「夏五月司空荀爽薨」。"}, "layer": "本文", "summary": "司空の荀爽・司徒の王允らと、ともに董卓を除くことを謀った。荀爽が薨じ、何顒は別の件で董卓に繋がれた。", "participants": [{"role": "共同者", "name": "荀爽", "person": "xun-shuang"}, {"role": "共同者", "name": "王允", "person": "wang-yun"}, {"role": "繋いだ者", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の「董卓」。"}], "evidence": ["hx-p08", "hx-a01"], "links": [{"to": "hx-e13", "kind": "作用"}]},
+  {"id": "hx-e13", "person": "he-yong", "kind": "死", "layer": "本文", "summary": "憂え憤って卒した。", "evidence": ["hx-p08"]},
+  {"id": "hx-e14", "person": "he-yong", "kind": "人物評", "date_original": "初", "layer": "本文", "summary": "曹操を見て、「漢の家は亡びようとしている。天下を安んじるのは必ずこの人だ」と嘆じた。曹操はこれを喜んだ。", "participants": [{"role": "評された者", "name": "曹操", "person": "cao-cao"}], "evidence": ["hx-p09"]},
+  {"id": "hx-e15", "person": "he-yong", "kind": "人物評", "date_original": "嘗", "layer": "本文", "summary": "潁川の荀彧を「王佐の器」と称えた。", "participants": [{"role": "評された者", "name": "荀彧", "person": "xun-yu"}], "evidence": ["hx-p10"], "links": [{"to": "hx-e16", "kind": "作用", "certainty": "文脈"}]},
+  {"id": "hx-e16", "person": "he-yong", "kind": "葬送", "layer": "本文", "summary": "荀彧が尚書令になると、人をやって叔父の荀爽の亡骸を西から迎え、何顒の尸も引き取って、荀爽の塚のそばに葬った。", "participants": [{"role": "葬った者", "name": "荀彧", "person": "xun-yu"}], "evidence": ["hx-p10"]}
+ ],
+ "relations": [
+  {"id": "hx-r01", "person": "he-yong", "kind": "友人", "other": "yuan-shao", "layer": "本文", "note": "「奔走之友」。", "evidence": ["hx-p04"]},
+  {"id": "hx-r02", "person": "he-yong", "kind": "友人", "other": "chen-fan", "layer": "本文", "note": "「與蕃膺善」。", "evidence": ["hx-p03"]},
+  {"id": "hx-r03", "person": "he-yong", "kind": "友人", "other": "li-ying", "layer": "本文", "note": "「與蕃膺善」。", "evidence": ["hx-p03"]}
+ ],
+ "notes": [
+  {"id": "hx-q01", "kind": "考察", "person": "he-yong", "persons": ["chen-fan", "li-ying", "yuan-shao", "he-jin", "wang-yun", "cao-cao", "xun-yu", "fa-zhen"], "title": "何顒は、陳蕃から曹操までを知る人", "detail": "陳蕃・李膺と親しく、敗れて袁紹と結び、何進の腹心となり、王允・荀爽と董卓を謀り、曹操と荀彧を評した。四つの企て（168 年の陳蕃・竇武は親しい側として、党人の救い出し、189 年の何進・袁紹、董卓の謀）の近くに、一人で続けている。推薦の記事は無く、人を見る力は「評」として書かれる。評された二人は、のちに帝を迎える側に立つ。法眞が胡廣を見いだす話（hg-e05）が孝廉につながるのと違い、何顒の評は官につながらない。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["hx-e04", "hx-e05", "hx-e09", "hx-e12", "hx-e14", "hx-e15"], "evidence": ["hx-p03", "hx-p04", "hx-p08", "hx-p09", "hx-p10", "hx-a03"]}
+ ],
+ "surveys": [
+  {"person": "he-yong", "topic": "孝廉", "status": "記載なし", "note": "何顒伝を終わりまで読んだ。孝廉の記載は無い。司空府の辟がある。"}
+ ]
+}

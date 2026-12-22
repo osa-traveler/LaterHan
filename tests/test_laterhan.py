@@ -464,6 +464,15 @@ class DatabaseTest(unittest.TestCase):
         # 趙宣と戴良のメモは、どちらの人物からも引ける
         self.assertIn("cf-q04", self.run_cli("notes", "戴良", "--brief"))
 
+    def test_he_yong_he_jin_wang_yun(self):
+        self.assertEqual(cli.outcome(self.con, "wy-e10"), "就任")
+        # 陳蕃が弁護した太守と、王允が仕えた太守は同じ人
+        who = self.con.execute("SELECT person_id FROM event_participants WHERE event_id IN ('cf-e40', 'wy-e05') "
+                               "AND name = '劉瓆'").fetchall()
+        self.assertEqual([r[0] for r in who], ["liu-zhi-tw"] * 2)
+        # 何顒は、挙げる側ではなく評する側に出る
+        self.assertIn("荀彧", self.run_cli("timeline", "何顒", "--brief"))
+
     def test_note_at_end_of_biography_belongs_to_it(self):
         # 伝の末の字に付く注は、次の伝の見出しの位置と重なるが、前の伝のもの
         p = {"id": "x", "layer": "注", "quote": "君公明易為郎"}
