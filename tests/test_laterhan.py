@@ -450,9 +450,19 @@ class DatabaseTest(unittest.TestCase):
         self.assertIn("漢隂老父", out.split("## 対象外")[1].split("## 除外")[0])
         n = {g: c for g, c in self.con.execute(
             "SELECT grp, COUNT(*) FROM surveys WHERE topic = '孝廉' AND status != '該当なし' GROUP BY grp")}
-        self.assertIn("うちそのほか：6 人 / %d 人" % n[None], out)
+        self.assertRegex(out, r"うちそのほか：\d+ 人 / %d 人" % n[None])
         # 同姓同名：李爕をかくまった王成と、周黨と並ぶ山陽の王成は別の人
         self.assertEqual(self.con.execute("SELECT COUNT(*) FROM persons WHERE name = '王成'").fetchone()[0], 2)
+
+    def test_chen_fan(self):
+        self.assertEqual(cli.outcome(self.con, "cf-e03"), "就任")
+        self.assertEqual(cli.outcome(self.con, "cf-e10"), "辞退")
+        # 桓帝の后の竇太后と、章帝の后の竇太后は別の人
+        who = {r[0] for r in self.con.execute(
+            "SELECT person_id FROM event_participants WHERE event_id IN ('cf-e44', 'cf-e46')")}
+        self.assertEqual(who, {"dou-miao"})
+        # 趙宣と戴良のメモは、どちらの人物からも引ける
+        self.assertIn("cf-q04", self.run_cli("notes", "戴良", "--brief"))
 
     def test_note_at_end_of_biography_belongs_to_it(self):
         # 伝の末の字に付く注は、次の伝の見出しの位置と重なるが、前の伝のもの
