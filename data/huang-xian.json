@@ -1,0 +1,41 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "83", "juan_common": "53", "biography": "黃憲傳"},
+ "passages": [
+  {"id": "hxn-p01", "layer": "本文", "quote": "黃憲字叔度汝南愼陽人也世貧賤父為牛醫"},
+  {"id": "hxn-p02", "layer": "本文", "quote": "潁川荀淑至愼陽遇憲於逆旅時年十四淑竦然異之揖與語移日不能去謂憲曰子吾之師表也"},
+  {"id": "hxn-p03", "layer": "本文", "quote": "既而前至袁閎所未及勞問逆曰子國有顏子寧識之乎閎曰見吾叔度邪"},
+  {"id": "hxn-p04", "layer": "本文", "quote": "同郡戴良才高倨慠而見憲未嘗不正容及歸罔然若有失也其母問曰汝復從牛醫兒來邪"},
+  {"id": "hxn-p05", "layer": "本文", "quote": "瞻之在前忽焉在後固難得而測矣"},
+  {"id": "hxn-p06", "layer": "本文", "quote": "陳蕃周舉常相謂曰時月之間不見黄生則鄙吝之萌復存乎心及蕃為三公臨朝歎曰叔度若在吾不敢先佩印綬矣"},
+  {"id": "hxn-p07", "layer": "本文", "quote": "叔度汪汪若千頃陂澄之不清淆之不濁不可量也"},
+  {"id": "hxn-p08", "layer": "本文", "quote": "郭林宗少游汝南先過袁閎不宿而退進往從憲累日方還"},
+  {"id": "hxn-p09", "layer": "本文", "quote": "太守王龔在郡禮進賢達多所降致卒不能屈憲"},
+  {"id": "hxn-p10", "layer": "本文", "quote": "憲初舉孝㢘又辟公府友人勸其仕憲亦不拒之暫到京師而還竟無所就"},
+  {"id": "hxn-p11", "layer": "本文", "quote": "年四十八終天下號曰徴君"},
+  {"id": "hxn-p12", "layer": "本文", "quote": "論曰黃憲言論風㫖無所傳聞然士君子見之者靡不服深逺去玼吝"},
+  {"id": "hxn-p13", "layer": "本文", "quote": "余曾祖穆侯以為憲隤然其處順淵乎其似道"},
+  {"id": "hxn-a01", "layer": "本文", "juan": 86, "juan_common": "56", "biography": "王龔傳", "quote": "閬字奉高數辭公府之命不脩異操而致名當時"},
+  {"id": "hxn-a02", "layer": "本文", "juan": 98, "juan_common": "68", "biography": "郭太𫝊", "quote": "初太始至南州過袁奉高不宿而去從叔度累日不去"}
+ ],
+ "events": [
+  {"id": "hxn-e01", "person": "huang-xian", "kind": "出自", "layer": "本文", "summary": "字は叔度、汝南愼陽の人。代々貧しく賤しく、父は牛醫。", "evidence": ["hxn-p01"]},
+  {"id": "hxn-e02", "person": "huang-xian", "kind": "発見", "date_original": "時年十四", "layer": "本文", "summary": "十四歳のとき、荀淑が旅の宿で会い、竦然として異とし、日が移るまで去れなかった。「子は、わたしの師表だ」と言った。", "participants": [{"role": "発見者", "name": "荀淑", "person": "xun-shu"}], "evidence": ["hxn-p02"]},
+  {"id": "hxn-e03", "person": "huang-xian", "kind": "人物評", "layer": "本文", "summary": "淑は袁閎のもとへ行き、挨拶もしないうちに「あなたの国に顔子がいる。知っているか」と言った。閎は「わが叔度に会ったか」と答えた。", "participants": [{"role": "評価者", "name": "閎", "person": "yuan-hong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hxn-p03"], "links": [{"to": "hxn-e02", "kind": "経路"}]},
+  {"id": "hxn-e04", "person": "huang-xian", "kind": "人物評", "layer": "本文", "summary": "才を恃む戴良も、憲に会うと容を正し、帰れば何かを失ったようだった。母に「また牛醫の子のところから来たのか」と問われ、「前にあると見れば、たちまち後ろにある。測りがたい」と答えた。", "participants": [{"role": "評価者", "name": "戴良", "person": "dai-liang"}], "evidence": ["hxn-p04", "hxn-p05"]},
+  {"id": "hxn-e05", "person": "huang-xian", "kind": "人物評", "layer": "本文", "summary": "陳蕃と周舉は「しばらく黄生に会わないと、鄙吝の芽がまた心に生じる」と言い合った。蕃は三公になると、朝で「叔度がいれば、わたしは先に印綬を佩びられない」と嘆いた。", "participants": [{"role": "評価者", "name": "陳蕃", "person": "chen-fan"}, {"role": "評価者", "name": "周舉", "person": "zhou-ju"}], "evidence": ["hxn-p06"]},
+  {"id": "hxn-e06", "person": "huang-xian", "kind": "人物評", "layer": "本文", "summary": "郭林宗は、日を重ねて憲のもとにとどまり、「叔度は汪汪として千頃の陂のよう。澄ましても清まず、乱しても濁らない。量れない」と言った。", "participants": [{"role": "評価者", "name": "郭林宗", "person": "guo-linzong"}], "evidence": ["hxn-p07", "hxn-p08"]},
+  {"id": "hxn-e07", "person": "huang-xian", "kind": "辞退", "layer": "本文", "summary": "太守の王龔は、郡で賢達を礼して多くを降し致したが、憲は屈しなかった。", "participants": [{"role": "招いた者", "name": "王龔", "person": "wang-gong"}], "evidence": ["hxn-p09"]},
+  {"id": "hxn-e08", "person": "huang-xian", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["hxn-p10"]},
+  {"id": "hxn-e09", "person": "huang-xian", "kind": "辞退", "layer": "本文", "summary": "公府にも辟された。友が仕えるよう勧めると、拒みもせず、しばらく京師に行って還り、ついに就くところがなかった。", "evidence": ["hxn-p10"], "links": [{"to": "hxn-e08", "kind": "応答"}]},
+  {"id": "hxn-e10", "person": "huang-xian", "kind": "死", "layer": "本文", "summary": "四十八歳。天下は「徴君」と号した。", "evidence": ["hxn-p11"]},
+  {"id": "hxn-e11", "person": "huang-xian", "kind": "評価", "layer": "本文", "summary": "范曄の論：黄憲の言論は伝わらない。だが会った士君子は深遠に服し、玼吝を去った。曾祖の穆侯は「隤然として順に処り、淵として道に似る」とした。", "evidence": ["hxn-p12", "hxn-p13"]}
+ ],
+ "notes": [
+  {"id": "hxn-q01", "kind": "考察", "person": "huang-xian", "persons": ["xun-shu", "yuan-hong", "dai-liang", "chen-fan", "guo-linzong"], "title": "何も残さなかった人の名声", "detail": "黄憲の伝には、本人の言葉が一つも無い。残るのは、荀淑・袁閎・戴良・陳蕃・周舉・郭林宗という、名のある人びとが口をそろえた評だけである。牛醫の子で、官にも就かず、書いたものも無い。評が評を呼ぶ形で名が立つ、この時代の人物評の力を、いちばん純粋に見せる伝と読める。范曄自身が、言論は伝わらないと断っている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["hxn-p12"]},
+  {"id": "hxn-q02", "kind": "未解決点", "person": "huang-xian", "persons": ["yuan-hong", "yuan-lang", "guo-linzong"], "title": "「奉高」は袁閎か、袁閬か", "detail": "黄憲伝は、郭林宗が「袁閎」を過ぎて宿らず、「奉高の器」と評したと書く。王龔伝は、功曹の袁閬の字を奉高とする。郭太伝は「袁奉高」とだけ書く。黄憲伝の「袁閎」は「袁閬」の誤りかもしれない。荀淑が訪ねた「袁閎」も同じか、別に確かめる要がある。底本のまま置く。", "author": "AI", "status": "未着手", "next_step": "影印と、ほかの版・世説新語の本文を見る。", "date": "2026-12-23", "evidence": ["hxn-p08", "hxn-a01", "hxn-a02"]}
+ ],
+ "surveys": [
+  {"person": "huang-xian", "topic": "孝廉", "status": "記載あり", "note": "黄憲伝と論を終わりまで読んだ。孝廉に挙げられ、京師に行って還り、就かなかった。"}
+ ]
+}

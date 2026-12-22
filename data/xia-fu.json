@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "夏馥傳"},
+ "passages": [
+  {"id": "xfu-p01", "layer": "本文", "quote": "夏馥字子治陳留圉人也少為書生言行質直"},
+  {"id": "xfu-p02", "layer": "本文", "quote": "同縣髙氏蔡氏並皆富殖郡人畏而事之唯馥比門不與交通由是為豪姓所仇"},
+  {"id": "xfu-p03", "layer": "本文", "quote": "桓帝初舉直言不就"},
+  {"id": "xfu-p04", "layer": "本文", "quote": "以聲名為中官所憚遂與范滂張儉等俱被誣陷詔下州郡捕為黨魁"},
+  {"id": "xfu-p05", "layer": "本文", "quote": "及儉等亡命經歴之處皆被收考辭所連引布徧天下馥乃頓足而歎曰孽自已作空汙良善一人逃死禍及萬家何以生為"},
+  {"id": "xfu-p06", "layer": "本文", "quote": "乃自剪須變形入林慮山中隠匿姓名為冶家傭親突煙炭形貎毁瘁積二三年人無知者"},
+  {"id": "xfu-p07", "layer": "本文", "quote": "後馥弟静乗車馬載縑帛追之於湼陽市中遇馥不識聞其言聲乃覺而拜之"},
+  {"id": "xfu-p08", "layer": "本文", "quote": "弟奈何載物相求是以禍見追也明旦别去"},
+  {"id": "xfu-p09", "layer": "本文", "quote": "黨禁未觧而卒"}
+ ],
+ "events": [
+  {"id": "xfu-e01", "person": "xia-fu", "kind": "出自", "layer": "本文", "summary": "字は子治、陳留圉の人。若くして書生となり、言行は質直だった。", "evidence": ["xfu-p01"]},
+  {"id": "xfu-e02", "person": "xia-fu", "kind": "行状", "layer": "本文", "summary": "県の富豪の高氏・蔡氏を郡の人は畏れて仕えたが、馥だけは門を並べて交わらず、豪姓に仇とされた。", "evidence": ["xfu-p02"]},
+  {"id": "xfu-e03", "person": "xia-fu", "kind": "推薦", "category": "直言", "date_original": "桓帝初", "layer": "本文", "count_status": "1件", "summary": "桓帝の初め、直言に挙げられた。", "evidence": ["xfu-p03"]},
+  {"id": "xfu-e04", "person": "xia-fu", "kind": "辞退", "layer": "本文", "summary": "直言に就かなかった。", "evidence": ["xfu-p03"], "links": [{"to": "xfu-e03", "kind": "応答"}]},
+  {"id": "xfu-e05", "person": "xia-fu", "kind": "誣告", "layer": "本文", "summary": "時の官と交わらないのに、名声で中官に憚られ、范滂・張儉らとともに誣いられ、党魁として捕縛の詔が下った。", "participants": [{"role": "ともに弾劾された者", "name": "范滂", "person": "fan-pang"}, {"role": "ともに弾劾された者", "name": "張儉", "person": "zhang-jian"}], "evidence": ["xfu-p04"], "links": [{"to": "xfu-e07", "kind": "作用"}]},
+  {"id": "xfu-e06", "person": "xia-fu", "kind": "批判", "layer": "本文", "summary": "張儉らが逃げ、通った先がみな取り調べられると、足を踏み鳴らして「自分の作った孽で良善を汚す。一人が死を逃れて、禍いは万家に及ぶ。何のために生きるのか」と嘆いた。", "participants": [{"role": "評された者", "name": "儉", "person": "zhang-jian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xfu-p05"]},
+  {"id": "xfu-e07", "person": "xia-fu", "kind": "亡命", "layer": "本文", "summary": "自ら鬚を剪って姿を変え、林慮山に入り、姓名を隠して冶家の傭人となった。煙と炭に親しみ、形も貌もやつれ、二、三年、知る者がなかった。", "evidence": ["xfu-p06"]},
+  {"id": "xfu-e08", "person": "xia-fu", "kind": "逸話", "layer": "本文", "summary": "弟の靜が車に絹を載せて追い、湼陽の市で会ったが見分けられず、声を聞いて拝した。馥は避けて語らず、夜中にひそかに「道を守り悪をにくんで権宦に陥れられた。なぜ物を載せて禍いを求めてくるのか」と言い、明け方に別れた。", "participants": [{"role": "弟", "name": "静"}], "evidence": ["xfu-p07", "xfu-p08"]},
+  {"id": "xfu-e09", "person": "xia-fu", "kind": "死", "layer": "本文", "summary": "党禁が解ける前に死んだ。", "note": "黨禁が解けたのは中平元年（張儉傳）。", "evidence": ["xfu-p09"]}
+ ],
+ "surveys": [
+  {"person": "xia-fu", "topic": "孝廉", "status": "記載なし", "note": "夏馥伝を終わりまで読んだ。直言に挙げられて就かなかった。孝廉の記事は無い。"}
+ ]
+}

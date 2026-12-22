@@ -1,0 +1,61 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "81", "juan_common": "51", "biography": "橋𤣥傳"},
+ "passages": [
+  {"id": "qxn-p01", "layer": "本文", "quote": "橋𤣥字公祖梁國睢陽人也七世祖仁從同郡戴徳學著禮記章句四十九篇號曰橋君學"},
+  {"id": "qxn-p02", "layer": "本文", "quote": "祖父基廣陵太守父肅東萊太守"},
+  {"id": "qxn-p03", "layer": "本文", "quote": "𤣥謁景因伏地言陳相羊昌罪惡乞為部陳從事窮案其姦"},
+  {"id": "qxn-p04", "layer": "本文", "quote": "昌素為大将軍梁冀所厚冀為馳檄救之景承㫖召𤣥𤣥還檄不發案之益急昌坐檻車徵𤣥由是著名"},
+  {"id": "qxn-p05", "layer": "本文", "quote": "舉孝廉補洛陽左尉"},
+  {"id": "qxn-p06", "layer": "本文", "quote": "舉孝廉補洛陽左尉時梁不疑為河南尹𤣥以公事當詣府受對耻為所辱棄官還鄉里"},
+  {"id": "qxn-p07", "layer": "本文", "quote": "後四遷為齊相坐事為城旦刑竟徵再遷上谷太守又為漢陽太守"},
+  {"id": "qxn-p08", "layer": "本文", "quote": "時上邽令皇甫禎有臧罪𤣥収考髠笞死于冀市一境皆震"},
+  {"id": "qxn-p09", "layer": "本文", "quote": "郡人上邽姜岐守道隐居名聞西州𤣥召以為吏稱疾不就𤣥怒𠡠督郵尹益逼致之曰岐若不至趣嫁其母"},
+  {"id": "qxn-p10", "layer": "本文", "quote": "郡内士大夫亦競往諫𤣥乃止時頗以為譏"},
+  {"id": "qxn-p11", "layer": "本文", "quote": "桓帝末鮮卑南匈奴及高句驪嗣子伯固並畔為冦鈔四府舉𤣥為度遼将軍假黄鉞"},
+  {"id": "qxn-p12", "layer": "本文", "quote": "在職三年邉境安静"},
+  {"id": "qxn-p13", "layer": "本文", "quote": "靈帝初徵入為河南尹轉少府大鴻臚建寜三年遷司空轉司徒"},
+  {"id": "qxn-p14", "layer": "本文", "quote": "素與南陽太守陳球有隙及在公位而薦球為廷尉"},
+  {"id": "qxn-p15", "layer": "本文", "quote": "𤣥以國家方弱自度力無所用乃稱疾上疏引衆灾以自劾遂䇿罷"},
+  {"id": "qxn-p16", "layer": "本文", "quote": "時太中大夫蓋升與帝有舊恩前為南陽太守臧數億以上𤣥奏免升禁錮沒入財賄帝不從而遷升侍中𤣥託病免"},
+  {"id": "qxn-p17", "layer": "本文", "quote": "光和元年遷太尉數月復以疾罷"},
+  {"id": "qxn-p18", "layer": "本文", "quote": "𤣥少子十嵗獨游門次卒有三人持杖劫執之入舎登樓就𤣥求貨𤣥不與"},
+  {"id": "qxn-p19", "layer": "本文", "quote": "𤣥瞋目呼曰姦人無状𤣥豈以一子之命而縦國賊乎促令兵進於是攻之𤣥子亦死"},
+  {"id": "qxn-p20", "layer": "本文", "quote": "乞下天下凡有劫質皆并殺之不得贖以財寳開張姦路詔書下其章"},
+  {"id": "qxn-p21", "layer": "本文", "quote": "京師劫質不避豪貴自是遂絶"},
+  {"id": "qxn-p22", "layer": "本文", "quote": "𤣥以光和六年卒時年七十五𤣥性剛急無大體然謙儉下士子弟親宗無在大官者及卒家無居業喪無所殯"},
+  {"id": "qxn-p23", "layer": "本文", "quote": "初曹操微時人莫知者嘗往𠉀𤣥𤣥見而異焉謂曰今天下将亂安生民者其在君乎操常感其知已"},
+  {"id": "qxn-p24", "layer": "本文", "quote": "後經過𤣥墓輙悽愴致祭奠自為其文曰"},
+  {"id": "qxn-p25", "layer": "本文", "quote": "不以斗酒隻雞過相沃酹車過三歩腹痛勿怨雖臨時戯笑之言非至親之篤好胡肯為此辭哉"},
+  {"id": "qxn-p26", "layer": "本文", "quote": "龐參躬求賢之禮故民悦其政橋𤣥厲邦君之威而衆失其情"},
+  {"id": "qxn-p27", "layer": "本文", "quote": "三軍可奪帥匹夫不可奪志"},
+  {"id": "qxn-a01", "layer": "本文", "juan": 98, "juan_common": "68", "biography": "許劭傳", "quote": "曹操㣲時常卑辭厚禮求為己目劭鄙其人而不肯對"}
+ ],
+ "events": [
+  {"id": "qxn-e01", "person": "qiao-xuan", "kind": "出自", "layer": "本文", "summary": "字は公祖、梁國睢陽の人。七世の祖の仁は戴徳に学び、『禮記章句』を著し、橋君学と号した。祖父は廣陵太守、父は東萊太守。", "evidence": ["qxn-p01", "qxn-p02"]},
+  {"id": "qxn-e02", "person": "qiao-xuan", "kind": "弾劾", "office": "縣功曹", "layer": "本文", "summary": "縣の功曹のとき、巡行してきた刺史の周景の前に伏して陳相の羊昌の罪を述べ、從事として調べたいと乞うた。昌を厚くする梁冀が檄を飛ばし、景も旨を受けて召し返したが、玄は檄を開かずに急いだ。昌は檻車で徴された。これで名を著した。", "participants": [{"role": "用いた者", "name": "景", "person": "zhou-jing", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "弾劾された者", "name": "羊昌"}, {"role": "妨害者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["qxn-p03", "qxn-p04"]},
+  {"id": "qxn-e03", "person": "qiao-xuan", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["qxn-p05"], "links": [{"to": "qxn-e04", "kind": "経路"}]},
+  {"id": "qxn-e04", "person": "qiao-xuan", "kind": "任命", "office": "洛陽左尉", "layer": "本文", "summary": "洛陽左尉に補された。河南尹の梁不疑の府で対を受けるのを恥じ、官を棄てて帰った。", "participants": [{"role": "上官", "name": "梁不疑", "person": "liang-buyi"}], "evidence": ["qxn-p06"]},
+  {"id": "qxn-e05", "person": "qiao-xuan", "kind": "処罰", "office": "齊相・上谷太守・漢陽太守", "layer": "本文", "summary": "四たび遷って齊の相。事に坐して城旦の刑を受けた。", "evidence": ["qxn-p07"]},
+  {"id": "qxn-e06", "person": "qiao-xuan", "kind": "治績", "office": "漢陽太守", "layer": "本文", "summary": "漢陽太守として、臧罪の上邽令の皇甫禎を捕え、髠し笞して冀の市で死なせた。一境は震えた。", "evidence": ["qxn-p08"]},
+  {"id": "qxn-e07", "person": "qiao-xuan", "kind": "勧誘", "layer": "本文", "summary": "隠居する姜岐を吏に召し、断られると怒り、「来なければ母を嫁がせる」と督郵の尹益に迫らせた。岐は堅く臥して起きなかった。士大夫が争って諫め、玄は止めた。時の人は譏った。", "participants": [{"role": "招かれた者", "name": "姜岐", "person": "jiang-qi"}], "evidence": ["qxn-p09", "qxn-p10"]},
+  {"id": "qxn-e08", "person": "qiao-xuan", "kind": "任命", "office": "度遼将軍", "date_original": "桓帝末", "layer": "本文", "summary": "桓帝の末、鮮卑・南匈奴・高句驪の伯固が寇すると、四府が挙げて度遼将軍となった。兵を休め士を養ってから討ち、在職三年、辺境は静まった。", "participants": [{"role": "推薦者", "name": "四府"}], "evidence": ["qxn-p11", "qxn-p12"]},
+  {"id": "qxn-e09", "person": "qiao-xuan", "kind": "昇進", "office": "司空・司徒", "date_original": "建寜三年", "layer": "本文", "summary": "河南尹、少府、大鴻臚、司空、司徒。", "evidence": ["qxn-p13"]},
+  {"id": "qxn-e10", "person": "qiao-xuan", "kind": "人物の推薦", "office": "司徒", "layer": "本文", "summary": "かねて隙のあった陳球を、公の位にいて廷尉に薦めた。", "participants": [{"role": "被推薦者", "name": "陳球", "person": "chen-qiu"}], "evidence": ["qxn-p14"]},
+  {"id": "qxn-e11", "person": "qiao-xuan", "kind": "辞任", "layer": "本文", "summary": "国が弱く、力の用いるところが無いと量り、病と称して災いを引いて自ら劾し、策罷された。", "evidence": ["qxn-p15"]},
+  {"id": "qxn-e12", "person": "qiao-xuan", "kind": "弾劾", "office": "尚書令", "layer": "本文", "summary": "尚書令となり、帝と旧恩のある蓋升の南陽での臧数億を奏し、禁錮と没収を求めた。帝は従わず、升を侍中に遷した。玄は病に託して免じられた。", "participants": [{"role": "弾劾された者", "name": "升", "person": "gai-sheng", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "納れなかった者", "name": "帝", "person": "ling-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["qxn-p16"]},
+  {"id": "qxn-e13", "person": "qiao-xuan", "kind": "昇進", "office": "太尉", "date_original": "光和元年", "layer": "本文", "summary": "太尉に遷り、数か月で病により罷めた。", "evidence": ["qxn-p17"]},
+  {"id": "qxn-e14", "person": "qiao-xuan", "kind": "危難", "layer": "本文", "summary": "十歳の末子が三人の賊に杖で劫され、楼に登って財を求められた。玄は与えず、子を案じて迫れない陽球らに「一子の命で国賊を縦せようか」と叫び、兵を進めさせた。子も死んだ。", "evidence": ["qxn-p18", "qxn-p19"]},
+  {"id": "qxn-e15", "person": "qiao-xuan", "kind": "上言", "layer": "本文", "summary": "劫質はすべて殺し、財宝で贖わせないよう天下に下せと請い、詔で章が下された。安帝以後の京師の劫質は、これで絶えた。", "evidence": ["qxn-p20", "qxn-p21"], "links": [{"to": "qxn-e14", "kind": "応答"}]},
+  {"id": "qxn-e16", "person": "qiao-xuan", "kind": "死", "date_original": "光和六年", "layer": "本文", "summary": "七十五歳。性は剛急で大体が無いが、謙倹で士に下った。親族に大官は無く、家に産業も無く、喪に殯するところも無かった。", "evidence": ["qxn-p22"]},
+  {"id": "qxn-e17", "person": "qiao-xuan", "kind": "人物評", "layer": "本文", "summary": "まだ知られない曹操が訪ねると、異として「天下は乱れようとする。生民を安んずる者は君ではないか」と言った。操は己を知る者として感じた。", "participants": [{"role": "評された者", "name": "曹操", "person": "cao-cao"}], "evidence": ["qxn-p23"]},
+  {"id": "qxn-e18", "person": "qiao-xuan", "kind": "葬送", "layer": "本文", "summary": "のちに操は墓を過ぎて祭り、「路でわたしの墓を過ぎ、一斗の酒と一羽の鶏で祭らなければ、車が三歩過ぎて腹が痛んでも怨むな」と言った玄の戯れを、祭文に記した。", "evidence": ["qxn-p24", "qxn-p25"], "links": [{"to": "qxn-e17", "kind": "応答"}]},
+  {"id": "qxn-e19", "person": "qiao-xuan", "kind": "評価", "layer": "本文", "summary": "范曄の論：龎參は賢を求める礼を行って民が政を悦び、橋玄は君の威を励まして衆が情を失った。三軍は帥を奪えても、匹夫の志は奪えない。", "participants": [{"role": "合わせて書かれる者", "name": "龐參", "person": "pang-can"}], "evidence": ["qxn-p26", "qxn-p27"], "links": [{"to": "qxn-e07", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "qxn-q01", "kind": "考察", "person": "qiao-xuan", "persons": ["cao-cao", "xu-zijiang"], "title": "曹操を見いだした二人：橋玄と許劭", "detail": "橋玄は「生民を安んずる者は君か」と励まし、許劭は脅されて「清平の姦賊、乱世の英雄」と言った。どちらも、曹操が微賤で人に知られないころに、名のある人の評を求めて歩いた記事である。評が無ければ世に出られない仕組みを、宦官の養子の家の曹操が、どう越えようとしたかを見せる。操は玄の墓を祭り、恩を文に残した。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["qxn-e17"], "evidence": ["qxn-p23", "qxn-a01"]}
+ ],
+ "surveys": [
+  {"person": "qiao-xuan", "topic": "孝廉", "status": "記載あり", "note": "橋玄伝と論を終わりまで読んだ。縣の功曹から孝廉に挙げられ、洛陽左尉。"}
+ ]
+}

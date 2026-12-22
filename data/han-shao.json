@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "92", "juan_common": "62", "biography": "韓韶傳"},
+ "passages": [
+  {"id": "hsh-p01", "layer": "本文", "quote": "韓韶字仲黄潁川舞陽人也少仕郡"},
+  {"id": "hsh-p02", "layer": "本文", "quote": "少仕郡辟司徒府"},
+  {"id": "hsh-p03", "layer": "本文", "quote": "時太山賊公孫舉偽號歴年守令不能破散多為坐法尚書選三府掾能理劇者乃以韶為贏長賊聞其賢相戒不入贏境"},
+  {"id": "hsh-p04", "layer": "本文", "quote": "韶愍其飢困乃開倉賑之所稟贍萬餘戶主者爭謂不可韶曰長活溝壑之人而以此伏罪含笑入地矣太守素知韶名徳竟無所坐"},
+  {"id": "hsh-p05", "layer": "本文", "quote": "以病卒官同郡李膺陳寔杜密荀淑等為立碑頌焉"},
+  {"id": "hsh-p06", "layer": "本文", "quote": "主者爭謂不可韶曰長活溝壑之人而以此伏罪含笑入地矣太守素知韶名徳竟無所坐"},
+  {"id": "hsh-p07", "layer": "本文", "quote": "同郡李膺陳寔杜密荀淑等為立碑頌焉"},
+  {"id": "hsh-a01", "layer": "本文", "juan": 92, "juan_common": "62", "biography": "荀淑傳（子爽孫恱）", "quote": "年六十七建和三年卒"},
+  {"id": "hsh-a02", "layer": "本文", "juan": 7, "juan_common": "7", "biography": null, "quote": "太山琅邪賊公孫舉等反叛殺長吏"},
+  {"id": "hsh-a03", "layer": "本文", "juan": 7, "juan_common": "7", "biography": null, "quote": "太山賊公孫舉等寇青兖徐三州遣中郎將段熲討破斬之"}
+ ],
+ "events": [
+  {"id": "hsh-e01", "person": "han-shao", "kind": "出自", "layer": "本文", "summary": "字は仲黄、潁川舞陽の人。若くして郡に仕えた。", "evidence": ["hsh-p01"]},
+  {"id": "hsh-e02", "person": "han-shao", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司徒府に辟された。", "evidence": ["hsh-p02"]},
+  {"id": "hsh-e03", "person": "han-shao", "kind": "任命", "office": "贏長", "layer": "本文", "summary": "太山の賊の公孫舉が年を重ね、守令が散じられず法に坐した。尚書が三府の掾から劇を治められる者を選び、韶を贏の長とした。賊は賢を聞き、贏の境に入るなと戒め合った。", "participants": [{"role": "討たれる者", "name": "公孫舉"}], "evidence": ["hsh-p03"]},
+  {"id": "hsh-e04", "person": "han-shao", "kind": "治績", "office": "贏長", "layer": "本文", "summary": "流れ込んだ飢民に倉を開き、万余戸を養った。主者が争うと、「溝壑の人を生かして罪に伏するなら、笑いを含んで地に入ろう」と言った。太守は徳を知って、罪にしなかった。", "evidence": ["hsh-p04"]},
+  {"id": "hsh-e05", "person": "han-shao", "kind": "死", "layer": "本文", "summary": "病で官で死んだ。同郡の李膺・陳寔・杜密・荀淑らが碑を立てた。", "participants": [{"role": "弔った者", "name": "李膺", "person": "li-ying"}, {"role": "弔った者", "name": "陳寔", "person": "chen-shi"}, {"role": "弔った者", "name": "杜密", "person": "du-mi"}, {"role": "弔った者", "name": "荀淑", "person": "xun-shu"}], "evidence": ["hsh-p05"]}
+ ],
+ "notes": [
+  {"id": "hsh-q01", "kind": "考察", "person": "han-shao", "title": "倉を開く罪", "detail": "詔を待たずに倉を開くのは罪になる。第五訪も張掖で同じことをし、「上に報告を待てば民を棄てることになる」と言った。韓韶が罰されなかったのは、太守がその徳を知っていたからだと書かれる。制度は許さず、人が許した。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["hsh-e04"], "evidence": ["hsh-p06"]},
+  {"id": "hsh-q02", "kind": "未解決点", "person": "han-shao", "persons": ["xun-shu"], "title": "碑を立てた荀淑の年", "detail": "碑を立てた人に荀淑がいる。だが荀淑は建和三年（149年）に死に、公孫舉の反乱は永興二年（154年）に始まり、永壽二年（156年）に段熲が斬った（孝桓帝紀）。韓韶が贏長となったのは荀淑の死のあとになり、同じ本の中で合わない。荀淑の没年、碑を立てた人の名、のどれが誤りかは、伝からは決められない。", "author": "AI", "status": "未着手", "next_step": "ほかの版と、水経注・碑の記録で確かめる。", "date": "2026-12-23", "events": ["hsh-e03", "hsh-e05"], "evidence": ["hsh-p07", "hsh-a01", "hsh-a02", "hsh-a03"]}
+ ],
+ "surveys": [
+  {"person": "han-shao", "topic": "孝廉", "status": "記載なし", "note": "韓韶伝を終わりまで読んだ。郡の吏から司徒府の辟。孝廉の記事は無い。"}
+ ]
+}

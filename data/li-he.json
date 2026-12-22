@@ -1,0 +1,40 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112上", "juan_common": "82上", "biography": "李郃傳"},
+ "passages": [
+  {"id": "lhe-p01", "layer": "本文", "quote": "李郃字孟節漢中南鄭人也父頡以儒學稱官至博士"},
+  {"id": "lhe-p02", "layer": "本文", "quote": "郃襲父業遊太學通五經善河洛風星外質朴人莫之識"},
+  {"id": "lhe-p03", "layer": "本文", "quote": "二君發京師時寧知朝廷遣二使邪二人黙然驚相視"},
+  {"id": "lhe-p04", "layer": "本文", "quote": "有二使星向益州分野故知之耳後三年其使者一人拜漢中太守郃猶為吏太守竒其隱徳召署戸曹史"},
+  {"id": "lhe-p05", "layer": "本文", "quote": "竇將軍椒房之親不脩禮徳而專權驕恣危亡之禍可翹足而待"},
+  {"id": "lhe-p06", "layer": "本文", "quote": "郃遂所在留遲以觀其變行至扶風而憲就國自殺支黨悉伏其誅凡交通憲者皆為免官唯漢中太守不豫焉"},
+  {"id": "lhe-p07", "layer": "本文", "quote": "郃嵗中舉孝廉五遷尚書令又拜太常"},
+  {"id": "lhe-p08", "layer": "本文", "quote": "元初四年代袁敞為司空數陳得失有忠臣節在位四年坐請託事免"},
+  {"id": "lhe-p09", "layer": "本文", "quote": "安帝崩北鄉侯立復為司徒及北鄉侯病郃隂與少府河南陶範歩兵校尉趙直謀立順帝會孫程等事先成故郃功不顯"},
+  {"id": "lhe-p10", "layer": "本文", "quote": "明年坐吏民疾病仍有災異賜策免將作大匠翟酺上郃潛圖大計以安社稷於是錄隂謀之功封郃渉都侯辭讓不受"},
+  {"id": "lhe-p11", "layer": "本文", "quote": "年八十餘卒於家門人上黨馮胄獨制服心䘮三年時人異之"},
+  {"id": "lhe-p12", "layer": "本文", "quote": "郃子固已見前傳弟子歴字季子"},
+  {"id": "lhe-p13", "layer": "本文", "quote": "郃隂與少府河南陶範歩兵校尉趙直謀立順帝會孫程等事先成故郃功不顯"}
+ ],
+ "events": [
+  {"id": "lhe-e01", "person": "li-he", "kind": "出自", "layer": "本文", "summary": "字は孟節、漢中南鄭の人。父の頡は博士。", "participants": [{"role": "父", "name": "頡"}], "evidence": ["lhe-p01"]},
+  {"id": "lhe-e02", "person": "li-he", "kind": "学業", "layer": "本文", "summary": "父の業を襲い、太學に遊び、五経に通じ、河洛・風星をよくした。質朴な外見で、知る者がなかった。", "evidence": ["lhe-p02"]},
+  {"id": "lhe-e03", "person": "li-he", "kind": "逸話", "office": "幕門候吏・戸曹史", "layer": "本文", "summary": "縣の幕門候吏のとき、和帝がひそかに出した使者二人が宿った。夏の夜、空を見て「朝廷が二使を遣わしたのを知っていますか」と問い、二つの使星が益部に向かうのを示した。三年後、その一人が漢中太守となり、戸曹史に召した。", "participants": [{"role": "用いた者", "name": "太守"}], "evidence": ["lhe-p03", "lhe-p04"]},
+  {"id": "lhe-e04", "person": "li-he", "kind": "進言", "date_reading": {"era": "永元", "year": 4, "certainty": "文脈", "reason": "竇憲の誅の年（孝和帝紀）。"}, "layer": "本文", "summary": "竇憲の婚礼に郡も使者を送ろうとした。郃は「専権驕恣で、危亡の禍いは翹足して待てる」と止めたが聴かれず、自分が行って道を遅らせた。扶風で憲が自殺し、通じた者はみな免じられ、漢中太守だけが免れた。", "participants": [{"role": "評された者", "name": "竇將軍", "person": "dou-xian"}], "evidence": ["lhe-p05", "lhe-p06"], "links": [{"to": "lhe-e05", "kind": "経路"}]},
+  {"id": "lhe-e05", "person": "li-he", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "その年のうちに孝廉に挙げられた。", "evidence": ["lhe-p07"], "links": [{"to": "lhe-e06", "kind": "経路"}]},
+  {"id": "lhe-e06", "person": "li-he", "kind": "任命", "office": "尚書令・太常", "layer": "本文", "summary": "五たび遷って尚書令、太常。", "evidence": ["lhe-p07"]},
+  {"id": "lhe-e07", "person": "li-he", "kind": "昇進", "office": "司空", "date_original": "元初四年", "layer": "本文", "summary": "袁敞に代わって司空となった。得失をたびたび述べ、忠臣の節があった。在位四年、請託に坐して免じられた。", "participants": [{"role": "前任者", "name": "袁敞"}], "evidence": ["lhe-p08"]},
+  {"id": "lhe-e08", "person": "li-he", "kind": "推戴", "office": "司徒", "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "北鄉侯の立と順帝の即位の年。"}, "layer": "本文", "summary": "北鄉侯が立ち、また司徒となった。侯が病むと、陶範・趙直とひそかに順帝を立てようとしたが、孫程らが先に成し、功は顕れなかった。", "participants": [{"role": "共同者", "name": "陶範", "person": "tao-fan"}, {"role": "立てられた者", "name": "順帝", "person": "shun-di"}, {"role": "合わせて書かれる者", "name": "孫程", "person": "sun-cheng"}], "evidence": ["lhe-p09"]},
+  {"id": "lhe-e09", "person": "li-he", "kind": "封爵", "date_reading": {"era": "永建", "year": 1, "certainty": "文脈", "reason": "順帝の即位の翌年。"}, "layer": "本文", "summary": "翌年、災異で策免された。将作大匠の翟酺が、大計を図ったと上し、渉都侯に封じられたが受けなかった。", "participants": [{"role": "奏した者", "name": "翟酺", "person": "zhai-pu"}], "evidence": ["lhe-p10"], "links": [{"to": "lhe-e08", "kind": "応答"}]},
+  {"id": "lhe-e10", "person": "li-he", "kind": "死", "layer": "本文", "summary": "八十余歳、家で死んだ。門人の馮胄だけが三年の喪に服し、人は異とした。", "participants": [{"role": "弟子", "name": "馮胄", "person": "feng-zhou"}], "evidence": ["lhe-p11"]}
+ ],
+ "relations": [
+  {"id": "lhe-r01", "person": "li-he", "kind": "子", "other": "li-gu", "layer": "本文", "note": "郃が父、固が子。", "evidence": ["lhe-p12"]}
+ ],
+ "notes": [
+  {"id": "lhe-q01", "kind": "考察", "person": "li-he", "persons": ["li-gu", "sun-cheng", "cui-yuan", "shun-di"], "title": "李固の父と、順帝を立てる謀", "detail": "李固伝では、父の郃は数術と司徒の官だけで語られる。郃の伝を読むと、順帝を立てる謀が孫程のほかにもう一つ、司徒・少府・歩兵校尉の側にあったことが分かる。崔瑗も閻顯の府の中で、同じことを考えていた（崔瑗伝）。順帝の即位は宦官の功として残ったが、士大夫の側は間に合わなかった。子の李固が、のちに宦官の功臣の勢いを抑えようとするのは、この続きにあたる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lhe-e08"], "evidence": ["lhe-p13"]}
+ ],
+ "surveys": [
+  {"person": "li-he", "topic": "孝廉", "status": "記載あり", "note": "李郃伝を終わりまで読んだ。漢中の戸曹史のとき、「嵗中」に孝廉に挙げられた。"}
+ ]
+}

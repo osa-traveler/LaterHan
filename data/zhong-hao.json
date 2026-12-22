@@ -1,0 +1,40 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "92", "juan_common": "62", "biography": "鍾皓傳"},
+ "passages": [
+  {"id": "zgh-p01", "layer": "本文", "quote": "鍾皓字季明潁川長社人也為郡著姓世善刑律"},
+  {"id": "zgh-p02", "layer": "本文", "quote": "公府連辟為二兄未仕避隠密山"},
+  {"id": "zgh-p03", "layer": "本文", "quote": "避隠密山以詩律敎授門徒千餘人"},
+  {"id": "zgh-p04", "layer": "本文", "quote": "同郡陳寔年不及皓皓引與為友"},
+  {"id": "zgh-p05", "layer": "本文", "quote": "皓為郡功曹會辟司徒府臨辭太守問誰可代卿者皓曰明府欲必得其人西門亭長陳寔可"},
+  {"id": "zgh-p06", "layer": "本文", "quote": "皓為郡功曹會辟司徒府"},
+  {"id": "zgh-p07", "layer": "本文", "quote": "皓頃之自劾去"},
+  {"id": "zgh-p08", "layer": "本文", "quote": "前後九辟公府徴為廷尉正博士林慮長皆不就"},
+  {"id": "zgh-p09", "layer": "本文", "quote": "李膺常嘆曰荀君清識難尚鍾君至徳可師"},
+  {"id": "zgh-p10", "layer": "本文", "quote": "膺謂之曰孟子以為人無是非之心非人也"},
+  {"id": "zgh-p11", "layer": "本文", "quote": "皓曰昔國武子好昭人過以致怨本卒保身全家爾道為貴"},
+  {"id": "zgh-p12", "layer": "本文", "quote": "年六十九終於家"},
+  {"id": "zgh-p13", "layer": "本文", "quote": "皓孫繇建安中為司𨽻校尉"}
+ ],
+ "events": [
+  {"id": "zgh-e01", "person": "zhong-hao", "kind": "出自", "layer": "本文", "summary": "字は季明、潁川長社の人。郡の著姓で、代々刑律をよくした。", "evidence": ["zgh-p01"]},
+  {"id": "zgh-e02", "person": "zhong-hao", "kind": "辞退", "layer": "本文", "summary": "公府がたびたび辟したが、二人の兄がまだ仕えないので避けた。", "evidence": ["zgh-p02"]},
+  {"id": "zgh-e03", "person": "zhong-hao", "kind": "教授", "layer": "本文", "summary": "密山に隠れ、詩と律を千余人に教えた。", "evidence": ["zgh-p03"]},
+  {"id": "zgh-e04", "person": "zhong-hao", "kind": "交友", "layer": "本文", "summary": "同郡の陳寔は年が及ばないが、引いて友とした。", "participants": [{"role": "友", "name": "陳寔", "person": "chen-shi"}], "evidence": ["zgh-p04"]},
+  {"id": "zgh-e05", "person": "zhong-hao", "kind": "人物の推薦", "office": "郡功曹", "layer": "本文", "summary": "郡の功曹から司徒府に辟されるとき、代わりを問う太守に、西門の亭長の陳寔を推した。", "participants": [{"role": "被推薦者", "name": "陳寔", "person": "chen-shi"}], "evidence": ["zgh-p05"], "links": [{"to": "csh-e07", "kind": "経路"}]},
+  {"id": "zgh-e06", "person": "zhong-hao", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司徒府に辟され、まもなく自ら劾して去った。", "evidence": ["zgh-p06", "zgh-p07"]},
+  {"id": "zgh-e07", "person": "zhong-hao", "kind": "辞退", "layer": "本文", "summary": "前後九たび公府に辟され、廷尉正・博士・林慮の長に徴されたが、みな就かなかった。", "evidence": ["zgh-p08"]},
+  {"id": "zgh-e08", "person": "zhong-hao", "kind": "評価", "layer": "本文", "summary": "李膺は「荀君は清識で尚べがたく、鍾君は至徳で師とすべし」と嘆じた。", "participants": [{"role": "評価者", "name": "李膺", "person": "li-ying"}, {"role": "合わせて書かれる者", "name": "荀君", "person": "xun-shu"}], "evidence": ["zgh-p09"]},
+  {"id": "zgh-e09", "person": "zhong-hao", "kind": "問答", "layer": "本文", "summary": "兄の子の瑾は李膺の姑の子で、膺の妹を娶った。膺が瑾に「是非の心が無い」と言ったのを聞き、「昔、國武子は人の過ちを明かすのを好んで怨みを招いた。身と家を全うするには、お前の道が貴い」と言った。", "participants": [{"role": "評された者", "name": "膺", "person": "li-ying", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zgh-p10", "zgh-p11"]},
+  {"id": "zgh-e10", "person": "zhong-hao", "kind": "死", "layer": "本文", "summary": "六十九歳、家で死んだ。孫の繇は建安中に司隸校尉となった。", "evidence": ["zgh-p12", "zgh-p13"]}
+ ],
+ "relations": [
+  {"id": "zgh-r01", "person": "zhong-hao", "kind": "友人", "other": "chen-shi", "layer": "本文", "note": "", "evidence": ["zgh-p04"]}
+ ],
+ "notes": [
+  {"id": "zgh-q01", "kind": "考察", "person": "zhong-hao", "persons": ["li-ying", "zhong-yao", "zhong-jin"], "title": "李膺への、静かな予言", "detail": "是非をはっきりさせる李膺と、譲る鍾瑾。鍾皓は「人の過ちを明かして怨みの本を致す」と、瑾の道を取った。のちに膺は党錮で獄死し、鍾氏は孫の繇が魏の重臣になる。伝は結末を書かないが、並べて読ませている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zgh-e09"], "evidence": ["zgh-p11", "zgh-p13"]}
+ ],
+ "surveys": [
+  {"person": "zhong-hao", "topic": "孝廉", "status": "記載なし", "note": "鍾皓伝を終わりまで読んだ。郡の功曹と、公府の辟。孝廉の記事は無い。"}
+ ]
+}

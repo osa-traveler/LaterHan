@@ -1,0 +1,54 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "82", "juan_common": "52", "biography": "崔駰傳（子瑗孫實）"},
+ "passages": [
+  {"id": "csi-p01", "layer": "本文", "quote": "寔字子真一名台字元始少沈靜好典籍父卒隱居墓側"},
+  {"id": "csi-p02", "layer": "本文", "quote": "服竟三公並辟皆不就"},
+  {"id": "csi-p03", "layer": "本文", "quote": "桓帝初詔公卿郡國舉至孝獨行之士寔以郡舉徴詣公車病不對䇿除為郎"},
+  {"id": "csi-p04", "layer": "本文", "quote": "寔以郡舉徴詣公車病不對䇿除為郎"},
+  {"id": "csi-p05", "layer": "本文", "quote": "論當世便事數十條名曰政論指切時要言辯而确"},
+  {"id": "csi-p06", "layer": "本文", "quote": "自非上德嚴之則理寛之則亂"},
+  {"id": "csi-p07", "layer": "本文", "quote": "夫刑罰者治亂之藥石也德教者興平之粱肉也"},
+  {"id": "csi-p08", "layer": "本文", "quote": "仲長統曰凡為人主宜寫一通置之坐側"},
+  {"id": "csi-p09", "layer": "本文", "quote": "其後辟太尉袁湯大將軍梁冀府並不應"},
+  {"id": "csi-p10", "layer": "本文", "quote": "大司農羊傅少府何豹上書薦寔才美能高宜在朝廷召拜議郎"},
+  {"id": "csi-p11", "layer": "本文", "quote": "召拜議郎遷大將軍冀司馬與邉韶延篤等著作東觀"},
+  {"id": "csi-p12", "layer": "本文", "quote": "五原土宜麻枲而俗不知織績民冬月無衣積細草而臥其中見吏則衣草而出寔至官斥賣儲峙為作紡績織絍綀縕之具以教之民得以免寒苦"},
+  {"id": "csi-p13", "layer": "本文", "quote": "虜不敢犯常為邊最"},
+  {"id": "csi-p14", "layer": "本文", "quote": "㑹梁冀誅寔以故吏免官禁錮數年"},
+  {"id": "csi-p15", "layer": "本文", "quote": "時鮮卑數犯邊詔三公舉威武謀略之士司空黄瓊薦寔拜遼東太守"},
+  {"id": "csi-p16", "layer": "本文", "quote": "司空黄瓊薦寔拜遼東太守行道母劉氏病卒上疏求歸葬行喪母有母儀淑德博覽書傳"},
+  {"id": "csi-p17", "layer": "本文", "quote": "寔之善績母有其助焉"},
+  {"id": "csi-p18", "layer": "本文", "quote": "服竟召拜尚書寔以世方阻亂稱疾不視事數月免歸"},
+  {"id": "csi-p19", "layer": "本文", "quote": "初寔父卒剽賣田宅起冢塋立碑頌葬訖資産竭盡因窮困以酤釀販鬻為業時人多以此譏之寔終不改亦取足而已不致盈餘"},
+  {"id": "csi-p20", "layer": "本文", "quote": "建寧中病卒家徒四壁立無以殯斂光祿勲楊賜太僕袁逄少府叚熲為備棺槨葬具大鴻臚袁隗樹碑頌德"},
+  {"id": "csi-p21", "layer": "本文", "quote": "烈時因傅母入錢五百萬得為司徒"},
+  {"id": "csi-p22", "layer": "本文", "quote": "悔不小靳可至千萬"},
+  {"id": "csi-p23", "layer": "本文", "quote": "鈞曰論者嫌其銅臭烈怒舉杖擊之"},
+  {"id": "csi-p24", "layer": "本文", "quote": "靈帝時開鴻都門榜賣官爵公卿州郡下至黄綬各有差其富者則先入錢貧者到官而後倍輸"}
+ ],
+ "events": [
+  {"id": "csi-e01", "person": "cui-shi", "kind": "出自", "layer": "本文", "summary": "字は子真、またの名は台、字は元始。瑗の子。静かで典籍を好んだ。父の墓の側に隠れて喪に服した。", "evidence": ["csi-p01"]},
+  {"id": "csi-e02", "person": "cui-shi", "kind": "辞退", "layer": "本文", "summary": "喪が明け、三公が並んで辟したが、就かなかった。", "evidence": ["csi-p02"]},
+  {"id": "csi-e03", "person": "cui-shi", "kind": "推薦", "category": "至孝獨行", "date_original": "桓帝初", "layer": "本文", "count_status": "1件", "summary": "至孝・獨行の士を挙げる詔に、郡が挙げた。", "evidence": ["csi-p03"], "links": [{"to": "csi-e04", "kind": "経路"}]},
+  {"id": "csi-e04", "person": "cui-shi", "kind": "任命", "office": "郎", "layer": "本文", "summary": "公車に詣で、病で対策せず、郎に除された。", "evidence": ["csi-p04"]},
+  {"id": "csi-e05", "person": "cui-shi", "kind": "著作", "layer": "本文", "summary": "当世の事を論じた『政論』を著した。「上徳でなければ、厳しくすれば治まり、寛くすれば乱れる。刑罰は乱を治める薬石、徳教は平を興す粱肉」。仲長統は「人主は一通を写して坐側に置け」と言った。", "evidence": ["csi-p05", "csi-p06", "csi-p07", "csi-p08"]},
+  {"id": "csi-e06", "person": "cui-shi", "kind": "辞退", "layer": "本文", "summary": "太尉の袁湯、大将軍の梁冀の辟に応じなかった。", "participants": [{"role": "辟した者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["csi-p09"]},
+  {"id": "csi-e07", "person": "cui-shi", "kind": "推薦", "category": "才能", "layer": "本文", "count_status": "1件", "summary": "羊傅・何豹が、才美で能高く、朝廷に在るべきだと薦めた。", "participants": [{"role": "推薦者", "name": "羊傅"}, {"role": "推薦者", "name": "何豹"}], "evidence": ["csi-p10"], "links": [{"to": "csi-e08", "kind": "経路"}]},
+  {"id": "csi-e08", "person": "cui-shi", "kind": "任命", "office": "議郎・大將軍司馬", "layer": "本文", "summary": "議郎に拝され、梁冀の司馬に遷り、邊韶・延篤らと東觀で著作した。", "participants": [{"role": "同僚", "name": "延篤", "person": "yan-du"}, {"role": "上官", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["csi-p11"]},
+  {"id": "csi-e09", "person": "cui-shi", "kind": "治績", "office": "五原太守", "layer": "本文", "summary": "五原太守。民は織ることを知らず、冬は細い草を積んで臥し、吏に会うのに草を衣て出た。官の蓄えを売って道具を作り、紡績と織布を教え、寒さの苦しみを免れさせた。烽候を厳しくし、辺の最となった。", "evidence": ["csi-p12", "csi-p13"]},
+  {"id": "csi-e10", "person": "cui-shi", "kind": "連坐", "date_reading": {"era": "延熹", "year": 2, "certainty": "文脈", "reason": "梁冀の誅の年。"}, "layer": "本文", "summary": "梁冀が誅され、故吏として免じられ、数年禁錮された。", "participants": [{"role": "連坐のもと", "name": "梁冀", "person": "liang-ji"}], "evidence": ["csi-p14"]},
+  {"id": "csi-e11", "person": "cui-shi", "kind": "推薦", "category": "威武謀略", "layer": "本文", "count_status": "1件", "summary": "威武・謀略の士を挙げる詔に、司空の黄瓊が薦めた。", "participants": [{"role": "推薦者", "name": "黄瓊", "person": "huang-qiong"}], "evidence": ["csi-p15"], "links": [{"to": "csi-e12", "kind": "経路"}]},
+  {"id": "csi-e12", "person": "cui-shi", "kind": "任命", "office": "遼東太守", "layer": "本文", "summary": "遼東太守に拝された。途中で母の劉氏が死に、帰って喪に服した。母は書伝を博く見、五原での善い治めには、その助けがあった。", "participants": [{"role": "母", "name": "母"}], "evidence": ["csi-p16", "csi-p17"]},
+  {"id": "csi-e13", "person": "cui-shi", "kind": "辞任", "office": "尚書", "layer": "本文", "summary": "尚書に拝されたが、世が乱れ阻むとして病と称し、数か月で免じて帰った。", "evidence": ["csi-p18"]},
+  {"id": "csi-e14", "person": "cui-shi", "kind": "境遇", "layer": "本文", "summary": "父の葬りに田宅を売り尽くし、酒を醸し売って生業とした。譏る者もあったが改めず、足りるだけ取って余りを求めなかった。辺郡を歴任していよいよ貧しくなった。", "evidence": ["csi-p19"]},
+  {"id": "csi-e15", "person": "cui-shi", "kind": "死", "date_original": "建寧中", "layer": "本文", "summary": "家は壁が立つだけで、殯斂もできなかった。楊賜・袁逢・段熲が棺と葬具を備え、袁隗が碑を立てた。", "participants": [{"role": "葬った者", "name": "楊賜", "person": "yang-ci"}, {"role": "葬った者", "name": "袁逄", "person": "yuan-feng"}, {"role": "葬った者", "name": "叚熲", "person": "duan-jiong"}], "evidence": ["csi-p20"]},
+  {"id": "csi-e16", "person": "cui-shi", "kind": "逸話", "layer": "本文", "summary": "従兄の烈は、傅母を通じて銭五百万を納れて司徒となった。拝の日、帝は「少し惜しめば千万になった」と悔やんだ。子の鈞に評判を問うと、「論者は銅臭を嫌います」と言われ、杖をあげて打った。", "note": "従兄の烈の記事。寔の伝の後ろに付く。", "participants": [{"role": "その一人", "name": "烈", "person": "cui-lie", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "子", "name": "鈞", "person": "cui-jun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["csi-p21", "csi-p22", "csi-p23"]}
+ ],
+ "notes": [
+  {"id": "csi-q01", "kind": "考察", "person": "cui-shi", "persons": ["cui-lie", "fu-xie", "ling-di"], "title": "買った官の「銅臭」", "detail": "崔寔は貧しさのなかで酒を売って笑われ、従兄の崔烈は官を銭で買って笑われた。伝は二人を並べる。鴻都門で官の値が札に出され、公卿から黄綬まで差があり、貧しい者は着任してから倍を納める。名士の烈でさえ買わなければ三公になれず、買えば名を失う。同じ烈が、傅爕伝では涼州を棄てよと議した司徒である。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["csi-e16"], "evidence": ["csi-p24", "csi-p23"]}
+ ],
+ "surveys": [
+  {"person": "cui-shi", "topic": "孝廉", "status": "記載なし", "note": "崔駰伝の附伝の寔と、従兄の烈、論を終わりまで読んだ。至孝獨行ほかの推薦があるが、孝廉の記事は無い。政論の中身は要点だけ。"}
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "92", "juan_common": "62", "biography": "荀淑傳（子爽孫恱）"},
+ "passages": [
+  {"id": "xus-p01", "layer": "本文", "quote": "荀淑字季和潁川潁隂人也荀卿十一世孫也"},
+  {"id": "xus-p02", "layer": "本文", "quote": "少有髙行博學而不好章句多為俗儒所非而州里稱其知人"},
+  {"id": "xus-p03", "layer": "本文", "quote": "安帝時徴拜郎中後再遷當塗長去職還鄉里"},
+  {"id": "xus-p04", "layer": "本文", "quote": "當世名賢李固李膺等皆師宗之"},
+  {"id": "xus-p05", "layer": "本文", "quote": "詔公卿舉賢良方正光禄勲杜喬少府房植舉淑"},
+  {"id": "xus-p06", "layer": "本文", "quote": "對䇿譏刺貴倖為大將軍梁冀所忌出補朗陵侯相"},
+  {"id": "xus-p07", "layer": "本文", "quote": "出補朗陵侯相莅事明理稱為神君頃之弃官歸"},
+  {"id": "xus-p08", "layer": "本文", "quote": "閒居養志產業每增輒以贍宗族知友"},
+  {"id": "xus-p09", "layer": "本文", "quote": "年六十七建和三年卒李膺時為尚書自表師喪二縣皆為立祠"},
+  {"id": "xus-p10", "layer": "本文", "quote": "有子八人儉緄靖燾汪爽肅專並有名稱時人謂八龍"},
+  {"id": "xus-p11", "layer": "本文", "quote": "有子八人儉緄靖燾汪爽肅專並有名稱"},
+  {"id": "xus-a01", "layer": "本文", "juan": 92, "juan_common": "62", "biography": "荀淑傳（子爽孫恱）", "quote": "兄子恱彧並知名彧自有傳"},
+  {"id": "xus-p12", "layer": "本文", "quote": "昱後共大將軍竇武謀誅中官與李膺俱死曇亦禁錮終身"}
+ ],
+ "events": [
+  {"id": "xus-e01", "person": "xun-shu", "kind": "出自", "layer": "本文", "summary": "字は季和、潁川潁隂の人。荀卿の十一世の孫。", "evidence": ["xus-p01"]},
+  {"id": "xus-e02", "person": "xun-shu", "kind": "学業", "layer": "本文", "summary": "博く学んだが章句を好まず、俗儒に非難された。州里は人を知ると称えた。", "evidence": ["xus-p02"]},
+  {"id": "xus-e03", "person": "xun-shu", "kind": "任命", "office": "郎中・當塗長", "layer": "本文", "summary": "安帝の時に徴されて郎中、のち當塗の長。職を去って郷里に還った。", "participants": [{"role": "徴した者", "name": "安帝", "person": "an-di"}], "evidence": ["xus-p03"]},
+  {"id": "xus-e04", "person": "xun-shu", "kind": "教授", "layer": "本文", "summary": "李固・李膺らの名賢が師と宗んだ。", "participants": [{"role": "弟子", "name": "李固", "person": "li-gu"}, {"role": "弟子", "name": "李膺", "person": "li-ying"}], "evidence": ["xus-p04"]},
+  {"id": "xus-e05", "person": "xun-shu", "kind": "推薦", "category": "賢良方正", "layer": "本文", "count_status": "1件", "summary": "日食と地震で賢良方正を挙げる詔に、光禄勲の杜喬と少府の房植が挙げた。", "participants": [{"role": "推薦者", "name": "杜喬", "person": "du-qiao"}, {"role": "推薦者", "name": "房植", "person": "fang-zhi"}], "evidence": ["xus-p05"]},
+  {"id": "xus-e06", "person": "xun-shu", "kind": "試験", "layer": "本文", "summary": "対策で貴倖を譏り、梁冀に忌まれて、朗陵侯の相に出された。", "participants": [{"role": "時の権臣", "name": "梁冀", "person": "liang-ji"}], "evidence": ["xus-p06"], "links": [{"to": "xus-e07", "kind": "経路"}]},
+  {"id": "xus-e07", "person": "xun-shu", "kind": "任命", "office": "朗陵侯相", "layer": "本文", "summary": "朗陵侯の相。事に明るく「神君」と呼ばれ、まもなく官を棄てた。", "evidence": ["xus-p07"]},
+  {"id": "xus-e08", "person": "xun-shu", "kind": "行状", "layer": "本文", "summary": "産業が増えるたび、宗族と知友に贍わした。", "evidence": ["xus-p08"]},
+  {"id": "xus-e09", "person": "xun-shu", "kind": "死", "date_original": "建和三年", "layer": "本文", "summary": "六十七歳で死んだ。李膺が自ら表して師の喪に服し、二県が祠を立てた。", "participants": [{"role": "弟子", "name": "李膺", "person": "li-ying"}], "evidence": ["xus-p09"]},
+  {"id": "xus-e10", "person": "xun-shu", "kind": "評価", "layer": "本文", "summary": "八人の子がみな名を得て「八龍」と呼ばれ、潁隂の令の苑康が、住む里を高陽里と改めた。", "participants": [{"role": "子", "name": "爽", "person": "xun-shuang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "子", "name": "緄"}], "evidence": ["xus-p10"]}
+ ],
+ "relations": [
+  {"id": "xus-r01", "person": "xun-shu", "kind": "弟子", "other": "li-gu", "layer": "本文", "note": "淑が師、李固が弟子とされる。", "evidence": ["xus-p04"]},
+  {"id": "xus-r02", "person": "xun-shu", "kind": "弟子", "other": "li-ying", "layer": "本文", "note": "淑が師、李膺が弟子とされる。", "evidence": ["xus-p04"]},
+  {"id": "xus-r03", "person": "xun-shu", "kind": "子", "other": "xun-shuang", "layer": "本文", "note": "淑が父、爽が子。", "evidence": ["xus-p11"]}
+ ],
+ "notes": [
+  {"id": "xus-q01", "kind": "考察", "person": "xun-shu", "persons": ["xun-yu", "xun-yu-pei", "xun-tan", "dou-wu"], "title": "荀彧の家の始まり", "detail": "荀淑の孫に荀恱と荀彧がいる。家の名は、官の高さではなく、李固・李膺が師と仰いだことと「八龍」の評から始まった。兄の子の昱・曇は、宦官の党を必ず誅して、昱は竇武の謀に死に、曇は禁錮された。清議の家から、のちに曹操を支える人が出る。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["xus-e04", "xus-e10"], "evidence": ["xus-a01", "xus-p12"]}
+ ],
+ "surveys": [
+  {"person": "xun-shu", "topic": "孝廉", "status": "記載なし", "note": "荀淑伝を終わりまで読んだ。徴されて郎中、賢良方正。孝廉の記事は無い。子の爽は別に記録した。孫の恱は読んだが、記録していない。"}
+ ]
+}

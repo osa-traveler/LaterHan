@@ -1,0 +1,51 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112上", "juan_common": "82上", "biography": "樊英傳"},
+ "passages": [
+  {"id": "fyi-p01", "layer": "本文", "quote": "樊英字季齊南陽魯陽人也少受業三輔習京氏易兼明五經又善風角算河洛七緯推歩災異"},
+  {"id": "fyi-p02", "layer": "本文", "quote": "隱於壺山之陽受業者四方而至"},
+  {"id": "fyi-p03", "layer": "本文", "quote": "州郡前後禮請不應公卿舉賢良方正有道皆不行"},
+  {"id": "fyi-p04", "layer": "本文", "quote": "嘗有㬥風從西方起英謂學者曰成都市火甚盛因含水西向潄之乃令記其日時客後有從蜀來云是日大火"},
+  {"id": "fyi-p05", "layer": "本文", "quote": "安帝初徴為博士至建光元年復詔公車賜䇿書徵英"},
+  {"id": "fyi-p06", "layer": "本文", "quote": "英等四人並不至"},
+  {"id": "fyi-p07", "layer": "本文", "quote": "永建二年順帝䇿書備禮𤣥纁徵之復固辭疾篤乃詔切責郡縣駕載上道英不得已到京稱病不肯起乃强輿入殿猶不以禮屈"},
+  {"id": "fyi-p08", "layer": "本文", "quote": "朕能生君能殺君能貴君能賤君能富君能貧君君何以慢朕命"},
+  {"id": "fyi-p09", "layer": "本文", "quote": "帝怒謂英曰朕能生君"},
+  {"id": "fyi-p10", "layer": "本文", "quote": "臣受命於天生盡其命天也死不得其命亦天也陛下焉能生臣焉能殺臣"},
+  {"id": "fyi-p11", "layer": "本文", "quote": "雖在布衣之列環堵之中晏然自得不易萬乘之尊"},
+  {"id": "fyi-p12", "layer": "本文", "quote": "四年三月天子乃為英設壇席令公車令導尚書奉引賜几杖待以師傅之禮"},
+  {"id": "fyi-p13", "layer": "本文", "quote": "拜五官中郎將數月英稱疾篤詔以為光祿大夫賜告歸"},
+  {"id": "fyi-p14", "layer": "本文", "quote": "及後應對又無竒謨深䇿談者以為失望"},
+  {"id": "fyi-p15", "layer": "本文", "quote": "河南張楷與英俱徴"},
+  {"id": "fyi-p16", "layer": "本文", "quote": "而子始以不訾之身怒萬乘之主及其享受爵祿又不聞匡救之術進退無所據矣"},
+  {"id": "fyi-p17", "layer": "本文", "quote": "潁川陳寔少從英學嘗有疾妻遣奴婢拜問英下牀將答拜寔怪而問之英曰妻齊也共奉祭祀禮無不答"},
+  {"id": "fyi-p18", "layer": "本文", "quote": "年七十餘卒於家"},
+  {"id": "fyi-p19", "layer": "本文", "quote": "英名最髙毁最甚李固朱穆等以為處士純盜虛名無益於用故其所以然也然而後進希之以成名世主禮之以得衆原其無用亦所以為用"},
+  {"id": "fyi-p20", "layer": "本文", "quote": "潁川陳寔少從英學嘗有疾妻遣奴婢拜問"},
+  {"id": "fyi-p21", "layer": "本文", "quote": "後進希之以成名世主禮之以得衆原其無用亦所以為用"}
+ ],
+ "events": [
+  {"id": "fyi-e01", "person": "fan-ying", "kind": "出自", "layer": "本文", "summary": "字は季齊、南陽魯陽の人。三輔で学び、京氏易と五経、風角・河洛七緯・災異に明るかった。", "evidence": ["fyi-p01"]},
+  {"id": "fyi-e02", "person": "fan-ying", "kind": "教授", "layer": "本文", "summary": "壺山の南に隠れ、四方から学びに来た。", "evidence": ["fyi-p02"]},
+  {"id": "fyi-e03", "person": "fan-ying", "kind": "推薦", "category": "賢良方正・有道", "layer": "本文", "count_status": "1件", "summary": "公卿が賢良方正・有道に挙げた。", "note": "二つの科目をまとめて書く。一件にまとめた。", "participants": [{"role": "推薦者", "name": "公卿"}], "evidence": ["fyi-p03"]},
+  {"id": "fyi-e04", "person": "fan-ying", "kind": "辞退", "layer": "本文", "summary": "みな行かなかった。", "evidence": ["fyi-p03"], "links": [{"to": "fyi-e03", "kind": "応答"}]},
+  {"id": "fyi-e05", "person": "fan-ying", "kind": "逸話", "layer": "本文", "summary": "西からの暴風に「成都の市で大火がある」と言い、水を口に含んで西へ吹き、日時を記させた。のちに蜀の客が、その日の大火と、東から来た黒雲の大雨で火が消えたことを告げた。", "evidence": ["fyi-p04"]},
+  {"id": "fyi-e06", "person": "fan-ying", "kind": "徴召", "date_original": "建光元年", "layer": "本文", "summary": "安帝が博士に徴し、建光元年にも策書で六人を徴した。英ら四人は来なかった。", "participants": [{"role": "徴した者", "name": "安帝", "person": "an-di"}], "evidence": ["fyi-p05", "fyi-p06"]},
+  {"id": "fyi-e07", "person": "fan-ying", "kind": "徴召", "date_original": "永建二年", "layer": "本文", "summary": "順帝が玄纁の礼で徴し、固辞すると郡県を責めて車に載せて上らせた。病と言って起たず、輿で殿に入れても礼に屈しなかった。", "participants": [{"role": "徴した者", "name": "順帝", "person": "shun-di"}], "evidence": ["fyi-p07"]},
+  {"id": "fyi-e08", "person": "fan-ying", "kind": "問答", "layer": "本文", "summary": "帝が「朕は生かし殺し、貴くし賤しくし、富まし貧しくできる。なぜ命を慢る」と怒ると、「命は天に受けた。陛下がどうして生かし殺せよう。暴君は仇のように見る。環堵の中に晏然として、万乗の尊にも易えない。どうして賤しくできよう」と答えた。", "participants": [{"role": "相手", "name": "帝", "person": "shun-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fyi-p08", "fyi-p09", "fyi-p10", "fyi-p11"], "links": [{"to": "fyi-e07", "kind": "応答"}]},
+  {"id": "fyi-e09", "person": "fan-ying", "kind": "任命", "office": "五官中郎將・光祿大夫", "date_original": "四年三月", "date_reading": {"era": "永建", "year": 4, "certainty": "文脈", "reason": "「永建二年」に続く「四年」。"}, "layer": "本文", "summary": "帝は屈せず、名を敬って療養させた。四年三月、壇を設け、几杖を賜い、師傅の礼で延いた。五官中郎將、数か月で病により光禄大夫、告を賜って帰った。", "evidence": ["fyi-p12", "fyi-p13"]},
+  {"id": "fyi-e10", "person": "fan-ying", "kind": "批判", "layer": "本文", "summary": "応対に奇謀も深策も無く、論者は失望した。ともに徴された張楷は、「あなたは身をかけて万乗の主を怒らせながら、爵禄を受けると、匡救の術を聞かない。進退に拠るところが無い」と言った。", "participants": [{"role": "批判者", "name": "張楷", "person": "zhang-kai"}], "evidence": ["fyi-p14", "fyi-p15", "fyi-p16"], "links": [{"to": "fyi-e09", "kind": "応答"}]},
+  {"id": "fyi-e11", "person": "fan-ying", "kind": "逸話", "layer": "本文", "summary": "学んだ陳寔が、妻の見舞いの婢に牀を下りて答拝する英を見て、わけを問うた。「妻は齊である。ともに祭祀を奉じる。礼に答えないことはない」。", "participants": [{"role": "弟子", "name": "陳寔", "person": "chen-shi"}], "evidence": ["fyi-p17"]},
+  {"id": "fyi-e12", "person": "fan-ying", "kind": "死", "layer": "本文", "summary": "七十余歳、家で死んだ。", "evidence": ["fyi-p18"]},
+  {"id": "fyi-e13", "person": "fan-ying", "kind": "評価", "layer": "本文", "summary": "范曄の論：樊英の名は最も高く、毀りも最も甚だしかった。李固・朱穆は「処士は純ら虚名を盗み、用に益が無い」とした。それでも後進は慕い、世主は礼して衆を得た。用の無さが用でもあった。", "participants": [{"role": "批判者", "name": "李固", "person": "li-gu"}, {"role": "批判者", "name": "朱穆", "person": "zhu-mu"}], "evidence": ["fyi-p19"]}
+ ],
+ "relations": [
+  {"id": "fyi-r01", "person": "fan-ying", "kind": "弟子", "other": "chen-shi", "layer": "本文", "note": "英が師、陳寔が弟子。", "evidence": ["fyi-p20"]}
+ ],
+ "notes": [
+  {"id": "fyi-q01", "kind": "考察", "person": "fan-ying", "persons": ["li-gu", "huang-qiong"], "title": "「処士は純ら虚名を盗む」", "detail": "黄瓊が徴されたとき、李固は「盛名の下、その実副いがたし」と書き送り、樊英の例を引いた（黄瓊伝）。英は帝の前で「陛下がどうして賤しくできよう」と言い切り、のちに官と牛・酒を受けた。強く断るほど名が上がり、名が上がるほど徴しが重くなり、出れば失望される。隠逸の名声の仕組みが、当人にも朝廷にも罠になっている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["fyi-e08", "fyi-e10"], "evidence": ["fyi-p14", "fyi-p21"]}
+ ],
+ "surveys": [
+  {"person": "fan-ying", "topic": "孝廉", "status": "記載なし", "note": "樊英伝と論を終わりまで読んだ。賢良方正・有道の推薦、博士と玄纁の徴。孝廉の記事は無い。"}
+ ]
+}

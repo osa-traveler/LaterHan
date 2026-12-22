@@ -1,0 +1,68 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "94", "juan_common": "64", "biography": "盧植傳"},
+ "passages": [
+  {"id": "luz-p01", "layer": "本文", "quote": "盧植字子幹涿郡涿人也身長八尺二寸音聲如鐘"},
+  {"id": "luz-p02", "layer": "本文", "quote": "少與鄭𤣥俱事馬融能通古今學好研精而不守章句融外戚豪家多列女倡歌舞於前植侍講積年未嘗轉盻"},
+  {"id": "luz-p03", "layer": "本文", "quote": "性剛毅有大節常懐濟世志不好辭賦能飲酒一石"},
+  {"id": "luz-p04", "layer": "本文", "quote": "今同宗相後披圖案牒以次建之何勲之有豈横叨天功以為己力乎宜辭大賞以全身名"},
+  {"id": "luz-p05", "layer": "本文", "quote": "武並不能用"},
+  {"id": "luz-p06", "layer": "本文", "quote": "州郡數命植皆不就"},
+  {"id": "luz-p07", "layer": "本文", "quote": "建寜中徴為博士乃始起焉"},
+  {"id": "luz-p08", "layer": "本文", "quote": "熹平四年九江蠻反四府選植才兼文武拜九江太守蠻寇賔服"},
+  {"id": "luz-p09", "layer": "本文", "quote": "拜九江太守蠻寇賔服以疾去官作尚書章句三禮解詁"},
+  {"id": "luz-p10", "layer": "本文", "quote": "時始立太學石經以正五經文字"},
+  {"id": "luz-p11", "layer": "本文", "quote": "宜置博士為立學官以助後來以廣聖意"},
+  {"id": "luz-p12", "layer": "本文", "quote": "與諫議大夫馬日磾議郎蔡邕楊彪韓說等並在東觀校中書五經記傳補續漢記"},
+  {"id": "luz-p13", "layer": "本文", "quote": "原禁者凡諸黨錮多非其罪可加赦恕申宥回枉"},
+  {"id": "luz-p14", "layer": "本文", "quote": "宋后家屬並以無辜委骸横尸不得收葬"},
+  {"id": "luz-p15", "layer": "本文", "quote": "應徴有道之人若鄭𤣥之徒"},
+  {"id": "luz-p16", "layer": "本文", "quote": "帝不省"},
+  {"id": "luz-p17", "layer": "本文", "quote": "中平元年黄巾賊起四府舉植拜北中郎將持節"},
+  {"id": "luz-p18", "layer": "本文", "quote": "連戰破賊帥張角斬獲萬餘人角等走保廣宗植築圍鑿壍造作雲梯垂當㧞之"},
+  {"id": "luz-p19", "layer": "本文", "quote": "或勸植以賂送豐植不肯豐還言於帝曰廣宗賊易破耳盧中郎固壘息軍以待天誅帝怒遂檻車徴植減死罪一等"},
+  {"id": "luz-p20", "layer": "本文", "quote": "車騎將軍皇甫嵩討平黄巾盛稱植行師方略嵩皆資用規謀濟成其功以其年復為尚書"},
+  {"id": "luz-p21", "layer": "本文", "quote": "召并州牧董卓以懼太后植知卓凶悍難制必生後患固止之進不從"},
+  {"id": "luz-p22", "layer": "本文", "quote": "羣僚無敢言植獨抗議不同卓怒罷會將誅植"},
+  {"id": "luz-p23", "layer": "本文", "quote": "又議郎彭伯諫卓曰盧尚書海内大儒人之望也"},
+  {"id": "luz-p24", "layer": "本文", "quote": "卓乃止但免植官而已"},
+  {"id": "luz-p25", "layer": "本文", "quote": "乃詭道從轘轅出卓果使人追之到懐不及遂隱於上谷不交人事冀州牧袁紹請為軍師"},
+  {"id": "luz-p26", "layer": "本文", "quote": "初平三年卒臨困敕其子儉葬於土穴不用棺椁附體單帛而已"},
+  {"id": "luz-p27", "layer": "本文", "quote": "曹操北討栁城過涿郡告守令曰故北中郎將盧植名著海内學為儒宗士之楷模國之楨幹也"},
+  {"id": "luz-p28", "layer": "本文", "quote": "少與鄭𤣥俱事馬融能通古今學"},
+  {"id": "luz-p29", "layer": "本文", "quote": "或勸植以賂送豐植不肯豐還言於帝曰廣宗賊易破耳"},
+  {"id": "luz-p30", "layer": "本文", "quote": "羣僚無敢言植獨抗議不同"}
+ ],
+ "events": [
+  {"id": "luz-e01", "person": "lu-zhi", "kind": "容貌", "layer": "本文", "summary": "字は子幹、涿郡涿の人。身の丈八尺二寸、声は鐘のようだった。", "evidence": ["luz-p01"]},
+  {"id": "luz-e02", "person": "lu-zhi", "kind": "学業", "layer": "本文", "summary": "鄭玄とともに馬融に学び、章句を守らなかった。女たちの歌舞が前にあっても、何年もまばたきを転じず、融に敬された。", "participants": [{"role": "師", "name": "馬融", "person": "ma-rong"}, {"role": "同学", "name": "鄭𤣥", "person": "zheng-xuan"}], "evidence": ["luz-p02"]},
+  {"id": "luz-e03", "person": "lu-zhi", "kind": "行状", "layer": "本文", "summary": "剛毅で大節があり、世を済う志を懐いた。辞賦を好まず、酒を一石飲めた。", "evidence": ["luz-p03"]},
+  {"id": "luz-e04", "person": "lu-zhi", "kind": "進言", "layer": "本文", "summary": "布衣のとき、霊帝を立てた竇武に、封爵を加えようという議を「同宗の図を開いて次に従い立てただけ。天の功を自分の力とするな」と辞せと書いた。用いられなかった。", "participants": [{"role": "説かれた者", "name": "武", "person": "dou-wu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["luz-p04", "luz-p05"]},
+  {"id": "luz-e05", "person": "lu-zhi", "kind": "辞退", "layer": "本文", "summary": "州郡がたびたび命じたが就かなかった。", "evidence": ["luz-p06"]},
+  {"id": "luz-e06", "person": "lu-zhi", "kind": "任命", "office": "博士", "date_original": "建寜中", "layer": "本文", "summary": "博士に徴されて、初めて起った。", "evidence": ["luz-p07"]},
+  {"id": "luz-e07", "person": "lu-zhi", "kind": "推薦", "category": "才兼文武", "date_original": "熹平四年", "layer": "本文", "count_status": "1件", "summary": "九江の蠻が反き、四府が、才は文武を兼ねると選んだ。", "evidence": ["luz-p08"], "links": [{"to": "luz-e08", "kind": "経路"}]},
+  {"id": "luz-e08", "person": "lu-zhi", "kind": "任命", "office": "九江太守", "date_original": "熹平四年", "layer": "本文", "summary": "九江太守となり、蠻は服した。病で去り、尚書章句・三礼解詁を作った。", "evidence": ["luz-p09"]},
+  {"id": "luz-e09", "person": "lu-zhi", "kind": "上書", "layer": "本文", "summary": "太學の石経が立つと、礼記の誤りを東觀で正したい、毛詩・左氏・周礼に博士を置けと求めた。", "evidence": ["luz-p10", "luz-p11"]},
+  {"id": "luz-e10", "person": "lu-zhi", "kind": "著作", "office": "議郎", "layer": "本文", "summary": "議郎として、馬日磾・蔡邕・楊彪らと東觀で五経の記伝を校し、漢記を補い続けた。", "participants": [{"role": "同僚", "name": "馬日磾", "person": "ma-midi"}, {"role": "同僚", "name": "蔡邕", "person": "cai-yong"}, {"role": "同僚", "name": "楊彪", "person": "yang-biao"}], "evidence": ["luz-p12"]},
+  {"id": "luz-e11", "person": "lu-zhi", "kind": "上疏", "office": "尚書", "date_original": "光和元年", "layer": "本文", "summary": "日食に八事を陳べた。良を用い、党錮を赦し、宋后の家族の骸を収め、鄭玄らを徴し、刺史を三年は置き、請謁を塞ぎ、私に積むな。省みられなかった。", "participants": [{"role": "薦められた者", "name": "鄭𤣥", "person": "zheng-xuan"}, {"role": "時の帝", "name": "帝", "person": "ling-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["luz-p13", "luz-p14", "luz-p15", "luz-p16"]},
+  {"id": "luz-e12", "person": "lu-zhi", "kind": "推薦", "category": "北中郎將", "date_original": "中平元年", "layer": "本文", "count_status": "1件", "summary": "黄巾が起こり、四府が挙げた。", "evidence": ["luz-p17"], "links": [{"to": "luz-e13", "kind": "経路"}]},
+  {"id": "luz-e13", "person": "lu-zhi", "kind": "戦功", "office": "北中郎將", "date_original": "中平元年", "layer": "本文", "summary": "北中郎將として張角を連破し、廣宗に囲んで、雲梯を作り、抜くばかりとなった。", "participants": [{"role": "敗れた者", "name": "張角", "person": "zhang-jue"}], "evidence": ["luz-p18"]},
+  {"id": "luz-e14", "person": "lu-zhi", "kind": "誣告", "layer": "本文", "summary": "小黄門の左豐に賂を送らず、「廣宗の賊は破りやすいのに、盧中郎は塁を固めて天誅を待っている」と譖られ、檻車で徴され、死一等を減じられた。", "participants": [{"role": "譖った者", "name": "豐", "person": "zuo-feng", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "怒った帝", "name": "帝", "person": "ling-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["luz-p19"], "links": [{"to": "luz-e13", "kind": "応答"}]},
+  {"id": "luz-e15", "person": "lu-zhi", "kind": "任命", "office": "尚書", "date_reading": {"era": "中平", "year": 1, "certainty": "文脈", "reason": "「中平元年」の記事の続きの「其年」。"}, "layer": "本文", "summary": "皇甫嵩が黄巾を平らげ、植の方略によったと盛んに称え、その年に尚書に復した。", "participants": [{"role": "評価者", "name": "皇甫嵩", "person": "huangfu-song"}], "evidence": ["luz-p20"]},
+  {"id": "luz-e16", "person": "lu-zhi", "kind": "進言", "office": "尚書", "date_reading": {"era": "中平", "year": 6, "certainty": "文脈", "reason": "何進が董卓を召した年。"}, "layer": "本文", "summary": "何進が董卓を召すと、凶悍で制しがたいと固く止めた。従われなかった。", "participants": [{"role": "従わなかった者", "name": "進", "person": "he-jin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["luz-p21"]},
+  {"id": "luz-e17", "person": "lu-zhi", "kind": "進言", "office": "尚書", "date_reading": {"era": "中平", "year": 6, "certainty": "文脈", "reason": "廃立の年。"}, "layer": "本文", "summary": "董卓が廃立を議すると、誰も言えないなか、植だけ同じなかった。卓は誅そうとし、蔡邕と彭伯の諫めで、免官にとどめた。", "participants": [{"role": "殺そうとした者", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "介入者", "name": "彭伯", "person": "peng-bo"}], "evidence": ["luz-p22", "luz-p23", "luz-p24"], "links": [{"to": "luz-e16", "kind": "応答"}]},
+  {"id": "luz-e18", "person": "lu-zhi", "kind": "亡命", "layer": "本文", "summary": "老病で帰るのを求め、禍いを懼れて轘轅から抜け、上谷に隠れた。袁紹が軍師に請うた。", "participants": [{"role": "探させた者", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "招いた者", "name": "袁紹", "person": "yuan-shao"}], "evidence": ["luz-p25"]},
+  {"id": "luz-e19", "person": "lu-zhi", "kind": "死", "date_original": "初平三年", "layer": "本文", "summary": "子の儉に、棺槨を用いず土の穴に、単帛だけで葬れと言い残した。", "evidence": ["luz-p26"]},
+  {"id": "luz-e20", "person": "lu-zhi", "kind": "顕彰", "layer": "本文", "summary": "建安中、曹操が涿郡を過ぎ、「名は海内に著れ、学は儒の宗、士の楷模、国の楨幹」と、墓を掃除し子孫を存した。", "participants": [{"role": "評価者", "name": "曹操", "person": "cao-cao"}], "evidence": ["luz-p27"], "links": [{"to": "luz-e19", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "luz-r01", "person": "lu-zhi", "kind": "師", "other": "ma-rong", "layer": "本文", "note": "融が師、植が弟子。", "evidence": ["luz-p28"]},
+  {"id": "luz-r02", "person": "lu-zhi", "kind": "同学", "other": "zheng-xuan", "layer": "本文", "note": "", "evidence": ["luz-p28"]}
+ ],
+ "notes": [
+  {"id": "luz-q01", "kind": "考察", "person": "lu-zhi", "persons": ["dong-zhuo", "huangfu-song"], "title": "劉備の師の、伝にある姿", "detail": "三国志の物語では、劉備と公孫瓚の先生として出る。後漢書の盧植伝は、その名を出さない。伝にあるのは、竇武・宦官・董卓と、相手を選ばず、危ないときに必ず一言する人。廣宗の囲みは落ちる寸前で、賂一つを惜しんで（というより拒んで）軍を失った。後任の董卓は張角に敗れ、皇甫嵩が仕上げる。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "三国志の先主伝・公孫瓚伝と照らす。", "date": "2026-12-23", "events": ["luz-e14", "luz-e17"], "evidence": ["luz-p29", "luz-p30"]}
+ ],
+ "surveys": [
+  {"person": "lu-zhi", "topic": "孝廉", "status": "記載なし", "note": "盧植伝と論を終わりまで読んだ。博士の徴、四府の選。孝廉の記事は無い。"}
+ ]
+}

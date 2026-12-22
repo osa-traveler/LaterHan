@@ -1,0 +1,54 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "82", "juan_common": "52", "biography": "崔駰傳（子瑗孫實）"},
+ "passages": [
+  {"id": "cyu-p01", "layer": "本文", "quote": "中子瑗瑗字子玉早孤鋭志好學盡能傳其父業年十八至亰師從侍中賈逵質正大義逵善待之"},
+  {"id": "cyu-p02", "layer": "本文", "quote": "與扶風馬融南陽張衡特相友好"},
+  {"id": "cyu-p03", "layer": "本文", "quote": "初瑗兄章為州人所殺瑗手刃報仇因亡命㑹赦歸家"},
+  {"id": "cyu-p04", "layer": "本文", "quote": "年四十餘始為郡吏以事繫東郡發干獄獄掾善為禮瑗間考訊時輙問以禮説"},
+  {"id": "cyu-p05", "layer": "本文", "quote": "為度遼将軍鄧遵所辟居無何遵被誅瑗免歸"},
+  {"id": "cyu-p06", "layer": "本文", "quote": "後復辟車騎將軍閻顯府時太后稱制顯入參政事"},
+  {"id": "cyu-p07", "layer": "本文", "quote": "今欲與長史君共求見說將軍白太后收亰等廢少帝引立濟陰王必上當天心下合人望"},
+  {"id": "cyu-p08", "layer": "本文", "quote": "禪猶豫未敢從㑹北鄉侯薨孫程立濟隂王是為順帝閻顯兄弟悉伏誅瑗坐被斥"},
+  {"id": "cyu-p09", "layer": "本文", "quote": "門生蘓祗具知瑗謀欲上書言狀瑗聞而遽止之時陳禪為司隸校尉"},
+  {"id": "cyu-p10", "layer": "本文", "quote": "瑗曰此譬猶兒妾屏語耳願使君勿復出口遂辭歸不復應州郡命"},
+  {"id": "cyu-p11", "layer": "本文", "quote": "大將軍梁商初開莫府復首辟瑗自以再為貴戚吏不遇被斥遂以疾固辭"},
+  {"id": "cyu-p12", "layer": "本文", "quote": "嵗中舉茂才遷汲令"},
+  {"id": "cyu-p13", "layer": "本文", "quote": "嵗中舉茂才遷汲令在事數言便宜為人開稻田數百頃視事七年百姓歌之"},
+  {"id": "cyu-p14", "layer": "本文", "quote": "漢安初大司農胡廣少府竇章共薦瑗宿德大儒從政有迹不宜久在下位"},
+  {"id": "cyu-p15", "layer": "本文", "quote": "由此遷濟北相時李固為太山太守美瑗文雅奉書禮致殷勤"},
+  {"id": "cyu-p16", "layer": "本文", "quote": "光祿大夫杜喬為八使徇行郡國以臧罪奏瑗徴詣廷尉瑗上書自訟得理出"},
+  {"id": "cyu-p17", "layer": "本文", "quote": "㑹病卒年六十六臨終顧命子寔曰"},
+  {"id": "cyu-p18", "layer": "本文", "quote": "何地不可藏形骸勿歸鄉里"},
+  {"id": "cyu-p19", "layer": "本文", "quote": "瑗高於文辭尤善為書記箴銘"},
+  {"id": "cyu-p20", "layer": "本文", "quote": "瑗愛士好賓客盛修肴膳單極滋味不問餘産居常蔬食菜羮而已家無擔石儲當世清之"}
+ ],
+ "events": [
+  {"id": "cyu-e01", "person": "cui-yuan", "kind": "学業", "layer": "本文", "summary": "字は子玉。早く父の駰を亡くし、父の業を伝えた。十八で京師に至り、侍中の賈逵に大義を質した。天官・暦数・京房易伝に明るく、諸儒が宗とした。馬融・張衡と親しかった。", "participants": [{"role": "師", "name": "賈逵", "person": "jia-kui"}, {"role": "友", "name": "馬融", "person": "ma-rong"}, {"role": "友", "name": "張衡", "person": "zhang-heng"}], "evidence": ["cyu-p01", "cyu-p02"]},
+  {"id": "cyu-e02", "person": "cui-yuan", "kind": "逸話", "layer": "本文", "summary": "兄の章が州の人に殺され、手ずから仇を討って亡命した。赦されて帰った。", "participants": [{"role": "兄", "name": "章"}], "evidence": ["cyu-p03"]},
+  {"id": "cyu-e03", "person": "cui-yuan", "kind": "地方属吏", "office": "郡吏", "layer": "本文", "summary": "四十余りで初めて郡の吏となった。事で獄に繋がれたが、礼に詳しい獄の掾に、尋問の合間に礼の説を問うた。", "evidence": ["cyu-p04"]},
+  {"id": "cyu-e04", "person": "cui-yuan", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "度遼将軍の鄧遵に辟されたが、まもなく遵が誅され、免じられて帰った。", "participants": [{"role": "辟した者", "name": "鄧遵", "person": "deng-zun"}], "evidence": ["cyu-p05"]},
+  {"id": "cyu-e05", "person": "cui-yuan", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "車騎将軍の閻顯の府に辟された。", "participants": [{"role": "辟した者", "name": "閻顯", "person": "yan-xian"}], "evidence": ["cyu-p06"]},
+  {"id": "cyu-e06", "person": "cui-yuan", "kind": "進言", "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "北鄉侯の立と順帝の即位の年。"}, "layer": "本文", "summary": "北鄉侯は正統でなく、顯は敗れると見て、廃立を説こうとしたが、顯は日ごとに酔い、会えなかった。長史の陳禪に、江京らを収め濟隂王を立てるよう共に説こうと言ったが、禪はためらった。まもなく孫程が順帝を立て、閻氏は誅された。", "participants": [{"role": "相手", "name": "禪", "person": "chen-shan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "立てられた者", "name": "濟隂王", "person": "shun-di"}], "evidence": ["cyu-p07", "cyu-p08"], "links": [{"to": "cyu-e05", "kind": "経路"}]},
+  {"id": "cyu-e07", "person": "cui-yuan", "kind": "謝絶", "layer": "本文", "summary": "門生の蘇祗が謀を上書しようとすると、瑗は止めた。司隸校尉となった陳禪が証すると言っても、「妾の屏の陰の言のようなもの。二度と口にされるな」と辞し、州郡の命にも応じなかった。", "participants": [{"role": "相手", "name": "陳禪", "person": "chen-shan"}], "evidence": ["cyu-p09", "cyu-p10"], "links": [{"to": "cyu-e06", "kind": "応答"}]},
+  {"id": "cyu-e08", "person": "cui-yuan", "kind": "辞退", "layer": "本文", "summary": "大将軍の梁商が幕府を開いて真っ先に辟したが、二度も貴戚の吏となって斥けられたので、病と言って固く辞した。", "participants": [{"role": "辟した者", "name": "梁商", "person": "liang-shang"}], "evidence": ["cyu-p11"]},
+  {"id": "cyu-e09", "person": "cui-yuan", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "茂才に挙げられた。", "evidence": ["cyu-p12"], "links": [{"to": "cyu-e10", "kind": "経路"}]},
+  {"id": "cyu-e10", "person": "cui-yuan", "kind": "任命", "office": "汲令", "layer": "本文", "summary": "汲令となった。稲田を数百頃開き、七年で百姓が歌った。", "evidence": ["cyu-p13"]},
+  {"id": "cyu-e11", "person": "cui-yuan", "kind": "推薦", "category": "宿徳大儒", "date_original": "漢安初", "layer": "本文", "count_status": "1件", "summary": "大司農の胡廣と少府の竇章が、宿徳の大儒で政に跡があると薦めた。", "participants": [{"role": "推薦者", "name": "胡廣", "person": "hu-guang"}, {"role": "推薦者", "name": "竇章", "person": "dou-zhang"}], "evidence": ["cyu-p14"], "links": [{"to": "cyu-e12", "kind": "経路"}]},
+  {"id": "cyu-e12", "person": "cui-yuan", "kind": "任命", "office": "濟北相", "layer": "本文", "summary": "濟北の相に遷った。太山太守の李固が文雅を美とし、書を奉じた。", "participants": [{"role": "評価者", "name": "李固", "person": "li-gu"}], "evidence": ["cyu-p15"]},
+  {"id": "cyu-e13", "person": "cui-yuan", "kind": "下獄", "date_reading": {"era": "漢安", "year": 1, "certainty": "推定", "reason": "八使の派遣の年（孝順帝紀）。伝は「漢安初」の「嵗餘」のあとに書き、合わない所がある。"}, "layer": "本文", "summary": "八使の杜喬が臧罪で奏し、廷尉に詣でた。上書して自ら訟え、理を得て出た。", "participants": [{"role": "弾劾した者", "name": "杜喬", "person": "du-qiao"}], "evidence": ["cyu-p16"]},
+  {"id": "cyu-e14", "person": "cui-yuan", "kind": "遺命", "layer": "本文", "summary": "「どこの地が形骸を蔵せないか」と、郷里に帰さず、贈り物を受けるなと子の寔に言い残した。六十六歳。洛陽に葬られた。", "participants": [{"role": "子", "name": "寔", "person": "cui-shi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cyu-p17", "cyu-p18"]},
+  {"id": "cyu-e15", "person": "cui-yuan", "kind": "行状", "layer": "本文", "summary": "文辞に高く、書記・箴・銘をよくした。士と賓客を愛して料理を尽くし、自分はいつも蔬食と菜羹だけで、家に担石の貯えも無かった。", "evidence": ["cyu-p19", "cyu-p20"]}
+ ],
+ "relations": [
+  {"id": "cyu-r01", "person": "cui-yuan", "kind": "友人", "other": "ma-rong", "layer": "本文", "note": "", "evidence": ["cyu-p02"]},
+  {"id": "cyu-r02", "person": "cui-yuan", "kind": "友人", "other": "zhang-heng", "layer": "本文", "note": "", "evidence": ["cyu-p02"]},
+  {"id": "cyu-r03", "person": "cui-yuan", "kind": "子", "other": "cui-shi", "layer": "本文", "note": "瑗が父、寔が子。", "evidence": ["cyu-p17"]}
+ ],
+ "notes": [
+  {"id": "cyu-q01", "kind": "考察", "person": "cui-yuan", "persons": ["ma-rong", "zhang-heng", "yan-xian", "liang-shang"], "title": "三人の名高い友と、三つの処し方", "detail": "崔瑗・馬融・張衡は、順帝のころの学問を代表する友だった。張衡は權臣の召しに応じず、宦官の前では言葉をにごした。馬融は飢えて鄧騭に、罰されて梁冀に従った。崔瑗は鄧遵・閻顯に辟されて二度つまずき、三度めの梁商は断った。三人とも、外戚の府の辟をどう受けるかで苦しんでいる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["cyu-e05"], "evidence": ["cyu-p02", "cyu-p11"]}
+ ],
+ "surveys": [
+  {"person": "cui-yuan", "topic": "孝廉", "status": "記載なし", "note": "崔駰伝の附伝の瑗を終わりまで読んだ。鄧遵・閻顯・梁商の辟、茂才。孝廉の記事は無い。崔駰の部分は読んでいない。"}
+ ]
+}

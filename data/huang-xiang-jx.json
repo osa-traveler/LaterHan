@@ -1,0 +1,45 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110上", "juan_common": "80上", "biography": "黄香傳"},
+ "passages": [
+  {"id": "hxg-p01", "layer": "本文", "quote": "黄香字文彊江夏安陸人也年九嵗失母思慕憔悴殆不免䘮鄉人稱其至孝"},
+  {"id": "hxg-p02", "layer": "本文", "quote": "年十二太守劉䕶聞而召之署門下孝子甚見愛敬"},
+  {"id": "hxg-p03", "layer": "本文", "quote": "香家貧内無僕妾躬執苦勤盡心奉養遂博學經典究精道術能文章京師號曰天下無䨇江夏黄童"},
+  {"id": "hxg-p04", "layer": "本文", "quote": "初除郎中元和元年肅宗詔香詣東觀讀所未嘗見書"},
+  {"id": "hxg-p05", "layer": "本文", "quote": "此天下無䨇江夏黄童者也左右莫不改觀"},
+  {"id": "hxg-p06", "layer": "本文", "quote": "拜尚書郎數陳得失賞賚增加嘗獨止宿臺上晝夜不離省闥"},
+  {"id": "hxg-p07", "layer": "本文", "quote": "永元四年拜左丞功滿當遷和帝留增秩六年累遷尚書令"},
+  {"id": "hxg-p08", "layer": "本文", "quote": "後以為東郡太守香上疏讓曰臣江淮孤賤愚矇小生"},
+  {"id": "hxg-p09", "layer": "本文", "quote": "帝亦惜香幹用久習舊事復留為尚書令增秩二千石"},
+  {"id": "hxg-p10", "layer": "本文", "quote": "東平清河奏訞言卿仲遼等所連及且千人香科别據奏全活甚衆每郡國疑罪輒務求輕科愛惜人命"},
+  {"id": "hxg-p11", "layer": "本文", "quote": "在位多所薦達寵遇甚盛議者譏其過倖"},
+  {"id": "hxg-p12", "layer": "本文", "quote": "延光元年遷魏郡太守"},
+  {"id": "hxg-p13", "layer": "本文", "quote": "伐冰食禄之人不與百姓爭利乃悉以賦人課令耕種時被水年飢乃分奉禄及所得賞賜班贍貧者"},
+  {"id": "hxg-p14", "layer": "本文", "quote": "後坐水潦事免數月卒於家"},
+  {"id": "hxg-p15", "layer": "本文", "quote": "所著賦牋奏書令凡五篇子瓊自有傳"},
+  {"id": "hxg-p16", "layer": "本文", "quote": "香家貧内無僕妾躬執苦勤盡心奉養遂博學經典究精道術"}
+ ],
+ "events": [
+  {"id": "hxg-e01", "person": "huang-xiang-jx", "kind": "行状", "date_original": "年九嵗", "layer": "本文", "summary": "字は文彊、江夏安陸の人。九歳で母を亡くし、思慕してやつれ、死にかけるほどだった。郷の人は至孝と称えた。", "evidence": ["hxg-p01"]},
+  {"id": "hxg-e02", "person": "huang-xiang-jx", "kind": "顕彰", "date_original": "年十二", "layer": "本文", "summary": "十二歳で、太守の劉護が聞いて召し、「門下孝子」とした。", "participants": [{"role": "召した者", "name": "劉䕶", "person": "liu-hu"}], "evidence": ["hxg-p02"]},
+  {"id": "hxg-e03", "person": "huang-xiang-jx", "kind": "学業", "layer": "本文", "summary": "貧しく僕妾も無く、自ら苦労して養った。経典を博く学び、文章をよくし、京師は「天下に双ぶ無し、江夏の黄童」と号した。", "evidence": ["hxg-p03"]},
+  {"id": "hxg-e04", "person": "huang-xiang-jx", "kind": "任命", "office": "郎中", "date_original": "元和元年", "layer": "本文", "summary": "郎中に除された。章帝が、見たことの無い書を東觀で読ませた。千乘王の冠の会で、帝は諸王に「これが天下無双、江夏の黄童だ」と告げ、左右は見なおした。", "participants": [{"role": "評価者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["hxg-p04", "hxg-p05"]},
+  {"id": "hxg-e05", "person": "huang-xiang-jx", "kind": "任命", "office": "尚書郎", "layer": "本文", "summary": "尚書郎となり、得失をたびたび述べた。独り臺上に宿し、昼夜省闥を離れなかった。", "evidence": ["hxg-p06"]},
+  {"id": "hxg-e06", "person": "huang-xiang-jx", "kind": "昇進", "office": "尚書左丞・尚書令", "date_original": "永元四年", "layer": "本文", "summary": "左丞、尚書令。", "participants": [{"role": "時の帝", "name": "和帝", "person": "he-di"}], "evidence": ["hxg-p07"]},
+  {"id": "hxg-e07", "person": "huang-xiang-jx", "kind": "謝絶", "office": "尚書令", "layer": "本文", "summary": "東郡太守とされると、「江淮の孤賤、愚蒙の小生」と辞し、冗官として宮臺の煩事に当たりたいと上疏した。帝も惜しみ、尚書令に留めて秩を二千石に増した。", "evidence": ["hxg-p08", "hxg-p09"]},
+  {"id": "hxg-e08", "person": "huang-xiang-jx", "kind": "治績", "office": "尚書令", "date_original": "十二年", "date_reading": {"era": "永元", "year": 12, "certainty": "文脈", "reason": "「永元四年」に続く「十二年」。"}, "layer": "本文", "summary": "妖言の事で連なった千人を、科を分けて奏し、多く生かした。疑わしい罪は軽くし、人命を惜しんだ。辺事と軍政にも通じた。", "evidence": ["hxg-p10"]},
+  {"id": "hxg-e09", "person": "huang-xiang-jx", "kind": "評価", "layer": "本文", "summary": "在位に多くを薦め、寵遇は甚だ盛んで、過ぎた倖を譏る者もあった。", "evidence": ["hxg-p11"]},
+  {"id": "hxg-e10", "person": "huang-xiang-jx", "kind": "治績", "office": "魏郡太守", "date_original": "延光元年", "layer": "本文", "summary": "魏郡太守。郡の園田を人と分け種えて数千斛を得る旧例を、「禄を食む者は百姓と利を争わない」と人に与えた。水害の飢えに俸禄と賞賜を分け、富む家も義穀を出した。", "evidence": ["hxg-p12", "hxg-p13"]},
+  {"id": "hxg-e11", "person": "huang-xiang-jx", "kind": "死", "layer": "本文", "summary": "水害の事に坐して免じられ、数か月で家で死んだ。", "evidence": ["hxg-p14"]}
+ ],
+ "relations": [
+  {"id": "hxg-r01", "person": "huang-xiang-jx", "kind": "子", "other": "huang-qiong", "layer": "本文", "note": "香が父、瓊が子。", "evidence": ["hxg-p15"]}
+ ],
+ "notes": [
+  {"id": "hxg-q01", "kind": "考察", "person": "huang-xiang-jx", "persons": ["huang-qiong"], "title": "「門下孝子」という役", "detail": "十二歳の黄香は、孝廉ではなく「門下孝子」として郡に召された。孝を名にした、郡の私的な席である。孝廉の制度の手前に、孝の評判で人を引き上げるこうした形があったことが分かる。扇で枕をあおぐという、のちの「二十四孝」の話は、この伝には無い。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["hxg-e03"], "evidence": ["hxg-p02", "hxg-p16"]},
+  {"id": "hxg-q02", "kind": "考察", "person": "huang-xiang-jx", "persons": ["huang-qiong", "huang-wan"], "title": "江夏の黄氏の三代：香・瓊・琬", "detail": "香は和帝の尚書令、子の瓊は順帝・桓帝の三公、曾孫の琬は王允と董卓を討つ謀に加わった。母を亡くした貧しい少年の評判から、三代で三公の家になる。瓊は、父の任で太子舍人とされて辞している（黄瓊伝）。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["hxg-p15"]}
+ ],
+ "surveys": [
+  {"person": "huang-xiang-jx", "topic": "孝廉", "status": "記載なし", "note": "文苑列傳の黄香伝を終わりまで読んだ。門下孝子から郎中。孝廉の記事は無い。"}
+ ]
+}

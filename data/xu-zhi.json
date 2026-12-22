@@ -1,0 +1,42 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "83", "juan_common": "53", "biography": "徐穉傳"},
+ "passages": [
+  {"id": "xzi-p01", "layer": "本文", "quote": "徐穉字孺子豫章南昌人也家貧常自耕稼非其力不食"},
+  {"id": "xzi-p02", "layer": "本文", "quote": "恭儉義讓所居服其徳屢辟公府不起"},
+  {"id": "xzi-p03", "layer": "本文", "quote": "時陳蕃為太守以禮請署功曹穉不免之既謁而退蕃在郡不接賔客唯穉來特設一榻去則縣之"},
+  {"id": "xzi-p04", "layer": "本文", "quote": "後舉有道家拜太原太守皆不就"},
+  {"id": "xzi-p05", "layer": "本文", "quote": "延熹二年尚書令陳蕃僕射胡廣等上疏薦穉等"},
+  {"id": "xzi-p06", "layer": "本文", "quote": "伏見處士豫章徐穉彭城姜肱汝南袁閎京兆韋著潁川李曇"},
+  {"id": "xzi-p07", "layer": "本文", "quote": "桓帝乃以安車𤣥纁備禮徴之並不至"},
+  {"id": "xzi-p08", "layer": "本文", "quote": "至於穉者爰自江南卑薄之域而角立傑出宜當為先"},
+  {"id": "xzi-p09", "layer": "本文", "quote": "徐穉袁閎韋著孰為先後"},
+  {"id": "xzi-p10", "layer": "本文", "quote": "及瓊卒歸葬穉乃負糧徒歩到江夏赴之設雞酒薄祭哭畢而去不告姓名"},
+  {"id": "xzi-p11", "layer": "本文", "quote": "為我謝郭林宗大樹將顚非一繩所維何為栖栖不遑寜處"},
+  {"id": "xzi-p12", "layer": "本文", "quote": "及林宗有母憂穉往弔之置生芻一束於廬前而去衆怪不知其故林宗曰此必南州高士徐孺子也"},
+  {"id": "xzi-p13", "layer": "本文", "quote": "靈帝初欲蒲輪聘穉㑹卒時年七十二"},
+  {"id": "xzi-p14", "layer": "本文", "quote": "太守華歆禮請相見固病不詣漢末宼賊縱横皆敬𦙍禮行轉相約敇不犯其閭"},
+  {"id": "xzi-a01", "layer": "本文", "juan": 98, "juan_common": "68", "biography": "郭太𫝊", "quote": "吾夜觀乾象晝察人事天之所廢不可支也遂並不應"}
+ ],
+ "events": [
+  {"id": "xzi-e01", "person": "xu-zhi", "kind": "出自", "layer": "本文", "summary": "字は孺子、豫章南昌の人。家は貧しく、いつも自ら耕し、自分の力によるものでなければ食べなかった。", "evidence": ["xzi-p01"]},
+  {"id": "xzi-e02", "person": "xu-zhi", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "たびたび公府に辟されたが起たなかった。", "note": "「屢」とあり、回数は分からない。一件にまとめた。", "evidence": ["xzi-p02"]},
+  {"id": "xzi-e03", "person": "xu-zhi", "kind": "辞退", "layer": "本文", "summary": "公府の辟に応じなかった。", "evidence": ["xzi-p02"], "links": [{"to": "xzi-e02", "kind": "応答"}]},
+  {"id": "xzi-e04", "person": "xu-zhi", "kind": "行状", "layer": "本文", "summary": "太守の陳蕃が功曹に請うと、免れずに謁し、すぐ退いた。蕃は賓客に接しなかったが、穉が来ると特に一つの榻を設け、去ると吊るした。", "participants": [{"role": "招いた者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["xzi-p03"]},
+  {"id": "xzi-e05", "person": "xu-zhi", "kind": "推薦", "category": "有道", "layer": "本文", "count_status": "1件", "summary": "有道に挙げられ、家で太原太守に拝された。", "evidence": ["xzi-p04"]},
+  {"id": "xzi-e06", "person": "xu-zhi", "kind": "辞退", "layer": "本文", "summary": "みな就かなかった。", "evidence": ["xzi-p04"], "links": [{"to": "xzi-e05", "kind": "応答"}]},
+  {"id": "xzi-e07", "person": "xu-zhi", "kind": "推薦", "category": "処士の推薦", "date_original": "延熹二年", "layer": "本文", "count_status": "1件", "summary": "尚書令の陳蕃、僕射の胡廣らが、徐穉・姜肱・袁閎・韋著・李曇を薦め、「三公に登せば天工を助ける」と上疏した。", "participants": [{"role": "推薦者", "name": "陳蕃", "person": "chen-fan"}, {"role": "推薦者", "name": "胡廣", "person": "hu-guang"}, {"role": "ともに徴された者", "name": "姜肱", "person": "jiang-gong"}, {"role": "ともに徴された者", "name": "袁閎", "person": "yuan-hong"}, {"role": "ともに徴された者", "name": "韋著", "person": "wei-zhu"}], "evidence": ["xzi-p05", "xzi-p06"]},
+  {"id": "xzi-e08", "person": "xu-zhi", "kind": "辞退", "layer": "本文", "summary": "桓帝が安車・玄纁の礼を備えて徴したが、五人とも来なかった。", "participants": [{"role": "徴した者", "name": "桓帝", "person": "huan-di"}], "evidence": ["xzi-p07"], "links": [{"to": "xzi-e07", "kind": "応答"}]},
+  {"id": "xzi-e09", "person": "xu-zhi", "kind": "人物評", "layer": "本文", "summary": "帝が徐穉・袁閎・韋著の先後を問うと、陳蕃は「閎は公族に生まれ、著は三輔の礼義の俗に育つ。扶けずとも直い。穉は江南の卑薄の地から角立して傑出した。先とすべきだ」と答えた。", "participants": [{"role": "合わせて書かれる者", "name": "袁閎", "person": "yuan-hong"}, {"role": "合わせて書かれる者", "name": "韋著", "person": "wei-zhu"}], "evidence": ["xzi-p08", "xzi-p09"]},
+  {"id": "xzi-e10", "person": "xu-zhi", "kind": "逸話", "layer": "本文", "summary": "辟されて就かなかった黄瓊の葬りに、糧を負って江夏まで歩き、鶏と酒で薄く祭り、哭して姓名を告げずに去った。茅容が追うと、稼穡のことだけを語り、別れに「郭林宗に伝えよ。大木の倒れようとするのは、一本の縄では繋げない。なぜ栖栖として落ち着かないのか」と言った。", "participants": [{"role": "相手", "name": "郭林宗", "person": "guo-linzong"}, {"role": "葬られた者", "name": "瓊", "person": "huang-qiong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xzi-p10", "xzi-p11"]},
+  {"id": "xzi-e11", "person": "xu-zhi", "kind": "逸話", "layer": "本文", "summary": "郭林宗の母の喪に、生芻一束を廬の前に置いて去った。林宗は「南州の高士の徐孺子だ。『其の人玉の如し』という詩に、わたしは堪えない」と言った。", "participants": [{"role": "相手", "name": "林宗", "person": "guo-linzong"}], "evidence": ["xzi-p12"]},
+  {"id": "xzi-e12", "person": "xu-zhi", "kind": "死", "date_original": "靈帝初", "layer": "本文", "summary": "靈帝の初め、蒲輪で聘しようとしたとき、七十二歳で死んだ。", "evidence": ["xzi-p13"]},
+  {"id": "xzi-e13", "person": "xu-zhi", "kind": "評価", "layer": "本文", "summary": "子の𦙍も隠居し、太守の華歆が会いたいと請うても行かなかった。漢末の賊も𦙍を敬い、その閭を犯さなかった。", "participants": [{"role": "相手", "name": "華歆", "person": "hua-xin"}], "evidence": ["xzi-p14"]}
+ ],
+ "notes": [
+  {"id": "xzi-q01", "kind": "考察", "person": "xu-zhi", "persons": ["guo-linzong", "huang-qiong", "chen-fan"], "title": "「大木は一本の縄では繋げない」", "detail": "徐穉は、名声の高い郭林宗に、天下を支えようと走り回るなと伝えた。林宗自身も、「天の廃するところは支えられない」と官を断っている。穉は推薦をすべて断りながら、辟してくれた黄瓊の葬りには千里を歩いて行く。官には就かないが、認めてくれた恩には報いる、という線の引き方がはっきりしている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["xzi-e07"], "evidence": ["xzi-p11", "xzi-a01"]}
+ ],
+ "surveys": [
+  {"person": "xu-zhi", "topic": "孝廉", "status": "記載なし", "note": "徐穉伝と附伝の𦙍・李曇を終わりまで読んだ。公府の辟、有道、陳蕃らの推薦。孝廉の記事は無い。"}
+ ]
+}

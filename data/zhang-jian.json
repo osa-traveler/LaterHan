@@ -1,0 +1,45 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "張儉傳"},
+ "passages": [
+  {"id": "zjn-p01", "layer": "本文", "quote": "張儉字元節山陽髙平人趙王張耳之後也父成江夏太守"},
+  {"id": "zjn-p02", "layer": "本文", "quote": "儉初舉茂才以刺史非其人謝病不起"},
+  {"id": "zjn-p03", "layer": "本文", "quote": "延熹八年太守翟超請為東部督郵"},
+  {"id": "zjn-p04", "layer": "本文", "quote": "時中常侍侯覽家在防東殘暴百姓所為不軌儉舉劾覽及其母罪惡請誅之覽遏絶章表並不得通由是結仇"},
+  {"id": "zjn-p05", "layer": "本文", "quote": "覽等鄉人朱並素性佞邪為儉所棄並懐怨恚遂上書告儉與同郡二十四人為黨於是刋章討捕"},
+  {"id": "zjn-p06", "layer": "本文", "quote": "儉得亡命困廹遁走望門投止莫不重其名行破家相容"},
+  {"id": "zjn-p07", "layer": "本文", "quote": "復流轉東萊止李篤家外黄令毛欽操兵到門篤引欽謂曰張儉知名天下而亡非其罪縱儉可得寜忍執之乎"},
+  {"id": "zjn-p08", "layer": "本文", "quote": "篤雖好義明廷今日載其半矣欽歎息而去篤因縁送儉出塞以故得免"},
+  {"id": "zjn-p09", "layer": "本文", "quote": "其所經厯伏重誅者以十數宗親並殄滅郡縣為之殘破"},
+  {"id": "zjn-p10", "layer": "本文", "quote": "中平元年黨事觧乃還鄉里大將軍三公並辟又舉敦朴公車特徴起家拜少府皆不就"},
+  {"id": "zjn-p11", "layer": "本文", "quote": "獻帝初百姓饑荒而儉資計差溫乃傾竭財産與邑里共之頼其存者以百數"},
+  {"id": "zjn-p12", "layer": "本文", "quote": "建安初徴為衛尉不得已而起儉見曹氏世徳已萌乃闔門懸車不豫政事"},
+  {"id": "zjn-p13", "layer": "本文", "quote": "嵗餘卒于許下年八十四"},
+  {"id": "zjn-p14", "layer": "本文", "quote": "天下聞其風者莫不憐其壯志而争為之主至乃捐城委爵破族屠身"},
+  {"id": "zjn-p15", "layer": "本文", "quote": "然儉以區區一掌而欲獨堙江河終嬰疾甚之亂多見其不知量也"},
+  {"id": "zjn-a01", "layer": "本文", "juan": 97, "juan_common": "67", "biography": "夏馥傳", "quote": "一人逃死禍及萬家何以生為"},
+  {"id": "zjn-a02", "layer": "本文", "juan": 97, "juan_common": "67", "biography": "范滂傳", "quote": "滂曰滂死則禍塞何敢以罪累君又令老母流離乎"}
+ ],
+ "events": [
+  {"id": "zjn-e01", "person": "zhang-jian", "kind": "出自", "layer": "本文", "summary": "字は元節、山陽髙平の人。趙王張耳の後裔。父の成は江夏太守。", "evidence": ["zjn-p01"]},
+  {"id": "zjn-e02", "person": "zhang-jian", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "茂才に挙げられた。", "participants": [{"role": "推薦者", "name": "刺史"}], "evidence": ["zjn-p02"]},
+  {"id": "zjn-e03", "person": "zhang-jian", "kind": "辞退", "layer": "本文", "summary": "刺史がその人でないとして、病と言って起たなかった。", "evidence": ["zjn-p02"], "links": [{"to": "zjn-e02", "kind": "応答"}]},
+  {"id": "zjn-e04", "person": "zhang-jian", "kind": "地方属吏", "office": "東部督郵", "date_original": "延熹八年", "layer": "本文", "summary": "山陽太守の翟超が東部督郵とした。", "participants": [{"role": "用いた者", "name": "翟超", "person": "zhai-chao"}], "evidence": ["zjn-p03"], "links": [{"to": "zjn-e05", "kind": "経路"}]},
+  {"id": "zjn-e05", "person": "zhang-jian", "kind": "弾劾", "office": "東部督郵", "layer": "本文", "summary": "防東に家のある中常侍の侯覽が、百姓を残暴した。儉は覽とその母の罪を劾し、誅を請うたが、覽が章表をさえぎって通じなかった。これで仇となった。", "participants": [{"role": "弾劾された者", "name": "侯覽", "person": "hou-lan"}], "evidence": ["zjn-p04"], "links": [{"to": "zjn-e06", "kind": "作用"}]},
+  {"id": "zjn-e06", "person": "zhang-jian", "kind": "誣告", "layer": "本文", "summary": "儉に棄てられて怨む郷人の朱並が、儉ら同郡二十四人を党として上書した。", "participants": [{"role": "誣告者", "name": "朱並", "person": "zhu-bing"}], "evidence": ["zjn-p05"], "links": [{"to": "zjn-e07", "kind": "作用"}]},
+  {"id": "zjn-e07", "person": "zhang-jian", "kind": "亡命", "layer": "本文", "summary": "のがれて、門を見れば身を寄せた。だれも名と行いを重んじ、家を破っても容れた。", "evidence": ["zjn-p06"]},
+  {"id": "zjn-e08", "person": "zhang-jian", "kind": "救済", "layer": "本文", "summary": "東萊の李篤の家にいると、外黄令の毛欽が兵を持って来た。篤は「儉の名は天下に知られ、その罪で亡げるのでない。捕えられるか」と言い、欽は「君はなぜ仁義を独り占めする」、篤は「明廷も今日その半ばを載せた」と答え、欽は嘆いて去った。篤が塞外へ送り出した。", "participants": [{"role": "庇護者", "name": "李篤", "person": "li-du"}, {"role": "逃がした者", "name": "毛欽", "person": "mao-qin"}], "evidence": ["zjn-p07", "zjn-p08"], "links": [{"to": "zjn-e07", "kind": "応答"}]},
+  {"id": "zjn-e09", "person": "zhang-jian", "kind": "連坐", "layer": "本文", "summary": "通り過ぎた先で、重い誅を受けた者は十数を数え、宗親は滅び、郡県はそのために荒れた。", "note": "同時代の夏馥（xfu-e06）と賈彪（jbi-e06）が、これを批判する。", "evidence": ["zjn-p09"], "links": [{"to": "zjn-e07", "kind": "応答"}]},
+  {"id": "zjn-e10", "person": "zhang-jian", "kind": "帰郷", "date_original": "中平元年", "layer": "本文", "summary": "党の事が解け、郷里に帰った。大将軍・三公の辟、敦樸の推薦、公車の徴の少府に、みな就かなかった。", "evidence": ["zjn-p10"]},
+  {"id": "zjn-e11", "person": "zhang-jian", "kind": "行状", "layer": "本文", "summary": "獻帝の初めの飢えに、財を傾けて邑里と分け、助かった者は百を数えた。", "evidence": ["zjn-p11"]},
+  {"id": "zjn-e12", "person": "zhang-jian", "kind": "任命", "office": "衛尉", "date_original": "建安初", "layer": "本文", "summary": "衛尉に徴され、やむをえず起った。曹氏に代わる兆しを見て、門を閉ざし車を懸けて政に関わらなかった。", "evidence": ["zjn-p12"]},
+  {"id": "zjn-e13", "person": "zhang-jian", "kind": "死", "layer": "本文", "summary": "一年余りで、許で死んだ。八十四歳。", "evidence": ["zjn-p13"]},
+  {"id": "zjn-e14", "person": "zhang-jian", "kind": "評価", "layer": "本文", "summary": "范曄の論：天下の人は壮志を憐れんで争って主人となり、城を捐て族を破った。賢ではあるが、一掌で江河を塞ごうとし、乱を招いた。身の程を知らないのが見える。", "evidence": ["zjn-p14", "zjn-p15"]}
+ ],
+ "notes": [
+  {"id": "zjn-q01", "kind": "考察", "person": "zhang-jian", "persons": ["fan-pang", "xia-fu", "li-du"], "title": "逃げる者と、とどまる者", "detail": "党錮の人のふるまいは三つに分かれる。張儉は逃げ、匿った家が滅びた。范滂は自ら獄に行き、「死ねば禍いは塞がる」と言った。夏馥は姿を変え、だれにも頼らなかった。同じ党錮列傳の中で、夏馥の言葉が張儉を名ざしして責める形になっている。張儉は八十四まで生き、曹操の世を見た。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zjn-e07"], "evidence": ["zjn-p06", "zjn-a01", "zjn-a02"]}
+ ],
+ "surveys": [
+  {"person": "zhang-jian", "topic": "孝廉", "status": "記載なし", "note": "張儉伝と論を終わりまで読んだ。茂才と敦朴に挙げられたが、孝廉の記事は無い。"}
+ ]
+}

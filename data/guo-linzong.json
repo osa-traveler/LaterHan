@@ -1,0 +1,63 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "98", "juan_common": "68", "biography": "郭太𫝊"},
+ "passages": [
+  {"id": "glz-p01", "layer": "本文", "quote": "郭太字林宗太原界休人也家世貧賤早孤母欲使給事縣廷林宗曰大丈夫焉能處斗筲之役乎遂辭"},
+  {"id": "glz-p02", "layer": "本文", "quote": "就成臯屈伯彦學三年業畢博通墳籍善談論羙音制"},
+  {"id": "glz-p03", "layer": "本文", "quote": "乃游於洛陽始見河南尹李膺膺大竒之遂相友善於是名震京師"},
+  {"id": "glz-p04", "layer": "本文", "quote": "後歸鄉里衣冠諸儒送至河上車數千兩林宗唯與李膺同舟而濟衆賔望之以為神仙焉"},
+  {"id": "glz-p05", "layer": "本文", "quote": "司徒黃瓊辟太常趙典舉有道"},
+  {"id": "glz-p06", "layer": "本文", "quote": "吾夜觀乾象晝察人事天之所廢不可支也遂並不應"},
+  {"id": "glz-p07", "layer": "本文", "quote": "身長八尺容貌魁偉襃衣博帯周遊郡國"},
+  {"id": "glz-p08", "layer": "本文", "quote": "嘗於陳梁間行遇雨巾一角墊時人乃故折巾一角以為林宗巾其見慕皆如此"},
+  {"id": "glz-p09", "layer": "本文", "quote": "滂曰隐不違親貞不絶俗天子不得臣諸侯不得友吾不知其它"},
+  {"id": "glz-p10", "layer": "本文", "quote": "林宗雖善人倫而不為危言覈論故宦官擅政而不能傷也"},
+  {"id": "glz-p11", "layer": "本文", "quote": "唯林宗及汝南袁閎得免焉遂閉門教授子弟以千數"},
+  {"id": "glz-p12", "layer": "本文", "quote": "建寕元年太傅陳蕃大將軍竇武為閹人所害林宗哭之於野慟既而歎曰人之云亡邦國殄瘁"},
+  {"id": "glz-p13", "layer": "本文", "quote": "明年春卒于家時年四十二"},
+  {"id": "glz-p14", "layer": "本文", "quote": "四方之士千餘人皆来㑹𦵏同志者乃共刻石立碑蔡邕為文既而謂涿郡盧植曰吾為碑銘多矣皆有慙徳唯郭有道無愧色耳"},
+  {"id": "glz-p15", "layer": "本文", "quote": "初太始至南州過袁奉高不宿而去從叔度累日不去"},
+  {"id": "glz-p16", "layer": "本文", "quote": "叔度之噐汪汪若千頃之陂澄之不清撓之不濁不可量也"},
+  {"id": "glz-p17", "layer": "本文", "quote": "容獨危坐愈㳟林宗行見之而竒其異遂與共言因請寓宿"},
+  {"id": "glz-p18", "layer": "本文", "quote": "既而以共其母自以草蔬與客同飯林宗起拜之曰卿賢乎哉因勸令學卒以成徳"},
+  {"id": "glz-p19", "layer": "本文", "quote": "荷甑堕地不顧而去林宗見而問其意對曰甑已破矣視之何益林宗以此異之因勸令遊學十年知名"},
+  {"id": "glz-p20", "layer": "本文", "quote": "孟敏字叔逹鉅鹿楊氏人也"},
+  {"id": "glz-p21", "layer": "本文", "quote": "左原者陳留人也為郡學生犯法見斥林宗嘗遇諸路為設酒肴以慰之"},
+  {"id": "glz-p22", "layer": "本文", "quote": "人而不仁疾之已甚亂也"},
+  {"id": "glz-p23", "layer": "本文", "quote": "其日林宗在學原愧負前言因遂罷去"},
+  {"id": "glz-p24", "layer": "本文", "quote": "卿有絶人之才足成偉噐然恐守道不篤將失之矣"},
+  {"id": "glz-p25", "layer": "本文", "quote": "婦中坐攘袂數允隐匿穢惡十五事言畢登車而去允以此廢於世"},
+  {"id": "glz-p26", "layer": "本文", "quote": "林宗雅俗無所失將其明性特有主乎"},
+  {"id": "glz-p27", "layer": "本文", "quote": "恂恂善導使士慕成名雖墨孟之徒不能絶也"},
+  {"id": "glz-p28", "layer": "本文", "quote": "後之好事或附益增張故多華辭不經又類卜相之書今録其章章效於事者著之篇末"},
+  {"id": "glz-a01", "layer": "本文", "juan": 86, "juan_common": "56", "biography": "种暠傳", "quote": "今當舉六孝亷多得貴戚書命不冝相違欲自用一名士以報國家爾助我求之"}
+ ],
+ "events": [
+  {"id": "glz-e01", "person": "guo-linzong", "kind": "出自", "layer": "本文", "summary": "字は林宗、太原界休の人。家は代々貧しく賤しく、早く父を亡くした。母が縣廷に勤めさせようとすると、「大丈夫が斗筲の役に居られようか」と辞した。", "evidence": ["glz-p01"]},
+  {"id": "glz-e02", "person": "guo-linzong", "kind": "学業", "layer": "本文", "summary": "成臯の屈伯彦に三年学び、墳籍に博く通じた。談論をよくし、声が美しかった。", "evidence": ["glz-p02"]},
+  {"id": "glz-e03", "person": "guo-linzong", "kind": "発見", "layer": "本文", "summary": "洛陽に遊んで河南尹の李膺に会い、膺は大いに奇として友とした。名は京師に震った。", "participants": [{"role": "発見者", "name": "李膺", "person": "li-ying"}], "evidence": ["glz-p03"]},
+  {"id": "glz-e04", "person": "guo-linzong", "kind": "逸話", "layer": "本文", "summary": "郷里に帰るとき、衣冠の諸儒が河のほとりまで見送り、車は数千両。林宗は李膺とだけ舟を同じくして渡り、人びとは神仙のように眺めた。", "participants": [{"role": "友", "name": "李膺", "person": "li-ying"}], "evidence": ["glz-p04"], "links": [{"to": "glz-e03", "kind": "経路"}]},
+  {"id": "glz-e05", "person": "guo-linzong", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司徒の黄瓊が辟した。", "participants": [{"role": "辟した者", "name": "黃瓊", "person": "huang-qiong"}], "evidence": ["glz-p05"]},
+  {"id": "glz-e06", "person": "guo-linzong", "kind": "推薦", "category": "有道", "layer": "本文", "count_status": "1件", "summary": "太常の趙典が有道に挙げた。", "participants": [{"role": "推薦者", "name": "趙典"}], "evidence": ["glz-p05"]},
+  {"id": "glz-e07", "person": "guo-linzong", "kind": "辞退", "layer": "本文", "summary": "「夜は乾象を観、昼は人事を察する。天の廃するところは支えられない」と、どちらにも応じなかった。", "evidence": ["glz-p06"], "links": [{"to": "glz-e05", "kind": "応答"}, {"to": "glz-e06", "kind": "応答"}]},
+  {"id": "glz-e08", "person": "guo-linzong", "kind": "容貌", "layer": "本文", "summary": "身の丈八尺、容貌は魁偉、襃衣博帯で郡国を周遊した。", "evidence": ["glz-p07"]},
+  {"id": "glz-e09", "person": "guo-linzong", "kind": "逸話", "layer": "本文", "summary": "陳・梁の間で雨に遇い、巾の一角が折れた。人びとはわざと巾の一角を折り、「林宗巾」と呼んだ。", "evidence": ["glz-p08"]},
+  {"id": "glz-e10", "person": "guo-linzong", "kind": "人物評", "layer": "本文", "summary": "范滂は「隠れても親に違わず、貞しくても俗を絶たない。天子も臣とできず、諸侯も友とできない」と評した。", "participants": [{"role": "評価者", "name": "滂", "person": "fan-pang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["glz-p09"]},
+  {"id": "glz-e11", "person": "guo-linzong", "kind": "行状", "layer": "本文", "summary": "人倫を評したが、危言覈論をしなかったので、宦官も傷つけられなかった。党事では名士の多くが害を受け、林宗と袁閎だけが免れた。門を閉ざして教え、弟子は千を数えた。", "participants": [{"role": "合わせて書かれる者", "name": "袁閎", "person": "yuan-hong"}], "evidence": ["glz-p10", "glz-p11"]},
+  {"id": "glz-e12", "person": "guo-linzong", "kind": "逸話", "date_original": "建寕元年", "date_reading": {"era": "建寜", "year": 1, "certainty": "文脈", "reason": "「建寕」は「建寜」の別の字。"}, "layer": "本文", "summary": "陳蕃・竇武が害されると、野で哭し、「人の亡ぶ、邦国殄瘁す。烏を瞻るに爰に止まる、誰の屋に止まるかを知らず」と嘆いた。", "participants": [{"role": "相手", "name": "陳蕃", "person": "chen-fan"}, {"role": "相手", "name": "竇武", "person": "dou-wu"}], "evidence": ["glz-p12"]},
+  {"id": "glz-e13", "person": "guo-linzong", "kind": "死", "date_original": "明年春", "date_reading": {"era": "建寜", "year": 2, "certainty": "文脈", "reason": "「建寕元年」の翌年。"}, "layer": "本文", "summary": "家で死んだ。四十二歳。", "evidence": ["glz-p13"]},
+  {"id": "glz-e14", "person": "guo-linzong", "kind": "葬送", "layer": "本文", "summary": "四方の士千余人が会葬し、碑を立てた。蔡邕が文を書き、盧植に「多くの碑を書いてみな徳に慙じたが、郭有道だけは色に愧じることがない」と言った。", "participants": [{"role": "評価者", "name": "蔡邕", "person": "cai-yong"}, {"role": "聞いた者", "name": "盧植", "person": "lu-zhi"}], "evidence": ["glz-p14"], "links": [{"to": "glz-e13", "kind": "経路"}]},
+  {"id": "glz-e15", "person": "guo-linzong", "kind": "人物評", "layer": "本文", "summary": "袁奉高のもとは宿らずに去り、叔度のもとは日を重ねた。「奉高の器は泛濫、清くても汲みやすい。叔度は汪汪として千頃の陂のよう。澄ましても清まず、かき乱しても濁らない」と言った。", "participants": [{"role": "評された者", "name": "袁奉高", "person": "yuan-lang"}, {"role": "評された者", "name": "叔度", "person": "huang-xian"}], "evidence": ["glz-p15", "glz-p16"]},
+  {"id": "glz-e16", "person": "guo-linzong", "kind": "発見", "layer": "本文", "summary": "雨宿りの樹の下で独り正しく坐る農夫の茅容を見て宿を請うた。容は鶏を母に供え、自分と客は草蔬だった。林宗は起って拝し、学を勧めた。", "participants": [{"role": "ほめられた者", "name": "容", "person": "mao-rong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["glz-p17", "glz-p18"]},
+  {"id": "glz-e17", "person": "guo-linzong", "kind": "発見", "layer": "本文", "summary": "甑を落として割り、顧みずに去る孟敏に理由を問うと、「もう割れた。見て何の益がある」と答えた。学を勧め、十年で名を知られた。", "participants": [{"role": "ほめられた者", "name": "孟敏", "person": "meng-min"}], "evidence": ["glz-p19", "glz-p20"]},
+  {"id": "glz-e18", "person": "guo-linzong", "kind": "逸話", "layer": "本文", "summary": "法を犯して学を追われた左原を、路に酒肴を設けて慰めた。悪人を絶たないと譏られ、「不仁を疾むこと甚だしければ乱れる」と言った。原は諸生に報復しようとしたが、林宗が学にいる日で、恥じて止めた。", "participants": [{"role": "相手", "name": "左原", "person": "zuo-yuan"}], "evidence": ["glz-p21", "glz-p22", "glz-p23"]},
+  {"id": "glz-e19", "person": "guo-linzong", "kind": "人物評", "layer": "本文", "summary": "才に満ちた黄允には、「守道が篤くなければ失う」と告げた。允は袁隗の従女を娶ろうと妻を出し、妻は別れの席で隠れた悪事十五を数えて去った。允は世に廃された。", "participants": [{"role": "評された者", "name": "允"}], "evidence": ["glz-p24", "glz-p25"]},
+  {"id": "glz-e20", "person": "guo-linzong", "kind": "評価", "layer": "本文", "summary": "范曄の論：林宗は雅俗を見誤らなかった。言葉を遜り行いを危くし、時の晦さのなかで士を導き、墨子・孟子の徒も及ばない。", "evidence": ["glz-p26", "glz-p27"]}
+ ],
+ "notes": [
+  {"id": "glz-q01", "kind": "考察", "person": "guo-linzong", "persons": ["xu-zijiang", "tian-xin", "mao-rong"], "title": "官に就かずに、人を選ぶ", "detail": "郭林宗は一度も官に就かない。だが農夫・門士・屠沽・兵卒の中から六十人を見いだし、名を成させた。郡国が孝廉を貴戚の書で決めるようになったとき（種暠伝）、選ぶ力は朝廷の外の評判に移っていく。許劭の月旦評もその続きにある。范曄は、後世の好事家が話を付け足して占いの書のようになったので、はっきりしたものだけを載せたと断る。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["glz-e16"], "evidence": ["glz-p28", "glz-a01"]}
+ ],
+ "surveys": [
+  {"person": "guo-linzong", "topic": "孝廉", "status": "記載なし", "note": "郭太伝と、末の左原から王柔までの記事、論を終わりまで読んだ。有道に挙げられて応じなかった。孝廉の記事は無い。"}
+ ]
+}

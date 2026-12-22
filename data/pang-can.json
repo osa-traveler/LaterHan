@@ -1,0 +1,57 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "81", "juan_common": "51", "biography": "龎參傳"},
+ "passages": [
+  {"id": "pcn-p01", "layer": "本文", "quote": "龎參字仲達河南𦂐氏人也"},
+  {"id": "pcn-p02", "layer": "本文", "quote": "初仕郡未知名河南尹龎奮見而竒之舉為孝廉拜左校令"},
+  {"id": "pcn-p03", "layer": "本文", "quote": "河南尹龎奮見而竒之舉為孝廉拜左校令坐法輸作若盧"},
+  {"id": "pcn-p04", "layer": "本文", "quote": "參於徒中使其子俊上書曰"},
+  {"id": "pcn-p05", "layer": "本文", "quote": "萬里運糧逺就羌戎不若總兵養衆以待其疲車騎將軍騭宜且振旅"},
+  {"id": "pcn-p06", "layer": "本文", "quote": "會御史中丞樊凖上疏薦參曰臣聞鷙鳥累百不如一鶚"},
+  {"id": "pcn-p07", "layer": "本文", "quote": "鄧太后納其言即擢參於徒中召拜謁者使西督三輔諸軍屯"},
+  {"id": "pcn-p08", "layer": "本文", "quote": "參奏記於鄧騭曰"},
+  {"id": "pcn-p09", "layer": "本文", "quote": "果破涼州禍亂至今"},
+  {"id": "pcn-p10", "layer": "本文", "quote": "騭及公卿以國用不足欲從參議衆多不同乃止"},
+  {"id": "pcn-p11", "layer": "本文", "quote": "郡人任棠者有竒節隐居教授參到先𠉀之棠不與言但以薤一大本水一盂置户屏前自抱孫兒伏於户下"},
+  {"id": "pcn-p12", "layer": "本文", "quote": "水者欲吾清也㧞大本薤者欲吾擊强宗也抱兒當戸欲吾開門恤孤也"},
+  {"id": "pcn-p13", "layer": "本文", "quote": "參在職果能抑强助弱以恵政得民"},
+  {"id": "pcn-p14", "layer": "本文", "quote": "元初元年遷䕶羌校尉畔羌懐其恩信"},
+  {"id": "pcn-p15", "layer": "本文", "quote": "參於道為羌所敗既已失期乃稱病引兵還坐以詐疾徵下獄"},
+  {"id": "pcn-p16", "layer": "本文", "quote": "校書郎中馬融上書請之曰"},
+  {"id": "pcn-p17", "layer": "本文", "quote": "宜逺覽二君使參慬得在寛宥之科"},
+  {"id": "pcn-p18", "layer": "本文", "quote": "書奏赦參等"},
+  {"id": "pcn-p19", "layer": "本文", "quote": "後以參為遼東太守永建元年遷度遼将軍四年入為大鴻臚"},
+  {"id": "pcn-p20", "layer": "本文", "quote": "尚書僕射虞詡薦參有宰相器能順帝時以為太尉録尚書事"},
+  {"id": "pcn-p21", "layer": "本文", "quote": "是時三公之中參名忠直數為左右所陷毁以所舉用忤帝㫖司隸承風案之時當㑹茂才孝廉參以被奏稱疾不得㑹"},
+  {"id": "pcn-p22", "layer": "本文", "quote": "上計掾廣漢叚恭因會上疏曰伏見道路行人農夫織婦皆曰太尉龎參竭忠盡節"},
+  {"id": "pcn-p23", "layer": "本文", "quote": "書奏詔即遣小黄門視參疾太醫致羊酒"},
+  {"id": "pcn-p24", "layer": "本文", "quote": "後參夫人疾前妻子投於井而殺之參素與洛陽令祝良不平良聞之率吏卒入太尉府案實其事乃上參罪遂因灾異䇿免"},
+  {"id": "pcn-p25", "layer": "本文", "quote": "陽嘉四年復以參為太尉永和元年以乆病罷卒於家"},
+  {"id": "pcn-p26", "layer": "本文", "quote": "比年羌冦特困隴右供徭賦役為損日滋官負人責數十億萬"},
+  {"id": "pcn-p27", "layer": "本文", "quote": "今宜徙邉郡不能自存者入居諸陵田戍故縣孤城絶郡以權徙之"}
+ ],
+ "events": [
+  {"id": "pcn-e01", "person": "pang-can", "kind": "出自", "layer": "本文", "summary": "字は仲達、河南緱氏の人。", "evidence": ["pcn-p01"]},
+  {"id": "pcn-e02", "person": "pang-can", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "郡に仕えて知られなかったが、河南尹の龎奮が見て奇とし、孝廉に挙げた。", "participants": [{"role": "推薦者", "name": "龎奮"}], "evidence": ["pcn-p02"], "links": [{"to": "pcn-e03", "kind": "経路"}]},
+  {"id": "pcn-e03", "person": "pang-can", "kind": "任命", "office": "左校令", "layer": "本文", "summary": "左校令に拝された。法に触れて若盧に輸作された。", "evidence": ["pcn-p03"]},
+  {"id": "pcn-e04", "person": "pang-can", "kind": "上書", "date_original": "永初元年", "layer": "本文", "summary": "徒の中から子の俊に、「万里に糧を運んで羌に就くより、兵を養って疲れを待つべき。鄧騭は兵を収め、涼州の士民を三輔に移せ」と上書させた。", "participants": [{"role": "子", "name": "俊"}, {"role": "評された者", "name": "騭", "person": "deng-zhi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["pcn-p04", "pcn-p05"]},
+  {"id": "pcn-e05", "person": "pang-can", "kind": "救済", "office": "謁者", "layer": "本文", "summary": "御史中丞の樊準が「鷙鳥百羽も一羽の鶚に如かず」と薦め、鄧太后が徒中から謁者に抜き、三輔の諸軍を督させた。", "participants": [{"role": "推薦者", "name": "樊凖", "person": "fan-zhun"}, {"role": "抜擢した者", "name": "鄧太后", "person": "deng-taihou"}], "evidence": ["pcn-p06", "pcn-p07"], "links": [{"to": "pcn-e04", "kind": "応答"}]},
+  {"id": "pcn-e06", "person": "pang-can", "kind": "奏記", "date_original": "四年", "date_reading": {"era": "永初", "year": 4, "certainty": "文脈", "reason": "「永初元年」に続く「四年」。"}, "layer": "本文", "summary": "鄧騭に、西域を棄て、辺郡で自存できない者を三輔に入れよと説いた。騭らは従おうとしたが、異論が多く止んだ。", "note": "涼州を縮める議。虞詡がこれに反対した（虞詡伝）。", "participants": [{"role": "説かれた者", "name": "鄧騭", "person": "deng-zhi"}], "evidence": ["pcn-p08", "pcn-p09", "pcn-p10"]},
+  {"id": "pcn-e07", "person": "pang-can", "kind": "任命", "office": "漢陽太守", "layer": "本文", "summary": "漢陽太守となり、隠者の任棠を訪ねた。棠は語らず、大きな薤の一株と水の一盂を屏の前に置き、孫を抱いて戸の下に伏せた。參は「水は清くあれ、大本の薤を抜くのは強宗を撃て、幼子を抱いて戸に当たるのは門を開いて孤を恤めということ」と悟り、そのとおりに治めて民の心を得た。", "participants": [{"role": "訪ねられた者", "name": "任棠", "person": "ren-tang"}], "evidence": ["pcn-p11", "pcn-p12", "pcn-p13"]},
+  {"id": "pcn-e08", "person": "pang-can", "kind": "任命", "office": "䕶羌校尉", "date_original": "元初元年", "layer": "本文", "summary": "護羌校尉に遷り、叛羌は恩信に懐いた。令居に戻り、河西の路を通じた。", "evidence": ["pcn-p14"]},
+  {"id": "pcn-e09", "person": "pang-can", "kind": "敗北", "layer": "本文", "summary": "北地の羌を撃つ期に、道で敗れて遅れ、病と言って兵を引いた。詐りの罪で獄に下った。", "evidence": ["pcn-p15"]},
+  {"id": "pcn-e10", "person": "pang-can", "kind": "救済", "layer": "本文", "summary": "校書郎中の馬融が、荀林父・孟明の例を引いて、參と梁慬の赦しを上書し、赦された。", "participants": [{"role": "救済者", "name": "馬融", "person": "ma-rong"}, {"role": "ともに弾劾された者", "name": "慬", "person": "liang-qin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["pcn-p16", "pcn-p17", "pcn-p18"], "links": [{"to": "pcn-e09", "kind": "応答"}]},
+  {"id": "pcn-e11", "person": "pang-can", "kind": "任命", "office": "度遼将軍・大鴻臚", "date_original": "永建元年", "layer": "本文", "summary": "遼東太守、度遼将軍、大鴻臚。", "evidence": ["pcn-p19"]},
+  {"id": "pcn-e12", "person": "pang-can", "kind": "任命", "office": "太尉・録尚書事", "layer": "本文", "summary": "尚書僕射の虞詡が宰相の器能があると薦め、太尉・録尚書事となった。", "participants": [{"role": "推薦者", "name": "虞詡", "person": "yu-xu"}, {"role": "時の帝", "name": "順帝", "person": "shun-di"}], "evidence": ["pcn-p20"]},
+  {"id": "pcn-e13", "person": "pang-can", "kind": "誣告", "layer": "本文", "summary": "三公のなかで忠直と名があり、左右にたびたび毀られた。推した者が帝の意に逆らい、司隸に調べられ、茂才・孝廉の会にも病と称して出なかった。", "evidence": ["pcn-p21"]},
+  {"id": "pcn-e14", "person": "pang-can", "kind": "救済", "layer": "本文", "summary": "上計掾の段恭が「農夫・織婦まで、太尉は忠を尽くすと言う」と上疏し、帝はすぐ小黄門に見舞わせ、羊と酒を送った。", "participants": [{"role": "救済者", "name": "叚恭", "person": "duan-gong"}], "evidence": ["pcn-p22", "pcn-p23"], "links": [{"to": "pcn-e13", "kind": "応答"}]},
+  {"id": "pcn-e15", "person": "pang-can", "kind": "事件", "office": "太尉", "layer": "本文", "summary": "後の夫人が前妻の子を井に投げて殺した。仲の悪い洛陽令の祝良が府に入って調べ、罪を上げ、災異により策免された。良も宰相を辱めたとして獄に繋がれたが、吏人数千万が代わりを請い、許された。", "note": "「日有數千萬人」は底本のまま。", "participants": [{"role": "訴えた者", "name": "祝良", "person": "zhu-liang"}], "evidence": ["pcn-p24"]},
+  {"id": "pcn-e16", "person": "pang-can", "kind": "死", "date_original": "永和元年", "layer": "本文", "summary": "陽嘉四年にふたたび太尉となり、永和元年、久しい病で罷め、家で死んだ。", "evidence": ["pcn-p25"]}
+ ],
+ "notes": [
+  {"id": "pcn-q01", "kind": "考察", "person": "pang-can", "persons": ["yu-xu", "deng-zhi", "fu-xie"], "title": "涼州を縮める側の言い分", "detail": "虞詡の伝では、涼州を棄てる議は退けられる側に置かれる。龎參の伝を読むと、その側の理由が分かる。千里の転送で隴右も三輔も疲れきり、人の負う債は数十億万。空いた三輔に辺の民を入れれば守れる、という計算である。參自身は漢陽太守・護羌校尉として羌を懐けてもいて、棄てよと言うだけの人ではない。二つの伝を並べて初めて、争点が見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["pcn-p26", "pcn-p27"]}
+ ],
+ "surveys": [
+  {"person": "pang-can", "topic": "孝廉", "status": "記載あり", "note": "龎參伝を終わりまで読んだ。河南尹の龎奮が孝廉に挙げた。上書・奏記は要点だけ。"}
+ ]
+}

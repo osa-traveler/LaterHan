@@ -1,0 +1,33 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "賈彪傳"},
+ "passages": [
+  {"id": "jbi-p01", "layer": "本文", "quote": "賈彪字偉節潁川定陵人也少遊京師志節慷慨與同郡荀爽齊名"},
+  {"id": "jbi-p02", "layer": "本文", "quote": "初仕州郡舉孝亷補新息長"},
+  {"id": "jbi-p03", "layer": "本文", "quote": "小民困貧多不飬子彪嚴為其制與殺人同罪"},
+  {"id": "jbi-p04", "layer": "本文", "quote": "彪怒曰賊寇害人此則常理母子相殘逆天違道遂驅車北行案驗其罪"},
+  {"id": "jbi-p05", "layer": "本文", "quote": "數年間人飬子者千數僉曰賈父所長生男名為賈子生女名為賈女"},
+  {"id": "jbi-p06", "layer": "本文", "quote": "彪謂同志曰吾不西行大禍不觧乃入洛陽說城門校尉竇武尚書霍諝武等訟之桓帝以此大赦黨人李膺出曰吾得免此賈生之謀也"},
+  {"id": "jbi-p07", "layer": "本文", "quote": "先是岑晊以黨事逃亡親友多匿焉彪獨閉門不納"},
+  {"id": "jbi-p08", "layer": "本文", "quote": "公孝以要君致釁自遺其咎吾以不能奮戈相待反可容隐之乎"},
+  {"id": "jbi-p09", "layer": "本文", "quote": "以黨禁錮卒于家"},
+  {"id": "jbi-p10", "layer": "本文", "quote": "初彪兄弟三人並有髙名而彪最優故天下稱曰賈氏三虎偉節最怒"},
+  {"id": "jbi-p11", "layer": "本文", "quote": "延熹元年黨事起太尉陳蕃争之不能得"}
+ ],
+ "events": [
+  {"id": "jbi-e01", "person": "jia-weijie", "kind": "出自", "layer": "本文", "summary": "字は偉節、潁川定陵の人。若くして京師に遊び、志節は慷慨、同郡の荀爽と名を斉しくした。", "participants": [{"role": "合わせて書かれる者", "name": "荀爽", "person": "xun-shuang"}], "evidence": ["jbi-p01"]},
+  {"id": "jbi-e02", "person": "jia-weijie", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "州郡に仕え、孝廉に挙げられた。", "evidence": ["jbi-p02"], "links": [{"to": "jbi-e03", "kind": "経路"}]},
+  {"id": "jbi-e03", "person": "jia-weijie", "kind": "任命", "office": "新息長", "layer": "本文", "summary": "新息長に補された。貧しくて子を養わない者が多いので、殺人と同じ罪とした。", "evidence": ["jbi-p02", "jbi-p03"]},
+  {"id": "jbi-e04", "person": "jia-weijie", "kind": "治績", "office": "新息長", "layer": "本文", "summary": "城の南に強盗殺人、北に子を殺した母があった。掾が南へ行こうとすると、「賊が人を害するのは常の理。母子が殺し合うのは天に逆らう」と怒り、北へ行った。南の賊も自ら縛って出頭した。数年で養われた子は千を数え、「賈父の長ずるところ」と、男は賈子、女は賈女と名づけられた。", "evidence": ["jbi-p04", "jbi-p05"]},
+  {"id": "jbi-e05", "person": "jia-weijie", "kind": "救済", "date_reading": {"era": "永康", "year": 1, "certainty": "文脈", "reason": "竇武の上疏が永康元年（竇武伝）。伝は「延熹元年黨事起」と書く。"}, "layer": "本文", "summary": "党事が起こり、陳蕃が争っても得られず、だれも言わなくなった。彪は「わたしが西へ行かなければ、大禍は解けない」と洛陽に入り、竇武・霍諝を説いて訴えさせた。桓帝は党人を大赦し、李膺は「免れたのは賈生の謀だ」と言った。", "participants": [{"role": "説かれた者", "name": "竇武", "person": "dou-wu"}, {"role": "説かれた者", "name": "霍諝", "person": "huo-xu"}, {"role": "救われた者", "name": "李膺", "person": "li-ying"}], "evidence": ["jbi-p06"]},
+  {"id": "jbi-e06", "person": "jia-weijie", "kind": "謝絶", "layer": "本文", "summary": "のがれた岑晊を、親しい者は多く匿ったが、彪だけは門を閉ざした。「時を見て動き、後の人に累を及ぼすなという。公孝は君に求めて釁を招き、自分で咎を残した。戈を奮って相待てないうえに、匿えようか」と言い、人は裁きの正しさに服した。", "participants": [{"role": "退けられた者", "name": "岑晊", "person": "cen-zhi"}], "evidence": ["jbi-p07", "jbi-p08"]},
+  {"id": "jbi-e07", "person": "jia-weijie", "kind": "死", "layer": "本文", "summary": "党で禁錮され、家で死んだ。", "evidence": ["jbi-p09"]},
+  {"id": "jbi-e08", "person": "jia-weijie", "kind": "評価", "layer": "本文", "summary": "兄弟三人とも高い名があり、「賈氏の三虎、偉節最も怒る」と称えられた。", "evidence": ["jbi-p10"]}
+ ],
+ "notes": [
+  {"id": "jbi-q01", "kind": "未解決点", "person": "jia-weijie", "persons": ["dou-wu", "li-ying"], "title": "党事の起こりは「延熹元年」か", "detail": "賈彪伝は「延熹元年黨事起」と書く。孝桓帝紀と竇武伝では、党人の獄は延熹九年（166）、赦しは永康元年（167）である。底本の「元」は「九」の誤りかもしれない。底本のまま置く。", "author": "AI", "status": "未着手", "next_step": "影印と、ほかの版の本文を見る。", "date": "2026-12-23", "events": ["jbi-e05"], "evidence": ["jbi-p11"]}
+ ],
+ "surveys": [
+  {"person": "jia-weijie", "topic": "孝廉", "status": "記載あり", "note": "賈彪伝を終わりまで読んだ。州郡に仕え、孝廉に挙げられて新息長。"}
+ ]
+}

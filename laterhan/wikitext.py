@@ -10,7 +10,7 @@
 - {{SKchar|番号}}           文字コードの無い字。⟦SKchar:番号⟧ と書き換えて残す
                             （ほかの記号の中に入れ子で出るため）
 - {{?}}                     起こせなかった字。⟦?⟧ と書き換えて残す
-- {{DG|…}}                  本文の行（字間を詰めた行の印）。中身は本文
+- {{DG|…}}                  本文の行（字間を詰めた行の印）。中身は本文。中に注が入れ子で出る
 """
 
 import re
@@ -22,6 +22,9 @@ SECTION_RE = re.compile(
 )
 NOINCLUDE_RE = re.compile(r"<noinclude>.*?</noinclude>", re.S)
 TOKEN_RE = re.compile(r"\{\{(DL|small|gap|DG)\|([^{}]*)\}\}")
+# 入れ子で出るもの：DG の中の注、注の中の字下げ
+WRAP_RE = re.compile(r"\{\{DG\|((?:[^{}]|\{\{(?:DL|small)\|[^{}]*\}\})*)\}\}")
+GAP_RE = re.compile(r"\{\{gap\|[^{}]*\}\}")
 SKCHAR_RE = re.compile(r"\{\{SKchar\|(\d+)\}\}")
 ANY_TEMPLATE_RE = re.compile(r"\{\{([^|{}]+)")
 KNOWN_TEMPLATES = {"DL", "small", "gap", "SKchar", "?", "DG"}
@@ -120,6 +123,7 @@ def page_segments(page_title: str, wikitext: str) -> List[Segment]:
                     before, text = text, TOKEN_RE.sub(_heading_token, text)
                 out.append(Segment("heading", leaf, page_title, text.strip()))
                 continue
+            line = WRAP_RE.sub(r"\1", GAP_RE.sub("", line))
             pos = 0
             for m in TOKEN_RE.finditer(line):
                 if m.start() > pos:

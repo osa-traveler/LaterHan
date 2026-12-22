@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "83", "juan_common": "53", "biography": "姜肱傳"},
+ "passages": [
+  {"id": "jgo-p01", "layer": "本文", "quote": "姜肱字伯淮彭城廣戚人也家世名族"},
+  {"id": "jgo-p02", "layer": "本文", "quote": "肱與二弟仲海季江俱以孝行著聞其友愛天至常共臥起及各娶妻兄弟相戀不能别寢以係嗣當立乃遞往就室"},
+  {"id": "jgo-p03", "layer": "本文", "quote": "肱博通五經兼明星緯士之逺来就學者三千餘人"},
+  {"id": "jgo-p04", "layer": "本文", "quote": "諸公爭加辟命皆不就二弟名聲相次亦不應徴聘"},
+  {"id": "jgo-p05", "layer": "本文", "quote": "肱嘗與季江謁郡夜於道遇盜欲殺之肱兄弟更相爭死賊遂兩釋焉"},
+  {"id": "jgo-p06", "layer": "本文", "quote": "肱託以它辭終不言盜盜聞而感悔後乃就精廬求見徴君"},
+  {"id": "jgo-p07", "layer": "本文", "quote": "後與徐穉俱徴不至"},
+  {"id": "jgo-p08", "layer": "本文", "quote": "桓帝乃下彭城使畫工圗其形狀肱臥於幽闇以被韜靣"},
+  {"id": "jgo-p09", "layer": "本文", "quote": "工竟不得見之"},
+  {"id": "jgo-p10", "layer": "本文", "quote": "中常侍曹節等專執朝事新誅太傅陳蕃大將軍竇武欲借寵賢徳以釋衆望乃白徴肱為太守"},
+  {"id": "jgo-p11", "layer": "本文", "quote": "吾以虛獲實遂藉聲價明明在上猶當固其本志况今政在閹竪夫何為哉"},
+  {"id": "jgo-p12", "layer": "本文", "quote": "遂羸服閒行竄伏青州界中賣卜給食"},
+  {"id": "jgo-p13", "layer": "本文", "quote": "年七十七熹平二年終于家弟子陳留劉操追慕肱徳共刋石頌之"}
+ ],
+ "events": [
+  {"id": "jgo-e01", "person": "jiang-gong", "kind": "出自", "layer": "本文", "summary": "字は伯淮、彭城廣戚の人。家は代々の名族。", "evidence": ["jgo-p01"]},
+  {"id": "jgo-e02", "person": "jiang-gong", "kind": "行状", "layer": "本文", "summary": "弟の仲海・季江とともに孝行で知られた。友愛は天性で、いつも臥起をともにし、妻を娶っても別に寝ることができず、跡継ぎのために代わる代わる室に行った。", "participants": [{"role": "弟", "name": "仲海", "person": "jiang-zhonghai"}, {"role": "弟", "name": "季江", "person": "jiang-jijiang"}], "evidence": ["jgo-p02"]},
+  {"id": "jgo-e03", "person": "jiang-gong", "kind": "教授", "layer": "本文", "summary": "五経に博く通じ、星緯にも明るかった。遠くから学びに来る者は三千余人。", "evidence": ["jgo-p03"]},
+  {"id": "jgo-e04", "person": "jiang-gong", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "諸公が争って辟命を加えたが、みな就かなかった。二人の弟も応じなかった。", "note": "回数は書かれない。一件にまとめた。", "evidence": ["jgo-p04"]},
+  {"id": "jgo-e05", "person": "jiang-gong", "kind": "辞退", "layer": "本文", "summary": "諸公の辟に就かなかった。", "evidence": ["jgo-p04"], "links": [{"to": "jgo-e04", "kind": "応答"}]},
+  {"id": "jgo-e06", "person": "jiang-gong", "kind": "逸話", "layer": "本文", "summary": "季江と夜道で盗賊に遇い、殺されそうになって兄弟は死を争った。賊は二人とも釈し、衣だけを奪った。郡で衣の無いわけを問われても、盗のことは言わなかった。盗は聞いて悔い、訪ねて物を返した。肱は受けず、酒食でねぎらって帰した。", "participants": [{"role": "弟", "name": "季江", "person": "jiang-jijiang"}], "evidence": ["jgo-p05", "jgo-p06"]},
+  {"id": "jgo-e07", "person": "jiang-gong", "kind": "徴召", "layer": "本文", "summary": "徐穉とともに徴されたが、行かなかった。", "participants": [{"role": "ともに徴された者", "name": "徐穉", "person": "xu-zhi"}], "evidence": ["jgo-p07"], "links": [{"to": "xzi-e07", "kind": "経路"}]},
+  {"id": "jgo-e08", "person": "jiang-gong", "kind": "逸話", "layer": "本文", "summary": "桓帝は彭城に命じ、画工に姿を描かせようとした。肱は暗い所に臥し、被で面を覆い、眩む病で風に当たれないと言った。画工はついに見られなかった。", "participants": [{"role": "時の帝", "name": "桓帝", "person": "huan-di"}], "evidence": ["jgo-p08", "jgo-p09"], "links": [{"to": "jgo-e07", "kind": "応答"}]},
+  {"id": "jgo-e09", "person": "jiang-gong", "kind": "任命", "office": "太守", "date_reading": {"era": "建寜", "year": 1, "certainty": "文脈", "reason": "陳蕃・竇武の誅の直後。"}, "layer": "本文", "summary": "陳蕃・竇武を誅した曹節らが、賢徳を借りて衆望を和らげようと、太守に徴した。", "note": "どの郡かは書かれない。", "participants": [{"role": "用いようとした者", "name": "曹節", "person": "cao-jie"}], "evidence": ["jgo-p10"]},
+  {"id": "jgo-e10", "person": "jiang-gong", "kind": "辞退", "layer": "本文", "summary": "友に「わたしは虚で実を獲た。明明たる上でも本志を固くするのに、まして政が閹豎にある」と告げ、身を隠して海辺へ去った。太中大夫の詔書が門に来ても、家人に「病で医者に行った」と答えさせ、青州で占いを売って食べた。何年もして還った。", "evidence": ["jgo-p11", "jgo-p12"], "links": [{"to": "jgo-e09", "kind": "応答"}]},
+  {"id": "jgo-e11", "person": "jiang-gong", "kind": "死", "date_original": "熹平二年", "layer": "本文", "summary": "七十七歳、家で死んだ。弟子の劉操が石を刻んで頌した。", "evidence": ["jgo-p13"]}
+ ],
+ "notes": [
+  {"id": "jgo-q01", "kind": "考察", "person": "jiang-gong", "persons": ["xu-zhi"], "title": "姿を描かれるのを拒んだ人", "detail": "桓帝は、来ない姜肱の姿だけでも手に入れようとして画工をやった。肱は被をかぶって見せなかった。徴しに応じないことの、いちばん端の形である。この人の姿は、どの記録にも残らない。肖像を付けるなら、本人が拒んだことを添えておく。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["jgo-e08"], "evidence": ["jgo-p08"]}
+ ],
+ "surveys": [
+  {"person": "jiang-gong", "topic": "孝廉", "status": "記載なし", "note": "姜肱伝を終わりまで読んだ。諸公の辟、玄纁の聘、太守・太中大夫。孝廉の記事は無い。"}
+ ]
+}

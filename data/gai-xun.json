@@ -1,0 +1,60 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "88", "juan_common": "58", "biography": "蓋勳傳"},
+ "passages": [
+  {"id": "gxn-p01", "layer": "本文", "quote": "蓋勳字元固敦煌廣至人也家世二千石"},
+  {"id": "gxn-p02", "layer": "本文", "quote": "初舉孝亷為漢陽長史"},
+  {"id": "gxn-p03", "layer": "本文", "quote": "涼州刺史梁鵠畏懼貴戚欲殺正和以免其負乃訪之於勳勳素與正和有仇"},
+  {"id": "gxn-p04", "layer": "本文", "quote": "勳曰不可謀事殺良非忠也乗人之危非仁也"},
+  {"id": "gxn-p05", "layer": "本文", "quote": "勳不見曰吾為梁使君謀不為蘓正和也怨之如初"},
+  {"id": "gxn-p06", "layer": "本文", "quote": "中平元年北地羌胡與邉章等寇亂隴右刺史左昌因軍興斷盜數千萬勳固諫"},
+  {"id": "gxn-p07", "layer": "本文", "quote": "勳怒曰昔荘賈後期穣苴奮劒今之從事豈重於古之監軍哉"},
+  {"id": "gxn-p08", "layer": "本文", "quote": "皆曰左使君若早從君言以兵臨我庻可自改今罪己重不得降也乃觧圍而去"},
+  {"id": "gxn-p09", "layer": "本文", "quote": "今欲多冩孝經令家家習之庶或使人知義勳諫曰昔太公封齊崔杼殺君伯禽侯魯慶父簒位此二國豈乏學者"},
+  {"id": "gxn-p10", "layer": "本文", "quote": "梟不從遂奏行之果被詔書詰責"},
+  {"id": "gxn-p11", "layer": "本文", "quote": "至狐槃為羌所破勳收餘衆百餘人為魚麗之陳羌精騎夹攻之急士卒多死勳被三創堅不動乃指木表曰必尸我於此"},
+  {"id": "gxn-p12", "layer": "本文", "quote": "句就種羌滇吾素為勳所厚乃以兵扞衆曰盖長史賢人汝曹殺之者為負天勲仰罵曰死反虜汝何知促來殺我"},
+  {"id": "gxn-p13", "layer": "本文", "quote": "羌戎服其義勇不敢加害送還漢陽"},
+  {"id": "gxn-p14", "layer": "本文", "quote": "後刺史楊雍即表勳領漢陽太守時人飢相漁食勳調榖稟之先出家糧以率衆存活者千餘人"},
+  {"id": "gxn-p15", "layer": "本文", "quote": "靈帝召見問天下何苦而反亂如此勳曰倖臣子弟擾之"},
+  {"id": "gxn-p16", "layer": "本文", "quote": "帝顧問碩碩懼不知所對而以此恨勳"},
+  {"id": "gxn-p17", "layer": "本文", "quote": "帝曰善恨見君晚羣臣初無是言也"},
+  {"id": "gxn-p18", "layer": "本文", "quote": "勳謂虞紹曰吾仍見上上甚聪明但擁蔽於左右耳若共併力誅嬖倖然後徴㧞英俊以興漢室功遂身退豈不快乎虞紹亦素有謀因相連結未及發"},
+  {"id": "gxn-p19", "layer": "本文", "quote": "司隸校尉張溫舉勳為京兆尹帝方欲延接勳而蹇碩等心懼之並勸從溫奏遂拜京兆尹"},
+  {"id": "gxn-p20", "layer": "本文", "quote": "時長安令楊黨父為中常侍恃埶貪放勲案得其臧千餘萬貴戚咸為之請勳不聼"},
+  {"id": "gxn-p21", "layer": "本文", "quote": "太子因蹇碩屬望子進為孝亷勳不肯用"},
+  {"id": "gxn-p22", "layer": "本文", "quote": "勲曰選賢所以報國也非賢不舉死亦何悔"},
+  {"id": "gxn-p23", "layer": "本文", "quote": "董卓廢少帝殺何太后勲與書曰昔伊尹霍光權以立功猶可寒心足下小醜何以終此賀者在門弔者在廬可不慎哉卓得書意甚憚之"},
+  {"id": "gxn-p24", "layer": "本文", "quote": "勳宻相要結将以討卓㑹嵩亦被徴勳以衆弱不能獨立遂並還京師自公卿以下莫不卑下於卓唯勳長揖爭禮見者皆為失色"},
+  {"id": "gxn-p25", "layer": "本文", "quote": "卓問司徒王允曰欲得快司隸校尉誰可作者允曰唯有盖京兆耳卓曰此人明智有餘然不可假以雄職乃以為越騎校尉"},
+  {"id": "gxn-p26", "layer": "本文", "quote": "卓折儁曰我百戰百勝決之於心卿勿妄説且汙我刀勲曰昔武丁之明猶求箴諌況如卿者而欲杜人之口乎卓曰戲之耳"},
+  {"id": "gxn-p27", "layer": "本文", "quote": "而内厭於卓不得意疽發背卒時年五十一遺令勿受卓賻贈"}
+ ],
+ "events": [
+  {"id": "gxn-e01", "person": "gai-xun", "kind": "出自", "layer": "本文", "summary": "字は元固、敦煌廣至の人。家は代々二千石。", "evidence": ["gxn-p01"]},
+  {"id": "gxn-e02", "person": "gai-xun", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["gxn-p02"], "links": [{"to": "gxn-e03", "kind": "経路"}]},
+  {"id": "gxn-e03", "person": "gai-xun", "kind": "任命", "office": "漢陽長史", "layer": "本文", "summary": "漢陽長史となった。", "evidence": ["gxn-p02"]},
+  {"id": "gxn-e04", "person": "gai-xun", "kind": "進言", "office": "漢陽長史", "layer": "本文", "summary": "刺史の梁鵠が、貴戚を恐れて從事の蘇正和を殺そうとし、勳に相談した。勳は正和と仇だったが、「事にかこつけて良い者を殺すのは忠でなく、人の危うさに乗じるのは仁でない」と止めた。礼に来た正和には会わず、恨みはもとのままだった。", "participants": [{"role": "問うた者", "name": "梁鵠", "person": "liang-hu-ls"}, {"role": "救われた者", "name": "正和"}], "evidence": ["gxn-p03", "gxn-p04", "gxn-p05"]},
+  {"id": "gxn-e05", "person": "gai-xun", "kind": "戦功", "date_original": "中平元年", "layer": "本文", "summary": "兵費を盗む刺史の左昌を諫めて怒られ、外に出されたが、たびたび戦功を立てた。昌が邉章らに囲まれると、渋る從事を叱って救いに行き、章らを責めた。章らは「左使君が早く君の言に従っていれば」と囲みを解いた。", "participants": [{"role": "敵", "name": "邉章", "person": "bian-zhang"}, {"role": "救われた者", "name": "左昌"}], "evidence": ["gxn-p06", "gxn-p07", "gxn-p08"]},
+  {"id": "gxn-e06", "person": "gai-xun", "kind": "進言", "layer": "本文", "summary": "刺史の宋梟は、涼州は学術が乏しいから背くのだ、家ごとに『孝経』を写して習わせようと言った。勳は「齊では崔杼が君を殺し、魯では慶父が位を簒った。この二国に学者が足りなかったか」と諫めた。梟は従わず奏し、詔で詰められた。", "participants": [{"role": "従わなかった者", "name": "梟"}], "evidence": ["gxn-p09", "gxn-p10"]},
+  {"id": "gxn-e07", "person": "gai-xun", "kind": "敗北", "layer": "本文", "summary": "護羌校尉の夏育を救おうとして狐槃で羌に敗れた。残る百余人で魚麗の陣をしき、三か所を傷つけられても動かず、木の標を指して「必ずここにわたしを屍とせよ」と言った。", "evidence": ["gxn-p11"]},
+  {"id": "gxn-e08", "person": "gai-xun", "kind": "救済", "layer": "本文", "summary": "かつて厚くした句就種の羌、滇吾が兵で衆を防ぎ、「蓋長史は賢人だ。殺す者は天に負く」と言った。勳は「死に損ないの反虜、早く殺しに来い」と罵り、馬を譲られても乗らず、捕えられた。羌は義勇に服して漢陽へ送り還した。", "participants": [{"role": "救済者", "name": "滇吾"}], "evidence": ["gxn-p12", "gxn-p13"], "links": [{"to": "gxn-e07", "kind": "応答"}]},
+  {"id": "gxn-e09", "person": "gai-xun", "kind": "治績", "office": "漢陽太守", "layer": "本文", "summary": "漢陽太守を領した。飢えて人が互いに漁り食うなか、まず自分の家の糧を出して穀を配り、千余人を生かした。", "participants": [{"role": "推薦者", "name": "楊雍"}], "evidence": ["gxn-p14"]},
+  {"id": "gxn-e10", "person": "gai-xun", "kind": "召見", "office": "討虜校尉", "layer": "本文", "summary": "討虜校尉となり、靈帝に「天下はなぜこう乱れるのか」と問われ、「倖臣の子弟が擾すからです」と答えた。その場にいた蹇碩は答えられず、恨んだ。閲兵には「徳を輝かせて兵を見せない」と言い、帝は「君に会うのが遅かった」と惜しんだ。", "participants": [{"role": "会った帝", "name": "靈帝", "person": "ling-di"}, {"role": "怨んだ者", "name": "碩", "person": "jian-shuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gxn-p15", "gxn-p16", "gxn-p17"]},
+  {"id": "gxn-e11", "person": "gai-xun", "kind": "勧誘", "office": "討虜校尉", "layer": "本文", "summary": "劉虞・袁紹とともに禁兵を典り、「上は聡明だが左右に塞がれている。力を合わせて嬖倖を誅し、英俊を抜いて漢室を興し、功遂げて身を退けば、快いではないか」と語り、結んだ。発する前に外へ出された。", "participants": [{"role": "同志", "name": "虞", "person": "liu-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "同志", "name": "紹", "person": "yuan-shao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gxn-p18"]},
+  {"id": "gxn-e12", "person": "gai-xun", "kind": "任命", "office": "京兆尹", "layer": "本文", "summary": "張溫が京兆尹に挙げ、勳を憚る蹇碩らも勧めて、京兆尹に拝された。", "participants": [{"role": "推薦者", "name": "張溫", "person": "zhang-wen"}, {"role": "退けた者", "name": "蹇碩", "person": "jian-shuo"}], "evidence": ["gxn-p19"]},
+  {"id": "gxn-e13", "person": "gai-xun", "kind": "弾劾", "office": "京兆尹", "layer": "本文", "summary": "中常侍を父にもつ長安令の楊黨の臧千余万を暴き、貴戚の取りなしを聴かなかった。", "participants": [{"role": "弾劾された者", "name": "楊黨"}], "evidence": ["gxn-p20"]},
+  {"id": "gxn-e14", "person": "gai-xun", "kind": "妨害", "office": "京兆尹", "layer": "本文", "summary": "皇太子の寵する小黄門の高望が、蹇碩を通じて子の進を孝廉に頼んだ。勳は用いず、「三怨が府を成す」と心配されて「賢を選ぶのは国に報いるため。賢でなければ挙げない。死んでも悔いない」と言った。", "note": "京兆の孝廉を選ぶ側としての記事。", "participants": [{"role": "依頼者", "name": "蹇碩", "person": "jian-shuo"}, {"role": "退けられた者", "name": "進"}], "evidence": ["gxn-p21", "gxn-p22"]},
+  {"id": "gxn-e15", "person": "gai-xun", "kind": "書", "layer": "本文", "summary": "董卓が少帝を廃し何太后を殺すと、「伊尹・霍光でさえ寒心すべきだった。足下のような小醜が、どう終わるつもりか。賀する者は門に、弔う者は廬にいる」と書き送った。卓はひどく憚った。", "participants": [{"role": "相手", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["gxn-p23"]},
+  {"id": "gxn-e16", "person": "gai-xun", "kind": "行状", "layer": "本文", "summary": "皇甫嵩と結んで卓を討とうとしたが、嵩が徴されて果たせず、都に還った。公卿がみな卓に卑下するなか、勳だけは長揖した。", "participants": [{"role": "誘った者", "name": "嵩", "person": "huangfu-song", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gxn-p24"]},
+  {"id": "gxn-e17", "person": "gai-xun", "kind": "人物評", "office": "越騎校尉", "layer": "本文", "summary": "卓が王允に「気持ちのよい司隸校尉がほしいが」と問うと、允は「蓋京兆だけです」と答えた。卓は「明智が余りある。雄職は貸せない」と越騎校尉にした。", "participants": [{"role": "評価者", "name": "王允", "person": "wang-yun"}, {"role": "問うた者", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gxn-p25"]},
+  {"id": "gxn-e18", "person": "gai-xun", "kind": "問答", "layer": "本文", "summary": "卓が、意見した朱儁に「百戦百勝、心で決める。妄りに説けば刀を汚すぞ」と言うと、勳は「武丁の明でも諫めを求めた。まして卿のような者が人の口をふさぐのか」と言った。卓は戯れだと言い、儁に謝った。", "participants": [{"role": "相手", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "救われた者", "name": "儁", "person": "zhu-jun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gxn-p26"]},
+  {"id": "gxn-e19", "person": "gai-xun", "kind": "死", "layer": "本文", "summary": "卓に屈せず、内で圧され、意を得ないまま背に疽が出て死んだ。五十一歳。卓の贈り物を受けるなと遺言した。卓は寛容を示そうと、上表して東園の秘器を賜わらせた。", "participants": [{"role": "相手", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gxn-p27"]}
+ ],
+ "notes": [
+  {"id": "gxn-q01", "kind": "考察", "person": "gai-xun", "persons": ["yuan-shao", "liu-yu", "he-jin", "chen-qiu", "dou-wu"], "title": "都で宦官を除こうとした、もう一つの輪", "detail": "蓋勳は、西園の軍が置かれたころ、劉虞・袁紹と嬖倖の誅を語り合った。陳蕃・竇武（168年）、陳球・劉郃（179年）のあと、同じ望みが袁紹のまわりに受けつがれ、何進のとき（189年）に実行される。袁紹の宦官一掃は、一人の思いつきではない。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["gxn-p18"]}
+ ],
+ "surveys": [
+  {"person": "gai-xun", "topic": "孝廉", "status": "記載あり", "note": "蓋勳伝を終わりまで読んだ。孝廉に挙げられ漢陽長史。京兆尹としては、皇太子の頼みの孝廉を退けた。"}
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "87", "juan_common": "57", "biography": "欒巴傳"},
+ "passages": [
+  {"id": "lba-p01", "layer": "本文", "quote": "欒巴字叔元魏郡内黄人也好道"},
+  {"id": "lba-p02", "layer": "本文", "quote": "順帝世以宦者給事掖庭補黄門令非其好也性質直學覽經典雖在中官不與諸常侍交接"},
+  {"id": "lba-p03", "layer": "本文", "quote": "後陽氣通暢白上乞退擢拜郎中"},
+  {"id": "lba-p04", "layer": "本文", "quote": "後陽氣通暢白上乞退擢拜郎中四遷桂陽太守"},
+  {"id": "lba-p05", "layer": "本文", "quote": "為吏人定婚姻喪紀之禮興立校學以奬進之雖幹吏卑末皆課令習讀程試殿最随能升授"},
+  {"id": "lba-p06", "layer": "本文", "quote": "荆州刺史李固薦巴治迹徴拜議郎"},
+  {"id": "lba-p07", "layer": "本文", "quote": "徴拜議郎守光祿大夫與杜喬周舉等八人徇行州郡"},
+  {"id": "lba-p08", "layer": "本文", "quote": "郡土多山川鬼怪小人常破貲産以祈禱巴素有道術能役鬼神乃悉毁壞房祀剪理姦誣於是祅異自消百姓始頗為懼終皆安之"},
+  {"id": "lba-p09", "layer": "本文", "quote": "主者欲有所侵毁巴連上書苦諫時梁太后臨朝詔詰巴"},
+  {"id": "lba-p10", "layer": "本文", "quote": "巴坐下獄抵罪禁錮還家二十餘年"},
+  {"id": "lba-p11", "layer": "本文", "quote": "靈帝即位大將軍竇武太傅陳蕃輔政徴拜議郎蕃武被誅巴以其黨復讁為永昌太守以功自劾辭病不行上書極諫理陳竇之寃帝怒下詔切責收付廷尉巴自殺"},
+  {"id": "lba-p12", "layer": "本文", "quote": "上書極諫理陳竇之寃"}
+ ],
+ "events": [
+  {"id": "lba-e01", "person": "luan-ba", "kind": "出自", "layer": "本文", "summary": "字は叔元、魏郡内黄の人。道を好んだ。", "evidence": ["lba-p01"]},
+  {"id": "lba-e02", "person": "luan-ba", "kind": "任命", "office": "黄門令", "layer": "本文", "summary": "順帝の世に、宦者として掖庭に仕え、黄門令に補された。好むところでなかった。質直で経典を学び、中官にいても諸常侍と交わらなかった。", "evidence": ["lba-p02"]},
+  {"id": "lba-e03", "person": "luan-ba", "kind": "逸話", "layer": "本文", "summary": "のちに陽気が通暢し、申し出て退いた。", "evidence": ["lba-p03"], "links": [{"to": "lba-e04", "kind": "経路"}]},
+  {"id": "lba-e04", "person": "luan-ba", "kind": "任命", "office": "郎中・桂陽太守", "layer": "本文", "summary": "郎中に拝され、四たび遷って桂陽太守となった。", "evidence": ["lba-p04"]},
+  {"id": "lba-e05", "person": "luan-ba", "kind": "治績", "office": "桂陽太守", "layer": "本文", "summary": "南の辺の典訓に慣れない民に、婚姻・喪紀の礼を定め、学校を立てた。身分の低い幹吏にも読み書きを課し、能に応じて職を授けた。七年。", "evidence": ["lba-p05"]},
+  {"id": "lba-e06", "person": "luan-ba", "kind": "推薦", "category": "治迹", "layer": "本文", "count_status": "1件", "summary": "荊州刺史の李固が治績を薦めた。", "participants": [{"role": "推薦者", "name": "李固", "person": "li-gu"}], "evidence": ["lba-p06"], "links": [{"to": "lba-e07", "kind": "経路"}]},
+  {"id": "lba-e07", "person": "luan-ba", "kind": "任命", "office": "議郎・守光祿大夫", "date_reading": {"era": "漢安", "year": 1, "certainty": "文脈", "reason": "八使の派遣の年（孝順帝紀）。"}, "layer": "本文", "summary": "議郎に拝され、杜喬・周舉ら八人と州郡を巡った。", "participants": [{"role": "同僚", "name": "杜喬", "person": "du-qiao"}, {"role": "同僚", "name": "周舉", "person": "zhou-ju"}], "evidence": ["lba-p07"]},
+  {"id": "lba-e08", "person": "luan-ba", "kind": "治績", "office": "豫章太守", "layer": "本文", "summary": "豫章太守。山川の鬼怪に祈って財を失う民が多いので、房祀を毀し、姦誣を治めた。巴はもともと道術があって鬼神を役したという。はじめ懼れた百姓も、のちに安んじた。", "evidence": ["lba-p08"]},
+  {"id": "lba-e09", "person": "luan-ba", "kind": "上書", "office": "尚書", "layer": "本文", "summary": "沛の相、尚書。順帝の憲陵のため小民の墓を壊そうとするのを、続けて苦諫した。梁太后は「二十頃にすぎないのに、虚しく冢墓を壊すと言う」と詰り、獄に下した。禁錮されて家に二十余年。", "participants": [{"role": "詰問者", "name": "梁太后", "person": "liang-taihou"}], "evidence": ["lba-p09", "lba-p10"]},
+  {"id": "lba-e10", "person": "luan-ba", "kind": "死", "layer": "本文", "summary": "竇武・陳蕃が輔政して議郎に徴したが、二人が誅され、党として永昌太守に讁された。病と言って行かず、陳・竇の冤を極言した。帝は怒って廷尉に付し、巴は自殺した。", "participants": [{"role": "用いた者", "name": "竇武", "person": "dou-wu"}, {"role": "用いた者", "name": "陳蕃", "person": "chen-fan"}, {"role": "時の帝", "name": "帝", "person": "ling-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lba-p11"]}
+ ],
+ "notes": [
+  {"id": "lba-q01", "kind": "考察", "person": "luan-ba", "persons": ["dou-wu", "chen-fan", "lu-qiang", "liang-he"], "title": "宦官から出て、宦官に殺された側に立つ", "detail": "欒巴は、宦者として掖庭に入り、体が戻ったとして外へ出、太守・尚書となり、陳蕃・竇武の冤を訴えて死んだ。子の賀は太守になっている。「陽気が通暢」の真偽は分からないが、宦官という身分から士の側へ移った、ほかに例を見ない経歴である。宦官の中にも、鄭衆・良賀・呂强のように士に近い人がいたことと合わせて読む。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lba-e03"], "evidence": ["lba-p03", "lba-p12"]}
+ ],
+ "surveys": [
+  {"person": "luan-ba", "topic": "孝廉", "status": "該当なし", "note": "欒巴伝を終わりまで読んだ。宦者として出て、郎中に拝された。推薦は李固が治績を薦めた記事だけで、郡国の孝廉の経路に乗らない。"}
+ ]
+}

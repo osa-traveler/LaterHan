@@ -1,0 +1,44 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "94", "juan_common": "64", "biography": "史弼傳"},
+ "passages": [
+  {"id": "sbi-p01", "layer": "本文", "quote": "史弼字公謙陳留考城人也父敞順帝時以佞辯至尚書郡守"},
+  {"id": "sbi-p02", "layer": "本文", "quote": "弼少篤學聚徒數百仕州郡辟公府遷北軍中侯"},
+  {"id": "sbi-p03", "layer": "本文", "quote": "桓帝弟渤海王悝素行險辟僭傲多不法弼懼其驕悖為亂乃上封事"},
+  {"id": "sbi-p04", "layer": "本文", "quote": "帝以至親不忍下其事後悝竟坐逆謀貶為癭陶王"},
+  {"id": "sbi-p05", "layer": "本文", "quote": "郡國所奏相連及者多至數百唯弼獨無所上"},
+  {"id": "sbi-p06", "layer": "本文", "quote": "青州六郡其五有黨近國甘陵亦考南北部平原何理而得獨無"},
+  {"id": "sbi-p07", "layer": "本文", "quote": "淫刑濫罰以逞非理則平原之人戶可為黨相有死而己所不能也"},
+  {"id": "sbi-p08", "layer": "本文", "quote": "從事大怒即收郡僚職送獄遂舉奏弼會黨禁中解弼以俸贖罪得免濟活者千餘人"},
+  {"id": "sbi-p09", "layer": "本文", "quote": "被一切詔書當舉孝廉弼知多權貴請託乃豫勑斷絶書屬中常侍侯覽果遣諸生齎書請之并求假鹽稅"},
+  {"id": "sbi-p10", "layer": "本文", "quote": "太守忝荷重任當選士報國爾何人而偽詐無狀命左右引出楚捶數百"},
+  {"id": "sbi-p11", "layer": "本文", "quote": "遂付安邑獄即日考殺之"},
+  {"id": "sbi-p12", "layer": "本文", "quote": "侯覽大怨遂詐作飛章下司𨽻誣弼誹謗檻車徴"},
+  {"id": "sbi-p13", "layer": "本文", "quote": "唯前孝康裴瑜送到崤澠之間"},
+  {"id": "sbi-p14", "layer": "本文", "quote": "弼曰誰謂荼苦其甘如薺昔人刎頸九死不恨"},
+  {"id": "sbi-p15", "layer": "本文", "quote": "前孝廉魏劭毁變形服詐為家僮瞻䕶於弼"},
+  {"id": "sbi-p16", "layer": "本文", "quote": "劭與同郡人賣郡邸行賂於侯覽得減死罪一等論輸左校"},
+  {"id": "sbi-p17", "layer": "本文", "quote": "議郎何休又訟弼有幹國之器宜登台相徴拜議郎"},
+  {"id": "sbi-p18", "layer": "本文", "quote": "徴拜議郎侯覽等惡之光和中出為彭城相會病卒"},
+  {"id": "sbi-p19", "layer": "本文", "quote": "被一切詔書當舉孝廉弼知多權貴請託乃豫勑斷絶書屬"},
+  {"id": "sbi-p20", "layer": "本文", "quote": "平原行貨以免君無乃蚩乎陶丘洪曰昔文王牖里閎散懐金"}
+ ],
+ "events": [
+  {"id": "sbi-e01", "person": "shi-bi", "kind": "出自", "layer": "本文", "summary": "字は公謙、陳留考城の人。父の敞は順帝の時、佞辯で尚書・郡守に至った。", "participants": [{"role": "父", "name": "敞"}], "evidence": ["sbi-p01"]},
+  {"id": "sbi-e02", "person": "shi-bi", "kind": "教授", "layer": "本文", "summary": "若くして篤く学び、数百人を集めて教えた。州郡に仕え、公府に辟された。", "evidence": ["sbi-p02"]},
+  {"id": "sbi-e03", "person": "shi-bi", "kind": "上書", "office": "北軍中侯", "layer": "本文", "summary": "北軍中候のとき、桓帝の弟の渤海王悝の驕りを、罪を公にし、のち赦すべきだと封事で説いた。帝は下さず、悝はのちに謀に坐して癭陶王に貶された。", "participants": [{"role": "評された者", "name": "渤海王悝", "person": "liu-kui-bohai"}, {"role": "時の帝", "name": "桓帝", "person": "huan-di"}], "evidence": ["sbi-p03", "sbi-p04"]},
+  {"id": "sbi-e04", "person": "shi-bi", "kind": "応答", "office": "平原相", "layer": "本文", "summary": "平原の相のとき、鉤党を挙げる詔に、ほかの郡は数百人に至ったが、弼だけ報告しなかった。從事に「青州の六郡、五つに党がある。平原だけなぜ無い」と責められ、「上司の意を望んで良善を誣いるなら、平原の戸はみな党になる。相は死ぬだけだ」と答えた。", "evidence": ["sbi-p05", "sbi-p06", "sbi-p07"]},
+  {"id": "sbi-e05", "person": "shi-bi", "kind": "下獄", "layer": "本文", "summary": "從事は郡の僚職を獄に送り、弼を奏した。党禁が中途で解け、俸で罪を贖って免れた。千余人を救った。", "evidence": ["sbi-p08"], "links": [{"to": "sbi-e04", "kind": "応答"}]},
+  {"id": "sbi-e06", "person": "shi-bi", "kind": "謝絶", "office": "河東太守", "layer": "本文", "summary": "河東太守のとき、孝廉を挙げる詔に、権貴の請託を見こして書を断った。侯覽が諸生に書を持たせて鹽税も求めた。弼は「重任にあり、士を選んで国に報いる」と捕え、数百打たせ、獄で考え殺した。", "participants": [{"role": "依頼者", "name": "侯覽", "person": "hou-lan"}], "evidence": ["sbi-p09", "sbi-p10", "sbi-p11"], "links": [{"to": "sbi-e07", "kind": "作用"}]},
+  {"id": "sbi-e07", "person": "shi-bi", "kind": "下獄", "layer": "本文", "summary": "侯覽は飛章を作って誹謗と誣い、檻車で徴された。裴瑜だけが崤・澠の間まで送った。「荼は苦しいと誰が言う。甘きこと薺のごとし」。", "participants": [{"role": "誣告者", "name": "侯覽", "person": "hou-lan"}, {"role": "同志", "name": "裴瑜", "person": "pei-yu"}], "evidence": ["sbi-p12", "sbi-p13", "sbi-p14"], "links": [{"to": "sbi-e08", "kind": "作用"}]},
+  {"id": "sbi-e08", "person": "shi-bi", "kind": "処罰", "layer": "本文", "summary": "棄市に当たったが、前の孝廉の魏劭が姿を変えて家僮となり、郡の邸を売って侯覽に賂し、死一等を減じて左校に輸された。", "participants": [{"role": "賂を贈った者", "name": "魏劭", "person": "wei-shao"}, {"role": "賂を受けた者", "name": "侯覽", "person": "hou-lan"}], "evidence": ["sbi-p15", "sbi-p16"]},
+  {"id": "sbi-e09", "person": "shi-bi", "kind": "推薦", "category": "幹國之器", "layer": "本文", "count_status": "1件", "summary": "刑が終わって門を閉じた。何休が、国を幹す器で台相に登るべきだと訟えた。", "participants": [{"role": "推薦者", "name": "何休", "person": "he-xiu"}], "evidence": ["sbi-p17"], "links": [{"to": "sbi-e10", "kind": "経路"}]},
+  {"id": "sbi-e10", "person": "shi-bi", "kind": "任命", "office": "議郎・彭城相", "layer": "本文", "summary": "議郎に徴された。侯覽らが悪み、光和中に彭城の相に出て、病で死んだ。", "evidence": ["sbi-p18"]}
+ ],
+ "notes": [
+  {"id": "sbi-q01", "kind": "考察", "person": "shi-bi", "persons": ["hou-lan", "chong-gao", "wei-shao"], "title": "孝廉の請託の、いちばん生々しい場面", "detail": "種暠伝では、権門の書が太守にのしかかり、六人のうち五人が埋まった。史弼は、書を持ってきた諸生を打ち殺した。侯覽の側は飛章で返し、命が助かったのは賂のおかげだった。議論した人は「賂で救うのは恥ではないか」と譏り、陶丘洪が文王の故事で弁じた。孝廉をめぐって、請託・誣告・賄賂が一続きに書かれる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["sbi-e06", "sbi-e07", "sbi-e08"], "evidence": ["sbi-p19", "sbi-p20"]}
+ ],
+ "surveys": [
+  {"person": "shi-bi", "topic": "孝廉", "status": "記載なし", "note": "史弼伝と論を終わりまで読んだ。本人は州郡・公府の辟から。本人の孝廉の記事は無い。選ぶ側として、また前の孝廉の裴瑜・魏劭が出る。底本の「前孝康」は孝廉の誤りと見えるが、直していない。"}
+ ]
+}

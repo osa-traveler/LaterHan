@@ -1,0 +1,51 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "86", "juan_common": "56", "biography": "王龔傳"},
+ "passages": [
+  {"id": "wgc-p01", "layer": "本文", "quote": "暢字叔茂少以清實為稱無所交黨初舉孝亷辭病不就"},
+  {"id": "wgc-p02", "layer": "本文", "quote": "大將軍梁商特辟舉茂才"},
+  {"id": "wgc-p03", "layer": "本文", "quote": "四遷尚書令出為齊相徵拜司𨽻校尉轉漁陽太守所在以嚴明為稱坐事免官"},
+  {"id": "wgc-p04", "layer": "本文", "quote": "桓帝特詔三公令髙選庸能太尉陳蕃薦暢清方公正有不可犯之色由是復為尚書"},
+  {"id": "wgc-p05", "layer": "本文", "quote": "太尉陳蕃薦暢清方公正有不可犯之色由是復為尚書"},
+  {"id": "wgc-p06", "layer": "本文", "quote": "尋拜南陽太守前後二千石逼懼帝鄉貴戚多不稱職"},
+  {"id": "wgc-p07", "layer": "本文", "quote": "諸受臧二千萬以上不自首實者盡入財物若其隐伏使吏發屋伐樹堙井夷竈豪右大震"},
+  {"id": "wgc-p08", "layer": "本文", "quote": "功曹張敞奏記諫曰"},
+  {"id": "wgc-p09", "layer": "本文", "quote": "愚以為懇懇用刑不如行恩孳孳求姦未若禮賢"},
+  {"id": "wgc-p10", "layer": "本文", "quote": "暢深納敞諫更崇寛政慎刑簡罸教化遂行"},
+  {"id": "wgc-p11", "layer": "本文", "quote": "郡中豪族多以奢靡相尚暢常布衣皮褥車馬嬴敗以矯其敝"},
+  {"id": "wgc-p12", "layer": "本文", "quote": "同郡劉表時年十七從暢受學進諫曰"},
+  {"id": "wgc-p13", "layer": "本文", "quote": "蘧伯玉恥獨為君子"},
+  {"id": "wgc-p14", "layer": "本文", "quote": "夫以約失之鮮矣"},
+  {"id": "wgc-p15", "layer": "本文", "quote": "後徵為長樂衛尉建寧元年遷司空數月以水災䇿免"},
+  {"id": "wgc-p16", "layer": "本文", "quote": "明年卒於家"},
+  {"id": "wgc-p17", "layer": "本文", "quote": "同郡劉表時年十七從暢受學"},
+  {"id": "wgc-p18", "layer": "本文", "quote": "卒於家子暢"},
+  {"id": "wgc-p19", "layer": "本文", "quote": "謙子粲以文才知名"}
+ ],
+ "events": [
+  {"id": "wgc-e01", "person": "wang-chang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。若いときから清実で称され、交わり党することがなかった。", "evidence": ["wgc-p01"]},
+  {"id": "wgc-e02", "person": "wang-chang", "kind": "辞退", "layer": "本文", "summary": "病と言って就かなかった。", "evidence": ["wgc-p01"], "links": [{"to": "wgc-e01", "kind": "応答"}]},
+  {"id": "wgc-e03", "person": "wang-chang", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "大将軍の梁商が特に辟した。", "participants": [{"role": "辟した者", "name": "梁商", "person": "liang-shang"}], "evidence": ["wgc-p02"], "links": [{"to": "wgc-e04", "kind": "経路"}]},
+  {"id": "wgc-e04", "person": "wang-chang", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "茂才に挙げられた。", "participants": [{"role": "推薦者", "name": "梁商", "person": "liang-shang"}], "evidence": ["wgc-p02"], "links": [{"to": "wgc-e05", "kind": "経路"}]},
+  {"id": "wgc-e05", "person": "wang-chang", "kind": "任命", "office": "尚書令", "layer": "本文", "summary": "四たび遷って尚書令となり、出て齊の相、徴されて司隸校尉、漁陽太守。厳明で称された。事に坐して免官。", "evidence": ["wgc-p03"]},
+  {"id": "wgc-e06", "person": "wang-chang", "kind": "推薦", "category": "髙選庸能", "layer": "本文", "count_status": "1件", "summary": "桓帝が三公に高く庸能を選ばせ、太尉の陳蕃が「清方公正で、犯すべからざる色がある」と薦めた。", "participants": [{"role": "推薦者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["wgc-p04"], "links": [{"to": "wgc-e07", "kind": "経路"}]},
+  {"id": "wgc-e07", "person": "wang-chang", "kind": "任命", "office": "尚書", "layer": "本文", "summary": "ふたたび尚書となった。", "evidence": ["wgc-p05"]},
+  {"id": "wgc-e08", "person": "wang-chang", "kind": "任命", "office": "南陽太守", "layer": "本文", "summary": "南陽太守に拝された。帝郷の貴戚が多く、前後の太守は職にかなわなかった。", "evidence": ["wgc-p06"]},
+  {"id": "wgc-e09", "person": "wang-chang", "kind": "治績", "layer": "本文", "summary": "豪党を厳しくただした。臧二千万以上を自首しない者は財をすべて没し、隠せば家をこわし、木を切り、井戸を埋め、竈をつぶさせた。豪右は大いに震えた。", "evidence": ["wgc-p07"]},
+  {"id": "wgc-e10", "person": "wang-chang", "kind": "応答", "layer": "本文", "summary": "功曹の張敞が「懇懇と刑を用いるより恩を行い、孳孳と姦を求めるより賢を礼せよ」と諫めた。暢は深く納れ、寛政に改めて刑を慎んだ。", "participants": [{"role": "諫めた者", "name": "張敞"}], "evidence": ["wgc-p08", "wgc-p09", "wgc-p10"], "links": [{"to": "wgc-e09", "kind": "応答"}]},
+  {"id": "wgc-e11", "person": "wang-chang", "kind": "行状", "layer": "本文", "summary": "郡の豪族の奢りを正すため、いつも布の衣に皮の褥、車馬は痩せ傷んでいた。", "evidence": ["wgc-p11"]},
+  {"id": "wgc-e12", "person": "wang-chang", "kind": "問答", "layer": "本文", "summary": "十七歳の劉表が学びに来て、「奢は上を僭さず、倹は下に逼らず。独り君子であろうとするのは蘧伯玉も恥じた」と諫めた。暢は「倹約で失敗する者は少ない」と答えた。", "participants": [{"role": "諫めた者", "name": "劉表", "person": "liu-biao"}], "evidence": ["wgc-p12", "wgc-p13", "wgc-p14"], "links": [{"to": "wgc-e11", "kind": "応答"}]},
+  {"id": "wgc-e13", "person": "wang-chang", "kind": "昇進", "office": "司空", "date_original": "建寧元年", "layer": "本文", "summary": "長樂衛尉に徴され、司空に遷った。数か月で水災により策免された。", "evidence": ["wgc-p15"]},
+  {"id": "wgc-e14", "person": "wang-chang", "kind": "死", "date_original": "明年", "date_reading": {"era": "建寜", "year": 2, "certainty": "文脈", "reason": "「建寧元年」の翌年。"}, "layer": "本文", "summary": "翌年、家で死んだ。", "evidence": ["wgc-p16"]}
+ ],
+ "relations": [
+  {"id": "wgc-r01", "person": "wang-chang", "kind": "弟子", "other": "liu-biao", "layer": "本文", "note": "暢が師、劉表が弟子。", "evidence": ["wgc-p17"]},
+  {"id": "wgc-r02", "person": "wang-chang", "kind": "父", "other": "wang-gong", "layer": "本文", "note": "龔が父、暢が子。", "evidence": ["wgc-p18"]}
+ ],
+ "notes": [
+  {"id": "wgc-q01", "kind": "考察", "person": "wang-chang", "persons": ["liu-biao", "wang-can"], "title": "王暢の倹約と、弟子の劉表", "detail": "劉表は十七歳で王暢に学び、師の倹約の行き過ぎを諫めた。のちの荊州の主である。暢の孫の王粲は、文才で名を知られたとだけ書かれる。荊州で劉表に身を寄せたことは、この伝には無く、別の史料に当たる要がある。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "劉表伝（通行の巻74下）と、三国志の王粲伝を見る。", "date": "2026-12-23", "events": ["wgc-e11"], "evidence": ["wgc-p12", "wgc-p19"]}
+ ],
+ "surveys": [
+  {"person": "wang-chang", "topic": "孝廉", "status": "記載あり", "note": "王龔伝の附伝を終わりまで読んだ。孝廉は病と言って辞し、梁商の辟から茂才に挙げられた。"}
+ ]
+}

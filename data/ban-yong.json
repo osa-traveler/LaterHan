@@ -1,0 +1,44 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "77", "juan_common": "47", "biography": "班超傳（子勇）"},
+ "passages": [
+  {"id": "byo-p01", "layer": "本文", "quote": "超少子勇勇字宜僚少有父風"},
+  {"id": "byo-p02", "layer": "本文", "quote": "謹遣子勇隨獻物入塞及臣生在令勇目見中土"},
+  {"id": "byo-p03", "layer": "本文", "quote": "永初元年西域反叛以勇為軍司馬與兄雄俱出敦煌迎都護及西域甲卒而還因罷都護後西域絶無漢吏十餘年"},
+  {"id": "byo-p04", "layer": "本文", "quote": "鄧太后召勇詣朝堂會議先是公卿多以為宜閉玉門關遂棄西域勇上議曰"},
+  {"id": "byo-p05", "layer": "本文", "quote": "舊敦煌郡有營兵三百人今宜復之復置護西域副校尉居於敦煌如永元故事又宜遣西域長史將五百人屯樓蘭"},
+  {"id": "byo-p06", "layer": "本文", "quote": "若棄而不立則西域望絶望絶之後屈就北虜縁邊之郡將受困害恐河西城門必復有晝閉之儆矣"},
+  {"id": "byo-p07", "layer": "本文", "quote": "今若拒絶埶歸北屬夷虜并力以宼并凉則中國之費不止千億置之誠便於是從勇議"},
+  {"id": "byo-p08", "layer": "本文", "quote": "其後匈奴果數與車師共入宼鈔河西大被其害延光二年夏復以勇為西域長史將兵五百人出屯栁中"},
+  {"id": "byo-p09", "layer": "本文", "quote": "明年正月勇至樓蘭以鄯善歸附特加三綬"},
+  {"id": "byo-p10", "layer": "本文", "quote": "勇開以恩信白英乃率姑墨温宿自縛詣勇降"},
+  {"id": "byo-p11", "layer": "本文", "quote": "四年秋勇發敦煌張掖酒泉六千騎及鄯善疏勒車師前部兵擊後部王軍就大破之"},
+  {"id": "byo-p12", "layer": "本文", "quote": "將至索班沒處斬之以報其耻傳首京師"},
+  {"id": "byo-p13", "layer": "本文", "quote": "於是車師六國悉平其冬勇發諸國兵擊匈奴呼衍王呼衍王亡走其衆二萬餘人皆降"},
+  {"id": "byo-p14", "layer": "本文", "quote": "是後車師無復虜跡城郭皆安"},
+  {"id": "byo-p15", "layer": "本文", "quote": "而朗先有罪欲徼功自贖遂先期至爵離關"},
+  {"id": "byo-p16", "layer": "本文", "quote": "朗遂得免誅勇以後期徴下獄免後卒于家"},
+  {"id": "byo-p17", "layer": "本文", "quote": "夫要功荒外萬無一成若兵連禍結悔無及已"}
+ ],
+ "events": [
+  {"id": "byo-e01", "person": "ban-yong", "kind": "出自", "layer": "本文", "summary": "字は宜僚。班超の末の子。父の風があった。", "participants": [{"role": "父", "name": "超", "person": "ban-chao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["byo-p01"]},
+  {"id": "byo-e02", "person": "ban-yong", "kind": "逸話", "layer": "本文", "summary": "父の超が帰郷を願う上書に、「生きて玉門關に入りたい」「勇に中土を見せたい」と、勇を献物とともに塞に入らせた。", "evidence": ["byo-p02"]},
+  {"id": "byo-e03", "person": "ban-yong", "kind": "使者", "office": "軍司馬", "date_original": "永初元年", "layer": "本文", "summary": "西域が背き、軍司馬として兄の雄と敦煌を出て、都護と甲卒を迎えて還った。都護は罷められ、西域に漢の吏が無くなって十余年。", "participants": [{"role": "兄", "name": "雄"}], "evidence": ["byo-p03"]},
+  {"id": "byo-e04", "person": "ban-yong", "kind": "議", "date_reading": {"era": "元初", "year": 6, "certainty": "推定", "reason": "「元初六年」の索班の事に続く朝議。年が明けている可能性がある。"}, "layer": "本文", "summary": "索班が匈奴に殺され、曹宗が出兵を請うた。玉門關を閉じて西域を棄てよという公卿に対し、勇は、出兵にも棄てるのにも反対し、敦煌に営兵三百と副校尉、樓蘭に長史と五百人を置けと議した。", "participants": [{"role": "召した者", "name": "鄧太后", "person": "deng-taihou"}], "evidence": ["byo-p04", "byo-p05"], "links": [{"to": "byo-e06", "kind": "経路"}]},
+  {"id": "byo-e05", "person": "ban-yong", "kind": "問答", "layer": "本文", "summary": "費用を難じる鐔顯・綦母參・崔據・毛軫に、「棄てれば西域は望みを絶って北虜に屈し、河西の城門はまた昼も閉じる。并・涼が侵されれば、費えは千億に止まらない」と一つずつ答えた。議は従われた。", "evidence": ["byo-p06", "byo-p07"], "links": [{"to": "byo-e04", "kind": "応答"}]},
+  {"id": "byo-e06", "person": "ban-yong", "kind": "任命", "office": "西域長史", "date_original": "延光二年夏", "layer": "本文", "summary": "はたして匈奴は車師と河西を寇した。勇は西域長史となり、五百人で柳中に屯した。", "evidence": ["byo-p08"]},
+  {"id": "byo-e07", "person": "ban-yong", "kind": "治績", "office": "西域長史", "date_original": "明年正月", "date_reading": {"era": "延光", "year": 3, "certainty": "文脈", "reason": "「延光二年」の翌年。"}, "layer": "本文", "summary": "樓蘭に至り、鄯善に特に三綬を加え、疑う龜茲王の白英を恩信で開いて降した。その兵で車師前王庭の匈奴を追い、前部を開いた。", "participants": [{"role": "従った者", "name": "白英"}], "evidence": ["byo-p09", "byo-p10"]},
+  {"id": "byo-e08", "person": "ban-yong", "kind": "戦功", "office": "西域長史", "date_original": "四年秋", "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "「延光二年」に続く「四年」。"}, "layer": "本文", "summary": "河西の六千騎と諸国の兵で車師後部の軍就を破り、索班の死んだ所で斬って恥に報い、首を京師に送った。", "participants": [{"role": "殺された者", "name": "軍就"}, {"role": "相手", "name": "索班", "person": "suo-ban"}], "evidence": ["byo-p11", "byo-p12"]},
+  {"id": "byo-e09", "person": "ban-yong", "kind": "戦功", "office": "西域長史", "date_original": "永建元年", "layer": "本文", "summary": "車師の六国を平らげ、呼衍王を走らせ、二万余人を降した。車師にまた虜の跡が無くなった。", "evidence": ["byo-p13", "byo-p14"]},
+  {"id": "byo-e10", "person": "ban-yong", "kind": "連坐", "office": "西域長史", "date_original": "二年", "date_reading": {"era": "永建", "year": 2, "certainty": "文脈", "reason": "「永建元年」に続く「二年」。"}, "layer": "本文", "summary": "焉耆を攻めるとき、罪を功で贖おうとした敦煌太守の張朗が、期より先に入って降を受けた。朗は誅を免れ、勇は期に後れたとして獄に下され、免じられた。家で死んだ。", "participants": [{"role": "連坐のもと", "name": "朗", "person": "zhang-lang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["byo-p15", "byo-p16"]}
+ ],
+ "relations": [
+  {"id": "byo-r01", "person": "ban-yong", "kind": "父", "other": "ban-chao", "layer": "本文", "note": "超が父、勇が子。", "evidence": ["byo-p01"]}
+ ],
+ "notes": [
+  {"id": "byo-q01", "kind": "考察", "person": "ban-yong", "persons": ["yu-xu", "pang-can", "deng-taihou"], "title": "攻めもせず、棄てもしない", "detail": "同じ時代に、涼州を棄てるか（虞詡・龎參）と、西域を棄てるか（班勇）が、費用の問題として争われた。勇の案は、五百人の屯田と恩信で、出兵にも放棄にも反対する、いちばん安い形である。五百で始めて、現地の諸国の兵を動かし、数年で車師を平らげた。だが功は、期日の一件で消えた。辺の功臣が都の事情で罪になる形は、梁慬・段熲・皇甫規にもくり返される。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["byo-e04"], "evidence": ["byo-p17", "byo-p16"]}
+ ],
+ "surveys": [
+  {"person": "ban-yong", "topic": "孝廉", "status": "記載なし", "note": "班超伝の附伝の勇を終わりまで読んだ。軍司馬として出た記事から始まる。孝廉の記事は無い。班超の部分は、勇にかかわる所だけ。"}
+ ]
+}

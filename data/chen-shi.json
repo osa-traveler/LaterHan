@@ -1,0 +1,66 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "92", "juan_common": "62", "biography": "陳寔傳"},
+ "passages": [
+  {"id": "csh-p01", "layer": "本文", "quote": "陳寔字仲弓潁川許人也出於單微自為兒童雖在戱弄為等類所歸"},
+  {"id": "csh-p02", "layer": "本文", "quote": "少作縣吏常給事厮役後為都亭刺史佐而有志好學坐立誦讀"},
+  {"id": "csh-p03", "layer": "本文", "quote": "縣令鄧邵試與語竒之聽受業太學"},
+  {"id": "csh-p04", "layer": "本文", "quote": "乃避隠陽城山中時有殺人者"},
+  {"id": "csh-p05", "layer": "本文", "quote": "縣遂逮繫考掠無實而後得出"},
+  {"id": "csh-p06", "layer": "本文", "quote": "及為督郵乃密託許令禮召"},
+  {"id": "csh-p07", "layer": "本文", "quote": "家貧復為郡西門亭長尋轉功曹"},
+  {"id": "csh-p08", "layer": "本文", "quote": "時中常侍侯覽託太守髙倫用吏"},
+  {"id": "csh-p09", "layer": "本文", "quote": "此人不宜用而侯常侍不可違寔乞從外署不足以塵明徳"},
+  {"id": "csh-p10", "layer": "本文", "quote": "此咎由故人畏憚强禦陳君可謂善則稱君過則稱己者也"},
+  {"id": "csh-p11", "layer": "本文", "quote": "司空黄瓊辟選理劇補聞喜長旬月以朞喪去官"},
+  {"id": "csh-p12", "layer": "本文", "quote": "復再遷除太丘長脩徳清静百姓以安"},
+  {"id": "csh-p13", "layer": "本文", "quote": "寔曰訟以求直禁之理將何申其勿有所拘"},
+  {"id": "csh-p14", "layer": "本文", "quote": "以沛相賦斂違法乃解印綬去吏人追思之"},
+  {"id": "csh-p15", "layer": "本文", "quote": "及後逮捕黨人事亦連寔餘人多逃避求免寔曰吾不就獄衆無所恃乃請囚焉遇赦得出"},
+  {"id": "csh-p16", "layer": "本文", "quote": "靈帝初大將軍竇武辟以為掾屬"},
+  {"id": "csh-p17", "layer": "本文", "quote": "時中常侍張讓權傾天下讓父死歸葬潁川雖一郡畢至而名士無徃者讓甚恥之寔乃獨弔焉及後復誅黨人讓感寔故多所全宥"},
+  {"id": "csh-p18", "layer": "本文", "quote": "時嵗荒民儉有盗夜入其室止於梁上寔隂見"},
+  {"id": "csh-p19", "layer": "本文", "quote": "不善之人未必本惡習以性成遂至於此梁上君子者是矣"},
+  {"id": "csh-p20", "layer": "本文", "quote": "令遺絹二匹自是一縣無復盗竊"},
+  {"id": "csh-p21", "layer": "本文", "quote": "至乃歎曰寜為刑罰所加不為陳君所短"},
+  {"id": "csh-p22", "layer": "本文", "quote": "大將軍何進司徒袁隗遣人敦寔欲特表以不次之位寔乃謝使者曰寔久絶人事飾巾待終而已"},
+  {"id": "csh-p23", "layer": "本文", "quote": "累見徴命遂不起"},
+  {"id": "csh-p24", "layer": "本文", "quote": "中平四年年八十四卒於家何進遣使弔祭海内赴者三萬餘人制衰麻者以百數共刋石立碑諡為文範先生"},
+  {"id": "csh-p25", "layer": "本文", "quote": "惟陳先生進退之節必可度也據於徳故物不犯安於仁故不離羣"},
+  {"id": "csh-p26", "layer": "本文", "quote": "有六子紀諶最賢"},
+  {"id": "csh-p27", "layer": "本文", "quote": "讓感寔故多所全宥"},
+  {"id": "csh-p28", "layer": "本文", "quote": "據於徳故物不犯安於仁故不離羣"},
+  {"id": "csh-p29", "layer": "本文", "quote": "中平四年年八十四卒於家"}
+ ],
+ "events": [
+  {"id": "csh-e01", "person": "chen-shi", "kind": "出自", "layer": "本文", "summary": "字は仲弓、潁川許の人。微賤の出。子どものころの遊びでも、仲間が従った。", "evidence": ["csh-p01"]},
+  {"id": "csh-e02", "person": "chen-shi", "kind": "地方属吏", "office": "縣吏", "layer": "本文", "summary": "縣の吏として雑役をつとめ、都亭の佐となった。坐しても立っても読んだ。", "evidence": ["csh-p02"]},
+  {"id": "csh-e03", "person": "chen-shi", "kind": "発見", "layer": "本文", "summary": "縣令の鄧邵が語って奇とし、太學で学ばせた。", "participants": [{"role": "発見者", "name": "鄧邵", "person": "deng-shao"}], "evidence": ["csh-p03"]},
+  {"id": "csh-e04", "person": "chen-shi", "kind": "下獄", "layer": "本文", "summary": "また召されて吏とされ、陽城山に隠れた。殺人があり、同県の楊吏に疑われ、縣に繋がれて調べられたが、実が無く出た。", "evidence": ["csh-p04", "csh-p05"]},
+  {"id": "csh-e05", "person": "chen-shi", "kind": "逸話", "office": "督郵", "layer": "本文", "summary": "督郵になると、ひそかに許の令に頼み、その吏を礼で召させた。聞く者は服した。", "evidence": ["csh-p06"], "links": [{"to": "csh-e04", "kind": "応答"}]},
+  {"id": "csh-e06", "person": "chen-shi", "kind": "地方属吏", "office": "西門亭長", "layer": "本文", "summary": "貧しくて郡の西門の亭長となった。", "evidence": ["csh-p07"]},
+  {"id": "csh-e07", "person": "chen-shi", "kind": "任命", "office": "郡功曹", "layer": "本文", "summary": "功曹に転じた。", "evidence": ["csh-p07"]},
+  {"id": "csh-e08", "person": "chen-shi", "kind": "逸話", "office": "郡功曹", "layer": "本文", "summary": "侯覽が太守の髙倫に人を頼んだ。寔は「この人は用いるべきでないが、侯常侍には違えない。わたしが外から署して、徳を汚さないように」と願い、咎を引き受けた。倫が明かすまで、何も言わなかった。", "participants": [{"role": "依頼者", "name": "侯覽", "person": "hou-lan"}, {"role": "上官", "name": "髙倫", "person": "gao-lun"}], "evidence": ["csh-p08", "csh-p09", "csh-p10"]},
+  {"id": "csh-e09", "person": "chen-shi", "kind": "辟召", "office": "聞喜長", "layer": "本文", "count_status": "1件", "summary": "司空の黄瓊が理劇を選び、聞喜の長に補した。旬月で喪のために去った。", "participants": [{"role": "辟した者", "name": "黄瓊", "person": "huang-qiong"}], "evidence": ["csh-p11"]},
+  {"id": "csh-e10", "person": "chen-shi", "kind": "任命", "office": "太丘長", "layer": "本文", "summary": "太丘の長。徳を修めて静かに治めた。訴えを止めようという吏に「訟は直きを求める。禁じれば理はどう伸びる」と言い、訟える者も無かった。沛の相の賦斂が法に違い、印綬を解いて去った。", "evidence": ["csh-p12", "csh-p13", "csh-p14"]},
+  {"id": "csh-e11", "person": "chen-shi", "kind": "下獄", "date_reading": {"era": "延熹", "year": 9, "certainty": "文脈", "reason": "党事の年（孝桓帝紀）。"}, "layer": "本文", "summary": "党人の逮捕が連なり、多くは逃げたが、「わたしが獄に就かなければ、衆は恃むところが無い」と自ら囚われた。赦に遇って出た。", "evidence": ["csh-p15"]},
+  {"id": "csh-e12", "person": "chen-shi", "kind": "辟召", "office": "大將軍掾屬", "date_original": "靈帝初", "layer": "本文", "count_status": "1件", "summary": "大将軍の竇武が掾屬とした。", "participants": [{"role": "辟した者", "name": "竇武", "person": "dou-wu"}], "evidence": ["csh-p16"]},
+  {"id": "csh-e13", "person": "chen-shi", "kind": "逸話", "layer": "本文", "summary": "中常侍の張讓の父が死んで潁川に葬られたが、名士は一人も行かず、讓は恥じた。寔だけが弔った。のちの党人の誅で、讓は寔に感じ、多くを全うし宥した。", "participants": [{"role": "相手", "name": "張讓", "person": "zhang-rang"}], "evidence": ["csh-p17"]},
+  {"id": "csh-e14", "person": "chen-shi", "kind": "逸話", "layer": "本文", "summary": "凶年の夜、梁の上に盗がいるのを見て、子と孫を呼び「不善の人も本から悪いとは限らない。習いが性となる。梁上の君子がそれだ」と訓えた。盗は降りて罪に服し、絹二匹を与えられた。", "evidence": ["csh-p18", "csh-p19", "csh-p20"]},
+  {"id": "csh-e15", "person": "chen-shi", "kind": "評価", "layer": "本文", "summary": "郷の争いを判じて怨む者が無く、「刑罰を加えられるとも、陳君に短とされるな」と言われた。", "evidence": ["csh-p21"]},
+  {"id": "csh-e16", "person": "chen-shi", "kind": "辞退", "layer": "本文", "summary": "党禁が解け、何進・袁隗が、次を越えた位をと勧めたが、「久しく人事を絶ち、巾を飾って終わりを待つだけ」と謝した。三公が欠けるたびに名が挙がったが、起たなかった。", "participants": [{"role": "招いた者", "name": "何進", "person": "he-jin"}, {"role": "招いた者", "name": "袁隗", "person": "yuan-wei"}], "evidence": ["csh-p22", "csh-p23"]},
+  {"id": "csh-e17", "person": "chen-shi", "kind": "死", "date_original": "中平四年", "layer": "本文", "summary": "八十四歳、家で死んだ。会葬は三万余人、衰麻を着た者は百を数え、諡して文範先生。", "participants": [{"role": "弔った者", "name": "何進", "person": "he-jin"}], "evidence": ["csh-p24"]},
+  {"id": "csh-e18", "person": "chen-shi", "kind": "評価", "layer": "本文", "summary": "范曄の論：陳先生の進退の節は必ず度とすべきもの。凶邪も権で奪えず、王公も貴で驕れなかった。", "evidence": ["csh-p25"]}
+ ],
+ "relations": [
+  {"id": "csh-r01", "person": "chen-shi", "kind": "子", "other": "chen-ji", "layer": "本文", "note": "寔が父、紀が子。", "evidence": ["csh-p26"]},
+  {"id": "csh-r02", "person": "chen-shi", "kind": "子", "other": "chen-chen", "layer": "本文", "note": "寔が父、諶が子。", "evidence": ["csh-p26"]}
+ ],
+ "notes": [
+  {"id": "csh-q01", "kind": "考察", "person": "chen-shi", "persons": ["zhang-rang", "hou-lan", "chen-ji", "chen-qun"], "title": "宦官とも切れない人", "detail": "陳寔は、名士の側にありながら、侯覽の頼みを自分の咎にし、張讓の父を弔った。そのために、のちに多くの人が救われたと書かれる。正面から当たって死んだ李膺・范滂と、土室に隠れた袁閎のあいだの、第三の処し方である。范曄は、遁れて高ぶるのが流行した世に、群れから離れなかった人として称える。家は子の紀、孫の羣と続き、羣は魏の司空となる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["csh-e08", "csh-e13"], "evidence": ["csh-p27", "csh-p28"]},
+  {"id": "csh-q02", "kind": "未解決点", "person": "chen-shi", "title": "死んだ年", "detail": "伝は中平四年、八十四歳とする。ほかの資料は中平三年とも伝える（ウィキペディアは中平三年没とする）。碑文などと比べて確かめる。", "author": "AI", "status": "未着手", "next_step": "文範先生の碑の文と比べる。", "date": "2026-12-23", "events": ["csh-e17"], "evidence": ["csh-p29"]}
+ ],
+ "surveys": [
+  {"person": "chen-shi", "topic": "孝廉", "status": "記載なし", "note": "陳寔伝と論・贊を終わりまで読んだ。縣吏、督郵、功曹、司空の辟、理劇。孝廉の記事は無い。子の紀・諶は要点だけ見た。"}
+ ]
+}

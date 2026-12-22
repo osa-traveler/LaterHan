@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "114", "juan_common": "84", "biography": "皇甫規妻"},
+ "passages": [
+  {"id": "hfq-p01", "layer": "本文", "quote": "安定皇甫規妻者不知何氏女也規初喪室家後更娶之"},
+  {"id": "hfq-p02", "layer": "本文", "quote": "妻善屬文能草書時為規答書記衆人怪其工"},
+  {"id": "hfq-p03", "layer": "本文", "quote": "及規卒時妻年猶盛而容色美"},
+  {"id": "hfq-p04", "layer": "本文", "quote": "後董卓為相國承其名聘以軿輜百乘馬二十匹奴婢錢帛充路"},
+  {"id": "hfq-p05", "layer": "本文", "quote": "妻乃輕服詣卓門跪自陳情辭甚酸愴"},
+  {"id": "hfq-p06", "layer": "本文", "quote": "孤之威教欲令四海風靡何有不行於一婦人乎妻知不免乃立罵卓曰君羌胡之種毒害天下猶未足邪"},
+  {"id": "hfq-p07", "layer": "本文", "quote": "皇甫氏文武上才為漢忠臣君親非其趣使走吏乎"},
+  {"id": "hfq-p08", "layer": "本文", "quote": "卓乃引車庭中以其頭懸軶鞭撲交下妻謂持杖者曰何不重乎速盡為惠遂死車下"},
+  {"id": "hfq-p09", "layer": "本文", "quote": "後人圖畫號曰禮宗云"},
+  {"id": "hfq-a01", "layer": "本文", "juan": 95, "juan_common": "65", "biography": "張奐傳", "quote": "董卓慕之使其兄遺縑百匹奐惡卓為人絶而不受"}
+ ],
+ "events": [
+  {"id": "hfq-e01", "person": "huangfu-gui-qi", "kind": "出自", "layer": "本文", "summary": "安定の皇甫規の妻。どの家の女か分からない。規が先の妻を亡くし、のちに娶った。", "participants": [{"role": "夫", "name": "皇甫規", "person": "huangfu-gui"}], "evidence": ["hfq-p01"]},
+  {"id": "hfq-e02", "person": "huangfu-gui-qi", "kind": "学業", "layer": "本文", "summary": "文をよくし、草書を書いた。規のために返書を書くと、人はその巧みさを怪しんだ。", "evidence": ["hfq-p02"]},
+  {"id": "hfq-e03", "person": "huangfu-gui-qi", "kind": "容貌", "layer": "本文", "summary": "規が死んだとき、年はまだ盛りで、容色は美しかった。", "evidence": ["hfq-p03"]},
+  {"id": "hfq-e04", "person": "huangfu-gui-qi", "kind": "招聘", "layer": "本文", "summary": "相国の董卓が名を聞いて、車百乗、馬二十匹、奴婢と銭帛を路に満たして聘した。", "participants": [{"role": "招いた者", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["hfq-p04"]},
+  {"id": "hfq-e05", "person": "huangfu-gui-qi", "kind": "謝絶", "layer": "本文", "summary": "軽い衣で卓の門に行き、跪いて述べた。言葉は酸く愴ましかった。", "participants": [{"role": "相手", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hfq-p05"], "links": [{"to": "hfq-e04", "kind": "応答"}]},
+  {"id": "hfq-e06", "person": "huangfu-gui-qi", "kind": "問答", "layer": "本文", "summary": "卓が刀を抜いて囲ませ、「わたしの威で、一人の婦人に行えないことがあるか」と言うと、免れないと知って立ち、「君は羌胡の種、天下を毒してまだ足りないか。皇甫氏は文武の上才で漢の忠臣、君の親はその走り使いの吏でなかったか」と罵った。", "participants": [{"role": "相手", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hfq-p06", "hfq-p07"], "links": [{"to": "hfq-e05", "kind": "経路"}]},
+  {"id": "hfq-e07", "person": "huangfu-gui-qi", "kind": "死", "layer": "本文", "summary": "卓は車を庭に引き、頭を軛に懸けて鞭と杖で打たせた。杖を持つ者に「なぜ重く打たない。速く尽くすのが恵みだ」と言い、車の下で死んだ。", "participants": [{"role": "殺した者", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hfq-p08"], "links": [{"to": "hfq-e06", "kind": "応答"}]},
+  {"id": "hfq-e08", "person": "huangfu-gui-qi", "kind": "顕彰", "layer": "本文", "summary": "のちの人が図画に描き、「禮宗」と号した。", "evidence": ["hfq-p09"]}
+ ],
+ "notes": [
+  {"id": "hfq-q01", "kind": "考察", "person": "huangfu-gui-qi", "persons": ["dong-zhuo", "zhang-huan", "huangfu-gui"], "title": "董卓と涼州の士大夫", "detail": "罵りの言葉は、皇甫氏と董卓の家の身分の差を突く。董卓は隴西の人で、皇甫規と並ぶ張奐の司馬だった。同じ涼州の将でも、皇甫氏・張氏は賢良や孝廉で出て経を教えた家で、董卓はその下で使われた武人である。董卓は張奐に絹を贈って絶たれ（張奐伝）、規の妻を聘して罵られた。都の主となっても、同じ郷の士大夫には認められなかった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["hfq-e04", "hfq-e06"], "evidence": ["hfq-p07", "hfq-a01"]}
+ ],
+ "surveys": [
+  {"person": "huangfu-gui-qi", "topic": "孝廉", "status": "該当なし", "note": "列女傳の皇甫規妻の伝を終わりまで読んだ。女性で、郡国の推薦の経路に乗らない。"}
+ ]
+}

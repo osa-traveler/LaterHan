@@ -1,0 +1,45 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "75", "juan_common": "45", "biography": "袁安傳（子敞𤣥孫閎）"},
+ "passages": [
+  {"id": "yhg-p01", "layer": "本文", "quote": "閎字夏甫彭之孫也少勵操行苦身修節父賀為彭城相"},
+  {"id": "yhg-p02", "layer": "本文", "quote": "閎往省謁變名姓徒行無旅既至府門連日吏不為通會阿母出見閎驚入白夫人"},
+  {"id": "yhg-p03", "layer": "本文", "quote": "及賀卒郡閎兄弟迎喪不受賻賵縗絰扶柩冒犯寒露體貌枯毁手足血流見者莫不傷之"},
+  {"id": "yhg-p04", "layer": "本文", "quote": "服闋累徵聘舉召皆不應居處側陋以耕學為業"},
+  {"id": "yhg-p05", "layer": "本文", "quote": "從父逢隗竝貴盛數饋之無所受"},
+  {"id": "yhg-p06", "layer": "本文", "quote": "吾先公福祚後世不能以徳守之而競為驕奢與亂世爭權此即晉之三郤矣"},
+  {"id": "yhg-p07", "layer": "本文", "quote": "延熹末黨事將作閎遂散髪絶世欲投迹深林以母老不宜遠遁乃築土室四周於庭不為戸自牖納飲食而已旦於室中東向拜母"},
+  {"id": "yhg-p08", "layer": "本文", "quote": "兄弟妻子莫得見也"},
+  {"id": "yhg-p09", "layer": "本文", "quote": "及母殁不為制服設位時莫能名或以為狂生潛身十八年"},
+  {"id": "yhg-p10", "layer": "本文", "quote": "黄巾賊起攻没郡縣百姓驚散閎誦經不移賊相約語不入其閭鄉人就閎避難皆得全免"},
+  {"id": "yhg-p11", "layer": "本文", "quote": "年五十七卒於土室"},
+  {"id": "yhg-p12", "layer": "本文", "quote": "父賀為彭城相"},
+  {"id": "yhg-p13", "layer": "本文", "quote": "二弟忠𢎞節操皆亞於閎"},
+  {"id": "yhg-p14", "layer": "本文", "quote": "兄弟妻子莫得見也及母殁不為制服設位時莫能名或以為狂生潛身十八年黄巾賊起"},
+  {"id": "yhg-a01", "layer": "本文", "juan": 98, "juan_common": "68", "biography": "郭太𫝊", "quote": "唯林宗及汝南袁閎得免焉"}
+ ],
+ "events": [
+  {"id": "yhg-e01", "person": "yuan-hong", "kind": "出自", "layer": "本文", "summary": "字は夏甫。袁彭の孫、父の賀は彭城の相。行いを磨き、身を苦しめて節を修めた。", "participants": [{"role": "父", "name": "賀", "person": "yuan-he", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "祖父", "name": "彭"}], "evidence": ["yhg-p01"]},
+  {"id": "yhg-e02", "person": "yuan-hong", "kind": "逸話", "layer": "本文", "summary": "父を訪ねるとき、姓名を変えて一人で歩いた。府門で何日も通してもらえず、阿母が見つけて母に告げた。帰りは車を断り、病と言って乗らず、郡の界まで知る者がなかった。", "evidence": ["yhg-p02"]},
+  {"id": "yhg-e03", "person": "yuan-hong", "kind": "行状", "layer": "本文", "summary": "父が郡で死ぬと、兄弟で迎え、賻を受けず、寒露を冒して柩を扶けた。体はやつれ、手足から血が流れ、見る者は傷んだ。", "evidence": ["yhg-p03"]},
+  {"id": "yhg-e04", "person": "yuan-hong", "kind": "辞退", "layer": "本文", "summary": "たびたび徴・聘・挙・召があったが、みな応じず、側陋の所に住んで耕し学んだ。", "evidence": ["yhg-p04"]},
+  {"id": "yhg-e05", "person": "yuan-hong", "kind": "謝絶", "layer": "本文", "summary": "従父の逢・隗は貴く盛んで、たびたび物を送ったが、受けなかった。", "participants": [{"role": "贈ろうとした者", "name": "逢", "person": "yuan-feng", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "贈ろうとした者", "name": "隗", "person": "yuan-wei", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yhg-p05"]},
+  {"id": "yhg-e06", "person": "yuan-hong", "kind": "批判", "layer": "本文", "summary": "兄弟に「わが先公の福を、後の世が徳で守れず、競って驕奢し、乱世と権を争う。これは晉の三郤だ」と嘆いた。", "evidence": ["yhg-p06"]},
+  {"id": "yhg-e07", "person": "yuan-hong", "kind": "亡命", "date_original": "延熹末", "layer": "本文", "summary": "党事が起ころうとすると、散髪して世を絶った。母が老いているので遠くへ行かず、庭に土の室を築き、戸を作らず、窓から飲食を入れた。朝ごとに室の中で東に向いて母を拝した。母が来て見舞い、去ると掩い、兄弟妻子も会えなかった。", "evidence": ["yhg-p07", "yhg-p08"]},
+  {"id": "yhg-e08", "person": "yuan-hong", "kind": "行状", "layer": "本文", "summary": "母が死んでも喪服を作らず、位も設けなかった。狂生と言う者もいた。身を潜めて十八年。", "evidence": ["yhg-p09"]},
+  {"id": "yhg-e09", "person": "yuan-hong", "kind": "逸話", "date_reading": {"era": "中平", "year": 1, "certainty": "文脈", "reason": "黄巾の乱の年。"}, "layer": "本文", "summary": "黄巾が郡県を落としても、経を誦して動かなかった。賊は約して閭に入らず、郷の人は閎のもとで難を避けて助かった。", "evidence": ["yhg-p10"]},
+  {"id": "yhg-e10", "person": "yuan-hong", "kind": "死", "layer": "本文", "summary": "五十七歳、土室で死んだ。", "evidence": ["yhg-p11"]}
+ ],
+ "relations": [
+  {"id": "yhg-r01", "person": "yuan-hong", "kind": "父", "other": "yuan-he", "layer": "本文", "note": "賀が父、閎が子。", "evidence": ["yhg-p12"]},
+  {"id": "yhg-r02", "person": "yuan-hong", "kind": "弟", "other": "yuan-zhong", "layer": "本文", "note": "閎が兄、忠が弟。", "evidence": ["yhg-p13"]},
+  {"id": "yhg-r03", "person": "yuan-hong", "kind": "弟", "other": "yuan-hong-di", "layer": "本文", "note": "閎が兄、弘が弟。", "evidence": ["yhg-p13"]}
+ ],
+ "notes": [
+  {"id": "yhg-q01", "kind": "考察", "person": "yuan-hong", "persons": ["yuan-feng", "yuan-wei", "yuan-shao", "yuan-shu"], "title": "「三郤」の予言と、袁紹・袁術", "detail": "袁閎は、従父の袁逢・袁隗の家の驕りを、滅びた晉の三郤に重ねた。のちに袁隗は董卓に一族ごと殺され、袁紹・袁術は乱世に権を争って滅びる。四世三公の家を、内側から危ぶんだ声である。結末を知る者が書き留めた話でもあり、言葉がそのまま残ったかは分からない。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["yhg-e06"], "evidence": ["yhg-p06"]},
+  {"id": "yhg-q02", "kind": "未解決点", "person": "yuan-hong", "persons": ["guo-linzong"], "title": "「潛身十八年」と、黄巾", "detail": "党事が起ころうとする延熹の末（166年ごろ）から十八年で、黄巾の乱（184年）に合う。伝は、十八年のあとに黄巾の話を置き、そのあと死を書く。郭太伝は、党事を免れたのは郭林宗と袁閎だけと書く。", "author": "AI", "status": "未着手", "date": "2026-12-23", "events": ["yhg-e07"], "evidence": ["yhg-p14", "yhg-a01"]}
+ ],
+ "surveys": [
+  {"person": "yuan-hong", "topic": "孝廉", "status": "記載なし", "note": "袁安伝の附伝の閎と、弟の忠・弘を終わりまで読んだ。「徴聘挙召」はまとめて書かれ、科目は分からない。袁安と、ほかの子孫の部分は読んでいない。"}
+ ]
+}

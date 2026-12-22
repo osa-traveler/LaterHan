@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10下", "juan_common": "10下", "biography": "鄧皇后紀"},
+ "passages": [
+  {"id": "dmn-p01", "layer": "本文", "quote": "桓帝鄧皇后諱猛女和熹皇后從兄子鄧香之女也母宣初適香生后改嫁梁紀紀者大将軍梁冀妻孫夀之舅也后少孤隨母為居因冒姓梁氏"},
+  {"id": "dmn-p02", "layer": "本文", "quote": "冀妻見后貌羙永興中進入掖庭為采女絶幸"},
+  {"id": "dmn-p03", "layer": "本文", "quote": "及懿獻后崩梁冀誅立后為皇后帝惡梁氏改姓為薄"},
+  {"id": "dmn-p04", "layer": "本文", "quote": "四年有司奏后本郎中鄧香之女不宜改易它姓於是復為鄧氏追封贈香車騎将軍安陽侯印綬更封宣康大縣宣為昆陽君"},
+  {"id": "dmn-p05", "layer": "本文", "quote": "帝多内幸博採宫女至五六千人及驅役從使復兼倍於此而后恃尊驕忌與帝所幸郭貴人更相譖訴"},
+  {"id": "dmn-p06", "layer": "本文", "quote": "八年詔廢后送暴室以憂死立七年"},
+  {"id": "dmn-p07", "layer": "本文", "quote": "八年詔廢后送暴室以憂死立七年葬於北邙"},
+  {"id": "dmn-p08", "layer": "本文", "quote": "從父河南尹萬世及㑹皆下獄死統等亦繫暴室免官爵歸夲郡財物没入縣官"}
+ ],
+ "events": [
+  {"id": "dmn-e01", "person": "deng-huanghou-huan", "kind": "出自", "layer": "本文", "summary": "諱は猛女。鄧太后の従兄の子、鄧香の女。母の宣が香に嫁いで后を生み、のち梁紀に改めて嫁いだ。紀は梁冀の妻、孫壽の舅。后は母に随って梁氏を名のった。", "participants": [{"role": "父", "name": "鄧香"}, {"role": "母", "name": "宣"}, {"role": "姻戚", "name": "梁紀"}], "evidence": ["dmn-p01"]},
+  {"id": "dmn-e02", "person": "deng-huanghou-huan", "kind": "任命", "office": "采女", "date_original": "永興中", "layer": "本文", "summary": "孫壽が容貌の美しさを見て、掖庭に入れ、采女とした。寵愛はならぶ者がなかった。", "participants": [{"role": "推薦者", "name": "冀妻", "person": "sun-shou"}], "evidence": ["dmn-p02"], "links": [{"to": "dmn-e04", "kind": "経路"}]},
+  {"id": "dmn-e03", "person": "deng-huanghou-huan", "kind": "容貌", "layer": "本文", "summary": "貌が美しかった。", "evidence": ["dmn-p02"]},
+  {"id": "dmn-e04", "person": "deng-huanghou-huan", "kind": "任命", "office": "皇后", "date_reading": {"era": "延熹", "year": 2, "certainty": "文脈", "reason": "梁冀の誅は延熹二年（孝桓帝紀）。"}, "layer": "本文", "summary": "梁皇后が崩じ、梁冀が誅されて、皇后に立った。帝は梁氏をにくみ、姓を薄に改めさせた。", "participants": [{"role": "誅された者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["dmn-p03"]},
+  {"id": "dmn-e05", "person": "deng-huanghou-huan", "kind": "事績", "date_original": "四年", "date_reading": {"era": "延熹", "year": 4, "certainty": "文脈", "reason": "梁冀の誅（延熹二年）のあとの「四年」。"}, "layer": "本文", "summary": "もとは鄧香の女だからほかの姓に改めるべきでないと有司が奏し、鄧氏に復した。香に車騎将軍・安陽侯を追贈し、母の宣を昆陽君とし、賞賜は巨万を数えた。", "participants": [{"role": "奏した者", "name": "有司"}], "evidence": ["dmn-p04"]},
+  {"id": "dmn-e06", "person": "deng-huanghou-huan", "kind": "行状", "layer": "本文", "summary": "帝の寵は広く、宮女は五、六千、使役はその倍に及んだ。后は尊を恃んで驕り忌み、帝の寵する郭貴人と互いに譖り合った。", "participants": [{"role": "敵", "name": "郭貴人"}], "evidence": ["dmn-p05"], "links": [{"to": "dmn-e07", "kind": "作用"}]},
+  {"id": "dmn-e07", "person": "deng-huanghou-huan", "kind": "処罰", "date_original": "八年", "date_reading": {"era": "延熹", "year": 8, "certainty": "文脈", "reason": "「立七年」と、梁冀の誅の年から数えて合う。"}, "layer": "本文", "summary": "詔して廃され、暴室に送られた。", "evidence": ["dmn-p06"], "links": [{"to": "dmn-e08", "kind": "経路"}]},
+  {"id": "dmn-e08", "person": "deng-huanghou-huan", "kind": "死", "date_reading": {"era": "延熹", "year": 8, "certainty": "文脈", "reason": "廃位の記事と同じ条。"}, "layer": "本文", "summary": "憂いて死んだ。立って七年。北邙に葬られた。", "evidence": ["dmn-p07"]},
+  {"id": "dmn-e09", "person": "deng-huanghou-huan", "kind": "家族の被害", "layer": "本文", "summary": "従父の河南尹の萬世と會は獄に下って死に、統らは官爵を免じられ、財物は没収された。", "participants": [{"role": "害された者", "name": "萬世"}], "evidence": ["dmn-p08"]}
+ ],
+ "notes": [
+  {"id": "dmn-q01", "kind": "考察", "person": "deng-huanghou-huan", "persons": ["deng-taihou", "deng-zhi", "liang-ji", "dou-wu"], "title": "四つの姓を渡った皇后", "detail": "猛女は、鄧香の女として生まれ、母の再婚で梁氏を名のり、皇后になって薄氏とされ、二年ほどで鄧氏に戻った。姓は、そのとき力のある家との縁を示す札として、付けかえられている。和熹鄧太后の鄧氏は、鄧騭のときに一度倒れた。猛女でまた皇后を出し、六、七年でまた倒れた。このあとに立つのが、竇武の女である。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["dmn-e04", "dmn-e07"], "evidence": ["dmn-p04"]}
+ ],
+ "surveys": [
+  {"person": "deng-huanghou-huan", "topic": "孝廉", "status": "該当なし", "note": "皇后紀の桓帝鄧皇后の紀を終わりまで読んだ。女性で、郡国の推薦の経路に乗らない。"}
+ ]
+}

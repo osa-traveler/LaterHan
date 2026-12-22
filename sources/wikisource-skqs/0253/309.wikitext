@@ -1,0 +1,28 @@
+<noinclude><pagequality level="1" user="CollationBot" /></noinclude><section begin="葉1216a" />
+蔚潁濵二方承則八慈繼塵{{DL|二方元方李方也荀淑八|子皆以慈為字見荀氏家}}<br>
+{{DL|傳也○劉攽曰案凡人相語言及所論議皆當作謂以|彼物為某事乃當作為其字從平聲後人傳冩之誤為}}<br>
+{{DL|謂相亂難為悉|改學者宜知之}}<br>
+<section end="葉1216a" />
+<section begin="葉1216b" />
+{{gap|1em}}後漢書巻九十二<br>
+<section end="葉1216b" />
+<section begin="葉1217a" />
+{{gap|1em}}後漢書卷九十二考證<br>
+荀淑傳後再遷當塗長注當塗縣名故城在今宣州○<br>
+{{gap|1em}}{{small|臣世駿}}按當塗後漢屬九江郡唐屬濠州注云在宣<br>
+{{gap|1em}}州誤<br>
+有子八人儉緄靖燾汪爽肅專○{{small|臣世駿}}按魏志注引<br>
+{{gap|1em}}張璠漢紀汪作詵專作旉此傳注云專本或作敷疑<br>
+{{gap|1em}}專為傳寫之誤<br>
+荀淑子爽及董仲舒制度之别注前書董仲舒曰王者<br>
+<section end="葉1217a" />
+<section begin="葉1217b" />
+{{gap|1em}}正法度之宜别上下之序○困學記聞曰制度之别<br>
+{{gap|1em}}必有其書非但正法度别上下之對也春秋繁露有<br>
+{{gap|1em}}度制篇<br>
+又私諡其君父及諸名士○何焯曰此所謂君指太守<br>
+{{gap|1em}}令長言之<br>
+荀淑孫恱興農桑以養其性○諸本同{{small|臣良裘}}按申鑒<br>
+{{gap|1em}}原文作養其生<br>
+人不樂生不可勸以善○勸字申鑒原文作觀注云漢<br>
+<section end="葉1217b" /><noinclude></noinclude>

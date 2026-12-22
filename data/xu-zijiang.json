@@ -1,0 +1,40 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "98", "juan_common": "68", "biography": "許劭傳"},
+ "passages": [
+  {"id": "xsh-p01", "layer": "本文", "quote": "許劭字子將汝南平輿人也少峻名節好人倫多所賞識"},
+  {"id": "xsh-p02", "layer": "本文", "quote": "故天下言㧞士者咸稱許郭"},
+  {"id": "xsh-p03", "layer": "本文", "quote": "初為郡功曹太守徐璆甚敬之府中聞子將為吏莫不改操飾行"},
+  {"id": "xsh-p04", "layer": "本文", "quote": "同郡袁紹公族豪侠去濮陽令歸車徒甚盛將入郡界乃謝遣賔客曰吾輿服豈可使許子將見遂以單車歸家"},
+  {"id": "xsh-p05", "layer": "本文", "quote": "劭常到潁川多長者之遊唯不𠉀陳寔又陳蕃喪妻還𦵏鄉人畢至而劭獨不徃"},
+  {"id": "xsh-p06", "layer": "本文", "quote": "太丘道廣廣則難周仲舉性峻峻則少通故不造也"},
+  {"id": "xsh-p07", "layer": "本文", "quote": "曹操㣲時常卑辭厚禮求為己目劭鄙其人而不肯對操乃伺隙脅劭劭不得已曰君清平之姦賊亂世之英雄操大悦而去"},
+  {"id": "xsh-p08", "layer": "本文", "quote": "相以能謟事宦官故自致台司封侯數遣請劭劭惡其薄行終不候之"},
+  {"id": "xsh-p09", "layer": "本文", "quote": "初劭與靖俱有髙名好共覈論鄉黨人物每月輒更其品題故汝南俗有月旦評焉"},
+  {"id": "xsh-p10", "layer": "本文", "quote": "劭邑人李逵壯直有高氣劭初善之而後為隙又與從兄靖不睦時議以此少之"},
+  {"id": "xsh-p11", "layer": "本文", "quote": "司空楊彪辟舉方正敦樸皆不就"},
+  {"id": "xsh-p12", "layer": "本文", "quote": "方今小人道長王室將亂吾欲避地淮海以全老幼乃南到廣陵"},
+  {"id": "xsh-p13", "layer": "本文", "quote": "陶恭祖外慕聲名内非真正待吾雖厚其埶必薄不如去之遂復投揚州刺史劉繇於曲阿其後陶謙果捕諸寓士"},
+  {"id": "xsh-p14", "layer": "本文", "quote": "及孫策平吴劭與繇南奔豫章而卒時年四十六"}
+ ],
+ "events": [
+  {"id": "xsh-e01", "person": "xu-zijiang", "kind": "出自", "layer": "本文", "summary": "字は子將、汝南平輿の人。若くして名節を峻くし、人倫を好んだ。士を抜く者を言うとき、みな許・郭と称えた。", "participants": [{"role": "合わせて書かれる者", "name": "郭", "person": "guo-linzong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xsh-p01", "xsh-p02"]},
+  {"id": "xsh-e02", "person": "xu-zijiang", "kind": "地方属吏", "office": "郡功曹", "layer": "本文", "summary": "郡の功曹となり、太守の徐璆に敬われた。府中は子將が吏になると聞き、操行を改めた。", "participants": [{"role": "用いた者", "name": "徐璆"}], "evidence": ["xsh-p03"]},
+  {"id": "xsh-e03", "person": "xu-zijiang", "kind": "逸話", "layer": "本文", "summary": "豪俠の袁紹は、濮陽令を去って盛んな車徒で帰り、郡界に入ると「この輿服を許子將に見せられない」と賓客を帰し、一両の車で家に入った。", "participants": [{"role": "相手", "name": "袁紹", "person": "yuan-shao"}], "evidence": ["xsh-p04"]},
+  {"id": "xsh-e04", "person": "xu-zijiang", "kind": "批判", "layer": "本文", "summary": "潁川で長者と遊んでも陳寔には会わず、陳蕃の妻の葬りにも独り行かなかった。「太丘は道が広く、広ければ周くしがたい。仲舉は性が峻しく、峻しければ通じにくい」と言った。", "participants": [{"role": "評された者", "name": "陳寔", "person": "chen-shi"}, {"role": "評された者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["xsh-p05", "xsh-p06"]},
+  {"id": "xsh-e05", "person": "xu-zijiang", "kind": "人物評", "layer": "本文", "summary": "微賤のころの曹操が、辞を卑くし礼を厚くして評を求めた。劭は人を鄙しんで答えず、操は隙をうかがって脅した。やむをえず「君は清平の姦賊、乱世の英雄」と言うと、操は大いに悦んで去った。", "participants": [{"role": "評された者", "name": "曹操", "person": "cao-cao"}, {"role": "迫った者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xsh-p07"]},
+  {"id": "xsh-e06", "person": "xu-zijiang", "kind": "謝絶", "layer": "本文", "summary": "従祖の敬、その子の訓、孫の相は三公になった。相は宦官に諂って台司に至り、たびたび劭を招いたが、薄行をにくみ、ついに会わなかった。", "participants": [{"role": "招いた者", "name": "相"}], "evidence": ["xsh-p08"]},
+  {"id": "xsh-e07", "person": "xu-zijiang", "kind": "事績", "layer": "本文", "summary": "従兄の靖とともに名が高く、好んで郷党の人物を論じ、毎月その品題を更えた。汝南の俗に「月旦評」があった。", "participants": [{"role": "共同者", "name": "靖", "person": "xu-jing", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xsh-p09"]},
+  {"id": "xsh-e08", "person": "xu-zijiang", "kind": "批判", "layer": "本文", "summary": "初めは善しとした李逵と、のちに隙ができ、従兄の靖とも睦まなかった。時の議はこれで劭を軽んじた。", "participants": [{"role": "敵", "name": "靖", "person": "xu-jing", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xsh-p10"]},
+  {"id": "xsh-e09", "person": "xu-zijiang", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司空の楊彪が辟し、方正・敦樸に挙げられた。みな就かなかった。", "participants": [{"role": "辟した者", "name": "楊彪", "person": "yang-biao"}], "evidence": ["xsh-p11"]},
+  {"id": "xsh-e10", "person": "xu-zijiang", "kind": "辞退", "layer": "本文", "summary": "仕官を勧められ、「小人の道が長じ、王室は乱れようとする。淮海に地を避けて老幼を全うしたい」と答え、廣陵へ行った。", "evidence": ["xsh-p12"], "links": [{"to": "xsh-e09", "kind": "応答"}]},
+  {"id": "xsh-e11", "person": "xu-zijiang", "kind": "亡命", "layer": "本文", "summary": "徐州刺史の陶謙が厚く礼したが、「外に声名を慕い、内は真正でない。いまは厚くても、勢いは必ず薄くなる」と去って、曲阿の劉繇に投じた。謙はのちに寓士を捕えた。", "participants": [{"role": "評された者", "name": "陶謙", "person": "tao-qian"}, {"role": "身を寄せた相手", "name": "劉繇", "person": "liu-yao"}], "evidence": ["xsh-p13"]},
+  {"id": "xsh-e12", "person": "xu-zijiang", "kind": "死", "layer": "本文", "summary": "孫策が呉を平らげ、繇と南へ豫章に奔って死んだ。四十六歳。", "participants": [{"role": "敵", "name": "孫策", "person": "sun-ce"}, {"role": "同僚", "name": "繇", "person": "liu-yao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xsh-p14"]}
+ ],
+ "notes": [
+  {"id": "xsh-q01", "kind": "考察", "person": "xu-zijiang", "persons": ["cao-cao"], "title": "「清平の姦賊、乱世の英雄」：二つの半分", "detail": "三国志の注が引く書では、許劭の評は「治世の能臣、乱世の姦雄」の形で知られる。范曄の後漢書は「清平の姦賊、乱世の英雄」と書き、平時は悪く、乱世は良いという、逆の組み合わせである。脅されて出た言葉であること、操が大いに悦んだことは、ここで読める。通行の形は、出どころに当たって確かめる要がある。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "三国志の武帝紀の注（孫盛の異同雑語、世語）を見る。", "date": "2026-12-23", "events": ["xsh-e05"], "evidence": ["xsh-p07"]}
+ ],
+ "surveys": [
+  {"person": "xu-zijiang", "topic": "孝廉", "status": "記載なし", "note": "許劭伝を終わりまで読んだ。郡の功曹、楊彪の辟、方正・敦樸。孝廉の記事は無い。"}
+ ]
+}

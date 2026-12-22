@@ -42,6 +42,14 @@ class WikitextTest(unittest.TestCase):
         self.assertEqual([h.text for h in vol.headings], ["某紀（題の注）"])
         self.assertEqual(vol.text, "甲")
 
+    def test_nested_markup(self):
+        # 字間を詰めた行（DG）の中に注が、注の中に字下げ（gap）が入れ子で出る
+        page = ('<section begin="葉1a" />{{DG|甲乙{{DL|右|左}}丙}}<br>\n'
+                '丁{{DL|{{gap|1em}}注の|続き}}戊<br><section end="葉1a" />')
+        vol = build_volume([("Page:x/1", page)], "葉1a", "葉1a")
+        self.assertEqual(vol.text, "甲乙丙丁戊")
+        self.assertEqual([(n.text, n.anchor) for n in vol.notes], [("右左", 2), ("注の続き", 4)])
+
     def test_unknown_markup_stops(self):
         with self.assertRaises(UnknownMarkup):
             page_segments("Page:x/1", '<section begin="葉1a" />{{謎|甲}}<section end="葉1a" />')
@@ -506,6 +514,21 @@ class DatabaseTest(unittest.TestCase):
         row = self.con.execute("SELECT date_original FROM events WHERE id = 'zju-e02'").fetchone()
         self.assertEqual(row[0], "延熹四年")
         self.assertIn("西暦125年", self.run_cli("evidence", "zju-e02"))
+
+    def test_road_to_three_kingdoms(self):
+        # 孝廉に挙げられて、就いた人・就かなかった人
+        self.assertEqual(cli.outcome(self.con, "lto-e05"), "就任")
+        self.assertEqual(cli.outcome(self.con, "zhe-e03"), "辞退")
+        # 鄧騭の召しを断ってから応じた馬融は、辞退として数える
+        self.assertEqual(cli.outcome(self.con, "mrg-e04"), "辞退")
+        # 同じ場面が、二つの伝から引ける：梁冀の座の馬融と吳祐、徴された陳寔を推した鍾皓
+        who = {r[0] for r in self.con.execute("SELECT person_id FROM event_participants WHERE event_id = 'wyo-e12'")}
+        self.assertLessEqual({"liang-ji", "li-gu", "ma-rong"}, who)
+        self.assertIn("鍾皓", self.run_cli("timeline", "陳寔", "--brief"))
+        # 女性と、宦者から出た人は、孝廉の分母に入れない
+        n = self.con.execute("SELECT COUNT(*) FROM surveys WHERE status = '該当なし' AND person_id IN "
+                             "('deng-huanghou-huan', 'huangfu-gui-qi', 'luan-ba')").fetchone()[0]
+        self.assertEqual(n, 3)
 
     def test_note_at_end_of_biography_belongs_to_it(self):
         # 伝の末の字に付く注は、次の伝の見出しの位置と重なるが、前の伝のもの

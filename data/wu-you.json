@@ -1,0 +1,57 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "94", "juan_common": "64", "biography": "吳祐傳"},
+ "passages": [
+  {"id": "wyo-p01", "layer": "本文", "quote": "吳祐字季英陳留長垣人也父恢為南海太守"},
+  {"id": "wyo-p02", "layer": "本文", "quote": "恢欲殺青簡以寫經書祐諫曰"},
+  {"id": "wyo-p03", "layer": "本文", "quote": "昔馬援以薏苡興謗王陽以衣囊徼名嫌疑之間誠先賢所愼也"},
+  {"id": "wyo-p04", "layer": "本文", "quote": "恢乃止撫其首曰吳氏世不乏季子矣"},
+  {"id": "wyo-p05", "layer": "本文", "quote": "居無擔石而不受贍遺常牧豕於長垣澤中行吟經書"},
+  {"id": "wyo-p06", "layer": "本文", "quote": "卿二千石子而自業賤事縱子無耻奈先君何祐辭謝而已守志如初"},
+  {"id": "wyo-p07", "layer": "本文", "quote": "後舉孝廉將行郡中為祖道"},
+  {"id": "wyo-p08", "layer": "本文", "quote": "祐越壇共小史雍丘黄眞歡語移時與結友而别"},
+  {"id": "wyo-p09", "layer": "本文", "quote": "太守曰吳季英有知人之明卿且勿言眞後亦舉孝廉除新蔡長"},
+  {"id": "wyo-p10", "layer": "本文", "quote": "時公沙穆來遊太學無資糧乃變服客傭為祐賃舂祐與語大驚遂共定交於杵臼之間"},
+  {"id": "wyo-p11", "layer": "本文", "quote": "祐以光禄四行遷膠東侯相時濟北戴宏父為縣丞宏年十六從在丞舍"},
+  {"id": "wyo-p12", "layer": "本文", "quote": "民有爭訴者輙閉閤自責然後斷其訟以道譬之或身到閭里重相和解"},
+  {"id": "wyo-p13", "layer": "本文", "quote": "嗇夫孫性私賦民錢市衣以進其父父得而怒曰有君如是何忍欺之"},
+  {"id": "wyo-p14", "layer": "本文", "quote": "掾以親故受汚穢之名所謂觀過斯知仁矣使歸謝其父還以衣遺之"},
+  {"id": "wyo-p15", "layer": "本文", "quote": "遇醉客辱其母長殺之而亡"},
+  {"id": "wyo-p16", "layer": "本文", "quote": "解其桎梏使同宿獄中妻遂懐孕"},
+  {"id": "wyo-p17", "layer": "本文", "quote": "妻若生子名之吳生言我臨死吞指為誓屬兒以報吳君"},
+  {"id": "wyo-p18", "layer": "本文", "quote": "祐在膠東九年遷齊相大將軍梁冀表為長史"},
+  {"id": "wyo-p19", "layer": "本文", "quote": "及冀誣奏太尉李固祐聞而請見與冀爭之不聽時扶風馬融在坐為冀章草"},
+  {"id": "wyo-p20", "layer": "本文", "quote": "李公之罪成於卿手李公即誅卿何面目見天下之人乎冀怒而起入室祐亦徑去"},
+  {"id": "wyo-p21", "layer": "本文", "quote": "冀遂出祐為河間相因自免歸家不復仕躬灌園蔬以經書教授"},
+  {"id": "wyo-p22", "layer": "本文", "quote": "年九十八卒"},
+  {"id": "wyo-p23", "layer": "本文", "quote": "祐與語大驚遂共定交於杵臼之間"},
+  {"id": "wyo-p24", "layer": "本文", "quote": "李公之罪成於卿手李公即誅卿何面目見天下之人乎"},
+  {"id": "wyo-p25", "layer": "本文", "quote": "功曹以祐倨請黜之太守曰吳季英有知人之明卿且勿言"}
+ ],
+ "events": [
+  {"id": "wyo-e01", "person": "wu-you", "kind": "出自", "layer": "本文", "summary": "字は季英、陳留長垣の人。父の恢は南海太守。", "participants": [{"role": "父", "name": "恢", "person": "wu-hui", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wyo-p01"]},
+  {"id": "wyo-e02", "person": "wu-you", "kind": "進言", "date_original": "年十二", "layer": "本文", "summary": "十二で父に従って南海に行った。父が竹簡に経書を写そうとすると、「荷は車二両になる。馬援は薏苡で謗られ、王陽は衣囊で名を求めたとされた」と諫めた。父はやめて「吳氏に、代々季子が絶えない」と撫でた。", "participants": [{"role": "納れた者", "name": "恢", "person": "wu-hui", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wyo-p02", "wyo-p03", "wyo-p04"]},
+  {"id": "wyo-e03", "person": "wu-you", "kind": "行状", "layer": "本文", "summary": "二十で父を亡くし、担石も無かったが贈り物を受けず、長垣の沢で豕を飼いながら経書を吟じた。父の故人に「二千石の子が」と言われても、守りを変えなかった。", "evidence": ["wyo-p05", "wyo-p06"]},
+  {"id": "wyo-e04", "person": "wu-you", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["wyo-p07"]},
+  {"id": "wyo-e05", "person": "wu-you", "kind": "逸話", "layer": "本文", "summary": "見送りの宴で壇を越え、雍丘の小史の黄眞と語り、友となって別れた。功曹が倨ると黜けるよう請うたが、太守は「人を知る明がある」と止めた。眞ものちに孝廉に挙げられた。", "participants": [{"role": "友", "name": "黄眞", "person": "huang-zhen"}], "evidence": ["wyo-p08", "wyo-p09"]},
+  {"id": "wyo-e06", "person": "wu-you", "kind": "交友", "layer": "本文", "summary": "公沙穆が太學の資糧が無く、服を変えて祐の賃舂となった。語って大いに驚き、杵と臼の間で交わりを定めた。", "participants": [{"role": "友", "name": "公沙穆", "person": "gongsha-mu"}], "evidence": ["wyo-p10"]},
+  {"id": "wyo-e07", "person": "wu-you", "kind": "任命", "office": "膠東侯相", "layer": "本文", "summary": "光禄の四行で膠東の侯の相に遷った。丞の子の戴宏の読書の声を聞き、友とした。", "participants": [{"role": "友", "name": "戴宏", "person": "dai-hong"}], "evidence": ["wyo-p11"]},
+  {"id": "wyo-e08", "person": "wu-you", "kind": "治績", "office": "膠東侯相", "layer": "本文", "summary": "争いがあると、まず門を閉じて自らを責め、それから断じた。自ら里に行って和解させ、争いは減った。", "evidence": ["wyo-p12"]},
+  {"id": "wyo-e09", "person": "wu-you", "kind": "逸話", "office": "膠東侯相", "layer": "本文", "summary": "嗇夫の孫性が、民から取った銭で父の衣を買った。父は怒って罪に服せと帰した。祐は「親のために汚名を受けた。過ちを見て仁を知る」と、衣を父に贈らせた。", "evidence": ["wyo-p13", "wyo-p14"]},
+  {"id": "wyo-e10", "person": "wu-you", "kind": "逸話", "office": "膠東侯相", "layer": "本文", "summary": "母を辱めた酔客を殺した毋丘長を捕え、妻を獄に入れて子を宿させた。長は指を噛んで呑み、子を「吳生」と名づけて報いさせよと言い、縊れて死んだ。", "participants": [{"role": "罰せられた者", "name": "長", "person": "wuqiu-chang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wyo-p15", "wyo-p16", "wyo-p17"]},
+  {"id": "wyo-e11", "person": "wu-you", "kind": "任命", "office": "齊相・大將軍長史", "layer": "本文", "summary": "齊の相に遷り、梁冀が長史とした。", "participants": [{"role": "推薦者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["wyo-p18"]},
+  {"id": "wyo-e12", "person": "wu-you", "kind": "進言", "office": "大將軍長史", "date_reading": {"era": "建和", "year": 1, "certainty": "文脈", "reason": "李固の獄の年（孝桓帝紀）。"}, "layer": "本文", "summary": "梁冀が李固を誣奏すると、会って争った。聴かれず、草した馬融に「李公の罪はあなたの手で成る。誅されれば、何の面目で天下の人に会うのか」と言った。冀は怒って室に入り、祐もすぐ去った。", "participants": [{"role": "諫められた者", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "救おうとした相手", "name": "李固", "person": "li-gu"}, {"role": "相手", "name": "馬融", "person": "ma-rong"}], "evidence": ["wyo-p19", "wyo-p20"], "links": [{"to": "wyo-e13", "kind": "作用"}]},
+  {"id": "wyo-e13", "person": "wu-you", "kind": "転任", "office": "河間相", "layer": "本文", "summary": "河間の相に出され、自ら免じて帰った。蔬に灌ぎ、経書を教えて、二度と仕えなかった。", "participants": [{"role": "命じた者", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wyo-p21"]},
+  {"id": "wyo-e14", "person": "wu-you", "kind": "死", "layer": "本文", "summary": "九十八歳で死んだ。", "evidence": ["wyo-p22"]}
+ ],
+ "relations": [
+  {"id": "wyo-r01", "person": "wu-you", "kind": "友人", "other": "gongsha-mu", "layer": "本文", "note": "", "evidence": ["wyo-p23"]}
+ ],
+ "notes": [
+  {"id": "wyo-q01", "kind": "考察", "person": "wu-you", "persons": ["ma-rong", "li-gu", "liang-ji"], "title": "馬融の前で言えた人", "detail": "梁冀の府の長史が、梁冀の座で、奏を草した馬融を面と向かって責めた。それでも河間の相に出されただけで済んだ。李固の死のあとの官界では、これがほとんど最後の抗弁に見える。九十八で死ぬまで、畑と経書で暮らした。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["wyo-e12"], "evidence": ["wyo-p24"]},
+  {"id": "wyo-q02", "kind": "考察", "person": "wu-you", "persons": ["huang-zhen"], "title": "孝廉の宴と、小史の友", "detail": "孝廉に挙げられた者を、郡じゅうが道の祭で送る。功曹は、その席で小史と話す祐を黜けようとした。孝廉に行く人にふさわしい振る舞いがあったことと、選ばれたあとも太守と功曹の意で取り消されえたことが分かる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["wyo-e04"], "evidence": ["wyo-p07", "wyo-p25"]}
+ ],
+ "surveys": [
+  {"person": "wu-you", "topic": "孝廉", "status": "記載あり", "note": "吳祐伝を終わりまで読んだ。「舉孝廉」。年は書かれない。光禄四行もある。友の黄眞も孝廉。"}
+ ]
+}

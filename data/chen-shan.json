@@ -1,0 +1,43 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "81", "juan_common": "51", "biography": "陳禪傳"},
+ "passages": [
+  {"id": "csn-p01", "layer": "本文", "quote": "陳禪字紀山巴郡安漢人也"},
+  {"id": "csn-p02", "layer": "本文", "quote": "仕郡功曹舉善黜惡為邦内所畏察孝亷州辟治中從事"},
+  {"id": "csn-p03", "layer": "本文", "quote": "時刺史為人所上受納臧賂禪當傳考無它所齎但持喪歛之具而已及至笞掠無算五毒畢加禪神意自若辭對無變事遂散釋"},
+  {"id": "csn-p04", "layer": "本文", "quote": "車騎將軍鄧隲聞其名而辟焉舉茂才"},
+  {"id": "csn-p05", "layer": "本文", "quote": "時漢中蠻夷反畔以禪為漢中太守夷賊素聞其名聲即時降服"},
+  {"id": "csn-p06", "layer": "本文", "quote": "遷左馮翊入拜諫議大夫"},
+  {"id": "csn-p07", "layer": "本文", "quote": "永寜元年西南夷撣國王獻樂及幻人能吐火自支解易牛馬頭"},
+  {"id": "csn-p08", "layer": "本文", "quote": "禪獨離席舉手大言曰"},
+  {"id": "csn-p09", "layer": "本文", "quote": "帝王之庭不宜設夷狄之技"},
+  {"id": "csn-p10", "layer": "本文", "quote": "尚書陳忠劾奏禪曰"},
+  {"id": "csn-p11", "layer": "本文", "quote": "而禪廷訕朝政請劾禪下獄有詔勿収左轉為𤣥菟候城障尉"},
+  {"id": "csn-p12", "layer": "本文", "quote": "㑹北匈奴入遼東追拜禪遼東太守胡憚其威彊退還數百里禪不加兵但使吏卒往曉慰之"},
+  {"id": "csn-p13", "layer": "本文", "quote": "禪於學行禮為説道義以感化之"},
+  {"id": "csn-p14", "layer": "本文", "quote": "及鄧騭誅廢禪以故吏免復為車騎將軍閻顯長史"},
+  {"id": "csn-p15", "layer": "本文", "quote": "順帝即位遷司隸校尉眀年卒于官"}
+ ],
+ "events": [
+  {"id": "csn-e01", "person": "chen-shan", "kind": "出自", "layer": "本文", "summary": "字は紀山、巴郡安漢の人。", "evidence": ["csn-p01"]},
+  {"id": "csn-e02", "person": "chen-shan", "kind": "地方属吏", "office": "郡功曹", "layer": "本文", "summary": "郡の功曹となり、善を挙げ悪を退け、国の内に畏れられた。", "evidence": ["csn-p02"]},
+  {"id": "csn-e03", "person": "chen-shan", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に察せられた。", "evidence": ["csn-p02"]},
+  {"id": "csn-e04", "person": "chen-shan", "kind": "地方属吏", "office": "治中從事", "layer": "本文", "summary": "州に辟され、治中從事となった。", "evidence": ["csn-p02"]},
+  {"id": "csn-e05", "person": "chen-shan", "kind": "下獄", "layer": "本文", "summary": "刺史が賄を受けたと訴えられ、証人として調べられた。持って行ったのは喪の道具だけ。五毒を加えられても神意は自若とし、言葉は変わらず、事は解けた。", "evidence": ["csn-p03"]},
+  {"id": "csn-e06", "person": "chen-shan", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "車騎将軍の鄧騭が名を聞いて辟した。", "participants": [{"role": "辟した者", "name": "鄧隲", "person": "deng-zhi"}], "evidence": ["csn-p04"]},
+  {"id": "csn-e07", "person": "chen-shan", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "茂才に挙げられた。", "participants": [{"role": "推薦者", "name": "鄧隲", "person": "deng-zhi"}], "evidence": ["csn-p04"], "links": [{"to": "csn-e08", "kind": "経路"}]},
+  {"id": "csn-e08", "person": "chen-shan", "kind": "任命", "office": "漢中太守", "layer": "本文", "summary": "漢中の蛮夷が背き、漢中太守となった。名声を聞いて、すぐ降った。", "evidence": ["csn-p05"]},
+  {"id": "csn-e09", "person": "chen-shan", "kind": "昇進", "office": "左馮翊・諫議大夫", "layer": "本文", "summary": "左馮翊、諫議大夫。", "evidence": ["csn-p06"]},
+  {"id": "csn-e10", "person": "chen-shan", "kind": "進言", "office": "諫議大夫", "date_original": "眀年元㑹", "date_reading": {"era": "建光", "year": 1, "certainty": "文脈", "reason": "「永寜元年」の翌年の元会。改元は七月で、正月は永寜二年にあたる。"}, "layer": "本文", "summary": "撣國の王が楽と幻人を献じ、元会で演じさせて安帝と群臣が奇とした。禪だけが席を離れ、手を挙げて「帝王の庭に夷狄の技を設けるべきでない」と大声で言った。", "evidence": ["csn-p07", "csn-p08", "csn-p09"]},
+  {"id": "csn-e11", "person": "chen-shan", "kind": "処罰", "office": "𤣥菟候城障尉", "layer": "本文", "summary": "尚書の陳忠が、四夷の楽を門に陳べるのは古の礼で、禪は朝政をそしったと劾した。獄には下さず、玄菟の候城障尉に左遷された。", "participants": [{"role": "弾劾した者", "name": "陳忠", "person": "chen-zhong"}], "evidence": ["csn-p10", "csn-p11"], "links": [{"to": "csn-e10", "kind": "応答"}]},
+  {"id": "csn-e12", "person": "chen-shan", "kind": "任命", "office": "遼東太守", "layer": "本文", "summary": "朝廷の多くが訟え、北匈奴が遼東に入ると、遼東太守に拝された。兵を加えず、吏卒をやって諭し、学行の礼と道義で感化した。単于は胡中の珍貨を贈って去った。", "evidence": ["csn-p12", "csn-p13"]},
+  {"id": "csn-e13", "person": "chen-shan", "kind": "免職", "layer": "本文", "summary": "鄧騭が誅され、故吏として免じられた。のち閻顯の長史となった。", "participants": [{"role": "連坐のもと", "name": "鄧騭", "person": "deng-zhi"}, {"role": "用いた者", "name": "閻顯", "person": "yan-xian"}], "evidence": ["csn-p14"]},
+  {"id": "csn-e14", "person": "chen-shan", "kind": "任命", "office": "司隸校尉", "layer": "本文", "summary": "順帝が即位し、司隸校尉に遷った。翌年、官のまま死んだ。", "participants": [{"role": "時の帝", "name": "順帝", "person": "shun-di"}], "evidence": ["csn-p15"]}
+ ],
+ "notes": [
+  {"id": "csn-q01", "kind": "考察", "person": "chen-shan", "persons": ["deng-zhi", "yan-xian", "yu-xu"], "title": "鄧氏の故吏と、閻氏の長史", "detail": "陳禪は、鄧騭に辟されて上がり、鄧氏の没落で免じられ、つぎの外戚の閻顯の長史になり、閻氏が倒れたあとも順帝に用いられた。虞詡伝では、その司隸校尉の後任が虞詡である。外戚が代わるたびに府の人が動く、100年代の官のつながりを一人で見せる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["csn-e06"], "evidence": ["csn-p14", "csn-p15"]}
+ ],
+ "surveys": [
+  {"person": "chen-shan", "topic": "孝廉", "status": "記載あり", "note": "陳禪伝を終わりまで読んだ。郡功曹から孝廉に察せられ、鄧騭の辟のあと茂才。"}
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "范滂傳"},
+ "passages": [
+  {"id": "fpg-p01", "layer": "本文", "quote": "少厲清節為州里所服舉孝亷光祿四行"},
+  {"id": "fpg-p02", "layer": "本文", "quote": "范滂字孟博汝南征羌人也"},
+  {"id": "fpg-p03", "layer": "本文", "quote": "以滂為清詔使案察之滂登車攬轡慨然有澄清天下之志"},
+  {"id": "fpg-p04", "layer": "本文", "quote": "守令自知臧汙望風觧印綬去"},
+  {"id": "fpg-p05", "layer": "本文", "quote": "遷光祿勲主事時陳蕃為光祿勲滂執公儀詣蕃蕃不止之滂懐恨投版棄官而去郭林宗聞而讓蕃"},
+  {"id": "fpg-p06", "layer": "本文", "quote": "復為太尉黄瓊所辟"},
+  {"id": "fpg-p07", "layer": "本文", "quote": "滂奏刺史二千石權豪之黨二十餘人尚書責滂所劾猥多疑有私故"},
+  {"id": "fpg-p08", "layer": "本文", "quote": "臣聞農夫去草嘉榖必茂忠臣除姦王道以清若臣言有貳甘受顕戮"},
+  {"id": "fpg-p09", "layer": "本文", "quote": "滂覩時方艱知意不行因投劾去"},
+  {"id": "fpg-p10", "layer": "本文", "quote": "太守宗資先聞其名請署功曹委任政事滂在職嚴整疾惡"},
+  {"id": "fpg-p11", "layer": "本文", "quote": "顯薦異節抽㧞幽陋"},
+  {"id": "fpg-p12", "layer": "本文", "quote": "滂外甥西平李頌公族子孫而為鄉曲所棄中常侍唐衡以頌請資資用為吏滂以非其人寑而不召"},
+  {"id": "fpg-p13", "layer": "本文", "quote": "零仰曰范滂清裁猶以利刄齒腐朽今日寜受笞死而滂不可違"},
+  {"id": "fpg-p14", "layer": "本文", "quote": "郡中中人以下莫不歸怨乃指滂之所用以為范黨後牢脩誣言鉤黨滂坐繫黄門北寺獄"},
+  {"id": "fpg-p15", "layer": "本文", "quote": "滂曰臯陶賢者古之直臣知滂無罪將理之於帝如其有罪祭之何益"},
+  {"id": "fpg-p16", "layer": "本文", "quote": "滂以同囚多嬰病乃請先就格遂與同郡袁忠爭受楚毒"},
+  {"id": "fpg-p17", "layer": "本文", "quote": "欲使善善同其清惡惡同其汙謂王政之所願聞不悟更以為黨"},
+  {"id": "fpg-p18", "layer": "本文", "quote": "身死之日願埋滂於首陽山側上不負皇天下不愧夷齊甫愍然為之改容"},
+  {"id": "fpg-p19", "layer": "本文", "quote": "滂後事釋南歸始發京師汝南南陽士大夫迎之者數千兩"},
+  {"id": "fpg-p20", "layer": "本文", "quote": "今子相隨是重吾禍也遂遁還鄉里"},
+  {"id": "fpg-p21", "layer": "本文", "quote": "尚書霍諝理之乃得免到京師往𠉀諝而不為謝或有讓滂者對曰昔叔向嬰罪祁奚救之未聞羊舌有謝恩之辭"},
+  {"id": "fpg-p22", "layer": "本文", "quote": "建寜二年遂大誅黨人詔下急捕滂等督郵吳導至縣抱詔書閉傳舍伏牀而泣"},
+  {"id": "fpg-p23", "layer": "本文", "quote": "縣令郭揖大驚出觧印綬引與俱亡"},
+  {"id": "fpg-p24", "layer": "本文", "quote": "滂曰滂死則禍塞何敢以罪累君又令老母流離乎"},
+  {"id": "fpg-p25", "layer": "本文", "quote": "母曰汝今得與李杜齊名死亦何恨既有令名復求夀考可兼得乎"},
+  {"id": "fpg-p26", "layer": "本文", "quote": "吾欲使汝為惡則惡不可為使汝為善則我不為惡行路聞之莫不流涕"},
+  {"id": "fpg-p27", "layer": "本文", "quote": "行路聞之莫不流涕時年三十三"}
+ ],
+ "events": [
+  {"id": "fpg-e01", "person": "fan-pang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "若くして清節を磨き、州里に服され、孝廉・光禄四行に挙げられた。", "evidence": ["fpg-p01"], "links": [{"to": "fpg-e03", "kind": "経路"}]},
+  {"id": "fpg-e02", "person": "fan-pang", "kind": "出自", "layer": "本文", "summary": "字は孟博、汝南征羌の人。", "evidence": ["fpg-p02"]},
+  {"id": "fpg-e03", "person": "fan-pang", "kind": "使者", "office": "清詔使", "layer": "本文", "summary": "冀州の飢饉と盗賊に、清詔使として案察に出た。車に登り轡を攬って、天下を澄清する志があった。守令は汚れを知られると恐れ、姿を見る前に印綬を解いて去った。", "evidence": ["fpg-p03", "fpg-p04"]},
+  {"id": "fpg-e04", "person": "fan-pang", "kind": "辞任", "office": "光祿勲主事", "layer": "本文", "summary": "光禄勲主事となり、公の礼で光禄勲の陳蕃に詣でたが、蕃は止めなかった。滂は恨み、版を投げて官を棄てた。郭林宗が蕃を責め、蕃は謝った。", "participants": [{"role": "相手", "name": "陳蕃", "person": "chen-fan"}, {"role": "詰問者", "name": "郭林宗", "person": "guo-linzong"}], "evidence": ["fpg-p05"]},
+  {"id": "fpg-e05", "person": "fan-pang", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "太尉の黄瓊に辟された。", "participants": [{"role": "辟した者", "name": "黄瓊", "person": "huang-qiong"}], "evidence": ["fpg-p06"], "links": [{"to": "fpg-e06", "kind": "経路"}]},
+  {"id": "fpg-e06", "person": "fan-pang", "kind": "弾劾", "office": "太尉掾", "layer": "本文", "summary": "三府の掾屬に謡言を挙げさせる詔で、刺史・二千石・権豪の党二十余人を奏した。尚書が多すぎる、私の故かと責めると、「農夫が草を去れば嘉穀は必ず茂る。言に偽りがあれば顕戮を受ける」と答えた。時の難しさを見て、自ら劾して去った。", "participants": [{"role": "詰問者", "name": "尚書"}], "evidence": ["fpg-p07", "fpg-p08", "fpg-p09"]},
+  {"id": "fpg-e07", "person": "fan-pang", "kind": "地方属吏", "office": "功曹", "layer": "本文", "summary": "汝南太守の宗資が名を聞いて功曹とし、政を任せた。孝悌・仁義に背く者を掃い、隠れた者を抜いた。", "participants": [{"role": "用いた者", "name": "宗資", "person": "zong-zi"}], "evidence": ["fpg-p10", "fpg-p11"]},
+  {"id": "fpg-e08", "person": "fan-pang", "kind": "妨害", "office": "功曹", "layer": "本文", "summary": "外甥の李頌を、中常侍の唐衡の頼みで宗資が吏にしようとしたが、滂はその人でないとして召さなかった。資は書佐の朱零を打ったが、零は「笞で死んでも、滂には違えない」と言い、資は止めた。", "participants": [{"role": "依頼者", "name": "唐衡"}, {"role": "退けられた者", "name": "李頌"}], "evidence": ["fpg-p12", "fpg-p13"]},
+  {"id": "fpg-e09", "person": "fan-pang", "kind": "誣告", "date_reading": {"era": "延熹", "year": 9, "certainty": "文脈", "reason": "牢脩の上書による最初の党錮。孝桓帝紀の延熹九年。"}, "layer": "本文", "summary": "郡の中ほどより下の者は怨み、滂の用いた者を「范黨」と呼んだ。のち牢脩が鉤党を誣言し、黄門北寺の獄に繋がれた。", "participants": [{"role": "誣告者", "name": "牢脩"}], "evidence": ["fpg-p14"]},
+  {"id": "fpg-e10", "person": "fan-pang", "kind": "問答", "layer": "本文", "summary": "獄吏が皋陶を祭れと言うと、「皋陶は古の直臣。罪が無いと知れば帝に理えてくれる。罪があるなら、祭って何の益がある」と断った。拷問には、病む同囚に先んじて、袁忠と争って受けた。", "participants": [{"role": "ともに弾劾された者", "name": "袁忠"}], "evidence": ["fpg-p15", "fpg-p16"], "links": [{"to": "fpg-e09", "kind": "応答"}]},
+  {"id": "fpg-e11", "person": "fan-pang", "kind": "問答", "layer": "本文", "summary": "王甫の詰問に「善を善とし悪を悪とするのは王政の願うところ、党とされるとは悟らなかった。身死するの日、首陽山の側に埋めてほしい。上は皇天に負かず、下は夷・齊に愧じない」と答えた。甫は憐れんで顔色を改め、桎梏を解いた。", "participants": [{"role": "詰問者", "name": "甫", "person": "wang-fu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fpg-p17", "fpg-p18"], "links": [{"to": "fpg-e09", "kind": "応答"}]},
+  {"id": "fpg-e12", "person": "fan-pang", "kind": "赦免", "layer": "本文", "summary": "釈されて南へ帰ると、汝南・南陽の士大夫が車数千両で迎えた。滂は「わたしの禍いを重ねる」と言い、のがれて郷里に帰った。", "evidence": ["fpg-p19", "fpg-p20"]},
+  {"id": "fpg-e13", "person": "fan-pang", "kind": "逸話", "layer": "本文", "summary": "獄を理えてくれた霍諝に会っても礼を言わなかった。「叔向が罪に触れて祁奚が救ったが、謝したとは聞かない」と答えた。", "participants": [{"role": "救済者", "name": "霍諝", "person": "huo-xu"}], "evidence": ["fpg-p21"], "links": [{"to": "fpg-e12", "kind": "応答"}]},
+  {"id": "fpg-e14", "person": "fan-pang", "kind": "危難", "date_original": "建寜二年", "layer": "本文", "summary": "大いに党人を誅し、滂を捕える詔が出た。督郵の吳導は詔書を抱いて傳舍に閉じこもり、床に伏して泣いた。滂は聞いて「わたしのためだ」と自ら獄に行った。縣令の郭揖は印綬を解き、ともに亡げようと言ったが、「滂が死ねば禍いは塞がる。君に累を及ぼし、老母を流離させられようか」と断った。", "participants": [{"role": "救済者", "name": "郭揖"}], "evidence": ["fpg-p22", "fpg-p23", "fpg-p24"], "links": [{"to": "fpg-e16", "kind": "経路"}]},
+  {"id": "fpg-e15", "person": "fan-pang", "kind": "遺命", "date_reading": {"era": "建寜", "year": 2, "certainty": "文脈", "reason": "「建寜二年」の捕縛に続く記事。"}, "layer": "本文", "summary": "母に別れを告げると、母は「おまえはいま李・杜と名を斉しくする。死んで何を恨もう。令名があり、さらに寿考を求めて、兼ねて得られようか」と言った。子には「悪をせよと言えば悪はすべきでない。善をせよと言えば、わたしは悪をしなかった」と言った。路で聞いた者はみな涙を流した。", "participants": [{"role": "母", "name": "母"}], "evidence": ["fpg-p25", "fpg-p26"]},
+  {"id": "fpg-e16", "person": "fan-pang", "kind": "死", "date_reading": {"era": "建寜", "year": 2, "certainty": "文脈", "reason": "「建寜二年」の捕縛に続く記事。"}, "layer": "本文", "summary": "三十三歳。", "evidence": ["fpg-p27"]}
+ ],
+ "notes": [
+  {"id": "fpg-q01", "kind": "考察", "person": "fan-pang", "persons": ["zong-zi", "li-ying"], "title": "「范黨」：人を選ぶ力が、党の名になる", "detail": "范滂は郡の功曹として、だれを吏にするかを決める所にいた。中常侍の頼みを通さず、中ほどより下の者を怨ませた。「范黨」という呼び名は、都の党錮より前に、郡の登用をめぐって生まれている。党錮は朝廷の争いである前に、郡県で人を選ぶ力の争いだったと読める。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["fpg-e07", "fpg-e09"], "evidence": ["fpg-p14"]},
+  {"id": "fpg-q02", "kind": "未解決点", "person": "fan-pang", "persons": ["chen-fan", "huang-qiong"], "title": "光禄勲の陳蕃と、太尉の黄瓊の順", "detail": "伝は、光禄勲の陳蕃とのことのあとに、太尉の黄瓊の辟を置く。黄瓊が太尉だった時期と、陳蕃が光禄勲だった時期の重なりは確かめていない。「復為」の字は、前にも辟されたことがあるようにも読める。", "author": "AI", "status": "未着手", "next_step": "孝桓帝紀で、二人の任免の年を並べる。", "date": "2026-12-23", "events": ["fpg-e05"], "evidence": ["fpg-p06", "fpg-p05"]}
+ ],
+ "surveys": [
+  {"person": "fan-pang", "topic": "孝廉", "status": "記載あり", "note": "范滂伝と論を終わりまで読んだ。孝廉と光禄四行に挙げられた。"}
+ ]
+}

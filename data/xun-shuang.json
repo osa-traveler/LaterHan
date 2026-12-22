@@ -1,0 +1,52 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "92", "juan_common": "62", "biography": "荀淑傳（子爽孫恱）"},
+ "passages": [
+  {"id": "xsg-p01", "layer": "本文", "quote": "爽字慈明一名諝幼而好學年十二能通春秋論語太尉杜喬見而稱之曰可為人師爽遂耽思經書慶弔不行徴命不應"},
+  {"id": "xsg-p02", "layer": "本文", "quote": "潁川為之語曰荀氏八龍慈明無䨇"},
+  {"id": "xsg-p03", "layer": "本文", "quote": "延熹元年太常趙典舉爽至孝拜郎中對䇿陳便宜曰"},
+  {"id": "xsg-p04", "layer": "本文", "quote": "延熹元年太常趙典舉爽至孝拜郎中"},
+  {"id": "xsg-p05", "layer": "本文", "quote": "故漢制使天下誦孝經選吏舉孝廉"},
+  {"id": "xsg-p06", "layer": "本文", "quote": "今之公卿及二千石三年之喪不得即去殆非所以增崇孝道而克稱火徳者也"},
+  {"id": "xsg-p07", "layer": "本文", "quote": "奏聞即弃官去"},
+  {"id": "xsg-p08", "layer": "本文", "quote": "後遭黨錮隠於海上又南遁漢濵積十餘年以著述為事遂稱為碩儒"},
+  {"id": "xsg-p09", "layer": "本文", "quote": "黨禁解五府並辟司空袁逄舉有道不應"},
+  {"id": "xsg-p10", "layer": "本文", "quote": "黨禁解五府並辟司空袁逄舉有道不應及逢卒爽制服三年當世徃徃化以為俗"},
+  {"id": "xsg-p11", "layer": "本文", "quote": "後公車徴為大將軍何進從事中郎進恐其不至迎薦為侍中及進敗而詔命中絶"},
+  {"id": "xsg-p12", "layer": "本文", "quote": "獻帝即位董卓輔政復徴之爽欲遁命吏持之急不得去"},
+  {"id": "xsg-p13", "layer": "本文", "quote": "因復就拜平原相行至宛陵復追為光禄勲視事三日進拜司空爽自被徴命及登台司九十五日"},
+  {"id": "xsg-p14", "layer": "本文", "quote": "爽見董卓忍暴滋甚必危社稷其所辟舉皆取才略之士將共圗之亦與司徒王允及卓長史何顒等為内謀"},
+  {"id": "xsg-p15", "layer": "本文", "quote": "㑹病薨年六十三"},
+  {"id": "xsg-p16", "layer": "本文", "quote": "著禮易傳詩傳尚書正經春秋條例又集漢事成敗可為鑒戒者謂之漢語"},
+  {"id": "xsg-p17", "layer": "本文", "quote": "爽己黄髮矣獨至焉未十旬而取卿相意者疑其乖趣舍"},
+  {"id": "xsg-p18", "layer": "本文", "quote": "荀公之急急自勵其濡跡乎"},
+  {"id": "xsg-p19", "layer": "本文", "quote": "所謂大直若屈道固逶迤也"},
+  {"id": "xsg-p20", "layer": "本文", "quote": "故漢制使天下誦孝經選吏舉孝廉夫喪親自盡孝之終也今之公卿及二千石三年之喪不得即去"},
+  {"id": "xsg-a01", "layer": "本文", "juan": 76, "juan_common": "46", "biography": "陳寵傳（子忠）", "quote": "宦豎不便之竟寢忠奏而從諷布議遂著于令"},
+  {"id": "xsg-p21", "layer": "本文", "quote": "爽己黄髮矣獨至焉未十旬而取卿相"}
+ ],
+ "events": [
+  {"id": "xsg-e01", "person": "xun-shuang", "kind": "学業", "layer": "本文", "summary": "字は慈明、一名は諝。十二で春秋と論語に通じ、杜喬が「人の師となれる」と称えた。慶弔にも行かず、徴命にも応じず、経書に耽った。", "participants": [{"role": "評価者", "name": "杜喬", "person": "du-qiao"}], "evidence": ["xsg-p01"]},
+  {"id": "xsg-e02", "person": "xun-shuang", "kind": "評価", "layer": "本文", "summary": "潁川は「荀氏の八龍、慈明に双ぶ無し」と語った。", "evidence": ["xsg-p02"]},
+  {"id": "xsg-e03", "person": "xun-shuang", "kind": "推薦", "category": "至孝", "date_original": "延熹元年", "layer": "本文", "count_status": "1件", "summary": "太常の趙典が至孝に挙げた。", "participants": [{"role": "推薦者", "name": "趙典", "person": "zhao-dian"}], "evidence": ["xsg-p03"], "links": [{"to": "xsg-e04", "kind": "経路"}]},
+  {"id": "xsg-e04", "person": "xun-shuang", "kind": "任命", "office": "郎中", "date_original": "延熹元年", "layer": "本文", "summary": "郎中に拝された。", "evidence": ["xsg-p04"]},
+  {"id": "xsg-e05", "person": "xun-shuang", "kind": "試験", "layer": "本文", "summary": "対策で、漢の制は天下に孝経を誦させ、吏を選んで孝廉を挙げさせるのに、公卿と二千石は三年の喪に就けないと指した。尚主の制を改め、采女を出し、喪・婚・礼の順を正せと説いた。奏が聞こえると官を棄てた。", "evidence": ["xsg-p05", "xsg-p06", "xsg-p07"], "links": [{"to": "xsg-e04", "kind": "応答"}]},
+  {"id": "xsg-e06", "person": "xun-shuang", "kind": "亡命", "layer": "本文", "summary": "党錮に遭い、海の上に隠れ、また漢水の辺に遁れて十余年、著述につとめ、碩儒と称された。", "evidence": ["xsg-p08"]},
+  {"id": "xsg-e07", "person": "xun-shuang", "kind": "推薦", "category": "有道", "layer": "本文", "count_status": "1件", "summary": "党禁が解け、五府が並んで辟し、司空の袁逄が有道に挙げた。", "participants": [{"role": "推薦者", "name": "袁逄", "person": "yuan-feng"}], "evidence": ["xsg-p09"]},
+  {"id": "xsg-e08", "person": "xun-shuang", "kind": "辞退", "layer": "本文", "summary": "応じなかった。逄が死ぬと三年の喪に服し、当世の俗となった。", "evidence": ["xsg-p10"], "links": [{"to": "xsg-e07", "kind": "応答"}]},
+  {"id": "xsg-e09", "person": "xun-shuang", "kind": "徴召", "layer": "本文", "summary": "何進の從事中郎に徴され、進は来ないのを恐れて侍中に薦めた。進が敗れて詔は絶えた。", "participants": [{"role": "招いた者", "name": "何進", "person": "he-jin"}], "evidence": ["xsg-p11"]},
+  {"id": "xsg-e10", "person": "xun-shuang", "kind": "徴召", "layer": "本文", "summary": "董卓が輔政してまた徴した。遁れようとしたが、吏が急に持して去れなかった。", "participants": [{"role": "徴した者", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["xsg-p12"], "links": [{"to": "xsg-e11", "kind": "経路"}]},
+  {"id": "xsg-e11", "person": "xun-shuang", "kind": "昇進", "office": "平原相・光禄勲・司空", "layer": "本文", "summary": "平原の相に拝され、行く途中で光禄勲に、三日で司空に進んだ。徴命から九十五日で台司に登った。", "evidence": ["xsg-p13"]},
+  {"id": "xsg-e12", "person": "xun-shuang", "kind": "事件", "layer": "本文", "summary": "卓の忍暴が社稷を危うくすると見て、辟挙に才略の士を取り、王允や、卓の長史の何顒らと内に謀った。", "participants": [{"role": "同志", "name": "王允", "person": "wang-yun"}, {"role": "同志", "name": "何顒", "person": "he-yong"}, {"role": "討たれる者", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["xsg-p14"]},
+  {"id": "xsg-e13", "person": "xun-shuang", "kind": "死", "layer": "本文", "summary": "病で死んだ。六十三歳。", "evidence": ["xsg-p15"]},
+  {"id": "xsg-e14", "person": "xun-shuang", "kind": "著作", "layer": "本文", "summary": "礼・易・詩の伝、尚書正経、春秋条例、漢の成敗を集めた『漢語』など、百余篇を著した。", "evidence": ["xsg-p16"]},
+  {"id": "xsg-e15", "person": "xun-shuang", "kind": "評価", "layer": "本文", "summary": "范曄の論：鄭玄・申屠蟠は屈しなかったのに、爽は黄髮で独り至り、十旬で卿相となった。だが、時を匡すために跡を濡らしたのだ。「大直は屈するがごとし」。", "evidence": ["xsg-p17", "xsg-p18", "xsg-p19"], "links": [{"to": "xsg-e11", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "xsg-q01", "kind": "考察", "person": "xun-shuang", "persons": ["chen-zhong"], "title": "制度の側から見た孝廉", "detail": "荀爽の対策は、孝廉の制度の言い分を、当時の人の言葉で書く。「天下に孝経を誦させ、吏を選ぶのに孝廉を挙げさせる。それは火徳の漢の徳が孝だから」。そのうえで、上に立つ公卿・二千石には三年の喪を許さない矛盾を突く。孝を選ぶ基準にしながら、選ばれたあとは孝をさせない。陳忠も同じことを争って、宦官に寝かされた。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["xsg-e05"], "evidence": ["xsg-p20", "xsg-a01"]},
+  {"id": "xsg-q02", "kind": "未解決点", "person": "xun-shuang", "persons": ["wang-yun", "he-yong"], "title": "「黄髮」と六十三歳", "detail": "論は「黄髮」と書くが、死んだのは六十三歳。老いを表す決まり文句と読める。九十五日で司空となった速さと、王允・何顒の謀は、何顒伝・王允伝と合わせて見る。何顒伝では、荀爽を合わせて葬ったのは荀彧である。", "author": "AI", "status": "未着手", "date": "2026-12-23", "events": ["xsg-e11", "xsg-e13"], "evidence": ["xsg-p15", "xsg-p21"]}
+ ],
+ "surveys": [
+  {"person": "xun-shuang", "topic": "孝廉", "status": "記載なし", "note": "荀淑伝の附伝の爽と論を終わりまで読んだ。対策に孝廉の制の説明があるが、本人が挙げられた科は至孝と有道。"}
+ ]
+}

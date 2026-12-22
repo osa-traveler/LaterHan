@@ -1,0 +1,55 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "83", "juan_common": "53", "biography": "申屠蟠傳"},
+ "passages": [
+  {"id": "stp-p01", "layer": "本文", "quote": "申屠蟠字子龍陳留外黄人也九歳喪父哀毁過禮服除不進酒肉十餘年每忌日輙三日不食"},
+  {"id": "stp-p02", "layer": "本文", "quote": "同郡𦂐氏女玉為父報讎殺夫氏之黨吏執玉以告外黄令梁配"},
+  {"id": "stp-p03", "layer": "本文", "quote": "蟠時年十五為諸生進諫曰玉之節義足以感無耻之孫激忍辱之子"},
+  {"id": "stp-p04", "layer": "本文", "quote": "配善其言乃為讞得減死論"},
+  {"id": "stp-p05", "layer": "本文", "quote": "家貧傭為漆工郭林宗見而奇之"},
+  {"id": "stp-p06", "layer": "本文", "quote": "同郡蔡邕深重蟠及被州辟乃辭讓之曰申屠蟠禀氣𤣥妙性敏心通"},
+  {"id": "stp-p07", "layer": "本文", "quote": "安貧樂潛味道守眞不為燥濕輕重不為窮達易節"},
+  {"id": "stp-p08", "layer": "本文", "quote": "後郡召為主簿不行遂隠居精學博貫五經兼明圖緯"},
+  {"id": "stp-p09", "layer": "本文", "quote": "子居臨殁以身託蟠蟠乃躬推輦車送喪歸鄉里"},
+  {"id": "stp-p10", "layer": "本文", "quote": "從事義之為封傳䕶送蟠不肯受投傳於地而去事畢還學"},
+  {"id": "stp-p11", "layer": "本文", "quote": "太尉黄瓊辟不就"},
+  {"id": "stp-p12", "layer": "本文", "quote": "四方名豪㑹帳下者六七千人互相談論莫有及蟠者唯南郡一生與相酬對"},
+  {"id": "stp-p13", "layer": "本文", "quote": "始吾以子為可與言也何意乃相拘敎樂貴之徒邪因振手而去"},
+  {"id": "stp-p14", "layer": "本文", "quote": "再舉有道不就"},
+  {"id": "stp-p15", "layer": "本文", "quote": "昔戰國之世處士横議列國之王至為擁篲先驅卒有阬儒燒書之禍今之謂矣乃絶迹於梁碭之間因樹為屋自同傭人居二年滂等果罹黨錮"},
+  {"id": "stp-p16", "layer": "本文", "quote": "黄子琰為吾故邪未必合罪如不用吾言雖往何益琬聞之遂免雍罪"},
+  {"id": "stp-p17", "layer": "本文", "quote": "大將軍何進連徴不詣進必欲致之使蟠同郡黄忠書勸曰"},
+  {"id": "stp-p18", "layer": "本文", "quote": "今潁川荀爽載病在道北海鄭𤣥北面受署"},
+  {"id": "stp-p19", "layer": "本文", "quote": "孔氏可師何必首陽蟠不答"},
+  {"id": "stp-p20", "layer": "本文", "quote": "中平五年復與爽𤣥及潁川韓融陳紀等十四人並博士徴不至明年董卓廢立蟠及爽融紀等復俱公車徴唯蟠不到衆人咸勸之蟠笑而不應"},
+  {"id": "stp-p21", "layer": "本文", "quote": "居無幾爽等為卓所脅迫西都長安"},
+  {"id": "stp-p22", "layer": "本文", "quote": "唯蟠處亂末終全高志"},
+  {"id": "stp-p23", "layer": "本文", "quote": "唯蟠處亂末終全高志年七十四終于家"}
+ ],
+ "events": [
+  {"id": "stp-e01", "person": "shentu-pan", "kind": "出自", "layer": "本文", "summary": "字は子龍、陳留外黄の人。九歳で父を亡くし、喪を除いても十余年、酒肉を進めず、忌日には三日食べなかった。", "evidence": ["stp-p01"]},
+  {"id": "stp-e02", "person": "shentu-pan", "kind": "救済", "date_original": "時年十五", "layer": "本文", "summary": "緱氏の女の玉が父の仇を討ち、夫の一族を殺して捕えられた。十五歳の諸生の蟠が、縣令の梁配に「玉の節義は恥の無い孫を感じさせる。明時に遇えば表彰すべきもの、まして哀矜を加えないとは」と諫め、死を減じさせた。", "participants": [{"role": "救われた者", "name": "玉"}, {"role": "納れた者", "name": "梁配"}], "evidence": ["stp-p02", "stp-p03", "stp-p04"]},
+  {"id": "stp-e03", "person": "shentu-pan", "kind": "境遇", "layer": "本文", "summary": "家が貧しく、漆工に傭われた。郭林宗が見て奇とした。", "participants": [{"role": "発見者", "name": "郭林宗", "person": "guo-linzong"}], "evidence": ["stp-p05"]},
+  {"id": "stp-e04", "person": "shentu-pan", "kind": "人物評", "layer": "本文", "summary": "同郡の蔡邕は、州の辟を蟠に譲り、「安貧楽潜、燥濕で軽重せず、窮達で節を易えない。歯でも徳でも、わたしの上だ」と言った。", "participants": [{"role": "評価者", "name": "蔡邕", "person": "cai-yong"}], "evidence": ["stp-p06", "stp-p07"]},
+  {"id": "stp-e05", "person": "shentu-pan", "kind": "辞退", "layer": "本文", "summary": "郡が主簿に召したが行かず、隠居して学び、五経と図緯に通じた。", "evidence": ["stp-p08"]},
+  {"id": "stp-e06", "person": "shentu-pan", "kind": "葬送", "layer": "本文", "summary": "太學の友の王子居が臨終に身を託し、蟠は輦車を推して郷里に送った。從事が義として伝を与えると、地に投げて去った。", "participants": [{"role": "葬られた者", "name": "子居"}], "evidence": ["stp-p09", "stp-p10"]},
+  {"id": "stp-e07", "person": "shentu-pan", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "太尉の黄瓊が辟した。", "participants": [{"role": "辟した者", "name": "黄瓊", "person": "huang-qiong"}], "evidence": ["stp-p11"]},
+  {"id": "stp-e08", "person": "shentu-pan", "kind": "辞退", "layer": "本文", "summary": "就かなかった。", "evidence": ["stp-p11"], "links": [{"to": "stp-e07", "kind": "応答"}]},
+  {"id": "stp-e09", "person": "shentu-pan", "kind": "逸話", "layer": "本文", "summary": "黄瓊の葬りに名豪六、七千人が集まり、蟠に及ぶ者がなかった。南郡の一生だけと語り合い、別れに「君は聘か徴に遇う。上京で会おう」と言われ、「語れる人と思ったのに、貴を楽しむ徒か」と手を振り払った。", "evidence": ["stp-p12", "stp-p13"]},
+  {"id": "stp-e10", "person": "shentu-pan", "kind": "推薦", "category": "有道", "layer": "本文", "count_status": "1件", "summary": "二度、有道に挙げられた。", "note": "「再」とあり、二度を一件にまとめた。", "evidence": ["stp-p14"]},
+  {"id": "stp-e11", "person": "shentu-pan", "kind": "辞退", "layer": "本文", "summary": "有道に就かなかった。", "evidence": ["stp-p14"], "links": [{"to": "stp-e10", "kind": "応答"}]},
+  {"id": "stp-e12", "person": "shentu-pan", "kind": "批判", "layer": "本文", "summary": "范滂らが朝政をそしり、公卿も節を折り、太学生が争って慕うのを、「戦国の世、処士が横議し、列国の王は箒を抱えて先導したが、ついに阬儒燒書の禍いがあった。いまがそれだ」と嘆いた。梁・碭の間に跡を絶ち、樹を屋とし、傭人に混じった。二年で、滂らは党錮にかかった。", "participants": [{"role": "評された者", "name": "滂", "person": "fan-pang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["stp-p15"]},
+  {"id": "stp-e13", "person": "shentu-pan", "kind": "逸話", "layer": "本文", "summary": "友の馮雍を黄琬が殺そうとした。救うよう勧められて「黄子琰がわたしのためにするなら、罪に当てまい。言を用いないなら、行っても益は無い」と行かなかった。琬は聞いて雍を免した。", "participants": [{"role": "救済者", "name": "琬", "person": "huang-wan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["stp-p16"]},
+  {"id": "stp-e14", "person": "shentu-pan", "kind": "徴召", "layer": "本文", "summary": "大将軍の何進が続けて徴したが詣でなかった。進は同郡の黄忠に、鄭玄・荀爽も出たと書かせて勧めた。", "participants": [{"role": "徴した者", "name": "何進", "person": "he-jin"}, {"role": "書の送り手", "name": "黄忠", "person": "huang-zhong"}, {"role": "引かれた例", "name": "荀爽", "person": "xun-shuang"}, {"role": "引かれた例", "name": "鄭𤣥", "person": "zheng-xuan"}], "evidence": ["stp-p17", "stp-p18"]},
+  {"id": "stp-e15", "person": "shentu-pan", "kind": "辞退", "layer": "本文", "summary": "蟠は答えなかった。", "evidence": ["stp-p19"], "links": [{"to": "stp-e14", "kind": "応答"}]},
+  {"id": "stp-e16", "person": "shentu-pan", "kind": "徴召", "date_original": "中平五年", "layer": "本文", "summary": "荀爽・鄭玄・韓融・陳紀ら十四人と博士に徴されたが行かなかった。翌年、董卓の廃立のあとも公車に徴され、蟠だけが行かなかった。勧められても笑って答えなかった。", "participants": [{"role": "ともに徴された者", "name": "韓融", "person": "han-rong"}, {"role": "ともに徴された者", "name": "陳紀", "person": "chen-ji"}, {"role": "徴した者", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["stp-p20"]},
+  {"id": "stp-e17", "person": "shentu-pan", "kind": "評価", "layer": "本文", "summary": "爽らは卓に脅されて長安に移り、公卿の多くが兵と飢えに遇った。蟠だけが乱の末に処り、高志を全うした。", "participants": [{"role": "合わせて書かれる者", "name": "爽", "person": "xun-shuang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["stp-p21", "stp-p22"], "links": [{"to": "stp-e16", "kind": "応答"}]},
+  {"id": "stp-e18", "person": "shentu-pan", "kind": "死", "layer": "本文", "summary": "七十四歳、家で死んだ。", "evidence": ["stp-p23"]}
+ ],
+ "notes": [
+  {"id": "stp-q01", "kind": "考察", "person": "shentu-pan", "persons": ["fan-pang", "xu-zhi", "jiang-gong"], "title": "党錮を、内からでなく外から見た人", "detail": "申屠蟠は、范滂らの清議が最も盛んなときに、禍いを見て離れた。姜肱・徐穉のように宦官をにくんで隠れるのでなく、士大夫の側の騒ぎそのものを、戦国の処士の横議に重ねて危ぶんでいる。宦官が悪で党人が正しい、という枠に入らない見方が、同じ時代の太学の中にあったことが分かる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["stp-e12"], "evidence": ["stp-p15"]}
+ ],
+ "surveys": [
+  {"person": "shentu-pan", "topic": "孝廉", "status": "記載なし", "note": "申屠蟠伝を終わりまで読んだ。郡の主簿、黄瓊の辟、有道、博士。孝廉の記事は無い。"}
+ ]
+}

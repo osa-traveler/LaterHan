@@ -1,0 +1,40 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "45", "juan_common": "15", "biography": "來歙傳"},
+ "passages": [
+  {"id": "lli-p01", "layer": "本文", "quote": "裦子稜尚顯宗女武安公主稜早歿裦卒以稜子歴為嗣"},
+  {"id": "lli-p02", "layer": "本文", "quote": "歴字伯𤤽少襲爵以公主子永元中為侍中監羽林右騎"},
+  {"id": "lli-p03", "layer": "本文", "quote": "永初三年遷射聲校尉永寜元年代馮石為執金吾延光元年尊歴母為長公主二年遷歴太僕"},
+  {"id": "lli-p04", "layer": "本文", "quote": "眀年中常侍樊豐與大將軍耿寳侍中周廣謝惲等共讒陷太尉楊震震遂自殺"},
+  {"id": "lli-p05", "layer": "本文", "quote": "歴謂侍御史虞詡曰耿寳託元舅之親榮寵過厚不念報國㤙而傾側姦臣誣奏楊公傷害忠良其天禍亦將至矣"},
+  {"id": "lli-p06", "layer": "本文", "quote": "歴與太常桓焉廷尉張皓議曰經説年未滿十五過惡不在其身"},
+  {"id": "lli-p07", "layer": "本文", "quote": "帝不從是日遂廢太子為濟隂王"},
+  {"id": "lli-p08", "layer": "本文", "quote": "歴乃要結光祿勲祋諷"},
+  {"id": "lli-p09", "layer": "本文", "quote": "十餘人俱詣鴻都門證太子無過"},
+  {"id": "lli-p10", "layer": "本文", "quote": "帝與左右患之乃使中常侍奉詔脅羣臣"},
+  {"id": "lli-p11", "layer": "本文", "quote": "薛皓先頓首曰固宜如眀詔歷怫然廷詰皓曰屬通諌何言而今復背之大臣乗朝車處國事固復輾轉若此乎"},
+  {"id": "lli-p12", "layer": "本文", "quote": "歷獨守闕連日不肯去帝大怒乃免歷兄弟官削國租黜公主不得㑹見歷遂杜門不與親戚通時人為之震慄"},
+  {"id": "lli-p13", "layer": "本文", "quote": "及帝崩閻太后起歷為將作大匠順帝即位朝廷咸稱社稷臣於是遷為衞尉"},
+  {"id": "lli-p14", "layer": "本文", "quote": "永建元年拜歷車騎將軍弟祉為歩兵校尉超為黄門侍郎"},
+  {"id": "lli-p15", "layer": "本文", "quote": "服闋復為大鴻臚陽嘉二年卒官"}
+ ],
+ "events": [
+  {"id": "lli-e01", "person": "lai-li", "kind": "出自", "layer": "本文", "summary": "来歙の曾孫。父の稜は顯宗（明帝）の女の武安公主を娶り、早く死んだ。祖父の裦の嗣となった。", "participants": [{"role": "父", "name": "稜"}, {"role": "母", "name": "武安公主"}], "evidence": ["lli-p01"]},
+  {"id": "lli-e02", "person": "lai-li", "kind": "恩蔭", "office": "侍中", "date_original": "永元中", "layer": "本文", "summary": "公主の子として侍中となり、羽林右騎を監した。", "evidence": ["lli-p02"]},
+  {"id": "lli-e03", "person": "lai-li", "kind": "昇進", "office": "太僕", "date_original": "二年", "date_reading": {"era": "延光", "year": 2, "certainty": "文脈", "reason": "「延光元年」に続く「二年」。"}, "layer": "本文", "summary": "射聲校尉、執金吾を経て、太僕に遷った。", "evidence": ["lli-p03"]},
+  {"id": "lli-e04", "person": "lai-li", "kind": "批判", "date_original": "眀年", "date_reading": {"era": "延光", "year": 3, "certainty": "文脈", "reason": "「二年」の翌年。"}, "layer": "本文", "summary": "樊豐・耿寶・周廣・謝惲が楊震を陥れ、震が自殺した。歴は虞詡に「耿寶は元舅でありながら、姦臣に傾いて忠良を傷つけた。天の禍いが来る」と言い、周廣らと絶った。", "participants": [{"role": "相手", "name": "虞詡", "person": "yu-xu"}, {"role": "評された者", "name": "耿寳", "person": "geng-bao"}], "evidence": ["lli-p04", "lli-p05"]},
+  {"id": "lli-e05", "person": "lai-li", "kind": "議", "office": "太僕", "date_reading": {"era": "延光", "year": 3, "certainty": "文脈", "reason": "太子の廃は延光三年九月（孝安帝紀）。"}, "layer": "本文", "summary": "皇太子が、乳母の王男らの事で廃されようとしたとき、桓焉・張皓とともに「年十五に満たない過ちは、その身にない。忠良の傅を選べ」と議した。帝は従わず、太子は濟隂王とされた。", "participants": [{"role": "同調者", "name": "桓焉", "person": "huan-yan"}, {"role": "同調者", "name": "張皓", "person": "zhang-hao"}, {"role": "廃された者", "name": "太子", "person": "shun-di"}, {"role": "時の帝", "name": "帝", "person": "an-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lli-p06", "lli-p07"], "links": [{"to": "lli-e06", "kind": "経路"}]},
+  {"id": "lli-e06", "person": "lai-li", "kind": "上言", "office": "太僕", "layer": "本文", "summary": "光禄勲の祋諷ら十余人と鴻都門に詣で、太子に過ちの無いことを証した。", "participants": [{"role": "同志", "name": "祋諷", "person": "zhai-feng"}], "evidence": ["lli-p08", "lli-p09"]},
+  {"id": "lli-e07", "person": "lai-li", "kind": "問答", "layer": "本文", "summary": "帝は中常侍に詔で脅させた。薛皓が先に頓首して「詔のとおりです」と言うと、歴は怒って「ともに諫めて何と言ったか、いま背くのか。大臣が朝車に乗り、国事に処して、こう転がるのか」と廷で詰った。", "participants": [{"role": "離反者", "name": "薛皓", "person": "xue-hao"}], "evidence": ["lli-p10", "lli-p11"], "links": [{"to": "lli-e06", "kind": "応答"}]},
+  {"id": "lli-e08", "person": "lai-li", "kind": "免職", "layer": "本文", "summary": "独り闕を守って連日去らず、帝は大いに怒り、兄弟の官を免じ、国租を削り、公主も会えなくした。歴は門を閉ざし、親戚とも通じなかった。", "participants": [{"role": "怒った帝", "name": "帝", "person": "an-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lli-p12"], "links": [{"to": "lli-e07", "kind": "応答"}]},
+  {"id": "lli-e09", "person": "lai-li", "kind": "任命", "office": "衞尉", "layer": "本文", "summary": "帝が崩じ、閻太后が起こして将作大匠とした。順帝が即位すると、朝廷は社稷の臣と称え、衛尉に遷った。", "participants": [{"role": "用いた者", "name": "閻太后", "person": "yan-taihou"}, {"role": "時の帝", "name": "順帝", "person": "shun-di"}], "evidence": ["lli-p13"]},
+  {"id": "lli-e10", "person": "lai-li", "kind": "昇進", "office": "車騎將軍", "date_original": "永建元年", "layer": "本文", "summary": "車騎将軍に拝され、弟の祉は歩兵校尉、超は黄門侍郎となった。", "evidence": ["lli-p14"]},
+  {"id": "lli-e11", "person": "lai-li", "kind": "死", "date_original": "陽嘉二年", "layer": "本文", "summary": "母の喪のあと大鴻臚となり、死んだ。", "evidence": ["lli-p15"]}
+ ],
+ "notes": [
+  {"id": "lli-q01", "kind": "考察", "person": "lai-li", "persons": ["shun-di", "zhang-hao", "huan-yan", "sun-cheng", "zhu-chang"], "title": "太子を守った人びとの、その後", "detail": "延光三年（124）、皇太子（のちの順帝）の廃位に反対した来歴・桓焉・張皓と、鴻都門の十余人は、翌年に宦官の孫程らが順帝を立てると、社稷の臣として報われた。朱倀・施延・陳光・趙代は公卿になる。順帝の朝廷は、この諫めの仲間と、立てた宦官の両方を抱えて始まった。左雄・周舉・李固らが用いられる下地であり、宦官が侯になる始まりでもある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lli-e05", "lli-e06"], "evidence": ["lli-p13", "lli-p09"]}
+ ],
+ "surveys": [
+  {"person": "lai-li", "topic": "孝廉", "status": "記載なし", "note": "来歙伝の附伝の歴を終わりまで読んだ。公主の子として侍中。孝廉の記事は無い。来歙と子孫の艶は読んだが入れていない。"}
+ ]
+}

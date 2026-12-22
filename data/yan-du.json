@@ -1,0 +1,49 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "94", "juan_common": "64", "biography": "延篤傳"},
+ "passages": [
+  {"id": "ydu-p01", "layer": "本文", "quote": "延篤字叔堅南陽犨人也少從潁川唐溪典受左氏傳旬日能諷誦之典深敬焉又從馬融受業"},
+  {"id": "ydu-p02", "layer": "本文", "quote": "舉孝廉為平陽侯相"},
+  {"id": "ydu-p03", "layer": "本文", "quote": "舉孝廉為平陽侯相到官表龔遂之墓立銘祭祠擢用其後於畎畝之間以師喪棄官奔赴"},
+  {"id": "ydu-p04", "layer": "本文", "quote": "五府並辟不就"},
+  {"id": "ydu-p05", "layer": "本文", "quote": "桓帝以博士徴拜議郎與朱穆邊韶共著作東觀稍遷侍中"},
+  {"id": "ydu-p06", "layer": "本文", "quote": "遷左馮翊又徙京兆尹其政用寛仁憂恤民黎"},
+  {"id": "ydu-p07", "layer": "本文", "quote": "前有趙張三王後有邊延二君"},
+  {"id": "ydu-p08", "layer": "本文", "quote": "大將軍梁冀遣客齎書詣京兆并貨牛黄"},
+  {"id": "ydu-p09", "layer": "本文", "quote": "大將軍椒房外家而皇子有疾必應陳進醫方豈當使客千里求利乎遂殺之冀慙而不得言"},
+  {"id": "ydu-p10", "layer": "本文", "quote": "有司承㫖欲求其事篤以病免歸敎授家巷"},
+  {"id": "ydu-p11", "layer": "本文", "quote": "夫人二致同源總率百行非復銖兩輕重必定前後之數也"},
+  {"id": "ydu-p12", "layer": "本文", "quote": "仁以枝葉扶疏為大孝以心體本根為先可無訟也"},
+  {"id": "ydu-p13", "layer": "本文", "quote": "前越巂太守李文徳素善於篤"},
+  {"id": "ydu-p14", "layer": "本文", "quote": "篤聞乃為書止文徳曰"},
+  {"id": "ydu-p15", "layer": "本文", "quote": "當此之時不知天之為蓋地之為輿不知世之有人己之有軀也"},
+  {"id": "ydu-p16", "layer": "本文", "quote": "後遭黨事禁錮"},
+  {"id": "ydu-p17", "layer": "本文", "quote": "永康元年卒于家鄉里圖其形于屈原之廟"},
+  {"id": "ydu-p18", "layer": "本文", "quote": "又從馬融受業博通經傳及百家之言"},
+  {"id": "ydu-p19", "layer": "本文", "quote": "夫仁人之有孝猶四體之有心腹枝葉之有根本也"},
+  {"id": "ydu-a01", "layer": "本文", "juan": 92, "juan_common": "62", "biography": "荀淑傳（子爽孫恱）", "quote": "故漢制使天下誦孝經選吏舉孝廉"}
+ ],
+ "events": [
+  {"id": "ydu-e01", "person": "yan-du", "kind": "学業", "layer": "本文", "summary": "字は叔堅、南陽犨の人。潁川の唐溪典に左氏伝を学び、旬日で諳んじた。馬融にも学び、京師に名があった。", "participants": [{"role": "師", "name": "唐溪典", "person": "tangxi-dian"}, {"role": "師", "name": "馬融", "person": "ma-rong"}], "evidence": ["ydu-p01"]},
+  {"id": "ydu-e02", "person": "yan-du", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["ydu-p02"], "links": [{"to": "ydu-e03", "kind": "経路"}]},
+  {"id": "ydu-e03", "person": "yan-du", "kind": "任命", "office": "平陽侯相", "layer": "本文", "summary": "平陽侯の相。龔遂の墓を表して祠り、後裔を田畝から用いた。師の喪で官を棄てた。", "evidence": ["ydu-p03"]},
+  {"id": "ydu-e04", "person": "yan-du", "kind": "辞退", "layer": "本文", "summary": "五府が並んで辟したが就かなかった。", "evidence": ["ydu-p04"]},
+  {"id": "ydu-e05", "person": "yan-du", "kind": "任命", "office": "議郎・侍中", "layer": "本文", "summary": "桓帝が博士として徴し、議郎に拝した。朱穆・邊韶と東觀で著作した。侍中に遷り、政を問われると密かに答えた。", "participants": [{"role": "徴した者", "name": "桓帝", "person": "huan-di"}, {"role": "同僚", "name": "朱穆", "person": "zhu-mu"}], "evidence": ["ydu-p05"]},
+  {"id": "ydu-e06", "person": "yan-du", "kind": "治績", "office": "左馮翊・京兆尹", "layer": "本文", "summary": "左馮翊、京兆尹。寛仁で民を憂え、長者を用いた。「前に趙・張・三王、後に邊・延の二君」と語られた。", "evidence": ["ydu-p06", "ydu-p07"]},
+  {"id": "ydu-e07", "person": "yan-du", "kind": "処罰", "office": "京兆尹", "layer": "本文", "summary": "皇子の病に薬を求めたとき、梁冀が客に書を持たせ、牛黄を売買させた。篤は客を捕え、「医方を進めるべきで、千里に利を求めさせるはずがない」と殺した。冀は恥じて言えなかった。", "participants": [{"role": "相手", "name": "梁冀", "person": "liang-ji"}], "evidence": ["ydu-p08", "ydu-p09"], "links": [{"to": "ydu-e08", "kind": "作用"}]},
+  {"id": "ydu-e08", "person": "yan-du", "kind": "免職", "layer": "本文", "summary": "有司が旨を承けて事を求めようとし、病で免じられて帰り、家で教えた。", "evidence": ["ydu-p10"]},
+  {"id": "ydu-e09", "person": "yan-du", "kind": "著作", "layer": "本文", "summary": "仁と孝の前後の争いに論じた。「仁は枝葉の茂るのを大とし、孝は心体と本根を先とする。二つは源を同じくし、銖両で軽重を定めるものではない」。", "evidence": ["ydu-p11", "ydu-p12"]},
+  {"id": "ydu-e10", "person": "yan-du", "kind": "謝絶", "layer": "本文", "summary": "李文徳が公卿に引き立てを求めると、書を送って止めた。朝は易・書・礼・春秋を誦し、夕は階をめぐって詩を詠じる。「天の蓋、地の輿であることも知らない」。", "participants": [{"role": "相手", "name": "李文徳", "person": "li-wende"}], "evidence": ["ydu-p13", "ydu-p14", "ydu-p15"]},
+  {"id": "ydu-e11", "person": "yan-du", "kind": "連坐", "layer": "本文", "summary": "党事に遭い、禁錮された。", "evidence": ["ydu-p16"]},
+  {"id": "ydu-e12", "person": "yan-du", "kind": "死", "date_original": "永康元年", "layer": "本文", "summary": "家で死んだ。郷里は屈原の廟に形を図した。", "evidence": ["ydu-p17"]}
+ ],
+ "relations": [
+  {"id": "ydu-r01", "person": "yan-du", "kind": "師", "other": "ma-rong", "layer": "本文", "note": "融が師、篤が弟子。", "evidence": ["ydu-p18"]}
+ ],
+ "notes": [
+  {"id": "ydu-q01", "kind": "考察", "person": "yan-du", "persons": ["xun-shuang"], "title": "孝と仁、どちらが先か", "detail": "「仁は孝の前か後か」という争いが、当時あった。延篤の答えは「本と枝」で、孝は心体、仁は枝葉の茂り。孝廉が官の入口だった世で、孝が天下の治めにどう届くかを、理屈でつないだ文である。同じころ荀爽も、孝経と孝廉の制を火徳で説いた。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["ydu-e09"], "evidence": ["ydu-p19", "ydu-a01"]}
+ ],
+ "surveys": [
+  {"person": "yan-du", "topic": "孝廉", "status": "記載あり", "note": "延篤伝を終わりまで読んだ。「舉孝廉為平陽侯相」。年は書かれない。"}
+ ]
+}

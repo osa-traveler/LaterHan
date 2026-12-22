@@ -1,0 +1,48 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "76", "juan_common": "46", "biography": "陳寵傳（子忠）"},
+ "passages": [
+  {"id": "czh-p01", "layer": "本文", "quote": "寵子忠忠字伯始永初中辟司徒府三遷廷尉正以才能有聲稱"},
+  {"id": "czh-p02", "layer": "本文", "quote": "司徒劉愷舉忠明習法律宜備機密"},
+  {"id": "czh-p03", "layer": "本文", "quote": "於是擢拜尚書使居三公曹"},
+  {"id": "czh-p04", "layer": "本文", "quote": "忠畧依寵意奏上二十三條為決事比以省請讞之敝又上除蠶室刑解臧吏三世禁錮狂易殺人得減重論母子兄弟相代死聽赦所代者事皆施行"},
+  {"id": "czh-p05", "layer": "本文", "quote": "忠以為臨政之初宜徵聘賢才以宣助風化數上薦隱逸及直道之士馮良周爕杜根成翊世之徒"},
+  {"id": "czh-p06", "layer": "本文", "quote": "忠以詔書既開諫爭慮言事者必多激切或致不能容乃上疏豫通帝意"},
+  {"id": "czh-p07", "layer": "本文", "quote": "雖苦口逆耳不得事實且優游寛容以示聖朝無諱之美"},
+  {"id": "czh-p08", "layer": "本文", "quote": "郡縣更相飾匿莫肯糾發忠獨以為憂上疏曰"},
+  {"id": "czh-p09", "layer": "本文", "quote": "攻盜成羣必生大姦"},
+  {"id": "czh-p10", "layer": "本文", "quote": "宜復建武故事忠上疏曰"},
+  {"id": "czh-p11", "layer": "本文", "quote": "宦豎不便之竟寢忠奏而從諷布議遂著于令"},
+  {"id": "czh-p12", "layer": "本文", "quote": "而伯榮負寵驕蹇所經郡國莫不迎為禮謁"},
+  {"id": "czh-p13", "layer": "本文", "quote": "伯榮之威重於陛下陛下之柄在於臣妾"},
+  {"id": "czh-p14", "layer": "本文", "quote": "書奏不省"},
+  {"id": "czh-p15", "layer": "本文", "quote": "今之三公雖當其名而無其實選舉誅賞一由尚書尚書見任重於三公陵遲以來其漸久矣"},
+  {"id": "czh-p16", "layer": "本文", "quote": "頃之遷尚書令延光三年拜司隸校尉糾正中官外戚賔客近倖憚之不欲忠在内明年出為江夏太守復留拜尚書令會疾卒"},
+  {"id": "czh-p17", "layer": "本文", "quote": "故忠不得志於鄧氏及隲等敗衆庶多怨之而忠數上疏陷成其惡遂詆劾大司農朱寵"},
+  {"id": "czh-p18", "layer": "本文", "quote": "順帝之為太子廢也諸名臣來歴祝諷等守闕固爭時忠為尚書令與諸尚書復共劾奏之及帝立司隸校尉虞翊追奏忠等罪過當世以此譏焉"},
+  {"id": "czh-p19", "layer": "本文", "quote": "然其聼狂易殺人開父子兄弟得相代死斯大謬矣是則不善人多幸而善人常代其禍"}
+ ],
+ "events": [
+  {"id": "czh-e01", "person": "chen-zhong", "kind": "辟召", "date_original": "永初中", "layer": "本文", "count_status": "1件", "summary": "字は伯始。陳寵の子。司徒府に辟された。", "evidence": ["czh-p01"], "links": [{"to": "czh-e02", "kind": "経路"}]},
+  {"id": "czh-e02", "person": "chen-zhong", "kind": "任命", "office": "廷尉正", "layer": "本文", "summary": "三たび遷って廷尉正となり、才能で名があった。", "evidence": ["czh-p01"]},
+  {"id": "czh-e03", "person": "chen-zhong", "kind": "推薦", "category": "明習法律", "layer": "本文", "count_status": "1件", "summary": "司徒の劉愷が、法律に明るく機密に備えるべきだと挙げた。", "participants": [{"role": "推薦者", "name": "劉愷", "person": "liu-kai"}], "evidence": ["czh-p02"], "links": [{"to": "czh-e04", "kind": "経路"}]},
+  {"id": "czh-e04", "person": "chen-zhong", "kind": "任命", "office": "尚書", "layer": "本文", "summary": "尚書に抜かれ、三公曹に居た。", "evidence": ["czh-p03"]},
+  {"id": "czh-e05", "person": "chen-zhong", "kind": "上言", "office": "尚書", "layer": "本文", "summary": "父の寵の意により二十三条を決事比とし、請讞の弊を省いた。蚕室の刑を除き、臧吏の三世禁錮を解き、狂って人を殺した者を減じ、親子兄弟が代わって死ぬのを聴す、といった改めが行われた。", "evidence": ["czh-p04"]},
+  {"id": "czh-e06", "person": "chen-zhong", "kind": "人物の推薦", "date_reading": {"era": "建光", "year": 1, "certainty": "文脈", "reason": "鄧太后の崩と安帝の親政の年（孝安帝紀）。"}, "layer": "本文", "summary": "安帝の親政で、賢才を徴すべきだとし、隠逸・直道の士の馮良・周燮・杜根・成翊世らを、たびたび薦めた。", "participants": [{"role": "被推薦者", "name": "杜根", "person": "du-gen"}, {"role": "被推薦者", "name": "成翊世", "person": "cheng-yishi"}], "evidence": ["czh-p05"], "links": [{"to": "dgn-e06", "kind": "経路"}]},
+  {"id": "czh-e07", "person": "chen-zhong", "kind": "上疏", "layer": "本文", "summary": "直言を求める詔で激しい言が容れられないのを案じ、「苦口逆耳でも、優游寛容して諱みの無い美を示せ」と先に帝の意を通じた。施延らが拝された。", "evidence": ["czh-p06", "czh-p07"]},
+  {"id": "czh-e08", "person": "chen-zhong", "kind": "上疏", "layer": "本文", "summary": "盗賊を郡県が隠すのを憂え、盗の発生ごとに尉・令長・太守の責めを重ねる科条を立てよと説いた。「小盗を断たなければ強盗になり、群れをなせば必ず大姦を生む」。", "evidence": ["czh-p08", "czh-p09"]},
+  {"id": "czh-e09", "person": "chen-zhong", "kind": "上疏", "date_reading": {"era": "建光", "year": 1, "certainty": "文脈", "reason": "「建光中」の祝諷らの奏。"}, "layer": "本文", "summary": "大臣に三年の喪を行わせる制が、祝諷らの奏で廃されようとするのに反対した。宦豎が不便として、忠の奏は寝かされた。", "participants": [{"role": "退けた者", "name": "宦豎"}], "evidence": ["czh-p10", "czh-p11"]},
+  {"id": "czh-e10", "person": "chen-zhong", "kind": "上疏", "office": "僕射", "layer": "本文", "summary": "帝の中使の伯榮が郡国を震わせ、王侯・二千石が車の下に拝するのを、「伯榮の威は陛下より重く、陛下の柄は臣妾にある」と諫めた。省みられなかった。", "participants": [{"role": "評された者", "name": "伯榮", "person": "bo-rong"}], "evidence": ["czh-p12", "czh-p13", "czh-p14"]},
+  {"id": "czh-e11", "person": "chen-zhong", "kind": "上疏", "office": "僕射", "layer": "本文", "summary": "機事が尚書に委ねられ、災いのたび三公だけが免じられるのを「今の三公は名だけで実が無く、選舉・誅賞は一に尚書による」と諫めた。", "evidence": ["czh-p15"]},
+  {"id": "czh-e12", "person": "chen-zhong", "kind": "昇進", "office": "司隸校尉・尚書令", "date_original": "延光三年", "layer": "本文", "summary": "尚書令、司隸校尉。中官・外戚の賓客をただし、近倖に憚られて江夏太守に出され、また尚書令に留められて死んだ。", "evidence": ["czh-p16"]},
+  {"id": "czh-e13", "person": "chen-zhong", "kind": "弾劾", "layer": "本文", "summary": "父の寵が、鄧訓の追封に反対し、騭に子を遣らず、鄧氏に得意でなかった。騭が敗れると、忠はたびたび上疏して悪を成し、朱寵を劾した。", "participants": [{"role": "弾劾された者", "name": "隲", "person": "deng-zhi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "弾劾された者", "name": "朱寵", "person": "zhu-chong"}], "evidence": ["czh-p17"]},
+  {"id": "czh-e14", "person": "chen-zhong", "kind": "弾劾", "office": "尚書令", "date_reading": {"era": "延光", "year": 3, "certainty": "文脈", "reason": "太子の廃は延光三年九月。"}, "layer": "本文", "summary": "太子（順帝）の廃位に来歴らが闕を守って争うと、諸尚書とともに劾した。順帝が立つと、虞詡が忠らの罪を追って奏し、世に譏られた。", "participants": [{"role": "弾劾された者", "name": "來歴", "person": "lai-li"}, {"role": "弾劾した者", "name": "虞翊", "person": "yu-xu"}], "evidence": ["czh-p18"], "links": [{"to": "lli-e06", "kind": "応答"}]},
+  {"id": "czh-e15", "person": "chen-zhong", "kind": "評価", "layer": "本文", "summary": "范曄の論：明らかに刑を用いたが、狂った殺人を許し、親子兄弟の代死を聴したのは大きな誤り。不善の人が多く幸し、善人が禍いに代わる。", "evidence": ["czh-p19"], "links": [{"to": "czh-e05", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "czh-q01", "kind": "考察", "person": "chen-zhong", "persons": ["zuo-xiong", "lai-li"], "title": "尚書の力を、尚書の側から書く", "detail": "「今の三公は名だけで実が無い。選舉も誅賞も尚書による」という陳忠の言葉は、尚書僕射という、その力を持つ側の人が書いた。災いの責めは三公が負い、決めるのは尚書。辟召や推薦の記録（左雄の陽嘉の改革も尚書令の仕事）を読むときの、下敷きになる証言である。その本人が、尚書令として太子の廃位を争う人びとを劾した。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["czh-e11"], "evidence": ["czh-p15"]}
+ ],
+ "surveys": [
+  {"person": "chen-zhong", "topic": "孝廉", "status": "記載なし", "note": "陳寵伝の附伝の忠と論を終わりまで読んだ。司徒府の辟と劉愷の推薦。孝廉の記事は無い。陳寵の部分は読んでいない。"}
+ ]
+}

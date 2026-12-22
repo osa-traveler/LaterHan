@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "81", "juan_common": "51", "biography": "陳龜傳"},
+ "passages": [
+  {"id": "cgu-p01", "layer": "本文", "quote": "家世邉将便習弓馬雄於北州"},
+  {"id": "cgu-p02", "layer": "本文", "quote": "陳龜字叔珍上黨"},
+  {"id": "cgu-p03", "layer": "本文", "quote": "永建中舉孝廉五遷五原太守"},
+  {"id": "cgu-p04", "layer": "本文", "quote": "永和五年拜使匈奴中郎将時南匈奴左部反亂龜以單于不能制下外順内畔促令自殺坐徵下獄免"},
+  {"id": "cgu-p05", "layer": "本文", "quote": "拜京兆尹時三輔强豪之族多侵枉小民龜到厲威嚴悉平理其怨屈者郡内大悦"},
+  {"id": "cgu-p06", "layer": "本文", "quote": "桓帝以龜世諳邉俗拜為度遼将軍"},
+  {"id": "cgu-p07", "layer": "本文", "quote": "戰夫身膏沙漠居人首係馬鞍"},
+  {"id": "cgu-p08", "layer": "本文", "quote": "且牧守不良或出中官懼逆上㫖取過目前"},
+  {"id": "cgu-p09", "layer": "本文", "quote": "宜更選匈奴烏桓䕶羌中郎将校尉簡練文武授之法令除并涼二州今年租更"},
+  {"id": "cgu-p10", "layer": "本文", "quote": "詔為陳将軍除并涼一年租賦以賜吏民龜既到職州郡重足震慄鮮卑不敢近塞省息經用嵗以億計"},
+  {"id": "cgu-p11", "layer": "本文", "quote": "大将軍梁冀與龜素有隙譖其沮毁國威挑取功譽不為胡虜所畏坐徵還遂乞骸骨歸田里"},
+  {"id": "cgu-p12", "layer": "本文", "quote": "復徵為尚書冀暴虐日甚龜上疏言其罪状請誅之帝不省"},
+  {"id": "cgu-p13", "layer": "本文", "quote": "自知必為冀所害不食七日而死西域胡夷并涼民庶咸為舉哀弔祭其墓"}
+ ],
+ "events": [
+  {"id": "cgu-e01", "person": "chen-gui", "kind": "出自", "layer": "本文", "summary": "字は叔珍、上黨の人。代々の辺将の家で、弓馬をならい、北州に雄であった。", "note": "県の名の一字は、文字コードの無い字（SKchar）。", "evidence": ["cgu-p01", "cgu-p02"]},
+  {"id": "cgu-e02", "person": "chen-gui", "kind": "推薦", "category": "孝廉", "date_original": "永建中", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["cgu-p03"], "links": [{"to": "cgu-e03", "kind": "経路"}]},
+  {"id": "cgu-e03", "person": "chen-gui", "kind": "任命", "office": "五原太守", "layer": "本文", "summary": "五たび遷って五原太守となった。", "evidence": ["cgu-p03"]},
+  {"id": "cgu-e04", "person": "chen-gui", "kind": "処罰", "office": "使匈奴中郎将", "date_original": "永和五年", "layer": "本文", "summary": "使匈奴中郎將のとき、南匈奴の左部が乱れ、単于が下を制せず外は順い内は叛くとして、自殺を促した。獄に下って免じられた。", "evidence": ["cgu-p04"]},
+  {"id": "cgu-e05", "person": "chen-gui", "kind": "治績", "office": "京兆尹", "layer": "本文", "summary": "京兆尹となり、三輔の強豪に苦しむ小民の怨みを厳しく平らげた。", "evidence": ["cgu-p05"]},
+  {"id": "cgu-e06", "person": "chen-gui", "kind": "任命", "office": "度遼将軍", "layer": "本文", "summary": "羌胡が辺を寇し、桓帝は、辺の俗を知る龜を度遼将軍に拝した。", "participants": [{"role": "時の帝", "name": "桓帝", "person": "huan-di"}], "evidence": ["cgu-p06"]},
+  {"id": "cgu-e07", "person": "chen-gui", "kind": "上疏", "office": "度遼将軍", "layer": "本文", "summary": "赴くにあたり、辺民の困苦を述べ、牧守の多くが中官から出て上を恐れて過ごすのが胡虜を招くとし、将の選び直しと、并・涼の租更の免除を求めた。", "evidence": ["cgu-p07", "cgu-p08", "cgu-p09"]},
+  {"id": "cgu-e08", "person": "chen-gui", "kind": "治績", "layer": "本文", "summary": "帝は悟り、幽・并の刺史や太守・都尉の多くを替え、「陳将軍のために」并・涼の一年の租賦を除いた。龜が着くと州郡は震え、鮮卑は塞に近づかず、費えを年に億を数えて省いた。", "evidence": ["cgu-p10"], "links": [{"to": "cgu-e07", "kind": "応答"}]},
+  {"id": "cgu-e09", "person": "chen-gui", "kind": "誣告", "layer": "本文", "summary": "隙のあった梁冀が、国威を損ない功名を盗り、胡に畏れられないと譖った。徴し還され、骸骨を乞うて田里に帰った。", "participants": [{"role": "譖った者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["cgu-p11"]},
+  {"id": "cgu-e10", "person": "chen-gui", "kind": "弾劾", "office": "尚書", "layer": "本文", "summary": "また尚書に徴された。暴虐の甚だしい冀の罪状を上疏し、誅するよう請うた。帝は省みなかった。", "participants": [{"role": "除くよう求められた者", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "納れなかった者", "name": "帝", "person": "huan-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cgu-p12"], "links": [{"to": "cgu-e11", "kind": "作用"}]},
+  {"id": "cgu-e11", "person": "chen-gui", "kind": "死", "layer": "本文", "summary": "必ず害されると知り、七日食べずに死んだ。西域の胡夷、并涼の民は、みな哀を挙げて墓を弔い祭った。", "evidence": ["cgu-p13"]}
+ ],
+ "notes": [
+  {"id": "cgu-q01", "kind": "考察", "person": "chen-gui", "persons": ["liang-ji", "zhang-gang", "huangfu-gui", "chong-gao"], "title": "梁冀を名ざしした人びと", "detail": "梁冀の誅を口にした人は、記録の中で少ない。張綱は「豺狼、路に当たる」と劾し、皇甫規は対策で舟と檝にたとえ、陳龜は誅せと上疏して七日で餓死した。陳龜・皇甫規・張奐・种暠は、いずれも辺の軍を知る人で、辺の疲れの元を都の人事に見ている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["cgu-e10", "cgu-e07"], "evidence": ["cgu-p12", "cgu-p08"]}
+ ],
+ "surveys": [
+  {"person": "chen-gui", "topic": "孝廉", "status": "記載あり", "note": "陳龜伝を終わりまで読んだ。永建中に孝廉に挙げられた。"}
+ ]
+}

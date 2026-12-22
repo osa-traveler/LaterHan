@@ -1,0 +1,33 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "87", "juan_common": "57", "biography": "杜根傳"},
+ "passages": [
+  {"id": "dgn-p01", "layer": "本文", "quote": "杜根字伯堅潁川定陵人也"},
+  {"id": "dgn-p02", "layer": "本文", "quote": "安不發悉壁藏之及後捕案貴戚賔客安開壁出書印封如故"},
+  {"id": "dgn-p03", "layer": "本文", "quote": "根性方實好絞直永初元年舉孝亷為郎中"},
+  {"id": "dgn-p04", "layer": "本文", "quote": "時和熹鄧后臨朝權在外戚根以安帝年長宜親政事乃與同時郎上書直諫"},
+  {"id": "dgn-p05", "layer": "本文", "quote": "太后大怒收執根等令盛以縑嚢於殿上撲殺之執法者以根知名私語行事人使不加力既而載出城外根得蘇太后使人檢視根遂詐死三日目中生蛆因得逃竄"},
+  {"id": "dgn-p06", "layer": "本文", "quote": "為宜城山中酒家保積十五年酒家知其賢厚敬待之及鄧氏誅左右皆言根等之忠帝謂根已死乃下詔布告天下錄其子孫根方歸鄉里"},
+  {"id": "dgn-p07", "layer": "本文", "quote": "徴詣公車拜侍御史初平原郡吏成翊世亦諫太后歸政坐抵罪與根俱徵"},
+  {"id": "dgn-p08", "layer": "本文", "quote": "周旋民間非絶跡之處邂逅發露禍及知親故不為也"},
+  {"id": "dgn-p09", "layer": "本文", "quote": "順帝時稍遷濟隂太守去官還家年七十八卒"},
+  {"id": "dgn-a01", "layer": "本文", "juan": 97, "juan_common": "67", "biography": "夏馥傳", "quote": "一人逃死禍及萬家何以生為"}
+ ],
+ "events": [
+  {"id": "dgn-e01", "person": "du-gen", "kind": "出自", "layer": "本文", "summary": "字は伯堅、潁川定陵の人。父の安は、貴戚の書を開かず壁に蔵し、捕縛のとき封のまま出して難を免れた。巴郡太守。", "participants": [{"role": "父", "name": "安"}], "evidence": ["dgn-p01", "dgn-p02"]},
+  {"id": "dgn-e02", "person": "du-gen", "kind": "推薦", "category": "孝廉", "date_original": "永初元年", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。性は方実で、絞直を好んだ。", "evidence": ["dgn-p03"], "links": [{"to": "dgn-e03", "kind": "経路"}]},
+  {"id": "dgn-e03", "person": "du-gen", "kind": "任命", "office": "郎中", "date_original": "永初元年", "layer": "本文", "summary": "郎中となった。", "evidence": ["dgn-p03"]},
+  {"id": "dgn-e04", "person": "du-gen", "kind": "上書", "office": "郎中", "layer": "本文", "summary": "鄧太后が朝に臨み、権が外戚にある。安帝は年長で自ら政を執るべきだと、同時の郎と直諫した。", "participants": [{"role": "諫められた者", "name": "鄧后", "person": "deng-taihou"}], "evidence": ["dgn-p04"], "links": [{"to": "dgn-e05", "kind": "作用"}]},
+  {"id": "dgn-e05", "person": "du-gen", "kind": "危難", "layer": "本文", "summary": "太后は怒り、縑の嚢に入れて殿上で打ち殺させた。執法の者が名を知り、力を加えないよう告げ、城外へ運び出した。根は蘇り、太后の調べに三日死んだふりをし、目の中に蛆が湧いて、やっと逃げた。", "participants": [{"role": "殺そうとした者", "name": "太后", "person": "deng-taihou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dgn-p05"]},
+  {"id": "dgn-e06", "person": "du-gen", "kind": "亡命", "layer": "本文", "summary": "宜城の山中で酒家の傭保となり、十五年。鄧氏が誅され、忠が言われて、帝は死んだと思い天下に布告して子孫を録そうとした。根は帰った。", "evidence": ["dgn-p06"], "links": [{"to": "dgn-e07", "kind": "経路"}]},
+  {"id": "dgn-e07", "person": "du-gen", "kind": "任命", "office": "侍御史", "date_reading": {"era": "建光", "year": 1, "certainty": "文脈", "reason": "鄧氏の誅の年（孝安帝紀）。"}, "layer": "本文", "summary": "公車に徴され、侍御史に拝された。同じく諫めて罪となった平原の郡吏の成翊世も、尚書郎となった。", "participants": [{"role": "ともに徴された者", "name": "成翊世", "person": "cheng-yishi"}], "evidence": ["dgn-p07"]},
+  {"id": "dgn-e08", "person": "du-gen", "kind": "問答", "layer": "本文", "summary": "「天下に知己は少なくないのに、なぜあれほど自ら苦しんだのか」と問われ、「民間をめぐれば、跡を絶つ所でない。ふと露れれば禍いが知親に及ぶ。だからしなかった」と答えた。", "evidence": ["dgn-p08"], "links": [{"to": "dgn-e06", "kind": "応答"}]},
+  {"id": "dgn-e09", "person": "du-gen", "kind": "死", "office": "濟隂太守", "layer": "本文", "summary": "濟隂太守に遷り、官を去って家に還り、七十八歳で死んだ。", "evidence": ["dgn-p09"]}
+ ],
+ "notes": [
+  {"id": "dgn-q01", "kind": "考察", "person": "du-gen", "persons": ["zhang-jian", "xia-fu"], "title": "知り合いを頼らない逃げ方", "detail": "杜根の「禍いが知親に及ぶから頼らなかった」という答えは、六十年ほどのちの党錮で、張儉が人の家を次々に破滅させたことと、逆の例になる。夏馥は杜根と同じ道（傭人になる）を選んだ。逃げる人の倫理が、この時代に問われ続けている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["dgn-e08"], "evidence": ["dgn-p08", "dgn-a01"]}
+ ],
+ "surveys": [
+  {"person": "du-gen", "topic": "孝廉", "status": "記載あり", "note": "杜根伝と附伝の成翊世を終わりまで読んだ。永初元年に孝廉に挙げられて郎中。"}
+ ]
+}

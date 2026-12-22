@@ -1,0 +1,55 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "89", "juan_common": "59", "biography": "張衡傳"},
+ "passages": [
+  {"id": "zhe-p01", "layer": "本文", "quote": "張衡字平子南陽西鄂人也世為著姓祖父堪蜀郡太守"},
+  {"id": "zhe-p02", "layer": "本文", "quote": "衡少善屬文㳺於三輔因入京師觀太學遂通五經貫六蓺雖才髙於世而無驕尚之情常從容淡靜不好交接俗人"},
+  {"id": "zhe-p03", "layer": "本文", "quote": "永元中舉孝亷不行連辟公府不就"},
+  {"id": "zhe-p04", "layer": "本文", "quote": "時天下承平日乆自王侯以下莫不踰侈衡乃擬班固兩都作二京賦因以諷諫精思傅㑹十年乃成"},
+  {"id": "zhe-p05", "layer": "本文", "quote": "大将軍鄧隲竒其才累召不應"},
+  {"id": "zhe-p06", "layer": "本文", "quote": "安帝雅聞衡善術學公車特徴拜郎中再遷為太史令"},
+  {"id": "zhe-p07", "layer": "本文", "quote": "作渾天儀著靈憲算罔論"},
+  {"id": "zhe-p08", "layer": "本文", "quote": "衡不慕當世所居之官輒積年不徙自去史職五載復還乃設客問作應間以見其志云"},
+  {"id": "zhe-p09", "layer": "本文", "quote": "君子不患位之不尊而患徳之不崇不恥禄之不夥而恥智之不博"},
+  {"id": "zhe-p10", "layer": "本文", "quote": "陽嘉元年復造𠉀風地動儀以精銅鑄成員徑八尺合蓋隆起形似酒尊"},
+  {"id": "zhe-p11", "layer": "本文", "quote": "嘗一龍機發而地不覺動京師學者咸怪其無徵後數日驛至果地震隴西於是皆服其妙"},
+  {"id": "zhe-p12", "layer": "本文", "quote": "時政事漸損權移於下衡因上疏陳事曰"},
+  {"id": "zhe-p13", "layer": "本文", "quote": "裂者威分震者人擾也"},
+  {"id": "zhe-p14", "layer": "本文", "quote": "威不可分徳不可共"},
+  {"id": "zhe-p15", "layer": "本文", "quote": "則知圖讖成於哀平之際也"},
+  {"id": "zhe-p16", "layer": "本文", "quote": "譬猶畫工惡圖犬馬而好作鬼魅誠以實事難形而虛偽不窮也宜收藏圖讖一禁絶之"},
+  {"id": "zhe-p17", "layer": "本文", "quote": "後遷侍中帝引在帷幄諷議左右嘗問衡天下所疾惡者宦官懼其毁已皆共目之衡乃詭對而出閹豎恐終為其患遂共䜛之"},
+  {"id": "zhe-p18", "layer": "本文", "quote": "衡常思圖身之事以為吉凶倚伏幽微難明乃作思𤣥賦以宣寄情志"},
+  {"id": "zhe-p19", "layer": "本文", "quote": "永和初出為河間相時國王驕奢不遵典憲又多豪右共為不軌衡下車治威嚴整法度隂知姦黨名姓一時收禽上下肅然"},
+  {"id": "zhe-p20", "layer": "本文", "quote": "視事三年上書乞骸骨徴拜尚書年六十二永和四年卒"},
+  {"id": "zhe-p21", "layer": "本文", "quote": "上疏請得專事東觀收檢遺文畢力補綴"},
+  {"id": "zhe-p22", "layer": "本文", "quote": "又更始居位人無異望光武初為其将然後即眞宜以更始之號建於光武之初書數上竟不聼"},
+  {"id": "zhe-p23", "layer": "本文", "quote": "論曰崔瑗之稱平子曰數術窮天地制作侔造化"},
+  {"id": "zhe-p24", "layer": "本文", "quote": "且律歴卦候九宫風角數有徴效世莫肯學而競稱不占之書"}
+ ],
+ "events": [
+  {"id": "zhe-e01", "person": "zhang-heng", "kind": "出自", "layer": "本文", "summary": "字は平子、南陽西鄂の人。代々の著姓で、祖父の堪は蜀郡太守。", "participants": [{"role": "祖父", "name": "堪"}], "evidence": ["zhe-p01"]},
+  {"id": "zhe-e02", "person": "zhang-heng", "kind": "学業", "layer": "本文", "summary": "若くして文をよくし、三輔に遊び、京師で太學を観て、五経と六芸に通じた。才は高いが驕らず、静かで俗人と交わらなかった。", "evidence": ["zhe-p02"]},
+  {"id": "zhe-e03", "person": "zhang-heng", "kind": "推薦", "category": "孝廉", "date_original": "永元中", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["zhe-p03"]},
+  {"id": "zhe-e04", "person": "zhang-heng", "kind": "辞退", "layer": "本文", "summary": "孝廉で行かず、公府の辟にも就かなかった。", "evidence": ["zhe-p03"], "links": [{"to": "zhe-e03", "kind": "応答"}]},
+  {"id": "zhe-e05", "person": "zhang-heng", "kind": "著作", "layer": "本文", "summary": "世の奢りをいさめ、班固の「兩都」に擬して「二京賦」を作った。十年かけて成した。", "evidence": ["zhe-p04"]},
+  {"id": "zhe-e06", "person": "zhang-heng", "kind": "辞退", "layer": "本文", "summary": "大将軍の鄧騭が才を奇としてたびたび召したが、応じなかった。", "participants": [{"role": "招いた者", "name": "鄧隲", "person": "deng-zhi"}], "evidence": ["zhe-p05"]},
+  {"id": "zhe-e07", "person": "zhang-heng", "kind": "任命", "office": "太史令", "layer": "本文", "summary": "安帝が術学を聞いて公車に特に徴し、郎中、太史令となった。渾天儀を作り、『靈憲』『算罔論』を著した。", "participants": [{"role": "徴した者", "name": "安帝", "person": "an-di"}], "evidence": ["zhe-p06", "zhe-p07"]},
+  {"id": "zhe-e08", "person": "zhang-heng", "kind": "著作", "layer": "本文", "summary": "世の官を慕わず、何年も遷らなかった。五年離れて太史令に復し、「應間」で志を示した。「位の尊くないのを患えず、徳の崇くないのを患える」。", "evidence": ["zhe-p08", "zhe-p09"]},
+  {"id": "zhe-e09", "person": "zhang-heng", "kind": "事績", "office": "太史令", "date_original": "陽嘉元年", "layer": "本文", "summary": "候風地動儀を作った。銅で径八尺、酒尊の形。八つの龍が丸をくわえ、下の蟾蜍が受ける。ある時、一つの龍が動いたのに揺れを感じず、学者は怪しんだが、数日して隴西の地震の知らせが来て、みな妙に服した。", "evidence": ["zhe-p10", "zhe-p11"]},
+  {"id": "zhe-e10", "person": "zhang-heng", "kind": "上疏", "office": "太史令", "layer": "本文", "summary": "政が下に移るのを見て、地裂は威の分かれ、地震は人の擾れだとし、「威は分けられず、徳は共にできない」と、刑徳の柄を天子から離すなと説いた。", "evidence": ["zhe-p12", "zhe-p13", "zhe-p14"]},
+  {"id": "zhe-e11", "person": "zhang-heng", "kind": "上疏", "layer": "本文", "summary": "光武帝以来の図讖の流行を、「聖人の法でない」と批判した。讖は成帝・哀帝のあとに出て、王莽の簒奪さえ戒めていない。画工が犬馬を描くのを嫌い、鬼魅を好むのと同じだとし、収めて禁じるよう求めた。", "evidence": ["zhe-p15", "zhe-p16"]},
+  {"id": "zhe-e12", "person": "zhang-heng", "kind": "任命", "office": "侍中", "layer": "本文", "summary": "侍中に遷り、帷幄で諮問された。天下のにくむ者を問われたとき、宦官がみな目くばせし、衡は言葉をにごして出た。それでも讒された。", "participants": [{"role": "譖った者", "name": "閹豎"}], "evidence": ["zhe-p17"]},
+  {"id": "zhe-e13", "person": "zhang-heng", "kind": "著作", "layer": "本文", "summary": "身を図る道を思い、吉凶の倚伏の明らめがたいことから、「思玄賦」を作った。", "evidence": ["zhe-p18"], "links": [{"to": "zhe-e12", "kind": "応答"}]},
+  {"id": "zhe-e14", "person": "zhang-heng", "kind": "任命", "office": "河間相", "date_original": "永和初", "layer": "本文", "summary": "河間の相となった。国王は驕り、豪右は不法だったが、ひそかに姦党の名を知って一時に捕え、上下は粛然とした。", "evidence": ["zhe-p19"]},
+  {"id": "zhe-e15", "person": "zhang-heng", "kind": "死", "date_original": "永和四年", "layer": "本文", "summary": "骸骨を乞い、尚書に徴された。六十二歳。", "evidence": ["zhe-p20"]},
+  {"id": "zhe-e16", "person": "zhang-heng", "kind": "上書", "layer": "本文", "summary": "東觀で漢の記録を補いたいと求め、王莽の伝には簒の事だけを載せ、更始の号を光武の初めに建てるべきだと条した。聴かれなかった。", "note": "本人の侍中のときの記事を、伝が後ろにまとめて置く。", "evidence": ["zhe-p21", "zhe-p22"]},
+  {"id": "zhe-e17", "person": "zhang-heng", "kind": "評価", "layer": "本文", "summary": "崔瑗は「数術は天地を窮め、制作は造化に侔しい」と称えた。", "participants": [{"role": "評価者", "name": "崔瑗", "person": "cui-yuan"}], "evidence": ["zhe-p23"]}
+ ],
+ "notes": [
+  {"id": "zhe-q01", "kind": "考察", "person": "zhang-heng", "persons": ["guangwu-di", "cui-yuan"], "title": "地震を、機械で測り、政治として読む", "detail": "張衡は、地動儀で遠い地震の方向を知る仕組みを作った。同じ人が上疏では、地震を「人の擾れ」のしるしとして、権力が下に移るのを戒める。占いの類を退けた図讖の上疏でも、律暦や卦候には「徴の効がある」と認める。合理と占いを分けて見るのは、今の側の見方である。当人には、確かめられる術か、確かめられない書かが、分かれ目だった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zhe-e09", "zhe-e11"], "evidence": ["zhe-p13", "zhe-p24"]}
+ ],
+ "surveys": [
+  {"person": "zhang-heng", "topic": "孝廉", "status": "記載あり", "note": "張衡伝と論を終わりまで読んだ。永元中に孝廉に挙げられて行かなかった。應間・思玄賦・上疏の中身は要点だけ。"}
+ ]
+}

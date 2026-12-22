@@ -1,0 +1,51 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "86", "juan_common": "56", "biography": "陳球傳"},
+ "passages": [
+  {"id": "cqi-p01", "layer": "本文", "quote": "陳球字伯真下邳淮浦人也歴世著名父亹廣漢太守"},
+  {"id": "cqi-p02", "layer": "本文", "quote": "球少渉儒學善律令"},
+  {"id": "cqi-p03", "layer": "本文", "quote": "陽嘉中舉孝亷稍遷繁陽令"},
+  {"id": "cqi-p04", "layer": "本文", "quote": "太守怒而撾督郵欲令逐球督郵不肯曰魏郡十五城獨繁陽有異政"},
+  {"id": "cqi-p05", "layer": "本文", "quote": "復辟公府舉高第拜侍御史"},
+  {"id": "cqi-p06", "layer": "本文", "quote": "太尉楊秉表球為零陵太守球到設方畧期月間賊虜消散"},
+  {"id": "cqi-p07", "layer": "本文", "quote": "球怒曰太守分國虎符受任一邦豈顧妻孥而沮國威重乎"},
+  {"id": "cqi-p08", "layer": "本文", "quote": "為弓羽矛為矢引機發之遠射千餘歩多所殺傷賊復激流灌城球輒於内因地埶反決水淹賊"},
+  {"id": "cqi-p09", "layer": "本文", "quote": "㑹中郎將度尚將救兵至球募士卒與尚共破斬朱蓋等"},
+  {"id": "cqi-p10", "layer": "本文", "quote": "遷魏郡太守徵拜將作大匠作桓帝陵園所省巨萬以上遷南陽太守以糾舉豪右為埶家所謗徵詣廷尉抵罪㑹赦歸家"},
+  {"id": "cqi-p11", "layer": "本文", "quote": "熹平元年竇太后崩"},
+  {"id": "cqi-p12", "layer": "本文", "quote": "球曰皇太后以盛德良家母臨天下宜配先帝是無所疑"},
+  {"id": "cqi-p13", "layer": "本文", "quote": "忠笑而言曰陳廷尉宜便操筆球即下議曰"},
+  {"id": "cqi-p14", "layer": "本文", "quote": "忠省球議作色俛仰蚩球曰陳廷尉建此議甚健"},
+  {"id": "cqi-p15", "layer": "本文", "quote": "球曰陳竇既寃皇太后無故幽閉臣常痛心天下憤歎今日言之退而受罪宿昔之願公卿以下皆從球議"},
+  {"id": "cqi-p16", "layer": "本文", "quote": "宜合葬宣陵一如舊制"},
+  {"id": "cqi-p17", "layer": "本文", "quote": "六年遷球司空以地震免拜光祿大夫復為廷尉太常光和元年遷太尉數月以日食免"},
+  {"id": "cqi-p18", "layer": "本文", "quote": "明年為永樂少府乃潛與司徒河間劉郃謀誅宦官"},
+  {"id": "cqi-p19", "layer": "本文", "quote": "球復以書勸郃曰公出自宗室位登台鼎"},
+  {"id": "cqi-p20", "layer": "本文", "quote": "今可表徙衛尉陽球為司𨽻校尉以次收節等誅之"},
+  {"id": "cqi-p21", "layer": "本文", "quote": "球小妻程璜之女璜用事宫中所謂程大人也節等頗得聞知乃重賂於璜且脅之璜懼迫以球謀告節"},
+  {"id": "cqi-p22", "layer": "本文", "quote": "郃與球及劉納陽球皆下獄死球時年六十二"},
+  {"id": "cqi-p23", "layer": "本文", "quote": "子瑀吳郡太守瑀弟琮汝隂太守弟子珪沛相珪子登廣陵太守並知名"}
+ ],
+ "events": [
+  {"id": "cqi-e01", "person": "chen-qiu", "kind": "出自", "layer": "本文", "summary": "字は伯真、下邳淮浦の人。代々名を知られ、父の亹は廣漢太守。", "evidence": ["cqi-p01"]},
+  {"id": "cqi-e02", "person": "chen-qiu", "kind": "学業", "layer": "本文", "summary": "若くして儒学にわたり、律令をよくした。", "evidence": ["cqi-p02"]},
+  {"id": "cqi-e03", "person": "chen-qiu", "kind": "推薦", "category": "孝廉", "date_original": "陽嘉中", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["cqi-p03"], "links": [{"to": "cqi-e04", "kind": "経路"}]},
+  {"id": "cqi-e04", "person": "chen-qiu", "kind": "任命", "office": "繁陽令", "layer": "本文", "summary": "しだいに遷って繁陽令となった。魏郡太守が賄を求めたが与えず、太守は督郵をなぐって追わせようとした。督郵は「十五城で繁陽だけに優れた政がある」と肯んじなかった。", "participants": [{"role": "迫った者", "name": "太守"}, {"role": "救済者", "name": "督郵"}], "evidence": ["cqi-p03", "cqi-p04"]},
+  {"id": "cqi-e05", "person": "chen-qiu", "kind": "任命", "office": "侍御史", "layer": "本文", "summary": "公府に辟され、高第に挙げられて侍御史に拝された。", "evidence": ["cqi-p05"]},
+  {"id": "cqi-e06", "person": "chen-qiu", "kind": "任命", "office": "零陵太守", "layer": "本文", "summary": "桂陽の賊の李研らを州郡が止められず、太尉の楊秉が零陵太守に推した。期月で賊は散った。", "participants": [{"role": "推薦者", "name": "楊秉", "person": "yang-bing"}], "evidence": ["cqi-p06"]},
+  {"id": "cqi-e07", "person": "chen-qiu", "kind": "戦功", "office": "零陵太守", "layer": "本文", "summary": "州兵の朱蓋らが背き、数万で零陵を攻めた。家を避難させよと言う掾史に「太守は虎符を分けて一邦を任される。妻子を顧みて国威をそこなえるか」と怒り、大木の弓で千余歩を射、水攻めには逆に水を返した。十余日持ちこたえ、度尚の援軍と破った。", "participants": [{"role": "共同者", "name": "尚"}, {"role": "斬った者", "name": "朱蓋"}], "evidence": ["cqi-p07", "cqi-p08", "cqi-p09"]},
+  {"id": "cqi-e08", "person": "chen-qiu", "kind": "任命", "office": "將作大匠・南陽太守", "layer": "本文", "summary": "魏郡太守、将作大匠。桓帝の陵を作り、巨万の費を省いた。南陽太守となり、豪右をただして謗られ、廷尉に詣でて罪に当てられた。赦されて帰った。", "evidence": ["cqi-p10"]},
+  {"id": "cqi-e09", "person": "chen-qiu", "kind": "議", "office": "廷尉", "date_original": "熹平元年", "layer": "本文", "summary": "竇太后が崩じ、曹節らは貴人の礼で葬り、馮貴人を桓帝に配しようとした。数百人が顔を見合わせるなか、廷尉の球が先に「太后は盛徳良家で天下に母として臨んだ。先帝に配すべきだ」と言い、筆をとって議を書いた。", "participants": [{"role": "相手", "name": "忠", "person": "zhao-zhong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cqi-p11", "cqi-p12", "cqi-p13"]},
+  {"id": "cqi-e10", "person": "chen-qiu", "kind": "問答", "layer": "本文", "summary": "趙忠が「この議を建てるとは、ずいぶん勇ましい」と嘲ると、「陳・竇は冤で、太后は故なく幽閉された。今日言って、退いて罪を受けるのは、かねての願いだ」と答えた。公卿は球の議に従い、李咸も上疏して、合葬に決まった。", "participants": [{"role": "相手", "name": "忠", "person": "zhao-zhong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cqi-p14", "cqi-p15", "cqi-p16"], "links": [{"to": "cqi-e09", "kind": "経路"}]},
+  {"id": "cqi-e11", "person": "chen-qiu", "kind": "昇進", "office": "太尉", "date_original": "光和元年", "layer": "本文", "summary": "司空、のち太尉。どちらも地震・日食で免じられた。", "evidence": ["cqi-p17"]},
+  {"id": "cqi-e12", "person": "chen-qiu", "kind": "勧誘", "office": "永樂少府", "date_original": "明年", "date_reading": {"era": "光和", "year": 2, "certainty": "文脈", "reason": "「光和元年」の翌年。"}, "layer": "本文", "summary": "永樂少府となり、司徒の劉郃に「公は宗室で台鼎にある。雷同していてよいのか」と書を送り、陽球を司隸校尉にして曹節らを収め誅すよう勧めた。", "participants": [{"role": "誘った者", "name": "劉郃", "person": "liu-he-sikong"}, {"role": "共同者", "name": "陽球", "person": "yang-qiu"}, {"role": "除くよう求められた者", "name": "節", "person": "cao-jie", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cqi-p18", "cqi-p19", "cqi-p20"], "links": [{"to": "cqi-e13", "kind": "作用"}]},
+  {"id": "cqi-e13", "person": "chen-qiu", "kind": "死", "date_reading": {"era": "光和", "year": 2, "certainty": "文脈", "reason": "「明年為永樂少府」に続く記事。"}, "layer": "本文", "summary": "陽球の小妻が宦官側の程璜の女で、脅されて謀が漏れた。劉郃・劉納・陽球とともに獄に下って死んだ。六十二歳。", "participants": [{"role": "知らせた者", "name": "璜"}, {"role": "殺した者", "name": "節", "person": "cao-jie", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "ともに弾劾された者", "name": "陽球", "person": "yang-qiu"}], "evidence": ["cqi-p21", "cqi-p22"]}
+ ],
+ "notes": [
+  {"id": "cqi-q01", "kind": "未解決点", "person": "chen-qiu", "persons": ["zuo-xiong", "chen-fan", "li-ying"], "title": "陳球の享年と、陽嘉の試験", "detail": "左雄伝は、陽嘉二年（133）ごろ、陳蕃・李膺・下邳の陳球ら三十余人だけが郎中に拝されたと書く。陳球は光和二年（179）に六十二で死んだから、生まれは118年。陽嘉二年には十六で、孝廉の四十歳の決まりに合わない。伝は「陽嘉中舉孝亷」とする。顔回・子奇のような特例か、年齢か、名簿のどこかに誤りがある。", "author": "AI", "status": "未着手", "next_step": "左雄伝の zx-q02 と合わせて読む。陳球の碑があれば年を確かめる。", "date": "2026-12-23", "events": ["cqi-e13"], "evidence": ["cqi-p03", "cqi-p22"]},
+  {"id": "cqi-q02", "kind": "考察", "person": "chen-qiu", "persons": ["chen-deng", "lv-bu"], "title": "下邳の陳氏：球から登へ", "detail": "球の子は吳郡太守の瑀と汝隂太守の琮、弟の子は沛相の珪、珪の子は廣陵太守の登。呂布のときに徐州で動いた陳珪・陳登は、宦官を誅そうとして死んだ陳球の一族である。伝の末の一行が、党錮の世代と三国の入口をつなぐ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["cqi-e13"], "evidence": ["cqi-p23"]}
+ ],
+ "surveys": [
+  {"person": "chen-qiu", "topic": "孝廉", "status": "記載あり", "note": "陳球伝を終わりまで読んだ。陽嘉中に孝廉に挙げられた。"}
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "90上", "juan_common": "60上", "biography": "馬融傳"},
+ "passages": [
+  {"id": "mrg-p01", "layer": "本文", "quote": "馬融字季長扶風茂陵人也将作大匠嚴之子"},
+  {"id": "mrg-p02", "layer": "本文", "quote": "為人美辭貎有俊才"},
+  {"id": "mrg-p03", "layer": "本文", "quote": "京兆摯恂以儒術教授隱於南山不應徵聘名重關西融從其遊學博通經籍恂竒融才以女妻之"},
+  {"id": "mrg-p04", "layer": "本文", "quote": "永初二年大将軍鄧騭聞融名召為舍人非其好也遂不應命"},
+  {"id": "mrg-p05", "layer": "本文", "quote": "融既飢困乃悔而歎息謂其友人曰"},
+  {"id": "mrg-p06", "layer": "本文", "quote": "今以曲俗咫尺之羞滅無貲之軀殆非老荘所謂也故往應騭召"},
+  {"id": "mrg-p07", "layer": "本文", "quote": "四年拜為校書郎中詣東觀典校祕書"},
+  {"id": "mrg-p08", "layer": "本文", "quote": "融乃感激以為文武之道聖賢不墜五才之用無或可廢元初二年上廣成頌以諷諫"},
+  {"id": "mrg-p09", "layer": "本文", "quote": "頌奏忤鄧氏滯於東觀十年不得調"},
+  {"id": "mrg-p10", "layer": "本文", "quote": "因兄子喪自劾歸太后聞之怒謂融羞薄詔除欲仕州郡遂令禁錮之"},
+  {"id": "mrg-p11", "layer": "本文", "quote": "太后崩安帝親政召還郎署復在講部出為河間王廏長史時車駕東巡岱宗融上東巡頌帝竒其文召拜郎中"},
+  {"id": "mrg-p12", "layer": "本文", "quote": "陽嘉二年詔舉敦樸城門校尉岑起舉融徵詣公車對策拜議郎"},
+  {"id": "mrg-p13", "layer": "本文", "quote": "徵詣公車對策拜議郎"},
+  {"id": "mrg-p14", "layer": "本文", "quote": "大将軍梁商表為從事中郎轉武都太守"},
+  {"id": "mrg-p15", "layer": "本文", "quote": "臣願請賢所不可用關東兵五千裁假部隊之號"},
+  {"id": "mrg-p16", "layer": "本文", "quote": "朝廷不能用"},
+  {"id": "mrg-p17", "layer": "本文", "quote": "尋而隴西羌反烏桓寇上郡皆卒如融言"},
+  {"id": "mrg-p18", "layer": "本文", "quote": "先是融有事忤大将軍梁冀旨冀諷有司奏融在郡貪濁免官髠徙朔方自刺不殊得赦還復拜議郎"},
+  {"id": "mrg-p19", "layer": "本文", "quote": "初融懲於鄧氏不敢復違忤埶家遂為梁冀草奏李固又作大将軍西第頌以此頗為正直所羞"},
+  {"id": "mrg-p20", "layer": "本文", "quote": "教養諸生常有千數涿郡盧植北海鄭𤣥皆其徒也善鼓琴好吹笛"},
+  {"id": "mrg-p21", "layer": "本文", "quote": "常坐高堂施綘紗帳前授生徒後列女樂弟子以次相傳鮮有入其室者"},
+  {"id": "mrg-p22", "layer": "本文", "quote": "賈君精而不博鄭君博而不精既精既博吾何加焉但著三傳異同說注孝經論語詩易三禮尚書"},
+  {"id": "mrg-p23", "layer": "本文", "quote": "年八十八延熹九年卒于家遺令薄葬"},
+  {"id": "mrg-p24", "layer": "本文", "quote": "既而羞曲士之節惜不貲之軀終以奢樂恣性黨附成譏固知識能匡欲者鮮矣"},
+  {"id": "mrg-p25", "layer": "本文", "quote": "涿郡盧植北海鄭𤣥皆其徒也"},
+  {"id": "mrg-a01", "layer": "本文", "juan": 94, "juan_common": "64", "biography": "吳祐傳", "quote": "李公之罪成於卿手李公即誅卿何面目見天下之人乎"},
+  {"id": "mrg-a02", "layer": "本文", "juan": 94, "juan_common": "64", "biography": "趙岐傳", "quote": "娶扶風馬融兄女融外戚豪家岐常鄙之不與融相見"}
+ ],
+ "events": [
+  {"id": "mrg-e01", "person": "ma-rong", "kind": "出自", "layer": "本文", "summary": "字は季長、扶風茂陵の人。将作大匠の嚴の子。", "participants": [{"role": "父", "name": "嚴"}], "evidence": ["mrg-p01"]},
+  {"id": "mrg-e02", "person": "ma-rong", "kind": "容貌", "layer": "本文", "summary": "言葉と姿が美しく、俊才があった。", "evidence": ["mrg-p02"]},
+  {"id": "mrg-e03", "person": "ma-rong", "kind": "学業", "layer": "本文", "summary": "南山に隠れる京兆の摯恂に学び、経籍に博く通じた。恂は才を奇として女を妻とした。", "participants": [{"role": "師", "name": "摯恂", "person": "zhi-xun"}], "evidence": ["mrg-p03"]},
+  {"id": "mrg-e04", "person": "ma-rong", "kind": "辟召", "date_original": "永初二年", "layer": "本文", "count_status": "1件", "summary": "大将軍の鄧騭が名を聞いて舎人に召した。", "participants": [{"role": "辟した者", "name": "鄧騭", "person": "deng-zhi"}], "evidence": ["mrg-p04"]},
+  {"id": "mrg-e05", "person": "ma-rong", "kind": "辞退", "layer": "本文", "summary": "好むところでなく、応じなかった。", "evidence": ["mrg-p04"], "links": [{"to": "mrg-e04", "kind": "応答"}]},
+  {"id": "mrg-e06", "person": "ma-rong", "kind": "出仕", "layer": "本文", "summary": "涼州に客となったが、羌の乱で道に餓死者が続き、飢え困しんで悔い、「咫尺の羞で、はかり知れない身を滅ぼすのは、老荘の言うところでない」と言って、騭の召しに応じた。", "participants": [{"role": "仕えた相手", "name": "騭", "person": "deng-zhi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mrg-p05", "mrg-p06"], "links": [{"to": "mrg-e05", "kind": "経路"}]},
+  {"id": "mrg-e07", "person": "ma-rong", "kind": "任命", "office": "校書郎中", "date_original": "四年", "date_reading": {"era": "永初", "year": 4, "certainty": "文脈", "reason": "「永初二年」に続く「四年」。"}, "layer": "本文", "summary": "校書郎中となり、東觀で秘書を校した。", "evidence": ["mrg-p07"]},
+  {"id": "mrg-e08", "person": "ma-rong", "kind": "著作", "date_original": "元初二年", "layer": "本文", "summary": "文徳だけが興り武功は廃せという世の説に反対し、「廣成頌」を上って蒐狩の礼を説いた。鄧氏に忤い、十年、東觀に滞って転任できなかった。", "evidence": ["mrg-p08", "mrg-p09"]},
+  {"id": "mrg-e09", "person": "ma-rong", "kind": "処罰", "layer": "本文", "summary": "兄の子の喪に自ら劾して帰ると、太后は、詔除を軽んじて州郡に仕えようとするものと怒り、禁錮した。", "participants": [{"role": "怒った者", "name": "太后", "person": "deng-taihou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mrg-p10"]},
+  {"id": "mrg-e10", "person": "ma-rong", "kind": "任命", "office": "郎中", "layer": "本文", "summary": "安帝の親政で召し還され、「東巡頌」で郎中に拝された。", "participants": [{"role": "時の帝", "name": "安帝", "person": "an-di"}], "evidence": ["mrg-p11"]},
+  {"id": "mrg-e11", "person": "ma-rong", "kind": "推薦", "category": "敦樸", "date_original": "陽嘉二年", "layer": "本文", "count_status": "1件", "summary": "敦樸を挙げる詔に、城門校尉の岑起が挙げた。", "participants": [{"role": "推薦者", "name": "岑起", "person": "cen-qi"}], "evidence": ["mrg-p12"], "links": [{"to": "mrg-e12", "kind": "経路"}]},
+  {"id": "mrg-e12", "person": "ma-rong", "kind": "任命", "office": "議郎", "layer": "本文", "summary": "対策して議郎に拝された。", "evidence": ["mrg-p13"]},
+  {"id": "mrg-e13", "person": "ma-rong", "kind": "上疏", "office": "武都太守", "layer": "本文", "summary": "梁商の從事中郎を経て武都太守。馬賢が羌を前に留まるのを見て、関東の兵五千で三旬のうちに破ると乞うた。用いられなかったが、羌の反と烏桓の寇は、みな融の言のとおりになった。", "participants": [{"role": "評された者", "name": "賢", "person": "ma-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "推薦者", "name": "梁商", "person": "liang-shang"}], "evidence": ["mrg-p14", "mrg-p15", "mrg-p16", "mrg-p17"]},
+  {"id": "mrg-e14", "person": "ma-rong", "kind": "処罰", "office": "南郡太守", "layer": "本文", "summary": "南郡太守のとき、梁冀の旨に忤い、貪濁と奏させられ、髠されて朔方に徙された。自ら刺したが死なず、赦されて議郎に復した。", "participants": [{"role": "陥れた者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["mrg-p18"], "links": [{"to": "mrg-e15", "kind": "作用"}]},
+  {"id": "mrg-e15", "person": "ma-rong", "kind": "著作", "layer": "本文", "summary": "鄧氏に懲りて、二度と権勢の家に逆らわず、梁冀のために李固を奏する文を草し、「大将軍西第頌」も作った。正直な者に羞じられた。", "participants": [{"role": "弾劾された者", "name": "李固", "person": "li-gu"}, {"role": "命令者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["mrg-p19"]},
+  {"id": "mrg-e16", "person": "ma-rong", "kind": "教授", "layer": "本文", "summary": "弟子は常に千を数え、盧植・鄭玄もその徒だった。琴と笛をよくし、儒者の節にこだわらず、高堂に絳の紗の帳を垂れ、前に生徒、後ろに女樂を列ねた。弟子は次々に伝え、室に入れる者は少なかった。", "participants": [{"role": "弟子", "name": "盧植", "person": "lu-zhi"}, {"role": "弟子", "name": "鄭𤣥", "person": "zheng-xuan"}], "evidence": ["mrg-p20", "mrg-p21"]},
+  {"id": "mrg-e17", "person": "ma-rong", "kind": "著作", "layer": "本文", "summary": "左氏春秋の注を志したが、賈逵・鄭衆の注を見て「精と博がそろった。何を加えよう」と『三傳異同説』だけを著した。孝経・論語・詩・易・三礼・尚書などに注した。", "participants": [{"role": "引かれた例", "name": "賈君", "person": "jia-kui"}], "evidence": ["mrg-p22"]},
+  {"id": "mrg-e18", "person": "ma-rong", "kind": "死", "date_original": "延熹九年", "layer": "本文", "summary": "八十八歳、家で死んだ。薄葬を遺言した。", "evidence": ["mrg-p23"]},
+  {"id": "mrg-e19", "person": "ma-rong", "kind": "評価", "layer": "本文", "summary": "范曄の論：はじめ居貞の意があったようだが、曲士の節を羞じ、身を惜しみ、奢楽に恣にし、附く先で譏りを成した。知識が欲を匡せる者は少ない。", "evidence": ["mrg-p24"], "links": [{"to": "mrg-e15", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "mrg-r01", "person": "ma-rong", "kind": "弟子", "other": "lu-zhi", "layer": "本文", "note": "融が師、盧植が弟子。", "evidence": ["mrg-p25"]},
+  {"id": "mrg-r02", "person": "ma-rong", "kind": "弟子", "other": "zheng-xuan", "layer": "本文", "note": "融が師、鄭玄が弟子。", "evidence": ["mrg-p25"]}
+ ],
+ "notes": [
+  {"id": "mrg-q01", "kind": "考察", "person": "ma-rong", "persons": ["wu-you", "li-gu", "zhao-qi", "lu-zhi", "zheng-xuan"], "title": "飢えて曲げ、罰されて黙った学者", "detail": "馬融は二度、身を守る側を選ぶ。一度めは羌の乱で飢えて鄧騭に仕え、二度めは梁冀に罰されたあと、李固を死に追う奏を草した。その場で吳祐が「李公が誅されれば、卿は何の面目で天下の人に会うのか」と言っている（吳祐伝）。弟子の趙岐の妻も馬融の家の女だが、岐は会うのを拒んだ。一方、盧植と鄭玄はこの人から出る。経学の恩人で、節の上では反面の例、という二つの顔が、伝の中に並ぶ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["mrg-e15"], "evidence": ["mrg-p19", "mrg-a01", "mrg-a02"]}
+ ],
+ "surveys": [
+  {"person": "ma-rong", "topic": "孝廉", "status": "記載なし", "note": "馬融伝と論を終わりまで読んだ。鄧騭の召し、敦樸。孝廉の記事は無い。廣成頌の中身は要点だけ。年八十八は、延熹九年から数えて79年の生まれ。"}
+ ]
+}

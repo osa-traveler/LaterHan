@@ -1,0 +1,54 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "88", "juan_common": "58", "biography": "傅爕傳"},
+ "passages": [
+  {"id": "fxe-p01", "layer": "本文", "quote": "身長八尺有威容"},
+  {"id": "fxe-p02", "layer": "本文", "quote": "傅爕字南容北地靈州人也本字㓜起慕南容三復白圭乃易字焉"},
+  {"id": "fxe-p03", "layer": "本文", "quote": "少師事太尉劉寛再舉孝亷"},
+  {"id": "fxe-p04", "layer": "本文", "quote": "初郡将范津眀知人舉爕孝亷"},
+  {"id": "fxe-p05", "layer": "本文", "quote": "聞所舉郡将喪乃棄官行服"},
+  {"id": "fxe-p06", "layer": "本文", "quote": "後為䕶軍司馬與左中郎皇甫嵩俱討賊張角"},
+  {"id": "fxe-p07", "layer": "本文", "quote": "臣聞天下之禍不由於外皆興於内"},
+  {"id": "fxe-p08", "layer": "本文", "quote": "誠使張角梟夷黄巾變服臣之所憂甫益深耳"},
+  {"id": "fxe-p09", "layer": "本文", "quote": "宦者趙忠見而忿惡及破張角爕功多當封忠訴譛之靈帝猶識爕言得不加罪竟亦不封"},
+  {"id": "fxe-p10", "layer": "本文", "quote": "以為安定都尉以疾免後拜議郎"},
+  {"id": "fxe-p11", "layer": "本文", "quote": "司徒崔烈以為宜棄凉州"},
+  {"id": "fxe-p12", "layer": "本文", "quote": "爕厲言曰斬司徒天下乃安"},
+  {"id": "fxe-p13", "layer": "本文", "quote": "今涼州天下要衝國家藩衞"},
+  {"id": "fxe-p14", "layer": "本文", "quote": "若使左袂之虜得居此地士勁甲堅因以為亂此天下之至慮社稷之深憂也"},
+  {"id": "fxe-p15", "layer": "本文", "quote": "帝從爕議"},
+  {"id": "fxe-p16", "layer": "本文", "quote": "延謂爕曰南容少答我常侍萬户侯不足得也爕正色拒之曰遇與不遇命也有功不論時也傅爕豈求私賞哉"},
+  {"id": "fxe-p17", "layer": "本文", "quote": "權貴亦多疾之是以不得留出為漢陽太守"},
+  {"id": "fxe-p18", "layer": "本文", "quote": "及津為漢陽與爕交代合符而去鄉邦榮之"},
+  {"id": "fxe-p19", "layer": "本文", "quote": "叛羌懐其恩化並来降附乃廣開屯田列置四十餘營"},
+  {"id": "fxe-p20", "layer": "本文", "quote": "中平四年鄙率六郡兵討金城賊王國韓遂等"},
+  {"id": "fxe-p21", "layer": "本文", "quote": "竊為使君不取鄙不從行至狄道果有反者先殺程球次害鄙"},
+  {"id": "fxe-p22", "layer": "本文", "quote": "時北胡騎數千隨賊攻郡皆夙懐爕恩共於城外叩頭求送爕歸鄉里子幹年十三"},
+  {"id": "fxe-p23", "layer": "本文", "quote": "世亂不能飬浩然之志食禄又欲避其難乎吾行何之必死於此汝有才智勉之主簿楊㑹吾之程嬰也"},
+  {"id": "fxe-p24", "layer": "本文", "quote": "天下非復漢有府君寕有意為吾屬師乎爕案劔叱衍曰若剖符之臣反為賊説邪遂麾左右進兵臨陣戰殁諡曰壮節侯"}
+ ],
+ "events": [
+  {"id": "fxe-e01", "person": "fu-xie", "kind": "容貌", "layer": "本文", "summary": "身の丈八尺、威容があった。", "evidence": ["fxe-p01"]},
+  {"id": "fxe-e02", "person": "fu-xie", "kind": "出自", "layer": "本文", "summary": "字は南容、北地靈州の人。もとの字は㓜起。南容が白圭の詩を三たび復したのを慕い、字を改めた。", "evidence": ["fxe-p02"]},
+  {"id": "fxe-e03", "person": "fu-xie", "kind": "学業", "layer": "本文", "summary": "若くして太尉の劉寛に師事した。", "participants": [{"role": "師", "name": "劉寛", "person": "liu-kuan"}], "evidence": ["fxe-p03"]},
+  {"id": "fxe-e04", "person": "fu-xie", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "二度、孝廉に挙げられた。のちの記事に、人を見分ける郡将の范津が挙げたとある。", "note": "「再び」とあり、二度の推薦を一件にまとめた。どちらが范津の推薦かは書かれない。", "participants": [{"role": "推薦者", "name": "范津", "person": "fan-jin"}], "evidence": ["fxe-p03", "fxe-p04"]},
+  {"id": "fxe-e05", "person": "fu-xie", "kind": "行状", "layer": "本文", "summary": "挙げてくれた郡将の死を聞き、官を棄てて喪に服した。", "evidence": ["fxe-p05"], "links": [{"to": "fxe-e04", "kind": "応答"}]},
+  {"id": "fxe-e06", "person": "fu-xie", "kind": "戦功", "office": "䕶軍司馬", "layer": "本文", "summary": "護軍司馬となり、皇甫嵩と張角を討った。", "participants": [{"role": "同僚", "name": "皇甫嵩", "person": "huangfu-song"}], "evidence": ["fxe-p06"]},
+  {"id": "fxe-e07", "person": "fu-xie", "kind": "上疏", "office": "䕶軍司馬", "layer": "本文", "summary": "出征の途中に「天下の禍いは外からでなく内から起こる。張角を梟し黄巾が服を変えても、わたしの憂いは深まるばかり」と、宦官を退けるよう求めた。", "note": "黄巾の乱（中平元年）のとき。", "evidence": ["fxe-p07", "fxe-p08"]},
+  {"id": "fxe-e08", "person": "fu-xie", "kind": "誣告", "layer": "本文", "summary": "宦者の趙忠が見て怒り、功が多く封じられるはずのところを譖った。靈帝は爕の言を覚えていて罪とせず、封じもしなかった。", "participants": [{"role": "譖った者", "name": "趙忠", "person": "zhao-zhong"}, {"role": "時の帝", "name": "靈帝", "person": "ling-di"}], "evidence": ["fxe-p09"], "links": [{"to": "fxe-e07", "kind": "応答"}]},
+  {"id": "fxe-e09", "person": "fu-xie", "kind": "任命", "office": "議郎", "layer": "本文", "summary": "安定都尉となり、病で免じ、のち議郎に拝された。", "evidence": ["fxe-p10"]},
+  {"id": "fxe-e10", "person": "fu-xie", "kind": "議", "office": "議郎", "layer": "本文", "summary": "邉章・韓遂の乱で、司徒の崔烈が涼州を棄てるよう議した。爕は「司徒を斬れば天下は安らぐ」と厳しく言い、帝に問われて「涼州は天下の要衝。左衽の虜がこの地を得れば、天下の至慮、社稷の深憂」と説いた。帝は従った。", "participants": [{"role": "退けられた者", "name": "崔烈", "person": "cui-lie"}, {"role": "時の帝", "name": "帝", "person": "ling-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fxe-p11", "fxe-p12", "fxe-p13", "fxe-p14", "fxe-p15"]},
+  {"id": "fxe-e11", "person": "fu-xie", "kind": "謝絶", "layer": "本文", "summary": "趙忠が弟の延をよこし、「少し答えてくれれば、萬戸侯も足りないほどだ」と誘った。爕は色を正し、「遇うと遇わぬは命、功があって論じられないのは時。私賞を求めようか」と拒んだ。", "participants": [{"role": "誘った者", "name": "延"}], "evidence": ["fxe-p16"]},
+  {"id": "fxe-e12", "person": "fu-xie", "kind": "任命", "office": "漢陽太守", "layer": "本文", "summary": "権貴ににくまれて留まれず、漢陽太守に出された。范津がかつて漢陽にいて、符を合わせて代わり、郷里の人は栄えとした。", "participants": [{"role": "前任者", "name": "津", "person": "fan-jin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fxe-p17", "fxe-p18"]},
+  {"id": "fxe-e13", "person": "fu-xie", "kind": "治績", "office": "漢陽太守", "layer": "本文", "summary": "叛いた羌を恩で降し、屯田を広く開いて四十余営を並べた。", "evidence": ["fxe-p19"]},
+  {"id": "fxe-e14", "person": "fu-xie", "kind": "進言", "office": "漢陽太守", "date_original": "中平四年", "layer": "本文", "summary": "刺史の耿鄙が信望の無いまま六郡の兵で王國・韓遂らを討とうとするのを、「教えのない民で戦うのは棄てることだ」と諫めた。鄙は従わず、狄道で反者に殺された。", "participants": [{"role": "従わなかった者", "name": "鄙"}, {"role": "敵", "name": "韓遂", "person": "han-sui"}], "evidence": ["fxe-p20", "fxe-p21"], "links": [{"to": "fxe-e16", "kind": "作用"}]},
+  {"id": "fxe-e15", "person": "fu-xie", "kind": "問答", "layer": "本文", "summary": "囲まれた漢陽の城外で、恩を受けた北胡の騎数千が、郷里へ送ると申し出た。十三歳の子の幹が帰るよう勧めると、「世が乱れて浩然の志も養えず、禄を食んで難を避けられようか。わたしはここで死ぬ」と言い、楊會を程嬰として託した。", "participants": [{"role": "子", "name": "幹"}], "evidence": ["fxe-p22", "fxe-p23"]},
+  {"id": "fxe-e16", "person": "fu-xie", "kind": "死", "date_reading": {"era": "中平", "year": 4, "certainty": "文脈", "reason": "「中平四年」の耿鄙の敗れに続く記事。"}, "layer": "本文", "summary": "王國が黄衍をやり「天下はもう漢のものでない。わたしたちの師になる気はないか」と誘うと、剣に手をかけて叱り、兵を進めて戦死した。壯節侯と諡された。", "participants": [{"role": "誘った者", "name": "衍"}], "evidence": ["fxe-p24"]}
+ ],
+ "notes": [
+  {"id": "fxe-q01", "kind": "考察", "person": "fu-xie", "persons": ["yu-xu", "dong-zhuo", "han-sui"], "title": "涼州を棄てるな：虞詡と傅爕", "detail": "安帝のとき（110年ごろ）に虞詡が、靈帝のとき（185年ごろ）に傅爕が、同じように涼州を棄てる議を止めた。二人とも、棄てれば土地の強い人びとが乱を起こすと言う。傅爕自身が涼州北地の人で、涼州で死んだ。棄てないと決めた涼州を、朝廷は守りきれず、そこから董卓と韓遂・馬騰が力を持つ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["fxe-e10"], "evidence": ["fxe-p14"]}
+ ],
+ "surveys": [
+  {"person": "fu-xie", "topic": "孝廉", "status": "記載あり", "note": "傅爕伝を終わりまで読んだ。二度孝廉に挙げられた。挙げた郡将の喪のために官を棄てた。"}
+ ]
+}

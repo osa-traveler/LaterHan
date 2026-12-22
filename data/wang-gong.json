@@ -1,0 +1,54 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "86", "juan_common": "56", "biography": "王龔傳"},
+ "passages": [
+  {"id": "wgg-p01", "layer": "本文", "quote": "王龔字伯宗山陽高平人也世為豪族"},
+  {"id": "wgg-p02", "layer": "本文", "quote": "初舉孝亷稍遷青州刺史"},
+  {"id": "wgg-p03", "layer": "本文", "quote": "劾奏貪濁二千石數人安帝嘉之徵拜尚書"},
+  {"id": "wgg-p04", "layer": "本文", "quote": "建光元年擢為司𨽻校尉"},
+  {"id": "wgg-p05", "layer": "本文", "quote": "明年遷汝南太守政崇温和好才愛士"},
+  {"id": "wgg-p06", "layer": "本文", "quote": "引進郡人黄憲陳蕃等憲雖不屈蕃遂就吏"},
+  {"id": "wgg-p07", "layer": "本文", "quote": "初到龔不即召見之乃留記謝病去龔怒使除其錄功曹袁閬請見"},
+  {"id": "wgg-p08", "layer": "本文", "quote": "蕃既以賢見引不宜退以非禮龔改容謝曰是吾過也乃復厚遇待之由是後進知名之士莫不歸心焉"},
+  {"id": "wgg-p09", "layer": "本文", "quote": "永建元年徵龔為太僕轉太常"},
+  {"id": "wgg-p10", "layer": "本文", "quote": "四年遷司空以地震䇿免"},
+  {"id": "wgg-p11", "layer": "本文", "quote": "永和元年拜太尉在位恭慎自非公事不通州郡書記其所辟命皆海内長者"},
+  {"id": "wgg-p12", "layer": "本文", "quote": "龔深疾宦官專權志在匡正乃上書極言其狀請加放斥"},
+  {"id": "wgg-p13", "layer": "本文", "quote": "諸黄門恐懼各使賔客誣奏龔罪順帝命亟自實"},
+  {"id": "wgg-p14", "layer": "本文", "quote": "前掾李固時為大將軍梁商從事中郎乃奏記於商"},
+  {"id": "wgg-p15", "layer": "本文", "quote": "三公尊重承天象極未有詣理訢寃之義"},
+  {"id": "wgg-p16", "layer": "本文", "quote": "商即言之於帝事乃得釋"},
+  {"id": "wgg-p17", "layer": "本文", "quote": "龔在位五年以老病乞骸骨卒於家"},
+  {"id": "wgg-p18", "layer": "本文", "quote": "論曰張晧王龔稱為推士"},
+  {"id": "wgg-p19", "layer": "本文", "quote": "夫士進則世收其器賢用則人獻其能"},
+  {"id": "wgg-p20", "layer": "本文", "quote": "卒於家子暢"},
+  {"id": "wgg-a01", "layer": "本文", "juan": 83, "juan_common": "53", "biography": "徐穉傳", "quote": "蕃在郡不接賔客唯穉來特設一榻去則縣之"}
+ ],
+ "events": [
+  {"id": "wgg-e01", "person": "wang-gong", "kind": "出自", "layer": "本文", "summary": "字は伯宗、山陽高平の人。家は代々の豪族。", "evidence": ["wgg-p01"]},
+  {"id": "wgg-e02", "person": "wang-gong", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["wgg-p02"], "links": [{"to": "wgg-e03", "kind": "経路"}]},
+  {"id": "wgg-e03", "person": "wang-gong", "kind": "任命", "office": "青州刺史", "layer": "本文", "summary": "しだいに遷って青州刺史となった。貪濁の二千石を数人劾し、安帝が嘉した。", "participants": [{"role": "時の帝", "name": "安帝", "person": "an-di"}], "evidence": ["wgg-p02", "wgg-p03"], "links": [{"to": "wgg-e04", "kind": "経路"}]},
+  {"id": "wgg-e04", "person": "wang-gong", "kind": "任命", "office": "尚書", "layer": "本文", "summary": "徴されて尚書に拝された。", "evidence": ["wgg-p03"]},
+  {"id": "wgg-e05", "person": "wang-gong", "kind": "昇進", "office": "司隸校尉", "date_original": "建光元年", "layer": "本文", "summary": "司隸校尉に抜擢された。", "evidence": ["wgg-p04"]},
+  {"id": "wgg-e06", "person": "wang-gong", "kind": "任命", "office": "汝南太守", "date_original": "明年", "date_reading": {"era": "延光", "year": 1, "certainty": "文脈", "reason": "「建光元年」の翌年。"}, "layer": "本文", "summary": "汝南太守に遷った。政は温和をたっとび、才を好み士を愛した。", "evidence": ["wgg-p05"]},
+  {"id": "wgg-e07", "person": "wang-gong", "kind": "人選", "layer": "本文", "summary": "郡の人、黄憲・陳蕃らを引いた。憲は屈しなかったが、蕃は吏に就いた。", "participants": [{"role": "招かれた者", "name": "黄憲", "person": "huang-xian"}, {"role": "用いられた者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["wgg-p06"], "links": [{"to": "hxn-e07", "kind": "経路"}]},
+  {"id": "wgg-e08", "person": "wang-gong", "kind": "謝罪", "layer": "本文", "summary": "陳蕃は着いてすぐ会ってもらえず、書き置きして病と言って去った。龔は怒って除こうとしたが、功曹の袁閬に「賢として引いた者を、礼でなく退けてはならない」と諫められ、「わたしの過ちだ」と改めて厚く遇した。後進の名士は、みな心を寄せた。", "participants": [{"role": "諫めた者", "name": "袁閬", "person": "yuan-lang"}, {"role": "相手", "name": "蕃", "person": "chen-fan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wgg-p07", "wgg-p08"]},
+  {"id": "wgg-e09", "person": "wang-gong", "kind": "昇進", "office": "太僕・太常", "date_original": "永建元年", "layer": "本文", "summary": "徴されて太僕となり、太常に転じた。", "evidence": ["wgg-p09"]},
+  {"id": "wgg-e10", "person": "wang-gong", "kind": "昇進", "office": "司空", "date_original": "四年", "date_reading": {"era": "永建", "year": 4, "certainty": "文脈", "reason": "「永建元年」に続く「四年」。"}, "layer": "本文", "summary": "司空に遷り、のち地震で策免された。", "evidence": ["wgg-p10"]},
+  {"id": "wgg-e11", "person": "wang-gong", "kind": "昇進", "office": "太尉", "date_original": "永和元年", "layer": "本文", "summary": "太尉に拝された。公事のほかは州郡に書を通じず、辟したのはみな海内の長者だった。", "evidence": ["wgg-p11"]},
+  {"id": "wgg-e12", "person": "wang-gong", "kind": "上書", "office": "太尉", "layer": "本文", "summary": "宦官の専権を深くにくみ、その状を極言して、放斥するよう請うた。", "evidence": ["wgg-p12"]},
+  {"id": "wgg-e13", "person": "wang-gong", "kind": "誣告", "layer": "本文", "summary": "諸黄門が客に龔の罪を誣奏させ、順帝は自ら弁明せよと命じた。", "participants": [{"role": "誣告者", "name": "諸黄門"}, {"role": "時の帝", "name": "順帝", "person": "shun-di"}], "evidence": ["wgg-p13"], "links": [{"to": "wgg-e12", "kind": "応答"}]},
+  {"id": "wgg-e14", "person": "wang-gong", "kind": "救済", "layer": "本文", "summary": "梁商の從事中郎だった李固が、商に奏記し、「三公には、獄に詣でて冤を訴える義は無い。害賢の名を朝廷に残す」と救いを求めた。商が帝に言い、事は解けた。", "note": "李固は龔のもとの掾。", "participants": [{"role": "救済者", "name": "李固", "person": "li-gu"}, {"role": "取り次いだ者", "name": "商", "person": "liang-shang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wgg-p14", "wgg-p15", "wgg-p16"], "links": [{"to": "wgg-e13", "kind": "応答"}]},
+  {"id": "wgg-e15", "person": "wang-gong", "kind": "死", "layer": "本文", "summary": "在位五年、老病で骸骨を乞い、家で死んだ。", "evidence": ["wgg-p17"]},
+  {"id": "wgg-e16", "person": "wang-gong", "kind": "評価", "layer": "本文", "summary": "范曄の論：張晧と王龔は士を推した人と称えられる。士が進めば世はその器を得、賢が用いられれば人は能を献じる。利は広いのに先んじる者がない。", "participants": [{"role": "合わせて書かれる者", "name": "張晧", "person": "zhang-hao"}], "evidence": ["wgg-p18", "wgg-p19"]}
+ ],
+ "relations": [
+  {"id": "wgg-r01", "person": "wang-gong", "kind": "父", "other": "wang-chang", "layer": "本文", "note": "龔が父、暢が子。", "evidence": ["wgg-p20"]}
+ ],
+ "notes": [
+  {"id": "wgg-q01", "kind": "考察", "person": "wang-gong", "persons": ["chen-fan", "huang-xian", "xu-zhi", "wang-chang"], "title": "汝南の功曹から、党錮の人びとへ", "detail": "王龔が汝南太守だった延光元年（122）ごろ、陳蕃は郡の吏になり、黄憲は屈しなかった。同じ郡からは、のちに范滂・許劭が出る。太守が士を礼で待つかどうかで、郡の士が集まりもし、去りもする。陳蕃はのちに自分が太守になると、周璆・徐穉に席を設けて待った。王龔の子の暢は党人の世代で、孫の孫にあたる世代に王粲がいる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["wgg-e07"], "evidence": ["wgg-p06", "wgg-a01"]}
+ ],
+ "surveys": [
+  {"person": "wang-gong", "topic": "孝廉", "status": "記載あり", "note": "王龔伝を終わりまで読んだ。孝廉に挙げられ、しだいに遷って青州刺史。"}
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "87", "juan_common": "57", "biography": "劉陶傳"},
+ "passages": [
+  {"id": "lto-p01", "layer": "本文", "quote": "劉陶字子竒一名偉潁川潁隂人濟北貞王勃之後"},
+  {"id": "lto-p02", "layer": "本文", "quote": "所與交友必也同志好尚或殊富貴不求合情趣茍同貧賤不易意同宗劉愷以雅德知名獨深器陶"},
+  {"id": "lto-p03", "layer": "本文", "quote": "時大將軍梁冀專朝而桓帝無子"},
+  {"id": "lto-p04", "layer": "本文", "quote": "時游太學乃上疏陳事"},
+  {"id": "lto-p05", "layer": "本文", "quote": "目不視鳴條之事耳不聞檀車之聲"},
+  {"id": "lto-p06", "layer": "本文", "quote": "竊見故冀州刺史南陽朱穆前烏桓校尉臣同郡李膺皆履正清平"},
+  {"id": "lto-p07", "layer": "本文", "quote": "書奏不省"},
+  {"id": "lto-p08", "layer": "本文", "quote": "當今之憂不在於貨在乎民飢"},
+  {"id": "lto-p09", "layer": "本文", "quote": "民可百年無貨不可一朝有飢"},
+  {"id": "lto-p10", "layer": "本文", "quote": "誠恐卒有役夫窮匠起於板築之間"},
+  {"id": "lto-p11", "layer": "本文", "quote": "帝竟不鑄錢"},
+  {"id": "lto-p12", "layer": "本文", "quote": "後陶舉孝亷除順陽長"},
+  {"id": "lto-p13", "layer": "本文", "quote": "不拘亡命姦臧於是剽輕劍客之徒過晏等十餘人皆來應募"},
+  {"id": "lto-p14", "layer": "本文", "quote": "邑然不樂思我劉君何時復來安此下民"},
+  {"id": "lto-p15", "layer": "本文", "quote": "推三家尚書及古文是正文字三百餘事名曰中文尚書"},
+  {"id": "lto-p16", "layer": "本文", "quote": "今張角支黨不可勝計"},
+  {"id": "lto-p17", "layer": "本文", "quote": "四方私言云角等竊入京師覘視朝政"},
+  {"id": "lto-p18", "layer": "本文", "quote": "帝殊不悟方詔陶次第春秋條例明年張角反亂"},
+  {"id": "lto-p19", "layer": "本文", "quote": "帝思陶言封中陵鄉侯三遷尚書令以所舉將為尚書難與齊列乞從冗散拜侍中"},
+  {"id": "lto-p20", "layer": "本文", "quote": "徙為京兆尹到職當出脩宫錢直千萬陶既清貧而恥以錢買職稱疾不聼政帝宿重陶才原其罪徵拜諫議大夫"},
+  {"id": "lto-p21", "layer": "本文", "quote": "其八事大較言天下大亂皆由宦官"},
+  {"id": "lto-p22", "layer": "本文", "quote": "宦官事急共䜛陶曰"},
+  {"id": "lto-p23", "layer": "本文", "quote": "州郡不上陶何縁知疑陶與賊通情於是收陶下黄門北寺獄"},
+  {"id": "lto-p24", "layer": "本文", "quote": "朝廷前封臣云何今反受邪譖恨不與伊吕同疇而以三仁為軰遂閉氣而死天下莫不痛之"},
+  {"id": "lto-p25", "layer": "本文", "quote": "時司徒東海陳耽亦以非罪與陶俱死"},
+  {"id": "lto-p26", "layer": "本文", "quote": "耽與議郎曹操上言公卿所舉率黨其私所謂放䲭梟而囚鸞鳳"},
+  {"id": "lto-p27", "layer": "本文", "quote": "宦官怨之遂誣䧟耽死獄中"}
+ ],
+ "events": [
+  {"id": "lto-e01", "person": "liu-tao", "kind": "出自", "layer": "本文", "summary": "字は子奇、一名は偉、潁川潁隂の人。濟北貞王の勃の後裔。", "evidence": ["lto-p01"]},
+  {"id": "lto-e02", "person": "liu-tao", "kind": "交友", "layer": "本文", "summary": "小節を修めず、交友は必ず志を同じくする者。富貴でも合わせず、貧賤でも意を易えなかった。同宗の劉愷だけが深く器とした。", "participants": [{"role": "評価者", "name": "劉愷", "person": "liu-kai"}], "evidence": ["lto-p02"]},
+  {"id": "lto-e03", "person": "liu-tao", "kind": "上疏", "layer": "本文", "summary": "太學に遊んでいるとき、梁冀が専らにし帝に子の無いなか、「目は鳴条の事を見ず、耳は檀車の声を聞かない」と桓帝に説き、朱穆・李膺を薦めた。省みられなかった。", "participants": [{"role": "薦められた者", "name": "朱穆", "person": "zhu-mu"}, {"role": "薦められた者", "name": "李膺", "person": "li-ying"}, {"role": "時の帝", "name": "桓帝", "person": "huan-di"}], "evidence": ["lto-p03", "lto-p04", "lto-p05", "lto-p06", "lto-p07"]},
+  {"id": "lto-e04", "person": "liu-tao", "kind": "議", "layer": "本文", "summary": "大銭を鋳る案の議に、「今の憂いは貨でなく民の飢えにある。民は百年貨が無くてもよいが、一朝も飢えてはならない」と上し、役夫・窮匠が板築の間から起こる恐れを説いた。帝は銭を鋳なかった。", "participants": [{"role": "時の帝", "name": "帝", "person": "huan-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lto-p08", "lto-p09", "lto-p10", "lto-p11"]},
+  {"id": "lto-e05", "person": "liu-tao", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["lto-p12"], "links": [{"to": "lto-e06", "kind": "経路"}]},
+  {"id": "lto-e06", "person": "liu-tao", "kind": "任命", "office": "順陽長", "layer": "本文", "summary": "順陽の長となった。亡命や姦臧にこだわらず、死を軽んじる勇者を募り、過去を問わずに数百の少年を集め、姦をただした。民は「わが劉君、いつまた来てこの下民を安んずるか」と歌った。", "evidence": ["lto-p12", "lto-p13", "lto-p14"]},
+  {"id": "lto-e07", "person": "liu-tao", "kind": "著作", "layer": "本文", "summary": "尚書・春秋に明るく、三家の尚書と古文で文字三百余事を正し、『中文尚書』と名づけた。", "evidence": ["lto-p15"]},
+  {"id": "lto-e08", "person": "liu-tao", "kind": "上疏", "office": "侍御史", "date_reading": {"era": "光和", "year": 6, "certainty": "文脈", "reason": "張角の乱（中平元年）の前の年。"}, "layer": "本文", "summary": "侍御史のとき、樂松・袁貢と連名で、張角の支党は数えきれず、京師に入って朝政をうかがうと言う者もあるとし、重く募って捕えよと上疏した。帝は悟らず、春秋の条例を次第させた。翌年、張角が乱を起こした。", "participants": [{"role": "除くよう求められた者", "name": "張角", "person": "zhang-jue"}, {"role": "時の帝", "name": "帝", "person": "ling-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lto-p16", "lto-p17", "lto-p18"]},
+  {"id": "lto-e09", "person": "liu-tao", "kind": "封爵", "office": "尚書令・侍中", "layer": "本文", "summary": "帝は言を思い、中陵鄉侯に封じた。尚書令となったが、自分の挙げた将が尚書になり、並ぶのを避けて侍中を乞うた。", "evidence": ["lto-p19"], "links": [{"to": "lto-e08", "kind": "応答"}]},
+  {"id": "lto-e10", "person": "liu-tao", "kind": "謝絶", "office": "京兆尹", "layer": "本文", "summary": "京兆尹に徙され、修宮銭千万を納めるはずだったが、銭で職を買うのを恥じ、病と称して政を聴かなかった。帝は才を重んじて許し、諫議大夫とした。", "evidence": ["lto-p20"]},
+  {"id": "lto-e11", "person": "liu-tao", "kind": "上疏", "office": "諫議大夫", "layer": "本文", "summary": "西羌・邊章の乱の切迫を述べ、八事を条して、天下の大乱はみな宦官によると言った。", "evidence": ["lto-p21"], "links": [{"to": "lto-e13", "kind": "作用"}]},
+  {"id": "lto-e12", "person": "liu-tao", "kind": "誣告", "layer": "本文", "summary": "宦官が、州郡が上していない事を陶はなぜ知るのか、賊に通じたのだと譖り、黄門北寺の獄に下した。", "participants": [{"role": "譖った者", "name": "宦官"}], "evidence": ["lto-p22", "lto-p23"], "links": [{"to": "lto-e13", "kind": "経路"}]},
+  {"id": "lto-e13", "person": "liu-tao", "kind": "死", "layer": "本文", "summary": "「朝廷は前にわたしを封じて何と言ったか。いま邪な譖を受ける。伊尹・呂望と並べず、三仁の輩となるのが恨めしい」と言い、息を閉じて死んだ。", "evidence": ["lto-p24"]},
+  {"id": "lto-e14", "person": "liu-tao", "kind": "連坐", "date_original": "光和五年", "layer": "本文", "summary": "司徒の陳耽も罪なくして死んだ。先に、三公が宦官の子弟をはばかり、清い小郡の守だけを劾したのを、議郎の曹操と「䲭梟を放ち鸞鳳を囚える」と上言し、怨まれていた。", "note": "上言は光和五年。死は劉陶と同じころ。", "participants": [{"role": "ともに弾劾された者", "name": "陳耽", "person": "chen-dan"}, {"role": "共同者", "name": "曹操", "person": "cao-cao"}], "evidence": ["lto-p25", "lto-p26", "lto-p27"]}
+ ],
+ "notes": [
+  {"id": "lto-q01", "kind": "考察", "person": "liu-tao", "persons": ["cao-cao", "qiao-xuan", "xu-zijiang"], "title": "議郎の曹操が出る場面", "detail": "劉陶伝の末に、若い曹操が議郎として出る。司徒の陳耽と、宦官に連なる汚れた官を見のがす三公を批判し、諸郡の守を救った。同じころ橋玄・許劭の評を求め、宦官の家の出でありながら、清議の側で名を立てようとしていた。三国志の武帝紀にも、このころの上書の記事があるはずで、並べて読む値打ちがある。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "三国志の武帝紀と注を見る。", "date": "2026-12-23", "events": ["lto-e14"], "evidence": ["lto-p26"]}
+ ],
+ "surveys": [
+  {"person": "liu-tao", "topic": "孝廉", "status": "記載あり", "note": "劉陶伝と附伝の陳耽を終わりまで読んだ。太学生から孝廉に挙げられ、順陽長。上疏は要点だけ。"}
+ ]
+}

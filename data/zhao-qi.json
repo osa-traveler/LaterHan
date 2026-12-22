@@ -1,0 +1,66 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "94", "juan_common": "64", "biography": "趙岐傳"},
+ "passages": [
+  {"id": "zqi-p01", "layer": "本文", "quote": "趙岐字邠卿京兆長陵人也初名嘉生於御史臺因字臺卿後避難故自改名字示不忘本土也"},
+  {"id": "zqi-p02", "layer": "本文", "quote": "娶扶風馬融兄女融外戚豪家岐常鄙之不與融相見"},
+  {"id": "zqi-p03", "layer": "本文", "quote": "年三十餘有重疾臥蓐七年"},
+  {"id": "zqi-p04", "layer": "本文", "quote": "漢有逸人姓趙名嘉有志無時命也奈何其後疾瘳"},
+  {"id": "zqi-p05", "layer": "本文", "quote": "永興二年辟司空掾議二千石得去官為親行服朝廷從之"},
+  {"id": "zqi-p06", "layer": "本文", "quote": "其後為大將軍梁冀所辟為陳損益求賢之䇿冀不納"},
+  {"id": "zqi-p07", "layer": "本文", "quote": "舉理劇為皮氏長"},
+  {"id": "zqi-p08", "layer": "本文", "quote": "舉理劇為皮氏長會河東太守劉祐去郡而中常侍左悺兄勝代之岐耻疾宦官即日西歸"},
+  {"id": "zqi-p09", "layer": "本文", "quote": "京兆尹延篤復以為功曹"},
+  {"id": "zqi-p10", "layer": "本文", "quote": "岐及從兄襲又數為貶議玹深毒恨延熹元年玹為京兆尹岐懼禍及乃與從子戩逃避之玹果收岐家屬宗親陷以重法盡殺之"},
+  {"id": "zqi-p11", "layer": "本文", "quote": "岐遂逃難四方江淮海岱靡所不歴自匿姓名賣餅北海市中"},
+  {"id": "zqi-p12", "layer": "本文", "quote": "時安丘孫嵩年二十餘遊市見岐察非常人停車呼與共載"},
+  {"id": "zqi-p13", "layer": "本文", "quote": "我北海孫賔石闔門百口埶能相濟"},
+  {"id": "zqi-p14", "layer": "本文", "quote": "藏岐複壁中數年岐作戹屯歌二十三章"},
+  {"id": "zqi-p15", "layer": "本文", "quote": "後諸唐死滅因赦乃出三府聞之同時並辟九年乃應司徒胡廣之命"},
+  {"id": "zqi-p16", "layer": "本文", "quote": "公卿舉岐擢拜并州刺史岐欲奏守邊之䇿未及上㑹坐黨事免因撰次以為禦寇論靈帝初復遭黨錮十餘嵗"},
+  {"id": "zqi-p17", "layer": "本文", "quote": "大將軍何進舉為敦煌太守行至襄武岐與新除諸郡太守數人俱為賊邊章等所執賊欲脅以為帥岐詭辭得免"},
+  {"id": "zqi-p18", "layer": "本文", "quote": "及李傕專政使太傅馬日磾撫慰天下以岐為副"},
+  {"id": "zqi-p19", "layer": "本文", "quote": "是時袁紹曹操與公孫瓚爭冀州紹及操聞岐至皆自將兵數百里奉迎"},
+  {"id": "zqi-p20", "layer": "本文", "quote": "紹等各引兵去皆與岐期會洛陽奉迎車駕"},
+  {"id": "zqi-p21", "layer": "本文", "quote": "今海内分崩唯有荆州境廣地勝"},
+  {"id": "zqi-p22", "layer": "本文", "quote": "表即遣兵詣洛陽助修宫室軍資委輸前後不絶時孫嵩亦寓於表表不為禮岐乃稱嵩素行篤烈因共上為青州刺史"},
+  {"id": "zqi-p23", "layer": "本文", "quote": "曹操時為司空舉以自代光禄勲桓典少府孔融上書薦之於是就拜岐為太常"},
+  {"id": "zqi-p24", "layer": "本文", "quote": "於是就拜岐為太常"},
+  {"id": "zqi-p25", "layer": "本文", "quote": "年九十餘建安六年卒先自為壽藏圖季札子産晏嬰叔向四像居賔位又自畫其像居主位皆為讃頌"},
+  {"id": "zqi-p26", "layer": "本文", "quote": "岐多所述作著要子章句三輔決録傳於時"},
+  {"id": "zqi-p27", "layer": "本文", "quote": "紹及操聞岐至皆自將兵數百里奉迎"},
+  {"id": "zqi-p28", "layer": "本文", "quote": "表不為禮岐乃稱嵩素行篤烈因共上為青州刺史"}
+ ],
+ "events": [
+  {"id": "zqi-e01", "person": "zhao-qi", "kind": "出自", "layer": "本文", "summary": "字は邠卿、京兆長陵の人。はじめの名は嘉、字は臺卿。御史臺で生まれたことによる。難を避けるときに改め、本土を忘れないと示した。", "evidence": ["zqi-p01"]},
+  {"id": "zqi-e02", "person": "zhao-qi", "kind": "婚姻", "layer": "本文", "summary": "馬融の兄の女を娶ったが、外戚の豪家として鄙しみ、融に会わなかった。", "participants": [{"role": "姻戚", "name": "馬融", "person": "ma-rong"}], "evidence": ["zqi-p02"]},
+  {"id": "zqi-e03", "person": "zhao-qi", "kind": "境遇", "layer": "本文", "summary": "三十余で重い病に、七年臥した。「漢に逸人あり、姓は趙、名は嘉。志あって時なし、命なり奈何」と墓の石に刻めと兄の子に遺令した。のち治った。", "evidence": ["zqi-p03", "zqi-p04"]},
+  {"id": "zqi-e04", "person": "zhao-qi", "kind": "辟召", "office": "司空掾", "date_original": "永興二年", "layer": "本文", "count_status": "1件", "summary": "司空の掾に辟され、二千石が親の喪に服せるよう議し、朝廷は従った。", "evidence": ["zqi-p05"]},
+  {"id": "zqi-e05", "person": "zhao-qi", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "梁冀に辟され、賢を求める策を陳べたが、納れられなかった。", "participants": [{"role": "辟した者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["zqi-p06"], "links": [{"to": "zqi-e07", "kind": "経路"}]},
+  {"id": "zqi-e06", "person": "zhao-qi", "kind": "推薦", "category": "理劇", "layer": "本文", "count_status": "1件", "summary": "理劇に挙げられた。", "evidence": ["zqi-p07"], "links": [{"to": "zqi-e07", "kind": "経路"}]},
+  {"id": "zqi-e07", "person": "zhao-qi", "kind": "任命", "office": "皮氏長", "layer": "本文", "summary": "皮氏の長。中常侍の左悺の兄が河東太守になると、宦官を恥じて即日西へ帰った。", "evidence": ["zqi-p08"]},
+  {"id": "zqi-e08", "person": "zhao-qi", "kind": "地方属吏", "office": "京兆功曹", "layer": "本文", "summary": "京兆尹の延篤が功曹とした。", "participants": [{"role": "用いた者", "name": "延篤", "person": "yan-du"}], "evidence": ["zqi-p09"]},
+  {"id": "zqi-e09", "person": "zhao-qi", "kind": "連坐", "date_original": "延熹元年", "layer": "本文", "summary": "唐衡の兄の玹を、徳によらず進んだと軽んじ、怨まれた。玹が京兆尹になると、岐は從子の戩と逃げ、玹は家族・宗親を重法に陥れて殺し尽くした。", "participants": [{"role": "殺した者", "name": "玹", "person": "tang-xuan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zqi-p10"], "links": [{"to": "zqi-e10", "kind": "経路"}]},
+  {"id": "zqi-e10", "person": "zhao-qi", "kind": "亡命", "layer": "本文", "summary": "四方へ逃れ、江・淮・海・岱を経ないところは無く、姓名を匿し、北海の市で餅を売った。", "evidence": ["zqi-p11"]},
+  {"id": "zqi-e11", "person": "zhao-qi", "kind": "救済", "layer": "本文", "summary": "孫嵩が非常の人と見て車に載せ、「餅を売る者ではない。重い怨みか亡命だろう。わたしは北海の孫賓石、一門百口、力になれる」と言い、複壁の中に数年匿した。岐は「戹屯歌」二十三章を作った。", "participants": [{"role": "庇護者", "name": "孫嵩", "person": "sun-song"}], "evidence": ["zqi-p12", "zqi-p13", "zqi-p14"], "links": [{"to": "zqi-e10", "kind": "経路"}]},
+  {"id": "zqi-e12", "person": "zhao-qi", "kind": "辟召", "date_original": "九年", "date_reading": {"era": "延熹", "year": 9, "certainty": "文脈", "reason": "「延熹元年」に続く「九年」。"}, "layer": "本文", "count_status": "1件", "summary": "諸唐が死んで赦され、三府が同時に辟し、司徒の胡廣の命に応じた。", "participants": [{"role": "辟した者", "name": "胡廣", "person": "hu-guang"}], "evidence": ["zqi-p15"]},
+  {"id": "zqi-e13", "person": "zhao-qi", "kind": "任命", "office": "并州刺史", "layer": "本文", "summary": "公卿が挙げて并州刺史に拝されたが、党事で免じられ、『禦寇論』を撰した。霊帝の初め、また党錮十余年。", "evidence": ["zqi-p16"]},
+  {"id": "zqi-e14", "person": "zhao-qi", "kind": "危難", "office": "敦煌太守", "layer": "本文", "summary": "何進に敦煌太守に挙げられて赴く途中、邊章らに捕えられ、帥に脅されたが、言葉をあやつって免れた。", "participants": [{"role": "推薦者", "name": "何進", "person": "he-jin"}, {"role": "捕えた者", "name": "邊章", "person": "bian-zhang"}], "evidence": ["zqi-p17"]},
+  {"id": "zqi-e15", "person": "zhao-qi", "kind": "使者", "office": "太僕", "layer": "本文", "summary": "太僕のとき、馬日磾の副として天下を撫慰した。袁紹・曹操が公孫瓚と冀州を争っていたが、みな自ら百里迎え、兵を引いた。", "participants": [{"role": "上官", "name": "馬日磾", "person": "ma-midi"}, {"role": "相手", "name": "紹", "person": "yuan-shao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "公孫瓚", "person": "gongsun-zan"}], "evidence": ["zqi-p18", "zqi-p19", "zqi-p20"]},
+  {"id": "zqi-e16", "person": "zhao-qi", "kind": "使者", "office": "太僕", "date_reading": {"era": "興平", "year": 1, "certainty": "推定", "reason": "「興平元年」に続く記事。"}, "layer": "本文", "summary": "荊州の劉表に説いて、洛陽の宮室を助けさせた。表が孫嵩を礼しないので、ともに上して青州刺史とした。老病で荊州に留まった。", "participants": [{"role": "説かれた者", "name": "表", "person": "liu-biao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "薦められた者", "name": "孫嵩", "person": "sun-song"}], "evidence": ["zqi-p21", "zqi-p22"], "links": [{"to": "zqi-e11", "kind": "応答"}]},
+  {"id": "zqi-e17", "person": "zhao-qi", "kind": "推薦", "category": "司空", "layer": "本文", "count_status": "1件", "summary": "曹操が司空を自分に代えようと挙げ、桓典・孔融が薦めた。", "participants": [{"role": "推薦者", "name": "曹操", "person": "cao-cao"}, {"role": "推薦者", "name": "桓典", "person": "huan-dian"}, {"role": "推薦者", "name": "孔融", "person": "kong-rong"}], "evidence": ["zqi-p23"], "links": [{"to": "zqi-e18", "kind": "経路"}]},
+  {"id": "zqi-e18", "person": "zhao-qi", "kind": "任命", "office": "太常", "layer": "本文", "summary": "就いて太常に拝された。", "evidence": ["zqi-p24"]},
+  {"id": "zqi-e19", "person": "zhao-qi", "kind": "死", "date_original": "建安六年", "layer": "本文", "summary": "九十余歳。先に寿蔵を作り、季札・子産・晏嬰・叔向を賓位に、自分の像を主位に画き、讃を書いた。", "evidence": ["zqi-p25"]},
+  {"id": "zqi-e20", "person": "zhao-qi", "kind": "著作", "layer": "本文", "summary": "『要子章句』『三輔決録』を伝えた。", "evidence": ["zqi-p26"]}
+ ],
+ "relations": [
+  {"id": "zqi-r01", "person": "zhao-qi", "kind": "姻戚", "other": "ma-rong", "layer": "本文", "note": "岐の妻が融の兄の女。", "evidence": ["zqi-p02"]}
+ ],
+ "notes": [
+  {"id": "zqi-q01", "kind": "考察", "person": "zhao-qi", "persons": ["sun-song", "yuan-shao", "cao-cao"], "title": "逃亡者から、群雄を和す使者へ", "detail": "延熹元年（158年）、一族を殺されて餅を売っていた人が、四十年ほどのちに袁紹・曹操・公孫瓚のあいだに立つ。百里を迎えた群雄は、位ではなく、党錮を生き抜いた名に会いに来た。匿ってくれた孫嵩には、荊州で官を得させて返した。恩の話が、二つの時代をまたぐ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zqi-e11", "zqi-e15"], "evidence": ["zqi-p27", "zqi-p28"]},
+  {"id": "zqi-q02", "kind": "未解決点", "person": "zhao-qi", "title": "「要子章句」と孟子", "detail": "底本は「要子章句」とする。趙岐の著で今に伝わるのは『孟子章句』で、「要子」は「孟子」の誤りとする説がある。底本のまま置いた。", "author": "AI", "status": "未着手", "next_step": "影印と、ほかの版で確かめる。", "date": "2026-12-23", "evidence": ["zqi-p26"]}
+ ],
+ "surveys": [
+  {"person": "zhao-qi", "topic": "孝廉", "status": "記載なし", "note": "趙岐伝と贊を終わりまで読んだ。司空・大将軍・司徒の辟と、理劇。孝廉の記事は無い。"}
+ ]
+}
