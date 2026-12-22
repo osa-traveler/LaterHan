@@ -1,0 +1,41 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "劉祐傳"},
+ "passages": [
+  {"id": "lyo-p01", "layer": "本文", "quote": "劉祐字伯祖中山安國人也"},
+  {"id": "lyo-p02", "layer": "本文", "quote": "祐初察孝亷補尚書侍郎"},
+  {"id": "lyo-p03", "layer": "本文", "quote": "祐初察孝亷補尚書侍郎閑練故事文札強辨每有奏議應對無滯"},
+  {"id": "lyo-p04", "layer": "本文", "quote": "除任城令兗州舉為尤異遷揚州刺史"},
+  {"id": "lyo-p05", "layer": "本文", "quote": "是時㑹稽太守梁是大將軍冀之從弟也祐舉奏其罪旻坐徴"},
+  {"id": "lyo-p06", "layer": "本文", "quote": "時屬縣令長率多中官子弟百姓患之祐到黜其權強平理寃結政為三河表"},
+  {"id": "lyo-p07", "layer": "本文", "quote": "權貴子弟罷州郡還入京師者每至界首輙改易輿服隠匿財寳威行朝廷"},
+  {"id": "lyo-p08", "layer": "本文", "quote": "中常侍蘇康管覇用事於内"},
+  {"id": "lyo-p09", "layer": "本文", "quote": "祐移書所在依科品沒入之"},
+  {"id": "lyo-p10", "layer": "本文", "quote": "桓帝大怒論祐輸左校後得赦出"},
+  {"id": "lyo-p11", "layer": "本文", "quote": "復歴三卿輙以疾辭乞骸骨歸田里"},
+  {"id": "lyo-p12", "layer": "本文", "quote": "延篤貽之書曰昔太伯三讓人無徳而稱焉"},
+  {"id": "lyo-p13", "layer": "本文", "quote": "靈帝初陳蕃輔政以祐為河南尹及蕃敗祐黜歸卒于家明年大誅黨人幸不及禍"},
+  {"id": "lyo-p14", "layer": "本文", "quote": "遂固天下良田羙業山林湖澤民庶窮困州郡累氣"},
+  {"id": "lyo-p15", "layer": "本文", "quote": "明年大誅黨人幸不及禍"}
+ ],
+ "events": [
+  {"id": "lyo-e01", "person": "liu-you", "kind": "出自", "layer": "本文", "summary": "字は伯祖、中山安國の人。", "evidence": ["lyo-p01"]},
+  {"id": "lyo-e02", "person": "liu-you", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に察せられた。", "evidence": ["lyo-p02"], "links": [{"to": "lyo-e03", "kind": "経路"}]},
+  {"id": "lyo-e03", "person": "liu-you", "kind": "任命", "office": "尚書侍郎", "layer": "本文", "summary": "尚書侍郎。故事に明るく、文は強く弁じ、奏議への応対に滞りがなかった。", "evidence": ["lyo-p03"]},
+  {"id": "lyo-e04", "person": "liu-you", "kind": "推薦", "category": "尤異", "layer": "本文", "count_status": "1件", "summary": "任城令となり、兗州が尤異に挙げた。", "evidence": ["lyo-p04"], "links": [{"to": "lyo-e05", "kind": "経路"}]},
+  {"id": "lyo-e05", "person": "liu-you", "kind": "任命", "office": "揚州刺史", "layer": "本文", "summary": "揚州刺史に遷った。", "evidence": ["lyo-p04"]},
+  {"id": "lyo-e06", "person": "liu-you", "kind": "弾劾", "layer": "本文", "summary": "梁冀の從弟の㑹稽太守、梁旻の罪を挙げ、旻は徴された。", "note": "底本は初めに「梁是」と書き、あとで「旻」と書く。", "participants": [{"role": "弾劾された者", "name": "旻"}], "evidence": ["lyo-p05"], "links": [{"to": "lyo-e05", "kind": "応答"}]},
+  {"id": "lyo-e07", "person": "liu-you", "kind": "治績", "office": "河東太守", "layer": "本文", "summary": "河東太守となり、中官の子弟の多い縣令の権を挫き、寃を理めた。政は三河の手本とされた。", "evidence": ["lyo-p06"]},
+  {"id": "lyo-e08", "person": "liu-you", "kind": "事績", "layer": "本文", "summary": "司隸校尉のとき、州郡から帰る権貴の子弟は、界で輿服を替え、財宝を隠した。", "evidence": ["lyo-p07"]},
+  {"id": "lyo-e09", "person": "liu-you", "kind": "没収", "office": "大司農", "layer": "本文", "summary": "大司農として、中常侍の蘇康と管霸が囲いこんだ良田と山林を、科品に依って没収した。", "participants": [{"role": "罰せられた者", "name": "蘇康", "person": "su-kang"}, {"role": "罰せられた者", "name": "管覇", "person": "guan-ba"}], "evidence": ["lyo-p08", "lyo-p09"]},
+  {"id": "lyo-e10", "person": "liu-you", "kind": "処罰", "layer": "本文", "summary": "桓帝は大いに怒り、左校に送った。のち赦された。", "participants": [{"role": "怒った帝", "name": "桓帝", "person": "huan-di"}], "evidence": ["lyo-p10"], "links": [{"to": "lyo-e09", "kind": "応答"}]},
+  {"id": "lyo-e11", "person": "liu-you", "kind": "辞任", "layer": "本文", "summary": "三卿を歴て、病と称して郷里に帰り、門を閉じた。三公の欠けるたび名が挙がったが、譖られて用いられなかった。延篤が蘧瑗と甯武子に譬える書を送った。", "participants": [{"role": "書の送り手", "name": "延篤", "person": "yan-du"}], "evidence": ["lyo-p11", "lyo-p12"]},
+  {"id": "lyo-e12", "person": "liu-you", "kind": "死", "office": "河南尹", "layer": "本文", "summary": "陳蕃の時に河南尹となり、蕃が敗れて帰り、家で死んだ。翌年の党人の誅には遭わなかった。", "participants": [{"role": "用いた者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["lyo-p13"]}
+ ],
+ "notes": [
+  {"id": "lyo-q01", "kind": "考察", "person": "liu-you", "persons": ["li-ying", "du-mi"], "title": "田と山を取り返して罪になる", "detail": "宦官の私有を、大司農が規則どおりに没収した。罪状も規則の外だった。外戚の一族を劾し、宦官の子弟を黜け、宦官の田を取るという三つの相手は、李膺や杜密と同じで、祐だけが、先に死んで名簿に載る前に終わった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lyo-e09"], "evidence": ["lyo-p14", "lyo-p15"]}
+ ],
+ "surveys": [
+  {"person": "liu-you", "topic": "孝廉", "status": "記載あり", "note": "「祐初察孝亷補尚書侍郎」。「舉」でなく「察」と書く。"}
+ ]
+}

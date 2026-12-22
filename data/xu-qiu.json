@@ -1,0 +1,43 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "78", "juan_common": "48", "biography": "徐璆傳"},
+ "passages": [
+  {"id": "xqu-p01", "layer": "本文", "quote": "徐璆字孟本廣陵海西人也父淑度遼將軍有名於邊"},
+  {"id": "xqu-p02", "layer": "本文", "quote": "璆少博學辟公府舉高第稍遷荆州刺史"},
+  {"id": "xqu-p03", "layer": "本文", "quote": "時董太后姊子張忠為南陽太守因埶放濫臧罪數億"},
+  {"id": "xqu-p04", "layer": "本文", "quote": "璆對曰臣身為國不敢聞命"},
+  {"id": "xqu-p05", "layer": "本文", "quote": "臨璆到州舉奏忠臧餘一億使冠軍縣上簿詣大司農以彰暴其事"},
+  {"id": "xqu-p06", "layer": "本文", "quote": "中平元年與中郎將朱儁擊黄巾賊於宛破之"},
+  {"id": "xqu-p07", "layer": "本文", "quote": "張忠怨璆與諸閹宦構造無端璆遂以罪徴有破賊功得免官歸家"},
+  {"id": "xqu-p08", "layer": "本文", "quote": "後再徴遷汝南太守轉東海相所在化行"},
+  {"id": "xqu-p09", "layer": "本文", "quote": "道為袁術所劫授璆以上公之位璆乃歎曰龔勝鮑宣獨何人哉守之必死術不敢逼"},
+  {"id": "xqu-p10", "layer": "本文", "quote": "術死軍破璆得其盗國璽及還許上之"},
+  {"id": "xqu-p11", "layer": "本文", "quote": "璆曰昔蘇武困於匈奴不墜七尺之節况此方寸印乎"},
+  {"id": "xqu-p12", "layer": "本文", "quote": "後拜太常使持節拜曹操為丞相操以相讓璆璆不敢當卒於官"},
+  {"id": "xqu-p13", "layer": "本文", "quote": "中平元年與中郎將朱儁擊黄巾賊"},
+  {"id": "xqu-p14", "layer": "本文", "quote": "璆得其盗國璽及還許上之并送前所假汝南東海二郡印綬"},
+  {"id": "xqu-a01", "layer": "本文", "juan": 105, "juan_common": "75", "biography": "袁術傳", "quote": "又聞孫堅得傳國璽遂拘堅妻奪之"}
+ ],
+ "events": [
+  {"id": "xqu-e01", "person": "xu-qiu", "kind": "出自", "layer": "本文", "summary": "字は孟本、廣陵海西の人。父の淑は度遼將軍。", "evidence": ["xqu-p01"]},
+  {"id": "xqu-e02", "person": "xu-qiu", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "公府に辟され、髙第に挙げられた。", "evidence": ["xqu-p02"], "links": [{"to": "xqu-e03", "kind": "経路"}]},
+  {"id": "xqu-e03", "person": "xu-qiu", "kind": "任命", "office": "荆州刺史", "layer": "本文", "summary": "荆州刺史に遷った。", "evidence": ["xqu-p02"]},
+  {"id": "xqu-e04", "person": "xu-qiu", "kind": "謝絶", "layer": "本文", "summary": "董太后の姉の子の張忠が南陽太守として数億の臧を犯した。太后が中常侍をやって頼むと、「臣の身は國のため、敢えて命を聞かず」と答えた。", "participants": [{"role": "依頼者", "name": "董太后", "person": "dong-taihou"}, {"role": "弾劾された者", "name": "張忠", "person": "zhang-zhong-ny"}], "evidence": ["xqu-p03", "xqu-p04"]},
+  {"id": "xqu-e05", "person": "xu-qiu", "kind": "弾劾", "layer": "本文", "summary": "忠が司隸校尉となって威しても、州に着いて余りの臧一億を挙げ、五郡の太守と縣の汚れた者をみな徴した。", "participants": [{"role": "弾劾された者", "name": "忠", "person": "zhang-zhong-ny", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xqu-p05"], "links": [{"to": "xqu-e04", "kind": "応答"}]},
+  {"id": "xqu-e06", "person": "xu-qiu", "kind": "戦功", "date_original": "中平元年", "layer": "本文", "summary": "朱儁と宛の黄巾を破った。", "participants": [{"role": "共同者", "name": "朱儁", "person": "zhu-jun"}], "evidence": ["xqu-p06"]},
+  {"id": "xqu-e07", "person": "xu-qiu", "kind": "誣告", "layer": "本文", "summary": "張忠が宦官と端緒の無い罪を構え、罪で徴されたが、賊を破った功で免官にとどまった。", "participants": [{"role": "誣告者", "name": "張忠", "person": "zhang-zhong-ny"}], "evidence": ["xqu-p07"], "links": [{"to": "xqu-e05", "kind": "応答"}]},
+  {"id": "xqu-e08", "person": "xu-qiu", "kind": "任命", "office": "汝南太守・東海相", "layer": "本文", "summary": "汝南太守、東海の相。化が行われた。", "evidence": ["xqu-p08"]},
+  {"id": "xqu-e09", "person": "xu-qiu", "kind": "謝絶", "layer": "本文", "summary": "廷尉に徴される途中、袁術に劫かされ、上公の位を授けられた。「死をもって守る」と嘆き、術も強いられなかった。", "participants": [{"role": "迫った者", "name": "袁術", "person": "yuan-shu"}], "evidence": ["xqu-p09"]},
+  {"id": "xqu-e10", "person": "xu-qiu", "kind": "事績", "layer": "本文", "summary": "術が死ぬと盗まれた國璽を得て、許に返した。汝南と東海の印綬も添え、「蘇武は七尺の節を墜とさなかった。まして方寸の印を」と言った。", "evidence": ["xqu-p10", "xqu-p11"], "links": [{"to": "xqu-e09", "kind": "応答"}]},
+  {"id": "xqu-e11", "person": "xu-qiu", "kind": "謝絶", "office": "太常", "layer": "本文", "summary": "太常となり、節を持って曹操を丞相に拝した。操が譲ろうとしたが、当たらなかった。官で死んだ。", "participants": [{"role": "贈ろうとした者", "name": "曹操", "person": "cao-cao"}], "evidence": ["xqu-p12"]}
+ ],
+ "relations": [
+  {"id": "xqu-r01", "person": "xu-qiu", "kind": "同志", "other": "zhu-jun", "layer": "本文", "note": "宛の黄巾をともに討った。", "evidence": ["xqu-p13"]}
+ ],
+ "notes": [
+  {"id": "xqu-q01", "kind": "考察", "person": "xu-qiu", "persons": ["yuan-shu", "sun-jian"], "title": "璽の道すじ", "detail": "袁術伝では、孫堅が得た伝国の璽を、術が堅の妻を拘えて奪った。この伝では、術の死後、捕えられていた璆がそれを得て、許に返す。二つを合わせると、宮を出た璽が戻るまでがつながる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["xqu-e10"], "evidence": ["xqu-p14", "xqu-a01"]}
+ ],
+ "surveys": [
+  {"person": "xu-qiu", "topic": "孝廉", "status": "記載なし", "note": "徐璆伝を終わりまで読んだ。公府の辟と髙第。孝廉の記事は無い。"}
+ ]
+}

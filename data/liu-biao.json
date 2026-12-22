@@ -1,0 +1,62 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "104下", "juan_common": "74下", "biography": "劉表傳"},
+ "passages": [
+  {"id": "lbi-p01", "layer": "本文", "quote": "劉表字景升山陽高平人魯恭王之後也"},
+  {"id": "lbi-p02", "layer": "本文", "quote": "身長八尺餘姿貎溫偉"},
+  {"id": "lbi-p03", "layer": "本文", "quote": "與同郡張儉等俱被訕議號為八顧詔書捕案黨人表亡走得免"},
+  {"id": "lbi-p04", "layer": "本文", "quote": "黨禁解辟大将軍何進掾"},
+  {"id": "lbi-p05", "layer": "本文", "quote": "初平元年長沙太守孫堅殺荆州刺史王叡詔書以表為荆州刺史"},
+  {"id": "lbi-p06", "layer": "本文", "quote": "乃單馬入宜城請南郡人蒯越襄陽人蔡瑁與共謀畫"},
+  {"id": "lbi-p07", "layer": "本文", "quote": "乃使越遣人誘宗賊帥至者十五人皆斬之而襲取其衆"},
+  {"id": "lbi-p08", "layer": "本文", "quote": "江南悉平"},
+  {"id": "lbi-p09", "layer": "本文", "quote": "㑹表将黄祖救至堅為流箭所中死餘衆退走"},
+  {"id": "lbi-p10", "layer": "本文", "quote": "傕以表為鎭南将軍荆州牧封成武侯假節以為已援"},
+  {"id": "lbi-p11", "layer": "本文", "quote": "表曰濟以窮來主人無禮至於交鋒此非牧意牧受弔不受賀也"},
+  {"id": "lbi-p12", "layer": "本文", "quote": "關西兗豫學士歸者蓋有千數表安慰賑贍皆得資全遂起立學校博求儒術"},
+  {"id": "lbi-p13", "layer": "本文", "quote": "紹遣人求助表許之不至亦不援曹操"},
+  {"id": "lbi-p14", "layer": "本文", "quote": "表狐疑不斷乃遣嵩詣操觀望虛實"},
+  {"id": "lbi-p15", "layer": "本文", "quote": "表妻蔡氏知嵩賢諫止之表猶怒乃考殺從行者知無它意但囚嵩而已"},
+  {"id": "lbi-p16", "layer": "本文", "quote": "六年劉備自袁紹奔荆州表厚相待結而不能用也"},
+  {"id": "lbi-p17", "layer": "本文", "quote": "蔡氏遂愛琮而惡琦毁譽之言日聞於表"},
+  {"id": "lbi-p18", "layer": "本文", "quote": "亮曰君不見申生在内而危重耳居外而安乎"},
+  {"id": "lbi-p19", "layer": "本文", "quote": "操自将征表未至八月表疽發背卒在荆州幾二十年家無餘積"},
+  {"id": "lbi-p20", "layer": "本文", "quote": "及操軍到襄陽琮舉州請降劉備奔夏口"},
+  {"id": "lbi-p21", "layer": "本文", "quote": "二子琦琮表初以琦貎類於己甚愛之"},
+  {"id": "lbi-p22", "layer": "本文", "quote": "又妻弟蔡瑁及外甥張允並得幸於表"},
+  {"id": "lbi-p23", "layer": "本文", "quote": "愛民養士從容自保"},
+  {"id": "lbi-p24", "layer": "本文", "quote": "欲臥收天運擬蹤三分其猶木禺之於人也"},
+  {"id": "lbi-p25", "layer": "本文", "quote": "表初以琦貎類於己甚愛之"},
+  {"id": "lbi-p26", "layer": "本文", "quote": "嫡子輕而庶子重斯之謂亡徴"}
+ ],
+ "events": [
+  {"id": "lbi-e01", "person": "liu-biao", "kind": "出自", "layer": "本文", "summary": "字は景升、山陽高平の人。魯恭王の後。", "evidence": ["lbi-p01"]},
+  {"id": "lbi-e02", "person": "liu-biao", "kind": "容貌", "layer": "本文", "summary": "身の丈八尺余、姿は温かく大きかった。", "evidence": ["lbi-p02"]},
+  {"id": "lbi-e03", "person": "liu-biao", "kind": "亡命", "layer": "本文", "summary": "張儉らと訕議されて「八顧」と号し、党人として捕えられるところを逃げて免れた。", "participants": [{"role": "同志", "name": "張儉", "person": "zhang-jian"}], "evidence": ["lbi-p03"]},
+  {"id": "lbi-e04", "person": "liu-biao", "kind": "辟召", "office": "掾", "layer": "本文", "count_status": "1件", "summary": "党禁が解け、大將軍の何進の掾に辟された。", "participants": [{"role": "辟した者", "name": "何進", "person": "he-jin"}], "evidence": ["lbi-p04"]},
+  {"id": "lbi-e05", "person": "liu-biao", "kind": "任命", "office": "荆州刺史", "date_original": "初平元年", "layer": "本文", "summary": "孫堅が荆州刺史の王叡を殺し、詔で荆州刺史となった。", "participants": [{"role": "前任者", "name": "王叡"}], "evidence": ["lbi-p05"]},
+  {"id": "lbi-e06", "person": "liu-biao", "kind": "治績", "layer": "本文", "summary": "単馬で宜城に入り、蒯越と蔡瑁に諮った。越の策で宗賊の帥十五人を誘って斬り、江南を平らげた。", "participants": [{"role": "策を立てた者", "name": "蒯越", "person": "kuai-yue"}, {"role": "謀った者", "name": "蔡瑁", "person": "cai-mao"}], "evidence": ["lbi-p06", "lbi-p07", "lbi-p08"], "links": [{"to": "lbi-e05", "kind": "応答"}]},
+  {"id": "lbi-e07", "person": "liu-biao", "kind": "戦功", "layer": "本文", "summary": "孫堅に襄陽を囲まれたが、黄祖の救いが来て、堅は流れ矢に当たって死んだ。", "participants": [{"role": "部将", "name": "黄祖", "person": "huang-zu"}, {"role": "殺された者", "name": "堅", "person": "sun-jian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lbi-p09"]},
+  {"id": "lbi-e08", "person": "liu-biao", "kind": "封爵", "office": "鎭南将軍・荆州牧", "layer": "本文", "summary": "李傕が援けを求め、鎭南將軍、荆州牧、成武侯とした。", "participants": [{"role": "封じた者", "name": "傕", "person": "li-jue", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lbi-p10"]},
+  {"id": "lbi-e09", "person": "liu-biao", "kind": "問答", "layer": "本文", "summary": "張濟が穰を攻めて死ぬと、祝う官属に「牧は弔を受け、賀を受けぬ」と言い、その衆を納れた。", "participants": [{"role": "相手", "name": "濟", "person": "zhang-ji-jiang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lbi-p11"]},
+  {"id": "lbi-e10", "person": "liu-biao", "kind": "治績", "layer": "本文", "summary": "関西・兗・豫から来た学士は千を数え、養って全うさせた。学校を立て、五経の章句を撰ばせた。", "evidence": ["lbi-p12"]},
+  {"id": "lbi-e11", "person": "liu-biao", "kind": "事件", "layer": "本文", "summary": "官渡のとき、紹の求めを許して行かず、操も援けなかった。韓嵩が曹操につけと説くと、疑って決められなかった。", "participants": [{"role": "進言者", "name": "嵩", "person": "han-song", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lbi-p13", "lbi-p14"]},
+  {"id": "lbi-e12", "person": "liu-biao", "kind": "処罰", "layer": "本文", "summary": "嵩が曹操の徳を称えて帰ると、二心を抱くと怒って斬ろうとし、妻の蔡氏が止めて、囚えるにとどめた。", "participants": [{"role": "罰せられた者", "name": "嵩", "person": "han-song", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lbi-p15"], "links": [{"to": "lbi-e11", "kind": "応答"}]},
+  {"id": "lbi-e13", "person": "liu-biao", "kind": "帰属", "date_original": "六年", "date_reading": {"era": "建安", "year": 6, "certainty": "文脈", "reason": "前の「建安元年」に続く年の数え。"}, "layer": "本文", "summary": "奔ってきた劉備を厚く待遇したが、用いることはできなかった。", "participants": [{"role": "迎えられた者", "name": "劉備", "person": "liu-bei"}], "evidence": ["lbi-p16"]},
+  {"id": "lbi-e14", "person": "liu-biao", "kind": "事件", "layer": "本文", "summary": "後妻の姪を娶った末子の琮を愛し、長子の琦を遠ざけた。琦は諸葛亮に高い楼の上で策を問い、江夏太守に出た。", "participants": [{"role": "子", "name": "琮", "person": "liu-cong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "子", "name": "琦", "person": "liu-qi-biao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "亮", "person": "zhuge-kongming", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lbi-p17", "lbi-p18"]},
+  {"id": "lbi-e15", "person": "liu-biao", "kind": "死", "date_original": "八月", "layer": "本文", "summary": "曹操が着く前に、背の疽で死んだ。荆州に二十年近くいて、家に余る蓄えは無かった。", "participants": [{"role": "討った者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lbi-p19"]},
+  {"id": "lbi-e16", "person": "liu-biao", "kind": "帰属", "layer": "本文", "summary": "継いだ琮は、傅巽らに説かれて荆州を挙げて曹操に降った。", "participants": [{"role": "子", "name": "琮", "person": "liu-cong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lbi-p20"], "links": [{"to": "lbi-e14", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "lbi-r01", "person": "liu-biao", "kind": "子", "other": "liu-qi-biao", "layer": "本文", "note": "表が父、琦が子。", "evidence": ["lbi-p21"]},
+  {"id": "lbi-r02", "person": "liu-biao", "kind": "子", "other": "liu-cong", "layer": "本文", "note": "表が父、琮が子。", "evidence": ["lbi-p21"]},
+  {"id": "lbi-r03", "person": "liu-biao", "kind": "姻戚", "other": "cai-mao", "layer": "本文", "note": "瑁は表の妻の弟。", "evidence": ["lbi-p22"]}
+ ],
+ "notes": [
+  {"id": "lbi-q01", "kind": "考察", "person": "liu-biao", "persons": ["han-song", "liu-bei"], "title": "守ることの限り", "detail": "党人として逃げた人が、乱れた荆州を平らげ、千の学士を養い、家に蓄えを残さなかった。伝の論は、天の運を寝て待とうとした「木の偶人」と厳しい。安らかに守ったことと、選ばなかったことが、同じ人の表と裏になっている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lbi-e10", "lbi-e11"], "evidence": ["lbi-p23", "lbi-p24"]},
+  {"id": "lbi-q02", "kind": "考察", "person": "liu-biao", "persons": ["yuan-shao", "liu-qi-biao", "liu-cong"], "title": "袁紹と同じところで崩れる", "detail": "長子が自分に似ると愛しながら、後妻の言で末子に傾き、死ぬと家が割れた。袁紹伝とまったく同じ筋で、論も二人をまとめて「嫡子軽くして庶子重し」の亡びの徴とする。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lbi-e14"], "evidence": ["lbi-p25", "lbi-p26"]}
+ ],
+ "surveys": [
+  {"person": "liu-biao", "topic": "孝廉", "status": "記載なし", "note": "劉表伝を終わりまで読んだ。党禁のあと大將軍掾から荆州刺史。孝廉の記事は無い。"}
+ ]
+}

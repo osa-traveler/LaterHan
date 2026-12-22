@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "114", "juan_common": "84", "biography": "董祀妻"},
+ "passages": [
+  {"id": "cya-p01", "layer": "本文", "quote": "陳留董祀妻者同郡蔡邕之女也名琰字文姬博學有才辯又妙於音律"},
+  {"id": "cya-p02", "layer": "本文", "quote": "適河東衞仲道夫亡無子歸寧于家"},
+  {"id": "cya-p03", "layer": "本文", "quote": "興平中天下喪亂文姬為胡騎所獲没於南匈奴左賢王在胡中十二年生二子"},
+  {"id": "cya-p04", "layer": "本文", "quote": "曹操素與邕善痛其無嗣乃遣使者以金璧贖之而重嫁於祀"},
+  {"id": "cya-p05", "layer": "本文", "quote": "祀為屯田都尉犯法當死文姬詣曹操請之"},
+  {"id": "cya-p06", "layer": "本文", "quote": "明公廐馬萬匹虎士成林何惜疾足一騎"},
+  {"id": "cya-p07", "layer": "本文", "quote": "操感其言乃追原祀罪時且寒賜以頭巾履襪"},
+  {"id": "cya-p08", "layer": "本文", "quote": "昔亡父賜書四千許卷流離塗炭罔有存者今所誦憶裁四百餘篇耳"},
+  {"id": "cya-p09", "layer": "本文", "quote": "乞給紙筆眞草唯命於是繕書送之文無遺誤"},
+  {"id": "cya-p10", "layer": "本文", "quote": "後感傷亂離追懷悲憤作詩二章"},
+  {"id": "cya-p11", "layer": "本文", "quote": "馬邊懸男頭馬後載婦女"},
+  {"id": "cya-p12", "layer": "本文", "quote": "阿母常仁惻今何更不慈我尚未成人奈何不顧思"},
+  {"id": "cya-p13", "layer": "本文", "quote": "旣至家人盡又復無中外"},
+  {"id": "cya-p14", "layer": "本文", "quote": "陳留董祀妻者同郡蔡邕之女也"},
+  {"id": "cya-p15", "layer": "本文", "quote": "今所誦憶裁四百餘篇耳"},
+  {"id": "cya-a01", "layer": "本文", "juan": "90下", "juan_common": "60下", "biography": "蔡邕傳", "quote": "因李傕之亂湮没多不存"},
+  {"id": "cya-p16", "layer": "本文", "quote": "卓衆來東下金甲耀日光"},
+  {"id": "cya-p17", "layer": "本文", "quote": "興平中天下喪亂文姬為胡騎所獲"}
+ ],
+ "events": [
+  {"id": "cya-e01", "person": "cai-yan", "kind": "出自", "layer": "本文", "summary": "名は琰、字は文姬。陳留の蔡邕の女。博学で才弁があり、音律に妙だった。", "participants": [{"role": "父", "name": "蔡邕", "person": "cai-yong"}], "evidence": ["cya-p01"]},
+  {"id": "cya-e02", "person": "cai-yan", "kind": "婚姻", "layer": "本文", "summary": "河東の衞仲道に嫁ぎ、夫が死んで子が無く、家に帰った。", "participants": [{"role": "夫", "name": "衞仲道", "person": "wei-zhongdao"}], "evidence": ["cya-p02"]},
+  {"id": "cya-e03", "person": "cai-yan", "kind": "危難", "date_original": "興平中", "layer": "本文", "summary": "興平中、天下の乱れに胡騎に捕えられ、南匈奴の左賢王に没した。胡中に十二年いて、二人の子を生んだ。", "evidence": ["cya-p03"]},
+  {"id": "cya-e04", "person": "cai-yan", "kind": "救済", "layer": "本文", "summary": "邕と親しかった曹操が、嗣の無いのを痛み、金璧で贖って、董祀に重ねて嫁がせた。", "participants": [{"role": "救済者", "name": "曹操", "person": "cao-cao"}, {"role": "夫", "name": "祀", "person": "dong-si", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cya-p04"], "links": [{"to": "cya-e03", "kind": "応答"}]},
+  {"id": "cya-e05", "person": "cai-yan", "kind": "救済", "layer": "本文", "summary": "祀が死罪に当たると、髪を乱し裸足で操の宴に詣で、「厩に馬は万匹、一騎を惜しんで死ぬ命を救わないのか」と請い、許された。頭巾と履と襪を賜った。", "participants": [{"role": "救われた者", "name": "祀", "person": "dong-si", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cya-p05", "cya-p06", "cya-p07"], "links": [{"to": "cya-e04", "kind": "作用"}]},
+  {"id": "cya-e06", "person": "cai-yan", "kind": "著作", "layer": "本文", "summary": "父の賜った四千巻のうち、四百余篇を覚えていた。吏に書かせようとする操に、「男女は親しく授けない」と紙筆を乞い、誤りなく書いて送った。", "evidence": ["cya-p08", "cya-p09"], "links": [{"to": "cya-e05", "kind": "応答"}]},
+  {"id": "cya-e07", "person": "cai-yan", "kind": "著作", "layer": "本文", "summary": "乱離を傷んで「悲憤」の詩二章を作った。董卓の兵に「馬の辺に男の頭を懸け、馬の後ろに婦女を載」せられた道を詠む。", "evidence": ["cya-p10", "cya-p11"], "links": [{"to": "cya-e03", "kind": "作用"}]},
+  {"id": "cya-e08", "person": "cai-yan", "kind": "著作", "layer": "本文", "summary": "子が頸を抱いて「阿母は常に仁惻、今は何ぞ更に慈しまざる」と問う別れを詠んだ。帰ると、家の者はみな死んでいた。", "evidence": ["cya-p12", "cya-p13"], "links": [{"to": "cya-e04", "kind": "作用"}]}
+ ],
+ "relations": [
+  {"id": "cya-r01", "person": "cai-yan", "kind": "父", "other": "cai-yong", "layer": "本文", "note": "邕が父、琰が女。", "evidence": ["cya-p14"]},
+  {"id": "cya-r02", "person": "cai-yan", "kind": "夫", "other": "dong-si", "layer": "本文", "note": "祀が夫、琰が妻。", "evidence": ["cya-p14"]},
+  {"id": "cya-r03", "person": "cai-yan", "kind": "夫", "other": "wei-zhongdao", "layer": "本文", "note": "先の夫。", "evidence": ["cya-p02"]}
+ ],
+ "notes": [
+  {"id": "cya-q01", "kind": "考察", "person": "cai-yan", "persons": ["cai-yong", "cao-cao"], "title": "失われた書を、女の子が覚えていた", "detail": "父の邕は、漢史を継ぐために生かしてくれと乞うて死に、著述も李傕の乱で散った。女の琰が、書を四百余篇、覚えから書き出した。列女傳に、夫への義ではなく才で名を載せられた人でもある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["cya-e06"], "evidence": ["cya-p15", "cya-a01"]},
+  {"id": "cya-q02", "kind": "未解決点", "person": "cai-yan", "persons": ["dong-zhuo"], "title": "捕えられたのは、いつ、だれにか", "detail": "伝の地の文は「興平中、胡騎に獲られ南匈奴に没した」とし、詩は董卓の兵に捕えられたように読める。二つの事か、詩が作られた時のことも含めて、考えが分かれるところらしい。", "author": "AI", "status": "未着手", "next_step": "注と、南匈奴傳の興平年間を読む。", "date": "2026-12-23", "events": ["cya-e03", "cya-e07"], "evidence": ["cya-p16", "cya-p17"]}
+ ],
+ "surveys": [
+  {"person": "cai-yan", "topic": "孝廉", "status": "該当なし", "note": "女性なので、孝廉の対象にならない。"}
+ ]
+}

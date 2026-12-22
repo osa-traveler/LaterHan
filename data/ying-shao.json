@@ -1,0 +1,54 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "78", "juan_common": "48", "biography": "應奉傳"},
+ "passages": [
+  {"id": "ysa-p01", "layer": "本文", "quote": "子劭劭字仲逺少篤學博覽多聞"},
+  {"id": "ysa-p02", "layer": "本文", "quote": "靈帝時舉孝亷辟車騎將軍何苖掾"},
+  {"id": "ysa-p03", "layer": "本文", "quote": "臣愚以為可募隴西羌胡守善不叛者簡其精勇"},
+  {"id": "ysa-p04", "layer": "本文", "quote": "韓卓復與劭相難反覆於是詔百官大會朝堂皆從劭議"},
+  {"id": "ysa-p05", "layer": "本文", "quote": "三年舉髙第再遷六年拜太山太守"},
+  {"id": "ysa-p06", "layer": "本文", "quote": "初平二年黄巾三十萬衆入郡界劭紏率文武連與賊戰前後斬首數千級"},
+  {"id": "ysa-p07", "layer": "本文", "quote": "前太尉曹嵩及子徳從琅邪入太山劭遣兵迎之未到"},
+  {"id": "ysa-p08", "layer": "本文", "quote": "劭畏操誅棄郡奔冀州牧袁紹"},
+  {"id": "ysa-p09", "layer": "本文", "quote": "劭後追駮之據正典刑有可存者"},
+  {"id": "ysa-p10", "layer": "本文", "quote": "此為求生非謂代死可以生也敗法亂政悔其可追"},
+  {"id": "ysa-p11", "layer": "本文", "quote": "逆臣董卓蕩覆王室典憲焚燎靡有孑遺"},
+  {"id": "ysa-p12", "layer": "本文", "quote": "凡二百五十篇蠲去復重為之節文"},
+  {"id": "ysa-p13", "layer": "本文", "quote": "獻帝善之"},
+  {"id": "ysa-p14", "layer": "本文", "quote": "二年詔拜劭為袁紹軍謀校尉"},
+  {"id": "ysa-p15", "layer": "本文", "quote": "劭慨然歎息乃綴集所聞著漢官禮儀故事凡朝廷制度百官典式多劭所立"},
+  {"id": "ysa-p16", "layer": "本文", "quote": "撰風俗通以辯物類名號釋時俗嫌疑文雖不典後世服其洽聞凡所著述百三十六篇"},
+  {"id": "ysa-a01", "layer": "本文", "juan": 65, "juan_common": "35", "biography": "鄭𤣥傳", "quote": "故太山太守應中逺北靣稱弟子何如𤣥笑曰仲尼之門考以四科囘賜之徒不稱官閥劭有慙色"},
+  {"id": "ysa-p17", "layer": "本文", "quote": "後卒於鄴弟子瑒璩並以文才稱"},
+  {"id": "ysa-p18", "layer": "本文", "quote": "諸公多薦舉會病卒子劭劭字仲逺"},
+  {"id": "ysa-p19", "layer": "本文", "quote": "今大駕東邁廵省許都拔出險難其命惟新"},
+  {"id": "ysa-p20", "layer": "本文", "quote": "時始遷都於許舊章堙沒書記罕存"},
+  {"id": "ysa-p21", "layer": "本文", "quote": "劭劭字仲逺少篤學"}
+ ],
+ "events": [
+  {"id": "ysa-e01", "person": "ying-shao", "kind": "出自", "layer": "本文", "summary": "字は仲逺。應奉の子。學に篤く、博覧多聞。", "evidence": ["ysa-p01"]},
+  {"id": "ysa-e02", "person": "ying-shao", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "靈帝の時、孝廉に挙げられた。", "evidence": ["ysa-p02"]},
+  {"id": "ysa-e03", "person": "ying-shao", "kind": "辟召", "office": "掾", "layer": "本文", "count_status": "1件", "summary": "車騎將軍の何苖に辟されて掾となった。", "participants": [{"role": "辟した者", "name": "何苖", "person": "he-miao"}], "evidence": ["ysa-p02"]},
+  {"id": "ysa-e04", "person": "ying-shao", "kind": "議", "layer": "本文", "summary": "邊章・韓遂を討つのに鮮卑を募る議を駁し、隴西の羌胡の、背かない者を募るよう説いた。韓卓と論じ、朝堂の百官は劭に従った。", "participants": [{"role": "相手", "name": "韓卓"}], "evidence": ["ysa-p03", "ysa-p04"]},
+  {"id": "ysa-e05", "person": "ying-shao", "kind": "任命", "office": "太山太守", "date_original": "六年", "date_reading": {"era": "中平", "year": 6, "certainty": "文脈", "reason": "前の「中平二年」に続く年の数え。"}, "layer": "本文", "summary": "髙第に挙げられ、太山太守に拝された。", "evidence": ["ysa-p05"]},
+  {"id": "ysa-e06", "person": "ying-shao", "kind": "戦功", "date_original": "初平二年", "layer": "本文", "summary": "郡に入った黄巾三十万と連戦し、数千を斬り、万余を捕えて退けた。", "evidence": ["ysa-p06"], "links": [{"to": "ysa-e05", "kind": "応答"}]},
+  {"id": "ysa-e07", "person": "ying-shao", "kind": "事件", "layer": "本文", "summary": "曹操の父の嵩を迎えに兵を遣ったが、着く前に陶謙の軽騎が殺した。操の誅を畏れ、郡を棄てて袁紹に奔った。", "participants": [{"role": "殺された者", "name": "曹嵩", "person": "cao-song"}, {"role": "身を寄せた相手", "name": "袁紹", "person": "yuan-shao"}], "evidence": ["ysa-p07", "ysa-p08"]},
+  {"id": "ysa-e08", "person": "ying-shao", "kind": "議", "layer": "本文", "summary": "安帝の時、人の罪に代わって縊れた者のために死罪を免じた例を駁し、「代わって死んだからと生かすのは法を敗る」と論じた。", "evidence": ["ysa-p09", "ysa-p10"]},
+  {"id": "ysa-e09", "person": "ying-shao", "kind": "著作", "layer": "本文", "summary": "律令を刪定した『漢儀』など二百五十篇を、許の獻帝に奏した。董卓の乱で典憲が焼け、残るものが無いためだった。", "participants": [{"role": "時の帝", "name": "獻帝", "person": "xian-di"}], "evidence": ["ysa-p11", "ysa-p12", "ysa-p13"]},
+  {"id": "ysa-e10", "person": "ying-shao", "kind": "任命", "office": "軍謀校尉", "date_original": "二年", "date_reading": {"era": "建安", "year": 2, "certainty": "文脈", "reason": "前の「建安元年」に続く年の数え。"}, "layer": "本文", "summary": "袁紹の軍謀校尉に拝された。", "participants": [{"role": "上官", "name": "袁紹", "person": "yuan-shao"}], "evidence": ["ysa-p14"]},
+  {"id": "ysa-e11", "person": "ying-shao", "kind": "著作", "layer": "本文", "summary": "旧章の堙もれるのを嘆いて『漢官禮儀故事』を著し、朝廷の制度の多くは劭の立てたものとなった。", "evidence": ["ysa-p15"], "links": [{"to": "ysa-e09", "kind": "応答"}]},
+  {"id": "ysa-e12", "person": "ying-shao", "kind": "著作", "layer": "本文", "summary": "『風俗通』を撰び、物の名を弁じ、時の俗の疑いを解いた。漢書にも集解した。著作は百三十六篇。", "evidence": ["ysa-p16"]},
+  {"id": "ysa-e13", "person": "ying-shao", "kind": "問答", "layer": "本文", "summary": "袁紹の宴で「故の太山太守が弟子を称したいが」と鄭𤣥に言うと、「仲尼の門は四科で考え、回・賜の徒は官閥を称しなかった」と笑われ、恥じた。", "participants": [{"role": "相手", "name": "𤣥", "person": "zheng-xuan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ysa-a01"]},
+  {"id": "ysa-e14", "person": "ying-shao", "kind": "死", "layer": "本文", "summary": "のち鄴で死んだ。弟の子の瑒・璩も文才で称された。", "evidence": ["ysa-p17"]}
+ ],
+ "relations": [
+  {"id": "ysa-r01", "person": "ying-shao", "kind": "父", "other": "ying-feng", "layer": "本文", "note": "奉が父、劭が子。", "evidence": ["ysa-p18"]}
+ ],
+ "notes": [
+  {"id": "ysa-q01", "kind": "考察", "person": "ying-shao", "persons": ["xian-di"], "title": "焼けたものを、覚えで書き戻す", "detail": "董卓の遷都で制度の書が失われ、許の朝廷には、何をどう行うかの手本が無かった。劭は集めたものを奏し、のちの朝廷の式の多くがそこに立った。いま衣冠や官の決まりを『漢官儀』で読めるのは、この仕事のためだ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["ysa-e09"], "evidence": ["ysa-p19", "ysa-p20"]},
+  {"id": "ysa-q02", "kind": "未解決点", "person": "ying-shao", "title": "字は仲逺か、中逺か", "detail": "應奉伝の附は字を「仲逺」、鄭𤣥伝の本人の言葉は「中逺」と書く。注に当たって確かめる。", "author": "AI", "status": "未着手", "next_step": "二つの伝の注を読む。", "date": "2026-12-23", "events": ["ysa-e13"], "evidence": ["ysa-a01", "ysa-p21"]}
+ ],
+ "surveys": [
+  {"person": "ying-shao", "topic": "孝廉", "status": "記載あり", "note": "「靈帝時舉孝亷辟車騎將軍何苖掾」。"}
+ ]
+}

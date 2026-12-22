@@ -1,0 +1,48 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "61", "juan_common": "31", "biography": "陸康傳"},
+ "passages": [
+  {"id": "lkg-p01", "layer": "本文", "quote": "陸康字季寜呉郡呉人也祖父續在獨行傳父襃有志操連徵不至"},
+  {"id": "lkg-p02", "layer": "本文", "quote": "康少仕郡以義烈稱刺史臧旻舉為茂才"},
+  {"id": "lkg-p03", "layer": "本文", "quote": "除髙城令縣在邉垂舊制令户一人具弓弩以備不虞不得行來"},
+  {"id": "lkg-p04", "layer": "本文", "quote": "康至皆罷遣百姓大悅以恩信為治寇盗亦息"},
+  {"id": "lkg-p05", "layer": "本文", "quote": "光和元年遷武陵太守轉守桂陽樂安二郡所在稱之"},
+  {"id": "lkg-p06", "layer": "本文", "quote": "時靈帝欲鑄銅人而國用不足乃詔調民田畝斂十錢"},
+  {"id": "lkg-p07", "layer": "本文", "quote": "豈有聚奪民物以營無用之銅人"},
+  {"id": "lkg-p08", "layer": "本文", "quote": "内倖因此譖康援引亡國以譬聖明大不敬檻車徵詣廷尉侍御史劉岱典考其事岱為表陳解釋"},
+  {"id": "lkg-p09", "layer": "本文", "quote": "㑹廬江賊黄穰等與江夏蠻連結十餘萬人攻没四縣拜康廬江太守康申明賞罰擊破穰等"},
+  {"id": "lkg-p10", "layer": "本文", "quote": "康蒙險遣孝廉計吏奉貢朝廷詔書䇿勞加忠義將軍秩中二千石"},
+  {"id": "lkg-p11", "layer": "本文", "quote": "時袁術屯兵夀春部曲飢餓遣使求委輸兵甲康以其叛逆閉門不通"},
+  {"id": "lkg-p12", "layer": "本文", "quote": "術大怒遣其將孫䇿攻康圍城數重"},
+  {"id": "lkg-p13", "layer": "本文", "quote": "吏士有先受休假者皆遁伏還赴暮夜緣城而入受敵二年城陷"},
+  {"id": "lkg-p14", "layer": "本文", "quote": "月餘發病卒年七十宗族百餘人遭離飢戹死者將半"},
+  {"id": "lkg-p15", "layer": "本文", "quote": "㓜年曾謁袁術懐橘墮地者也有名稱"},
+  {"id": "lkg-p16", "layer": "本文", "quote": "少子績仕吳為鬱林太守博學善政見稱當時"},
+  {"id": "lkg-p17", "layer": "本文", "quote": "少子績仕吳為鬱林太守博學善政"},
+  {"id": "lkg-p18", "layer": "本文", "quote": "刺史臧旻舉為茂才"},
+  {"id": "lkg-p19", "layer": "本文", "quote": "少子績仕吳為鬱林太守"}
+ ],
+ "events": [
+  {"id": "lkg-e01", "person": "lu-kang", "kind": "出自", "layer": "本文", "summary": "字は季寜、呉郡呉の人。祖父の續は獨行傳に、父の襃は徴されて行かなかった。", "evidence": ["lkg-p01"]},
+  {"id": "lkg-e02", "person": "lu-kang", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "刺史の臧旻が茂才に挙げた。", "participants": [{"role": "推薦者", "name": "臧旻", "person": "zang-min"}], "evidence": ["lkg-p02"], "links": [{"to": "lkg-e03", "kind": "経路"}]},
+  {"id": "lkg-e03", "person": "lu-kang", "kind": "任命", "office": "髙城令", "layer": "本文", "summary": "辺の髙城令。戸ごとに弓弩を備え、長吏が替わるたび城を修める習いを罷め、民は悦んだ。", "evidence": ["lkg-p03", "lkg-p04"]},
+  {"id": "lkg-e04", "person": "lu-kang", "kind": "任命", "office": "武陵太守・桂陽太守・樂安太守", "date_original": "光和元年", "layer": "本文", "summary": "武陵太守、のち桂陽・樂安の太守。", "evidence": ["lkg-p05"]},
+  {"id": "lkg-e05", "person": "lu-kang", "kind": "上疏", "layer": "本文", "summary": "靈帝が銅人を鋳るため田の畝ごとに十銭を取ると、「民の物を奪って無用の銅人を営む」と諫めた。", "participants": [{"role": "諫められた者", "name": "靈帝", "person": "ling-di"}], "evidence": ["lkg-p06", "lkg-p07"]},
+  {"id": "lkg-e06", "person": "lu-kang", "kind": "下獄", "layer": "本文", "summary": "亡国を引いて聖明を譬えたと譖られ、檻車で廷尉に送られ、劉岱の弁明で免れて郷里に帰った。", "participants": [{"role": "救済者", "name": "劉岱", "person": "liu-dai"}], "evidence": ["lkg-p08"], "links": [{"to": "lkg-e05", "kind": "応答"}]},
+  {"id": "lkg-e07", "person": "lu-kang", "kind": "戦功", "office": "廬江太守", "layer": "本文", "summary": "廬江太守となり、十余万の黄穰らを破った。孫の尚が郎中に拝された。", "participants": [{"role": "敗れた者", "name": "黄穰", "person": "huang-rang"}], "evidence": ["lkg-p09"]},
+  {"id": "lkg-e08", "person": "lu-kang", "kind": "事績", "layer": "本文", "summary": "天下の乱れに、険しい道を孝廉と計吏に貢がせ、忠義將軍を加えられた。", "evidence": ["lkg-p10"]},
+  {"id": "lkg-e09", "person": "lu-kang", "kind": "謝絶", "layer": "本文", "summary": "袁術が兵糧と甲を求めたが、叛逆として門を閉じた。", "participants": [{"role": "相手", "name": "袁術", "person": "yuan-shu"}], "evidence": ["lkg-p11"]},
+  {"id": "lkg-e10", "person": "lu-kang", "kind": "敗北", "layer": "本文", "summary": "術が孫策に攻めさせ、二年守った。休みで出ていた吏士も夜に城壁を伝って戻った。", "participants": [{"role": "攻めた者", "name": "孫䇿", "person": "sun-ce"}, {"role": "命令者", "name": "術", "person": "yuan-shu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lkg-p12", "lkg-p13"], "links": [{"to": "lkg-e09", "kind": "応答"}]},
+  {"id": "lkg-e11", "person": "lu-kang", "kind": "死", "layer": "本文", "summary": "城が落ちて一月余りで病死した。七十歳。宗族百余人の半ばが飢えて死んだ。", "evidence": ["lkg-p14"], "links": [{"to": "lkg-e10", "kind": "作用"}]},
+  {"id": "lkg-e12", "person": "lu-kang", "kind": "逸話", "layer": "本文", "summary": "子の績は、幼いとき袁術に会って、橘を懐から落とした。のち呉の鬱林太守。", "participants": [{"role": "子", "name": "績", "person": "lu-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "袁術", "person": "yuan-shu"}], "evidence": ["lkg-p15", "lkg-p16"]}
+ ],
+ "relations": [
+  {"id": "lkg-r01", "person": "lu-kang", "kind": "子", "other": "lu-ji", "layer": "本文", "note": "康が父、績が子。", "evidence": ["lkg-p17"]}
+ ],
+ "notes": [
+  {"id": "lkg-q01", "kind": "考察", "person": "lu-kang", "persons": ["zang-min", "sun-ce", "lu-ji"], "title": "臧旻と臧洪、陸康と孫策", "detail": "康を茂才に挙げた臧旻は、臧洪の父。城を落とした孫策の呉に、康の子の績が仕えた。二つの伝をまたいで、挙げた家と、滅ぼした家の、その後が見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lkg-e10"], "evidence": ["lkg-p18", "lkg-p19"]}
+ ],
+ "surveys": [
+  {"person": "lu-kang", "topic": "孝廉", "status": "記載なし", "note": "陸康伝を終わりまで読んだ。本人は茂才。孝廉は、康が朝廷に遣わした使いとして出る。"}
+ ]
+}

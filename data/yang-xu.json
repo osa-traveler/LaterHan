@@ -1,0 +1,44 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "61", "juan_common": "31", "biography": "羊續傅"},
+ "passages": [
+  {"id": "yxu-p01", "layer": "本文", "quote": "羊續字興祖太山平陽人也其先七世二千石卿校"},
+  {"id": "yxu-p02", "layer": "本文", "quote": "續以忠臣子孫拜郎中"},
+  {"id": "yxu-p03", "layer": "本文", "quote": "去官後辟大將軍竇武府及武敗坐黨事禁錮十餘年幽居守静"},
+  {"id": "yxu-p04", "layer": "本文", "quote": "及黨禁解復辟太尉府四遷為廬江太守"},
+  {"id": "yxu-p05", "layer": "本文", "quote": "續發縣中男子二十以上皆持兵勒陳其小弱者悉使負水灌火"},
+  {"id": "yxu-p06", "layer": "本文", "quote": "原為平民賦與佃器使就農業"},
+  {"id": "yxu-p07", "layer": "本文", "quote": "中平三年江夏兵趙慈反叛殺南陽太守秦頡"},
+  {"id": "yxu-p08", "layer": "本文", "quote": "當入郡界乃羸服間行侍童子一人觀厯縣邑採問風謡然後乃進"},
+  {"id": "yxu-p09", "layer": "本文", "quote": "乃發兵與荆州刺史王敏共擊慈斬之獲首五千餘級"},
+  {"id": "yxu-p10", "layer": "本文", "quote": "府丞嘗獻其生魚續受而懸於庭丞後又進之續乃出前所懸者以杜其意"},
+  {"id": "yxu-p11", "layer": "本文", "quote": "續妻後與子祕俱詣郡舍續閉門不内"},
+  {"id": "yxu-p12", "layer": "本文", "quote": "吾自奉若此何以資爾母乎使與母俱歸"},
+  {"id": "yxu-p13", "layer": "本文", "quote": "時拜三公者皆輸東園禮錢千萬令中使督之名為左騶"},
+  {"id": "yxu-p14", "layer": "本文", "quote": "臣之所資唯斯而已左騶白之帝不悦以此故不豋公位"},
+  {"id": "yxu-p15", "layer": "本文", "quote": "㑹病卒時年四十八遺言薄歛不受賵遺舊典二千石卒官賻百萬府丞焦儉遵續先意一無所受"},
+  {"id": "yxu-p16", "layer": "本文", "quote": "續受而懸於庭丞後又進之續乃出前所懸者以杜其意"},
+  {"id": "yxu-p17", "layer": "本文", "quote": "顧敕祕曰吾自奉若此何以資爾母乎"},
+  {"id": "yxu-p18", "layer": "本文", "quote": "時拜三公者皆輸東園禮錢千萬令中使督之名為左騶其所之往輒迎致禮敬"}
+ ],
+ "events": [
+  {"id": "yxu-e01", "person": "yang-xu", "kind": "出自", "layer": "本文", "summary": "字は興祖、太山平陽の人。先祖は七代、二千石か卿校。", "evidence": ["yxu-p01"]},
+  {"id": "yxu-e02", "person": "yang-xu", "kind": "恩蔭", "office": "郎中", "layer": "本文", "summary": "忠臣の子孫として郎中に拝された。", "evidence": ["yxu-p02"]},
+  {"id": "yxu-e03", "person": "yang-xu", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "竇武の府に辟されたが、武が敗れて党事に坐し、十余年禁錮された。", "participants": [{"role": "辟した者", "name": "竇武", "person": "dou-wu"}], "evidence": ["yxu-p03"]},
+  {"id": "yxu-e04", "person": "yang-xu", "kind": "任命", "office": "廬江太守", "layer": "本文", "summary": "党禁が解け、太尉府に辟され、四遷して廬江太守。", "evidence": ["yxu-p04"], "links": [{"to": "yxu-e03", "kind": "応答"}]},
+  {"id": "yxu-e05", "person": "yang-xu", "kind": "戦功", "layer": "本文", "summary": "舒を焼く黄巾に、二十以上の男を兵とし、弱い者に水を負わせて、破った。余党は平民に戻し、農具を与えた。", "evidence": ["yxu-p05", "yxu-p06"]},
+  {"id": "yxu-e06", "person": "yang-xu", "kind": "任命", "office": "南陽太守", "date_original": "中平三年", "layer": "本文", "summary": "趙慈が南陽太守の秦頡を殺し、續が南陽太守となった。破れた服で童子一人を連れて縣を巡り、令長と民の善悪をすべて知ってから入った。", "participants": [{"role": "前任者", "name": "秦頡", "person": "qin-jie"}, {"role": "討たれる者", "name": "趙慈", "person": "zhao-ci"}], "evidence": ["yxu-p07", "yxu-p08"]},
+  {"id": "yxu-e07", "person": "yang-xu", "kind": "戦功", "layer": "本文", "summary": "荆州刺史の王敏と趙慈を撃って斬った。", "participants": [{"role": "殺された者", "name": "慈", "person": "zhao-ci", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yxu-p09"], "links": [{"to": "yxu-e06", "kind": "応答"}]},
+  {"id": "yxu-e08", "person": "yang-xu", "kind": "逸話", "layer": "本文", "summary": "府丞の献じた生魚を庭に懸け、また進められると、懸けた魚を出して見せた。", "evidence": ["yxu-p10"]},
+  {"id": "yxu-e09", "person": "yang-xu", "kind": "逸話", "layer": "本文", "summary": "妻が子の祕と来ると、門を閉じて入れなかった。蓄えは布の夜具と破れた肌着、塩と麦が数斛だけで、「これで母を養えるか」と帰した。", "evidence": ["yxu-p11", "yxu-p12"]},
+  {"id": "yxu-e10", "person": "yang-xu", "kind": "謝絶", "layer": "本文", "summary": "靈帝が太尉にしようとしたが、三公は東園の礼銭千万を納める習いだった。單席に坐らせ、綿入れを挙げて「臣の資はこれだけ」と示し、登れなかった。", "evidence": ["yxu-p13", "yxu-p14"], "links": [{"to": "yxu-e09", "kind": "作用"}]},
+  {"id": "yxu-e11", "person": "yang-xu", "kind": "死", "layer": "本文", "summary": "太常に徴されて行く前に病死した。四十八歳。二千石の賻の百万を受けるなと遺言し、詔でほめられた。", "evidence": ["yxu-p15"]}
+ ],
+ "notes": [
+  {"id": "yxu-q01", "kind": "考察", "person": "yang-xu", "title": "「懸魚」は、断り方の話", "detail": "受け取って懸けておき、次に来たときに見せる。叱りもせず、突き返しもせず、もう持って来られなくする。妻子への断り方も、理屈でなく、蓄えを見せるだけだった。清廉の話が、どちらも「物を見せる」形になっている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["yxu-e08", "yxu-e09"], "evidence": ["yxu-p16", "yxu-p17"]},
+  {"id": "yxu-q02", "kind": "考察", "person": "yang-xu", "persons": ["ling-di"], "title": "公の位に値がついていた", "detail": "太尉になるには千万の銭が要り、督促の使者まで決まっていた。清いから登れなかった、という形で、売官の仕組みが細かく書き残されている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["yxu-p18"]}
+ ],
+ "surveys": [
+  {"person": "yang-xu", "topic": "孝廉", "status": "記載なし", "note": "羊續伝を終わりまで読んだ。忠臣の子孫として郎中。孝廉の記事は無い。"}
+ ]
+}

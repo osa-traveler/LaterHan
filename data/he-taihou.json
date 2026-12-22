@@ -1,0 +1,52 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10下", "juan_common": "10下", "biography": "何皇后紀"},
+ "passages": [
+  {"id": "hth-p01", "layer": "本文", "quote": "靈思何皇后諱某南陽宛人家夲屠者以選入掖庭長七尺一寸"},
+  {"id": "hth-p02", "layer": "本文", "quote": "生皇子辯養於史道人家號曰史侯拜后為貴人甚有寵幸性彊忌後宫莫不震懾光和三年立為皇后"},
+  {"id": "hth-p03", "layer": "本文", "quote": "明年追號后父眞為車騎将軍舞陽宣徳侯因封后母興為舞陽君"},
+  {"id": "hth-p04", "layer": "本文", "quote": "時王羙人任娠畏后乃服藥欲除之而胎安不動"},
+  {"id": "hth-p05", "layer": "本文", "quote": "四年生皇子協后遂酖殺羙人帝大怒欲廢后諸宦官固請得止"},
+  {"id": "hth-p06", "layer": "本文", "quote": "中平六年帝崩皇子辯即位尊后為皇太后太后臨朝"},
+  {"id": "hth-p07", "layer": "本文", "quote": "后兄大将軍進欲誅宦官反為所害舞陽君亦為亂兵所殺"},
+  {"id": "hth-p08", "layer": "本文", "quote": "扶𢎞農王下殿北面稱臣太后鯁涕羣臣含悲莫敢言"},
+  {"id": "hth-p09", "layer": "本文", "quote": "董卓又議太后踧廹永樂宫至令憂死逆婦姑之禮乃遷於永安宫因進酖弑而崩"},
+  {"id": "hth-p10", "layer": "本文", "quote": "使郎中令李儒進酖曰服此藥可以辟惡"},
+  {"id": "hth-p11", "layer": "本文", "quote": "天道易兮我何艱棄萬乘兮退守蕃"},
+  {"id": "hth-p12", "layer": "本文", "quote": "遂飲藥而死時年十八"},
+  {"id": "hth-p13", "layer": "本文", "quote": "唐姬潁川人也王薨歸鄉里"},
+  {"id": "hth-p14", "layer": "本文", "quote": "傕因欲妻之固不聽而終不自名尚書賈詡知之以状白獻帝"},
+  {"id": "hth-p15", "layer": "本文", "quote": "當謁二祖廟欲齋輒有變故如此者數竟不克時有識之士心獨怪之後遂因何氏傾沒漢祚焉"},
+  {"id": "hth-p16", "layer": "本文", "quote": "后兄大将軍進欲誅宦官反為所害"},
+  {"id": "hth-p17", "layer": "本文", "quote": "生皇子辯養於史道人家號曰史侯"},
+  {"id": "hth-p18", "layer": "本文", "quote": "明年追號后父眞為車騎将軍"},
+  {"id": "hth-p19", "layer": "本文", "quote": "帝大怒欲廢后諸宦官固請得止"},
+  {"id": "hth-p20", "layer": "本文", "quote": "遂廢少帝為𢎞農王而立協是為獻帝"},
+  {"id": "hth-p21", "layer": "本文", "quote": "董卓又議太后踧廹永樂宫至令憂死逆婦姑之禮"}
+ ],
+ "events": [
+  {"id": "hth-e01", "person": "he-taihou", "kind": "出自", "layer": "本文", "summary": "南陽宛の人。家はもと屠者。身の丈七尺一寸。", "evidence": ["hth-p01"]},
+  {"id": "hth-e02", "person": "he-taihou", "kind": "婚姻", "date_original": "光和三年", "layer": "本文", "summary": "皇子の辯を生み、貴人となって寵された。性は強く忌み、後宮はみな震えた。光和三年に皇后に立った。", "participants": [{"role": "子", "name": "辯", "person": "shao-di-bian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hth-p02"]},
+  {"id": "hth-e03", "person": "he-taihou", "kind": "封爵", "layer": "本文", "summary": "父の眞に車騎將軍・舞陽宣德侯を追号し、母を舞陽君に封じた。", "participants": [{"role": "封じられた者", "name": "舞陽君", "person": "wuyang-jun"}], "evidence": ["hth-p03"], "links": [{"to": "hth-e02", "kind": "応答"}]},
+  {"id": "hth-e04", "person": "he-taihou", "kind": "暴虐", "layer": "本文", "summary": "王美人は后を畏れて胎を下そうとしたが動かず、協を生んだ。后は美人を酖殺し、帝は廃そうとしたが、宦官たちが請うて止めた。", "participants": [{"role": "殺された者", "name": "王羙人", "person": "wang-meiren"}, {"role": "怒った帝", "name": "帝", "person": "ling-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hth-p04", "hth-p05"]},
+  {"id": "hth-e05", "person": "he-taihou", "kind": "参政", "date_original": "中平六年", "layer": "本文", "summary": "靈帝が崩じ、辯が即位して、太后として臨朝した。", "participants": [{"role": "子", "name": "辯", "person": "shao-di-bian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hth-p06"]},
+  {"id": "hth-e06", "person": "he-taihou", "kind": "家族の被害", "layer": "本文", "summary": "兄の進が宦官を誅そうとして害され、母の舞陽君も乱兵に殺された。", "participants": [{"role": "兄", "name": "進", "person": "he-jin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hth-p07"], "links": [{"to": "hth-e05", "kind": "作用"}]},
+  {"id": "hth-e07", "person": "he-taihou", "kind": "侮辱", "layer": "本文", "summary": "董卓が少帝を廃し、王として殿を下らせて協に臣と称させた。太后は咽び泣き、群臣は悲しみを含んで言う者が無かった。", "evidence": ["hth-p08"]},
+  {"id": "hth-e08", "person": "he-taihou", "kind": "死", "layer": "本文", "summary": "卓は「永樂宮を追い詰めて死なせた」と議し、永安宮に遷して酖を進め、弑した。喪とはせず、百官は白衣で会した。", "participants": [{"role": "殺した者", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["hth-p09"], "links": [{"to": "hth-e07", "kind": "作用"}, {"to": "hth-e04", "kind": "作用"}]},
+  {"id": "hth-e09", "person": "he-taihou", "kind": "家族の被害", "layer": "本文", "summary": "翌年、卓は李儒に𢎞農王へ酖を進めさせた。王は唐姬と別れの宴をし、「天道易り、我何ぞ艱める」と歌って死んだ。十八歳。", "participants": [{"role": "殺した者", "name": "李儒", "person": "li-ru"}], "evidence": ["hth-p10", "hth-p11", "hth-p12"], "links": [{"to": "hth-e08", "kind": "応答"}]},
+  {"id": "hth-e10", "person": "he-taihou", "kind": "逸話", "layer": "本文", "summary": "唐姬は、嫁がせようとする父にも、捕えた李傕にも従わず、名も言わなかった。賈詡が獻帝に告げ、𢎞農王妃とされた。", "participants": [{"role": "評された者", "name": "唐姬", "person": "tang-ji"}, {"role": "知らせた者", "name": "賈詡", "person": "jia-xu"}], "evidence": ["hth-p13", "hth-p14"], "links": [{"to": "hth-e09", "kind": "応答"}]},
+  {"id": "hth-e11", "person": "he-taihou", "kind": "人物評", "layer": "本文", "summary": "立って二祖の廟に謁しようとするたび変があり、果たせなかった。識者は怪しみ、のち何氏のために漢の祚が傾いたと書かれる。", "evidence": ["hth-p15"]}
+ ],
+ "relations": [
+  {"id": "hth-r01", "person": "he-taihou", "kind": "兄", "other": "he-jin", "layer": "本文", "note": "進が兄、后が妹。", "evidence": ["hth-p16"]},
+  {"id": "hth-r02", "person": "he-taihou", "kind": "子", "other": "shao-di-bian", "layer": "本文", "note": "后が母、辯が子。", "evidence": ["hth-p17"]},
+  {"id": "hth-r03", "person": "he-taihou", "kind": "父", "other": "he-zhen-fu", "layer": "本文", "note": "眞が父、后が女。", "evidence": ["hth-p18"]}
+ ],
+ "notes": [
+  {"id": "hth-q01", "kind": "考察", "person": "he-taihou", "persons": ["he-jin", "xian-di", "zhang-rang"], "title": "宦官に助けられた后が、宦官を守る", "detail": "王美人を殺して廃されかけた后を救ったのは、宦官だった。のちに何進が宦官を除こうとしたとき、太后が許さなかった（何進伝）ことの、前の借りになっている。その美人の子が、董卓に選ばれて帝になる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["hth-e04", "hth-e05", "hth-e07"], "evidence": ["hth-p19", "hth-p20"]},
+  {"id": "hth-q02", "kind": "考察", "person": "he-taihou", "persons": ["dong-zhuo", "dong-taihou"], "title": "卓の言い分は、孝だった", "detail": "卓は、姑の董太后を憂死させたことを、婦姑の礼に逆らうとして太后を殺した。帝を廃し母を殺す理由に、礼が使われている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["hth-e08"], "evidence": ["hth-p21"]}
+ ],
+ "surveys": [
+  {"person": "he-taihou", "topic": "孝廉", "status": "該当なし", "note": "女性なので、孝廉の対象にならない。"}
+ ]
+}

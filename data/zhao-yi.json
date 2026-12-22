@@ -1,0 +1,44 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110下", "juan_common": "80下", "biography": "趙壹傳"},
+ "passages": [
+  {"id": "zyi-p01", "layer": "本文", "quote": "趙壹字元叔漢陽西縣人也"},
+  {"id": "zyi-p02", "layer": "本文", "quote": "體貎魁梧身長九尺美須豪眉望之甚偉"},
+  {"id": "zyi-p03", "layer": "本文", "quote": "恃才倨傲為鄉黨所擯乃作解擯後屢抵罪㡬至死友人救得免"},
+  {"id": "zyi-p04", "layer": "本文", "quote": "余畏禁不敢班班顯言竊為窮鳥賦一篇"},
+  {"id": "zyi-p05", "layer": "本文", "quote": "又作刺世疾邪賦以舒其怨憤"},
+  {"id": "zyi-p06", "layer": "本文", "quote": "文籍雖滿腹不如一囊錢"},
+  {"id": "zyi-p07", "layer": "本文", "quote": "光和元年舉郡上計到京師"},
+  {"id": "zyi-p08", "layer": "本文", "quote": "壹獨長揖而已逄望而異之"},
+  {"id": "zyi-p09", "layer": "本文", "quote": "昔酈食其長揖漢王今揖三公何遽怪哉逄則斂祍下堂執其手延置上坐"},
+  {"id": "zyi-p10", "layer": "本文", "quote": "往造河南尹羊陟不得見"},
+  {"id": "zyi-p11", "layer": "本文", "quote": "因舉聲哭門下皆驚奔入滿側陟知其非常人乃起延與語大竒之"},
+  {"id": "zyi-p12", "layer": "本文", "quote": "良璞不剖必有泣血以相明者矣陟乃與袁逄共稱薦之名動京師"},
+  {"id": "zyi-p13", "layer": "本文", "quote": "西還道經𢎞農過候太守皇甫規門者不即通壹遂遁去"},
+  {"id": "zyi-p14", "layer": "本文", "quote": "豈悟君子自生怠倦"},
+  {"id": "zyi-p15", "layer": "本文", "quote": "遂去不顧州郡爭致禮命十辟公府並不就終於家"},
+  {"id": "zyi-p16", "layer": "本文", "quote": "使善相者相壹云仕不過郡吏竟如其言"},
+  {"id": "zyi-p17", "layer": "本文", "quote": "時諸計吏多盛飾車馬帷幙而壹獨柴車草屏露宿其傍"},
+  {"id": "zyi-p18", "layer": "本文", "quote": "順風激靡草富貴者稱賢"}
+ ],
+ "events": [
+  {"id": "zyi-e01", "person": "zhao-yi", "kind": "出自", "layer": "本文", "summary": "字は元叔、漢陽西縣の人。", "evidence": ["zyi-p01"]},
+  {"id": "zyi-e02", "person": "zhao-yi", "kind": "容貌", "layer": "本文", "summary": "身の丈九尺、美しい鬚と豪い眉。見るからに偉かった。", "evidence": ["zyi-p02"]},
+  {"id": "zyi-e03", "person": "zhao-yi", "kind": "境遇", "layer": "本文", "summary": "才を恃んで倨り、郷党に退けられた。たびたび罪に当たって死にかけ、友に救われた。", "evidence": ["zyi-p03"]},
+  {"id": "zyi-e04", "person": "zhao-yi", "kind": "著作", "layer": "本文", "summary": "恩を謝して「窮鳥賦」を作り、網と機と弓に囲まれた鳥に身を譬えた。", "evidence": ["zyi-p04"], "links": [{"to": "zyi-e03", "kind": "応答"}]},
+  {"id": "zyi-e05", "person": "zhao-yi", "kind": "著作", "layer": "本文", "summary": "「刺世疾邪賦」で怨みを述べた。「文籍腹に滿つと雖も、一囊の錢に如かず」。", "evidence": ["zyi-p05", "zyi-p06"]},
+  {"id": "zyi-e06", "person": "zhao-yi", "kind": "推薦", "category": "上計", "date_original": "光和元年", "layer": "本文", "count_status": "1件", "summary": "郡の上計に挙げられて京師に行った。", "note": "郡の会計の使い。孝廉ではない。", "evidence": ["zyi-p07"]},
+  {"id": "zyi-e07", "person": "zhao-yi", "kind": "問答", "layer": "本文", "summary": "数百の計吏が伏すなか、司徒の袁逄に一人で長揖した。「酈食其は漢王に長揖した。三公に揖して、なぜ怪しむ」。逄は手を取って上座に延いた。", "participants": [{"role": "評価者", "name": "逄", "person": "yuan-feng", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zyi-p08", "zyi-p09"]},
+  {"id": "zyi-e08", "person": "zhao-yi", "kind": "発見", "layer": "本文", "summary": "寝ている河南尹の羊陟の堂に上がりこみ、「お会いできるところで忽然とは」と声を挙げて哭し、陟は常人でないと知った。", "participants": [{"role": "発見者", "name": "羊陟", "person": "yang-zhi"}], "evidence": ["zyi-p10", "zyi-p11"]},
+  {"id": "zyi-e09", "person": "zhao-yi", "kind": "評価", "layer": "本文", "summary": "露宿する柴車の傍に陟が坐り、日暮れまで語った。「良璞剖かれざれば、必ず泣血して明らかにする者あり」。袁逄とともに薦め、名は京師を動かした。", "participants": [{"role": "評価者", "name": "袁逄", "person": "yuan-feng"}], "evidence": ["zyi-p12"], "links": [{"to": "zyi-e08", "kind": "応答"}, {"to": "zyi-e07", "kind": "応答"}]},
+  {"id": "zyi-e10", "person": "zhao-yi", "kind": "書", "layer": "本文", "summary": "帰りに皇甫規を訪ね、門が通さず去った。規が驚いて追って詫びたが、「君子は自ら怠倦を生ず」と返し、顧みず去った。", "participants": [{"role": "相手", "name": "皇甫規", "person": "huangfu-gui"}], "evidence": ["zyi-p13", "zyi-p14"]},
+  {"id": "zyi-e11", "person": "zhao-yi", "kind": "辞退", "layer": "本文", "summary": "州郡が争って礼を致し、公府に十たび辟されたが、みな就かず、家で終わった。", "evidence": ["zyi-p15"]},
+  {"id": "zyi-e12", "person": "zhao-yi", "kind": "人物評", "layer": "本文", "summary": "相を見る者が「仕えて郡吏を過ぎず」と言い、そのとおりになった。", "evidence": ["zyi-p16"]}
+ ],
+ "notes": [
+  {"id": "zyi-q01", "kind": "考察", "person": "zhao-yi", "persons": ["yang-zhi", "yuan-feng"], "title": "名の作り方を、逆手に取る", "detail": "計吏が車と幕を飾るなか、柴車で露宿し、長揖し、哭した。どれも目を引く仕方で、二人の大官の評で名が立った。それでいて十の辟には応じない。賦の「富貴の者は賢と稱せらる」と、名声の仕組みへの怒りがつながっている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zyi-e07", "zyi-e08"], "evidence": ["zyi-p17", "zyi-p18"]}
+ ],
+ "surveys": [
+  {"person": "zhao-yi", "topic": "孝廉", "status": "記載なし", "note": "趙壹伝を終わりまで読んだ。挙げられたのは郡の上計。公府の辟は断った。孝廉の記事は無い。"}
+ ]
+}

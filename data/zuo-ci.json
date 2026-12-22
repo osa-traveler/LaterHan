@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "左慈傳"},
+ "passages": [
+  {"id": "zci-p01", "layer": "本文", "quote": "左慈字元放廬江人也少有神道"},
+  {"id": "zci-p02", "layer": "本文", "quote": "因求銅盤貯水以竹竿餌釣於盤中須臾引一鱸魚出"},
+  {"id": "zci-p03", "layer": "本文", "quote": "復引出皆長三尺餘生鮮可愛"},
+  {"id": "zci-p04", "layer": "本文", "quote": "操恐其近即所取因曰吾前遣人到蜀買錦可過勅使者増市二端"},
+  {"id": "zci-p05", "layer": "本文", "quote": "驗問増錦之狀及時日早晚若符契焉"},
+  {"id": "zci-p06", "layer": "本文", "quote": "慈乃為齎酒一升脯一斤手自斟酌百官莫不醉飽"},
+  {"id": "zci-p07", "layer": "本文", "quote": "行視諸罏悉亡其酒脯矣"},
+  {"id": "zci-p08", "layer": "本文", "quote": "慈乃郤入壁中霍然不知所在"},
+  {"id": "zci-p09", "layer": "本文", "quote": "市人皆變形與慈同莫知誰是"},
+  {"id": "zci-p10", "layer": "本文", "quote": "本試君術耳忽有一老羝屈前兩膝人立而言曰遽如許"},
+  {"id": "zci-p11", "layer": "本文", "quote": "而羣羊數百皆變為羝並屈前膝人立云遽如許遂莫知所取焉"},
+  {"id": "zci-a01", "layer": "本文", "juan": "112下", "juan_common": "82下", "biography": "華佗傳", "quote": "漢世異術之士甚衆雖云不經而亦有不可誣故簡其美者列于傳末"}
+ ],
+ "events": [
+  {"id": "zci-e01", "person": "zuo-ci", "kind": "出自", "layer": "本文", "summary": "字は元放、廬江の人。若くして神道があった。", "evidence": ["zci-p01"]},
+  {"id": "zci-e02", "person": "zuo-ci", "kind": "逸話", "layer": "本文", "summary": "曹操の宴で、銅の盤の水に釣り糸を垂れ、吳の松江の鱸を引き出した。もう一尾も、三尺余りのを出した。", "evidence": ["zci-p02", "zci-p03"]},
+  {"id": "zci-e03", "person": "zuo-ci", "kind": "逸話", "layer": "本文", "summary": "蜀の生姜も取ってきた。操が、蜀で錦を買う使いに二端増やせと伝えさせると、のち使いの言う日と時が合った。", "participants": [{"role": "相手", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zci-p04", "zci-p05"]},
+  {"id": "zci-e04", "person": "zuo-ci", "kind": "逸話", "layer": "本文", "summary": "郊外で、酒一升と脯一斤で百官を酔わせ飽かせた。酒屋を調べると、みな酒と脯を失っていた。", "evidence": ["zci-p06", "zci-p07"]},
+  {"id": "zci-e05", "person": "zuo-ci", "kind": "危難", "layer": "本文", "summary": "操は喜ばず、殺そうとしたが、壁の中に入って消えた。市で捕えようとすると、市の人がみな同じ姿になった。", "evidence": ["zci-p08", "zci-p09"], "links": [{"to": "zci-e04", "kind": "応答"}]},
+  {"id": "zci-e06", "person": "zuo-ci", "kind": "逸話", "layer": "本文", "summary": "羊の群れに入り、「もう殺さぬ、術を試しただけだ」と言わせると、老いた羝が膝を屈め、人のように立って「遽かに許すが如し」と言った。群羊がみな同じになり、取れなかった。", "evidence": ["zci-p10", "zci-p11"], "links": [{"to": "zci-e05", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "zci-q01", "kind": "考察", "person": "zuo-ci", "persons": ["cao-cao", "hua-tuo"], "title": "奇を記すときの、范曄の断り", "detail": "方術列傳は「不經と雖も、誣うべからざるものもある」として、怪しい話を選んで載せる。左慈の伝は、官も年も人のつながりも無く、曹操を困らせる場面だけでできている。史実の記録とは別に扱う。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zci-e02", "zci-e05"], "evidence": ["zci-a01"]}
+ ],
+ "surveys": [
+  {"person": "zuo-ci", "topic": "孝廉", "status": "記載なし", "note": "左慈伝を終わりまで読んだ。官に就いた記事も、挙げられた記事も無い。"}
+ ]
+}

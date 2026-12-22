@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "61", "juan_common": "31", "biography": "賈琮傳"},
+ "passages": [
+  {"id": "jco-p01", "layer": "本文", "quote": "賈琮字孟堅東郡聊城人也"},
+  {"id": "jco-p02", "layer": "本文", "quote": "舉孝廉再遷為京兆令有政理迹"},
+  {"id": "jco-p03", "layer": "本文", "quote": "靈帝特敕三府精選能吏有司舉琮為交阯刺史"},
+  {"id": "jco-p04", "layer": "本文", "quote": "琮到部訊其反狀咸言賦歛過重百姓莫不空單京師遙逺告寃無所民不聊生自活故聚為盗賊"},
+  {"id": "jco-p05", "layer": "本文", "quote": "賈父來晚使我先反今見清平吏不敢飯在事三年為十三州最徵拜議郎"},
+  {"id": "jco-p06", "layer": "本文", "quote": "更選清能吏乃以琮為冀州刺史"},
+  {"id": "jco-p07", "layer": "本文", "quote": "刺史當逺視廣聽糾察美惡何有反垂帷裳以自掩塞乎乃命御者褰之百城聞風自然竦震"},
+  {"id": "jco-p08", "layer": "本文", "quote": "大將軍何進表琮為度遼將軍卒於官"},
+  {"id": "jco-a01", "layer": "本文", "juan": 97, "juan_common": "67", "biography": "巴肅傳", "quote": "刺史賈琮刋石立銘以記之"},
+  {"id": "jco-a02", "layer": "本文", "juan": 87, "juan_common": "57", "biography": "李雲傳", "quote": "後冀州刺史賈琮使行部過祠雲墓刻石表之"},
+  {"id": "jco-p09", "layer": "本文", "quote": "前後刺史率多無清行上承權貴下積私賂財計盈給輒復求見遷代故吏民怨叛"}
+ ],
+ "events": [
+  {"id": "jco-e01", "person": "jia-cong", "kind": "出自", "layer": "本文", "summary": "字は孟堅、東郡聊城の人。", "evidence": ["jco-p01"]},
+  {"id": "jco-e02", "person": "jia-cong", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["jco-p02"], "links": [{"to": "jco-e03", "kind": "経路"}]},
+  {"id": "jco-e03", "person": "jia-cong", "kind": "任命", "office": "京兆令", "layer": "本文", "summary": "京兆の令。治めた跡があった。", "evidence": ["jco-p02"]},
+  {"id": "jco-e04", "person": "jia-cong", "kind": "任命", "office": "交阯刺史", "layer": "本文", "summary": "交阯の兵が刺史を執えて背き、三府に能吏を選ばせ、琮が交阯刺史に挙げられた。", "participants": [{"role": "時の帝", "name": "靈帝", "person": "ling-di"}], "evidence": ["jco-p03"]},
+  {"id": "jco-e05", "person": "jia-cong", "kind": "治績", "layer": "本文", "summary": "背いたわけを問うと、税が重く、京師は遠く訴えるところも無いからだった。生業に安んじさせ、徭役を免じ、良吏を選んだ。", "evidence": ["jco-p04"], "links": [{"to": "jco-e04", "kind": "応答"}]},
+  {"id": "jco-e06", "person": "jia-cong", "kind": "評価", "layer": "本文", "summary": "巷の民は「賈父の來ること晚く、我をして先に反せしむ」と歌った。三年で十三州の最となった。", "evidence": ["jco-p05"], "links": [{"to": "jco-e05", "kind": "応答"}]},
+  {"id": "jco-e07", "person": "jia-cong", "kind": "任命", "office": "冀州刺史", "layer": "本文", "summary": "黄巾のあと、冀州刺史に選ばれた。", "evidence": ["jco-p06"]},
+  {"id": "jco-e08", "person": "jia-cong", "kind": "逸話", "layer": "本文", "summary": "刺史の車の赤い帷を「刺史は遠く視、広く聴くべきなのに、なぜ自ら掩うのか」と褰げさせた。罪のある者は印綬を解いて去った。", "evidence": ["jco-p07"], "links": [{"to": "jco-e07", "kind": "応答"}]},
+  {"id": "jco-e09", "person": "jia-cong", "kind": "任命", "office": "度遼將軍", "layer": "本文", "summary": "何進が上表して度遼將軍とし、官で死んだ。", "participants": [{"role": "推薦者", "name": "何進", "person": "he-jin"}], "evidence": ["jco-p08"]},
+  {"id": "jco-e10", "person": "jia-cong", "kind": "顕彰", "layer": "本文", "summary": "冀州刺史のとき、巴肅のために石を刊し銘を立て、李雲の墓を祠って石に刻ませた。", "evidence": ["jco-a01", "jco-a02"], "links": [{"to": "jco-e07", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "jco-q01", "kind": "考察", "person": "jia-cong", "title": "叛いた理由を、先に聞く", "detail": "兵を出す前に「反狀」を問い、税と訴えの道のことだと知って、税を軽くし吏を選んだ。富む土地に来る刺史が満ちれば交代を求める、という前段が、歌の「来るのが遅い」を支えている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["jco-e04", "jco-e05"], "evidence": ["jco-p09"]}
+ ],
+ "surveys": [
+  {"person": "jia-cong", "topic": "孝廉", "status": "記載あり", "note": "「舉孝廉再遷為京兆令」。挙げた人と年は書かれていない。"}
+ ]
+}

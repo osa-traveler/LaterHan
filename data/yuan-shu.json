@@ -1,0 +1,66 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "105", "juan_common": "75", "biography": "袁術傳"},
+ "passages": [
+  {"id": "ysu-p01", "layer": "本文", "quote": "袁術字公路汝南汝陽人司空逢之子也"},
+  {"id": "ysu-p02", "layer": "本文", "quote": "少以俠氣聞數與諸公子飛鷹走狗後頗折節"},
+  {"id": "ysu-p03", "layer": "本文", "quote": "後頗折節舉孝廉累遷至河南尹虎賁中郎将"},
+  {"id": "ysu-p04", "layer": "本文", "quote": "舉孝廉累遷至河南尹虎賁中郎将"},
+  {"id": "ysu-p05", "layer": "本文", "quote": "時董卓将欲廢立以術為後将軍術畏卓之禍出奔南陽"},
+  {"id": "ysu-p06", "layer": "本文", "quote": "會長沙太守孫堅殺南陽太守張咨引兵從術劉表上術為南陽太守"},
+  {"id": "ysu-p07", "layer": "本文", "quote": "遣其将㑹稽周昕奪堅豫州術怒擊昕走之紹議欲立劉虞為帝術好放縱憚立長君託以公義不肯同積此釁隙遂成"},
+  {"id": "ysu-p08", "layer": "本文", "quote": "術怒曰羣豎不從吾而從吾家奴乎又與公孫瓚書云紹非袁氏子紹聞大怒"},
+  {"id": "ysu-p09", "layer": "本文", "quote": "術遣孫堅擊劉表於襄陽堅戰死"},
+  {"id": "ysu-p10", "layer": "本文", "quote": "佐術與曹操戰於匡亭大敗"},
+  {"id": "ysu-p11", "layer": "本文", "quote": "術在南陽户口尚數十百萬而不修法度以鈔掠為資奢恣無厭百姓患之"},
+  {"id": "ysu-p12", "layer": "本文", "quote": "少見讖書言代漢者當塗高自云名字應之"},
+  {"id": "ysu-p13", "layer": "本文", "quote": "又聞孫堅得傳國璽遂拘堅妻奪之"},
+  {"id": "ysu-p14", "layer": "本文", "quote": "吾家四世公輔百姓所歸"},
+  {"id": "ysu-p15", "layer": "本文", "quote": "主簿閻象進曰昔周自后稷至于文王積德累功叄分天下猶服事殷"},
+  {"id": "ysu-p16", "layer": "本文", "quote": "策聞術将欲僭號與書諫曰"},
+  {"id": "ysu-p17", "layer": "本文", "quote": "術不納策遂絶之"},
+  {"id": "ysu-p18", "layer": "本文", "quote": "建安二年因河内張炯符命遂果僭號自稱仲家"},
+  {"id": "ysu-p19", "layer": "本文", "quote": "布執術使送許術大怒遣其将張勲橋㽔攻布大敗而還"},
+  {"id": "ysu-p20", "layer": "本文", "quote": "術聞大駭即走渡淮"},
+  {"id": "ysu-p21", "layer": "本文", "quote": "仲應悉散以給飢民術聞怒陳兵将斬之"},
+  {"id": "ysu-p22", "layer": "本文", "quote": "術下馬牽之曰仲應足下獨欲享天下重名不與吾共之邪"},
+  {"id": "ysu-p23", "layer": "本文", "quote": "遂歸帝號於紹曰禄去漢室久矣"},
+  {"id": "ysu-p24", "layer": "本文", "quote": "紹隂然其計"},
+  {"id": "ysu-p25", "layer": "本文", "quote": "坐簀牀而歎曰袁術乃至是乎因憤慨結病歐血死"},
+  {"id": "ysu-p26", "layer": "本文", "quote": "汝南汝陽人司空逢之子也"},
+  {"id": "ysu-p27", "layer": "本文", "quote": "術從兄紹因堅討卓未反"},
+  {"id": "ysu-p28", "layer": "本文", "quote": "又與公孫瓚書云紹非袁氏子"},
+  {"id": "ysu-p29", "layer": "本文", "quote": "茍能用德以同天下之欲雖云匹夫霸王可也"}
+ ],
+ "events": [
+  {"id": "ysu-e01", "person": "yuan-shu", "kind": "出自", "layer": "本文", "summary": "字は公路、汝南汝陽の人。司空の袁逢の子。", "participants": [{"role": "父", "name": "逢", "person": "yuan-feng", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ysu-p01"]},
+  {"id": "ysu-e02", "person": "yuan-shu", "kind": "行状", "layer": "本文", "summary": "若いころ俠気で聞こえ、公子たちと鷹と犬を走らせたが、のち節を折った。", "evidence": ["ysu-p02"]},
+  {"id": "ysu-e03", "person": "yuan-shu", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["ysu-p03"], "links": [{"to": "ysu-e04", "kind": "経路"}]},
+  {"id": "ysu-e04", "person": "yuan-shu", "kind": "任命", "office": "河南尹・虎賁中郎将", "layer": "本文", "summary": "河南尹、虎賁中郎將と遷った。", "evidence": ["ysu-p04"]},
+  {"id": "ysu-e05", "person": "yuan-shu", "kind": "亡命", "layer": "本文", "summary": "董卓が廃立を図って後將軍としたが、禍を畏れて南陽に奔った。", "participants": [{"role": "命じた者", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["ysu-p05"]},
+  {"id": "ysu-e06", "person": "yuan-shu", "kind": "任命", "office": "南陽太守", "layer": "本文", "summary": "孫堅が南陽太守の張咨を殺して兵を術に従わせ、劉表が上表して術を南陽太守とした。", "participants": [{"role": "従った者", "name": "孫堅", "person": "sun-jian"}, {"role": "推薦者", "name": "劉表", "person": "liu-biao"}, {"role": "殺された者", "name": "張咨", "person": "zhang-zi"}], "evidence": ["ysu-p06"], "links": [{"to": "ysu-e05", "kind": "応答"}]},
+  {"id": "ysu-e07", "person": "yuan-shu", "kind": "事件", "layer": "本文", "summary": "紹が周昕を遣って孫堅の豫州を奪い、劉虞を立てる議にも術は応じず、二人は敵となった。", "participants": [{"role": "相手", "name": "紹", "person": "yuan-shao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ysu-p07"]},
+  {"id": "ysu-e08", "person": "yuan-shu", "kind": "侮辱", "layer": "本文", "summary": "豪傑が紹につくのを怒り「我が家の奴に従うのか」と言い、「紹は袁氏の子ではない」と書いた。", "participants": [{"role": "辱められた者", "name": "紹", "person": "yuan-shao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "公孫瓚", "person": "gongsun-zan"}], "evidence": ["ysu-p08"], "links": [{"to": "ysu-e07", "kind": "作用"}]},
+  {"id": "ysu-e09", "person": "yuan-shu", "kind": "敗北", "layer": "本文", "summary": "孫堅は襄陽の劉表を攻めて戦死し、術は匡亭で曹操に大敗して九江に奔った。", "participants": [{"role": "部将", "name": "孫堅", "person": "sun-jian"}, {"role": "勝った者", "name": "曹操", "person": "cao-cao"}], "evidence": ["ysu-p09", "ysu-p10"]},
+  {"id": "ysu-e10", "person": "yuan-shu", "kind": "暴虐", "layer": "本文", "summary": "南陽の数十百万の戸口に、法度を修めず掠めることを資とし、奢りに飽くことがなかった。", "evidence": ["ysu-p11"]},
+  {"id": "ysu-e11", "person": "yuan-shu", "kind": "符命", "layer": "本文", "summary": "「漢に代わる者は當塗高」の讖を自分の名字に当て、孫堅の得た伝国の璽を、その妻を拘えて奪った。", "evidence": ["ysu-p12", "ysu-p13"]},
+  {"id": "ysu-e12", "person": "yuan-shu", "kind": "問答", "layer": "本文", "summary": "「劉氏は微弱、我が家は四世公輔」と諮ると、主簿の閻象が「周の文王は天下の二を持ってなお殷に仕えた」と諫め、術は黙った。", "participants": [{"role": "諫めた者", "name": "閻象", "person": "yan-xiang"}], "evidence": ["ysu-p14", "ysu-p15"]},
+  {"id": "ysu-e13", "person": "yuan-shu", "kind": "批判", "layer": "本文", "summary": "孫策が書を送って僭号を諫めたが、納れず、策は絶った。", "participants": [{"role": "諫めた者", "name": "策", "person": "sun-ce", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ysu-p16", "ysu-p17"]},
+  {"id": "ysu-e14", "person": "yuan-shu", "kind": "即位", "date_original": "建安二年", "layer": "本文", "summary": "張炯の符命によって僭号し、仲家と称して公卿百官を置き、天地を祀った。", "evidence": ["ysu-p18"], "links": [{"to": "ysu-e13", "kind": "応答"}]},
+  {"id": "ysu-e15", "person": "yuan-shu", "kind": "敗北", "layer": "本文", "summary": "呂布に婚を求めたが、使いを捕えて許に送られ、攻めて大敗した。陳王の寵を殺し、曹操が来ると淮水を渡って走った。", "participants": [{"role": "相手", "name": "布", "person": "lv-bu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ysu-p19", "ysu-p20"], "links": [{"to": "ysu-e14", "kind": "応答"}]},
+  {"id": "ysu-e16", "person": "yuan-shu", "kind": "問答", "layer": "本文", "summary": "軍糧の米十万斛を飢民に散じた舒仲應を斬ろうとし、「一人の命で百姓を救った」と言われると、馬を下りて「独りで天下の重名を享けるのか」と言った。", "participants": [{"role": "相手", "name": "仲應"}], "evidence": ["ysu-p21", "ysu-p22"]},
+  {"id": "ysu-e17", "person": "yuan-shu", "kind": "帰属", "layer": "本文", "summary": "尽きて宮室を焼き、部曲にも拒まれ、帝号を紹に帰した。紹はひそかにうなずいた。", "participants": [{"role": "相手", "name": "紹", "person": "yuan-shao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ysu-p23", "ysu-p24"]},
+  {"id": "ysu-e18", "person": "yuan-shu", "kind": "死", "layer": "本文", "summary": "壽春に戻る途中、六月に江亭の簀の牀に坐り「袁術がここまで来たか」と嘆き、血を吐いて死んだ。", "evidence": ["ysu-p25"], "links": [{"to": "ysu-e14", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "ysu-r01", "person": "yuan-shu", "kind": "父", "other": "yuan-feng", "layer": "本文", "note": "逢が父、術が子。底本の名の字は「逢」。", "evidence": ["ysu-p26"]},
+  {"id": "ysu-r02", "person": "yuan-shu", "kind": "兄弟", "other": "yuan-shao", "layer": "本文", "note": "紹は術の從兄。", "evidence": ["ysu-p27"]}
+ ],
+ "notes": [
+  {"id": "ysu-q01", "kind": "未解決点", "person": "yuan-shu", "persons": ["yuan-shao", "yuan-feng"], "title": "袁紹は従兄か、兄か", "detail": "この伝は紹を「從兄」と書き、術は「紹は袁氏の子ではない」とまで言う。袁紹伝は父を成とする。二人の本当の間柄（紹が逢の庶子で成の後を継いだという話）は、注や三国志に当たって確かめる。", "author": "AI", "status": "未着手", "next_step": "袁紹伝の注と三国志の袁紹伝の注を読む。", "date": "2026-12-23", "evidence": ["ysu-p27", "ysu-p28"]},
+  {"id": "ysu-q02", "kind": "考察", "person": "yuan-shu", "persons": ["yan-xiang", "sun-ce"], "title": "「四世公輔」が帝を名乗る理由になる", "detail": "術が並べた理由は、名門であること、名字が讖に合うこと、璽を持つこと。功や徳は出てこない。閻象も孫策も、欠けているのは徳だと同じところを突いている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["ysu-e11", "ysu-e14"], "evidence": ["ysu-p14", "ysu-p29"]}
+ ],
+ "surveys": [
+  {"person": "yuan-shu", "topic": "孝廉", "status": "記載あり", "note": "「舉孝廉累遷至河南尹虎賁中郎将」。挙げた人と年は書かれていない。"}
+ ]
+}

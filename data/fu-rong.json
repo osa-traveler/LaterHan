@@ -1,0 +1,44 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "98", "juan_common": "68", "biography": "符融傳"},
+ "passages": [
+  {"id": "fro-p01", "layer": "本文", "quote": "符融字偉明陳留浚儀人也少為都官吏恥之委去"},
+  {"id": "fro-p02", "layer": "本文", "quote": "後遊太學師事少府李膺膺風性髙簡每見融輙絶它賔客聴其言論融幅巾奮褏談辭如雲膺每捧手歎息"},
+  {"id": "fro-p03", "layer": "本文", "quote": "郭林宗始入京師時人莫識融一見嗟服因以介於李膺由是知名"},
+  {"id": "fro-p04", "layer": "本文", "quote": "漢中晋文經梁國黄子艾並恃其才智"},
+  {"id": "fro-p05", "layer": "本文", "quote": "二子行業無聞以豪傑自置遂使公卿問疾王臣坐門"},
+  {"id": "fro-p06", "layer": "本文", "quote": "融益以知名州郡禮請舉孝亷公府連辟皆不應"},
+  {"id": "fro-p07", "layer": "本文", "quote": "太守馮岱有名稱到官請融相見融一徃薦逹郡士范冉韓卓孔伷等三人因辭病自絶"},
+  {"id": "fro-p08", "layer": "本文", "quote": "㑹有黨事亦遭禁錮"},
+  {"id": "fro-p09", "layer": "本文", "quote": "妻亡貧無殯歛鄉人欲為具棺服融不肯受曰古之亡者棄之中野"},
+  {"id": "fro-p10", "layer": "本文", "quote": "融同郡田盛字仲嚮與郭林宗同好亦名知人優逰不仕並以夀終"},
+  {"id": "fro-p11", "layer": "本文", "quote": "後遊太學師事少府李膺"},
+  {"id": "fro-p12", "layer": "本文", "quote": "時人莫識融一見嗟服因以介於李膺"},
+  {"id": "fro-p13", "layer": "本文", "quote": "三公所辟召者輙以詢訪之随所臧否以為與奪"},
+  {"id": "fro-p14", "layer": "本文", "quote": "薦逹郡士范冉韓卓孔伷等三人"},
+  {"id": "fro-a01", "layer": "本文", "juan": 88, "juan_common": "58", "biography": "臧洪傳", "quote": "乃使詣兖州刺史劉岱豫州刺史孔佃遂皆相善"}
+ ],
+ "events": [
+  {"id": "fro-e01", "person": "fu-rong", "kind": "出自", "layer": "本文", "summary": "字は偉明、陳留浚儀の人。都官の吏となったのを恥じて去った。", "evidence": ["fro-p01"]},
+  {"id": "fro-e02", "person": "fu-rong", "kind": "学業", "layer": "本文", "summary": "太學で李膺に師事した。膺は融に会うたび、ほかの客を絶って論を聴き、手を捧げて嘆息した。", "participants": [{"role": "師", "name": "李膺", "person": "li-ying"}], "evidence": ["fro-p02"]},
+  {"id": "fro-e03", "person": "fu-rong", "kind": "人物の推薦", "layer": "本文", "summary": "知られていなかった郭林宗に嗟服し、李膺に引き合わせて、名を知らせた。", "participants": [{"role": "被推薦者", "name": "郭林宗", "person": "guo-linzong"}, {"role": "推薦先", "name": "李膺", "person": "li-ying"}], "evidence": ["fro-p03"], "links": [{"to": "fro-e02", "kind": "作用"}]},
+  {"id": "fro-e04", "person": "fu-rong", "kind": "批判", "layer": "本文", "summary": "病と称して士大夫に門を訪わせ、三公の辟召まで左右していた晋文經と黄子艾を、実が無いと膺に告げ、二人は旬日で逃げ去った。", "participants": [{"role": "評された者", "name": "晋文經", "person": "jin-wenjing"}, {"role": "評された者", "name": "黄子艾", "person": "huang-ziai"}], "evidence": ["fro-p04", "fro-p05"]},
+  {"id": "fro-e05", "person": "fu-rong", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "名が上がり、州郡は礼を尽くして請い、孝廉に挙げた。", "evidence": ["fro-p06"]},
+  {"id": "fro-e06", "person": "fu-rong", "kind": "辞退", "layer": "本文", "summary": "公府が続けて辟したが、みな応じなかった。", "evidence": ["fro-p06"], "links": [{"to": "fro-e05", "kind": "応答"}]},
+  {"id": "fro-e07", "person": "fu-rong", "kind": "人物の推薦", "layer": "本文", "summary": "太守の馮岱に一度会い、范冉・韓卓・孔伷の三人を薦めて、病と称して絶った。", "participants": [{"role": "推薦先", "name": "馮岱", "person": "feng-dai"}, {"role": "被推薦者", "name": "范冉", "person": "fan-ran"}, {"role": "被推薦者", "name": "韓卓", "person": "han-zhuo"}, {"role": "被推薦者", "name": "孔伷", "person": "kong-zhou"}], "evidence": ["fro-p07"]},
+  {"id": "fro-e08", "person": "fu-rong", "kind": "連坐", "layer": "本文", "summary": "党事で禁錮された。", "evidence": ["fro-p08"]},
+  {"id": "fro-e09", "person": "fu-rong", "kind": "葬送", "layer": "本文", "summary": "妻が死に、貧しくて殯も無かった。郷人の棺を断り、「古は中野に棄てた。志を行えるのは妻子だけ」と土に埋めた。", "evidence": ["fro-p09"]},
+  {"id": "fro-e10", "person": "fu-rong", "kind": "死", "layer": "本文", "summary": "寿をもって終わった。同郡の田盛も人を知って仕えず、ともに名があった。", "evidence": ["fro-p10"]}
+ ],
+ "relations": [
+  {"id": "fro-r01", "person": "fu-rong", "kind": "師", "other": "li-ying", "layer": "本文", "note": "膺が師、融が弟子。", "evidence": ["fro-p11"]},
+  {"id": "fro-r02", "person": "fu-rong", "kind": "友人", "other": "guo-linzong", "layer": "本文", "note": "融が林宗を李膺に引き合わせた。", "evidence": ["fro-p12"]}
+ ],
+ "notes": [
+  {"id": "fro-q01", "kind": "考察", "person": "fu-rong", "persons": ["guo-linzong", "li-ying"], "title": "名声を作る網の、真ん中の人", "detail": "融は自分では官に就かず、李膺に郭林宗を、太守に范冉らを引き合わせ、偽者を見破って落とした。三公の辟召が、寝ている二人の評に従っていたという記事は、朝廷の外の評が人事を動かした姿をよく示す。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["fro-e03", "fro-e04"], "evidence": ["fro-p13"]},
+  {"id": "fro-q02", "kind": "未解決点", "person": "fu-rong", "persons": ["kong-zhou"], "title": "「孔伷」と「孔佃」", "detail": "符融の薦めた孔伷は、のち董卓を討つ盟の豫州刺史と同じ人らしい。底本の臧洪伝は「豫州刺史孔佃」と書く。影印で字を確かめる。", "author": "AI", "status": "未着手", "next_step": "影印を見る。", "date": "2026-12-23", "evidence": ["fro-p14", "fro-a01"]}
+ ],
+ "surveys": [
+  {"person": "fu-rong", "topic": "孝廉", "status": "記載あり", "note": "「州郡禮請舉孝亷公府連辟皆不應」。孝廉も断ったと読む。"}
+ ]
+}

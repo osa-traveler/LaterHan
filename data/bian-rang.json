@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110下", "juan_common": "80下", "biography": "邊讓傳"},
+ "passages": [
+  {"id": "bra-p01", "layer": "本文", "quote": "邊讓字文禮陳留浚儀人也少辯博能屬文"},
+  {"id": "bra-p02", "layer": "本文", "quote": "作章華賦雖多淫麗之辭而終之以正亦如相如之諷也"},
+  {"id": "bra-p03", "layer": "本文", "quote": "大將軍何進聞讓才名欲辟命之恐不至詭以軍事徴召既到署令史"},
+  {"id": "bra-p04", "layer": "本文", "quote": "府掾孔融王朗並脩刺候焉"},
+  {"id": "bra-p05", "layer": "本文", "quote": "議郎蔡邕深敬之以為讓宜處髙任乃薦於何進"},
+  {"id": "bra-p06", "layer": "本文", "quote": "傳曰函牛之鼎以烹鷄多汁則淡而不可食"},
+  {"id": "bra-p07", "layer": "本文", "quote": "讓後以髙才擢進屢遷出為九江太守不以為能也"},
+  {"id": "bra-p08", "layer": "本文", "quote": "初平中王室大亂讓去官還家"},
+  {"id": "bra-p09", "layer": "本文", "quote": "恃才氣不屈曹操多輕侮之言建安中其鄉人有搆讓於操操告郡就殺之"},
+  {"id": "bra-a01", "layer": "本文", "juan": "104上", "juan_common": "74上", "biography": "袁紹傳", "quote": "故九江太守邊讓英才儁逸以直言正色論不阿諂身被梟懸之戮"},
+  {"id": "bra-a02", "layer": "本文", "juan": "104上", "juan_common": "74上", "biography": "袁紹傳", "quote": "自是士林憤痛人怨天怒一夫奮臂舉州同聲"},
+  {"id": "bra-p10", "layer": "本文", "quote": "恃才氣不屈曹操多輕侮之言"},
+  {"id": "bra-p11", "layer": "本文", "quote": "建安中其鄉人有搆讓於操"},
+  {"id": "bra-a03", "layer": "本文", "juan": "104上", "juan_common": "74上", "biography": "袁紹傳", "quote": "故躬破於徐方地奪於呂布彷徨東裔蹈據無所"}
+ ],
+ "events": [
+  {"id": "bra-e01", "person": "bian-rang", "kind": "出自", "layer": "本文", "summary": "字は文禮、陳留浚儀の人。", "evidence": ["bra-p01"]},
+  {"id": "bra-e02", "person": "bian-rang", "kind": "著作", "layer": "本文", "summary": "「章華賦」を作った。楚の靈王の淫らな楽しみを尽くして書き、終わりは正に帰して諷した。", "evidence": ["bra-p02"]},
+  {"id": "bra-e03", "person": "bian-rang", "kind": "召見", "layer": "本文", "summary": "何進が名を聞き、来ないのを恐れて、軍事だと詭って召した。令史として礼で会い、満堂の客が風を羨んだ。", "participants": [{"role": "招いた者", "name": "何進", "person": "he-jin"}], "evidence": ["bra-p03"]},
+  {"id": "bra-e04", "person": "bian-rang", "kind": "交友", "layer": "本文", "summary": "府の掾の孔融と王朗が刺を修めて訪ねた。", "participants": [{"role": "親しかった者", "name": "孔融", "person": "kong-rong"}, {"role": "親しかった者", "name": "王朗", "person": "wang-lang"}], "evidence": ["bra-p04"]},
+  {"id": "bra-e05", "person": "bian-rang", "kind": "推薦", "category": "髙任", "layer": "本文", "count_status": "1件", "summary": "蔡邕が何進に「牛を入れる鼎で鷄を煮るな」と薦めた。", "participants": [{"role": "推薦者", "name": "蔡邕", "person": "cai-yong"}, {"role": "推薦先", "name": "何進", "person": "he-jin"}], "evidence": ["bra-p05", "bra-p06"], "links": [{"to": "bra-e06", "kind": "経路"}]},
+  {"id": "bra-e06", "person": "bian-rang", "kind": "任命", "office": "九江太守", "layer": "本文", "summary": "たびたび遷って九江太守に出たが、能とはされなかった。", "evidence": ["bra-p07"]},
+  {"id": "bra-e07", "person": "bian-rang", "kind": "辞任", "date_original": "初平中", "layer": "本文", "summary": "初平のころ、王室の乱れに官を去って家に還った。", "evidence": ["bra-p08"]},
+  {"id": "bra-e08", "person": "bian-rang", "kind": "死", "date_original": "建安中", "layer": "本文", "summary": "才を恃んで曹操に屈せず、軽んじる言が多かった。郷人が讒り、操は郡に告げて殺させた。", "participants": [{"role": "殺した者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["bra-p09"]},
+  {"id": "bra-e09", "person": "bian-rang", "kind": "評価", "layer": "本文", "summary": "袁紹が曹操を責める檄に、「英才儁逸、直言正色」の讓が首を梟され、妻子も滅ぼされ、士林が憤ったと書かれた。", "evidence": ["bra-a01"], "links": [{"to": "bra-e08", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "bra-q01", "kind": "考察", "person": "bian-rang", "persons": ["cao-cao", "yuan-shao", "kong-rong"], "title": "才を殺した、という傷", "detail": "紹の檄は、讓の死から士が離れ、曹操が兗州を失ったと続ける。孔融・禰衡・楊修と並べると、曹操が「名のある士をどう扱ったか」が、敵の側の材料にもなっていたことが見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["bra-e08"], "evidence": ["bra-a02", "bra-p10"]},
+  {"id": "bra-q02", "kind": "未解決点", "person": "bian-rang", "title": "殺されたのは、初平か、建安か", "detail": "伝は「建安中」とする。袁紹の檄は、讓の死のあとに「徐方に敗れ、呂布に地を奪われた」と続け、興平のころより前に読める。年が合わない。", "author": "AI", "status": "未着手", "next_step": "三国志の武帝紀の注を読む。", "date": "2026-12-23", "events": ["bra-e08"], "evidence": ["bra-p11", "bra-a03"]}
+ ],
+ "surveys": [
+  {"person": "bian-rang", "topic": "孝廉", "status": "記載なし", "note": "邊讓伝を終わりまで読んだ。大將軍の令史から九江太守。孝廉の記事は無い。伝の終わりに「文多遺失」とある。"}
+ ]
+}

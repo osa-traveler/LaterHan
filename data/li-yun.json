@@ -1,0 +1,42 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "87", "juan_common": "57", "biography": "李雲傳"},
+ "passages": [
+  {"id": "lyun-p01", "layer": "本文", "quote": "李雲字行祖甘陵人也性好學善隂陽"},
+  {"id": "lyun-p02", "layer": "本文", "quote": "初舉孝亷再遷白馬令"},
+  {"id": "lyun-p03", "layer": "本文", "quote": "桓帝延熹二年誅大將軍梁冀而中常侍單超等五人皆以誅冀功並封列侯專權選舉"},
+  {"id": "lyun-p04", "layer": "本文", "quote": "乃露布上書移副三府曰"},
+  {"id": "lyun-p05", "layer": "本文", "quote": "是帝欲不諦乎"},
+  {"id": "lyun-p06", "layer": "本文", "quote": "帝得奏震怒下有司逮雲詔尚書都䕶劒㦸送黄門北寺獄"},
+  {"id": "lyun-p07", "layer": "本文", "quote": "𢎞農五官掾杜衆傷雲以忠諫獲罪上書願與雲同日死"},
+  {"id": "lyun-p08", "layer": "本文", "quote": "今日殺雲臣恐剖心之譏復議於世矣"},
+  {"id": "lyun-p09", "layer": "本文", "quote": "太常楊秉洛陽市長沐茂郎中上官資並上疏請雲"},
+  {"id": "lyun-p10", "layer": "本文", "quote": "大鴻臚陳蕃上疏救雲曰"},
+  {"id": "lyun-p11", "layer": "本文", "quote": "李雲野澤愚儒杜衆郡中小吏出於狂戇不足加罪"},
+  {"id": "lyun-p12", "layer": "本文", "quote": "帝欲不諦是何等語而常侍欲原之邪"},
+  {"id": "lyun-p13", "layer": "本文", "quote": "顧使小黄門可其奏雲衆皆死獄中"},
+  {"id": "lyun-p14", "layer": "本文", "quote": "後冀州刺史賈琮使行部過祠雲墓刻石表之"},
+  {"id": "lyun-p15", "layer": "本文", "quote": "孔子曰帝者諦也"},
+  {"id": "lyun-p16", "layer": "本文", "quote": "不識失身之義遂乃露布帝者班檄三公"},
+  {"id": "lyun-p17", "layer": "本文", "quote": "今以罪行誅猶召家臣搤殺之耳而猥封謀臣萬户以上"}
+ ],
+ "events": [
+  {"id": "lyun-e01", "person": "li-yun", "kind": "出自", "layer": "本文", "summary": "字は行祖、甘陵の人。学を好み、陰陽をよくした。", "evidence": ["lyun-p01"]},
+  {"id": "lyun-e02", "person": "li-yun", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["lyun-p02"], "links": [{"to": "lyun-e03", "kind": "経路"}]},
+  {"id": "lyun-e03", "person": "li-yun", "kind": "任命", "office": "白馬令", "layer": "本文", "summary": "白馬の令。", "evidence": ["lyun-p02"]},
+  {"id": "lyun-e04", "person": "li-yun", "kind": "上書", "date_original": "延熹二年", "layer": "本文", "summary": "梁冀を誅した宦官五人の封侯と、民の女の亳氏の立后を憂え、封をしない書を上した。「帝は諦なり。小人が諂い進み、帝は諦かならんと欲せざるか」。", "participants": [{"role": "諫められた者", "name": "桓帝", "person": "huan-di"}, {"role": "評された者", "name": "單超", "person": "shan-chao"}], "evidence": ["lyun-p03", "lyun-p04", "lyun-p05"]},
+  {"id": "lyun-e05", "person": "li-yun", "kind": "下獄", "layer": "本文", "summary": "帝は震怒し、劒戟で黄門北寺の獄に送らせ、管霸と御史・廷尉に考させた。", "evidence": ["lyun-p06"], "links": [{"to": "lyun-e04", "kind": "応答"}]},
+  {"id": "lyun-e06", "person": "li-yun", "kind": "同志", "layer": "本文", "summary": "𢎞農の五官掾の杜衆が、忠諫で罪を得たのを傷み、雲と同じ日に死にたいと上書した。帝はいよいよ怒り、廷尉に下した。", "participants": [{"role": "同坐", "name": "杜衆", "person": "du-zhong"}], "evidence": ["lyun-p07"], "links": [{"to": "lyun-e05", "kind": "応答"}]},
+  {"id": "lyun-e07", "person": "li-yun", "kind": "救済", "layer": "本文", "summary": "陳蕃が「今日雲を殺せば、剖心の譏りが復た世に議せられる」と救い、楊秉・沐茂・上官資も請うた。みな免ぜられるか、秩を貶された。", "participants": [{"role": "救済者", "name": "陳蕃", "person": "chen-fan"}, {"role": "救済者", "name": "楊秉", "person": "yang-bing"}], "evidence": ["lyun-p08", "lyun-p09", "lyun-p10"], "links": [{"to": "lyun-e05", "kind": "応答"}]},
+  {"id": "lyun-e08", "person": "li-yun", "kind": "救済", "layer": "本文", "summary": "管霸まで「野沢の愚儒、狂戇で、罪を加えるに足りない」と言ったが、帝は「帝が不諦を欲すとは、何という語だ」と許さなかった。", "evidence": ["lyun-p11", "lyun-p12"], "links": [{"to": "lyun-e05", "kind": "応答"}]},
+  {"id": "lyun-e09", "person": "li-yun", "kind": "死", "layer": "本文", "summary": "雲も衆も、獄で死んだ。", "participants": [{"role": "同坐", "name": "衆", "person": "du-zhong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lyun-p13"]},
+  {"id": "lyun-e10", "person": "li-yun", "kind": "顕彰", "layer": "本文", "summary": "のち冀州刺史の賈琮が、部を行く者に墓を祠らせ、石に刻んで表した。", "participants": [{"role": "評価者", "name": "賈琮", "person": "jia-cong"}], "evidence": ["lyun-p14"], "links": [{"to": "lyun-e09", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "lyun-q01", "kind": "考察", "person": "li-yun", "title": "帝を怒らせたのは、一字の洒落", "detail": "封侯と立后への批判より、「帝とは諦なり」と「不諦」の語が、帝の口から繰り返される。露布で三府に写しを回し、誰でも読める形にしたことも重い。論は、諷がよいとして、雲を「古の狂」に近いとする。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lyun-e04"], "evidence": ["lyun-p15", "lyun-p16"]},
+  {"id": "lyun-q02", "kind": "考察", "person": "li-yun", "persons": ["shan-chao", "liang-ji", "chen-fan", "yang-bing"], "title": "人を怨ませた封侯", "detail": "梁冀を倒した宦官五人の封侯は、陳蕃・黄瓊・楊秉らの伝でも批判の始まりになる。單超らの専権を、その年のうちに名指しした地方の縣令が、雲だった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lyun-e04", "lyun-e07"], "evidence": ["lyun-p17"]}
+ ],
+ "surveys": [
+  {"person": "li-yun", "topic": "孝廉", "status": "記載あり", "note": "「初舉孝亷再遷白馬令」。"}
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110下", "juan_common": "80下", "biography": "酈炎傳"},
+ "passages": [
+  {"id": "lyn-p01", "layer": "本文", "quote": "酈炎字文勝范陽人酈食其之後也"},
+  {"id": "lyn-p02", "layer": "本文", "quote": "炎有文才解音律言論給㨗多服其能理"},
+  {"id": "lyn-p03", "layer": "本文", "quote": "靈帝時州郡辟命皆不就"},
+  {"id": "lyn-p04", "layer": "本文", "quote": "賢愚豈嘗類禀性在清濁"},
+  {"id": "lyn-p05", "layer": "本文", "quote": "通塞茍由已志士不相卜"},
+  {"id": "lyn-p06", "layer": "本文", "quote": "賢才抑不用逺投荆南沙"},
+  {"id": "lyn-p07", "layer": "本文", "quote": "安得孔仲尼為世陳四科"},
+  {"id": "lyn-p08", "layer": "本文", "quote": "炎後風病慌忽性至孝遭母憂病甚發動"},
+  {"id": "lyn-p09", "layer": "本文", "quote": "妻始産而驚死妻家訟之收繫獄"},
+  {"id": "lyn-p10", "layer": "本文", "quote": "炎病不能理對熹平六年遂死獄中時年二十八"},
+  {"id": "lyn-p11", "layer": "本文", "quote": "尚書盧植為之誄讚以昭其懿徳"},
+  {"id": "lyn-p12", "layer": "本文", "quote": "陳平敖里社韓信釣河曲"},
+  {"id": "lyn-p13", "layer": "本文", "quote": "絳灌臨衡宰謂誼崇浮華"}
+ ],
+ "events": [
+  {"id": "lyn-e01", "person": "li-yan", "kind": "出自", "layer": "本文", "summary": "字は文勝、范陽の人。酈食其の後。", "evidence": ["lyn-p01"]},
+  {"id": "lyn-e02", "person": "li-yan", "kind": "学業", "layer": "本文", "summary": "文才があり、音律を解し、言論は敏かった。", "evidence": ["lyn-p02"]},
+  {"id": "lyn-e03", "person": "li-yan", "kind": "辞退", "layer": "本文", "summary": "靈帝の時、州郡の辟命にみな就かなかった。", "evidence": ["lyn-p03"]},
+  {"id": "lyn-e04", "person": "li-yan", "kind": "著作", "layer": "本文", "summary": "詩二篇。「賢愚豈に嘗て類せんや、稟性は清濁に在り。通塞は苟くも己に由る、志士は相卜せず」。", "evidence": ["lyn-p04", "lyn-p05"], "links": [{"to": "lyn-e03", "kind": "作用"}]},
+  {"id": "lyn-e05", "person": "li-yan", "kind": "著作", "layer": "本文", "summary": "二篇めは、賢才が抑えられて用いられないのを嘆き、「安くんぞ孔仲尼を得て、世の為に四科を陳べん」と結ぶ。", "evidence": ["lyn-p06", "lyn-p07"], "links": [{"to": "lyn-e04", "kind": "作用"}]},
+  {"id": "lyn-e06", "person": "li-yan", "kind": "境遇", "layer": "本文", "summary": "風病で気が乱れ、至孝だったので、母の憂いに会って甚だしくなった。", "evidence": ["lyn-p08"]},
+  {"id": "lyn-e07", "person": "li-yan", "kind": "事件", "layer": "本文", "summary": "産んだばかりの妻が、発作に驚いて死に、妻の家に訟えられて獄に繋がれた。", "evidence": ["lyn-p09"], "links": [{"to": "lyn-e06", "kind": "作用"}]},
+  {"id": "lyn-e08", "person": "li-yan", "kind": "死", "date_original": "熹平六年", "layer": "本文", "summary": "病で弁明できず、熹平六年、獄で死んだ。二十八歳。", "evidence": ["lyn-p10"], "links": [{"to": "lyn-e07", "kind": "作用"}]},
+  {"id": "lyn-e09", "person": "li-yan", "kind": "顕彰", "layer": "本文", "summary": "尚書の盧植が誄を作って徳を顕した。", "participants": [{"role": "評価者", "name": "盧植", "person": "lu-zhi"}], "evidence": ["lyn-p11"]}
+ ],
+ "notes": [
+  {"id": "lyn-q01", "kind": "考察", "person": "li-yan", "title": "「己に由る」と「用いられない」", "detail": "一篇めは、運は自分で開くと歌い、陳平と韓信を挙げる。二篇めは、賈誼が絳・灌に退けられたことを挙げ、孔子のような目利きを求める。若い人の自信と、選ぶ側への不信が並んでいる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lyn-e04"], "evidence": ["lyn-p12", "lyn-p13"]}
+ ],
+ "surveys": [
+  {"person": "li-yan", "topic": "孝廉", "status": "記載なし", "note": "酈炎伝を終わりまで読んだ。州郡の辟命を断った。孝廉の記事は無い。"}
+ ]
+}

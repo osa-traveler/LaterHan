@@ -1,0 +1,44 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "何休傳"},
+ "passages": [
+  {"id": "hxu-p01", "layer": "本文", "quote": "何休字邵公任城樊人也父豹少府"},
+  {"id": "hxu-p02", "layer": "本文", "quote": "休為人質朴訥口而雅有心思精研六經世儒無及者"},
+  {"id": "hxu-p03", "layer": "本文", "quote": "以列卿子詔拜郎中非其好也辭病而去"},
+  {"id": "hxu-p04", "layer": "本文", "quote": "太傅陳蕃辟之與參政事"},
+  {"id": "hxu-p05", "layer": "本文", "quote": "蕃敗休坐廢錮"},
+  {"id": "hxu-p06", "layer": "本文", "quote": "乃作春秋公羊解詁覃思不闚門十有七年"},
+  {"id": "hxu-p07", "layer": "本文", "quote": "又以春秋駮漢事六百餘條妙得公羊本意"},
+  {"id": "hxu-p08", "layer": "本文", "quote": "休善歴算與其師博士羊弼追述李育意以難二傳作公羊墨守左氏膏肓穀梁廢疾"},
+  {"id": "hxu-p09", "layer": "本文", "quote": "黨禁解又辟司徒羣公表休道術深明宜侍帷幄倖臣不悦之乃拜議郎"},
+  {"id": "hxu-p10", "layer": "本文", "quote": "再遷諫議大夫"},
+  {"id": "hxu-p11", "layer": "本文", "quote": "年五十四光和五年卒"},
+  {"id": "hxu-p12", "layer": "本文", "quote": "休善歴算與其師博士羊弼追述李育意"},
+  {"id": "hxu-p13", "layer": "本文", "quote": "作公羊墨守左氏膏肓穀梁廢疾"},
+  {"id": "hxu-a01", "layer": "本文", "juan": 65, "juan_common": "35", "biography": "鄭𤣥傳", "quote": "休見而歎曰康成入吾室操吾矛以伐我乎"},
+  {"id": "hxu-a02", "layer": "本文", "juan": "109下", "juan_common": "79下", "biography": "服䖍傳", "quote": "又以左傳駮何休之所駮漢事六十條"},
+  {"id": "hxu-p14", "layer": "本文", "quote": "黨禁解又辟司徒"}
+ ],
+ "events": [
+  {"id": "hxu-e01", "person": "he-xiu", "kind": "出自", "layer": "本文", "summary": "字は邵公、任城樊の人。父の豹は少府。", "evidence": ["hxu-p01"]},
+  {"id": "hxu-e02", "person": "he-xiu", "kind": "容貌", "layer": "本文", "summary": "質朴で口が重かったが、雅やかな思いがあった。六経を究め、及ぶ者が無かった。", "evidence": ["hxu-p02"]},
+  {"id": "hxu-e03", "person": "he-xiu", "kind": "恩蔭", "office": "郎中", "layer": "本文", "summary": "列卿の子として詔で郎中に拝されたが、好むところでなく、病と称して去った。", "evidence": ["hxu-p03"]},
+  {"id": "hxu-e04", "person": "he-xiu", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "太傅の陳蕃に辟されて政事に参じた。", "participants": [{"role": "辟した者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["hxu-p04"]},
+  {"id": "hxu-e05", "person": "he-xiu", "kind": "連坐", "layer": "本文", "summary": "蕃が敗れて廃錮された。", "participants": [{"role": "連坐のもと", "name": "蕃", "person": "chen-fan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hxu-p05"], "links": [{"to": "hxu-e04", "kind": "作用"}]},
+  {"id": "hxu-e06", "person": "he-xiu", "kind": "著作", "layer": "本文", "summary": "『春秋公羊解詁』を作り、十七年、門を闚わなかった。", "evidence": ["hxu-p06"], "links": [{"to": "hxu-e05", "kind": "応答"}]},
+  {"id": "hxu-e07", "person": "he-xiu", "kind": "著作", "layer": "本文", "summary": "春秋で漢の事を六百余条駁し、公羊の本意を得た。", "evidence": ["hxu-p07"]},
+  {"id": "hxu-e08", "person": "he-xiu", "kind": "著作", "layer": "本文", "summary": "師の羊弼と李育の意を追って、『公羊墨守』『左氏膏肓』『穀梁廢疾』を作った。", "participants": [{"role": "師", "name": "羊弼", "person": "yang-bi"}], "evidence": ["hxu-p08"]},
+  {"id": "hxu-e09", "person": "he-xiu", "kind": "辟召", "office": "議郎・諫議大夫", "layer": "本文", "count_status": "1件", "summary": "党禁が解け、司徒に辟された。帷幄に侍らせよとの上表を倖臣が悦ばず、議郎となり、諫議大夫に遷った。", "evidence": ["hxu-p09", "hxu-p10"]},
+  {"id": "hxu-e10", "person": "he-xiu", "kind": "死", "date_original": "光和五年", "layer": "本文", "summary": "五十四歳、光和五年に死んだ。", "evidence": ["hxu-p11"]}
+ ],
+ "relations": [
+  {"id": "hxu-r01", "person": "he-xiu", "kind": "師", "other": "yang-bi", "layer": "本文", "note": "弼が師、休が弟子。", "evidence": ["hxu-p12"]}
+ ],
+ "notes": [
+  {"id": "hxu-q01", "kind": "考察", "person": "he-xiu", "persons": ["zheng-xuan", "fu-qian"], "title": "論敵に、室に入られる", "detail": "休の三書に、鄭𤣥が三書で答え、休は「我が矛で我を伐つ」と嘆いた。二人とも党錮で門を閉じた時に書いた。服䖍も、休の「漢事を駁する」六百余条のうち六十条を左伝で駁している。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["hxu-e08", "hxu-e07"], "evidence": ["hxu-p13", "hxu-a01", "hxu-a02"]},
+  {"id": "hxu-q02", "kind": "未解決点", "person": "he-xiu", "title": "光和五年に死んだ人の「黨禁解」", "detail": "休の死は光和五年、党錮の赦は黄巾の起った中平元年で、死のあとになる。伝の「黨禁解」は、それより前の、一部を許した時のことか。靈帝紀で確かめる。", "author": "AI", "status": "未着手", "next_step": "靈帝紀の光和年間の、党人についての詔を読む。", "date": "2026-12-23", "evidence": ["hxu-p14", "hxu-p11"]}
+ ],
+ "surveys": [
+  {"person": "he-xiu", "topic": "孝廉", "status": "記載なし", "note": "何休伝を終わりまで読んだ。列卿の子として郎中、のち辟召。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "73", "juan_common": "43", "biography": "朱暉傳（孫穆）"},
+ "passages": [
+  {"id": "zmu-p01", "layer": "本文", "quote": "暉復上疏諫頃之病卒子頡修儒術安帝時至陳相頡子穆穆字公叔"},
+  {"id": "zmu-p02", "layer": "本文", "quote": "年五歲便有孝稱父母有病輒不飲食差乃復常"},
+  {"id": "zmu-p03", "layer": "本文", "quote": "或時思至不自知亡失衣冠顛隊阬岸其父常以為專愚幾不知數馬足"},
+  {"id": "zmu-p04", "layer": "本文", "quote": "初舉孝亷順帝末江淮盜賊羣起"},
+  {"id": "zmu-p05", "layer": "本文", "quote": "朱公叔兼資文武海内奇士"},
+  {"id": "zmu-p06", "layer": "本文", "quote": "冀亦素聞穆名乃辟之使典兵事甚見親任"},
+  {"id": "zmu-p07", "layer": "本文", "quote": "因推災異奏記以勸戒冀"},
+  {"id": "zmu-p08", "layer": "本文", "quote": "於是請暠為從事中郎薦巴為議郎舉穆高第為侍御史"},
+  {"id": "zmu-p09", "layer": "本文", "quote": "同郡趙康叔盛者隱於武當山"},
+  {"id": "zmu-p10", "layer": "本文", "quote": "穆時年五十乃奉書稱弟子及康殁喪之如師"},
+  {"id": "zmu-p11", "layer": "本文", "quote": "常感時澆薄慕尚敦篤乃作崇厚論"},
+  {"id": "zmu-p12", "layer": "本文", "quote": "穆又著絶交論亦矯時之作"},
+  {"id": "zmu-p13", "layer": "本文", "quote": "穆以故吏懼其釁積招禍復奏記諌曰"},
+  {"id": "zmu-p14", "layer": "本文", "quote": "冀終不悟報書云如此僕亦無一可邪"},
+  {"id": "zmu-p15", "layer": "本文", "quote": "故擢穆為冀州刺史"},
+  {"id": "zmu-p16", "layer": "本文", "quote": "冀部令長聞穆濟河解印綬去者四十餘人"},
+  {"id": "zmu-p17", "layer": "本文", "quote": "有宦者趙忠喪父歸塟安平僭為璵璠玉匣偶人"},
+  {"id": "zmu-p18", "layer": "本文", "quote": "遂發墓剖棺陳尸出之而收其家屬"},
+  {"id": "zmu-p19", "layer": "本文", "quote": "帝聞大怒徴穆詣廷尉輸作左校"},
+  {"id": "zmu-p20", "layer": "本文", "quote": "太學書生劉陶等數千人詣闕上書訟穆曰"},
+  {"id": "zmu-p21", "layer": "本文", "quote": "臣願黥首繋趾代穆校作帝覽其奏乃赦之"},
+  {"id": "zmu-p22", "layer": "本文", "quote": "愚臣以為可悉罷省遵復往初率由舊章"},
+  {"id": "zmu-p23", "layer": "本文", "quote": "帝怒不應穆伏不肯起左右傳出良久乃趨而去"},
+  {"id": "zmu-p24", "layer": "本文", "quote": "憤懣發疽延熹六年卒時年六十四禄仕數十年蔬食布衣家無餘財"},
+  {"id": "zmu-p25", "layer": "本文", "quote": "䇿詔襃述追贈益州太守"},
+  {"id": "zmu-p26", "layer": "本文", "quote": "及穆卒蔡邕復與門人共述其體行諡為文忠先生"},
+  {"id": "zmu-p27", "layer": "本文", "quote": "諫頃之病卒子頡修儒術安帝時至陳相頡子穆"},
+  {"id": "zmu-p28", "layer": "本文", "quote": "穆時年五十乃奉書稱弟子"},
+  {"id": "zmu-p29", "layer": "本文", "quote": "穆以故吏懼其釁積招禍"},
+  {"id": "zmu-p30", "layer": "本文", "quote": "案漢故事中常侍參選士人建武以後乃悉用宦者"},
+  {"id": "zmu-p31", "layer": "本文", "quote": "自和熹太后以女主稱制不接公卿乃以閹人為常侍"}
+ ],
+ "events": [
+  {"id": "zmu-e01", "person": "zhu-mu", "kind": "出自", "layer": "本文", "summary": "字は公叔。朱暉の孫、頡の子。", "evidence": ["zmu-p01"]},
+  {"id": "zmu-e02", "person": "zhu-mu", "kind": "行状", "layer": "本文", "summary": "五歳で孝と称され、父母が病むと飲食しなかった。", "evidence": ["zmu-p02"]},
+  {"id": "zmu-e03", "person": "zhu-mu", "kind": "逸話", "layer": "本文", "summary": "学に耽り、衣冠を失っても、穴に落ちても気づかなかった。父は「馬の足も数えられまい」と言った。", "evidence": ["zmu-p03"]},
+  {"id": "zmu-e04", "person": "zhu-mu", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["zmu-p04"]},
+  {"id": "zmu-e05", "person": "zhu-mu", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "梁冀が「海内の奇士」と聞いて辟し、兵事を典らせて親しく任じた。", "participants": [{"role": "辟した者", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zmu-p05", "zmu-p06"]},
+  {"id": "zmu-e06", "person": "zhu-mu", "kind": "奏記", "layer": "本文", "summary": "災異に寄せて冀に、忠正を親しみ、私欲を割き、佞悪を遠ざけよと勧めた。冀は种暠と欒巴を用い、穆を髙第に挙げて侍御史とした。", "participants": [{"role": "諫められた者", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "薦められた者", "name": "暠", "person": "chong-gao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "薦められた者", "name": "巴", "person": "luan-ba", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zmu-p07", "zmu-p08"], "links": [{"to": "zmu-e05", "kind": "作用"}]},
+  {"id": "zmu-e07", "person": "zhu-mu", "kind": "学業", "layer": "本文", "summary": "五十のとき、武當山に隠れる同郡の趙康に、書を奉じて弟子と称した。死ぬと師の喪に服した。", "participants": [{"role": "師", "name": "趙康", "person": "zhao-kang-ws"}], "evidence": ["zmu-p09", "zmu-p10"]},
+  {"id": "zmu-e08", "person": "zhu-mu", "kind": "著作", "layer": "本文", "summary": "世の薄いのを嘆き、「崇厚論」を作った。人の過ちを覆い、人の失を救うのが敦と厚だと説く。「絶交論」も著した。", "evidence": ["zmu-p11", "zmu-p12"]},
+  {"id": "zmu-e09", "person": "zhu-mu", "kind": "奏記", "layer": "本文", "summary": "故吏として、また極諫した。税は十倍になり、民は打たれて死に、みな尊府の名で奪われていると。冀は「僕には一つの可もないのか」と返したが、罪しなかった。", "participants": [{"role": "諫められた者", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zmu-p13", "zmu-p14"], "links": [{"to": "zmu-e05", "kind": "作用"}]},
+  {"id": "zmu-e10", "person": "zhu-mu", "kind": "任命", "office": "冀州刺史", "layer": "本文", "summary": "冀州刺史に擢かれた。河を渡ると聞いて、印綬を解いて去る令長が四十余人いた。", "evidence": ["zmu-p15", "zmu-p16"]},
+  {"id": "zmu-e11", "person": "zhu-mu", "kind": "弾劾", "layer": "本文", "summary": "宦官の趙忠が父を葬るのに玉匣と偶人を僭したので、墓を発いて屍を出し、家族を捕えた。", "participants": [{"role": "弾劾された者", "name": "趙忠", "person": "zhao-zhong"}], "evidence": ["zmu-p17", "zmu-p18"], "links": [{"to": "zmu-e10", "kind": "応答"}]},
+  {"id": "zmu-e12", "person": "zhu-mu", "kind": "処罰", "layer": "本文", "summary": "帝は大いに怒り、廷尉に徴して左校に送った。", "evidence": ["zmu-p19"], "links": [{"to": "zmu-e11", "kind": "応答"}]},
+  {"id": "zmu-e13", "person": "zhu-mu", "kind": "救済", "layer": "本文", "summary": "太學の劉陶ら数千人が闕に詣で「黥首繋趾し、穆に代わって校作せん」と訟え、赦された。", "participants": [{"role": "救済者", "name": "劉陶", "person": "liu-tao"}], "evidence": ["zmu-p20", "zmu-p21"], "links": [{"to": "zmu-e12", "kind": "応答"}]},
+  {"id": "zmu-e14", "person": "zhu-mu", "kind": "上疏", "layer": "本文", "summary": "尚書となり、宦官を罷めて旧章に戻し、中常侍に士人を選べと上疏した。口でも述べ、帝が怒っても伏して起たなかった。", "evidence": ["zmu-p22", "zmu-p23"]},
+  {"id": "zmu-e15", "person": "zhu-mu", "kind": "死", "date_original": "延熹六年", "layer": "本文", "summary": "宦官に詆られ、憤りの疽で死んだ。六十四歳。数十年仕え、蔬食布衣で、家に余る財は無かった。", "evidence": ["zmu-p24"], "links": [{"to": "zmu-e14", "kind": "作用"}]},
+  {"id": "zmu-e16", "person": "zhu-mu", "kind": "顕彰", "layer": "本文", "summary": "益州太守を贈られ、蔡邕と門人が「文忠先生」と諡した。", "participants": [{"role": "評価者", "name": "蔡邕", "person": "cai-yong"}], "evidence": ["zmu-p25", "zmu-p26"]}
+ ],
+ "relations": [
+  {"id": "zmu-r01", "person": "zhu-mu", "kind": "祖父", "other": "zhu-hui", "layer": "本文", "note": "暉が祖父、穆が孫。", "evidence": ["zmu-p27"]},
+  {"id": "zmu-r02", "person": "zhu-mu", "kind": "父", "other": "zhu-jie", "layer": "本文", "note": "頡が父、穆が子。", "evidence": ["zmu-p27"]},
+  {"id": "zmu-r03", "person": "zhu-mu", "kind": "師", "other": "zhao-kang-ws", "layer": "本文", "note": "康が師。", "evidence": ["zmu-p28"]},
+  {"id": "zmu-r04", "person": "zhu-mu", "kind": "故吏", "other": "liang-ji", "layer": "本文", "note": "穆は冀の故吏。", "evidence": ["zmu-p29"]}
+ ],
+ "notes": [
+  {"id": "zmu-q01", "kind": "考察", "person": "zhu-mu", "persons": ["liang-ji", "liu-tao"], "title": "梁冀の故吏が、宦官の敵になる", "detail": "穆は冀に辟されて世に出て、二度諫めたが、去りはしなかった。のちに宦官の墓を発いて罪となり、太學の数千人が救った。外戚の府で育ち、宦官と争い、学生に支えられる。党錮の前の形が、一人の伝に揃っている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zmu-e05", "zmu-e11", "zmu-e12"], "evidence": ["zmu-p13", "zmu-p20"]},
+  {"id": "zmu-q02", "kind": "考察", "person": "zhu-mu", "persons": ["yuan-shao"], "title": "宦官を士人に戻す案", "detail": "中常侍はもと士人も選ばれ、殤帝の延平のころから宦官が栄えた、女主が公卿に接しないためだった、と因を制度に求めている。袁紹の皆殺しより三十年ほど前に、入れ替えの案があった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zmu-e14"], "evidence": ["zmu-p30", "zmu-p31"]}
+ ],
+ "surveys": [
+  {"person": "zhu-mu", "topic": "孝廉", "status": "記載あり", "note": "「初舉孝亷」。そのあと順帝の末に梁冀に辟された。孝廉で就いた官は書かれていない。"}
+ ]
+}

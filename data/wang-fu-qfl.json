@@ -1,0 +1,47 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "79", "juan_common": "49", "biography": "王符傳"},
+ "passages": [
+  {"id": "wqf-p01", "layer": "本文", "quote": "王符字節信安定臨涇人也"},
+  {"id": "wqf-p02", "layer": "本文", "quote": "少好學有志操與馬融竇章張衡崔瑗等友善"},
+  {"id": "wqf-p03", "layer": "本文", "quote": "安定俗鄙庶孽而符無外家為鄉人所賤"},
+  {"id": "wqf-p04", "layer": "本文", "quote": "世務游宦當塗者更相薦引而符獨耿介不同於俗以此遂不得升進"},
+  {"id": "wqf-p05", "layer": "本文", "quote": "志意藴憤乃隐居著書三十餘篇以譏當時失得不欲章顯其名故號曰潛夫論"},
+  {"id": "wqf-p06", "layer": "本文", "quote": "今察洛陽資末業者什於農夫"},
+  {"id": "wqf-p07", "layer": "本文", "quote": "是則一夫耕百人食之"},
+  {"id": "wqf-p08", "layer": "本文", "quote": "今京師貴戚郡縣豪家生不極養死乃崇喪"},
+  {"id": "wqf-p09", "layer": "本文", "quote": "略計所舉嵗且二百覽察其狀則徳侔顔冉詳覈厥能則鮮及中人"},
+  {"id": "wqf-p10", "layer": "本文", "quote": "是為日三十萬人廢其業也以中農率之則是嵗三百萬人受其飢者也"},
+  {"id": "wqf-p11", "layer": "本文", "quote": "今日賊良民之甚者莫大於數赦贖"},
+  {"id": "wqf-p12", "layer": "本文", "quote": "規臥不迎既入而問卿前在郡食鴈美乎有頃又白王符在門"},
+  {"id": "wqf-p13", "layer": "本文", "quote": "乃驚遽而起衣不及帶屣履出迎援符手而還與同坐極歡"},
+  {"id": "wqf-p14", "layer": "本文", "quote": "時人為之語曰徒見二千石不如一縫掖言書生道義之為貴也"},
+  {"id": "wqf-p15", "layer": "本文", "quote": "符竟不仕終於家"},
+  {"id": "wqf-p16", "layer": "本文", "quote": "是以朋黨用私背實趨華其貢士者不復依其質幹凖其才行但虛造聲譽妄生羽毛"}
+ ],
+ "events": [
+  {"id": "wqf-e01", "person": "wang-fu-qfl", "kind": "出自", "layer": "本文", "summary": "字は節信、安定臨涇の人。", "evidence": ["wqf-p01"]},
+  {"id": "wqf-e02", "person": "wang-fu-qfl", "kind": "交友", "layer": "本文", "summary": "馬融・竇章・張衡・崔瑗らと親しかった。", "participants": [{"role": "友", "name": "馬融", "person": "ma-rong"}, {"role": "友", "name": "竇章", "person": "dou-zhang"}, {"role": "友", "name": "張衡", "person": "zhang-heng"}, {"role": "友", "name": "崔瑗", "person": "cui-yuan"}], "evidence": ["wqf-p02"]},
+  {"id": "wqf-e03", "person": "wang-fu-qfl", "kind": "境遇", "layer": "本文", "summary": "庶子で母方の家が無く、郷人に賤しまれた。", "evidence": ["wqf-p03"]},
+  {"id": "wqf-e04", "person": "wang-fu-qfl", "kind": "行状", "layer": "本文", "summary": "引き立て合って官に遊ぶ世に、耿介で同じず、昇進できなかった。", "evidence": ["wqf-p04"]},
+  {"id": "wqf-e05", "person": "wang-fu-qfl", "kind": "著作", "layer": "本文", "summary": "隠れて三十余篇を著し、名を章したくないとして『潛夫論』と号した。", "evidence": ["wqf-p05"], "links": [{"to": "wqf-e04", "kind": "作用"}, {"to": "wqf-e03", "kind": "作用"}]},
+  {"id": "wqf-e06", "person": "wang-fu-qfl", "kind": "批判", "layer": "本文", "summary": "「浮侈篇」で、洛陽の末業は農の十倍、一人が耕して百人が食うと数え、玉匣と楠の棺の厚葬を責めた。", "evidence": ["wqf-p06", "wqf-p07", "wqf-p08"], "links": [{"to": "wqf-e05", "kind": "作用"}]},
+  {"id": "wqf-e07", "person": "wang-fu-qfl", "kind": "批判", "layer": "本文", "summary": "「實貢篇」で、挙げられる者は年に二百、状は顔回・冉有に並ぶのに、確かめると中人に及ぶ者も少ない、と書いた。", "evidence": ["wqf-p09"], "links": [{"to": "wqf-e05", "kind": "作用"}]},
+  {"id": "wqf-e08", "person": "wang-fu-qfl", "kind": "批判", "layer": "本文", "summary": "「愛日篇」で、訟えのために日に三十万人が業を廃し、年に三百万人が飢えると数えた。", "evidence": ["wqf-p10"], "links": [{"to": "wqf-e05", "kind": "作用"}]},
+  {"id": "wqf-e09", "person": "wang-fu-qfl", "kind": "批判", "layer": "本文", "summary": "「述赦篇」で、良民を最も損なうのは度々の赦と贖だと論じた。", "evidence": ["wqf-p11"], "links": [{"to": "wqf-e05", "kind": "作用"}]},
+  {"id": "wqf-e10", "person": "wang-fu-qfl", "kind": "逸話", "layer": "本文", "summary": "帰郷した皇甫規は、貨で雁門太守を得た人が来ると寝たまま「雁は美味かったか」と言い、符が来ると帯も結ばず履をつっかけて迎えた。", "participants": [{"role": "迎えた者", "name": "規", "person": "huangfu-gui", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wqf-p12", "wqf-p13"]},
+  {"id": "wqf-e11", "person": "wang-fu-qfl", "kind": "評価", "layer": "本文", "summary": "「徒に二千石を見るも、一縫掖に如かず」と語られた。", "evidence": ["wqf-p14"], "links": [{"to": "wqf-e10", "kind": "応答"}]},
+  {"id": "wqf-e12", "person": "wang-fu-qfl", "kind": "死", "layer": "本文", "summary": "ついに仕えず、家で終わった。", "evidence": ["wqf-p15"]}
+ ],
+ "relations": [
+  {"id": "wqf-r01", "person": "wang-fu-qfl", "kind": "友人", "other": "ma-rong", "layer": "本文", "note": "親しかった。", "evidence": ["wqf-p02"]},
+  {"id": "wqf-r02", "person": "wang-fu-qfl", "kind": "友人", "other": "zhang-heng", "layer": "本文", "note": "親しかった。", "evidence": ["wqf-p02"]},
+  {"id": "wqf-r03", "person": "wang-fu-qfl", "kind": "友人", "other": "cui-yuan", "layer": "本文", "note": "親しかった。", "evidence": ["wqf-p02"]}
+ ],
+ "notes": [
+  {"id": "wqf-q01", "kind": "考察", "person": "wang-fu-qfl", "title": "推薦の外にいた人が、推薦を数えた", "detail": "実貢篇は、年に二百という数を出し、状に書かれた徳と、実の能の差を言う。庶子で外家が無く、引き立ての網に入れなかった人の書いたものだ。孝廉を集計するとき、「状」の言葉は割り引いて読む必要がある、という当時の証言になる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["wqf-e07", "wqf-e04"], "evidence": ["wqf-p16"]}
+ ],
+ "surveys": [
+  {"person": "wang-fu-qfl", "topic": "孝廉", "status": "記載なし", "note": "王符伝を終わりまで読んだ。「符竟不仕」。挙げられた記事は無い。『潛夫論』の實貢篇に、挙げる制度への批判がある。"}
+ ]
+}

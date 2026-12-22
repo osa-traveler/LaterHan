@@ -1,0 +1,52 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "107", "juan_common": "77", "biography": "陽球傳"},
+ "passages": [
+  {"id": "yqi-p01", "layer": "本文", "quote": "陽球字方正漁陽泉州人也家世大姓冠蓋球能撃劒習弓馬性嚴厲好申韓之學"},
+  {"id": "yqi-p02", "layer": "本文", "quote": "郡吏有辱其母者球結少年數十人殺吏滅其家由是知名"},
+  {"id": "yqi-p03", "layer": "本文", "quote": "初舉孝亷補尚書侍郎閑逹故事"},
+  {"id": "yqi-p04", "layer": "本文", "quote": "初舉孝亷補尚書侍郎閑逹故事其章奏處議常為臺閣所崇信"},
+  {"id": "yqi-p05", "layer": "本文", "quote": "出為高唐令以嚴苛過理郡守收舉㑹赦見原辟司徒劉寵府舉高第"},
+  {"id": "yqi-p06", "layer": "本文", "quote": "球到設方略凶賊殄破收郡中姦吏盡殺之"},
+  {"id": "yqi-p07", "layer": "本文", "quote": "今一蠲徃愆期諸來效"},
+  {"id": "yqi-p08", "layer": "本文", "quote": "奏罷鴻都文學曰"},
+  {"id": "yqi-p09", "layer": "本文", "quote": "願罷鴻都之選以消天下之謗書奏不省"},
+  {"id": "yqi-p10", "layer": "本文", "quote": "若陽球作司𨽻此曹子安得容乎光和二年遷為司𨽻校尉"},
+  {"id": "yqi-p11", "layer": "本文", "quote": "球使以土窒萌口箠朴交至父子悉死杖下熲亦自殺"},
+  {"id": "yqi-p12", "layer": "本文", "quote": "乃僵磔甫屍於夏城門大署牓曰賊臣王甫"},
+  {"id": "yqi-p13", "layer": "本文", "quote": "諸奢飾之物皆各緘縢不敢陳設京師畏震"},
+  {"id": "yqi-p14", "layer": "本文", "quote": "我曹自可相食何宜使犬䑛其汁乎"},
+  {"id": "yqi-p15", "layer": "本文", "quote": "帝乃徙球為衛尉"},
+  {"id": "yqi-p16", "layer": "本文", "quote": "願假臣一月必令豺狼鴟梟各服其辜叩頭流血殿上呵叱曰衛尉扞詔邪"},
+  {"id": "yqi-p17", "layer": "本文", "quote": "其冬司徒劉郃與球議收案張譲曹節節等知之共誣白郃等"},
+  {"id": "yqi-p18", "layer": "本文", "quote": "遂收球送洛陽獄誅死妻子徙邉"},
+  {"id": "yqi-a01", "layer": "本文", "juan": "90下", "juan_common": "60下", "biography": "蔡邕傳", "quote": "球即中常侍程璜女夫也"},
+  {"id": "yqi-a02", "layer": "本文", "juan": "90下", "juan_common": "60下", "biography": "蔡邕傳", "quote": "楊球使客追路刺邕客感其義皆莫為用"},
+  {"id": "yqi-p19", "layer": "本文", "quote": "球嘗拊髀發憤"},
+  {"id": "yqi-p20", "layer": "本文", "quote": "不宜使在司𨽻以騁毒虐帝乃徙球為衛尉"}
+ ],
+ "events": [
+  {"id": "yqi-e01", "person": "yang-qiu", "kind": "出自", "layer": "本文", "summary": "字は方正、漁陽泉州の人。代々の大姓。剣と弓馬をよくし、厳しく、申・韓の学を好んだ。", "evidence": ["yqi-p01"]},
+  {"id": "yqi-e02", "person": "yang-qiu", "kind": "行状", "layer": "本文", "summary": "母を辱めた郡吏を、若者数十人と殺してその家を滅ぼし、名を知られた。", "evidence": ["yqi-p02"]},
+  {"id": "yqi-e03", "person": "yang-qiu", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["yqi-p03"], "links": [{"to": "yqi-e04", "kind": "経路"}]},
+  {"id": "yqi-e04", "person": "yang-qiu", "kind": "任命", "office": "尚書侍郎", "layer": "本文", "summary": "尚書侍郎。故事に通じ、章奏は臺閣に信じられた。", "evidence": ["yqi-p04"]},
+  {"id": "yqi-e05", "person": "yang-qiu", "kind": "任命", "office": "髙唐令", "layer": "本文", "summary": "髙唐令となり、苛酷に過ぎて郡守に捕えられ、赦に会った。司徒の劉寵の府に辟された。", "participants": [{"role": "辟した者", "name": "劉寵", "person": "liu-chong"}], "evidence": ["yqi-p05"]},
+  {"id": "yqi-e06", "person": "yang-qiu", "kind": "治績", "office": "九江太守・平原相", "layer": "本文", "summary": "九江太守として山の賊を破り、郡中の姦吏を捕えてみな殺した。平原の相では「旧怨は問わぬが、改めぬ者は容れぬ」と教を出し、郡は畏れ服した。", "evidence": ["yqi-p06", "yqi-p07"]},
+  {"id": "yqi-e07", "person": "yang-qiu", "kind": "上書", "layer": "本文", "summary": "尚書令として、鴻都文學の楽松らに像と賛を作るのを止め、鴻都の選を罷めるよう奏した。省みられなかった。", "evidence": ["yqi-p08", "yqi-p09"]},
+  {"id": "yqi-e08", "person": "yang-qiu", "kind": "誅", "office": "司𨽻校尉", "date_original": "光和二年", "layer": "本文", "summary": "「陽球が司隸となれば、この輩を容れようか」と言っていて、光和二年に司隸校尉となると、王甫と段熲らを捕え、自ら拷問し、甫の子の萌の口を土で塞いで打ち、父子とも杖の下で死なせた。", "participants": [{"role": "誅された者", "name": "熲", "person": "duan-jiong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺された者", "name": "萌", "person": "wang-meng-yl", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yqi-p10", "yqi-p11"]},
+  {"id": "yqi-e09", "person": "yang-qiu", "kind": "処罰", "layer": "本文", "summary": "甫の屍を夏城門に磔し、「賊臣王甫」と大書した。権門は息をひそめ、奢った物を縛って隠し、京師は震えた。", "participants": [{"role": "罰せられた者", "name": "王甫", "person": "wang-fu"}], "evidence": ["yqi-p12", "yqi-p13"], "links": [{"to": "yqi-e08", "kind": "作用"}]},
+  {"id": "yqi-e10", "person": "yang-qiu", "kind": "妨害", "layer": "本文", "summary": "曹節が屍を見て「我らは互いに食らってもよいが、なぜ犬に汁を舐めさせるか」と涙を拭い、帝に説いて球を衞尉に徙させた。", "evidence": ["yqi-p14", "yqi-p15"], "links": [{"to": "yqi-e09", "kind": "応答"}]},
+  {"id": "yqi-e11", "person": "yang-qiu", "kind": "問答", "layer": "本文", "summary": "球は「一月を仮してくれれば、豺狼鴟梟をみな罪に伏させる」と、血の流れるまで叩頭した。「衞尉は詔を扞むか」と叱られ、再三で受けた。", "evidence": ["yqi-p16"], "links": [{"to": "yqi-e10", "kind": "応答"}]},
+  {"id": "yqi-e12", "person": "yang-qiu", "kind": "死", "layer": "本文", "summary": "その冬、劉郃と張讓・曹節を捕えようと議し、知られて誣いられ、洛陽の獄で誅された。妻子は辺に徙された。", "participants": [{"role": "共同者", "name": "劉郃", "person": "liu-he-sikong"}, {"role": "誣告者", "name": "曹節", "person": "cao-jie"}], "evidence": ["yqi-p17", "yqi-p18"], "links": [{"to": "yqi-e10", "kind": "作用"}]}
+ ],
+ "relations": [
+  {"id": "yqi-r01", "person": "yang-qiu", "kind": "姻戚", "other": "cheng-huang", "layer": "本文", "note": "璜の女が球の妻。", "evidence": ["yqi-a01"]}
+ ],
+ "notes": [
+  {"id": "yqi-q01", "kind": "考察", "person": "yang-qiu", "persons": ["cai-yong", "cheng-huang", "wang-fu"], "title": "宦官の婿が、宦官を殺した", "detail": "蔡邕伝は、球を中常侍の程璜の女の夫とし、蔡邕を刺そうとした人として書く。本伝には、婿だったことが出ない。宦官を一括りにできず、個々の敵と縁で動いていたことが見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["yqi-e08"], "evidence": ["yqi-a02", "yqi-p19"]},
+  {"id": "yqi-q02", "kind": "考察", "person": "yang-qiu", "persons": ["yuan-shao", "cao-jie"], "title": "「一月」が、次の十年を分けた", "detail": "曹節は、球を司隸から外すだけで済ませた。職が替われば捕える権が無くなる。十年後に袁紹が司隸校尉となって宦官を殺し尽くすことを思うと、司隸校尉という官の重さが分かる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["yqi-e10"], "evidence": ["yqi-p20"]}
+ ],
+ "surveys": [
+  {"person": "yang-qiu", "topic": "孝廉", "status": "記載あり", "note": "「初舉孝亷補尚書侍郎」。母の仇を討って名を知られた後。"}
+ ]
+}

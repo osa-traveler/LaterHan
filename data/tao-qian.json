@@ -1,0 +1,39 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "103", "juan_common": "73", "biography": "陶謙"},
+ "passages": [
+  {"id": "tqi-p01", "layer": "本文", "quote": "陶謙字恭祖丹陽人也少為諸生仕州郡"},
+  {"id": "tqi-p02", "layer": "本文", "quote": "四遷為車騎将軍張溫司馬西討邊章"},
+  {"id": "tqi-p03", "layer": "本文", "quote": "會徐州黄巾起以謙為徐州刺史擊黄巾大破走之境内晏然"},
+  {"id": "tqi-p04", "layer": "本文", "quote": "謙毎遣使間行奉貢西京詔遷為徐州牧加安東将軍封溧陽侯"},
+  {"id": "tqi-p05", "layer": "本文", "quote": "别駕從事趙昱知名士也而以忠直見疏"},
+  {"id": "tqi-p06", "layer": "本文", "quote": "曹宏等䜛慝小人謙甚親任之良善多被其害由斯漸亂"},
+  {"id": "tqi-p07", "layer": "本文", "quote": "初曹操父嵩避難琅邪時謙别将守隂平士卒利嵩財寶遂襲殺之"},
+  {"id": "tqi-p08", "layer": "本文", "quote": "初平四年曹操擊謙破彭城傅陽謙退保郯"},
+  {"id": "tqi-p09", "layer": "本文", "quote": "凡殺男女數十萬人雞犬無餘泗水為之不流"},
+  {"id": "tqi-p10", "layer": "本文", "quote": "謙懼不免欲走歸丹陽會張邈迎吕布據兗州操還擊布是歲謙病死"},
+  {"id": "tqi-p11", "layer": "本文", "quote": "初同郡人笮融聚衆數百往依於謙謙使督廣陵下邳彭城運糧"},
+  {"id": "tqi-p12", "layer": "本文", "quote": "大起浮屠寺上累金盤下為重樓又堂閣周囘可容三千許人"},
+  {"id": "tqi-p13", "layer": "本文", "quote": "士卒利嵩財寶遂襲殺之"},
+  {"id": "tqi-a01", "layer": "本文", "juan": 78, "juan_common": "48", "biography": "應奉傳", "quote": "徐州牧陶謙素怨嵩子操數擊之乃使輕騎追嵩徳並殺之於郡界"},
+  {"id": "tqi-p14", "layer": "本文", "quote": "作黄金塗像衣以錦綵毎浴佛輙多設飲飯布席於路"}
+ ],
+ "events": [
+  {"id": "tqi-e01", "person": "tao-qian", "kind": "出自", "layer": "本文", "summary": "字は恭祖、丹陽の人。若くして諸生となり、州郡に仕えた。", "evidence": ["tqi-p01"]},
+  {"id": "tqi-e02", "person": "tao-qian", "kind": "任命", "office": "司馬", "layer": "本文", "summary": "車騎將軍の張温の司馬として、西の邊章を討った。", "participants": [{"role": "上官", "name": "張溫", "person": "zhang-wen"}], "evidence": ["tqi-p02"]},
+  {"id": "tqi-e03", "person": "tao-qian", "kind": "任命", "office": "徐州刺史", "layer": "本文", "summary": "黄巾が起って徐州刺史となり、大いに破って境内を静めた。", "evidence": ["tqi-p03"]},
+  {"id": "tqi-e04", "person": "tao-qian", "kind": "昇進", "office": "徐州牧・安東将軍", "layer": "本文", "summary": "道の絶えたなか、使いをやって長安に貢ぎ、徐州牧、安東將軍、溧陽侯となった。", "evidence": ["tqi-p04"]},
+  {"id": "tqi-e05", "person": "tao-qian", "kind": "人選", "layer": "本文", "summary": "名士の趙昱は忠直で疎まれ、曹宏らの小人を親しみ任せて、乱れていった。", "participants": [{"role": "退けられた者", "name": "趙昱", "person": "zhao-yu-xz"}], "evidence": ["tqi-p05", "tqi-p06"]},
+  {"id": "tqi-e06", "person": "tao-qian", "kind": "事件", "layer": "本文", "summary": "別将の兵が、曹操の父の嵩を財宝のために襲って殺した。", "participants": [{"role": "殺された者", "name": "嵩", "person": "cao-song", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["tqi-p07"]},
+  {"id": "tqi-e07", "person": "tao-qian", "kind": "敗北", "date_original": "初平四年", "layer": "本文", "summary": "曹操に攻められて郯に退いた。操は取慮・睢陵・夏丘を屠り、男女数十万を殺し、泗水は流れなかった。", "participants": [{"role": "攻めた者", "name": "曹操", "person": "cao-cao"}], "evidence": ["tqi-p08", "tqi-p09"], "links": [{"to": "tqi-e06", "kind": "応答"}]},
+  {"id": "tqi-e08", "person": "tao-qian", "kind": "死", "layer": "本文", "summary": "興平元年、操がまた攻めた。丹陽に逃げ帰ろうとしたところ、張邈が呂布を迎え、操は引いた。この年に病死した。", "participants": [{"role": "介入者", "name": "張邈", "person": "zhang-miao"}], "evidence": ["tqi-p10"]},
+  {"id": "tqi-e09", "person": "tao-qian", "kind": "事件", "layer": "本文", "summary": "同郡の笮融に三郡の運糧を任せると、委輸を断って、三千人を容れる浮屠の寺を起こした。", "participants": [{"role": "配下", "name": "笮融", "person": "ze-rong"}], "evidence": ["tqi-p11", "tqi-p12"], "links": [{"to": "tqi-e05", "kind": "作用"}]}
+ ],
+ "notes": [
+  {"id": "tqi-q01", "kind": "未解決点", "person": "tao-qian", "persons": ["cao-song", "cao-cao"], "title": "曹嵩を殺したのは、だれの指図か", "detail": "この伝は、隂平を守る別将の士卒が財宝を欲して襲った、と書く。同じ書の應劭伝は「謙が嵩の子の操に何度も撃たれたのを怨み、軽騎に追わせて殺した」と書く。謙の指図があったかどうかで、食い違っている。", "author": "AI", "status": "未着手", "next_step": "三国志の武帝紀と陶謙伝の注を読む。", "date": "2026-12-23", "events": ["tqi-e06"], "evidence": ["tqi-p13", "tqi-a01"]},
+  {"id": "tqi-q02", "kind": "考察", "person": "tao-qian", "persons": ["ze-rong"], "title": "記録に残る早い仏寺", "detail": "金の盤を重ね、黄金を塗った像に錦を着せ、浴仏のたびに飯を布く。運糧を横取りした笮融の話の中に、寺と像と行事の細かな記事が残っている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["tqi-p14"]}
+ ],
+ "surveys": [
+  {"person": "tao-qian", "topic": "孝廉", "status": "記載なし", "note": "陶謙伝を終わりまで読んだ。諸生から州郡に仕え、四遷して司馬。孝廉の記事は無い。"}
+ ]
+}

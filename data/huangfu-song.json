@@ -1,0 +1,72 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "101", "juan_common": "71", "biography": "皇甫嵩"},
+ "passages": [
+  {"id": "hfs-p01", "layer": "本文", "quote": "皇甫嵩字義眞安定朝那人度遼將軍規之兄子也"},
+  {"id": "hfs-p02", "layer": "本文", "quote": "志介好詩書習弓馬"},
+  {"id": "hfs-p03", "layer": "本文", "quote": "初舉孝廉茂才太尉陳蕃大將軍竇武連辟並不到"},
+  {"id": "hfs-p04", "layer": "本文", "quote": "靈帝公車徵為議郎遷北地太守"},
+  {"id": "hfs-p05", "layer": "本文", "quote": "嵩以為宜解黨禁益出中藏錢西園廐馬以班軍士帝從之"},
+  {"id": "hfs-p06", "layer": "本文", "quote": "以嵩為左中郎將持節與右中郎將朱儁共發五校三河騎士"},
+  {"id": "hfs-p07", "layer": "本文", "quote": "嵩乃約勑軍士皆束苣乘城使鋭士閒出圍外縱火大呼"},
+  {"id": "hfs-p08", "layer": "本文", "quote": "㑹帝遣騎都尉曹操將兵適至嵩操與朱儁合兵更戰大破之"},
+  {"id": "hfs-p09", "layer": "本文", "quote": "嵩與角弟梁戰於廣宗"},
+  {"id": "hfs-p10", "layer": "本文", "quote": "角先以病死乃剖棺戮屍傳首京師"},
+  {"id": "hfs-p11", "layer": "本文", "quote": "攻角弟寳於下曲陽又斬之首獲十餘萬人築京觀於城南"},
+  {"id": "hfs-p12", "layer": "本文", "quote": "即拜嵩為左車騎將軍領冀州牧封槐里侯"},
+  {"id": "hfs-p13", "layer": "本文", "quote": "嵩奏請冀州一年田租以贍饑民帝從之百姓歌曰天下大亂兮市為墟"},
+  {"id": "hfs-p14", "layer": "本文", "quote": "須營幔脩立然後就舎帳軍士皆食己乃嘗飯吏有因事受賂者嵩更以錢物賜之"},
+  {"id": "hfs-p15", "layer": "本文", "quote": "漢陽閻忠干説嵩曰難得而易失者時也"},
+  {"id": "hfs-p16", "layer": "本文", "quote": "孰與委忠本朝守其臣節雖云多䜛不過放廢猶有令名"},
+  {"id": "hfs-p17", "layer": "本文", "quote": "見中常侍趙忠舎宅踰制乃奏沒入之又中常侍張讓私求錢五千萬嵩不與二人由此為憾奏嵩連戰無功所費者多"},
+  {"id": "hfs-p18", "layer": "本文", "quote": "遂不聴王國圍陳倉自冬迄春八十餘日"},
+  {"id": "hfs-p19", "layer": "本文", "quote": "遂獨進擊之使卓為後拒連戰大破之"},
+  {"id": "hfs-p20", "layer": "本文", "quote": "卓大慙恨由是忌嵩"},
+  {"id": "hfs-p21", "layer": "本文", "quote": "嵩從子酈時在軍中説嵩曰本朝失政天下倒懸"},
+  {"id": "hfs-p22", "layer": "本文", "quote": "嵩曰專命雖罪専誅亦有責也不如顯奏其事使朝廷裁之"},
+  {"id": "hfs-p23", "layer": "本文", "quote": "今徵將軍大則危禍小則困辱"},
+  {"id": "hfs-p24", "layer": "本文", "quote": "有司承㫖奏嵩下吏將遂誅之嵩子堅夀與卓素善"},
+  {"id": "hfs-p25", "layer": "本文", "quote": "堅夀直前質讓責以大義叩頭流涕"},
+  {"id": "hfs-p26", "layer": "本文", "quote": "旣而抵手言曰義眞犕未乎嵩笑而謝之卓乃解釋"},
+  {"id": "hfs-p27", "layer": "本文", "quote": "以嵩為征西將軍又遷車騎將軍其年秋拜太尉冬以流星策免"},
+  {"id": "hfs-p28", "layer": "本文", "quote": "尋李傕作亂嵩以病卒贈驃騎將軍印綬"},
+  {"id": "hfs-p29", "layer": "本文", "quote": "前後上表陳諫有補益者五百餘事皆手書毁草不宣于外又折節下士門無留客"},
+  {"id": "hfs-p30", "layer": "本文", "quote": "度遼將軍規之兄子也"},
+  {"id": "hfs-p31", "layer": "本文", "quote": "嵩子堅夀與卓素善"},
+  {"id": "hfs-a01", "layer": "本文", "juan": 101, "juan_common": "71", "biography": "朱儁", "quote": "蹈匹夫之小諒卒狼狽虎口為智士笑"},
+  {"id": "hfs-a02", "layer": "本文", "juan": "109下", "juan_common": "79下", "biography": "蔡𤣥傳", "quote": "至如張溫皇甫嵩之徒功定天下之半"}
+ ],
+ "events": [
+  {"id": "hfs-e01", "person": "huangfu-song", "kind": "出自", "layer": "本文", "summary": "字は義眞、安定朝那の人。度遼將軍の皇甫規の兄の子。詩書を好み、弓馬を習った。", "evidence": ["hfs-p01", "hfs-p02"]},
+  {"id": "hfs-e02", "person": "huangfu-song", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "note": "「初舉孝廉茂才」と、孝廉と茂才を並べて書く。二件に分けた。", "evidence": ["hfs-p03"]},
+  {"id": "hfs-e03", "person": "huangfu-song", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "茂才に挙げられた。", "note": "「初舉孝廉茂才」と、孝廉と茂才を並べて書く。二件に分けた。", "evidence": ["hfs-p03"]},
+  {"id": "hfs-e04", "person": "huangfu-song", "kind": "辞退", "layer": "本文", "summary": "太尉の陳蕃と大將軍の竇武が続けて辟したが、行かなかった。", "participants": [{"role": "辟した者", "name": "陳蕃", "person": "chen-fan"}, {"role": "辟した者", "name": "竇武", "person": "dou-wu"}], "evidence": ["hfs-p03"]},
+  {"id": "hfs-e05", "person": "huangfu-song", "kind": "徴召", "office": "議郎・北地太守", "layer": "本文", "summary": "靈帝が公車で徴し、議郎とした。北地太守に遷った。", "participants": [{"role": "徴した者", "name": "靈帝", "person": "ling-di"}], "evidence": ["hfs-p04"]},
+  {"id": "hfs-e06", "person": "huangfu-song", "kind": "進言", "layer": "本文", "summary": "黄巾が起ると、党禁を解き、中藏の銭と西園の馬を軍に出すよう説き、帝は従った。", "evidence": ["hfs-p05"]},
+  {"id": "hfs-e07", "person": "huangfu-song", "kind": "任命", "office": "左中郎將", "layer": "本文", "summary": "左中郎將となり、朱儁とともに四万余を率いて潁川の黄巾を討った。", "participants": [{"role": "同僚", "name": "朱儁", "person": "zhu-jun"}], "evidence": ["hfs-p06"]},
+  {"id": "hfs-e08", "person": "huangfu-song", "kind": "戦功", "layer": "本文", "summary": "長社で囲まれ、夜に草を焼いて波才を破った。曹操が着き、合わせて数万を斬った。", "participants": [{"role": "共同者", "name": "曹操", "person": "cao-cao"}], "evidence": ["hfs-p07", "hfs-p08"], "links": [{"to": "hfs-e07", "kind": "応答"}]},
+  {"id": "hfs-e09", "person": "huangfu-song", "kind": "戦功", "layer": "本文", "summary": "廣宗で張梁を斬り、すでに病死した角の棺を剖いて首を京師に送った。下曲陽で寳も斬り、十余万の首で京観を築いた。", "participants": [{"role": "殺された者", "name": "梁", "person": "zhang-liang-hj", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺された者", "name": "寳", "person": "zhang-bao-hj", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "角", "person": "zhang-jue", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hfs-p09", "hfs-p10", "hfs-p11"]},
+  {"id": "hfs-e10", "person": "huangfu-song", "kind": "任命", "office": "左車騎將軍・冀州牧", "layer": "本文", "summary": "左車騎將軍、冀州牧、槐里侯八千戸。一年の田租を飢民に当てるよう奏し、百姓は「皇甫を賴りてまた安居す」と歌った。", "evidence": ["hfs-p12", "hfs-p13"], "links": [{"to": "hfs-e09", "kind": "応答"}]},
+  {"id": "hfs-e11", "person": "huangfu-song", "kind": "行状", "layer": "本文", "summary": "軍の幕が整ってから舎に就き、兵が食べ終えてから食べた。賂を受けた吏には、さらに銭を与えて恥じさせた。", "evidence": ["hfs-p14"]},
+  {"id": "hfs-e12", "person": "huangfu-song", "kind": "謝絶", "layer": "本文", "summary": "閻忠が、昏主の下で功は賞されない、兵を起こして漢に代われと説いたが、「臣節を守って放たれても令名は残る」と退けた。", "participants": [{"role": "勧めた者", "name": "閻忠", "person": "yan-zhong"}], "evidence": ["hfs-p15", "hfs-p16"]},
+  {"id": "hfs-e13", "person": "huangfu-song", "kind": "免職", "layer": "本文", "summary": "趙忠の家が制を越えるのを奏し、張讓の求めた五千万を与えなかった。二人に「戦って功なし」と奏され、六千戸を削られた。", "participants": [{"role": "誣告者", "name": "趙忠", "person": "zhao-zhong"}, {"role": "誣告者", "name": "張讓", "person": "zhang-rang"}], "evidence": ["hfs-p17"]},
+  {"id": "hfs-e14", "person": "huangfu-song", "kind": "戦功", "layer": "本文", "summary": "陳倉の囲みで、急ごうとする董卓を抑えて八十余日待ち、退く王國を、卓の反対を押して独り追って大破した。卓は恥じて恨んだ。", "participants": [{"role": "怨んだ者", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hfs-p18", "hfs-p19", "hfs-p20"]},
+  {"id": "hfs-e15", "person": "huangfu-song", "kind": "進言", "layer": "本文", "summary": "兵を委ねよとの詔に卓が背くと、從子の酈が討てと説いたが、嵩は「専ら誅するのも責めがある」と、上書するにとどめた。", "participants": [{"role": "進言者", "name": "酈", "person": "huangfu-li", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hfs-p21", "hfs-p22"], "links": [{"to": "hfs-e14", "kind": "作用"}]},
+  {"id": "hfs-e16", "person": "huangfu-song", "kind": "下獄", "layer": "本文", "summary": "卓に徴され、三万の兵で天子を迎えよとの梁衍の言を聴かずに行き、獄に下された。子の堅夀が卓の宴に駆けこみ、泣いて責めて免れさせた。", "participants": [{"role": "救済者", "name": "堅夀", "person": "huangfu-jianshou"}, {"role": "害そうとした者", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hfs-p23", "hfs-p24", "hfs-p25"], "links": [{"to": "hfs-e15", "kind": "作用"}]},
+  {"id": "hfs-e17", "person": "huangfu-song", "kind": "問答", "layer": "本文", "summary": "長安で卓が車下に拝させ、手を打って「義眞、まいったか」と問うと、嵩は笑って謝し、卓は心を解いた。", "participants": [{"role": "相手", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hfs-p26"], "links": [{"to": "hfs-e16", "kind": "応答"}]},
+  {"id": "hfs-e18", "person": "huangfu-song", "kind": "昇進", "office": "征西將軍・車騎將軍・太尉", "layer": "本文", "summary": "卓が誅されると征西將軍、車騎將軍、秋に太尉。冬に流星で免ぜられた。", "evidence": ["hfs-p27"]},
+  {"id": "hfs-e19", "person": "huangfu-song", "kind": "死", "layer": "本文", "summary": "李傕の乱のころ病死し、驃騎將軍を贈られた。", "evidence": ["hfs-p28"]},
+  {"id": "hfs-e20", "person": "huangfu-song", "kind": "人物評", "layer": "本文", "summary": "五百余りの上表の草を自ら毀ち、外に言わなかった。士に節を折り、門に留まる客が無かった。", "evidence": ["hfs-p29"]}
+ ],
+ "relations": [
+  {"id": "hfs-r01", "person": "huangfu-song", "kind": "叔父", "other": "huangfu-gui", "layer": "本文", "note": "規が叔父、嵩が兄の子。", "evidence": ["hfs-p30"]},
+  {"id": "hfs-r02", "person": "huangfu-song", "kind": "子", "other": "huangfu-jianshou", "layer": "本文", "note": "嵩が父、堅夀が子。", "evidence": ["hfs-p31"]}
+ ],
+ "notes": [
+  {"id": "hfs-q01", "kind": "考察", "person": "huangfu-song", "persons": ["yan-zhong", "huangfu-li"], "title": "天下の半ばを取って、取らなかった人", "detail": "閻忠は代われと言い、酈と梁衍は董卓を討てと言った。三度とも、嵩は臣の順を守った。論はその小さな諒のために虎口に陥ったと惜しみ、同時に、功を争わず全うして終わったのも貴いとする。別に儒林の論は、張温と皇甫嵩が昏主に背かなかったのを、学問の効とする。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["hfs-e12", "hfs-e15"], "evidence": ["hfs-p16", "hfs-a01", "hfs-a02"]},
+  {"id": "hfs-q02", "kind": "考察", "person": "huangfu-song", "persons": ["zheng-xuan", "he-xiu", "liu-biao", "xun-shuang"], "title": "党禁を解いたのは黄巾だった", "detail": "党人を許すよう求めた声は長く退けられ、賊が起って初めて、将軍の進言で解かれた。鄭𤣥・何休・劉表・荀爽らの伝の「黨禁解」は、この時につながる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["hfs-e06"], "evidence": ["hfs-p05"]}
+ ],
+ "surveys": [
+  {"person": "huangfu-song", "topic": "孝廉", "status": "記載あり", "note": "「初舉孝廉茂才」。挙げた人と年は書かれていない。辟は断ったが、孝廉・茂才のあとどうしたかは書かれていない。"}
+ ]
+}

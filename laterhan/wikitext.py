@@ -8,7 +8,7 @@
 - {{small|…}}               小字。見出しの中では副題、本文の行の中では注の続き
 - {{gap|…}}                 字下げ。行の頭にあれば、その行は題・見出し
 - {{SKchar|番号}}           文字コードの無い字。⟦SKchar:番号⟧ と書き換えて残す
-                            （ほかの記号の中に入れ子で出るため）
+                            （ほかの記号の中に入れ子で出るため）。SKchar2 は別の番号の並び
 - {{?}}                     起こせなかった字。⟦?⟧ と書き換えて残す
 - {{DG|…}}                  本文の行（字間を詰めた行の印）。中身は本文。中に注が入れ子で出る
 """
@@ -25,9 +25,9 @@ TOKEN_RE = re.compile(r"\{\{(DL|small|gap|DG)\|([^{}]*)\}\}")
 # 入れ子で出るもの：DG の中の注、注の中の字下げ
 WRAP_RE = re.compile(r"\{\{DG\|((?:[^{}]|\{\{(?:DL|small)\|[^{}]*\}\})*)\}\}")
 GAP_RE = re.compile(r"\{\{gap\|[^{}]*\}\}")
-SKCHAR_RE = re.compile(r"\{\{SKchar\|(\d+)\}\}")
+SKCHAR_RE = re.compile(r"\{\{(SKchar2?)\|(\d+)\}\}")
 ANY_TEMPLATE_RE = re.compile(r"\{\{([^|{}]+)")
-KNOWN_TEMPLATES = {"DL", "small", "gap", "SKchar", "?", "DG"}
+KNOWN_TEMPLATES = {"DL", "small", "gap", "SKchar", "SKchar2", "?", "DG"}
 
 
 class UnknownMarkup(ValueError):
@@ -108,7 +108,7 @@ def page_segments(page_title: str, wikitext: str) -> List[Segment]:
     """1 ページのウィキテキストを、葉と行の順に、本文・注・見出しの切れに分ける。"""
     body = NOINCLUDE_RE.sub("", wikitext)
     check_markup(body)
-    body = SKCHAR_RE.sub(lambda m: "⟦SKchar:%s⟧" % m.group(1), body)
+    body = SKCHAR_RE.sub(r"⟦\1:\2⟧", body)
     body = body.replace("{{?}}", "⟦?⟧")
     out: List[Segment] = []
     for leaf, content in SECTION_RE.findall(body):

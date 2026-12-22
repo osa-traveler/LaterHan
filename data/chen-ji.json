@@ -1,0 +1,47 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "92", "juan_common": "62", "biography": "陳寔傳"},
+ "passages": [
+  {"id": "cjy-p01", "layer": "本文", "quote": "紀字元方亦以至徳稱"},
+  {"id": "cjy-p02", "layer": "本文", "quote": "兄弟孝養閨門廱和後進之士皆推慕其風"},
+  {"id": "cjy-p03", "layer": "本文", "quote": "及遭黨錮發憤著書數萬言號曰陳子"},
+  {"id": "cjy-p04", "layer": "本文", "quote": "黨禁解四府並命無所屈就"},
+  {"id": "cjy-p05", "layer": "本文", "quote": "遭父憂每哀至輙歐血絶氣雖衰服己除而積毁消瘠殆將滅性"},
+  {"id": "cjy-p06", "layer": "本文", "quote": "豫州刺史嘉其至行表上尚書圖象百城以厲風俗"},
+  {"id": "cjy-p07", "layer": "本文", "quote": "董卓入洛陽乃使就家拜五官中郎將不得已到京師遷侍中出為平原相"},
+  {"id": "cjy-p08", "layer": "本文", "quote": "愚以公宜事委公卿專精外任"},
+  {"id": "cjy-p09", "layer": "本文", "quote": "卓意甚忤而敬紀名行無所復言"},
+  {"id": "cjy-p10", "layer": "本文", "quote": "時議欲以為司徒紀見禍亂方作不復辨嚴即時之郡"},
+  {"id": "cjy-p11", "layer": "本文", "quote": "建安初袁紹為太尉讓於紀紀不受拜大鴻臚"},
+  {"id": "cjy-p12", "layer": "本文", "quote": "年七十一卒於官子羣為魏司空"},
+  {"id": "cjy-p13", "layer": "本文", "quote": "天下以為公慙卿卿慚長"},
+  {"id": "cjy-p14", "layer": "本文", "quote": "有六子紀諶最賢紀字元方"},
+  {"id": "cjy-p15", "layer": "本文", "quote": "弟諶字季方與紀齊徳同行"},
+  {"id": "cjy-p16", "layer": "本文", "quote": "父子並著髙名時號三君"}
+ ],
+ "events": [
+  {"id": "cjy-e01", "person": "chen-ji", "kind": "出自", "layer": "本文", "summary": "字は元方。陳寔の子。至徳で称された。", "evidence": ["cjy-p01"]},
+  {"id": "cjy-e02", "person": "chen-ji", "kind": "行状", "layer": "本文", "summary": "兄弟は孝養を尽くし、閨門は和らぎ、後進はみな慕った。", "evidence": ["cjy-p02"]},
+  {"id": "cjy-e03", "person": "chen-ji", "kind": "著作", "layer": "本文", "summary": "党錮に遭い、憤りを発して数万言を著し、『陳子』と号した。", "evidence": ["cjy-p03"]},
+  {"id": "cjy-e04", "person": "chen-ji", "kind": "辞退", "layer": "本文", "summary": "党禁が解け、四府がともに命じたが、屈しなかった。", "evidence": ["cjy-p04"], "links": [{"to": "cjy-e03", "kind": "応答"}]},
+  {"id": "cjy-e05", "person": "chen-ji", "kind": "行状", "layer": "本文", "summary": "父の喪に、哀しむたびに血を吐いて気絶し、喪があけても痩せ衰えた。", "evidence": ["cjy-p05"]},
+  {"id": "cjy-e06", "person": "chen-ji", "kind": "顕彰", "layer": "本文", "summary": "豫州刺史が尚書に上し、百城に姿を画かせて風俗を励ました。", "evidence": ["cjy-p06"], "links": [{"to": "cjy-e05", "kind": "応答"}]},
+  {"id": "cjy-e07", "person": "chen-ji", "kind": "任命", "office": "五官中郎將・侍中・平原相", "layer": "本文", "summary": "董卓が家に就いて五官中郎將に拝し、やむをえず京師に行き、侍中、平原の相となった。", "participants": [{"role": "命じた者", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["cjy-p07"]},
+  {"id": "cjy-e08", "person": "chen-ji", "kind": "問答", "layer": "本文", "summary": "遷都を問う卓に「徳政を修めて懐けるべきで、至尊を動かすのは計の末」と答えた。卓は忤ったが、名を敬って何も言わなかった。", "participants": [{"role": "相手", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cjy-p08", "cjy-p09"]},
+  {"id": "cjy-e09", "person": "chen-ji", "kind": "亡命", "layer": "本文", "summary": "司徒にされそうになり、旅支度もせずに平原へ発った。", "evidence": ["cjy-p10"], "links": [{"to": "cjy-e08", "kind": "応答"}]},
+  {"id": "cjy-e10", "person": "chen-ji", "kind": "謝絶", "office": "大鴻臚", "layer": "本文", "summary": "太尉となった袁紹が譲ったが、受けなかった。大鴻臚に拝された。", "participants": [{"role": "贈ろうとした者", "name": "袁紹", "person": "yuan-shao"}], "evidence": ["cjy-p11"]},
+  {"id": "cjy-e11", "person": "chen-ji", "kind": "死", "layer": "本文", "summary": "七十一歳、官で死んだ。", "participants": [{"role": "子", "name": "羣", "person": "chen-qun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cjy-p12"]},
+  {"id": "cjy-e12", "person": "chen-ji", "kind": "評価", "layer": "本文", "summary": "天下は「公は卿に慙じ、卿は長に慙ず」と言った。孫の羣が司空、紀が卿、父の寔は縣長だった。", "evidence": ["cjy-p13"]}
+ ],
+ "relations": [
+  {"id": "cjy-r01", "person": "chen-ji", "kind": "父", "other": "chen-shi", "layer": "本文", "note": "寔が父、紀が子。", "evidence": ["cjy-p14"]},
+  {"id": "cjy-r02", "person": "chen-ji", "kind": "子", "other": "chen-qun", "layer": "本文", "note": "紀が父、羣が子。", "evidence": ["cjy-p12"]},
+  {"id": "cjy-r03", "person": "chen-ji", "kind": "弟", "other": "chen-chen", "layer": "本文", "note": "紀が兄、諶が弟。", "evidence": ["cjy-p15"]}
+ ],
+ "notes": [
+  {"id": "cjy-q01", "kind": "考察", "person": "chen-ji", "persons": ["chen-shi", "chen-qun"], "title": "官が上るほど、徳が下る", "detail": "「公は卿に慙じ、卿は長に慙ず」は、官の高さと人の値打ちが逆に並ぶという評だ。縣長の祖父が、いちばん高い。登用の世で、上らなかったことが誉れになった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["cjy-e06"], "evidence": ["cjy-p13", "cjy-p16"]}
+ ],
+ "surveys": [
+  {"person": "chen-ji", "topic": "孝廉", "status": "記載なし", "note": "陳寔伝の附を終わりまで読んだ。四府の命と董卓の任命だけで、孝廉の記事は無い。"}
+ ]
+}

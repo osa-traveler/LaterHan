@@ -1,0 +1,41 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "岑晊傳"},
+ "passages": [
+  {"id": "czi-p01", "layer": "本文", "quote": "岑晊字公孝南陽棘陽人也父豫為南郡太守以貪叨誅死"},
+  {"id": "czi-p02", "layer": "本文", "quote": "慈方以有道見徴賔客滿門以晊非良家子不肯見晊留門下數日晚乃引入慈與語大竒之"},
+  {"id": "czi-p03", "layer": "本文", "quote": "郭林宗朱公叔等皆為友李膺王暢稱其有幹國器"},
+  {"id": "czi-p04", "layer": "本文", "quote": "太守𢎞農成瑨下車欲振威嚴聞晊髙名請為功曹又以張牧為中賊曹吏瑨委心晊牧"},
+  {"id": "czi-p05", "layer": "本文", "quote": "宛有富賈張汎者桓帝羙人之外親"},
+  {"id": "czi-p06", "layer": "本文", "quote": "既而遇赦晊竟誅之并收其宗族賔客殺二百餘人後乃奏聞"},
+  {"id": "czi-p07", "layer": "本文", "quote": "於是中常侍侯覽使汎妻上書訟其寃帝大震怒徴瑨下獄死"},
+  {"id": "czi-p08", "layer": "本文", "quote": "晊與牧遁逃亡匿齊魯之間"},
+  {"id": "czi-p09", "layer": "本文", "quote": "㑹赦出後州郡察舉三府交辟並不就"},
+  {"id": "czi-p10", "layer": "本文", "quote": "及李杜之誅因復逃竄終于江夏山中云"},
+  {"id": "czi-p11", "layer": "本文", "quote": "郭林宗朱公叔等皆為友"},
+  {"id": "czi-p12", "layer": "本文", "quote": "聞晊髙名請為功曹"},
+  {"id": "czi-p13", "layer": "本文", "quote": "晊與牧勸瑨收捕汎等"}
+ ],
+ "events": [
+  {"id": "czi-e01", "person": "cen-zhi", "kind": "出自", "layer": "本文", "summary": "字は公孝、南陽棘陽の人。父の豫は南郡太守で、貪りで誅死した。", "evidence": ["czi-p01"]},
+  {"id": "czi-e02", "person": "cen-zhi", "kind": "発見", "layer": "本文", "summary": "同郡の宗慈を訪ねたが、良家の子でないとして会われず、門の下に数日留まり、話して大いに奇とされ、洛陽に伴われた。", "participants": [{"role": "発見者", "name": "慈", "person": "zong-ci", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["czi-p02"], "links": [{"to": "czi-e01", "kind": "作用"}]},
+  {"id": "czi-e03", "person": "cen-zhi", "kind": "交友", "layer": "本文", "summary": "太學で学び、郭林宗・朱穆らが友となった。李膺と王暢は「国を幹す器」と称えた。", "participants": [{"role": "友", "name": "郭林宗", "person": "guo-linzong"}, {"role": "友", "name": "朱公叔", "person": "zhu-mu"}, {"role": "評価者", "name": "李膺", "person": "li-ying"}, {"role": "評価者", "name": "王暢", "person": "wang-chang"}], "evidence": ["czi-p03"]},
+  {"id": "czi-e04", "person": "cen-zhi", "kind": "地方属吏", "office": "功曹", "layer": "本文", "summary": "南陽太守の成瑨に請われて功曹となり、張牧とともに郡府を任された。", "participants": [{"role": "用いた者", "name": "成瑨", "person": "cheng-jin"}, {"role": "同僚", "name": "張牧", "person": "zhang-mu"}], "evidence": ["czi-p04"]},
+  {"id": "czi-e05", "person": "cen-zhi", "kind": "誅", "layer": "本文", "summary": "桓帝の美人の外親で、宦官に賂する富商の張汎を捕え、赦が出ても誅し、宗族と賓客二百余人を殺して、後から奏聞した。", "participants": [{"role": "誅された者", "name": "張汎", "person": "zhang-fan"}], "evidence": ["czi-p05", "czi-p06"], "links": [{"to": "czi-e04", "kind": "作用"}]},
+  {"id": "czi-e06", "person": "cen-zhi", "kind": "事件", "layer": "本文", "summary": "侯覽が汎の妻に訴えさせ、瑨は徴されて獄に死んだ。", "participants": [{"role": "殺された者", "name": "瑨", "person": "cheng-jin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "陥れた者", "name": "侯覽", "person": "hou-lan"}], "evidence": ["czi-p07"], "links": [{"to": "czi-e05", "kind": "応答"}]},
+  {"id": "czi-e07", "person": "cen-zhi", "kind": "亡命", "layer": "本文", "summary": "張牧と齊・魯の間に逃げた。", "participants": [{"role": "同僚", "name": "牧", "person": "zhang-mu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["czi-p08"], "links": [{"to": "czi-e06", "kind": "応答"}]},
+  {"id": "czi-e08", "person": "cen-zhi", "kind": "辞退", "layer": "本文", "summary": "赦されて、州郡に察挙され、三府に辟されたが、就かなかった。", "note": "「察舉」の科目は書かれていない。", "evidence": ["czi-p09"]},
+  {"id": "czi-e09", "person": "cen-zhi", "kind": "死", "layer": "本文", "summary": "李膺・杜密が誅されてまた逃げ、江夏の山中で死んだ。", "evidence": ["czi-p10"]}
+ ],
+ "relations": [
+  {"id": "czi-r01", "person": "cen-zhi", "kind": "友人", "other": "guo-linzong", "layer": "本文", "note": "林宗と友。", "evidence": ["czi-p11"]},
+  {"id": "czi-r02", "person": "cen-zhi", "kind": "友人", "other": "zhu-mu", "layer": "本文", "note": "朱公叔は朱穆。", "evidence": ["czi-p11"]},
+  {"id": "czi-r03", "person": "cen-zhi", "kind": "故吏", "other": "cheng-jin", "layer": "本文", "note": "瑨が太守、晊がその功曹。", "evidence": ["czi-p12"]}
+ ],
+ "notes": [
+  {"id": "czi-q01", "kind": "考察", "person": "cen-zhi", "persons": ["cheng-jin", "jia-weijie"], "title": "太守を死なせて、自分は逃げた", "detail": "赦の後に誅したのは晊の勧めだったが、獄に死んだのは成瑨だった。賈彪は、晊を匿うことを「君を要して釁を招いた」と断っている（賈彪伝）。それでも伝は晊を党人の列に置く。貪りで誅された父の子が、貪りを誅した話でもある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["czi-e05", "czi-e06", "czi-e01"], "evidence": ["czi-p13", "czi-p08"]}
+ ],
+ "surveys": [
+  {"person": "cen-zhi", "topic": "孝廉", "status": "記載なし", "note": "岑晊伝を終わりまで読んだ。赦のあと「州郡察舉」とあるが、孝廉とは書かれていない。"}
+ ]
+}

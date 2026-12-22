@@ -1,0 +1,47 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10下", "juan_common": "10下", "biography": "伏皇后紀"},
+ "passages": [
+  {"id": "fsh-p01", "layer": "本文", "quote": "獻帝伏皇后諱壽琅邪東武人大司徒湛之八世孫也父完沈深有大度"},
+  {"id": "fsh-p02", "layer": "本文", "quote": "初平元年從大駕西遷長安后時入掖庭爲貴人興平二年立為皇后"},
+  {"id": "fsh-p03", "layer": "本文", "quote": "后手持縑數匹董承使符節令孫徽以刃脅奪之殺傍侍者血濺后衣"},
+  {"id": "fsh-p04", "layer": "本文", "quote": "既至安邑御服穿敝唯以棗栗為糧"},
+  {"id": "fsh-p05", "layer": "本文", "quote": "自帝都許守位而已宿衛兵侍莫非曹氏黨舊姻戚議郎趙彦嘗為帝陳言時䇿曹操惡而殺之"},
+  {"id": "fsh-p06", "layer": "本文", "quote": "帝不任其憤因曰君若能相輔則厚不爾幸垂恩相捨操失色俛仰求出"},
+  {"id": "fsh-p07", "layer": "本文", "quote": "董承女為貴人操誅承而求貴人殺之帝以貴人有𡜟累為請不能得"},
+  {"id": "fsh-p08", "layer": "本文", "quote": "后自是懐懼乃與父完書言曹操殘逼之状令宻圖之完不敢發"},
+  {"id": "fsh-p09", "layer": "本文", "quote": "至十九年事乃露泄操追大怒遂逼帝廢后"},
+  {"id": "fsh-p10", "layer": "本文", "quote": "今使御史大夫郗慮持節䇿詔其上皇后璽綬"},
+  {"id": "fsh-p11", "layer": "本文", "quote": "后閉户藏壁中歆就牽后出時帝在外殿引慮於坐后被髮徒跣行泣過訣曰不能復相活邪帝曰我亦不知命在何時"},
+  {"id": "fsh-p12", "layer": "本文", "quote": "遂将后下暴室以幽崩所生二皇子皆酖殺之后在位二十年兄弟及宗族死者百餘人"},
+  {"id": "fsh-p13", "layer": "本文", "quote": "父完沈深有大度襲爵不其侯"},
+  {"id": "fsh-p14", "layer": "本文", "quote": "獻帝伏皇后諱壽琅邪東武人"},
+  {"id": "fsh-p15", "layer": "本文", "quote": "后被髮徒跣行泣過訣曰不能復相活邪帝曰我亦不知命在何時顧謂慮曰郗公天下寧有是邪"},
+  {"id": "fsh-p16", "layer": "本文", "quote": "后自是懐懼乃與父完書言曹操殘逼之状"},
+  {"id": "fsh-p17", "layer": "本文", "quote": "至十九年事乃露泄"}
+ ],
+ "events": [
+  {"id": "fsh-e01", "person": "fu-shou", "kind": "出自", "layer": "本文", "summary": "諱は壽、琅邪東武の人。大司徒の伏湛の八世の孫。父の完は不其侯で、桓帝の女の陽安公主を尚した。", "participants": [{"role": "父", "name": "完", "person": "fu-wan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fsh-p01"]},
+  {"id": "fsh-e02", "person": "fu-shou", "kind": "婚姻", "date_original": "興平二年", "layer": "本文", "summary": "長安に従い、掖庭に入って貴人となり、興平二年に皇后に立った。", "evidence": ["fsh-p02"]},
+  {"id": "fsh-e03", "person": "fu-shou", "kind": "危難", "layer": "本文", "summary": "帝の東帰に李傕・郭汜が追い、夜に河を渡った。六宮は歩き、后の持つ縑を、董承が刃で脅して奪わせ、傍の者の血が后の衣にはねた。", "participants": [{"role": "迫った者", "name": "董承", "person": "dong-cheng"}], "evidence": ["fsh-p03"]},
+  {"id": "fsh-e04", "person": "fu-shou", "kind": "境遇", "layer": "本文", "summary": "安邑に着くと、衣は破れ、棗と栗を糧とした。", "evidence": ["fsh-p04"], "links": [{"to": "fsh-e03", "kind": "応答"}]},
+  {"id": "fsh-e05", "person": "fu-shou", "kind": "境遇", "layer": "本文", "summary": "許に都してから、帝は位を守るだけで、衛兵も侍者もみな曹氏の党だった。議郎の趙彦も、策を述べて殺された。", "participants": [{"role": "殺された者", "name": "趙彦", "person": "zhao-yan-yl"}, {"role": "殺した者", "name": "曹操", "person": "cao-cao"}], "evidence": ["fsh-p05"]},
+  {"id": "fsh-e06", "person": "xian-di", "kind": "問答", "layer": "本文", "summary": "帝が操に「輔けるなら厚く、さもなくば恩を垂れて捨てよ」と言い、操は色を失い、背に汗して、以後は朝請しなかった。", "participants": [{"role": "相手", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fsh-p06"], "links": [{"to": "fsh-e05", "kind": "応答"}]},
+  {"id": "fsh-e07", "person": "xian-di", "kind": "誅", "layer": "本文", "summary": "操は董承を誅して、孕んでいた女の貴人も求めて殺した。帝は幾度も請うたが、かなわなかった。", "participants": [{"role": "殺した者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "誅された者", "name": "承", "person": "dong-cheng", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺された者", "name": "貴人", "person": "dong-guiren-xian"}], "evidence": ["fsh-p07"]},
+  {"id": "fsh-e08", "person": "fu-shou", "kind": "書", "layer": "本文", "summary": "后は懼れ、父の完に、操の残逼を述べて密かに図れと書いた。完は動けなかった。", "participants": [{"role": "相手", "name": "完", "person": "fu-wan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "討たれる者", "name": "曹操", "person": "cao-cao"}], "evidence": ["fsh-p08"], "links": [{"to": "fsh-e07", "kind": "応答"}]},
+  {"id": "fsh-e09", "person": "fu-shou", "kind": "処罰", "date_original": "十九年", "date_reading": {"era": "建安", "year": 19, "certainty": "文脈", "reason": "前の「建安元年」に続く年の数え。"}, "layer": "本文", "summary": "建安十九年に漏れ、操は大いに怒って帝に迫って廃させ、郗慮に策を持たせた。", "participants": [{"role": "怒った者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "使い", "name": "郗慮", "person": "chi-lu"}], "evidence": ["fsh-p09", "fsh-p10"], "links": [{"to": "fsh-e08", "kind": "作用"}]},
+  {"id": "fsh-e10", "person": "fu-shou", "kind": "事件", "layer": "本文", "summary": "壁の中に隠れた后を、華歆が引き出した。髪を散らし裸足で帝の前を過ぎ「もう生かせないのか」と泣くと、帝は「私の命も、いつまでか分からぬ」と言った。", "participants": [{"role": "捕えた者", "name": "歆", "person": "hua-xin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "時の帝", "name": "帝", "person": "xian-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fsh-p11"], "links": [{"to": "fsh-e09", "kind": "応答"}]},
+  {"id": "fsh-e11", "person": "fu-shou", "kind": "死", "layer": "本文", "summary": "暴室で幽死し、二人の皇子は酖殺された。死んだ宗族は百余人、母の盈ら十九人は涿郡に徙された。", "evidence": ["fsh-p12"], "links": [{"to": "fsh-e10", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "fsh-r01", "person": "fu-shou", "kind": "父", "other": "fu-wan", "layer": "本文", "note": "完が父、壽が女。", "evidence": ["fsh-p13"]},
+  {"id": "fsh-r02", "person": "fu-shou", "kind": "夫", "other": "xian-di", "layer": "本文", "note": "獻帝の皇后。", "evidence": ["fsh-p14"]}
+ ],
+ "notes": [
+  {"id": "fsh-q01", "kind": "考察", "person": "fu-shou", "persons": ["xian-di", "cao-cao"], "title": "帝の言葉が、いちばんよく残るところ", "detail": "「君若し能く相輔くれば」「我もまた命の何れの時にあるかを知らず」「郗公、天下に寧んぞ是れ有らんや」。獻帝の肉声は、本紀よりもこの后の伝に多い。力の無い帝の姿が、言葉だけで見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["fsh-e10", "fsh-e05"], "evidence": ["fsh-p15"]},
+  {"id": "fsh-q02", "kind": "未解決点", "person": "fu-shou", "title": "「在位二十年」と、書の露見の遅れ", "detail": "董貴人のことは建安五年、廃されたのは十九年で、書を送ってから十四年ほど漏れなかったことになる。獻帝紀と三国志で、間に何があったかを確かめる。", "author": "AI", "status": "未着手", "next_step": "獻帝紀の建安五年と十九年を読む。", "date": "2026-12-23", "events": ["fsh-e08", "fsh-e09"], "evidence": ["fsh-p16", "fsh-p17"]}
+ ],
+ "surveys": [
+  {"person": "fu-shou", "topic": "孝廉", "status": "該当なし", "note": "女性なので、孝廉の対象にならない。"}
+ ]
+}

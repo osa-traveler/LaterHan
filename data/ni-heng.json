@@ -1,0 +1,58 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110下", "juan_common": "80下", "biography": "禰衡傳"},
+ "passages": [
+  {"id": "nhg-p01", "layer": "本文", "quote": "禰衡字正平平原般人也少有才辯而氣尚剛傲好矯時慢物"},
+  {"id": "nhg-p02", "layer": "本文", "quote": "乃陰懐一刺既而無所之適至於刺字漫滅"},
+  {"id": "nhg-p03", "layer": "本文", "quote": "盍從陳長文司馬伯達乎對曰吾焉能從屠沽兒耶"},
+  {"id": "nhg-p04", "layer": "本文", "quote": "文若可借面弔䘮稚長可使監厨請客"},
+  {"id": "nhg-p05", "layer": "本文", "quote": "大兒孔文舉小兒楊徳祖餘子碌碌莫足數也"},
+  {"id": "nhg-p06", "layer": "本文", "quote": "衡始弱冠而融年四十遂與為交友"},
+  {"id": "nhg-p07", "layer": "本文", "quote": "竊見處士平原禰衡年二十四字正平淑質貞亮英才卓礫"},
+  {"id": "nhg-p08", "layer": "本文", "quote": "鷙鳥累伯不如一鶚使衡立朝必有可觀"},
+  {"id": "nhg-p09", "layer": "本文", "quote": "操欲見之而衡素相輕疾自稱狂病不肯往而數有恣言"},
+  {"id": "nhg-p10", "layer": "本文", "quote": "於是先解衵衣次釋餘服裸身而立"},
+  {"id": "nhg-p11", "layer": "本文", "quote": "操笑曰本欲辱衡衡反辱孤"},
+  {"id": "nhg-p12", "layer": "本文", "quote": "手持三尺梲杖坐大營門以杖箠地大罵"},
+  {"id": "nhg-p13", "layer": "本文", "quote": "今送與劉表視當何如"},
+  {"id": "nhg-p14", "layer": "本文", "quote": "坐者為冢臥者為屍屍冢之間能不悲乎"},
+  {"id": "nhg-p15", "layer": "本文", "quote": "須㬰立成辭義可觀表大悅益重之後復侮慢於表表耻不能容以江夏太守黄祖性急故送衡與之"},
+  {"id": "nhg-p16", "layer": "本文", "quote": "讀蔡邕所作碑文"},
+  {"id": "nhg-p17", "layer": "本文", "quote": "唯其中石缺二字為不明耳"},
+  {"id": "nhg-p18", "layer": "本文", "quote": "願先生賦之以娛嘉賔衡覽筆而作"},
+  {"id": "nhg-p19", "layer": "本文", "quote": "衡更熟視曰死公云等道祖大怒"},
+  {"id": "nhg-p20", "layer": "本文", "quote": "射徒跣來救不及祖亦悔之乃厚加棺斂衡時年二十六"},
+  {"id": "nhg-p21", "layer": "本文", "quote": "唯善魯國孔融及𢎞農楊修"},
+  {"id": "nhg-p22", "layer": "本文", "quote": "顧此人素有虛名逺近將謂孤不能容之"},
+  {"id": "nhg-p23", "layer": "本文", "quote": "以江夏太守黄祖性急故送衡與之"},
+  {"id": "nhg-a01", "layer": "本文", "juan": 100, "juan_common": "70", "biography": "孔融傳", "quote": "前與白衣襧衡跌蕩放言云父之於子當有何親"},
+  {"id": "nhg-p24", "layer": "本文", "quote": "融亦深愛其才衡始弱冠"},
+  {"id": "nhg-p25", "layer": "本文", "quote": "竊見處士平原禰衡年二十四字正平"}
+ ],
+ "events": [
+  {"id": "nhg-e01", "person": "ni-heng", "kind": "出自", "layer": "本文", "summary": "字は正平、平原般の人。才弁があり、気は剛く傲り、時に逆らい人を軽んじた。", "evidence": ["nhg-p01"]},
+  {"id": "nhg-e02", "person": "ni-heng", "kind": "逸話", "layer": "本文", "summary": "許に来て刺を懐にしたが、訪ねる人が無く、字が消えた。", "evidence": ["nhg-p02"]},
+  {"id": "nhg-e03", "person": "ni-heng", "kind": "人物評", "layer": "本文", "summary": "陳羣に従えと言われて「屠沽の児に従えるか」、荀彧は「顔を借りて弔喪させよ」と答えた。", "participants": [{"role": "評された者", "name": "陳長文", "person": "chen-qun"}, {"role": "評された者", "name": "文若", "person": "xun-yu"}], "evidence": ["nhg-p03", "nhg-p04"]},
+  {"id": "nhg-e04", "person": "ni-heng", "kind": "交友", "layer": "本文", "summary": "孔融と楊修だけを認め、「大児は孔文舉、小児は楊徳祖」と言った。二十で、四十の融と友となった。", "participants": [{"role": "友", "name": "孔文舉", "person": "kong-rong"}, {"role": "友", "name": "楊徳祖", "person": "yang-xiu"}], "evidence": ["nhg-p05", "nhg-p06"]},
+  {"id": "nhg-e05", "person": "ni-heng", "kind": "推薦", "category": "上疏による推薦", "layer": "本文", "count_status": "1件", "summary": "融が上疏して薦めた。「目に一たび見れば口に誦し、鷙鳥百を累ぬるも一鶚に如かず」。", "evidence": ["nhg-p07", "nhg-p08"], "links": [{"to": "nhg-e04", "kind": "作用"}]},
+  {"id": "nhg-e06", "person": "ni-heng", "kind": "謝絶", "layer": "本文", "summary": "曹操が会いたがったが、狂病と称して行かず、放言した。", "participants": [{"role": "相手", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["nhg-p09"]},
+  {"id": "nhg-e07", "person": "ni-heng", "kind": "侮辱", "layer": "本文", "summary": "鼓史に召され、着替えを責められると、操の前で裸になり、ゆっくり着て鼓を打って去った。操は「衡を辱めようとして、かえって孤が辱められた」と笑った。", "participants": [{"role": "辱められた者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["nhg-p10", "nhg-p11"], "links": [{"to": "nhg-e06", "kind": "応答"}]},
+  {"id": "nhg-e08", "person": "ni-heng", "kind": "侮辱", "layer": "本文", "summary": "詫びに来ると聞いて操が待つと、単衣に三尺の杖で大営の門に坐り、地を打って罵った。操は劉表のもとへ送った。", "participants": [{"role": "相手", "name": "劉表", "person": "liu-biao"}], "evidence": ["nhg-p12", "nhg-p13"], "links": [{"to": "nhg-e07", "kind": "作用"}]},
+  {"id": "nhg-e09", "person": "ni-heng", "kind": "逸話", "layer": "本文", "summary": "送別の人々が起たずに辱めようとすると、坐って哭し「坐る者は冢、臥す者は屍。悲しまずにいられるか」と言った。", "evidence": ["nhg-p14"]},
+  {"id": "nhg-e10", "person": "ni-heng", "kind": "事績", "layer": "本文", "summary": "劉表の文人たちの章奏を破り捨て、たちまち書き直して重んじられたが、侮って江夏の黄祖に送られた。", "participants": [{"role": "相手", "name": "表", "person": "liu-biao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "黄祖", "person": "huang-zu"}], "evidence": ["nhg-p15"]},
+  {"id": "nhg-e11", "person": "ni-heng", "kind": "著作", "layer": "本文", "summary": "一度読んだ蔡邕の碑文を書き出し、石の欠けた二字のほか違わなかった。鸚鵡を賦せと言われ、筆を止めず書き上げた。", "participants": [{"role": "作者", "name": "蔡邕", "person": "cai-yong"}], "evidence": ["nhg-p16", "nhg-p17", "nhg-p18"]},
+  {"id": "nhg-e12", "person": "ni-heng", "kind": "死", "layer": "本文", "summary": "船の宴で祖に「死公、何を言うか」と罵り、主簿がすぐに殺した。射が裸足で駆けたが及ばなかった。二十六歳。", "participants": [{"role": "殺した者", "name": "祖", "person": "huang-zu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "救済者", "name": "射", "person": "huang-she", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["nhg-p19", "nhg-p20"]}
+ ],
+ "relations": [
+  {"id": "nhg-r01", "person": "ni-heng", "kind": "友人", "other": "kong-rong", "layer": "本文", "note": "融が年長の友。", "evidence": ["nhg-p06"]},
+  {"id": "nhg-r02", "person": "ni-heng", "kind": "友人", "other": "yang-xiu", "layer": "本文", "note": "修を認めた。", "evidence": ["nhg-p21"]}
+ ],
+ "notes": [
+  {"id": "nhg-q01", "kind": "考察", "person": "ni-heng", "persons": ["cao-cao", "liu-biao", "huang-zu"], "title": "三人の主が、順に送り出す", "detail": "曹操は殺す名を負うのを避けて劉表へ、劉表は性急な黄祖へ送った。人を容れないという評判を、誰が引き受けるかの話でもある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["nhg-e07"], "evidence": ["nhg-p22", "nhg-p23"]},
+  {"id": "nhg-q02", "kind": "考察", "person": "ni-heng", "persons": ["kong-rong"], "title": "融を殺す罪状に、衡の言葉が使われる", "detail": "孔融伝の罪状は、融が衡と「父は子に何の親があるか」と語り、互いを仲尼・顔回と褒めたとする。衡の伝には、その言葉は出てこない。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["nhg-e04"], "evidence": ["nhg-a01", "nhg-p24"]},
+  {"id": "nhg-q03", "kind": "未解決点", "person": "ni-heng", "persons": ["kong-rong"], "title": "「融年四十」は合うか", "detail": "伝は、衡が二十のとき融は四十とし、融の上疏は衡を二十四とする。融は五十六で死ぬので、死の年が分かれば、二人の歳と会った年を確かめられる。", "author": "AI", "status": "未着手", "next_step": "獻帝紀で孔融の死の年を確かめて、歳を数える。", "date": "2026-12-23", "evidence": ["nhg-p06", "nhg-p25"]}
+ ],
+ "surveys": [
+  {"person": "ni-heng", "topic": "孝廉", "status": "記載なし", "note": "禰衡伝を終わりまで読んだ。孔融の上疏で薦められたが、官には就かなかった。孝廉の記事は無い。"}
+ ]
+}

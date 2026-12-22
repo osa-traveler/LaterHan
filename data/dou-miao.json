@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10下", "juan_common": "10下", "biography": "竇皇后紀"},
+ "passages": [
+  {"id": "dms-p01", "layer": "本文", "quote": "桓思竇皇后諱妙章徳皇后從祖弟之孫女也"},
+  {"id": "dms-p02", "layer": "本文", "quote": "延熹八年鄧皇后廢后以選入掖庭為貴人其冬立為皇后而御見甚稀"},
+  {"id": "dms-p03", "layer": "本文", "quote": "太后臨朝定䇿立解犢亭侯宏是為靈帝"},
+  {"id": "dms-p04", "layer": "本文", "quote": "桓帝梓宫尚在前殿遂殺田聖又欲盡誅諸貴人中常侍管覇蘇康苦諫乃止"},
+  {"id": "dms-p05", "layer": "本文", "quote": "而中常侍曹節等矯詔殺武遷太后於南宫雲臺家屬徙比景"},
+  {"id": "dms-p06", "layer": "本文", "quote": "帝猶以太后有援立之功建寧四年十月朔率羣臣朝于南宫親饋上夀黄門令董萌因此數為太后訴怨"},
+  {"id": "dms-p07", "layer": "本文", "quote": "中常侍曹節王甫疾萌附助太后誣以謗訕永樂宫萌坐下獄死"},
+  {"id": "dms-p08", "layer": "本文", "quote": "熹平元年太后母卒於比景后感疾而崩立七年合葬宣陵"},
+  {"id": "dms-p09", "layer": "本文", "quote": "時太后父大将軍武謀誅宦官"},
+  {"id": "dms-p10", "layer": "本文", "quote": "又欲盡誅諸貴人中常侍管覇蘇康苦諫乃止"}
+ ],
+ "events": [
+  {"id": "dms-e01", "person": "dou-miao", "kind": "出自", "layer": "本文", "summary": "諱は妙。章徳皇后の從祖弟の孫女。", "evidence": ["dms-p01"]},
+  {"id": "dms-e02", "person": "dou-miao", "kind": "婚姻", "date_original": "延熹八年", "layer": "本文", "summary": "延熹八年、鄧皇后が廃され、掖庭に入って貴人となり、冬に皇后に立った。だが帝に会うことは稀だった。", "participants": [{"role": "前任者", "name": "鄧皇后", "person": "deng-huanghou-huan"}], "evidence": ["dms-p02"]},
+  {"id": "dms-e03", "person": "dou-miao", "kind": "参政", "layer": "本文", "summary": "帝が崩じ、嗣が無く、太后として臨朝し、策を定めて靈帝を立てた。", "participants": [{"role": "立てられた者", "name": "靈帝", "person": "ling-di"}], "evidence": ["dms-p03"]},
+  {"id": "dms-e04", "person": "dou-miao", "kind": "暴虐", "layer": "本文", "summary": "寵を受けた田聖らを、帝の柩が前殿にあるうちに殺した。ほかの貴人も誅そうとし、管霸と蘇康が諫めて止めた。", "participants": [{"role": "諫めた者", "name": "管覇", "person": "guan-ba"}, {"role": "諫めた者", "name": "蘇康", "person": "su-kang"}], "evidence": ["dms-p04"], "links": [{"to": "dms-e02", "kind": "作用"}]},
+  {"id": "dms-e05", "person": "dou-miao", "kind": "家族の被害", "layer": "本文", "summary": "父の武が宦官を誅そうとして曹節らに殺され、太后は南宮の雲臺に遷され、家族は比景に徙された。", "participants": [{"role": "殺した者", "name": "曹節", "person": "cao-jie"}, {"role": "父", "name": "武", "person": "dou-wu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dms-p05"]},
+  {"id": "dms-e06", "person": "dou-miao", "kind": "顕彰", "date_original": "建寧四年十月朔", "layer": "本文", "summary": "立ててもらった功を思い、靈帝が群臣を率いて南宮で寿を上した。董萌がたびたび訴え、供養は厚くなった。", "participants": [{"role": "庇護者", "name": "董萌", "person": "dong-meng"}], "evidence": ["dms-p06"], "links": [{"to": "dms-e03", "kind": "作用"}, {"to": "dms-e05", "kind": "応答"}]},
+  {"id": "dms-e07", "person": "dou-miao", "kind": "誣告", "layer": "本文", "summary": "曹節と王甫が董萌を憎み、永樂宮を謗ったと誣い、萌は獄で死んだ。", "participants": [{"role": "誣告者", "name": "曹節", "person": "cao-jie"}, {"role": "誣告者", "name": "王甫", "person": "wang-fu"}], "evidence": ["dms-p07"], "links": [{"to": "dms-e06", "kind": "応答"}]},
+  {"id": "dms-e08", "person": "dou-miao", "kind": "死", "date_original": "熹平元年", "layer": "本文", "summary": "母が比景で死んだと聞き、思いから病んで崩じた。宣陵に合葬された。", "evidence": ["dms-p08"]}
+ ],
+ "relations": [
+  {"id": "dms-r01", "person": "dou-miao", "kind": "父", "other": "dou-wu", "layer": "本文", "note": "武が父、妙が女。", "evidence": ["dms-p09"]}
+ ],
+ "notes": [
+  {"id": "dms-q01", "kind": "考察", "person": "dou-miao", "persons": ["dou-wu", "cao-jie", "he-taihou"], "title": "同じ人を、守ろうともし、殺しもした", "detail": "太后を諫めて貴人たちを救ったのは、中常侍の管霸と蘇康だった。何進のときの張讓と何太后と同じく、奥の女性と宦官は近い。竇武の謀が、太后のためらいで漏れた話（竇武伝）の裏側が、ここで見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["dms-e03", "dms-e05"], "evidence": ["dms-p10"]}
+ ],
+ "surveys": [
+  {"person": "dou-miao", "topic": "孝廉", "status": "該当なし", "note": "女性なので、孝廉の対象にならない。"}
+ ]
+}

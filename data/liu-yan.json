@@ -1,0 +1,54 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "105", "juan_common": "75", "biography": "劉焉傳"},
+ "passages": [
+  {"id": "lya-p01", "layer": "本文", "quote": "劉焉字君郎江夏竟陵人也魯恭王後也"},
+  {"id": "lya-p02", "layer": "本文", "quote": "焉少任州郡以宗室拜郎中"},
+  {"id": "lya-p03", "layer": "本文", "quote": "去官居陽城山精學敎授"},
+  {"id": "lya-p04", "layer": "本文", "quote": "舉賢良方正稍遷南陽太守宗正太常"},
+  {"id": "lya-p05", "layer": "本文", "quote": "稍遷南陽太守宗正太常"},
+  {"id": "lya-p06", "layer": "本文", "quote": "焉以為刺史威輕旣不能禁且用非其人輒增暴亂乃建議改置牧伯鎭安方夏清選重臣以居其任"},
+  {"id": "lya-p07", "layer": "本文", "quote": "出焉為監軍使者領益州牧太僕黄琬為豫州牧宗正劉虞為幽州牧皆以本秩居職州任之重自此而始"},
+  {"id": "lya-p08", "layer": "本文", "quote": "州從事賈龍先領兵數百人在犍為"},
+  {"id": "lya-p09", "layer": "本文", "quote": "撫納離叛務行寛惠而隂圖異計"},
+  {"id": "lya-p10", "layer": "本文", "quote": "沛人張魯母有姿色兼挾鬼道往來焉家遂任魯以為督義司馬"},
+  {"id": "lya-p11", "layer": "本文", "quote": "掩殺漢中太守蘇固斷絶斜谷殺使者"},
+  {"id": "lya-p12", "layer": "本文", "quote": "焉欲立威刑以自尊大乃託以它事殺州中豪彊十餘人士民皆怨"},
+  {"id": "lya-p13", "layer": "本文", "quote": "任岐及賈龍並反攻焉焉擊破皆殺之"},
+  {"id": "lya-p14", "layer": "本文", "quote": "自此意氣漸盛遂造作乘輿車重千餘乘"},
+  {"id": "lya-p15", "layer": "本文", "quote": "征西将軍馬騰與範謀誅李傕焉遣叟兵五千助之戰敗範及誕並見殺"},
+  {"id": "lya-p16", "layer": "本文", "quote": "焉既痛二子又遇天火燒其城府車重"},
+  {"id": "lya-p17", "layer": "本文", "quote": "於是徙居成都遂疽發背卒"},
+  {"id": "lya-p18", "layer": "本文", "quote": "州大吏趙韙等貪璋溫仁立為刺史"},
+  {"id": "lya-p19", "layer": "本文", "quote": "璋從之十六年璋聞曹操當遣兵向漢中討張魯内懷恐懼"},
+  {"id": "lya-p20", "layer": "本文", "quote": "焉四子範為左中郎将誕治書御史璋奉車都尉"},
+  {"id": "lya-p21", "layer": "本文", "quote": "乃隂求為交阯以避時難"},
+  {"id": "lya-p22", "layer": "本文", "quote": "州任之重自此而始"},
+  {"id": "lya-p23", "layer": "本文", "quote": "斷絶斜谷殺使者"}
+ ],
+ "events": [
+  {"id": "lya-e01", "person": "liu-yan", "kind": "出自", "layer": "本文", "summary": "字は君郎、江夏竟陵の人。魯恭王の後。", "evidence": ["lya-p01"]},
+  {"id": "lya-e02", "person": "liu-yan", "kind": "任命", "office": "郎中", "layer": "本文", "summary": "宗室として郎中に拝された。", "evidence": ["lya-p02"]},
+  {"id": "lya-e03", "person": "liu-yan", "kind": "教授", "layer": "本文", "summary": "官を去って陽城山に居り、学に励んで教授した。", "evidence": ["lya-p03"]},
+  {"id": "lya-e04", "person": "liu-yan", "kind": "推薦", "category": "賢良方正", "layer": "本文", "count_status": "1件", "summary": "賢良方正に挙げられた。", "evidence": ["lya-p04"], "links": [{"to": "lya-e05", "kind": "経路"}]},
+  {"id": "lya-e05", "person": "liu-yan", "kind": "任命", "office": "南陽太守・宗正・太常", "layer": "本文", "summary": "南陽太守、宗正、太常。", "evidence": ["lya-p05"]},
+  {"id": "lya-e06", "person": "liu-yan", "kind": "進言", "layer": "本文", "summary": "刺史は威が軽く乱を禁じられないとして、重臣を選んで牧伯に改めるよう建議した。", "evidence": ["lya-p06"]},
+  {"id": "lya-e07", "person": "liu-yan", "kind": "制度", "layer": "本文", "summary": "議が用いられ、焉は益州牧、黄琬は豫州牧、劉虞は幽州牧となった。州の任の重くなるのは、ここから始まる。", "participants": [{"role": "ともに用いられた者", "name": "黄琬", "person": "huang-wan"}, {"role": "ともに用いられた者", "name": "劉虞", "person": "liu-yu"}], "evidence": ["lya-p07"], "links": [{"to": "lya-e06", "kind": "応答"}]},
+  {"id": "lya-e08", "person": "liu-yan", "kind": "帰属", "layer": "本文", "summary": "從事の賈龍が、黄巾を号した馬相を破って焉を迎えた。焉は綿竹に移り、寛く治めながら、異計を図った。", "participants": [{"role": "迎えた者", "name": "賈龍", "person": "jia-long"}], "evidence": ["lya-p08", "lya-p09"]},
+  {"id": "lya-e09", "person": "liu-yan", "kind": "事件", "layer": "本文", "summary": "母が家に往来していた張魯を督義司馬とし、漢中の太守を殺して斜谷を絶ち、使者を殺させた。", "participants": [{"role": "配下", "name": "張魯", "person": "zhang-lu"}], "evidence": ["lya-p10", "lya-p11"]},
+  {"id": "lya-e10", "person": "liu-yan", "kind": "暴虐", "layer": "本文", "summary": "威を立てようと、州の豪強十余人を他の事に託して殺した。背いた任岐と賈龍も破って殺した。", "participants": [{"role": "殺された者", "name": "賈龍", "person": "jia-long"}], "evidence": ["lya-p12", "lya-p13"]},
+  {"id": "lya-e11", "person": "liu-yan", "kind": "専権", "layer": "本文", "summary": "天子の乗る輿を千余り造った。", "evidence": ["lya-p14"]},
+  {"id": "lya-e12", "person": "liu-yan", "kind": "家族の被害", "layer": "本文", "summary": "馬騰が子の範と李傕を誅しようとし、焉は兵五千を遣ったが敗れ、範と誕が殺された。", "participants": [{"role": "共同者", "name": "馬騰", "person": "ma-teng"}, {"role": "殺した者", "name": "李傕", "person": "li-jue"}], "evidence": ["lya-p15"]},
+  {"id": "lya-e13", "person": "liu-yan", "kind": "死", "layer": "本文", "summary": "二子を失い、天火が城と輿を焼いた。成都に移り、背の疽で死んだ。", "evidence": ["lya-p16", "lya-p17"], "links": [{"to": "lya-e12", "kind": "作用"}, {"to": "lya-e11", "kind": "応答"}]},
+  {"id": "lya-e14", "person": "liu-yan", "kind": "後任", "layer": "本文", "summary": "州の大吏の趙韙らが、温仁なのを貪って子の璋を立てた。のち劉備を迎えて州を失う。", "participants": [{"role": "継いだ子", "name": "璋", "person": "liu-zhang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lya-p18", "lya-p19"]}
+ ],
+ "relations": [
+  {"id": "lya-r01", "person": "liu-yan", "kind": "子", "other": "liu-zhang", "layer": "本文", "note": "焉が父、璋が子。", "evidence": ["lya-p20"]}
+ ],
+ "notes": [
+  {"id": "lya-q01", "kind": "考察", "person": "liu-yan", "persons": ["liu-yu", "huang-wan", "zhang-lu"], "title": "乱を防ぐ制度が、乱を長引かせる", "detail": "刺史の威が軽いから牧を置くという議は、賊を抑えるためだった。だが建議した焉自身が、道を断って使者を殺し、輿を造った。伝は、はじめ交阯に行って難を避けたかった、と動機も書いている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lya-e06", "lya-e07"], "evidence": ["lya-p21", "lya-p22", "lya-p23"]}
+ ],
+ "surveys": [
+  {"person": "liu-yan", "topic": "孝廉", "status": "記載なし", "note": "劉焉伝を、璋が劉備に降るところまで読んだ。宗室として郎中、のち賢良方正。孝廉の記事は無い。"}
+ ]
+}

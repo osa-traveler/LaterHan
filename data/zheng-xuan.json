@@ -1,0 +1,72 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "65", "juan_common": "35", "biography": "鄭𤣥傳"},
+ "passages": [
+  {"id": "zxu-p01", "layer": "本文", "quote": "鄭𤣥字康成北海髙密人也八世祖崇哀帝時尚書僕射"},
+  {"id": "zxu-p02", "layer": "本文", "quote": "𤣥少為鄉嗇夫得休歸常詣學官不樂為吏父數怒之不能禁"},
+  {"id": "zxu-a01", "layer": "本文", "juan": 97, "juan_common": "67", "biography": "杜宻傳", "quote": "見鄭𤣥為鄉佐知其異噐即召署郡職遂遣就學"},
+  {"id": "zxu-p03", "layer": "本文", "quote": "師事京兆第五元先始通京氏易公羊春秋三統歴九章算術又從東郡張恭祖受周官禮記左氏春秋韓詩古文尚書"},
+  {"id": "zxu-p04", "layer": "本文", "quote": "因涿郡盧植事扶風馬融"},
+  {"id": "zxu-p05", "layer": "本文", "quote": "𤣥在門下三年不得見"},
+  {"id": "zxu-p06", "layer": "本文", "quote": "㑹融集諸生考論圖緯聞𤣥善算乃召見於樓上"},
+  {"id": "zxu-p07", "layer": "本文", "quote": "鄭生今去吾道東矣"},
+  {"id": "zxu-p08", "layer": "本文", "quote": "𤣥自逰學十餘年乃歸鄉里家貧客耕東莱學徒相隨已數百千人"},
+  {"id": "zxu-p09", "layer": "本文", "quote": "及黨事起乃與同郡孫嵩等四十餘人俱被禁錮遂隱脩經業杜門不出"},
+  {"id": "zxu-p10", "layer": "本文", "quote": "𤣥乃發墨守鍼膏肓起廢疾休見而歎曰康成入吾室操吾矛以伐我乎"},
+  {"id": "zxu-p11", "layer": "本文", "quote": "𤣥不受朝服而以幅巾見一宿逃去時年六十"},
+  {"id": "zxu-p12", "layer": "本文", "quote": "大將軍何進聞而辟之"},
+  {"id": "zxu-p13", "layer": "本文", "quote": "國相孔融深敬於𤣥屣履造門告髙密縣為𤣥特立一鄉"},
+  {"id": "zxu-p14", "layer": "本文", "quote": "今鄭君鄉宜曰鄭公鄉"},
+  {"id": "zxu-p15", "layer": "本文", "quote": "號為通徳門"},
+  {"id": "zxu-p16", "layer": "本文", "quote": "道遇黄巾賊數萬人見𤣥皆拜相約不敢入縣境"},
+  {"id": "zxu-p17", "layer": "本文", "quote": "以書戒子益恩曰吾家舊貧不為父母昆弟所容"},
+  {"id": "zxu-p18", "layer": "本文", "quote": "但念述先聖之元意思整百家之不齊"},
+  {"id": "zxu-p19", "layer": "本文", "quote": "不得於禮堂寫定傳與其人"},
+  {"id": "zxu-p20", "layer": "本文", "quote": "身長八尺飲酒一斛秀眉明目容儀温偉"},
+  {"id": "zxu-p21", "layer": "本文", "quote": "𤣥依方辯對咸出問表皆得所未聞莫不嗟服"},
+  {"id": "zxu-p22", "layer": "本文", "quote": "紹乃舉𤣥茂才表為左中郎將皆不就"},
+  {"id": "zxu-p23", "layer": "本文", "quote": "公車徴為大司農給安車一乘所過長吏送迎𤣥乃以病自乞還家"},
+  {"id": "zxu-p24", "layer": "本文", "quote": "五年春夢孔子告之曰起起今年嵗在辰来年嵗在已"},
+  {"id": "zxu-p25", "layer": "本文", "quote": "令其子譚遣使逼𤣥隨軍不得已載病到元城縣疾篤不進其年六月卒年七十四"},
+  {"id": "zxu-p26", "layer": "本文", "quote": "遺令薄𦵏自郡守以下嘗受業者縗絰赴㑹千餘人"},
+  {"id": "zxu-p27", "layer": "本文", "quote": "凡𤣥所注周易尚書毛詩儀禮禮記論語"},
+  {"id": "zxu-p28", "layer": "本文", "quote": "𤣥質於辭訓通人頗譏其繁至於經傳洽孰稱為純儒齊魯間宗之"},
+  {"id": "zxu-p29", "layer": "本文", "quote": "𤣥唯有一子益恩孔融在北海舉為孝廉"},
+  {"id": "zxu-p30", "layer": "本文", "quote": "坐黨禁錮十有四年而䝉赦令"},
+  {"id": "zxu-p31", "layer": "本文", "quote": "吾自忖度無任於此但念述先聖之元意思整百家之不齊"},
+  {"id": "zxu-p32", "layer": "本文", "quote": "董卓遷都長安公卿舉𤣥為趙相道斷不至"},
+  {"id": "zxu-p33", "layer": "本文", "quote": "徐州牧陶謙接以師友之禮"}
+ ],
+ "events": [
+  {"id": "zxu-e01", "person": "zheng-xuan", "kind": "出自", "layer": "本文", "summary": "字は康成、北海髙密の人。八世の祖の崇は哀帝の尚書僕射。", "evidence": ["zxu-p01"]},
+  {"id": "zxu-e02", "person": "zheng-xuan", "kind": "地方属吏", "office": "鄉嗇夫", "layer": "本文", "summary": "鄉の嗇夫となったが、休みのたび学官に行き、吏を楽しまなかった。父が怒っても止められなかった。", "evidence": ["zxu-p02"]},
+  {"id": "zxu-e03", "person": "zheng-xuan", "kind": "発見", "layer": "本文", "summary": "北海相の杜密が、鄉佐だった𤣥を異器と見て、郡の職に召し、学に行かせた。", "evidence": ["zxu-a01"], "links": [{"to": "zxu-e02", "kind": "応答"}]},
+  {"id": "zxu-e04", "person": "zheng-xuan", "kind": "学業", "layer": "本文", "summary": "太學で第五元先に京氏易・公羊・三統歴・九章算術を、張恭祖に周官・礼記・左氏・韓詩・古文尚書を受けた。", "participants": [{"role": "師", "name": "第五元先", "person": "diwu-yuanxian"}, {"role": "師", "name": "張恭祖", "person": "zhang-gongzu"}], "evidence": ["zxu-p03"]},
+  {"id": "zxu-e05", "person": "zheng-xuan", "kind": "学業", "layer": "本文", "summary": "山東に問うべき者が無くなり、盧植の縁で馬融に事えた。門下に三年いて会えず、算をよくして楼上に召され、疑義を質した。融は「鄭生が去り、吾が道は東す」と嘆いた。", "participants": [{"role": "師", "name": "馬融", "person": "ma-rong"}, {"role": "同学", "name": "盧植", "person": "lu-zhi"}, {"role": "評価者", "name": "融", "person": "ma-rong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zxu-p04", "zxu-p05", "zxu-p06", "zxu-p07"]},
+  {"id": "zxu-e06", "person": "zheng-xuan", "kind": "教授", "layer": "本文", "summary": "十余年の遊学から帰り、家が貧しく東莱で耕すと、学徒が数百千人従った。", "evidence": ["zxu-p08"]},
+  {"id": "zxu-e07", "person": "zheng-xuan", "kind": "連坐", "layer": "本文", "summary": "党事で孫嵩ら四十余人とともに禁錮され、門を閉じて経業を修めた。", "participants": [{"role": "同坐", "name": "孫嵩", "person": "sun-song"}], "evidence": ["zxu-p09"]},
+  {"id": "zxu-e08", "person": "zheng-xuan", "kind": "著作", "layer": "本文", "summary": "何休の三書に『發墨守』『鍼膏肓』『起廢疾』で応じた。休は「康成は我が室に入り、我が矛を操って我を伐つ」と嘆いた。", "participants": [{"role": "相手", "name": "休", "person": "he-xiu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zxu-p10"]},
+  {"id": "zxu-e09", "person": "zheng-xuan", "kind": "辞退", "layer": "本文", "summary": "何進に辟され、州郡に脅されて行った。朝服を受けず幅巾で会い、一晩で逃げた。六十歳。", "participants": [{"role": "辟した者", "name": "何進", "person": "he-jin"}], "evidence": ["zxu-p11", "zxu-p12"]},
+  {"id": "zxu-e10", "person": "zheng-xuan", "kind": "顕彰", "layer": "本文", "summary": "孔融が高密縣に「鄭公鄉」を立て、門を「通徳門」と名づけた。", "participants": [{"role": "評価者", "name": "孔融", "person": "kong-rong"}], "evidence": ["zxu-p13", "zxu-p14", "zxu-p15"]},
+  {"id": "zxu-e11", "person": "zheng-xuan", "kind": "逸話", "layer": "本文", "summary": "徐州から帰る道で会った黄巾の数万人は、𤣥を見てみな拝し、縣の境に入らないと約した。", "evidence": ["zxu-p16"]},
+  {"id": "zxu-e12", "person": "zheng-xuan", "kind": "書", "layer": "本文", "summary": "七十で病み、子の益恩に書で戒めた。官の多くを断ったのは、先聖の元意を述べ、百家を整えるためだと言い、書を清書して伝えられないのを憾んだ。", "participants": [{"role": "子", "name": "益恩", "person": "zheng-yien"}], "evidence": ["zxu-p17", "zxu-p18", "zxu-p19"]},
+  {"id": "zxu-e13", "person": "zheng-xuan", "kind": "問答", "layer": "本文", "summary": "袁紹の宴で、競って異端を設ける客に一つずつ答え、嗟服させた。身の丈八尺、一斛を飲み、秀でた眉と明らかな目だった。", "evidence": ["zxu-p20", "zxu-p21"]},
+  {"id": "zxu-e14", "person": "zheng-xuan", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "袁紹が茂才に挙げ、上表して左中郎將とした。", "participants": [{"role": "推薦者", "name": "紹", "person": "yuan-shao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zxu-p22"]},
+  {"id": "zxu-e15", "person": "zheng-xuan", "kind": "辞退", "layer": "本文", "summary": "みな就かなかった。大司農に徴され安車を賜ったが、病と称して還った。", "evidence": ["zxu-p22", "zxu-p23"], "links": [{"to": "zxu-e14", "kind": "応答"}]},
+  {"id": "zxu-e16", "person": "zheng-xuan", "kind": "死", "date_original": "五年春", "date_reading": {"era": "建安", "year": 5, "certainty": "文脈", "reason": "前の「建安元年」に続く年の数え。官渡の戦いの年とも合う。"}, "layer": "本文", "summary": "孔子に「起きよ、今年は辰、来年は巳」と告げられる夢を見た。官渡の袁紹に軍に従うよう迫られ、病を載せて元城まで行き、死んだ。七十四歳。", "participants": [{"role": "迫った者", "name": "譚", "person": "yuan-tan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zxu-p24", "zxu-p25"]},
+  {"id": "zxu-e17", "person": "zheng-xuan", "kind": "葬送", "layer": "本文", "summary": "薄く葬れと遺令し、業を受けた郡守より下、千余人が喪の服で集まった。", "evidence": ["zxu-p26"]},
+  {"id": "zxu-e18", "person": "zheng-xuan", "kind": "著作", "layer": "本文", "summary": "周易・尚書・毛詩・儀礼・礼記・論語などに注し、あわせて百余万言。通人は繁を譏り、経伝の洽熟は純儒と称した。", "evidence": ["zxu-p27", "zxu-p28"]}
+ ],
+ "relations": [
+  {"id": "zxu-r01", "person": "zheng-xuan", "kind": "師", "other": "ma-rong", "layer": "本文", "note": "融が師、𤣥が弟子。", "evidence": ["zxu-p04"]},
+  {"id": "zxu-r02", "person": "zheng-xuan", "kind": "同学", "other": "lu-zhi", "layer": "本文", "note": "植の縁で馬融に入門した。", "evidence": ["zxu-p04"]},
+  {"id": "zxu-r03", "person": "zheng-xuan", "kind": "子", "other": "zheng-yien", "layer": "本文", "note": "𤣥が父、益恩が子。", "evidence": ["zxu-p29"]}
+ ],
+ "notes": [
+  {"id": "zxu-q01", "kind": "考察", "person": "zheng-xuan", "title": "断る理由が、仕事になった", "detail": "𤣥は何進を一晩で去り、袁紹にも大司農にも就かなかった。子への書は、仕えないことを徳とせず「才を竭くすところが別にある」と言う。禁錮の十四年が、注を書く時間になった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zxu-e07", "zxu-e12", "zxu-e09"], "evidence": ["zxu-p30", "zxu-p31"]},
+  {"id": "zxu-q02", "kind": "考察", "person": "zheng-xuan", "persons": ["he-jin", "kong-rong", "tao-qian", "yuan-shao"], "title": "どの陣営も、その名を欲しがった", "detail": "何進、董卓の朝廷、陶謙、孔融、袁紹が、代わる代わる𤣥を招いた。鄭太は董卓への弁舌に、朱儁を推す連名にも、𤣥の名が使われる。最後は、病のまま戦場へ運ばれて死んだ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zxu-e13"], "evidence": ["zxu-p32", "zxu-p33"]}
+ ],
+ "surveys": [
+  {"person": "zheng-xuan", "topic": "孝廉", "status": "記載なし", "note": "鄭𤣥伝を終わりまで読んだ。本人は茂才・賢良方正・有道など。孝廉に挙げられたのは子の益恩（孔融が挙げた）。"}
+ ]
+}

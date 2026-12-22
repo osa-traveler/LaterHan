@@ -1,0 +1,59 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "103", "juan_common": "73", "biography": "劉虞傳"},
+ "passages": [
+  {"id": "lyu-p01", "layer": "本文", "quote": "劉虞字伯安東海郯人也祖父嘉光禄勲"},
+  {"id": "lyu-p02", "layer": "本文", "quote": "虞初舉孝亷稍遷幽州刺史"},
+  {"id": "lyu-p03", "layer": "本文", "quote": "稍遷幽州刺史民夷感其徳化自鮮卑烏桓夫餘穢貊之輩皆隨時朝貢無敢擾邊者"},
+  {"id": "lyu-p04", "layer": "本文", "quote": "拜虞甘陵相綏撫荒餘以蔬儉率下遷宗正"},
+  {"id": "lyu-p05", "layer": "本文", "quote": "朝廷以虞威信素著恩積北方明年復拜幽州牧"},
+  {"id": "lyu-p06", "layer": "本文", "quote": "虞到薊罷省屯兵務廣恩信遣使告峭王等以朝恩寛𢎞開許善路"},
+  {"id": "lyu-p07", "layer": "本文", "quote": "純為其客王政所殺送首詣虞"},
+  {"id": "lyu-p08", "layer": "本文", "quote": "靈帝遣使者就拜太尉封容丘侯及董卓秉政遣使者授虞大司馬進封襄賁侯"},
+  {"id": "lyu-p09", "layer": "本文", "quote": "開上谷胡市之利通漁陽鹽鐵之饒民悅年登穀石三十"},
+  {"id": "lyu-p10", "layer": "本文", "quote": "歸虞者百餘萬口皆收視溫恤為安立生業流民皆忘其遷徙"},
+  {"id": "lyu-p11", "layer": "本文", "quote": "虞雖為上公天性節約敝衣繩履食無兼肉"},
+  {"id": "lyu-p12", "layer": "本文", "quote": "冀州刺史韓馥勃海太守袁紹及山東諸将議以朝廷幼冲"},
+  {"id": "lyu-p13", "layer": "本文", "quote": "虞見岐等厲色叱之曰今天下崩亂主上蒙塵"},
+  {"id": "lyu-p14", "layer": "本文", "quote": "遂收斬使人"},
+  {"id": "lyu-p15", "layer": "本文", "quote": "選掾右北平田疇從事鮮于銀蒙險間行奉使長安獻帝既思東歸見疇等大悅"},
+  {"id": "lyu-p16", "layer": "本文", "quote": "遂質和使報虞遣兵俱西"},
+  {"id": "lyu-p17", "layer": "本文", "quote": "虞為政仁愛念利民物由是與瓚漸不相平"},
+  {"id": "lyu-p18", "layer": "本文", "quote": "二奏交馳互相非毁朝廷依違而已"},
+  {"id": "lyu-p19", "layer": "本文", "quote": "戒軍士曰無傷餘人殺一伯珪而巳"},
+  {"id": "lyu-p20", "layer": "本文", "quote": "又愛人廬舎勑不聽焚燒急攻圍不下"},
+  {"id": "lyu-p21", "layer": "本文", "quote": "虞遂大敗與官屬北奔居庸縣"},
+  {"id": "lyu-p22", "layer": "本文", "quote": "瓚乃誣虞前與袁紹等欲稱尊號脅訓斬虞於薊市先坐而呪曰若虞應為天子者天當風雨以相救"},
+  {"id": "lyu-p23", "layer": "本文", "quote": "百姓流舊莫不痛惜焉"},
+  {"id": "lyu-p24", "layer": "本文", "quote": "冠敝不改乃就補其穿及遇害瓚兵搜其内而妻妾服羅紈盛綺飾時人以此疑之"},
+  {"id": "lyu-p25", "layer": "本文", "quote": "時虞子和為侍中"},
+  {"id": "lyu-p26", "layer": "本文", "quote": "罷省屯兵務廣恩信"},
+  {"id": "lyu-a01", "layer": "本文", "juan": 103, "juan_common": "73", "biography": "公孫瓚", "quote": "若虞瓚無間同情共力糾人完聚"}
+ ],
+ "events": [
+  {"id": "lyu-e01", "person": "liu-yu", "kind": "出自", "layer": "本文", "summary": "字は伯安、東海郯の人。祖父の嘉は光禄勲。", "evidence": ["lyu-p01"]},
+  {"id": "lyu-e02", "person": "liu-yu", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["lyu-p02"], "links": [{"to": "lyu-e03", "kind": "経路"}]},
+  {"id": "lyu-e03", "person": "liu-yu", "kind": "任命", "office": "幽州刺史", "layer": "本文", "summary": "幽州刺史。鮮卑・烏桓・夫餘・穢貊が時ごとに朝貢し、辺を乱さなかった。公事で官を去った。", "evidence": ["lyu-p03"]},
+  {"id": "lyu-e04", "person": "liu-yu", "kind": "任命", "office": "甘陵相・宗正", "layer": "本文", "summary": "黄巾のあと甘陵の相となり、荒れた民を撫で、質素で下を率いた。宗正に遷った。", "evidence": ["lyu-p04"]},
+  {"id": "lyu-e05", "person": "liu-yu", "kind": "任命", "office": "幽州牧", "layer": "本文", "summary": "張純・張舉が烏桓を率いて天子を称し、威信のある虞が、また幽州牧に拝された。", "evidence": ["lyu-p05"]},
+  {"id": "lyu-e06", "person": "liu-yu", "kind": "治績", "layer": "本文", "summary": "屯兵を省いて恩信を広め、烏桓の峭王らに告げ、賞を懸けた。純は客に殺され、余党は降り散った。", "participants": [{"role": "討たれる者", "name": "純", "person": "zhang-chun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lyu-p06", "lyu-p07"], "links": [{"to": "lyu-e05", "kind": "応答"}]},
+  {"id": "lyu-e07", "person": "liu-yu", "kind": "任命", "office": "太尉・大司馬", "layer": "本文", "summary": "靈帝が使者を遣って太尉に拝し、容丘侯に封じた。董卓のとき大司馬、襄賁侯。", "participants": [{"role": "時の帝", "name": "靈帝", "person": "ling-di"}, {"role": "時の権臣", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["lyu-p08"]},
+  {"id": "lyu-e08", "person": "liu-yu", "kind": "治績", "layer": "本文", "summary": "上谷に胡市を開き、漁陽の塩鉄を通じた。年は豊かで穀は一石三十、青・徐から百余万口が来て、移ってきたことを忘れた。", "evidence": ["lyu-p09", "lyu-p10"]},
+  {"id": "lyu-e09", "person": "liu-yu", "kind": "行状", "layer": "本文", "summary": "上公でありながら、敝れた衣と繩の履で、肉を二品食べなかった。", "evidence": ["lyu-p11"]},
+  {"id": "lyu-e10", "person": "liu-yu", "kind": "謝絶", "layer": "本文", "summary": "袁紹と韓馥が帝に立てようとしたが、「諸君は心を王室に尽くすべきなのに、逆謀で私を汚すのか」と叱って拒み、使いを斬った。", "participants": [{"role": "勧めた者", "name": "韓馥", "person": "han-fu"}, {"role": "勧めた者", "name": "袁紹", "person": "yuan-shao"}], "evidence": ["lyu-p12", "lyu-p13", "lyu-p14"]},
+  {"id": "lyu-e11", "person": "liu-yu", "kind": "使者", "layer": "本文", "summary": "田疇と鮮于銀を長安へやり、帝は喜んで子の和に迎えの兵を求めさせた。途中で袁術が和を質にした。", "participants": [{"role": "使い", "name": "田疇", "person": "tian-chou"}, {"role": "子", "name": "和", "person": "liu-he-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lyu-p15", "lyu-p16"]},
+  {"id": "lyu-e12", "person": "liu-yu", "kind": "事件", "layer": "本文", "summary": "徒衆を集めて民を侵す公孫瓚と、民を愛する虞は合わず、互いに訴え、朝廷は決められなかった。", "participants": [{"role": "相手", "name": "瓚", "person": "gongsun-zan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lyu-p17", "lyu-p18"]},
+  {"id": "lyu-e13", "person": "liu-yu", "kind": "敗北", "layer": "本文", "summary": "十万で瓚を攻めたが、「ほかの人を傷つけるな、伯珪一人を殺すだけだ」と戒め、民の家を焼かせず、火を放った瓚の数百人に大敗した。", "participants": [{"role": "勝った者", "name": "伯珪", "person": "gongsun-zan"}], "evidence": ["lyu-p19", "lyu-p20", "lyu-p21"], "links": [{"to": "lyu-e12", "kind": "応答"}]},
+  {"id": "lyu-e14", "person": "liu-yu", "kind": "死", "layer": "本文", "summary": "瓚は、虞が尊号を称えようとしたと誣い、「天子になる者なら風雨が救うはずだ」と呪して、薊の市で斬った。北州の百姓は痛み惜しんだ。", "participants": [{"role": "殺した者", "name": "瓚", "person": "gongsun-zan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lyu-p22", "lyu-p23"], "links": [{"to": "lyu-e13", "kind": "応答"}]},
+  {"id": "lyu-e15", "person": "liu-yu", "kind": "逸話", "layer": "本文", "summary": "冠が破れても繕って使ったのに、死後、妻妾の衣は羅や綺で飾られていて、人は疑った。", "evidence": ["lyu-p24"], "links": [{"to": "lyu-e09", "kind": "異説"}]}
+ ],
+ "relations": [
+  {"id": "lyu-r01", "person": "liu-yu", "kind": "子", "other": "liu-he-yu", "layer": "本文", "note": "虞が父、和が子。", "evidence": ["lyu-p25"]}
+ ],
+ "notes": [
+  {"id": "lyu-q01", "kind": "考察", "person": "liu-yu", "persons": ["gongsun-zan"], "title": "同じ辺境を治める二つの法", "detail": "虞は兵を省き、市を開き、使いを送って辺を静めた。瓚は憤って追い、皆殺しを志した。実を上げたのは虞だが、二人が直に戦うと、人の家を焼かせない虞が負けた。論は、二人が力を合わせていたらと惜しむ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lyu-e12", "lyu-e13"], "evidence": ["lyu-p26", "lyu-a01"]}
+ ],
+ "surveys": [
+  {"person": "liu-yu", "topic": "孝廉", "status": "記載あり", "note": "「虞初舉孝亷稍遷幽州刺史」。挙げた人と年は書かれていない。"}
+ ]
+}

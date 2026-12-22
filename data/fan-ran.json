@@ -1,0 +1,52 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "111", "juan_common": "81", "biography": "范冉傳"},
+ "passages": [
+  {"id": "fra-p01", "layer": "本文", "quote": "范冉字史雲陳留外黄人也"},
+  {"id": "fra-p02", "layer": "本文", "quote": "少為縣小吏年十八奉檄迎督郵冉耻之乃遁去"},
+  {"id": "fra-p03", "layer": "本文", "quote": "到南陽受業於樊英又遊三輔就馬融通經歴年乃還"},
+  {"id": "fra-p04", "layer": "本文", "quote": "好違時絶俗為激詭之行常慕梁伯鸞閔仲叔之為人與漢中李固河内王奐親善而鄙賈偉節郭林宗焉"},
+  {"id": "fra-p05", "layer": "本文", "quote": "冉乃與弟協歩齎麥酒於道側設壇以待之"},
+  {"id": "fra-p06", "layer": "本文", "quote": "將有慕貴之譏矣便起告違拂衣而去奐瞻望弗及"},
+  {"id": "fra-p07", "layer": "本文", "quote": "桓帝時以冉為萊蕪長遭母憂不到官"},
+  {"id": "fra-p08", "layer": "本文", "quote": "後辟太尉府以狷急不能從俗常佩韋於朝"},
+  {"id": "fra-p09", "layer": "本文", "quote": "議者欲以為侍御史因遁身逃命於梁沛之間徒行敝服賣卜於市"},
+  {"id": "fra-p10", "layer": "本文", "quote": "遭黨人禁錮遂推鹿車載妻子捃拾自資"},
+  {"id": "fra-p11", "layer": "本文", "quote": "甑中生塵范史雲釡中生魚范萊蕪"},
+  {"id": "fra-p12", "layer": "本文", "quote": "及黨禁解為三府所辟乃應司空命"},
+  {"id": "fra-p13", "layer": "本文", "quote": "冉首自劾退詔書特原不理罪"},
+  {"id": "fra-p14", "layer": "本文", "quote": "生不得匡世濟時死何忍自同於世氣絶便歛斂以時服"},
+  {"id": "fra-p15", "layer": "本文", "quote": "知我心者李子堅王子炳也"},
+  {"id": "fra-p16", "layer": "本文", "quote": "中平二年年七十四卒於家"},
+  {"id": "fra-p17", "layer": "本文", "quote": "大將軍何進移書陳留太守累行論諡僉曰宜為貞節先生㑹葬者二千餘人"},
+  {"id": "fra-p18", "layer": "本文", "quote": "到南陽受業於樊英又遊三輔"},
+  {"id": "fra-p19", "layer": "本文", "quote": "又遊三輔就馬融通經歴年乃還"},
+  {"id": "fra-p20", "layer": "本文", "quote": "與漢中李固河内王奐親善"},
+  {"id": "fra-p21", "layer": "本文", "quote": "勿令鄉人宗親有所加也於是三府各遣令史奔弔"}
+ ],
+ "events": [
+  {"id": "fra-e01", "person": "fan-ran", "kind": "出自", "layer": "本文", "summary": "字は史雲、陳留外黄の人。", "evidence": ["fra-p01"]},
+  {"id": "fra-e02", "person": "fan-ran", "kind": "謝絶", "layer": "本文", "summary": "十八で縣の小吏として督郵を迎える檄を奉じ、恥じて遁れた。", "evidence": ["fra-p02"]},
+  {"id": "fra-e03", "person": "fan-ran", "kind": "学業", "layer": "本文", "summary": "樊英に業を受け、馬融に経を学び、年を経て帰った。", "participants": [{"role": "師", "name": "樊英", "person": "fan-ying"}, {"role": "師", "name": "馬融", "person": "ma-rong"}], "evidence": ["fra-p03"], "links": [{"to": "fra-e02", "kind": "応答"}]},
+  {"id": "fra-e04", "person": "fan-ran", "kind": "人物評", "layer": "本文", "summary": "時に逆らい俗を絶つ激しい行いを好み、梁鴻と閔仲叔を慕い、李固・王奐と親しく、賈彪と郭林宗を鄙んだ。", "participants": [{"role": "友", "name": "李固", "person": "li-gu"}, {"role": "友", "name": "王奐", "person": "wang-huan-hn"}, {"role": "評された者", "name": "郭林宗", "person": "guo-linzong"}], "evidence": ["fra-p04"]},
+  {"id": "fra-e05", "person": "fan-ran", "kind": "逸話", "layer": "本文", "summary": "太守に遷る王奐を、弟と麦酒を持って道に待ち、引き留められると「貴を慕うと譏られる」と衣を払って去り、顧みなかった。", "participants": [{"role": "相手", "name": "奐", "person": "wang-huan-hn", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "弟", "name": "協", "person": "fan-xie", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fra-p05", "fra-p06"]},
+  {"id": "fra-e06", "person": "fan-ran", "kind": "任命", "office": "萊蕪長", "layer": "本文", "summary": "桓帝の時、萊蕪長とされたが、母の憂いで官に着かなかった。", "evidence": ["fra-p07"]},
+  {"id": "fra-e07", "person": "fan-ran", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "太尉府に辟され、短気で俗に従えないので、常に韋を佩びて朝に出た。", "evidence": ["fra-p08"]},
+  {"id": "fra-e08", "person": "fan-ran", "kind": "亡命", "layer": "本文", "summary": "侍御史にされそうになり、梁・沛の間に逃れ、破れた服で市で卜を売った。", "evidence": ["fra-p09"], "links": [{"to": "fra-e07", "kind": "応答"}]},
+  {"id": "fra-e09", "person": "fan-ran", "kind": "境遇", "layer": "本文", "summary": "党人の禁錮に遭い、鹿車に妻子を乗せて落ち穂を拾い、木の蔭に宿って十余年。草の室に住み、「甑中に塵を生ず范史雲、釜中に魚を生ず范萊蕪」と歌われた。", "evidence": ["fra-p10", "fra-p11"]},
+  {"id": "fra-e10", "person": "fan-ran", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "党禁が解け、司空の命に応じたが、羌と黄巾の乱に、去ってはならぬ制を破って自ら劾して退いた。", "evidence": ["fra-p12", "fra-p13"], "links": [{"to": "fra-e09", "kind": "応答"}]},
+  {"id": "fra-e11", "person": "fan-ran", "kind": "遺命", "layer": "本文", "summary": "「昏闇の世に生まれ、世を救えなかった。死んで世と同じにはできぬ」と、衣は形を蔽い、棺は身を収めるだけにせよと子に命じた。", "evidence": ["fra-p14", "fra-p15"]},
+  {"id": "fra-e12", "person": "fan-ran", "kind": "死", "date_original": "中平二年", "layer": "本文", "summary": "中平二年、七十四歳、家で死んだ。何進が諡を論じさせて「貞節先生」とし、会葬は二千余人。", "participants": [{"role": "弔った者", "name": "何進", "person": "he-jin"}], "evidence": ["fra-p16", "fra-p17"], "links": [{"to": "fra-e11", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "fra-r01", "person": "fan-ran", "kind": "師", "other": "fan-ying", "layer": "本文", "note": "英が師、冉が弟子。", "evidence": ["fra-p18"]},
+  {"id": "fra-r02", "person": "fan-ran", "kind": "師", "other": "ma-rong", "layer": "本文", "note": "融が師、冉が弟子。", "evidence": ["fra-p19"]},
+  {"id": "fra-r03", "person": "fan-ran", "kind": "友人", "other": "li-gu", "layer": "本文", "note": "固と親しかった。遺命の李子堅は固の字。", "evidence": ["fra-p20"]}
+ ],
+ "notes": [
+  {"id": "fra-q01", "kind": "考察", "person": "fan-ran", "persons": ["guo-linzong", "fu-rong"], "title": "名士を嫌った、名士", "detail": "冉は郭林宗と賈彪を鄙み、人の車に乗り合わせることも嫌った。それでも符融が太守に薦め、三府が辟し、死ねば二千人が集まり、將軍が諡を決めた。逃げるほど名が追ってくる。薄葬の遺命だけが、最後まで自分で決められたことだった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["fra-e09", "fra-e11"], "evidence": ["fra-p21"]}
+ ],
+ "surveys": [
+  {"person": "fan-ran", "topic": "孝廉", "status": "記載なし", "note": "范冉伝を終わりまで読んだ。萊蕪長と府の辟だけで、孝廉の記事は無い。"}
+ ]
+}

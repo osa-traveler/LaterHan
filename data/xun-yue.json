@@ -1,0 +1,43 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "92", "juan_common": "62", "biography": "荀淑傳（子爽孫恱）"},
+ "passages": [
+  {"id": "xye-p01", "layer": "本文", "quote": "恱字仲豫儉之子也儉早卒"},
+  {"id": "xye-p02", "layer": "本文", "quote": "恱年十二能說春秋家貧無書每之人間所見篇牘一覽多能誦記"},
+  {"id": "xye-p03", "layer": "本文", "quote": "性沈静羙姿容尤好著述"},
+  {"id": "xye-p04", "layer": "本文", "quote": "恱乃託疾隠居時人莫之識從弟彧特稱敬焉"},
+  {"id": "xye-p05", "layer": "本文", "quote": "初辟鎮東將軍曹操府遷黄門侍郎"},
+  {"id": "xye-p06", "layer": "本文", "quote": "獻帝頗好文學恱與彧及少府孔融侍講禁中旦夕談論累遷祕書監侍中"},
+  {"id": "xye-p07", "layer": "本文", "quote": "恱志在獻替而謀無所用乃作申鑒五篇"},
+  {"id": "xye-p08", "layer": "本文", "quote": "一曰偽二曰私三曰放四曰奢"},
+  {"id": "xye-p09", "layer": "本文", "quote": "得失一朝而榮辱千載善人勸焉淫人懼焉宜於今者備置史官"},
+  {"id": "xye-p10", "layer": "本文", "quote": "乃令恱依左氏傳體以為漢紀三十篇詔尚書給筆札辭約事詳論辨多羙"},
+  {"id": "xye-p11", "layer": "本文", "quote": "年六十二建安十四年卒"},
+  {"id": "xye-p12", "layer": "本文", "quote": "兄子恱彧並知名"},
+  {"id": "xye-p13", "layer": "本文", "quote": "從弟彧特稱敬焉"},
+  {"id": "xye-p14", "layer": "本文", "quote": "時政移曹氏天子恭己而已恱志在獻替而謀無所用"},
+  {"id": "xye-p15", "layer": "本文", "quote": "得失一朝而榮辱千載"}
+ ],
+ "events": [
+  {"id": "xye-e01", "person": "xun-yue", "kind": "出自", "layer": "本文", "summary": "字は仲豫。荀儉の子。父は早く死んだ。", "evidence": ["xye-p01"]},
+  {"id": "xye-e02", "person": "xun-yue", "kind": "学業", "layer": "本文", "summary": "十二で春秋を説いた。家が貧しく書が無く、人のところで一度見れば、多くを誦じた。", "evidence": ["xye-p02"]},
+  {"id": "xye-e03", "person": "xun-yue", "kind": "容貌", "layer": "本文", "summary": "性は静かで、姿が美しく、著述を好んだ。", "evidence": ["xye-p03"]},
+  {"id": "xye-e04", "person": "xun-yue", "kind": "行状", "layer": "本文", "summary": "宦官の世に病と称して隠れ、知る者は無く、従弟の彧だけが敬った。", "participants": [{"role": "評価者", "name": "彧", "person": "xun-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xye-p04"]},
+  {"id": "xye-e05", "person": "xun-yue", "kind": "辟召", "office": "黄門侍郎", "layer": "本文", "count_status": "1件", "summary": "鎮東將軍の曹操の府に辟され、黄門侍郎に遷った。", "participants": [{"role": "辟した者", "name": "曹操", "person": "cao-cao"}], "evidence": ["xye-p05"]},
+  {"id": "xye-e06", "person": "xun-yue", "kind": "教授", "office": "祕書監・侍中", "layer": "本文", "summary": "彧・孔融と禁中で侍講し、朝夕に論じた。秘書監、侍中。", "participants": [{"role": "ともに侍講した者", "name": "彧", "person": "xun-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "ともに侍講した者", "name": "孔融", "person": "kong-rong"}, {"role": "時の帝", "name": "獻帝", "person": "xian-di"}], "evidence": ["xye-p06"]},
+  {"id": "xye-e07", "person": "xun-yue", "kind": "著作", "layer": "本文", "summary": "政が曹氏に移り、謀を用いるところが無く、『申鑒』五篇を作って奏した。偽・私・放・奢の四患を除き、五政を崇べと説く。", "evidence": ["xye-p07", "xye-p08"]},
+  {"id": "xye-e08", "person": "xun-yue", "kind": "進言", "layer": "本文", "summary": "史官を置いて、善も悪も士庶まで記すよう説いた。「得失は一朝、榮辱は千載」。", "evidence": ["xye-p09"]},
+  {"id": "xye-e09", "person": "xun-yue", "kind": "著作", "layer": "本文", "summary": "漢書の繁を厭う帝の命で、左氏の体によって『漢紀』三十篇を作った。辞は約で事は詳しい。", "evidence": ["xye-p10"], "links": [{"to": "xye-e08", "kind": "作用"}]},
+  {"id": "xye-e10", "person": "xun-yue", "kind": "死", "date_original": "建安十四年", "layer": "本文", "summary": "六十二歳、建安十四年に死んだ。", "evidence": ["xye-p11"]}
+ ],
+ "relations": [
+  {"id": "xye-r01", "person": "xun-yue", "kind": "祖父", "other": "xun-shu", "layer": "本文", "note": "淑の子の儉が父。文脈から、淑が祖父、恱が孫。", "evidence": ["xye-p12"]},
+  {"id": "xye-r02", "person": "xun-yue", "kind": "兄弟", "other": "xun-yu", "layer": "本文", "note": "彧は恱の從弟。", "evidence": ["xye-p13"]}
+ ],
+ "notes": [
+  {"id": "xye-q01", "kind": "考察", "person": "xun-yue", "persons": ["xun-shuang", "xun-yu"], "title": "同じ家の、三つの立ち方", "detail": "爽は董卓に徴されて司空となり、彧は曹操を支え、恱は曹操の府から天子のそばに移って、書を献じた。政を動かせないところで、史を書くことを選んだ。「得失は一朝、榮辱は千載」は、その立場の言葉でもある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["xye-e07", "xye-e08"], "evidence": ["xye-p14", "xye-p15"]}
+ ],
+ "surveys": [
+  {"person": "xun-yue", "topic": "孝廉", "status": "記載なし", "note": "荀淑伝の附を終わりまで読んだ。隠れたのち、曹操の府に辟された。孝廉の記事は無い。"}
+ ]
+}

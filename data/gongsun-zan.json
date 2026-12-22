@@ -1,0 +1,67 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "103", "juan_common": "73", "biography": "公孫瓚"},
+ "passages": [
+  {"id": "gsz-p01", "layer": "本文", "quote": "公孫瓚字伯珪遼西令支人也家世二千石瓚以母賤遂為郡小吏"},
+  {"id": "gsz-p02", "layer": "本文", "quote": "為人羙姿貎大音聲言事辯慧太守竒其才以女妻之"},
+  {"id": "gsz-p03", "layer": "本文", "quote": "從涿郡盧植學於緱氏山中略見書傳"},
+  {"id": "gsz-p04", "layer": "本文", "quote": "瓚乃改容服詐稱侍卒身執徒養御車到洛陽"},
+  {"id": "gsz-p05", "layer": "本文", "quote": "昔為人子今為人臣當詣日南"},
+  {"id": "gsz-p06", "layer": "本文", "quote": "既行於道得赦瓚還郡舉孝亷"},
+  {"id": "gsz-p07", "layer": "本文", "quote": "舉孝亷除遼東屬國長史"},
+  {"id": "gsz-p08", "layer": "本文", "quote": "乃自持兩刃矛馳出衝賊殺傷數十人瓚左右亦亡其半遂得免"},
+  {"id": "gsz-p09", "layer": "本文", "quote": "張純復與畔胡丘力居等寇漁陽河間勃海"},
+  {"id": "gsz-p10", "layer": "本文", "quote": "瓚追擊戰於屬國石門虜遂大敗"},
+  {"id": "gsz-p11", "layer": "本文", "quote": "糧盡食馬馬盡煮弩楯"},
+  {"id": "gsz-p12", "layer": "本文", "quote": "瓚常與善射之士數十人皆乗白馬以為左右翼自號白馬義從烏桓更相告語避白馬長史乃畫作瓚形馳騎射之中者咸稱萬歲"},
+  {"id": "gsz-p13", "layer": "本文", "quote": "青徐黄巾三十萬衆入勃海界"},
+  {"id": "gsz-p14", "layer": "本文", "quote": "拜奮武将軍封薊侯"},
+  {"id": "gsz-p15", "layer": "本文", "quote": "越為流矢所中死瓚因此怒紹"},
+  {"id": "gsz-p16", "layer": "本文", "quote": "紹罪十也"},
+  {"id": "gsz-p17", "layer": "本文", "quote": "於是冀州諸城悉畔從瓚"},
+  {"id": "gsz-p18", "layer": "本文", "quote": "與紹大戰於界橋瓚軍敗還薊"},
+  {"id": "gsz-p19", "layer": "本文", "quote": "是歲瓚破禽劉虞盡有幽州之地猛志益盛"},
+  {"id": "gsz-p20", "layer": "本文", "quote": "瓚自以為易地當之遂徙鎭焉乃盛脩營壘樓觀數十"},
+  {"id": "gsz-p21", "layer": "本文", "quote": "興平二年破瓚於鮑丘斬首二萬餘級瓚遂保易京開置屯田"},
+  {"id": "gsz-p22", "layer": "本文", "quote": "瓚恃其才力不恤百姓記過忘善睚眦必報州里善士名在其右者必以法害之常言衣冠皆自以職分富貴不謝人惠"},
+  {"id": "gsz-p23", "layer": "本文", "quote": "乃居於高京以鐡為門斥去左右男人七歲以上不得入易門"},
+  {"id": "gsz-p24", "layer": "本文", "quote": "令婦人習為大言聲使聞數百歩以傳宣教令"},
+  {"id": "gsz-p25", "layer": "本文", "quote": "紹候得其書如期舉火瓚以為救至遂便出戰"},
+  {"id": "gsz-p26", "layer": "本文", "quote": "乃悉縊其姊妹妻子然後引火自焚紹兵趣登臺斬之"},
+  {"id": "gsz-p27", "layer": "本文", "quote": "後從涿郡盧植學於緱氏山中"},
+  {"id": "gsz-p28", "layer": "本文", "quote": "瓚以母賤遂為郡小吏"},
+  {"id": "gsz-p29", "layer": "本文", "quote": "春秋之義子以母貴紹母親為傅婢地實微賤"},
+  {"id": "gsz-p30", "layer": "本文", "quote": "衣冠皆自以職分富貴不謝人惠"},
+  {"id": "gsz-p31", "layer": "本文", "quote": "身執徒養御車到洛陽"},
+  {"id": "gsz-p32", "layer": "本文", "quote": "疏逺賓客無所親信故謀臣猛将稍有乖散"}
+ ],
+ "events": [
+  {"id": "gsz-e01", "person": "gongsun-zan", "kind": "出自", "layer": "本文", "summary": "字は伯珪、遼西令支の人。家は代々二千石だが、母が賤しく、郡の小吏となった。", "evidence": ["gsz-p01"]},
+  {"id": "gsz-e02", "person": "gongsun-zan", "kind": "容貌", "layer": "本文", "summary": "姿が美しく、声が大きく、弁が立った。太守が才を奇として女を妻わせた。", "evidence": ["gsz-p02"]},
+  {"id": "gsz-e03", "person": "gongsun-zan", "kind": "学業", "layer": "本文", "summary": "涿郡の盧植に緱氏の山中で学び、書伝をほぼ見た。", "participants": [{"role": "師", "name": "盧植", "person": "lu-zhi"}], "evidence": ["gsz-p03"]},
+  {"id": "gsz-e04", "person": "gongsun-zan", "kind": "行状", "layer": "本文", "summary": "太守の劉君が罪で送られると、侍卒になりすまして車を御した。日南に徙されると北芒で先祖に別れを告げ、見る者は嘆いた。", "evidence": ["gsz-p04", "gsz-p05"]},
+  {"id": "gsz-e05", "person": "gongsun-zan", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "途中で赦され、郡に帰って孝廉に挙げられた。", "evidence": ["gsz-p06"], "links": [{"to": "gsz-e04", "kind": "応答"}, {"to": "gsz-e06", "kind": "経路"}]},
+  {"id": "gsz-e06", "person": "gongsun-zan", "kind": "任命", "office": "遼東屬國長史", "layer": "本文", "summary": "遼東屬國の長史に除された。", "evidence": ["gsz-p07"]},
+  {"id": "gsz-e07", "person": "gongsun-zan", "kind": "戦功", "layer": "本文", "summary": "数十騎で鮮卑数百騎に会い、両刃の矛を持って自ら突き、数十人を殺傷して免れた。", "evidence": ["gsz-p08"]},
+  {"id": "gsz-e08", "person": "gongsun-zan", "kind": "戦功", "layer": "本文", "summary": "張純と丘力居を屬國の石門に破ったが、深入りして管子城に二百余日囲まれ、馬を食べ、弩や楯を煮た。", "participants": [{"role": "敗れた者", "name": "張純", "person": "zhang-chun"}], "evidence": ["gsz-p09", "gsz-p10", "gsz-p11"]},
+  {"id": "gsz-e09", "person": "gongsun-zan", "kind": "事績", "layer": "本文", "summary": "射る者数十人と白馬に乗って「白馬義從」と号し、烏桓は「白馬長史を避けよ」と告げ合った。瓚の姿を画いて射て、当たると萬歳と言った。", "evidence": ["gsz-p12"]},
+  {"id": "gsz-e10", "person": "gongsun-zan", "kind": "戦功", "office": "奮武将軍", "layer": "本文", "summary": "青・徐の黄巾三十万を東光の南に破り、河を渡るところを撃って、七万余を捕えた。奮武將軍、薊侯。", "evidence": ["gsz-p13", "gsz-p14"]},
+  {"id": "gsz-e11", "person": "gongsun-zan", "kind": "上疏", "layer": "本文", "summary": "従弟の越が袁紹側の矢で死んだのを怒り、紹の罪十か条を並べて兵を挙げた。冀州の城はことごとく従った。", "participants": [{"role": "弾劾された者", "name": "紹", "person": "yuan-shao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gsz-p15", "gsz-p16", "gsz-p17"]},
+  {"id": "gsz-e12", "person": "gongsun-zan", "kind": "敗北", "layer": "本文", "summary": "界橋で紹に大敗して薊に還った。", "participants": [{"role": "勝った者", "name": "紹", "person": "yuan-shao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gsz-p18"], "links": [{"to": "gsz-e11", "kind": "応答"}]},
+  {"id": "gsz-e13", "person": "gongsun-zan", "kind": "誅", "layer": "本文", "summary": "劉虞を破って捕え、幽州の地をすべて有ち、志はいよいよ盛んになった。", "participants": [{"role": "殺された者", "name": "劉虞", "person": "liu-yu"}], "evidence": ["gsz-p19"]},
+  {"id": "gsz-e14", "person": "gongsun-zan", "kind": "事績", "layer": "本文", "summary": "童謡に従って易に移り、楼観数十を築いた。劉虞の旧臣と烏桓が仇を報じ、鮑丘で二万余を失って易京を保った。", "evidence": ["gsz-p20", "gsz-p21"], "links": [{"to": "gsz-e13", "kind": "応答"}]},
+  {"id": "gsz-e15", "person": "gongsun-zan", "kind": "暴虐", "layer": "本文", "summary": "過ちを覚えて善を忘れ、名のある士は法で害し、「衣冠の者は恩を感じない」と商人の類を寵愛した。", "evidence": ["gsz-p22"]},
+  {"id": "gsz-e16", "person": "gongsun-zan", "kind": "境遇", "layer": "本文", "summary": "高い楼に鉄の門を置き、七歳以上の男を入れず、文書は縄で汲み上げ、大声の婦人に令を伝えさせた。謀臣も猛将も離れた。", "evidence": ["gsz-p23", "gsz-p24"], "links": [{"to": "gsz-e15", "kind": "応答"}]},
+  {"id": "gsz-e17", "person": "gongsun-zan", "kind": "死", "layer": "本文", "summary": "子の續に送った火の合図の書を紹に取られ、伏兵に敗れた。姉妹と妻子を縊り、火をつけて焼け死のうとし、台に登った兵に斬られた。", "participants": [{"role": "殺した者", "name": "紹", "person": "yuan-shao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gsz-p25", "gsz-p26"]}
+ ],
+ "relations": [
+  {"id": "gsz-r01", "person": "gongsun-zan", "kind": "師", "other": "lu-zhi", "layer": "本文", "note": "植が師、瓚が弟子。", "evidence": ["gsz-p27"]}
+ ],
+ "notes": [
+  {"id": "gsz-q01", "kind": "考察", "person": "gongsun-zan", "persons": ["yuan-shao"], "title": "母の身分がついて回る", "detail": "瓚は二千石の家に生まれて、母の賤しさから小吏になった。その瓚が、袁紹の罪の九に「母は傅婢で賤しいのに高位に居る」と挙げる。同じ「子は母を以て貴し」が、自分を縛り、敵を撃つのに使われた。のちに衣冠の士を憎んだことも、ここにつながるか。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["gsz-e11", "gsz-e15"], "evidence": ["gsz-p28", "gsz-p29", "gsz-p30"]},
+  {"id": "gsz-q02", "kind": "考察", "person": "gongsun-zan", "title": "太守の車を御した人", "detail": "罪人となった太守に従う若い日の姿は、義の話として孝廉につながる。晩年は人を信じず、文書も縄で受け取った。伝は両方を、評を付けずに置いている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["gsz-e04"], "evidence": ["gsz-p31", "gsz-p32"]}
+ ],
+ "surveys": [
+  {"person": "gongsun-zan", "topic": "孝廉", "status": "記載あり", "note": "「瓚還郡舉孝亷除遼東屬國長史」。太守に従って日南へ行こうとし、赦されて帰った後。"}
+ ]
+}

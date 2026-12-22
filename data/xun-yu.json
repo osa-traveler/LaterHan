@@ -1,0 +1,69 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "100", "juan_common": "70", "biography": "荀彧傳"},
+ "passages": [
+  {"id": "xyu-p01", "layer": "本文", "quote": "荀彧字文若潁川潁隂人朗陵令淑之孫也父緄為濟南相"},
+  {"id": "xyu-p02", "layer": "本文", "quote": "緄畏憚宦官乃為彧娶中常侍唐衡女彧以少有才名故得免於譏議"},
+  {"id": "xyu-p03", "layer": "本文", "quote": "南陽何顒名知人見彧而異之曰王佐才也"},
+  {"id": "xyu-p04", "layer": "本文", "quote": "中平六年舉孝廉再遷亢父令"},
+  {"id": "xyu-p05", "layer": "本文", "quote": "再遷亢父令董卓之亂棄官歸郷里"},
+  {"id": "xyu-p06", "layer": "本文", "quote": "潁川四戰之地也天下有變常為兵衝"},
+  {"id": "xyu-p07", "layer": "本文", "quote": "彧乃獨將宗族從馥留者後多為董卓將李傕所殺畧焉"},
+  {"id": "xyu-p08", "layer": "本文", "quote": "袁紹已奪馥位紹待彧以上賓之禮"},
+  {"id": "xyu-p09", "layer": "本文", "quote": "初平二年乃去紹從操操與語大恱曰吾子房也以為奮武司馬時年二十九"},
+  {"id": "xyu-p10", "layer": "本文", "quote": "張邈陳宫以兗州反操而潜迎呂布"},
+  {"id": "xyu-p11", "layer": "本文", "quote": "貢既見彧無懼意知城不可攻遂引而去"},
+  {"id": "xyu-p12", "layer": "本文", "quote": "卒全三城以待操焉"},
+  {"id": "xyu-p13", "layer": "本文", "quote": "操欲遂取徐州還定呂布彧諫曰昔髙祖保闗中光武據河内皆深根固本以制天下"},
+  {"id": "xyu-p14", "layer": "本文", "quote": "彧乃勸操曰昔晉文公納周襄王而諸侯景從"},
+  {"id": "xyu-p15", "layer": "本文", "quote": "因此時奉主上以從人望大順也"},
+  {"id": "xyu-p16", "layer": "本文", "quote": "及帝都許以彧為侍中守尚書令操每征伐在外其軍國之事皆與彧籌焉"},
+  {"id": "xyu-p17", "layer": "本文", "quote": "彧又進操計謀之士從子攸及鍾繇郭嘉陳羣杜襲司馬懿戲志才等皆稱其舉"},
+  {"id": "xyu-p18", "layer": "本文", "quote": "少府孔融謂彧曰袁紹地廣軍彊"},
+  {"id": "xyu-p19", "layer": "本文", "quote": "田豐剛而犯上許攸貪而不正審配專而無謀逄紀果而自用"},
+  {"id": "xyu-p20", "layer": "本文", "quote": "操保官度與紹連戰雖勝而兵糧方盡"},
+  {"id": "xyu-p21", "layer": "本文", "quote": "此用竒之時不可失也操從之乃堅壁持之"},
+  {"id": "xyu-p22", "layer": "本文", "quote": "封彧萬嵗亭侯邑一千戸"},
+  {"id": "xyu-p23", "layer": "本文", "quote": "又欲授以正司彧使荀攸深自陳讓至于十數乃止"},
+  {"id": "xyu-p24", "layer": "本文", "quote": "董昭等欲共進操爵國公九錫備物密以訪彧"},
+  {"id": "xyu-p25", "layer": "本文", "quote": "君子愛人以徳不宜如此事遂寢操心不能平"},
+  {"id": "xyu-p26", "layer": "本文", "quote": "彧病留壽春操饋之食發視之乃空器也於是飲藥而卒時年五十"},
+  {"id": "xyu-p27", "layer": "本文", "quote": "帝哀惜之祖日為之廢讌樂謚曰敬侯明年操遂稱魏公云"},
+  {"id": "xyu-p28", "layer": "本文", "quote": "朗陵令淑之孫也父緄為濟南相"},
+  {"id": "xyu-p29", "layer": "本文", "quote": "乃為彧娶中常侍唐衡女"},
+  {"id": "xyu-p30", "layer": "本文", "quote": "彧明有意數見漢室崩亂毎懐匡佐之義"},
+  {"id": "xyu-p31", "layer": "本文", "quote": "此又時之不可並也葢取其歸正而已亦殺身以成仁之義也"},
+  {"id": "xyu-p32", "layer": "本文", "quote": "操饋之食發視之乃空器也於是飲藥而卒"}
+ ],
+ "events": [
+  {"id": "xyu-e01", "person": "xun-yu", "kind": "出自", "layer": "本文", "summary": "字は文若、潁川潁隂の人。朗陵令の荀淑の孫。父の緄は濟南相。", "participants": [{"role": "祖父", "name": "淑", "person": "xun-shu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xyu-p01"]},
+  {"id": "xyu-e02", "person": "xun-yu", "kind": "婚姻", "layer": "本文", "summary": "父が宦官を憚って、中常侍の唐衡の女を娶らせた。才の名があって、譏りを免れた。", "participants": [{"role": "姻戚", "name": "唐衡", "person": "tang-heng"}], "evidence": ["xyu-p02"]},
+  {"id": "xyu-e03", "person": "xun-yu", "kind": "人物評", "layer": "本文", "summary": "何顒が「王佐の才だ」と言った。", "participants": [{"role": "評価者", "name": "何顒", "person": "he-yong"}], "evidence": ["xyu-p03"]},
+  {"id": "xyu-e04", "person": "xun-yu", "kind": "推薦", "category": "孝廉", "date_original": "中平六年", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["xyu-p04"], "links": [{"to": "xyu-e05", "kind": "経路"}]},
+  {"id": "xyu-e05", "person": "xun-yu", "kind": "任命", "office": "亢父令", "layer": "本文", "summary": "亢父令。董卓の乱に官を棄てて帰った。", "evidence": ["xyu-p05"]},
+  {"id": "xyu-e06", "person": "xun-yu", "kind": "進言", "layer": "本文", "summary": "潁川は四方の戦の地だから早く避けよと父老に説いたが、郷人は土を懐い、残った者の多くは李傕に殺された。", "participants": [{"role": "殺した者", "name": "李傕", "person": "li-jue"}], "evidence": ["xyu-p06", "xyu-p07"]},
+  {"id": "xyu-e07", "person": "xun-yu", "kind": "帰属", "date_original": "初平二年", "layer": "本文", "summary": "袁紹に上賓とされたが、大業は定められぬと見て、二十九で曹操に従った。操は「わが子房だ」と悦んだ。", "participants": [{"role": "用いた者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xyu-p08", "xyu-p09"]},
+  {"id": "xyu-e08", "person": "xun-yu", "kind": "戦功", "layer": "本文", "summary": "操の留守に張邈と陳宮が呂布を迎えると、数万の郭貢に独りで会って退かせ、三つの城を全うした。", "participants": [{"role": "背いた者", "name": "張邈", "person": "zhang-miao"}, {"role": "背いた者", "name": "陳宫", "person": "chen-gong"}, {"role": "退けられた者", "name": "貢", "person": "guo-gong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xyu-p10", "xyu-p11", "xyu-p12"]},
+  {"id": "xyu-e09", "person": "xun-yu", "kind": "進言", "layer": "本文", "summary": "徐州を取ろうとする操に、髙祖の關中、光武の河内を引いて、まず兖州を固めよと諫めた。", "participants": [{"role": "諫められた者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xyu-p13"]},
+  {"id": "xyu-e10", "person": "xun-yu", "kind": "進言", "layer": "本文", "summary": "天子を許に迎えよと勧めた。「主上を奉じて人望に従うのは大順なり」。", "participants": [{"role": "説かれた者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xyu-p14", "xyu-p15"]},
+  {"id": "xyu-e11", "person": "xun-yu", "kind": "任命", "office": "侍中・守尚書令", "layer": "本文", "summary": "許で侍中、守尚書令。操が外にあるとき、軍国の事はみな彧と謀った。", "evidence": ["xyu-p16"], "links": [{"to": "xyu-e10", "kind": "応答"}]},
+  {"id": "xyu-e12", "person": "xun-yu", "kind": "人物の推薦", "layer": "本文", "summary": "從子の攸、鍾繇、郭嘉、陳羣、杜襲、司馬懿、戲志才らを薦め、みな任に堪えた。", "participants": [{"role": "被推薦者", "name": "攸", "person": "xun-you", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "被推薦者", "name": "鍾繇", "person": "zhong-yao"}, {"role": "被推薦者", "name": "郭嘉", "person": "guo-jia"}, {"role": "被推薦者", "name": "陳羣", "person": "chen-qun"}, {"role": "被推薦者", "name": "司馬懿", "person": "sima-yi"}], "evidence": ["xyu-p17"]},
+  {"id": "xyu-e13", "person": "xun-yu", "kind": "問答", "layer": "本文", "summary": "孔融が袁紹の強さを言うと、田豐は剛くて上を犯し、許攸は貪り、審配は謀が無い、と一人ずつ評して、そのとおりになった。", "participants": [{"role": "相手", "name": "孔融", "person": "kong-rong"}, {"role": "評された者", "name": "田豐", "person": "tian-feng"}, {"role": "評された者", "name": "許攸", "person": "xu-you-yuan"}, {"role": "評された者", "name": "審配", "person": "shen-pei"}], "evidence": ["xyu-p18", "xyu-p19"]},
+  {"id": "xyu-e14", "person": "xun-yu", "kind": "書", "layer": "本文", "summary": "官渡で糧が尽き、許に還ろうとする操に「先に退く者が屈する。奇を用いる時」と報じ、操は従って紹を破った。", "participants": [{"role": "相手", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xyu-p20", "xyu-p21"]},
+  {"id": "xyu-e15", "person": "xun-yu", "kind": "封爵", "layer": "本文", "summary": "萬嵗亭侯、のち増して二千戸。三公を授けようとする操に、荀攸をやって十数度辞した。", "participants": [{"role": "使い", "name": "荀攸", "person": "xun-you"}], "evidence": ["xyu-p22", "xyu-p23"], "links": [{"to": "xyu-e14", "kind": "応答"}]},
+  {"id": "xyu-e16", "person": "xun-yu", "kind": "謝絶", "layer": "本文", "summary": "董昭らが操を國公に進め九錫を備えようと諮ると、「君子は人を愛するに徳を以てす。よろしくない」と言い、操は心平らかでなくなった。", "participants": [{"role": "問うた者", "name": "董昭", "person": "dong-zhao"}, {"role": "怒った者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xyu-p24", "xyu-p25"]},
+  {"id": "xyu-e17", "person": "xun-yu", "kind": "死", "layer": "本文", "summary": "孫權征伐の途中で留められ、病んで壽春にいると、操の贈った食の器は空だった。薬を飲んで死んだ。五十歳。", "participants": [{"role": "贈った者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xyu-p26"], "links": [{"to": "xyu-e16", "kind": "作用"}]},
+  {"id": "xyu-e18", "person": "xun-yu", "kind": "追贈", "layer": "本文", "summary": "帝は哀しみ、讌楽を廃し、敬侯と諡した。翌年、操は魏公を称した。", "evidence": ["xyu-p27"], "links": [{"to": "xyu-e17", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "xyu-r01", "person": "xun-yu", "kind": "祖父", "other": "xun-shu", "layer": "本文", "note": "淑が祖父、彧が孫。", "evidence": ["xyu-p28"]},
+  {"id": "xyu-r02", "person": "xun-yu", "kind": "姻戚", "other": "tang-heng", "layer": "本文", "note": "衡の女が彧の妻。", "evidence": ["xyu-p29"]}
+ ],
+ "notes": [
+  {"id": "xyu-q01", "kind": "考察", "person": "xun-yu", "persons": ["xun-shu", "cao-cao"], "title": "漢の臣か、曹操の臣か", "detail": "献じた策はどれも曹操を強くし、許への迎えも「大順」と名づけられた。だが國公を止めて死んだ。論は、乱を急ぎ救うために功を許し、功が高くなれば皇器の移ることも避けられず、両立しないものを抱えて「身を殺して仁を成した」と見る。孫の代の荀氏から、祖父の荀淑の清議と、宦官の家との婚姻と、魏の成立が一本につながる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["xyu-e02", "xyu-e10", "xyu-e16"], "evidence": ["xyu-p30", "xyu-p31"]},
+  {"id": "xyu-q02", "kind": "未解決点", "person": "xun-yu", "title": "空の器と薬", "detail": "范曄は「空器を見て薬を飲んだ」と書く。三国志の本文は「憂いをもって薨ず」とされ、食の器の話はその注にあると聞く。まだ読み比べていない。", "author": "AI", "status": "未着手", "next_step": "三国志の荀彧伝の本文と注を読む。", "date": "2026-12-23", "events": ["xyu-e17"], "evidence": ["xyu-p32"]}
+ ],
+ "surveys": [
+  {"person": "xun-yu", "topic": "孝廉", "status": "記載あり", "note": "「中平六年舉孝廉再遷亢父令」。年が書かれている。"}
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "114", "juan_common": "84", "biography": "陰瑜妻"},
+ "passages": [
+  {"id": "xca-p01", "layer": "本文", "quote": "南陽陰瑜妻者潁川荀爽之女也名采字女荀聰敏有才藝"},
+  {"id": "xca-p02", "layer": "本文", "quote": "年十七適陰氏十九産一女而瑜卒"},
+  {"id": "xca-p03", "layer": "本文", "quote": "采時尚豐少常慮為家所逼自防禦甚固"},
+  {"id": "xca-p04", "layer": "本文", "quote": "後同郡郭奕喪妻爽以采許之因詐稱病篤召采既不得已而歸懷刃自誓爽令𫝊婢執奪其刃"},
+  {"id": "xca-p05", "layer": "本文", "quote": "乃命使建四燈盛裝飾請奕入相見共談言辭不輟奕敬憚之遂不敢逼至曙而出"},
+  {"id": "xca-p06", "layer": "本文", "quote": "以粉書扉上曰尸還陰陰字未及成懼有來者遂以衣帶自縊"},
+  {"id": "xca-p07", "layer": "本文", "quote": "南陽陰瑜妻者潁川荀爽之女也"},
+  {"id": "xca-p08", "layer": "本文", "quote": "爽令𫝊婢執奪其刃扶抱載之猶憂致憤激勅衞甚嚴"},
+  {"id": "xca-p09", "layer": "本文", "quote": "左右翫之不為意比視已絶時人傷焉"},
+  {"id": "xca-a01", "layer": "本文", "juan": 92, "juan_common": "62", "biography": "荀淑傳（子爽孫恱）", "quote": "衆禮之中婚禮為首"}
+ ],
+ "events": [
+  {"id": "xca-e01", "person": "xun-cai", "kind": "出自", "layer": "本文", "summary": "名は采、字は女荀。潁川の荀爽の女。聡く、才芸があった。", "participants": [{"role": "父", "name": "荀爽", "person": "xun-shuang"}], "evidence": ["xca-p01"]},
+  {"id": "xca-e02", "person": "xun-cai", "kind": "婚姻", "layer": "本文", "summary": "十七で陰氏に嫁ぎ、十九で女の子を産んで、瑜が死んだ。", "participants": [{"role": "夫", "name": "瑜", "person": "yin-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xca-p02"]},
+  {"id": "xca-e03", "person": "xun-cai", "kind": "行状", "layer": "本文", "summary": "若いので家に再嫁を迫られるのを恐れ、固く防いだ。", "evidence": ["xca-p03"]},
+  {"id": "xca-e04", "person": "xun-cai", "kind": "事件", "layer": "本文", "summary": "父の爽が、妻を失った郭奕に許し、病と詐って召した。采は刃を懐にして誓ったが、奪われて車に載せられた。", "participants": [{"role": "迫った者", "name": "爽", "person": "xun-shuang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "郭奕", "person": "guo-yi"}], "evidence": ["xca-p04"], "links": [{"to": "xca-e03", "kind": "応答"}]},
+  {"id": "xca-e05", "person": "xun-cai", "kind": "事件", "layer": "本文", "summary": "郭氏に着くと喜ぶ色を見せ、四つの灯を立てて飾り、奕と夜明けまで語って、近づかせなかった。", "participants": [{"role": "相手", "name": "奕", "person": "guo-yi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xca-p05"], "links": [{"to": "xca-e04", "kind": "応答"}]},
+  {"id": "xca-e06", "person": "xun-cai", "kind": "死", "layer": "本文", "summary": "浴すると言って侍人を遠ざけ、扉に粉で「尸を陰に還せ」と書き、「陰」の字の終わらぬうちに人の来るのを恐れて、衣の帯で縊れた。", "evidence": ["xca-p06"], "links": [{"to": "xca-e05", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "xca-r01", "person": "xun-cai", "kind": "父", "other": "xun-shuang", "layer": "本文", "note": "爽が父、采が女。", "evidence": ["xca-p07"]},
+  {"id": "xca-r02", "person": "xun-cai", "kind": "夫", "other": "yin-yu", "layer": "本文", "note": "瑜が夫、采が妻。", "evidence": ["xca-p02"]}
+ ],
+ "notes": [
+  {"id": "xca-q01", "kind": "考察", "person": "xun-cai", "persons": ["xun-shuang"], "title": "礼を説く父と、女の死", "detail": "荀爽は対策で、婚の礼を正し、子孫の祥を言い、妻の喪の服まで整えようとした人。その父が病と詐って呼び戻し、刃を奪わせた。伝は父を責める言葉を置かず、「時の人、これを傷む」とだけ結ぶ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["xca-e04"], "evidence": ["xca-p08", "xca-p09", "xca-a01"]}
+ ],
+ "surveys": [
+  {"person": "xun-cai", "topic": "孝廉", "status": "該当なし", "note": "女性なので、孝廉の対象にならない。"}
+ ]
+}

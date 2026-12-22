@@ -50,6 +50,11 @@ class WikitextTest(unittest.TestCase):
         self.assertEqual(vol.text, "甲乙丙丁戊")
         self.assertEqual([(n.text, n.anchor) for n in vol.notes], [("右左", 2), ("注の続き", 4)])
 
+    def test_second_series_of_characters(self):
+        # 文字コードの無い字には、番号の並びが二つある。混ぜずに残す
+        page = '<section begin="葉1a" />甲{{SKchar2|12}}乙{{SKchar|12}}<br><section end="葉1a" />'
+        self.assertEqual(build_volume([("Page:x/1", page)], "葉1a", "葉1a").text, "甲⟦SKchar2:12⟧乙⟦SKchar:12⟧")
+
     def test_unknown_markup_stops(self):
         with self.assertRaises(UnknownMarkup):
             page_segments("Page:x/1", '<section begin="葉1a" />{{謎|甲}}<section end="葉1a" />')
@@ -529,6 +534,17 @@ class DatabaseTest(unittest.TestCase):
         n = self.con.execute("SELECT COUNT(*) FROM surveys WHERE status = '該当なし' AND person_id IN "
                              "('deng-huanghou-huan', 'huangfu-gui-qi', 'luan-ba')").fetchone()[0]
         self.assertEqual(n, 3)
+
+    def test_warlords_scholars_and_women(self):
+        q = lambda sql, *a: [r[0] for r in self.con.execute(sql, a)]
+        # 孝廉を受けて就かなかった人は、就任に数えない
+        for person in ("zheng-tai", "fu-rong", "hua-tuo", "wang-lie"):
+            self.assertIn("辞退", q("SELECT kind FROM events WHERE person_id = ?", person), person)
+        # 皇后と列女は対象外。孝廉の記事の無い人とは分ける
+        for person in ("dou-miao", "he-taihou", "fu-shou", "xun-cai", "cai-yan"):
+            self.assertEqual(q("SELECT status FROM surveys WHERE person_id = ?", person), ["該当なし"], person)
+        # 蔡邕伝の「楊球」と本伝の「陽球」は同じ人物
+        self.assertEqual(q("SELECT id FROM persons WHERE name IN ('陽球', '楊球')"), ["yang-qiu"])
 
     def test_note_at_end_of_biography_belongs_to_it(self):
         # 伝の末の字に付く注は、次の伝の見出しの位置と重なるが、前の伝のもの

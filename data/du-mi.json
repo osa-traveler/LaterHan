@@ -1,0 +1,40 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "杜宻傳"},
+ "passages": [
+  {"id": "dmi-p01", "layer": "本文", "quote": "杜宻字周甫潁川陽城人也為人沈質少有厲俗志"},
+  {"id": "dmi-p02", "layer": "本文", "quote": "為司徒胡廣所辟稍遷代郡太守"},
+  {"id": "dmi-p03", "layer": "本文", "quote": "徴三遷太山太守北海相其宦官子弟為令長有姦惡者輒捕案之"},
+  {"id": "dmi-p04", "layer": "本文", "quote": "行春到髙宻縣見鄭𤣥為鄉佐知其異噐即召署郡職遂遣就學"},
+  {"id": "dmi-p05", "layer": "本文", "quote": "後宻去官還家每謁守令多所陳託"},
+  {"id": "dmi-p06", "layer": "本文", "quote": "同郡劉勝亦自蜀郡告歸鄉里閉門掃軌無所干及"},
+  {"id": "dmi-p07", "layer": "本文", "quote": "知善不薦聞惡無言隠情惜已自同寒蟬此罪人也"},
+  {"id": "dmi-p08", "layer": "本文", "quote": "後桓帝徴拜尚書令遷河南尹轉太僕"},
+  {"id": "dmi-p09", "layer": "本文", "quote": "黨事既起免歸本郡與李膺俱坐而名行相次故時人亦稱李杜焉"},
+  {"id": "dmi-p10", "layer": "本文", "quote": "後太傅陳蕃輔政復為太僕"},
+  {"id": "dmi-p11", "layer": "本文", "quote": "明年坐黨事被徴自殺"},
+  {"id": "dmi-p12", "layer": "本文", "quote": "與李膺俱坐而名行相次"},
+  {"id": "dmi-p13", "layer": "本文", "quote": "今志義力行之賢而宻達之違道失節之士而宻紏之使明府賞刑得中"}
+ ],
+ "events": [
+  {"id": "dmi-e01", "person": "du-mi", "kind": "出自", "layer": "本文", "summary": "字は周甫、潁川陽城の人。沈着で質朴、若くして俗を励ます志があった。", "evidence": ["dmi-p01"]},
+  {"id": "dmi-e02", "person": "du-mi", "kind": "辟召", "office": "代郡太守", "layer": "本文", "count_status": "1件", "summary": "司徒の胡廣に辟され、代郡太守に遷った。", "participants": [{"role": "辟した者", "name": "胡廣", "person": "hu-guang"}], "evidence": ["dmi-p02"]},
+  {"id": "dmi-e03", "person": "du-mi", "kind": "弾劾", "layer": "本文", "summary": "太山太守、北海の相として、宦官の子弟で姦悪な令長を、捕えて案じた。", "evidence": ["dmi-p03"]},
+  {"id": "dmi-e04", "person": "du-mi", "kind": "発見", "layer": "本文", "summary": "高宻縣で鄉佐の鄭𤣥を異器と見て、郡の職に召し、学に行かせた。", "participants": [{"role": "被推薦者", "name": "鄭𤣥", "person": "zheng-xuan"}], "evidence": ["dmi-p04"]},
+  {"id": "dmi-e05", "person": "du-mi", "kind": "行状", "layer": "本文", "summary": "家に還っても、守令に会うたび多くを述べて頼んだ。", "evidence": ["dmi-p05"]},
+  {"id": "dmi-e06", "person": "du-mi", "kind": "問答", "layer": "本文", "summary": "太守の王昱が、門を閉じる劉勝を「清髙」と褒めて当てこすると、「善を知って薦めず、悪を聞いて言わず、寒蟬のように黙る。これは罪人だ」と答え、昱は慙じて服した。", "participants": [{"role": "相手", "name": "劉勝", "person": "liu-sheng"}], "evidence": ["dmi-p06", "dmi-p07"], "links": [{"to": "dmi-e05", "kind": "応答"}]},
+  {"id": "dmi-e07", "person": "du-mi", "kind": "任命", "office": "尚書令・河南尹・太僕", "layer": "本文", "summary": "尚書令、河南尹、太僕。", "participants": [{"role": "時の帝", "name": "桓帝", "person": "huan-di"}], "evidence": ["dmi-p08"]},
+  {"id": "dmi-e08", "person": "du-mi", "kind": "連坐", "layer": "本文", "summary": "党事で免ぜられて郡に帰った。李膺と並ぶ名で、「李杜」と称された。", "participants": [{"role": "同坐", "name": "李膺", "person": "li-ying"}], "evidence": ["dmi-p09"]},
+  {"id": "dmi-e09", "person": "du-mi", "kind": "任命", "office": "太僕", "layer": "本文", "summary": "陳蕃が輔政し、また太僕となった。", "participants": [{"role": "用いた者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["dmi-p10"]},
+  {"id": "dmi-e10", "person": "du-mi", "kind": "死", "layer": "本文", "summary": "翌年、党事で徴され、自殺した。", "evidence": ["dmi-p11"], "links": [{"to": "dmi-e08", "kind": "作用"}]}
+ ],
+ "relations": [
+  {"id": "dmi-r01", "person": "du-mi", "kind": "同志", "other": "li-ying", "layer": "本文", "note": "並んで李杜と称された。", "evidence": ["dmi-p12"]}
+ ],
+ "notes": [
+  {"id": "dmi-q01", "kind": "考察", "person": "du-mi", "persons": ["zheng-xuan", "liu-sheng"], "title": "「寒蟬」の論は、推薦の義務の話", "detail": "閉門して頼みごとをしない人は、清い人として公卿が挙げる。密は、善を知って黙るのは罪だと言い返した。頼むこと（請託）と薦めることの境がどこにあるか、という問いで、この人の頼みごとの中から鄭𤣥のような人が出た。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["dmi-e04", "dmi-e06"], "evidence": ["dmi-p13"]}
+ ],
+ "surveys": [
+  {"person": "du-mi", "topic": "孝廉", "status": "記載なし", "note": "杜密伝を終わりまで読んだ。司徒の辟から代郡太守。孝廉の記事は無い。"}
+ ]
+}

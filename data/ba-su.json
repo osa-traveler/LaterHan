@@ -1,0 +1,36 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "巴肅傳"},
+ "passages": [
+  {"id": "bsu-p01", "layer": "本文", "quote": "巴肅字恭祖勃海髙城人也"},
+  {"id": "bsu-p02", "layer": "本文", "quote": "初察孝亷歴慎令貝丘長皆以郡守非其人辭病去"},
+  {"id": "bsu-p03", "layer": "本文", "quote": "辟公府稍遷拜議郎"},
+  {"id": "bsu-p04", "layer": "本文", "quote": "與竇武陳蕃等謀誅閹宦武等遇害肅亦坐黨禁錮"},
+  {"id": "bsu-p05", "layer": "本文", "quote": "中常侍曹節後聞其謀收之"},
+  {"id": "bsu-p06", "layer": "本文", "quote": "縣令見肅入閤觧印綬與俱去肅曰為人臣者有謀不敢隠有罪不逃刑"},
+  {"id": "bsu-p07", "layer": "本文", "quote": "刺史賈琮刋石立銘以記之"},
+  {"id": "bsu-p08", "layer": "本文", "quote": "與竇武陳蕃等謀誅閹宦"},
+  {"id": "bsu-p09", "layer": "本文", "quote": "縣令見肅入閤觧印綬與俱去"},
+  {"id": "bsu-p10", "layer": "本文", "quote": "既不隠其謀矣又敢逃其刑乎"}
+ ],
+ "events": [
+  {"id": "bsu-e01", "person": "ba-su", "kind": "出自", "layer": "本文", "summary": "字は恭祖、勃海髙城の人。", "evidence": ["bsu-p01"]},
+  {"id": "bsu-e02", "person": "ba-su", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に察せられた。", "evidence": ["bsu-p02"], "links": [{"to": "bsu-e03", "kind": "経路"}]},
+  {"id": "bsu-e03", "person": "ba-su", "kind": "任命", "office": "慎令・貝丘長", "layer": "本文", "summary": "慎の令と貝丘の長を歴た。どちらも郡守がその人でないとして、病と称して去った。", "evidence": ["bsu-p02"]},
+  {"id": "bsu-e04", "person": "ba-su", "kind": "辟召", "office": "議郎", "layer": "本文", "count_status": "1件", "summary": "公府に辟され、議郎に拝された。", "evidence": ["bsu-p03"]},
+  {"id": "bsu-e05", "person": "ba-su", "kind": "事件", "layer": "本文", "summary": "竇武・陳蕃らと宦官を誅そうと謀り、武らが害されて、肅は禁錮された。", "participants": [{"role": "共同者", "name": "竇武", "person": "dou-wu"}, {"role": "共同者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["bsu-p04"]},
+  {"id": "bsu-e06", "person": "ba-su", "kind": "処罰", "layer": "本文", "summary": "曹節が後に謀を知り、捕えさせた。", "participants": [{"role": "捕えさせた者", "name": "曹節", "person": "cao-jie"}], "evidence": ["bsu-p05"], "links": [{"to": "bsu-e05", "kind": "作用"}]},
+  {"id": "bsu-e07", "person": "ba-su", "kind": "謝絶", "layer": "本文", "summary": "自ら縣に行くと、令は印綬を解いて共に去ろうとした。肅は「臣たる者、謀あれば隠さず、罪あれば刑を逃れず」と断り、害された。", "evidence": ["bsu-p06"], "links": [{"to": "bsu-e06", "kind": "応答"}]},
+  {"id": "bsu-e08", "person": "ba-su", "kind": "顕彰", "layer": "本文", "summary": "刺史の賈琮が石を刊し、銘を立てた。", "participants": [{"role": "評価者", "name": "賈琮", "person": "jia-cong"}], "evidence": ["bsu-p07"], "links": [{"to": "bsu-e07", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "bsu-r01", "person": "ba-su", "kind": "同志", "other": "dou-wu", "layer": "本文", "note": "ともに宦官を誅そうとした。", "evidence": ["bsu-p08"]},
+  {"id": "bsu-r02", "person": "ba-su", "kind": "同志", "other": "chen-fan", "layer": "本文", "note": "ともに宦官を誅そうとした。", "evidence": ["bsu-p08"]}
+ ],
+ "notes": [
+  {"id": "bsu-q01", "kind": "考察", "person": "ba-su", "persons": ["fan-pang"], "title": "縣令が、二人現れる", "detail": "范滂を捕える縣令の郭揖も、印綬を解いて共に逃げようとした（范滂伝）。肅の縣令も同じことをし、二人とも断って死んだ。党人を捕える役人の側に、官を棄てる人がいたという型になっている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["bsu-e07"], "evidence": ["bsu-p09", "bsu-p10"]}
+ ],
+ "surveys": [
+  {"person": "ba-su", "topic": "孝廉", "status": "記載あり", "note": "「初察孝亷歴慎令貝丘長」。「察」と書く。"}
+ ]
+}

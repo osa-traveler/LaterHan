@@ -1,0 +1,50 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "100", "juan_common": "70", "biography": "鄭太傳"},
+ "passages": [
+  {"id": "zta-p01", "layer": "本文", "quote": "鄭太字公業河南開封人司農衆之曽孫也"},
+  {"id": "zta-p02", "layer": "本文", "quote": "靈帝末知天下將亂隂交結豪桀家富於財有田四百頃而食常不足名聞山東"},
+  {"id": "zta-p03", "layer": "本文", "quote": "初舉孝廉三府辟公車徴皆不就"},
+  {"id": "zta-p04", "layer": "本文", "quote": "及大將軍何進輔政徴用名士以公業為尚書侍郎遷侍御史"},
+  {"id": "zta-p05", "layer": "本文", "quote": "公業謂進曰董卓彊忍寡義志欲無猒"},
+  {"id": "zta-p06", "layer": "本文", "quote": "數事進不能用乃棄官去謂潁川人荀攸曰何公未易輔也"},
+  {"id": "zta-p07", "layer": "本文", "quote": "公業等與侍中伍瓊卓長史何顒共說卓以袁紹為勃海太守以發山東之謀"},
+  {"id": "zta-p08", "layer": "本文", "quote": "卓乃㑹公卿議大發卒討之"},
+  {"id": "zta-p09", "layer": "本文", "quote": "公業懼乃詭詞更對曰非謂無用以為山東不足加大兵耳"},
+  {"id": "zta-p10", "layer": "本文", "quote": "無事徴兵以驚天下使患役之民相聚為非"},
+  {"id": "zta-p11", "layer": "本文", "quote": "卓乃悦以公業為將軍使統諸軍討擊闗東"},
+  {"id": "zta-p12", "layer": "本文", "quote": "卓乃收還其兵留拜議郎"},
+  {"id": "zta-p13", "layer": "本文", "quote": "公業家有餘資日引賔客髙㑹倡樂所膽救者甚衆"},
+  {"id": "zta-p14", "layer": "本文", "quote": "乃與何顒荀攸共謀殺卓事洩顒等被執公業脫身自武闗走"},
+  {"id": "zta-p15", "layer": "本文", "quote": "東歸袁術術上以為揚州刺史未至官道卒年四十二"},
+  {"id": "zta-p16", "layer": "本文", "quote": "乃與何顒荀攸共謀殺卓"},
+  {"id": "zta-p17", "layer": "本文", "quote": "公業懼乃詭詞更對曰"},
+  {"id": "zta-p18", "layer": "本文", "quote": "東州鄭𤣥學該古今北海邴原清髙直亮皆儒生所仰"},
+  {"id": "zta-p19", "layer": "本文", "quote": "鄭太字公業河南開封人"}
+ ],
+ "events": [
+  {"id": "zta-e01", "person": "zheng-tai", "kind": "出自", "layer": "本文", "summary": "名は太、字は公業、河南開封の人。司農の鄭衆の曾孫。", "evidence": ["zta-p01"]},
+  {"id": "zta-e02", "person": "zheng-tai", "kind": "交友", "layer": "本文", "summary": "天下の乱れるのを知り、ひそかに豪傑と結んだ。田四百頃がありながら、食が足りなかった。", "evidence": ["zta-p02"]},
+  {"id": "zta-e03", "person": "zheng-tai", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["zta-p03"]},
+  {"id": "zta-e04", "person": "zheng-tai", "kind": "辞退", "layer": "本文", "summary": "三府の辟も公車の徴も、みな就かなかった。", "evidence": ["zta-p03"], "links": [{"to": "zta-e03", "kind": "応答"}]},
+  {"id": "zta-e05", "person": "zheng-tai", "kind": "任命", "office": "尚書侍郎・侍御史", "layer": "本文", "summary": "何進が名士を用い、尚書侍郎、侍御史となった。", "participants": [{"role": "用いた者", "name": "何進", "person": "he-jin"}], "evidence": ["zta-p04"]},
+  {"id": "zta-e06", "person": "zheng-tai", "kind": "進言", "layer": "本文", "summary": "董卓を召そうとする進に、「卓は強く忍び、義が寡い。必ず朝廷を危うくする」と諫めたが、用いられず官を去った。", "participants": [{"role": "諫められた者", "name": "進", "person": "he-jin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "荀攸", "person": "xun-you"}], "evidence": ["zta-p05", "zta-p06"]},
+  {"id": "zta-e07", "person": "zheng-tai", "kind": "事績", "layer": "本文", "summary": "伍瓊・何顒と卓に説き、袁紹を勃海太守として山東の謀を起こさせた。", "participants": [{"role": "共同者", "name": "伍瓊", "person": "wu-qiong"}, {"role": "共同者", "name": "何顒", "person": "he-yong"}, {"role": "説かれた者", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zta-p07"], "links": [{"to": "zta-e06", "kind": "作用"}]},
+  {"id": "zta-e08", "person": "zheng-tai", "kind": "進言", "layer": "本文", "summary": "大軍を発しようとする卓に「山東は大軍を要しない」と十の理を並べて思いとどまらせた。", "participants": [{"role": "説かれた者", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zta-p08", "zta-p09", "zta-p10"]},
+  {"id": "zta-e09", "person": "zheng-tai", "kind": "任命", "office": "將軍・議郎", "layer": "本文", "summary": "卓は悦んで將軍としたが、「外寇と謀を結ぶ」と言う者があり、兵を取り上げて議郎に留めた。", "participants": [{"role": "命じた者", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zta-p11", "zta-p12"], "links": [{"to": "zta-e08", "kind": "応答"}]},
+  {"id": "zta-e10", "person": "zheng-tai", "kind": "救済", "layer": "本文", "summary": "長安の飢えのなか、日ごとに賓客を集めて養い、救われた者が多かった。", "evidence": ["zta-p13"], "links": [{"to": "zta-e02", "kind": "作用"}]},
+  {"id": "zta-e11", "person": "zheng-tai", "kind": "事件", "layer": "本文", "summary": "何顒・荀攸と卓を殺そうと謀り、漏れて顒らは捕えられ、公業は武關から東へ逃れた。", "participants": [{"role": "共同者", "name": "何顒", "person": "he-yong"}, {"role": "共同者", "name": "荀攸", "person": "xun-you"}, {"role": "討たれる者", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zta-p14"]},
+  {"id": "zta-e12", "person": "zheng-tai", "kind": "死", "layer": "本文", "summary": "袁術が揚州刺史に上したが、着く前に死んだ。四十二歳。", "participants": [{"role": "推薦者", "name": "袁術", "person": "yuan-shu"}], "evidence": ["zta-p15"], "links": [{"to": "zta-e11", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "zta-r01", "person": "zheng-tai", "kind": "同志", "other": "he-yong", "layer": "本文", "note": "ともに董卓を除こうとした。", "evidence": ["zta-p16"]},
+  {"id": "zta-r02", "person": "zheng-tai", "kind": "同志", "other": "xun-you", "layer": "本文", "note": "ともに董卓を除こうとした。", "evidence": ["zta-p16"]}
+ ],
+ "notes": [
+  {"id": "zta-q01", "kind": "考察", "person": "zheng-tai", "persons": ["dong-zhuo", "zheng-xuan"], "title": "褒めて動きを止める", "detail": "十の理は、山東を弱く、卓の兵を強く、卓の徳を三つも数える。すべて兵を出させないための嘘で、伝ははじめに「詭詞」と断っている。中に「鄭𤣥・邴原は儒生の仰ぐところ」と、学者の名を重しに使うところもある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zta-e08"], "evidence": ["zta-p17", "zta-p18"]},
+  {"id": "zta-q02", "kind": "未解決点", "person": "zheng-tai", "title": "名の「太」", "detail": "この伝は名を「太」とし、字の公業で呼び続ける。范曄が父の泰の名を避けて「泰」を「太」と改めたという説明が注にあるか、確かめる。", "author": "AI", "status": "未着手", "next_step": "李賢の注を見る。", "date": "2026-12-23", "evidence": ["zta-p19"]}
+ ],
+ "surveys": [
+  {"person": "zheng-tai", "topic": "孝廉", "status": "記載あり", "note": "「初舉孝廉三府辟公車徴皆不就」。孝廉にも就かなかったと読む。"}
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "106", "juan_common": "76", "biography": "劉寵傳"},
+ "passages": [
+  {"id": "lch-p01", "layer": "本文", "quote": "劉寵字祖榮東萊牟平人齊悼惠王之後也"},
+  {"id": "lch-p02", "layer": "本文", "quote": "父丕博學號為通儒"},
+  {"id": "lch-p03", "layer": "本文", "quote": "寵少受父業以明經舉孝亷除東平陵令"},
+  {"id": "lch-p04", "layer": "本文", "quote": "寵少受父業以明經舉孝亷除東平陵令以仁惠為吏民所愛"},
+  {"id": "lch-p05", "layer": "本文", "quote": "百姓將送塞道車不得進乃輕服遁歸"},
+  {"id": "lch-p06", "layer": "本文", "quote": "後四遷為豫章太守又三遷拜㑹稽太守"},
+  {"id": "lch-p07", "layer": "本文", "quote": "寵簡除煩苛禁察非法郡中大化"},
+  {"id": "lch-p08", "layer": "本文", "quote": "山隂縣有五六老叟尨眉皓髮自若邪山谷間出人齎百錢以送寵"},
+  {"id": "lch-p09", "layer": "本文", "quote": "自明府下車以來狗不夜吠民不見吏"},
+  {"id": "lch-p10", "layer": "本文", "quote": "勤苦父老為人選一大錢受之"},
+  {"id": "lch-p11", "layer": "本文", "quote": "轉為宗正大鴻臚延熹四年代黄瓊為司空以隂霧愆陽免"},
+  {"id": "lch-p12", "layer": "本文", "quote": "建寜元年代王暢為司空頻遷司徒太尉二年以日食策免歸鄉里"},
+  {"id": "lch-p13", "layer": "本文", "quote": "寵前後歴宰二郡累登卿相而准約省素家無貨積"},
+  {"id": "lch-p14", "layer": "本文", "quote": "亭吏止之曰整頓灑埽以待劉公不可得也寵無言而去"},
+  {"id": "lch-p15", "layer": "本文", "quote": "時人稱其長者以老病卒于家"},
+  {"id": "lch-p16", "layer": "本文", "quote": "它守時吏發求民間至夜不絶或狗吠竟夕民不得安"},
+  {"id": "lch-p17", "layer": "本文", "quote": "方有二子岱字公山繇字正禮兄弟齊名稱"}
+ ],
+ "events": [
+  {"id": "lch-e01", "person": "liu-chong", "kind": "出自", "layer": "本文", "summary": "字は祖榮、東萊牟平の人。齊悼惠王の後。父の丕は通儒と号した。", "evidence": ["lch-p01", "lch-p02"]},
+  {"id": "lch-e02", "person": "liu-chong", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "父の業を受け、経に明るいので孝廉に挙げられた。", "evidence": ["lch-p03"], "links": [{"to": "lch-e03", "kind": "経路"}]},
+  {"id": "lch-e03", "person": "liu-chong", "kind": "任命", "office": "東平陵令", "layer": "本文", "summary": "東平陵令。仁恵で愛され、母の病で官を棄てると、送る民が道を塞ぎ、軽服で遁れ帰った。", "evidence": ["lch-p04", "lch-p05"]},
+  {"id": "lch-e04", "person": "liu-chong", "kind": "任命", "office": "豫章太守・㑹稽太守", "layer": "本文", "summary": "豫章太守、のち㑹稽太守。煩わしい令を除き、非法を禁じ、郡は大いに化した。", "evidence": ["lch-p06", "lch-p07"]},
+  {"id": "lch-e05", "person": "liu-chong", "kind": "逸話", "layer": "本文", "summary": "將作大匠に徴されて去るとき、山から五、六人の老人が百銭ずつ持って送りに来た。「下車されてから、狗は夜吠えず、民は吏を見ない」。寵は一人から大銭を一つだけ受けた。", "evidence": ["lch-p08", "lch-p09", "lch-p10"], "links": [{"to": "lch-e04", "kind": "応答"}]},
+  {"id": "lch-e06", "person": "liu-chong", "kind": "任命", "office": "司空", "date_original": "延熹四年", "layer": "本文", "summary": "宗正、大鴻臚を経て、黄瓊に代わって司空となった。", "participants": [{"role": "前任者", "name": "黄瓊", "person": "huang-qiong"}], "evidence": ["lch-p11"]},
+  {"id": "lch-e07", "person": "liu-chong", "kind": "昇進", "office": "司空・司徒・太尉", "date_original": "建寜元年", "layer": "本文", "summary": "王暢に代わってまた司空、司徒、太尉と遷り、日食で策免された。", "participants": [{"role": "前任者", "name": "王暢", "person": "wang-chang"}], "evidence": ["lch-p12"]},
+  {"id": "lch-e08", "person": "liu-chong", "kind": "行状", "layer": "本文", "summary": "二つの郡と卿相を重ねたが、家に蓄えが無かった。亭舎で「劉公を待って掃除してある、泊まれない」と断られ、黙って去った。", "evidence": ["lch-p13", "lch-p14"], "links": [{"to": "lch-e05", "kind": "作用"}]},
+  {"id": "lch-e09", "person": "liu-chong", "kind": "死", "layer": "本文", "summary": "老いて家で死んだ。", "evidence": ["lch-p15"]}
+ ],
+ "notes": [
+  {"id": "lch-q01", "kind": "考察", "person": "liu-chong", "title": "「民、吏を見ず」が良い政", "detail": "老人たちの礼は、何かをしてくれたことではなく、吏が来なくなったことに向けられる。前の時は、夜も徴発の吏が来て狗が鳴き続けた。良い政が「見えなくなること」で語られている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lch-e05", "lch-e04"], "evidence": ["lch-p16"]},
+  {"id": "lch-q02", "kind": "考察", "person": "liu-chong", "persons": ["liu-dai", "liu-yao"], "title": "弟の子は、次の時代の刺史たち", "detail": "弟の方の子が、董卓を討つ盟に加わった兗州刺史の劉岱と、孫策に江東を追われた揚州牧の劉繇。寵の清さから、群雄の時代へ家が続く。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["lch-p17"]}
+ ],
+ "surveys": [
+  {"person": "liu-chong", "topic": "孝廉", "status": "記載あり", "note": "「以明經舉孝亷除東平陵令」。経に明るいことを理由に挙げられた。"}
+ ]
+}

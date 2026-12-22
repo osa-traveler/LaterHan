@@ -1,0 +1,56 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "79", "juan_common": "49", "biography": "仲長統傳"},
+ "passages": [
+  {"id": "zct-p01", "layer": "本文", "quote": "仲長統字公理山陽高平人也少好學博渉書記贍於文辭"},
+  {"id": "zct-p02", "layer": "本文", "quote": "并州刺史高幹袁紹甥也"},
+  {"id": "zct-p03", "layer": "本文", "quote": "君有雄志而無雄才好士而不能擇人所以為君深戒也"},
+  {"id": "zct-p04", "layer": "本文", "quote": "無幾幹以并州叛卒至於敗"},
+  {"id": "zct-p05", "layer": "本文", "quote": "并冀之士皆以是異統"},
+  {"id": "zct-p06", "layer": "本文", "quote": "統性俶儻敢直言不矜小節黙語無常時人或謂之狂生"},
+  {"id": "zct-p07", "layer": "本文", "quote": "每州郡命召輙稱疾不就"},
+  {"id": "zct-p08", "layer": "本文", "quote": "使居有良田廣宅背山臨流"},
+  {"id": "zct-p09", "layer": "本文", "quote": "豈羡夫入帝王之門哉"},
+  {"id": "zct-p10", "layer": "本文", "quote": "叛散五經滅棄風雅百家雜碎請用從火"},
+  {"id": "zct-p11", "layer": "本文", "quote": "尚書令荀彧聞統名竒之舉為尚書郎"},
+  {"id": "zct-p12", "layer": "本文", "quote": "尚書令荀彧聞統名竒之舉為尚書郎後參丞相曹操軍事"},
+  {"id": "zct-p13", "layer": "本文", "quote": "毎論說古今及時俗行事恒發憤歎息因著論名曰昌言凡三十四篇十餘萬言"},
+  {"id": "zct-p14", "layer": "本文", "quote": "亂世長而化世短"},
+  {"id": "zct-p15", "layer": "本文", "quote": "不及五百年大難三起"},
+  {"id": "zct-p16", "layer": "本文", "quote": "雖置三公事歸臺閣自此以來三公之職備員而已"},
+  {"id": "zct-p17", "layer": "本文", "quote": "而權移外戚之家寵被近習之豎"},
+  {"id": "zct-p18", "layer": "本文", "quote": "今欲張太平之紀綱立至化之基趾齊民財之豐寡"},
+  {"id": "zct-p19", "layer": "本文", "quote": "租税十一更賦如舊"},
+  {"id": "zct-p20", "layer": "本文", "quote": "獻帝遜位之嵗統卒時年四十一"},
+  {"id": "zct-p21", "layer": "本文", "quote": "友人東海繆襲常稱統才章足繼西京董賈劉"},
+  {"id": "zct-p22", "layer": "本文", "quote": "友人東海繆襲常稱統才章"},
+  {"id": "zct-p23", "layer": "本文", "quote": "夫選用必取善士善士富者少而貧者多禄不足以供養"},
+  {"id": "zct-p24", "layer": "本文", "quote": "是設機置穽以待天下之君子也"}
+ ],
+ "events": [
+  {"id": "zct-e01", "person": "zhongchang-tong", "kind": "出自", "layer": "本文", "summary": "字は公理、山陽高平の人。学を好み、文辞に富んだ。", "evidence": ["zct-p01"]},
+  {"id": "zct-e02", "person": "zhongchang-tong", "kind": "進言", "layer": "本文", "summary": "二十余りで各地に遊学した。幷州刺史の高幹に「雄志あれど雄才なく、士を好んで人を択べない」と戒めて去り、幹はやがて敗れた。", "participants": [{"role": "相手", "name": "高幹", "person": "gao-gan"}], "evidence": ["zct-p02", "zct-p03", "zct-p04"]},
+  {"id": "zct-e03", "person": "zhongchang-tong", "kind": "評価", "layer": "本文", "summary": "幷州と冀州の士は、これで統を異とした。", "evidence": ["zct-p05"], "links": [{"to": "zct-e02", "kind": "応答"}]},
+  {"id": "zct-e04", "person": "zhongchang-tong", "kind": "人物評", "layer": "本文", "summary": "憚らず直言し、小さな節にこだわらず、黙ると語るとに常がなく、「狂生」と呼ぶ者もいた。", "evidence": ["zct-p06"]},
+  {"id": "zct-e05", "person": "zhongchang-tong", "kind": "辞退", "layer": "本文", "summary": "州郡に命じられるたび、病と称して就かなかった。", "evidence": ["zct-p07"]},
+  {"id": "zct-e06", "person": "zhongchang-tong", "kind": "著作", "layer": "本文", "summary": "良田と広い宅、背に山、前に流れ、良朋と酒を陳ねる暮らしを描き、「帝王の門に入るを羨まんや」と結んだ。", "evidence": ["zct-p08", "zct-p09"], "links": [{"to": "zct-e05", "kind": "作用"}]},
+  {"id": "zct-e07", "person": "zhongchang-tong", "kind": "著作", "layer": "本文", "summary": "詩二篇に「憂いを天上に寄せ、愁いを地下に埋め、五經を叛散し、風雅を滅棄せん」と詠んだ。", "evidence": ["zct-p10"]},
+  {"id": "zct-e08", "person": "zhongchang-tong", "kind": "推薦", "category": "尚書郎", "layer": "本文", "count_status": "1件", "summary": "尚書令の荀彧が名を聞いて奇とし、尚書郎に挙げた。", "participants": [{"role": "推薦者", "name": "荀彧", "person": "xun-yu"}], "evidence": ["zct-p11"], "links": [{"to": "zct-e09", "kind": "経路"}]},
+  {"id": "zct-e09", "person": "zhongchang-tong", "kind": "任命", "office": "尚書郎・參丞相軍事", "layer": "本文", "summary": "尚書郎。のち丞相の曹操の軍事に参じた。", "participants": [{"role": "上官", "name": "曹操", "person": "cao-cao"}], "evidence": ["zct-p12"]},
+  {"id": "zct-e10", "person": "zhongchang-tong", "kind": "著作", "layer": "本文", "summary": "古今と時俗を論じるたび憤って嘆息し、『昌言』三十四篇、十余万言を著した。", "evidence": ["zct-p13"]},
+  {"id": "zct-e11", "person": "zhongchang-tong", "kind": "批判", "layer": "本文", "summary": "乱世は長く化世は短く、五百年に大難は三たび、のちほど酷くなると説いた。", "evidence": ["zct-p14", "zct-p15"], "links": [{"to": "zct-e10", "kind": "作用"}]},
+  {"id": "zct-e12", "person": "zhongchang-tong", "kind": "批判", "layer": "本文", "summary": "光武が三公の権を奪って臺閣に帰してから、権は外戚と宦官に移り、責めだけが三公に来る、と論じた。", "evidence": ["zct-p16", "zct-p17"], "links": [{"to": "zct-e10", "kind": "作用"}]},
+  {"id": "zct-e13", "person": "zhongchang-tong", "kind": "議", "layer": "本文", "summary": "井田と肉刑を復し、税を十に一とし、俸禄を厚くして貪りを断てと説いた。", "evidence": ["zct-p18", "zct-p19"], "links": [{"to": "zct-e10", "kind": "作用"}]},
+  {"id": "zct-e14", "person": "zhongchang-tong", "kind": "死", "layer": "本文", "summary": "獻帝が位を譲った年に、四十一歳で死んだ。繆襲は、董仲舒・賈誼・劉向・揚雄を継ぐ文と称えた。", "note": "獻帝の遜位は、延康元年（220年）。", "participants": [{"role": "評価者", "name": "繆襲", "person": "miao-xi"}], "evidence": ["zct-p20", "zct-p21"]}
+ ],
+ "relations": [
+  {"id": "zct-r01", "person": "zhongchang-tong", "kind": "友人", "other": "miao-xi", "layer": "本文", "note": "襲は統の友人。", "evidence": ["zct-p22"]}
+ ],
+ "notes": [
+  {"id": "zct-q01", "kind": "考察", "person": "zhongchang-tong", "persons": ["xun-yu"], "title": "山水の家を描いた人が、尚書郎になる", "detail": "帝王の門に入ることを羨まないと書いた人が、荀彧に挙げられ、曹操の軍に参じた。憤りの論は、漢の最後の数十年を中から見て書かれた。死んだ年が、漢の終わりと重なる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zct-e06", "zct-e09"], "evidence": ["zct-p09", "zct-p20"]},
+  {"id": "zct-q02", "kind": "考察", "person": "zhongchang-tong", "title": "「選べば貧しい者が多い」", "detail": "善い士は貧しい者が多く、俸禄が養うに足りなければ私門を営む、それを罪するのは罠を設けて君子を待つようなもの、という。清廉で人を挙げ、貪りで人を落とす制度への、いちばん具体の批判。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zct-e10"], "evidence": ["zct-p23", "zct-p24"]}
+ ],
+ "surveys": [
+  {"person": "zhongchang-tong", "topic": "孝廉", "status": "記載なし", "note": "仲長統伝を終わりまで読んだ。州郡の命を断り、尚書郎に挙げられた。孝廉の記事は無い。"}
+ ]
+}

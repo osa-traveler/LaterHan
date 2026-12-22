@@ -1,0 +1,50 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "華佗傳"},
+ "passages": [
+  {"id": "htu-p01", "layer": "本文", "quote": "華佗字元化沛國譙人也一名旉"},
+  {"id": "htu-p02", "layer": "本文", "quote": "曉養性之術年且百歲而猶有壯容時人以為仙"},
+  {"id": "htu-p03", "layer": "本文", "quote": "遊學徐土兼通數經"},
+  {"id": "htu-p04", "layer": "本文", "quote": "沛相陳珪舉孝廉太尉黄琬辟皆不就"},
+  {"id": "htu-p05", "layer": "本文", "quote": "乃令先以酒服麻沸散旣醉無所覺因刳破腹背抽割積聚"},
+  {"id": "htu-p06", "layer": "本文", "quote": "立吐一蛇乃懸於車而候佗"},
+  {"id": "htu-p07", "layer": "本文", "quote": "顧視壁北懸蛇以十數乃知其奇"},
+  {"id": "htu-p08", "layer": "本文", "quote": "佗以為盛怒則差乃多受其貨而不加功"},
+  {"id": "htu-p09", "layer": "本文", "quote": "因瞋恚吐黑血數升而愈"},
+  {"id": "htu-p10", "layer": "本文", "quote": "廣陵太守陳登忽患匈中煩懣"},
+  {"id": "htu-p11", "layer": "本文", "quote": "至期疾動時佗不在遂死"},
+  {"id": "htu-p12", "layer": "本文", "quote": "曹操聞而召佗常在左右操積苦頭風"},
+  {"id": "htu-p13", "layer": "本文", "quote": "恥以醫見業又去家思歸乃就操求還取方因託妻疾數期不反"},
+  {"id": "htu-p14", "layer": "本文", "quote": "荀彧請曰佗方術實工人命所懸宜加全宥操不從竟殺之"},
+  {"id": "htu-p15", "layer": "本文", "quote": "此可以活人吏畏法不敢受佗亦不强索火燒之"},
+  {"id": "htu-p16", "layer": "本文", "quote": "一曰虎二曰鹿三曰熊四曰猨五曰鳥"},
+  {"id": "htu-p17", "layer": "本文", "quote": "年九十餘耳目聰明齒牙完堅"},
+  {"id": "htu-p18", "layer": "本文", "quote": "廣陵吳普彭城樊阿皆從佗學"},
+  {"id": "htu-p19", "layer": "本文", "quote": "恥以醫見業又去家思歸"}
+ ],
+ "events": [
+  {"id": "htu-e01", "person": "hua-tuo", "kind": "出自", "layer": "本文", "summary": "字は元化、沛國譙の人。一名は旉。", "evidence": ["htu-p01"]},
+  {"id": "htu-e02", "person": "hua-tuo", "kind": "容貌", "layer": "本文", "summary": "養性の術を知り、百歳に近いのに壮んな容で、人は仙と思った。", "evidence": ["htu-p02"]},
+  {"id": "htu-e03", "person": "hua-tuo", "kind": "学業", "layer": "本文", "summary": "徐の地に遊学し、いくつもの経に通じた。", "evidence": ["htu-p03"]},
+  {"id": "htu-e04", "person": "hua-tuo", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "沛の相の陳珪が孝廉に挙げた。", "participants": [{"role": "推薦者", "name": "陳珪", "person": "chen-gui-pei"}], "evidence": ["htu-p04"]},
+  {"id": "htu-e05", "person": "hua-tuo", "kind": "辞退", "layer": "本文", "summary": "太尉の黄琬の辟も、みな就かなかった。", "participants": [{"role": "辟した者", "name": "黄琬", "person": "huang-wan"}], "evidence": ["htu-p04"], "links": [{"to": "htu-e04", "kind": "応答"}]},
+  {"id": "htu-e06", "person": "hua-tuo", "kind": "事績", "layer": "本文", "summary": "薬は数種、分量は心で量り、針灸は数か所だけ。麻沸散を酒で飲ませて酔わせ、腹や背を開いて積聚を除き、縫って膏を塗り、一月で治した。", "evidence": ["htu-p05"]},
+  {"id": "htu-e07", "person": "hua-tuo", "kind": "逸話", "layer": "本文", "summary": "喉のつかえた人に蒜の酢を飲ませ、蛇を吐かせた。佗の子は、車に懸けた蛇を見て「父に会った人だ」と言い、家の壁には蛇が十数懸かっていた。", "evidence": ["htu-p06", "htu-p07"]},
+  {"id": "htu-e08", "person": "hua-tuo", "kind": "逸話", "layer": "本文", "summary": "怒れば治る郡守から貨を受けて治さず、罵る書を残して去った。守は怒って黒い血を数升吐き、癒えた。", "evidence": ["htu-p08", "htu-p09"]},
+  {"id": "htu-e09", "person": "hua-tuo", "kind": "逸話", "layer": "本文", "summary": "陳登の胃の虫を吐かせ、「三年後にまた発る」と言った。その時に佗は居らず、登は死んだ。", "participants": [{"role": "相手", "name": "陳登", "person": "chen-deng"}], "evidence": ["htu-p10", "htu-p11"]},
+  {"id": "htu-e10", "person": "hua-tuo", "kind": "召見", "layer": "本文", "summary": "曹操に召されて左右にあり、頭風を針でたちまち治した。", "participants": [{"role": "召した者", "name": "曹操", "person": "cao-cao"}], "evidence": ["htu-p12"]},
+  {"id": "htu-e11", "person": "hua-tuo", "kind": "謝絶", "layer": "本文", "summary": "医を業と見られるのを恥じ、家を思って、方を取りに還り、妻の病に託して戻らなかった。", "evidence": ["htu-p13"], "links": [{"to": "htu-e10", "kind": "応答"}]},
+  {"id": "htu-e12", "person": "hua-tuo", "kind": "死", "layer": "本文", "summary": "操は人をやって妻の詐病を知り、獄に下した。荀彧が「人命の懸かるところ」と救おうとしたが、殺した。獄の吏に「人を活かせる」と一巻の書を渡そうとし、吏が畏れて受けず、焼いた。", "participants": [{"role": "殺した者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "救済者", "name": "荀彧", "person": "xun-yu"}], "evidence": ["htu-p14", "htu-p15"], "links": [{"to": "htu-e11", "kind": "作用"}]},
+  {"id": "htu-e13", "person": "hua-tuo", "kind": "教授", "layer": "本文", "summary": "吳普に「戸樞は朽ちず」と、虎・鹿・熊・猿・鳥の五禽の戲を教えた。普は九十余で、耳目も歯も確かだった。", "participants": [{"role": "弟子", "name": "吳普", "person": "wu-pu"}, {"role": "弟子", "name": "樊阿", "person": "fan-a"}], "evidence": ["htu-p16", "htu-p17", "htu-p18"]}
+ ],
+ "relations": [
+  {"id": "htu-r01", "person": "hua-tuo", "kind": "弟子", "other": "wu-pu", "layer": "本文", "note": "佗が師、普が弟子。", "evidence": ["htu-p18"]},
+  {"id": "htu-r02", "person": "hua-tuo", "kind": "弟子", "other": "fan-a", "layer": "本文", "note": "佗が師、阿が弟子。", "evidence": ["htu-p18"]}
+ ],
+ "notes": [
+  {"id": "htu-q01", "kind": "考察", "person": "hua-tuo", "persons": ["cao-cao"], "title": "孝廉に挙げられた医者", "detail": "佗は経に通じて孝廉に挙げられ、太尉にも辟された。士の道があったのに、医で見られるのを恥じた、という一文が、殺されるまでの筋を決めている。医の技が、士の身分より低く置かれていたことが分かる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["htu-e04", "htu-e11"], "evidence": ["htu-p19"]}
+ ],
+ "surveys": [
+  {"person": "hua-tuo", "topic": "孝廉", "status": "記載あり", "note": "「沛相陳珪舉孝廉太尉黄琬辟皆不就」。就かなかった。"}
+ ]
+}

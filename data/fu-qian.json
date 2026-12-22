@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "服䖍傳"},
+ "passages": [
+  {"id": "fqi-p01", "layer": "本文", "quote": "服䖍字子愼初名重又名祗後改為䖍河南滎陽人也"},
+  {"id": "fqi-p02", "layer": "本文", "quote": "少以清苦建志入太學受業有雅才善著文論"},
+  {"id": "fqi-p03", "layer": "本文", "quote": "作春秋左氏傳解行之至今"},
+  {"id": "fqi-p04", "layer": "本文", "quote": "又以左傳駮何休之所駮漢事六十條"},
+  {"id": "fqi-p05", "layer": "本文", "quote": "舉孝亷稍遷中平末拜九江太守"},
+  {"id": "fqi-p06", "layer": "本文", "quote": "免遭亂行客病卒"},
+  {"id": "fqi-p07", "layer": "本文", "quote": "所著賦碑誄書記連珠九憤凡十餘篇"},
+  {"id": "fqi-a01", "layer": "本文", "juan": 101, "juan_common": "71", "biography": "朱儁", "quote": "前九江太守服䖍博士鄭𤣥等敢言之行車騎將軍河南尹莫府"}
+ ],
+ "events": [
+  {"id": "fqi-e01", "person": "fu-qian", "kind": "出自", "layer": "本文", "summary": "字は子愼、初めの名は重、また祗、のち䖍。河南滎陽の人。", "evidence": ["fqi-p01"]},
+  {"id": "fqi-e02", "person": "fu-qian", "kind": "学業", "layer": "本文", "summary": "清苦をもって志を立て、太學で業を受け、文章と論をよくした。", "evidence": ["fqi-p02"]},
+  {"id": "fqi-e03", "person": "fu-qian", "kind": "著作", "layer": "本文", "summary": "『春秋左氏傳解』を作り、今も行われる。", "evidence": ["fqi-p03"]},
+  {"id": "fqi-e04", "person": "fu-qian", "kind": "著作", "layer": "本文", "summary": "左伝で、何休の駁した漢の事六十条を駁した。", "participants": [{"role": "相手", "name": "何休", "person": "he-xiu"}], "evidence": ["fqi-p04"], "links": [{"to": "fqi-e03", "kind": "作用"}]},
+  {"id": "fqi-e05", "person": "fu-qian", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["fqi-p05"], "links": [{"to": "fqi-e06", "kind": "経路"}]},
+  {"id": "fqi-e06", "person": "fu-qian", "kind": "任命", "office": "九江太守", "date_original": "中平末", "layer": "本文", "summary": "九江太守に拝された。", "evidence": ["fqi-p05"]},
+  {"id": "fqi-e07", "person": "fu-qian", "kind": "死", "layer": "本文", "summary": "免ぜられ、乱に遭って流れ歩き、病死した。", "evidence": ["fqi-p06"]},
+  {"id": "fqi-e08", "person": "fu-qian", "kind": "著作", "layer": "本文", "summary": "賦・碑・誄・書記・連珠・九憤、あわせて十余篇。", "evidence": ["fqi-p07"]},
+  {"id": "fqi-e09", "person": "fu-qian", "kind": "推戴", "layer": "本文", "summary": "陶謙らが朱儁を太師に推した書に、前九江太守として名を連ねた。", "participants": [{"role": "その一人", "name": "鄭𤣥", "person": "zheng-xuan"}], "evidence": ["fqi-a01"]}
+ ],
+ "notes": [
+  {"id": "fqi-q01", "kind": "考察", "person": "fu-qian", "persons": ["tao-qian", "zhu-jun"], "title": "学問では盛んに論じ、最後は客死", "detail": "左伝の注は「今に至るまで行わる」と書かれた。太守にまでなった学者が、乱のなかで旅に死んだ。陶謙のもとの連名が、その流れ歩いた頃の跡らしい。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["fqi-p06", "fqi-a01"]}
+ ],
+ "surveys": [
+  {"person": "fu-qian", "topic": "孝廉", "status": "記載あり", "note": "「舉孝亷稍遷中平末拜九江太守」。著作の後に書かれる。"}
+ ]
+}

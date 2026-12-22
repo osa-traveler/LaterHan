@@ -1,0 +1,53 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "55", "juan_common": "25", "biography": "劉寛傳"},
+ "passages": [
+  {"id": "lkn-p01", "layer": "本文", "quote": "劉寛字文饒𢎞農華陰人也父崎順帝時為司徒"},
+  {"id": "lkn-p02", "layer": "本文", "quote": "寛嘗行有人失牛者乃就寛車中認之寛無所言下駕歩歸"},
+  {"id": "lkn-p03", "layer": "本文", "quote": "寛曰物有相類事容脫誤幸勞見歸何為謝之"},
+  {"id": "lkn-p04", "layer": "本文", "quote": "桓帝時大將軍辟五遷司徒長史時京師地震特見詢問"},
+  {"id": "lkn-p05", "layer": "本文", "quote": "再遷出為東海相延熹八年徴拜尚書令遷南陽太守"},
+  {"id": "lkn-p06", "layer": "本文", "quote": "典歴三郡温仁多恕雖在倉卒未嘗疾言遽色"},
+  {"id": "lkn-p07", "layer": "本文", "quote": "吏人有過但用蒲鞭罰之示辱而已終不加苦"},
+  {"id": "lkn-p08", "layer": "本文", "quote": "輙引學官祭酒及處士諸生執經對講見父老慰以農里之言少年勉以孝悌之訓"},
+  {"id": "lkn-p09", "layer": "本文", "quote": "靈帝初徴拜太中大夫侍講華光殿遷侍中賜衣一襲"},
+  {"id": "lkn-p10", "layer": "本文", "quote": "嘉平五年代許訓為太尉"},
+  {"id": "lkn-p11", "layer": "本文", "quote": "寛常於坐被酒睡伏帝問太尉醉邪寛仰對曰臣不敢醉但任重責大憂心如醉帝重其言"},
+  {"id": "lkn-p12", "layer": "本文", "quote": "使侍婢奉肉羮翻汙朝衣婢遽收之寛神色不異乃徐言曰羮爛汝手其性度如此"},
+  {"id": "lkn-p13", "layer": "本文", "quote": "客不堪之罵曰畜産寛須㬰遣人視奴疑必自殺"},
+  {"id": "lkn-p14", "layer": "本文", "quote": "後以日食䇿免拜衛尉光和三年復代叚潁為太尉在職三年以日變免"},
+  {"id": "lkn-p15", "layer": "本文", "quote": "以先䇿黄巾逆謀以事上聞封逯鄉侯六百戸"},
+  {"id": "lkn-p16", "layer": "本文", "quote": "中平二年卒年六十六贈車騎将軍印綬位特進諡曰昭列侯"},
+  {"id": "lkn-p17", "layer": "本文", "quote": "父崎順帝時為司徒"},
+  {"id": "lkn-p18", "layer": "本文", "quote": "常以為齊之以刑民免而無恥"},
+  {"id": "lkn-p19", "layer": "本文", "quote": "海内稱為長者"},
+  {"id": "lkn-p20", "layer": "本文", "quote": "復代叚潁為太尉"},
+  {"id": "lkn-p21", "layer": "本文", "quote": "諡曰昭列侯子松嗣"}
+ ],
+ "events": [
+  {"id": "lkn-e01", "person": "liu-kuan", "kind": "出自", "layer": "本文", "summary": "字は文饒、𢎞農華陰の人。父の崎は順帝の時の司徒。", "participants": [{"role": "父", "name": "崎", "person": "liu-qi-kuan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lkn-p01"]},
+  {"id": "lkn-e02", "person": "liu-kuan", "kind": "逸話", "layer": "本文", "summary": "牛を失った人に車の牛を自分のものだと言われ、黙って降りて歩いて帰った。やがて返しに来て詫びると、「物には似たものがある」と労った。", "evidence": ["lkn-p02", "lkn-p03"]},
+  {"id": "lkn-e03", "person": "liu-kuan", "kind": "辟召", "office": "司徒長史", "layer": "本文", "count_status": "1件", "summary": "桓帝の時、大將軍に辟され、五遷して司徒長史。地震のとき特に問われた。", "evidence": ["lkn-p04"]},
+  {"id": "lkn-e04", "person": "liu-kuan", "kind": "任命", "office": "東海相・尚書令・南陽太守", "layer": "本文", "summary": "東海の相、尚書令、南陽太守。", "evidence": ["lkn-p05"]},
+  {"id": "lkn-e05", "person": "liu-kuan", "kind": "治績", "layer": "本文", "summary": "三つの郡で温かく恕し、過ちのある吏は蒲の鞭で打って恥を示すだけだった。功は下に譲り、災いは自分を責めた。", "evidence": ["lkn-p06", "lkn-p07"], "links": [{"to": "lkn-e04", "kind": "応答"}]},
+  {"id": "lkn-e06", "person": "liu-kuan", "kind": "教授", "layer": "本文", "summary": "県を巡るたび、学官の祭酒と処士や諸生を引いて経を執って講じ、父老には農の話、少年には孝悌を説いた。", "evidence": ["lkn-p08"]},
+  {"id": "lkn-e07", "person": "liu-kuan", "kind": "召見", "office": "太中大夫・侍中・光禄勲", "layer": "本文", "summary": "靈帝の初め、華光殿で侍講し、侍中、光禄勲。", "participants": [{"role": "時の帝", "name": "靈帝", "person": "ling-di"}], "evidence": ["lkn-p09"]},
+  {"id": "lkn-e08", "person": "liu-kuan", "kind": "任命", "office": "太尉", "date_original": "嘉平五年", "layer": "本文", "summary": "許訓に代わって太尉となった。", "note": "年号は、通行の書き方では熹平。底本の字のまま置く。", "participants": [{"role": "前任者", "name": "許訓"}], "evidence": ["lkn-p10"]},
+  {"id": "lkn-e09", "person": "liu-kuan", "kind": "問答", "layer": "本文", "summary": "講経の坐で酒に眠り、帝に「太尉は酔ったか」と問われ、「任重く責大きく、憂心醉うが如し」と答えた。", "evidence": ["lkn-p11"]},
+  {"id": "lkn-e10", "person": "liu-kuan", "kind": "逸話", "layer": "本文", "summary": "夫人が怒らせようと、朝会の前に肉の羹を衣にこぼさせた。寛は「手は爛れなかったか」と言った。", "evidence": ["lkn-p12"]},
+  {"id": "lkn-e11", "person": "liu-kuan", "kind": "逸話", "layer": "本文", "summary": "客が使いの蒼頭を「畜産」と罵ると、人をやって、恥じて死なないか見させた。", "evidence": ["lkn-p13"]},
+  {"id": "lkn-e12", "person": "liu-kuan", "kind": "免職", "office": "衛尉・太尉", "date_original": "光和三年", "layer": "本文", "summary": "日食で策免され、衞尉。光和三年にまた太尉、日の変でまた免ぜられた。", "evidence": ["lkn-p14"]},
+  {"id": "lkn-e13", "person": "liu-kuan", "kind": "封爵", "layer": "本文", "summary": "黄巾の謀を先に見て上聞した功で、逯鄉侯に封じられた。", "evidence": ["lkn-p15"]},
+  {"id": "lkn-e14", "person": "liu-kuan", "kind": "死", "date_original": "中平二年", "layer": "本文", "summary": "中平二年、六十六歳で死んだ。車騎將軍を贈られ、昭烈侯と諡された。", "evidence": ["lkn-p16"]}
+ ],
+ "relations": [
+  {"id": "lkn-r01", "person": "liu-kuan", "kind": "父", "other": "liu-qi-kuan", "layer": "本文", "note": "崎が父、寛が子。", "evidence": ["lkn-p17"]}
+ ],
+ "notes": [
+  {"id": "lkn-q01", "kind": "考察", "person": "liu-kuan", "title": "怒らないことが、試される", "detail": "牛、朝衣、奴。三つの話はどれも、怒るはずのところで怒らない。妻までが試した。蒲の鞭も含めて、伝は「長者」を細かい場面の積み重ねで見せる。罰を軽くして恥に頼る治め方は、同じ頃の陽球の「皆殺し」と正反対にある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lkn-e02", "lkn-e05"], "evidence": ["lkn-p18", "lkn-p19"]},
+  {"id": "lkn-q02", "kind": "未解決点", "person": "liu-kuan", "persons": ["duan-jiong"], "title": "底本の「嘉平」と「叚潁」と「昭列侯」", "detail": "底本は年号を「嘉平」、前の太尉を「叚潁」、諡を「昭列侯」と書く。通行の書き方では熹平・段熲・昭烈。底本の字のまま置き、影印で確かめる。要約の諡は通行の字にした。", "author": "AI", "status": "未着手", "next_step": "影印とほかの版で見る。", "date": "2026-12-23", "evidence": ["lkn-p10", "lkn-p20", "lkn-p21"]}
+ ],
+ "surveys": [
+  {"person": "liu-kuan", "topic": "孝廉", "status": "記載なし", "note": "劉寛伝を終わりまで読んだ。大將軍の辟から始まり、孝廉の記事は無い。"}
+ ]
+}

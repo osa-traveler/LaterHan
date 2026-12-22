@@ -1,0 +1,64 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "101", "juan_common": "71", "biography": "朱儁"},
+ "passages": [
+  {"id": "zjun-p01", "layer": "本文", "quote": "朱儁字公偉㑹稽上虞人也少孤母常販繒為業儁以孝養致名"},
+  {"id": "zjun-p02", "layer": "本文", "quote": "儁乃竊母繒帛為規解對母旣失産業深恚責之儁曰小損當大益初貧後富必然理也"},
+  {"id": "zjun-p03", "layer": "本文", "quote": "本縣長山陽度尚見而竒之薦於太守韋毅稍歴郡職"},
+  {"id": "zjun-p04", "layer": "本文", "quote": "後太守尹端以儁為主簿"},
+  {"id": "zjun-p05", "layer": "本文", "quote": "儁乃羸服間行輕齎數百金到京師賂主章吏遂得刋定州奏"},
+  {"id": "zjun-p06", "layer": "本文", "quote": "後太守徐珪舉儁孝廉再遷除蘭陵令"},
+  {"id": "zjun-p07", "layer": "本文", "quote": "再遷除蘭陵令政有異能"},
+  {"id": "zjun-p08", "layer": "本文", "quote": "光和元年即拜儁交阯刺史令過本郡簡募家兵及所調合五千人"},
+  {"id": "zjun-p09", "layer": "本文", "quote": "遂斬梁龍降者數萬人旬月盡定"},
+  {"id": "zjun-p10", "layer": "本文", "quote": "及黄巾起公卿多薦儁有才畧拜為右中郎將持節與左中郎將皇甫嵩討潁川汝南陳國諸賊"},
+  {"id": "zjun-p11", "layer": "本文", "quote": "嵩乃上言其狀而以功歸儁於是進封西鄉侯"},
+  {"id": "zjun-p12", "layer": "本文", "quote": "有司奏欲徵儁司空張溫上疏曰"},
+  {"id": "zjun-p13", "layer": "本文", "quote": "今若受之更開逆意賊利則進戰鈍則乞降縱敵長宼非良計也"},
+  {"id": "zjun-p14", "layer": "本文", "quote": "旣而觧圍忠果出戰儁因擊大破之"},
+  {"id": "zjun-p15", "layer": "本文", "quote": "遣使者持節拜儁右車騎將軍振旅還京師"},
+  {"id": "zjun-p16", "layer": "本文", "quote": "以母䘮去官起家復為将作大匠轉少府太僕"},
+  {"id": "zjun-p17", "layer": "本文", "quote": "國家西遷必孤天下之望以成山東之釁"},
+  {"id": "zjun-p18", "layer": "本文", "quote": "相國董卓具為臣説所以知耳使人不能屈由是止不為副"},
+  {"id": "zjun-p19", "layer": "本文", "quote": "乃東屯中牟移書州郡請師討卓"},
+  {"id": "zjun-p20", "layer": "本文", "quote": "儁逆擊為傕氾所破"},
+  {"id": "zjun-p21", "layer": "本文", "quote": "乃與諸豪傑共推儁為太師"},
+  {"id": "zjun-p22", "layer": "本文", "quote": "北海相孔融沛相袁忠太山太守應劭汝南太守徐璆前九江太守服䖍博士鄭𤣥等"},
+  {"id": "zjun-p23", "layer": "本文", "quote": "儁曰以君召臣義不俟駕"},
+  {"id": "zjun-p24", "layer": "本文", "quote": "遂辭謙議而就傕徵復為太僕"},
+  {"id": "zjun-p25", "layer": "本文", "quote": "初平四年代周忠為太尉錄尚書事"},
+  {"id": "zjun-p26", "layer": "本文", "quote": "獻帝詔儁與太尉楊彪等十餘人譬郭汜令與李傕和汜不肯遂留質儁等儁素剛即日發病卒"},
+  {"id": "zjun-p27", "layer": "本文", "quote": "端喜於降免而不知其由儁亦終無所言"},
+  {"id": "zjun-p28", "layer": "本文", "quote": "前九江太守服䖍博士鄭𤣥等敢言之行車騎將軍"}
+ ],
+ "events": [
+  {"id": "zjun-e01", "person": "zhu-jun", "kind": "出自", "layer": "本文", "summary": "字は公偉、㑹稽上虞の人。早く父を失い、母は繒を売って暮らした。孝養で名を得た。", "evidence": ["zjun-p01"]},
+  {"id": "zjun-e02", "person": "zhu-jun", "kind": "行状", "layer": "本文", "summary": "百万の借りを責められた同郡の周規のため、母の繒を盗んで返した。母には「小さな損は大きな益になる」と言った。", "evidence": ["zjun-p02"]},
+  {"id": "zjun-e03", "person": "zhu-jun", "kind": "発見", "layer": "本文", "summary": "縣長の度尚が奇として、太守の韋毅に薦めた。", "participants": [{"role": "発見者", "name": "度尚", "person": "du-shang"}], "evidence": ["zjun-p03"]},
+  {"id": "zjun-e04", "person": "zhu-jun", "kind": "救済", "layer": "本文", "summary": "主簿のとき、太守の尹端が死罪になりかけた。身をやつして京師に行き、吏に賂して奏を直させ、だれにも言わなかった。", "participants": [{"role": "上官", "name": "尹端", "person": "yin-duan"}], "evidence": ["zjun-p04", "zjun-p05"], "links": [{"to": "zjun-e02", "kind": "作用"}]},
+  {"id": "zjun-e05", "person": "zhu-jun", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "太守の徐珪が孝廉に挙げた。", "participants": [{"role": "推薦者", "name": "徐珪"}], "evidence": ["zjun-p06"], "links": [{"to": "zjun-e06", "kind": "経路"}]},
+  {"id": "zjun-e06", "person": "zhu-jun", "kind": "任命", "office": "蘭陵令", "layer": "本文", "summary": "蘭陵令。政に異能があった。", "evidence": ["zjun-p07"]},
+  {"id": "zjun-e07", "person": "zhu-jun", "kind": "戦功", "office": "交阯刺史", "date_original": "光和元年", "layer": "本文", "summary": "交阯刺史となり、郷里の家兵を合わせた五千で梁龍を斬り、旬月で平らげた。都亭侯。", "evidence": ["zjun-p08", "zjun-p09"]},
+  {"id": "zjun-e08", "person": "zhu-jun", "kind": "任命", "office": "右中郎將", "layer": "本文", "summary": "黄巾が起り、公卿に才略を薦められて右中郎將となり、皇甫嵩と潁川・汝南・陳國を平らげた。", "participants": [{"role": "同僚", "name": "皇甫嵩", "person": "huangfu-song"}], "evidence": ["zjun-p10"]},
+  {"id": "zjun-e09", "person": "zhu-jun", "kind": "褒賞", "layer": "本文", "summary": "嵩が上書して功を儁に帰し、西鄉侯に進んだ。", "participants": [{"role": "奏した者", "name": "嵩", "person": "huangfu-song", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zjun-p11"]},
+  {"id": "zjun-e10", "person": "zhu-jun", "kind": "救済", "layer": "本文", "summary": "宛の賊を抜けず徴し返されかけたとき、張温が「日月を仮して成功を責めよ」と上疏した。", "participants": [{"role": "救済者", "name": "張溫", "person": "zhang-wen"}], "evidence": ["zjun-p12"]},
+  {"id": "zjun-e11", "person": "zhu-jun", "kind": "戦功", "layer": "本文", "summary": "降を乞う韓忠を「賊に利を与える」と許さず、囲みを解いて出たところを破った。孫夏も破り、宛を平らげた。", "evidence": ["zjun-p13", "zjun-p14"]},
+  {"id": "zjun-e12", "person": "zhu-jun", "kind": "昇進", "office": "右車騎將軍・光祿大夫", "layer": "本文", "summary": "右車騎將軍。凱旋して光祿大夫、錢塘侯。母の喪で官を去り、のち將作大匠、少府、太僕。", "evidence": ["zjun-p15", "zjun-p16"], "links": [{"to": "zjun-e11", "kind": "応答"}]},
+  {"id": "zjun-e13", "person": "zhu-jun", "kind": "謝絶", "layer": "本文", "summary": "遷都を図る董卓に、太僕として副となるのを断り、問われぬ遷都の非を述べた。", "participants": [{"role": "相手", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["zjun-p17", "zjun-p18"]},
+  {"id": "zjun-e14", "person": "zhu-jun", "kind": "起兵", "layer": "本文", "summary": "山東の諸将と通じ、中牟に屯して卓を討つ師を請うた。陶謙が三千を送ったが、李傕と郭汜に破られた。", "participants": [{"role": "勝った者", "name": "傕", "person": "li-jue", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zjun-p19", "zjun-p20"]},
+  {"id": "zjun-e15", "person": "zhu-jun", "kind": "推戴", "layer": "本文", "summary": "陶謙らが太師に推し、李傕を討って天子を迎えようと書を送った。孔融・應劭・徐璆・服䖍・鄭𤣥も名を連ねた。", "participants": [{"role": "勧めた者", "name": "孔融", "person": "kong-rong"}, {"role": "勧めた者", "name": "應劭", "person": "ying-shao"}, {"role": "勧めた者", "name": "徐璆", "person": "xu-qiu"}, {"role": "勧めた者", "name": "鄭𤣥", "person": "zheng-xuan"}], "evidence": ["zjun-p21", "zjun-p22"], "links": [{"to": "zjun-e14", "kind": "応答"}]},
+  {"id": "zjun-e16", "person": "zhu-jun", "kind": "謝絶", "layer": "本文", "summary": "李傕に徴されると「君が召せば駕を待たない」と謙の議を断って入朝し、また太僕となった。", "participants": [{"role": "断った者", "name": "謙", "person": "tao-qian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "徴した者", "name": "傕", "person": "li-jue", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zjun-p23", "zjun-p24"], "links": [{"to": "zjun-e15", "kind": "応答"}]},
+  {"id": "zjun-e17", "person": "zhu-jun", "kind": "任命", "office": "太尉", "date_original": "初平四年", "layer": "本文", "summary": "周忠に代わって太尉、録尚書事。", "participants": [{"role": "前任者", "name": "周忠"}], "evidence": ["zjun-p25"]},
+  {"id": "zjun-e18", "person": "zhu-jun", "kind": "死", "layer": "本文", "summary": "楊彪らと郭汜を諭して李傕と和させようとし、質に留められた。剛い性で、その日に病を発して死んだ。", "participants": [{"role": "同僚", "name": "楊彪", "person": "yang-biao"}, {"role": "捕えた者", "name": "郭汜", "person": "guo-si"}], "evidence": ["zjun-p26"]}
+ ],
+ "relations": [
+  {"id": "zjun-r01", "person": "zhu-jun", "kind": "故吏", "other": "yin-duan", "layer": "本文", "note": "端が太守、儁がその主簿。", "evidence": ["zjun-p04"]}
+ ],
+ "notes": [
+  {"id": "zjun-q01", "kind": "考察", "person": "zhu-jun", "persons": ["du-shang", "yin-duan"], "title": "だれにも言わない恩", "detail": "友のために母の財を使い、上官のために賂を使い、助けた相手にも言わなかった。士大夫の家ではなく、繒を売る家の子が、度尚・尹端・徐珪と人に見いだされて太尉まで上った。盗みと賂を、伝は咎めずに書いている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zjun-e02"], "evidence": ["zjun-p27"]},
+  {"id": "zjun-q02", "kind": "考察", "person": "zhu-jun", "persons": ["kong-rong", "ying-shao", "zheng-xuan", "tao-qian"], "title": "学者たちが兵を求めた", "detail": "儁を太師に推した書の名には、孔融・應劭・服䖍・鄭𤣥がある。経書と制度の学者が、揃って李傕を討つ軍を求めた。儁は天子の召しを選び、この連名は実を結ばなかった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zjun-e15"], "evidence": ["zjun-p28"]}
+ ],
+ "surveys": [
+  {"person": "zhu-jun", "topic": "孝廉", "status": "記載あり", "note": "「後太守徐珪舉儁孝廉再遷除蘭陵令」。縣の門下書佐・郡の主簿を経た後。"}
+ ]
+}

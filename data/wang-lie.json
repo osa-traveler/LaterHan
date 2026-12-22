@@ -1,0 +1,40 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "111", "juan_common": "81", "biography": "王烈傳"},
+ "passages": [
+  {"id": "wli-p01", "layer": "本文", "quote": "王烈字彦方太原人也少師事陳寔以義行稱"},
+  {"id": "wli-p02", "layer": "本文", "quote": "盜請罪曰刑戮是甘乞不使王彦方知也烈聞而使人謝之遺布一端"},
+  {"id": "wli-p03", "layer": "本文", "quote": "後有老父遺劒於路行道一人見而守之至暮"},
+  {"id": "wli-p04", "layer": "本文", "quote": "烈使推求乃先盜牛者也"},
+  {"id": "wli-p05", "layer": "本文", "quote": "諸有爭訟曲直將質之於烈或至塗而反或望廬而還其以徳感人若此"},
+  {"id": "wli-p06", "layer": "本文", "quote": "察孝廉三府並辟皆不就"},
+  {"id": "wli-p07", "layer": "本文", "quote": "遭黄巾董卓之亂乃避地遼東夷人尊奉之太守公孫度接以昆弟之禮訪州政事"},
+  {"id": "wli-p08", "layer": "本文", "quote": "欲以為長史烈乃為商賈自穢得免曹操聞烈髙名遣徵不至"},
+  {"id": "wli-p09", "layer": "本文", "quote": "建安二十四年終於遼東年七十八"},
+  {"id": "wli-p10", "layer": "本文", "quote": "少師事陳寔以義行稱"},
+  {"id": "wli-p11", "layer": "本文", "quote": "盜懼吾聞其過是有耻惡之心既懐耻惡必能改善"},
+  {"id": "wli-a01", "layer": "本文", "juan": 92, "juan_common": "62", "biography": "陳寔傳", "quote": "宜深剋己反善然此當由貧困令遺絹二匹"},
+  {"id": "wli-p12", "layer": "本文", "quote": "欲以為長史烈乃為商賈自穢得免"}
+ ],
+ "events": [
+  {"id": "wli-e01", "person": "wang-lie", "kind": "出自", "layer": "本文", "summary": "字は彦方、太原の人。陳寔に師事し、義の行いで称された。", "participants": [{"role": "師", "name": "陳寔", "person": "chen-shi"}], "evidence": ["wli-p01"]},
+  {"id": "wli-e02", "person": "wang-lie", "kind": "逸話", "layer": "本文", "summary": "牛盗人が捕えられ「刑は甘んじて受ける、王彦方には知らせないでくれ」と乞うた。烈は礼を言わせ、布一端を遺った。「恥じる心があれば、善に改められる」。", "evidence": ["wli-p02"]},
+  {"id": "wli-e03", "person": "wang-lie", "kind": "逸話", "layer": "本文", "summary": "のちに道に落ちた剣を、老人が戻る夕暮れまで守った人がいた。調べると、先の牛盗人だった。", "evidence": ["wli-p03", "wli-p04"], "links": [{"to": "wli-e02", "kind": "応答"}]},
+  {"id": "wli-e04", "person": "wang-lie", "kind": "評価", "layer": "本文", "summary": "争いを質しに来る者が、途中で引き返し、家を望んで帰った。", "evidence": ["wli-p05"]},
+  {"id": "wli-e05", "person": "wang-lie", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に察せられた。", "evidence": ["wli-p06"]},
+  {"id": "wli-e06", "person": "wang-lie", "kind": "辞退", "layer": "本文", "summary": "三府の辟にも、みな就かなかった。", "evidence": ["wli-p06"], "links": [{"to": "wli-e05", "kind": "応答"}]},
+  {"id": "wli-e07", "person": "wang-lie", "kind": "亡命", "layer": "本文", "summary": "黄巾と董卓の乱に遼東に避け、夷人に尊ばれた。太守の公孫度は兄弟の礼で接し、州の政を訪ねた。", "participants": [{"role": "庇護者", "name": "公孫度", "person": "gongsun-du"}], "evidence": ["wli-p07"]},
+  {"id": "wli-e08", "person": "wang-lie", "kind": "謝絶", "layer": "本文", "summary": "長史にされそうになり、商人となって自ら穢し、免れた。曹操の徴にも行かなかった。", "participants": [{"role": "徴した者", "name": "曹操", "person": "cao-cao"}], "evidence": ["wli-p08"], "links": [{"to": "wli-e07", "kind": "応答"}]},
+  {"id": "wli-e09", "person": "wang-lie", "kind": "死", "date_original": "建安二十四年", "layer": "本文", "summary": "建安二十四年、遼東で死んだ。七十八歳。", "evidence": ["wli-p09"]}
+ ],
+ "relations": [
+  {"id": "wli-r01", "person": "wang-lie", "kind": "師", "other": "chen-shi", "layer": "本文", "note": "寔が師、烈が弟子。", "evidence": ["wli-p10"]}
+ ],
+ "notes": [
+  {"id": "wli-q01", "kind": "考察", "person": "wang-lie", "persons": ["chen-shi"], "title": "師の梁上の君子と、弟子の牛盗人", "detail": "陳寔は梁の上の盗人に絹二匹を遣り、縣に盗みが無くなった。弟子の烈は牛盗人に布一端を遣り、剣を守る人にした。同じ型の話が師弟に置かれている。恥を徳の始まりと見て、罰より先に物を与える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["wli-e02"], "evidence": ["wli-p11", "wli-a01"]},
+  {"id": "wli-q02", "kind": "考察", "person": "wang-lie", "title": "商人になることが、身を穢すこと", "detail": "官を断るのに、病や狂ではなく、商いを使った。商人になれば、長史にはできない。身分の決まりが、逃げ道にもなった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["wli-e07"], "evidence": ["wli-p12"]}
+ ],
+ "surveys": [
+  {"person": "wang-lie", "topic": "孝廉", "status": "記載あり", "note": "「察孝廉三府並辟皆不就」。就かなかった。"}
+ ]
+}
