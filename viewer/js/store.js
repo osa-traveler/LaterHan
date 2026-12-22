@@ -30,12 +30,20 @@ export function createStore(defaults, valid) {
     history[replace ? "replaceState" : "pushState"](null, "", "#" + params);
   };
 
-  const emit = (before) => listeners.forEach((fn) => fn(state, before));
+  // たどった道。選んだ人物の新しい 5 人。前にいた人に戻ったら、その先を切る。URL には書かない
+  let trail = [state.person];
+  const follow = () => {
+    const i = trail.indexOf(state.person);
+    trail = i < 0 ? [...trail, state.person].slice(-5) : trail.slice(0, i + 1);
+  };
+
+  const emit = (before) => { follow(); listeners.forEach((fn) => fn(state, before)); };
 
   addEventListener("popstate", () => { const before = state; state = read(); emit(before); });
 
   return {
     get: () => state,
+    trail: () => trail,
     subscribe: (fn) => { listeners.push(fn); },
     // patch だけを変える。人物を変えたら、前の人物とのつながりは閉じる。
     set(patch) {

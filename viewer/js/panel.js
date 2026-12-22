@@ -1,52 +1,14 @@
 // 横の欄。選んでいる人物・つながり・年の記録と、その根拠を出す。どのビューでも同じ。
 
 import { h } from "./dom.js";
-import { tieLine } from "./data.js";
-import { portraitFigure } from "./portrait.js";
+import { UNGROUPED, tieLine, tiesUntil } from "./data.js";
+import { createRecords } from "./event.js";
+import { mark } from "./mark.js";
+import { PORTRAIT_LABEL, avatar, portraitFigure } from "./portrait.js";
 
-const TABS = [["events", "記録"], ["ties", "つながり"], ["year", "この年"]];
-
-export function createPanel(el, { data, store }) {
-  const personButton = (id, text) =>
-    h("button", { class: "person", type: "button", onclick: () => store.set({ person: id, tab: "events" }) }, text ?? data.name(id));
-
-  const quote = (id) => {
-    const p = data.passage(id);
-    const where = [`巻${p.juan}`, p.common && `（通行の巻${p.common}）`, p.biography, p.leaf, p.layer + (p.work ? `・${p.work}` : "")];
-    return h("blockquote", { lang: "zh-Hant" }, p.quote,
-      h("footer", { lang: "ja" }, where.filter(Boolean).join(" "), "　",
-        h("a", { href: p.url, target: "_blank", rel: "noopener" }, "底本のページ"),
-        p.checked ? "　影印と照合済" : "　影印と未照合"));
-  };
-
-  const eventCard = (e, { showPerson = false, now = false, open = false } = {}) => {
-    const body = h("div");
-    const build = () => {
-      if (body.childNodes.length) return;
-      const date = [e.date && `原文の時：${e.date}`, e.era && `${e.era}（西暦${e.year === null ? "は決まらない" : e.year + "年"}・${e.dateCertainty}）`, e.dateReason];
-      const parts = e.participants.map((p, i) => [i ? "、" : "", `${p.role}：`, p.person ? personButton(p.person, p.name) : p.name]);
-      body.append(
-        ...[
-          date.some(Boolean) && h("p", { class: "meta" }, date.filter(Boolean).join("　")),
-          parts.length > 0 && h("p", { class: "meta" }, parts.flat()),
-          e.note && h("p", { class: "meta" }, e.note),
-          ...e.evidence.map(quote),
-          h("p", { class: "meta" }, `${e.id}　読みの確かさ：${e.certainty}　確認：${e.review}`),
-        ].filter(Boolean));
-    };
-    const card = h("details", { class: "event" + (now ? " now" : ""), ontoggle: () => card.open && build() },
-      h("summary", null,
-        h("div", { class: "head" },
-          h("span", null, e.year === null ? (e.era ?? "年不明") : `${e.year}年`),
-          showPerson && h("b", null, data.name(e.person)),
-          h("span", null, e.kind + (e.category ? `（${e.category}）` : "")),
-          e.office && h("span", null, e.office),
-          e.layer === "注" && h("span", null, "［注の伝え］")),
-        h("div", null, e.summary)),
-      body);
-    if (open) { build(); card.open = true; }
-    return card;
-  };
+export function createPanel(el, { data, store, yearMode }) {
+  const { eventCard, quote } = createRecords({ data, store });
+  const faceNote = (ids) => ids.some((id) => data.portrait(id)) && h("p", { class: "meta" }, `顔は${PORTRAIT_LABEL}`);
 
   const eventsTab = (state) => {
     const own = data.ownEvents(state.person);
@@ -56,34 +18,62 @@ export function createPanel(el, { data, store }) {
       h("h3", null, `本人の記録（伝の順）${own.length}件`),
       own.length ? own.map((e) => eventCard(e, { now: now(e) })) : h("p", { class: "meta" }, "無い。ほかの人の記録に出るだけ。"),
       h("h3", null, `ほかの人の記録に出る ${others.length}件`),
+      faceNote(others.map((e) => e.person)),
       others.map((e) => eventCard(e, { showPerson: true, now: now(e) })),
     ];
   };
 
-  const tieItems = (list) => list.map((t) => t.event
-    ? [h("p", { class: "meta" }, h("span", { class: "swatch", color: data.color(t.group) }), ` ${t.group}　${tieLine(data, t)}`),
-       eventCard(data.event(t.event), { showPerson: true })]
-    : [h("p", { class: "meta" }, h("span", { class: "swatch", color: data.color(t.group) }), ` ${t.group}　${tieLine(data, t)}`),
-       t.note && h("p", { class: "meta" }, t.note), t.evidence.map(quote)]);
+  // 関係図は「その年まで」なので、一覧も図と同じに絞る。ほかのビューでは絞らない
+  const listYear = (state) => (yearMode() === "until" ? state.year : null);
+  const partners = (state) => [...data.tiesOf(state.person)]
+    .map(([id, all]) => ({ id, list: tiesUntil(all, listYear(state)) }))
+    .filter((p) => p.list.length);
 
   const tiesTab = (state) => {
-    const ties = data.tiesOf(state.person);
-    if (state.pair) {
-      const list = ties.get(state.pair) ?? [];
-      return [
-        h("h3", null, `${data.name(state.person)} と ${data.name(state.pair)}（${list.length}件）`),
-        h("p", { class: "meta" },
-          h("button", { class: "person", type: "button", onclick: () => store.set({ pair: null }) }, "← 相手の一覧"), "　",
-          h("button", { class: "person", type: "button", onclick: () => store.set({ person: state.pair, tab: "ties" }) }, `${data.name(state.pair)}を中心にする`)),
-        list.length ? tieItems(list) : h("p", { class: "meta" }, "二人をじかに結ぶ記録は無い。"),
-      ];
-    }
-    const rows = [...ties].sort((a, b) => b[1].length - a[1].length);
+    if (state.pair) return pairTab(state);
+    const all = partners(state);
+    const later = data.tiesOf(state.person).size - all.length;
+    const byGroup = data.groups.map((g) => [g, all.filter((p) => data.mainGroup(p.list) === g).sort((a, b) => b.list.length - a.list.length)]);
+    const plain = byGroup.find(([g]) => g === UNGROUPED)?.[1].length ?? 0;
     return [
-      h("h3", null, `つながりのある人 ${rows.length}人（記録の多い順）`),
-      rows.map(([id, list]) => h("p", null,
-        h("button", { class: "person", type: "button", onclick: () => store.set({ pair: id }) }, data.name(id)),
-        h("span", { class: "meta" }, `　${list.length}件　${[...new Set(list.map((t) => t.group))].join("・")}`))),
+      h("p", { class: "meta" },
+        listYear(state) === null ? "" : `${state.year}年までの記録（年の分からない記録を含む）。`,
+        "一人は、記録のいちばん多い種類に一度だけ出す。数字は記録の数。",
+        plain > 0 && `「${UNGROUPED}」だけの${plain}人は、関係図でははじめ隠している。`,
+        later > 0 && `この年より後の記録だけの${later}人は、出していない。`),
+      !all.length && h("p", null, "つながりの記録が無い。"),
+      byGroup.filter(([, list]) => list.length).map(([g, list]) => h("div", { class: "tie-group", "data-group": g },
+        h("h3", null, mark(data, g), g),
+        h("ul", null, list.map((p) => h("li", null,
+          h("button", { class: "person name", type: "button", onclick: () => store.set({ pair: p.id }) }, data.name(p.id)),
+          h("span", { class: "count" }, p.list.length)))))),
+    ];
+  };
+
+  const pairTab = (state) => {
+    const { person: a, pair: b } = state;
+    const list = data.tiesOf(a).get(b) ?? [];
+    const groups = data.groups.map((g) => [g, list.filter((t) => t.group === g)]).filter(([, ts]) => ts.length);
+    const face = (id) => h("div", { class: "face" }, avatar(data, id, 64),
+      id === b ? h("button", { class: "person name", type: "button", title: `${data.name(b)}を中心にする`, onclick: () => store.set({ person: b, tab: "ties" }) }, data.name(b)) : h("span", { class: "name" }, data.name(a)));
+    // 一つの記録に、同じ相手が二つの役割で出ることがある。記録は一度だけ開く
+    const records = (ts) => {
+      const events = new Map();
+      for (const t of ts) if (t.event) events.set(t.event, [...(events.get(t.event) ?? []), t]);
+      return [
+        ts.filter((t) => !t.event).map((t) => [h("p", null, tieLine(data, t)), t.note && h("p", { class: "meta" }, t.note), t.evidence.map(quote)]),
+        [...events].map(([id, same]) => [same.map((t) => h("p", { class: "meta" }, tieLine(data, t))), eventCard(data.event(id), { showPerson: true, open: true })]),
+      ];
+    };
+    return [
+      h("p", null, h("button", { class: "person", type: "button", onclick: () => store.set({ pair: null }) }, `‹ 相手の一覧（${partners(state).length}人）`)),
+      h("div", { class: "pair" }, face(b),
+        h("ul", null, groups.map(([g, ts]) => h("li", null, mark(data, g), h("b", null, g),
+          h("div", { class: "meta" }, [...new Set(ts.map((t) => (t.source === "続柄" ? `${data.name(t.a)}の${t.label}` : `${data.name(t.b)}＝${t.label}`)))].join("、"))))),
+        face(a)),
+      faceNote([a, b]),
+      list.length ? h("p", { class: "meta" }, `二人の間の記録　${list.length}件` + (listYear(state) === null ? "" : "（年で絞らず、全部）")) : h("p", null, "二人をじかに結ぶ記録は無い。"),
+      groups.map(([g, ts]) => [h("h3", null, mark(data, g), `${g}　${ts.length}件`), records(ts)]),
     ];
   };
 
@@ -92,26 +82,31 @@ export function createPanel(el, { data, store }) {
     const list = data.eventsIn(state.year);
     const undated = data.events.filter((e) => e.year === null).length;
     return [
-      h("h3", null, `${state.year}年の記録 ${list.length}件`),
+      h("h3", { class: "year" }, `${state.year}年の記録　${list.length}件`),
+      h("p", { class: "meta" }, data.erasIn(state.year).join("・"), "　この年の、全員の記録。"),
+      faceNote(list.map((e) => e.person)),
       list.map((e) => eventCard(e, { showPerson: true })),
       h("p", { class: "meta" }, `年の決まらない記録が、ほかに全体で${undated}件ある。ここに無いことは、何も起きなかったことを意味しない。`),
     ];
   };
 
+  const profile = (p) => h("div", { class: "profile" }, portraitFigure(data, p.id),
+    h("div", null,
+      h("h2", null, p.name),
+      p.names.length > 0 && h("p", { class: "names" }, p.names.map((n) => `${n.name}（${n.kind}）`).join("、")),
+      p.note && h("p", null, p.note),
+      h("p", { class: "meta" }, "年の分かる記録　", h("b", null, p.span ? (p.span.first === p.span.last ? `${p.span.first}年` : `${p.span.first}〜${p.span.last}年`) : "無い")),
+      h("p", { class: "meta" }, "没年　", p.span?.death ? [h("b", null, `${p.span.death.year}年`), `（${p.span.death.event}）`] : "年の分かる記事が無い"),
+      !p.surveyed && h("p", { class: "meta" }, "この人の伝は、まだ調べていない。")));
+
   return (state) => {
     const p = data.person(state.person);
-    const span = p.span;
+    const pairing = state.tab === "ties" && state.pair;
+    const tabs = [["events", "記録"], ["ties", `つながり ${partners(state).length}`], ["year", "この年"]];
     const content = { events: eventsTab, ties: tiesTab, year: yearTab }[state.tab](state);
     el.replaceChildren(...[
-      portraitFigure(data, p.id),
-      h("h2", null, p.name),
-      p.names.length > 0 && h("p", { class: "meta" }, p.names.map((n) => `${n.name}（${n.kind}）`).join("、")),
-      h("p", { class: "meta" }, span
-        ? `年の分かる記録：${span.first}〜${span.last}年` + (span.death ? `　没年：${span.death.year}年（${span.death.event}）` : "　没年：年の分かる記事が無い")
-        : "年の分かる記録が無い"),
-      !p.surveyed && h("p", { class: "meta" }, "この人の伝は、まだ調べていない。"),
-      p.note && h("p", { class: "meta" }, p.note),
-      h("div", { class: "segment", role: "tablist" }, TABS.map(([id, title]) =>
+      pairing ? h("h2", null, p.name) : profile(p),   // 二人の間を見るときは、根拠に場所をゆずる
+      h("div", { class: "segment", role: "tablist" }, tabs.map(([id, title]) =>
         h("button", { type: "button", role: "tab", "aria-selected": String(state.tab === id), onclick: () => store.set({ tab: id }) }, title))),
       content,
       h("p", { class: "credit" }, data.sources.map((x) =>

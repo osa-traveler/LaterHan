@@ -9,6 +9,7 @@ const ROW = 22, LEFT = 96, RIGHT = 20, HEAD = 26;
 export default {
   id: "spans",
   title: "人の年表",
+  yearMode: "at",
   create(el, { data, store }) {
     const people = data.persons.filter((p) => p.span)
       .sort((a, b) => a.span.first - b.span.first || a.span.last - b.span.last);
@@ -51,7 +52,7 @@ export default {
             death && s("path", { class: "death", d: `M${x(death.year) - 4} ${y - 4}l8 8m0 -8l-8 8` }));
         }));
       const axis = s("svg", { class: "axis", width, height: HEAD, "aria-hidden": "true" }, lines(HEAD),
-        decades.map((y) => s("text", { x: x(y), y: 16, style: "paint-order:stroke;stroke:var(--surface);stroke-width:5px" }, y)));
+        decades.map((y) => s("text", { x: x(y), y: 16, style: "paint-order:stroke;stroke:var(--bg);stroke-width:5px" }, y)));
       const top = box.scrollTop;
       box.replaceChildren(axis, body);
       box.scrollTop = top;

@@ -27,7 +27,8 @@ async function start() {
       year: (v) => Number.isInteger(v) && v >= data.firstYear && v <= data.lastYear,
       tab: (v) => ["events", "ties", "year"].includes(v),
     });
-  const app = { data, store };
+  // 年の意味（その年まで／その年に）は、開いているビューが決める
+  const app = { data, store, yearMode: () => VIEWS.find((v) => v.id === store.get().view).yearMode ?? "at" };
 
   // ビューの切り替え
   const tabs = new Map(VIEWS.map((v) => [v.id, h("button", { type: "button", role: "tab", onclick: () => store.set({ view: v.id }) }, v.title)]));
@@ -77,7 +78,8 @@ async function start() {
     showYear(state);
     // 横の欄は、出す中身が変わるときだけ作り直す（開いた根拠を閉じない）
     const same = before && ["person", "pair", "tab"].every((k) => before[k] === state[k]);
-    if (same && (before.year === state.year || state.tab === "ties")) return;
+    if (same && before.year === state.year && before.view === state.view) return;
+    if (same && state.pair && state.tab === "ties") return;   // 二人の間の記録は、年で変わらない
     showPanel(state);
     if (!same) $("panel").scrollTop = 0;
   };

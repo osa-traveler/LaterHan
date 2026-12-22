@@ -1,18 +1,19 @@
 // 肖像（想像図）。AI が描いた絵で、史料ではない。どこに出すときも、そう分かるようにする。
 
 import { h, s } from "./dom.js";
+import { firstChar } from "./data.js";
 
 export const PORTRAIT_LABEL = "想像図（AI生成）";
 
-// 横の欄に置く絵。押すと、大きな絵と作り方を出す。
+// 横の欄に置く絵。押すと、大きな絵と作り方を出す。絵の無い人は、名の一字目。絵ではないので、断りは付けない。
 export function portraitFigure(data, id) {
   const p = data.portrait(id);
-  if (!p) return null;
   const name = data.name(id);
+  if (!p) return h("div", { class: "portrait initial", "aria-hidden": "true" }, firstChar(name));
   return h("figure", { class: "portrait" },
     h("button", { type: "button", "aria-label": `${name}の想像図を大きく見る`, onclick: () => openPortrait(data, id) },
       h("img", { src: p.src, alt: `${name}の想像図（${p.style}）` })),
-    h("figcaption", null, PORTRAIT_LABEL));
+    h("figcaption", null, PORTRAIT_LABEL.split(/(?=（)/).map((part) => h("span", null, part))));
 }
 
 export function openPortrait(data, id) {
@@ -46,6 +47,12 @@ export const portraitThumb = (data, id) => {
   const p = data.portrait(id);
   return p ? h("div", { class: "thumb" }, h("img", { src: p.src, alt: "" }), h("span", null, PORTRAIT_LABEL)) : null;
 };
+
+// 丸い顔。絵の無い人は、名の一字目。絵のある人を出すところには、PORTRAIT_LABEL を添える
+export const avatar = (data, id, size) =>
+  s("svg", { class: "avatar", width: size, height: size, viewBox: "-32 -32 64 64", "aria-hidden": "true" },
+    s("circle", { r: 31 }),
+    portraitCircle(data, id, 30.5) ?? s("text", { y: 10 }, firstChar(data.name(id))));
 
 // 関係図の丸の中に入れる顔。face は [横の中心, 縦の中心, 半径]（README を参照）
 let count = 0;

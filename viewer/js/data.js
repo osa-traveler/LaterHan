@@ -2,6 +2,13 @@
 
 export const UNGROUPED = "そのほか";
 
+const MARKS = {
+  "血縁・婚姻": "血", "師弟・交友": "師", "登用": "登", "評価・言論": "評",
+  "救済・庇護": "救", "協力・従属": "協", "対立・処罰": "対", [UNGROUPED]: "他",
+};
+
+export const firstChar = (text) => [...text][0] ?? "";
+
 export function indexData(raw) {
   const persons = new Map(raw.persons.map((p) => [p.id, p]));
   const events = new Map(raw.events.map((e) => [e.id, e]));
@@ -47,6 +54,14 @@ export function indexData(raw) {
     appearances: (id) => appears.get(id) ?? [],
     eventsIn: (year) => byYear.get(year) ?? [],
     tiesOf: (id) => ties.get(id) ?? new Map(),
+    mark: (group) => MARKS[group] ?? firstChar(group),
+    // 代表の分類。記録の多いもの。同じ数なら、分類の順で先のもの。「そのほか」は、それしか無いときだけ
+    mainGroup: (list) => {
+      const count = new Map();
+      for (const t of list) count.set(t.group, (count.get(t.group) ?? 0) + 1);
+      const known = groups.filter((g) => g !== UNGROUPED && count.has(g));
+      return known.length ? known.reduce((best, g) => (count.get(g) > count.get(best) ? g : best)) : UNGROUPED;
+    },
     color: (group) => colors.get(group) ?? "var(--g0)",
     erasIn: (year) => raw.eras.filter((a) => a.start <= year && year <= a.end)
       .map((a) => a.name + (year === a.start ? "元" : year - a.start + 1) + "年"),

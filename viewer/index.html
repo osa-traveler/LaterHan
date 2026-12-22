@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LaterHan ビューワ</title>
+<title>後漢書 人物 — LaterHan</title>
 <link rel="stylesheet" href="style.css">
 <script type="module" src="js/main.js"></script>
 </head>
 <body>
 <header>
-  <h1>LaterHan</h1>
+  <h1>後漢書 人物</h1>
   <nav id="tabs" role="tablist" aria-label="ビュー"></nav>
   <form id="search" role="search">
-    <input id="q" type="search" list="people" placeholder="人物をさがす（名・字）" aria-label="人物をさがす" autocomplete="off">
+    <label for="q">人物をさがす</label>
+    <input id="q" type="search" list="people" placeholder="名・字・別名" autocomplete="off">
     <datalist id="people"></datalist>
   </form>
 </header>
