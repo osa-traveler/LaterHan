@@ -473,6 +473,19 @@ class DatabaseTest(unittest.TestCase):
         # 何顒は、挙げる側ではなく評する側に出る
         self.assertIn("荀彧", self.run_cli("timeline", "何顒", "--brief"))
 
+    def test_dong_zhuo(self):
+        # 少府の徴には就かず、幷州牧の任命は辞退と数えない
+        self.assertEqual(cli.outcome(self.con, "dgz-e20"), "辞退")
+        self.assertNotEqual(cli.outcome(self.con, "dgz-e22"), "辞退")
+        # 董卓は、用いた側として出る
+        out = self.run_cli("patrons", "董卓", "--brief")
+        for name in ("荀爽", "韓馥", "劉岱", "何顒"):
+            self.assertIn(name, out)
+        # 同姓同名：司空の張濟と、董卓の部曲の張濟は別の人
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM persons WHERE name = '張濟'").fetchone()[0], 2)
+        # 伍瓊と伍孚は、決めずに別の人のまま置く
+        self.assertIn("dgz-q01", self.run_cli("notes", "伍孚", "--brief"))
+
     def test_note_at_end_of_biography_belongs_to_it(self):
         # 伝の末の字に付く注は、次の伝の見出しの位置と重なるが、前の伝のもの
         p = {"id": "x", "layer": "注", "quote": "君公明易為郎"}
