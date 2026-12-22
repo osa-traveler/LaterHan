@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 108, "juan_common": "78", "biography": "單超傳"},
+ "passages": [
+  {"id": "su-p01", "layer": "本文", "quote": "單超河南人徐璜下邳良城人具瑗魏郡元城人左悺河南平隂人唐衡潁川郾人也"},
+  {"id": "su-p02", "layer": "本文", "quote": "桓帝初超璜瑗為中常侍悺衡為小黄門史"},
+  {"id": "su-p03", "layer": "本文", "quote": "延熹二年皇后崩帝因如厠獨呼衡問左右與外舍不相得者皆誰乎"},
+  {"id": "su-p04", "layer": "本文", "quote": "衡對曰單超左悺前詣河南尹不疑禮敬小簡不疑收其兄弟送洛陽獄二人詣門謝乃得解"},
+  {"id": "su-p05", "layer": "本文", "quote": "於是帝呼超悺入室謂曰梁將軍兄弟專固國朝迫脅外内公卿以下從其風㫖今欲誅之於常侍意何如"},
+  {"id": "su-p06", "layer": "本文", "quote": "遂定其議帝齧超臂出血為盟於是詔收冀及宗親黨與悉誅之"},
+  {"id": "su-p07", "layer": "本文", "quote": "封超新豐侯二萬戸"},
+  {"id": "su-p08", "layer": "本文", "quote": "五人同日封故世謂之五侯"},
+  {"id": "su-p09", "layer": "本文", "quote": "自是權歸宦官朝廷日亂矣"},
+  {"id": "su-p10", "layer": "本文", "quote": "超疾病帝遣使者就拜車騎將軍明年薨"},
+  {"id": "su-p11", "layer": "本文", "quote": "兄弟姻戚皆宰州臨郡辜較百姓與盗賊無異"},
+  {"id": "su-p12", "layer": "本文", "quote": "超弟安為河東太守弟子匡為濟陰太守"},
+  {"id": "su-p13", "layer": "本文", "quote": "明年司隸校尉韓演因奏悺罪惡及其兄太僕南鄉侯稱請託州郡聚歛為姦賔客放縱侵犯吏民悺稱皆自殺"},
+  {"id": "su-p14", "layer": "本文", "quote": "超及璜衡襲封者並降為鄉侯"}
+ ],
+ "events": [
+  {"id": "su-e01", "person": "shan-chao", "kind": "出自", "layer": "本文", "summary": "河南の人。徐璜・具瑗・左悺・唐衡と合わせて書かれる。", "note": "字は書かれていない。五人の本貫を並べて始まる。", "evidence": ["su-p01"]},
+  {"id": "su-e02", "person": "shan-chao", "kind": "任命", "office": "中常侍", "date_original": "桓帝初", "layer": "本文", "summary": "桓帝の初め、超・璜・瑗は中常侍、悺・衡は小黄門史となった。", "evidence": ["su-p02"]},
+  {"id": "su-e03", "person": "shan-chao", "kind": "人物評", "date_original": "延熹二年", "layer": "本文", "summary": "皇后が崩じ、帝は厠で唐衡だけを呼び、外舎（梁氏）と仲の悪い者はだれかと問うた。衡は、單超と左悺が河南尹の不疑に礼を欠いたとして兄弟を獄に送られたことを挙げた。", "note": "帝が謀の相手を選ぶ基準が、梁氏との私怨として書かれる。唐衡が單超・左悺を名指しした。", "participants": [{"role": "問うた者", "name": "帝"}, {"role": "怨みの相手", "name": "不疑", "person": "liang-buyi"}], "evidence": ["su-p03", "su-p04"], "links": [{"to": "su-e04", "kind": "経路"}]},
+  {"id": "su-e04", "person": "shan-chao", "kind": "事績", "layer": "本文", "summary": "帝は超・悺を室に呼び、梁氏を誅したいと言った。超らは「国の姦賊で、誅すべきこと久しい」と答えた。五人で議を定め、帝は超の臂を噛んで血を出し、盟とした。詔で冀と宗親・党与を捕らえ、ことごとく誅した。", "participants": [{"role": "誅された者", "name": "冀", "person": "liang-ji"}], "date_reading": {"era": "延熹", "year": 2, "certainty": "文脈", "reason": "「延熹二年」の記事の続き。"}, "evidence": ["su-p05", "su-p06"], "links": [{"to": "su-e05", "kind": "作用"}]},
+  {"id": "su-e05", "person": "shan-chao", "kind": "封爵", "office": "新豐侯", "count_original": "五侯", "layer": "本文", "summary": "超は新豐侯に封じられた。二万戸。五人が同じ日に封じられ、世に五侯と呼んだ。", "evidence": ["su-p07", "su-p08"]},
+  {"id": "su-e06", "person": "shan-chao", "kind": "評価", "layer": "本文", "summary": "これより権は宦官に帰し、朝廷は日ごとに乱れた。", "note": "伝の地の文。", "evidence": ["su-p09"]},
+  {"id": "su-e07", "person": "shan-chao", "kind": "死", "office": "車騎將軍", "layer": "本文", "summary": "病むと、帝は使者を遣わして邸で車騎將軍に拝した。翌年、薨じた。", "note": "宦者が車騎將軍に拝された。", "evidence": ["su-p10"]},
+  {"id": "su-e08", "person": "shan-chao", "kind": "専権", "layer": "本文", "summary": "兄弟・姻戚はみな州郡を治め、百姓を搾り、盗賊と変わらなかった。超の弟の安は河東太守、弟の子の匡は濟陰太守。", "note": "宦者の親族が太守になる記事。匡の続柄は、ここでは「弟子」（弟の子）。楊秉伝は「弟」、第五種伝は「兄子」（yb-q04）。", "participants": [{"role": "弟の子", "name": "匡", "person": "shan-kuang"}], "evidence": ["su-p11", "su-p12"]},
+  {"id": "su-e09", "person": "shan-chao", "kind": "処罰", "date_original": "明年", "layer": "本文", "summary": "司隸校尉の韓演が、左悺とその兄の太僕・南鄉侯の稱が、州郡に請託し、集めて姦をなしたと奏した。悺と稱は自殺した。超・璜・衡の封を継いだ者は、鄉侯に降された。", "note": "請託（州郡への人事の頼み）が罪として挙げられる。", "date_reading": {"era": "延熹", "year": 8, "certainty": "文脈", "reason": "「七年衡卒」の「明年」。"}, "evidence": ["su-p13", "su-p14"]}
+ ],
+ "surveys": [
+  {"person": "shan-chao", "topic": "孝廉", "status": "該当なし", "note": "單超伝を終わりまで読んだ。宦者で、郡国の推薦の経路に乗らない。四侯の邸宅・姬妾、徐宣と黄浮の事件は入れていない。"}
+ ]
+}

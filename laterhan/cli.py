@@ -301,6 +301,40 @@ def cmd_kinds(con, args) -> None:
     print("\n%d 種類、%d 件" % (len(rows), sum(r["n"] for r in rows)))
 
 
+def cmd_edicts(con, args) -> None:
+    """推薦を命じる詔（詔命で科目のあるもの）と、制度の記事を、年の順に並べる。"""
+    rows = con.execute(
+        "SELECT e.*, p.name AS person_name, r.name AS era_name, r.start_year + COALESCE(e.era_year, 1) - 1 AS west "
+        "FROM events e JOIN persons p ON p.id = e.person_id LEFT JOIN eras r ON r.id = e.era_id "
+        "WHERE e.kind = '制度' OR (e.kind = '詔命' AND e.category IS NOT NULL) "
+        "ORDER BY west IS NULL, west, e.rowid").fetchall()
+    if args.word:
+        rows = [e for e in rows if args.word in (e["category"] or "") or args.word in e["summary"]]
+        if not rows:
+            raise SystemExit("当てはまる記事が無い: %s" % args.word)
+    print("# 推薦を命じる詔と、選挙の制度の記事" + ("（%s）" % args.word if args.word else ""))
+    print("年の順。同じ年の中は、記録の順（紀の中での順）。西暦は年号の一覧（eras）から引いたもので、原文には無い。"
+          "年の終わりの月は、西暦では翌年に入ることがある。\n")
+    for e in rows:
+        if e["west"] and e["era_year"]:
+            when = "西暦%d年 %s%s年" % (e["west"], e["era_name"], "元" if e["era_year"] == 1 else e["era_year"])
+        elif e["era_id"]:
+            when = db.western(con.execute("SELECT * FROM eras WHERE id = ?", (e["era_id"],)).fetchone(), None)
+        else:
+            when = "年不明"
+        print("%s %s %s %s（%s） %s" % (when, e["date_original"] or "", e["person_name"], e["kind"], e["category"] or "-", e["id"]))
+        print("    " + e["summary"])
+        if args.full:
+            if e["note"]:
+                print("    注記：" + e["note"])
+            for p in evidence_rows(con, "event_evidence", "event_id", e["id"]):
+                print("    根拠 " + passage_line(p))
+    by = {}
+    for e in rows:
+        by[e["kind"]] = by.get(e["kind"], 0) + 1
+    print("\n%d 件（%s）" % (len(rows), "、".join("%s %d" % kv for kv in sorted(by.items()))))
+
+
 def cmd_evidence(con, args) -> None:
     e = con.execute("SELECT * FROM events WHERE id = ?", (args.event,)).fetchone()
     if not e:
@@ -412,6 +446,9 @@ def main(argv=None) -> int:
     p.add_argument("--done", action="store_true", help="照合済みのものを出す")
     p = sub.add_parser("kinds", help="出来事の種類と分類")
     p.add_argument("name", nargs="?")
+    p = sub.add_parser("edicts", help="推薦を命じる詔と、選挙の制度の年表")
+    p.add_argument("word", nargs="?", help="科目か、要約に含まれる語")
+    p.add_argument("--full", action="store_true", help="注記と根拠の原文を出す")
     args = parser.parse_args(argv)
 
     try:
@@ -431,7 +468,7 @@ def main(argv=None) -> int:
                 print("  保護: " + line)
             return 0
         con = db.connect(args.db)
-        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "check": cmd_check}[args.command](con, args)
+        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "check": cmd_check, "edicts": cmd_edicts}[args.command](con, args)
     except db.DataError as e:
         print("エラー: %s" % e, file=sys.stderr)
         return 1

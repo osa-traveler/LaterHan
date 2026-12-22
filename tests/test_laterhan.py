@@ -369,6 +369,20 @@ class DatabaseTest(unittest.TestCase):
         self.assertIn("[ ] ct-a01", self.run_cli("check", "曹騰"))
         self.assertRegex(self.run_cli("check", "108"), r"未照合 \d+ 件")
 
+    def test_edicts_are_in_year_order(self):
+        out = self.run_cli("edicts")
+        years = [int(m) for m in __import__("re").findall(r"^西暦(\d+)年", out, flags=8)]
+        n = self.con.execute("SELECT COUNT(*) FROM events WHERE kind = '制度' "
+                             "OR (kind = '詔命' AND category IS NOT NULL)").fetchone()[0]
+        self.assertEqual(len(years), n)
+        self.assertEqual(years, sorted(years))
+        # 順帝の陽嘉元年の、孝廉の年齢の限りは西暦132年
+        self.assertRegex(out, r"西暦132年 陽嘉元年 辛夘 順帝 制度（孝廉） ed-e\d+")
+        # 科目で絞れる。根拠は --full で出す
+        only = self.run_cli("edicts", "孝廉", "--full")
+        self.assertIn("緣邊郡口十萬以上歲舉孝廉一人", only)
+        self.assertNotIn("鴻都門", only)
+
     def test_eunuchs_and_recluse(self):
         # 蔡倫は、清河孝王慶傳に取り調べの役で出る
         m = self.con.execute("SELECT p.juan, p.biography FROM mentions m JOIN passages p ON p.id = m.passage_id "

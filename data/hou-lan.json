@@ -1,0 +1,33 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 108, "juan_common": "78", "biography": "侯覽傳"},
+ "passages": [
+  {"id": "hl-p01", "layer": "本文", "quote": "侯覽者山陽防東人桓帝初為中常侍以佞猾進倚埶貪放受納貨遺以巨萬計"},
+  {"id": "hl-p02", "layer": "本文", "quote": "延熹中連嵗征伐府帑空虛乃假百官奉祿王侯租税覽亦上縑五千匹賜爵關内侯"},
+  {"id": "hl-p03", "layer": "本文", "quote": "又託以與議誅梁冀功進封高鄉侯"},
+  {"id": "hl-p04", "layer": "本文", "quote": "覽兄參為益州刺史民有豐富者輒誣以大逆皆誅滅之没入財物前後累億計太尉楊秉奏參檻車徴於道自殺"},
+  {"id": "hl-p05", "layer": "本文", "quote": "覽坐免旋復復官"},
+  {"id": "hl-p06", "layer": "本文", "quote": "建寧二年喪母還家大起塋冢督郵張儉因舉奏覽貪侈奢縱"},
+  {"id": "hl-p07", "layer": "本文", "quote": "而覽伺候遮𢧵章竟不上"},
+  {"id": "hl-p08", "layer": "本文", "quote": "覽遂誣儉為鉤黨及故長樂少府李膺太僕杜密等皆夷滅之"},
+  {"id": "hl-p09", "layer": "本文", "quote": "遂代曹節領長樂太僕"},
+  {"id": "hl-p10", "layer": "本文", "quote": "熹平元年有司舉奏覽專權驕奢䇿收印綬自殺阿黨者皆免"}
+ ],
+ "events": [
+  {"id": "hl-e01", "person": "hou-lan", "kind": "出自", "layer": "本文", "summary": "山陽防東の人。", "note": "字は書かれていない。", "evidence": ["hl-p01"]},
+  {"id": "hl-e02", "person": "hou-lan", "kind": "任命", "office": "中常侍", "date_original": "桓帝初", "layer": "本文", "summary": "桓帝の初め中常侍となった。佞猾によって進み、勢いを頼んで貪り、受けた賂は巨万を数えた。", "note": "進んだ理由が「以佞猾進」と書かれる。", "evidence": ["hl-p01"]},
+  {"id": "hl-e03", "person": "hou-lan", "kind": "封爵", "office": "關内侯", "date_original": "延熹中", "layer": "本文", "summary": "府庫が空しく、百官の俸と王侯の租税を借りたとき、縑五千匹を上って關内侯の爵を賜った。", "note": "献上で爵を得た記事。", "evidence": ["hl-p02"]},
+  {"id": "hl-e04", "person": "hou-lan", "kind": "封爵", "office": "高鄉侯", "layer": "本文", "summary": "梁冀を誅す議に与ったという功にかこつけて、高鄉侯に進められた。", "note": "「託以」。功を偽ったと書く。", "evidence": ["hl-p03"]},
+  {"id": "hl-e05", "person": "hou-lan", "kind": "免職", "layer": "本文", "summary": "兄の參が益州刺史で、富む民を大逆と誣いて滅ぼし、財を没した。太尉の楊秉が參を奏し、檻車で徴され、道で自殺した。覽は坐して免じられたが、すぐに官に復した。", "note": "楊秉伝の同じ事件（yb-e32〜e35）。侯覽伝は參を「兄」、楊秉伝は「弟」と書く（hl-q01）。", "participants": [{"role": "兄", "name": "參", "person": "hou-can"}, {"role": "奏した者", "name": "楊秉", "person": "yang-bing"}], "evidence": ["hl-p04", "hl-p05"]},
+  {"id": "hl-e06", "person": "hou-lan", "kind": "弾劾", "date_original": "建寧二年", "layer": "本文", "summary": "母の喪で家に帰り、大きな墓を起こした。督郵の張儉が、覽の貪りと奢りを挙げて奏した。覽はうかがって遮り、章は上らなかった。", "participants": [{"role": "奏した者", "name": "張儉", "person": "zhang-jian"}], "date_reading": {"era": "建寜", "year": 2, "certainty": "文脈", "reason": "原文は「建寧二年」。年号の一覧は底本の本紀の字（建寜）で持つ。"}, "evidence": ["hl-p06", "hl-p07"], "links": [{"to": "hl-e07", "kind": "作用"}]},
+  {"id": "hl-e07", "person": "hou-lan", "kind": "誣告", "layer": "本文", "summary": "覽は儉を鉤党と誣い、故の長樂少府の李膺、太僕の杜密らとともに、みな滅ぼした。", "note": "李膺の死（ly）を、侯覽の側の伝が、張儉への誣告から起こったと書く。", "participants": [{"role": "誣いられた者", "name": "儉", "person": "zhang-jian"}, {"role": "殺された者", "name": "李膺", "person": "li-ying"}], "evidence": ["hl-p08"]},
+  {"id": "hl-e08", "person": "hou-lan", "kind": "昇進", "office": "長樂太僕", "layer": "本文", "summary": "曹節に代わって長樂太僕を領した。", "participants": [{"role": "前任", "name": "曹節", "person": "cao-jie"}], "evidence": ["hl-p09"]},
+  {"id": "hl-e09", "person": "hou-lan", "kind": "死", "date_original": "熹平元年", "layer": "本文", "summary": "有司が、覽の専権と驕奢を挙げて奏した。策で印綬を収められ、自殺した。阿党の者はみな免じられた。", "evidence": ["hl-p10"]}
+ ],
+ "notes": [
+  {"id": "hl-q01", "kind": "未解決点", "person": "hou-lan", "title": "侯參は侯覽の兄か弟か", "detail": "侯覽伝は「覽兄參為益州刺史」、楊秉伝は「中常侍侯覽弟參為益州刺史」。同じ巻の單超伝でも、匡の続柄が三つの伝で合わない（yb-q04）。底本のまま置いた。", "author": "AI", "status": "未着手", "next_step": "影印で字を確かめる。ほかの版と見比べる。", "date": "2026-12-22", "events": ["hl-e05"], "evidence": ["hl-p04"]}
+ ],
+ "surveys": [
+  {"person": "hou-lan", "topic": "孝廉", "status": "該当なし", "note": "侯覽伝を終わりまで読んだ。宦者で、郡国の推薦の経路に乗らない。滕延の事件、張儉の奏の細目は入れていない。"}
+ ]
+}

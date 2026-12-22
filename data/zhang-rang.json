@@ -1,0 +1,40 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 108, "juan_common": "78", "biography": "張譲傳"},
+ "passages": [
+  {"id": "zr-p01", "layer": "本文", "quote": "張譲者潁川人趙忠者安平人也少皆給事省中桓帝時為小黄門"},
+  {"id": "zr-p02", "layer": "本文", "quote": "靈帝時譲忠並遷中常侍封列侯與曹節王甫等相為表裏"},
+  {"id": "zr-p03", "layer": "本文", "quote": "扶風人孟佗資産饒贍與奴朋結傾竭饋問無所遺愛"},
+  {"id": "zr-p04", "layer": "本文", "quote": "佗分以遺譲譲大喜遂以佗為涼州刺史"},
+  {"id": "zr-p05", "layer": "本文", "quote": "是時譲忠及夏惲郭勝孫璋畢嵐栗嵩叚珪高望張恭韓悝宋典十二人皆為中常侍封侯貴寵父兄子弟布列州郡所在貪殘為人蠧害"},
+  {"id": "zr-p06", "layer": "本文", "quote": "宜斬十常侍縣頭南郊以謝百姓"},
+  {"id": "zr-p07", "layer": "本文", "quote": "御史承譲等㫖遂誣奏鈞學黄巾道收掠死獄中"},
+  {"id": "zr-p08", "layer": "本文", "quote": "刺史二千石及茂才孝亷遷除皆責助軍修宫錢大郡至二三千萬餘各有差當之官者皆先至西園諧價然後得去"},
+  {"id": "zr-p09", "layer": "本文", "quote": "時鉅鹿太守河内司馬直新除以有清名減責三百萬"},
+  {"id": "zr-p10", "layer": "本文", "quote": "常云張常侍是我父趙常侍是我母"},
+  {"id": "zr-p11", "layer": "本文", "quote": "又使掖庭令畢嵐鑄銅人四列於蒼龍𤣥武闕"},
+  {"id": "zr-p12", "layer": "本文", "quote": "又作翻車渴烏施於橋西用灑南北郊路以省百姓灑道之費"},
+  {"id": "zr-p13", "layer": "本文", "quote": "識者竊言侈虐已甚形象兆見"},
+  {"id": "zr-p14", "layer": "本文", "quote": "六年帝崩中軍校尉袁紹説大將軍何進令誅中官以悦天下謀泄譲忠等因進入省遂共殺進"},
+  {"id": "zr-p15", "layer": "本文", "quote": "譲等數十人劫質天子走河上追急譲等悲哭辭曰臣等殄滅天下亂矣惟陛下自愛皆投河而死"}
+ ],
+ "events": [
+  {"id": "zr-e01", "person": "zhang-rang", "kind": "出自", "layer": "本文", "summary": "潁川の人。安平の趙忠と合わせて書かれる。", "note": "字は書かれていない。", "participants": [{"role": "合わせて書かれる者", "name": "趙忠", "person": "zhao-zhong"}], "evidence": ["zr-p01"]},
+  {"id": "zr-e02", "person": "zhang-rang", "kind": "出仕", "office": "小黄門", "date_original": "桓帝時", "layer": "本文", "summary": "若いときから省中に給事し、桓帝のとき小黄門となった。", "evidence": ["zr-p01"], "links": [{"to": "zr-e03", "kind": "経路"}]},
+  {"id": "zr-e03", "person": "zhang-rang", "kind": "昇進", "office": "中常侍", "date_original": "靈帝時", "layer": "本文", "summary": "靈帝のとき、譲・忠はともに中常侍に遷り、列侯に封じられ、曹節・王甫らと表裏をなした。", "participants": [{"role": "結んだ者", "name": "曹節", "person": "cao-jie"}, {"role": "結んだ者", "name": "王甫", "person": "wang-fu"}], "evidence": ["zr-p02"]},
+  {"id": "zr-e04", "person": "zhang-rang", "kind": "収賄", "layer": "本文", "summary": "扶風の孟佗が、譲の家事を任された奴に取り入り、奴に路で拝させて、譲と親しいと賓客に思わせた。賓客が争って贈った珍玩を譲に分け、譲は喜んで、佗を涼州刺史とした。", "note": "賂で刺史になった記事。推薦・選挙の語は出ない。「以佗為涼州刺史」と、譲が任じたように書く。", "participants": [{"role": "刺史になった者", "name": "孟佗"}], "evidence": ["zr-p03", "zr-p04"]},
+  {"id": "zr-e05", "person": "zhang-rang", "kind": "専権", "count_original": "十二人", "layer": "本文", "summary": "譲・忠ら十二人がみな中常侍で侯に封じられ、父兄・子弟は州郡に並び、任地で貪って害をなした。", "note": "伝は十二人を挙げ、張鈞の上書は「十常侍」と呼ぶ。", "participants": [{"role": "その一人", "name": "畢嵐", "person": "bi-lan"}], "evidence": ["zr-p05"]},
+  {"id": "zr-e06", "person": "zhang-rang", "kind": "誣告", "layer": "本文", "summary": "郎中の張鈞が、十常侍を斬って百姓に謝すよう上書した。御史は譲らの意を受け、鈞が黄巾の道を学んだと誣いて奏し、鈞は獄で死んだ。", "participants": [{"role": "誣いられた者", "name": "鈞"}], "evidence": ["zr-p06", "zr-p07"]},
+  {"id": "zr-e07", "person": "zhang-rang", "kind": "収賄", "category": "孝廉", "layer": "本文", "summary": "刺史・二千石と、茂才・孝廉の遷除には、みな軍を助け宮を修める銭を求めた。大郡は二、三千万に至った。官に赴く者は、まず西園で値を取り決めてから行った。", "note": "茂才・孝廉で官に就くときに銭を求めた記事。科目は「茂才孝亷」と並べて書かれる（category は孝廉とした）。司馬直は清名で三百万を減じられ、赴く途中で上書して自殺した。", "evidence": ["zr-p08", "zr-p09"]},
+  {"id": "zr-e08", "person": "zhang-rang", "kind": "評価", "layer": "本文", "summary": "帝は常に「張常侍は我が父、趙常侍は我が母」と言った。", "participants": [{"role": "評価者", "name": "帝"}], "evidence": ["zr-p10"]},
+  {"id": "zr-e09", "person": "bi-lan", "kind": "治績", "layer": "本文", "summary": "掖庭令の畢嵐に、銅人四つを鋳させ、蒼龍・玄武の闕に並べた。また翻車と渴烏を作り、橋の西に置いて南北の郊の路に水をまき、百姓が道に水をまく費えを省いた。", "note": "宦者の技術の記事。蔡倫の紙（cl-e09）と違い、宮室の造営と四出文銭に続けて書かれ、「識者竊言侈虐已甚」と、奢りの例にされる。", "evidence": ["zr-p11", "zr-p12", "zr-p13"]},
+  {"id": "zr-e10", "person": "zhang-rang", "kind": "事績", "date_original": "六年", "layer": "本文", "summary": "帝が崩じ、中軍校尉の袁紹が大將軍の何進に宦官を誅すよう説いた。謀が漏れ、譲・忠らは進が省に入ったところを殺した。", "participants": [{"role": "殺された者", "name": "何進", "person": "he-jin"}], "date_reading": {"era": "中平", "year": 6, "certainty": "文脈", "reason": "中平の記事に続く「六年」。靈帝の崩の年。"}, "evidence": ["zr-p14"], "links": [{"to": "zr-e11", "kind": "作用"}]},
+  {"id": "zr-e11", "person": "zhang-rang", "kind": "死", "layer": "本文", "summary": "譲ら数十人は天子を人質にして河のほとりに走り、追い詰められ、「臣らが滅びれば天下は乱れます。陛下、ご自愛を」と泣いて辞し、みな河に身を投げて死んだ。", "date_reading": {"era": "中平", "year": 6, "certainty": "文脈", "reason": "何進を殺した記事に続く。"}, "evidence": ["zr-p15"]}
+ ],
+ "notes": [
+  {"id": "zr-q01", "kind": "考察", "person": "zhang-rang", "persons": ["cao-song"], "title": "孝廉・茂才の官に、値が付く", "detail": "張譲伝は「刺史二千石及茂才孝亷遷除皆責助軍修宫錢…當之官者皆先至西園諧價然後得去」と書く。推薦で選ばれた者が官に就くときに、銭を求められた。曹騰伝の末で、養子の嵩が「輸西園錢一億萬故位至太尉」（ct-e18）。章帝紀の詔は数と質を嘆き（th-q04）、ここでは値が付く。推薦の制度の終わりのほうの姿として並べられる。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["zr-e07"], "evidence": ["zr-p08"]}
+ ],
+ "surveys": [
+  {"person": "zhang-rang", "topic": "孝廉", "status": "該当なし", "note": "張譲伝を終わりまで読んだ。宦者で、郡国の推薦の経路に乗らない。修宮の材木、萬金堂、四出文銭、張鈞の上書の全体は入れていない。趙忠は合わせて書かれるところだけ。"}
+ ]
+}

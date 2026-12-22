@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 108, "juan_common": "78", "biography": "曹節傳"},
+ "passages": [
+  {"id": "cj-p01", "layer": "本文", "quote": "曹節字漢豐南陽新野人也其本魏郡人世吏二千石"},
+  {"id": "cj-p02", "layer": "本文", "quote": "順帝初以西園騎遷小黄門"},
+  {"id": "cj-p03", "layer": "本文", "quote": "桓帝時遷中常侍奉車都尉"},
+  {"id": "cj-p04", "layer": "本文", "quote": "建寧元年持節將中黄門虎賁羽林千人北迎靈帝陪乗入宫及即位以定䇿封長安鄉侯六百户"},
+  {"id": "cj-p05", "layer": "本文", "quote": "時竇太后臨朝后父大將軍武與太傅陳蕃謀誅中官節與長樂五官史朱瑀從官史共普張亮中黄門王尊長樂謁者騰是等十七人共矯詔以長樂食監王甫為黄門令將兵誅武蕃等"},
+  {"id": "cj-p06", "layer": "本文", "quote": "節遷長樂衛尉封育陽侯増邑三千戸"},
+  {"id": "cj-p07", "layer": "本文", "quote": "二年節病困詔拜為車騎將軍有頃疾瘳上印綬罷復為中常侍位特進秩中二千石尋轉大長秋"},
+  {"id": "cj-p08", "layer": "本文", "quote": "熹平元年竇太后崩有何人書朱雀闕言天下大亂曹節王甫幽殺太后常侍侯覽多殺黨人公卿皆尸祿無有忠言者"},
+  {"id": "cj-p09", "layer": "本文", "quote": "節遂與王甫等誣奏桓帝弟勃海王悝謀反誅之"},
+  {"id": "cj-p10", "layer": "本文", "quote": "父兄子弟皆為公卿列校牧守令長布滿天下"},
+  {"id": "cj-p11", "layer": "本文", "quote": "州郡牧守承順風㫖辟召選舉釋賢取愚"},
+  {"id": "cj-p12", "layer": "本文", "quote": "章寢不報節遂領尚書令"},
+  {"id": "cj-p13", "layer": "本文", "quote": "四年卒贈車騎將軍"},
+  {"id": "cj-p14", "layer": "本文", "quote": "審忠字公誠宦官誅後辟公府"}
+ ],
+ "events": [
+  {"id": "cj-e01", "person": "cao-jie", "kind": "出自", "layer": "本文", "summary": "字は漢豐。南陽新野の人。もとは魏郡の人で、代々二千石の吏だった。", "note": "宦者列傳の伝で、家の官（世吏二千石）が書かれるのは曹節だけ。", "evidence": ["cj-p01"]},
+  {"id": "cj-e02", "person": "cao-jie", "kind": "任命", "office": "小黄門", "date_original": "順帝初", "layer": "本文", "summary": "順帝の初め、西園の騎から小黄門に遷った。", "note": "梁商伝の「小黄門曹節等用事於中」（ls-e19）と、官と時が合う。", "evidence": ["cj-p02"], "links": [{"to": "cj-e03", "kind": "経路"}]},
+  {"id": "cj-e03", "person": "cao-jie", "kind": "昇進", "office": "中常侍・奉車都尉", "date_original": "桓帝時", "layer": "本文", "summary": "桓帝のとき、中常侍・奉車都尉に遷った。", "evidence": ["cj-p03"]},
+  {"id": "cj-e04", "person": "cao-jie", "kind": "封爵", "office": "長安鄉侯", "date_original": "建寧元年", "layer": "本文", "summary": "節を持ち、中黄門・虎賁・羽林の千人を率いて北に靈帝を迎え、陪乗して宮に入った。即位すると、策を定めた功で長安鄉侯に封じられた。六百戸。", "participants": [{"role": "迎えられた者", "name": "靈帝", "person": "ling-di"}], "date_reading": {"era": "建寜", "year": 1, "certainty": "文脈", "reason": "原文は「建寧元年」。年号の一覧は底本の本紀の字（建寜）で持つ。"}, "evidence": ["cj-p04"]},
+  {"id": "cj-e05", "person": "cao-jie", "kind": "事績", "layer": "本文", "summary": "竇太后が朝に臨み、后の父の大將軍の武と太傅の陳蕃が宦官を誅そうと謀った。節は朱瑀ら十七人と詔を偽り、王甫を黄門令として兵を率いさせ、武・蕃らを誅した。", "note": "伝は「事已具蕃武傳」と、陳蕃・竇武の伝を指す。陳蕃は胡廣の故吏（hg）。", "participants": [{"role": "誅された者", "name": "武", "person": "dou-wu"}, {"role": "誅された者", "name": "陳蕃", "person": "chen-fan"}, {"role": "黄門令とされた者", "name": "王甫", "person": "wang-fu"}], "date_reading": {"era": "建寜", "year": 1, "certainty": "文脈", "reason": "靈帝の即位の年の記事。"}, "evidence": ["cj-p05"], "links": [{"to": "cj-e06", "kind": "作用"}]},
+  {"id": "cj-e06", "person": "cao-jie", "kind": "昇進", "office": "長樂衛尉・育陽侯", "layer": "本文", "summary": "長樂衛尉に遷り、育陽侯に封じられ、三千戸を増された。", "evidence": ["cj-p06"]},
+  {"id": "cj-e07", "person": "cao-jie", "kind": "任命", "office": "車騎將軍・中常侍・大長秋", "date_original": "二年", "layer": "本文", "summary": "病が重くなり、詔で車騎將軍に拝された。やがて癒え、印綬を上って罷め、また中常侍となり、特進・秩中二千石、ついで大長秋に転じた。", "date_reading": {"era": "建寜", "year": 2, "certainty": "文脈", "reason": "建寧元年の記事に続く「二年」。"}, "evidence": ["cj-p07"]},
+  {"id": "cj-e08", "person": "cao-jie", "kind": "批判", "date_original": "熹平元年", "layer": "本文", "summary": "竇太后が崩じると、朱雀闕に「天下大いに乱る。曹節・王甫が太后を幽殺し、常侍の侯覽が多く党人を殺した。公卿はみな禄を食むだけで、忠言する者が無い」と書いた者があった。", "note": "犯人探しと劉猛の左遷は入れていない。", "participants": [{"role": "ともに書かれた者", "name": "王甫", "person": "wang-fu"}, {"role": "ともに書かれた者", "name": "侯覽", "person": "hou-lan"}], "evidence": ["cj-p08"]},
+  {"id": "cj-e09", "person": "cao-jie", "kind": "誣告", "layer": "本文", "summary": "王甫らと、桓帝の弟の勃海王悝が謀反したと誣いて奏し、誅した。", "participants": [{"role": "共同者", "name": "王甫", "person": "wang-fu"}], "evidence": ["cj-p09"]},
+  {"id": "cj-e10", "person": "cao-jie", "kind": "専権", "layer": "本文", "summary": "父兄・子弟はみな公卿・列校・牧守・令長となり、天下に満ちた。", "evidence": ["cj-p10"]},
+  {"id": "cj-e11", "person": "cao-jie", "kind": "批判", "office": "領尚書令", "layer": "本文", "summary": "郎中の審忠が上書して、朱瑀らを除くよう求めた。その中に「州郡の牧守は意を受けて、辟召・選挙で賢を捨てて愚を取る」とある。章は取り上げられなかった。節は尚書令を領した。", "note": "宦者の勢いが、州郡の辟召・選挙を曲げていると訴える文。上書の全体は入れていない。", "participants": [{"role": "上書した者", "name": "審忠"}], "evidence": ["cj-p11", "cj-p12"]},
+  {"id": "cj-e12", "person": "cao-jie", "kind": "死", "date_original": "四年", "layer": "本文", "summary": "卒した。車騎將軍を贈られた。", "date_reading": {"era": "光和", "year": 4, "certainty": "文脈", "reason": "「光和二年」の記事に続く「四年」。"}, "evidence": ["cj-p13"]},
+  {"id": "cj-e13", "person": "shen-zhong", "kind": "辟召", "office": "公府", "layer": "本文", "summary": "審忠は字を公誠。宦官が誅されたのち、公府に辟された。", "note": "宦者を訴えた郎が、宦者の誅のあとで辟された。", "evidence": ["cj-p14"]}
+ ],
+ "surveys": [
+  {"person": "cao-jie", "topic": "孝廉", "status": "該当なし", "note": "曹節伝を終わりまで読んだ。宦者で、郡国の推薦の経路に乗らない。朱雀闕の書の犯人探し、弟の破石、審忠の上書の全体は入れていない。"}
+ ]
+}

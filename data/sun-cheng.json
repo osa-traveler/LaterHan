@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 108, "juan_common": "78", "biography": "孫程傳"},
+ "passages": [
+  {"id": "sc-p01", "layer": "本文", "quote": "孫程字稚卿涿郡新城人也"},
+  {"id": "sc-p02", "layer": "本文", "quote": "安帝時為中黄門給事長樂宫"},
+  {"id": "sc-p03", "layer": "本文", "quote": "遂枉殺太尉楊震廢皇太子為濟隂王"},
+  {"id": "sc-p04", "layer": "本文", "quote": "十月北鄉侯病篤程謂濟隂王謁者長興渠曰王以嫡統本無失徳先帝用讒遂至廢黜若北鄉疾不起共斷江京閻顯事乃可成"},
+  {"id": "sc-p05", "layer": "本文", "quote": "十一月二日程遂與王康等十八人聚謀於西鐘下皆截單衣為誓"},
+  {"id": "sc-p06", "layer": "本文", "quote": "程與王康共就斬京安逹"},
+  {"id": "sc-p07", "layer": "本文", "quote": "於是扶閏起俱於西鐘下迎濟隂王立之是為順帝"},
+  {"id": "sc-p08", "layer": "本文", "quote": "程為謀首康國協同其封程為浮陽侯食邑萬户"},
+  {"id": "sc-p09", "layer": "本文", "quote": "是為十九侯"},
+  {"id": "sc-p10", "layer": "本文", "quote": "遂擢拜程騎都尉"},
+  {"id": "sc-p11", "layer": "本文", "quote": "永建元年程與張賢孟叔馬國等為司𨽻校尉虞詡訟罪懐表上殿呵叱左右帝怒遂免程官因悉遣十九侯就國"},
+  {"id": "sc-p12", "layer": "本文", "quote": "後徙封程為宜城侯程既到國怨恨恚懟封還印綬符䇿亡歸京師徃來山中詔書追求復故爵土賜車馬衣物遣還國"},
+  {"id": "sc-p13", "layer": "本文", "quote": "三年帝念程等功勲悉徴還京師程與王道李元皆拜騎都尉餘悉奉朝請"},
+  {"id": "sc-p14", "layer": "本文", "quote": "陽嘉元年程病甚即拜奉車都尉位特進"},
+  {"id": "sc-p15", "layer": "本文", "quote": "及卒使五官中郎將追贈車騎將軍印綬賜謚剛侯"},
+  {"id": "sc-p16", "layer": "本文", "quote": "程臨終遺言上書以國傳弟美帝許之而分程半封程養子壽為浮陽侯"},
+  {"id": "sc-p17", "layer": "本文", "quote": "四年詔宦官養子悉聽得為後襲封爵定著乎令"},
+  {"id": "sc-a01", "layer": "本文", "juan": "6", "juan_common": "6", "biography": null, "quote": "初聽中官得以養子為後世襲封爵"}
+ ],
+ "events": [
+  {"id": "sc-e01", "person": "sun-cheng", "kind": "出自", "layer": "本文", "summary": "字は稚卿。涿郡新城の人。", "note": "家・父祖は書かれていない。", "evidence": ["sc-p01"]},
+  {"id": "sc-e02", "person": "sun-cheng", "kind": "任命", "office": "中黄門", "date_original": "安帝時", "layer": "本文", "summary": "安帝のとき中黄門となり、長樂宫に給事した。", "evidence": ["sc-p02"], "links": [{"to": "sc-e07", "kind": "経路", "certainty": "文脈"}]},
+  {"id": "sc-e03", "person": "sun-cheng", "kind": "事件", "layer": "本文", "summary": "安帝の末、宦者の江京・樊豐らと外戚の耿寳・閻顯が結び、太尉の楊震をまげて殺し、皇太子を廃して濟隂王とした。", "note": "孫程伝が書く、順帝を立てる前の事情。楊震伝の失脚と死（yz）を、宦者の側の伝が「枉殺」と書く。", "participants": [{"role": "殺された者", "name": "楊震", "person": "yang-zhen"}], "evidence": ["sc-p03"]},
+  {"id": "sc-e04", "person": "sun-cheng", "kind": "進言", "date_original": "十月", "layer": "本文", "summary": "北鄉侯が病むと、濟隂王の謁者長の興渠に、「王は嫡統で徳を失っていない。北鄉が起たなければ、ともに江京・閻顯を断てば事は成る」と言った。", "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "安帝の崩の年の十月。孝順帝紀は延光四年十一月に順帝の即位を書く。"}, "evidence": ["sc-p04"], "links": [{"to": "sc-e05", "kind": "経路"}]},
+  {"id": "sc-e05", "person": "sun-cheng", "kind": "事績", "date_original": "十一月二日", "layer": "本文", "summary": "王康ら十八人と西鐘の下に集まって謀り、単衣を切って誓った。江京・劉安・陳逹を斬り、李閏を脅して従わせ、濟隂王を迎えて立てた。これが順帝である。", "note": "閻顯との戦いの経過は入れていない。", "participants": [{"role": "立てられた者", "name": "順帝", "person": "shun-di"}], "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "同じ年の十一月。"}, "evidence": ["sc-p05", "sc-p06", "sc-p07"], "links": [{"to": "sc-e06", "kind": "作用", "note": "「程為謀首」。"}]},
+  {"id": "sc-e06", "person": "sun-cheng", "kind": "封爵", "office": "浮陽侯", "count_original": "十九侯", "layer": "本文", "summary": "詔で、程は謀の首として浮陽侯に封じられた。食邑は万戸。ともに謀った者と合わせて十九侯という。", "evidence": ["sc-p08", "sc-p09"]},
+  {"id": "sc-e07", "person": "sun-cheng", "kind": "昇進", "office": "騎都尉", "layer": "本文", "summary": "騎都尉に抜擢された。", "evidence": ["sc-p10"]},
+  {"id": "sc-e08", "person": "sun-cheng", "kind": "免職", "date_original": "永建元年", "layer": "本文", "summary": "張賢らと、司𨽻校尉の虞詡のために罪を訟え、表を懐に殿に上って左右を叱った。帝は怒って程の官を免じ、十九侯をみな国に就かせた。", "note": "人のために訟えて免じられた記事。", "participants": [{"role": "救おうとした相手", "name": "虞詡", "person": "yu-xu"}], "evidence": ["sc-p11"]},
+  {"id": "sc-e09", "person": "sun-cheng", "kind": "亡命", "layer": "本文", "summary": "のち宜城侯に徙封された。国に着くと怨み、印綬と符策を封じて返し、京師に逃げ帰って山中を行き来した。詔で探し出され、元の爵土に戻され、国に帰された。", "evidence": ["sc-p12"]},
+  {"id": "sc-e10", "person": "sun-cheng", "kind": "徴召", "office": "騎都尉", "date_original": "三年", "layer": "本文", "summary": "帝は程らの功を思い、みな京師に徴し還した。程は騎都尉に拝された。", "date_reading": {"era": "永建", "year": 3, "certainty": "文脈", "reason": "永建元年の記事に続く「三年」。"}, "evidence": ["sc-p13"]},
+  {"id": "sc-e11", "person": "sun-cheng", "kind": "昇進", "office": "奉車都尉・特進", "date_original": "陽嘉元年", "layer": "本文", "summary": "病が重くなり、奉車都尉に拝され、特進の位とされた。", "evidence": ["sc-p14"]},
+  {"id": "sc-e12", "person": "sun-cheng", "kind": "死", "layer": "本文", "summary": "卒した。車騎將軍の印綬を追贈され、剛侯と謚された。", "note": "年は書かれていない。陽嘉元年の病のあと。", "evidence": ["sc-p15"]},
+  {"id": "sc-e13", "person": "sun-cheng", "kind": "遺命", "layer": "本文", "summary": "臨終に、国を弟の美に伝えるよう上書した。帝は許し、程の封を半ば分けて、養子の壽を浮陽侯とした。", "evidence": ["sc-p16"], "links": [{"to": "sc-e14", "kind": "作用", "certainty": "文脈"}]},
+  {"id": "sc-e14", "person": "sun-cheng", "kind": "制度", "date_original": "四年", "layer": "本文", "summary": "詔で、宦官の養子がみな後嗣となって封爵を襲うことを許し、令に著した。", "note": "宦者の封が、養子に継がれるようになった制度の記事。鄭衆・曹騰・曹節の「養子嗣」の前提になる。", "date_reading": {"era": "陽嘉", "year": 4, "certainty": "文脈", "reason": "陽嘉元年の記事に続く「四年」。孝順帝紀の陽嘉四年二月の条に「初聽中官得以養子為後世襲封爵」（sc-a01）。"}, "evidence": ["sc-p17", "sc-a01"], "category": "宦者の養子"}
+ ],
+ "notes": [
+  {"id": "sc-q01", "kind": "考察", "person": "sun-cheng", "title": "孫程伝は、順帝を立てた一件の記録", "detail": "1524 字の大半が、延光四年十月〜十一月の謀と、十九侯の封の詔、そのあとの十九侯と阿母の宋娥の行状に当てられる。本人の官歴は中黄門、騎都尉、奉車都尉だけ。序が「孫程定立順之功」と書く、その功が伝の芯になっている。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["sc-e05", "sc-e06"], "evidence": ["sc-p08"]}
+ ],
+ "surveys": [
+  {"person": "sun-cheng", "topic": "孝廉", "status": "該当なし", "note": "孫程伝を終わりまで読んだ。宦者で、郡国の推薦の経路に乗らない。閻顯との戦い、封の詔の十九人の名と戸数、十九侯のその後は入れていない。後ろの良賀の記事は別に入れた。"}
+ ]
+}
