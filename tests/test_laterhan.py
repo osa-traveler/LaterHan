@@ -493,6 +493,20 @@ class DatabaseTest(unittest.TestCase):
         self.assertEqual(self.con.execute("SELECT COUNT(*) FROM persons WHERE name = '楊奉'").fetchone()[0], 2)
         self.assertEqual(self.con.execute("SELECT status FROM notes WHERE id = 'dgz-q06'").fetchone()[0], "済み")
 
+    def test_an_shun_period(self):
+        # 100〜150 年ごろ：孝廉に挙げられて就かなかった二人と、行き先の書かれない一人
+        self.assertEqual(cli.outcome(self.con, "zgn-e02"), "辞退")
+        self.assertEqual(cli.outcome(self.con, "zju-e18"), "辞退")
+        self.assertEqual(cli.outcome(self.con, "dqi-e02"), "不明")
+        # 三人の太后は、孝廉の分母に入れない
+        n = self.con.execute("SELECT COUNT(*) FROM surveys WHERE status = '該当なし' AND person_id IN "
+                             "('deng-taihou', 'yan-taihou', 'liang-taihou')").fetchone()[0]
+        self.assertEqual(n, 3)
+        # 周舉伝の「延熹四年」は原文のまま残し、読みだけを延光にする
+        row = self.con.execute("SELECT date_original FROM events WHERE id = 'zju-e02'").fetchone()
+        self.assertEqual(row[0], "延熹四年")
+        self.assertIn("西暦125年", self.run_cli("evidence", "zju-e02"))
+
     def test_note_at_end_of_biography_belongs_to_it(self):
         # 伝の末の字に付く注は、次の伝の見出しの位置と重なるが、前の伝のもの
         p = {"id": "x", "layer": "注", "quote": "君公明易為郎"}

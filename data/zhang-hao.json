@@ -1,0 +1,36 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 86, "juan_common": "56", "biography": "張晧傳（子綱）"},
+ "passages": [
+  {"id": "zho-p01", "layer": "本文", "quote": "張晧字叔明犍為武陽人也六世祖良高帝時為太子少傅封留侯晧少游學京師"},
+  {"id": "zho-p02", "layer": "本文", "quote": "初永元中歸仕州郡辟大將軍鄧騭府五遷尚書僕射職事八年出為彭城相永寧元年徴拜廷尉"},
+  {"id": "zho-p03", "layer": "本文", "quote": "時安帝廢皇太子為濟隂王晧與太常桓焉太僕来歴廷爭之不能得"},
+  {"id": "zho-p04", "layer": "本文", "quote": "昔賊臣江充造構䜛逆至令戾園興兵"},
+  {"id": "zho-p05", "layer": "本文", "quote": "及順帝即位拜晧司空在事多所薦逹天下稱其推士"},
+  {"id": "zho-a01", "layer": "本文", "juan": 6, "juan_common": "6", "biography": null, "quote": "壬寅廷尉張皓為司空"},
+  {"id": "zho-p06", "layer": "本文", "quote": "騰等雖干上犯法所言本欲盡忠正諫如當誅戮天下杜口塞諫爭之源"},
+  {"id": "zho-p07", "layer": "本文", "quote": "帝乃悟減騰死罪一等餘皆司寇"},
+  {"id": "zho-p08", "layer": "本文", "quote": "四年以隂陽不和䇿免"},
+  {"id": "zho-p09", "layer": "本文", "quote": "陽嘉元年復為廷尉其年卒官時年八十三"},
+  {"id": "zho-p10", "layer": "本文", "quote": "子綱綱字文紀少明經學"},
+  {"id": "zho-p11", "layer": "本文", "quote": "時清河趙騰上言災變譏刺朝政章下有司收騰繫考"}
+ ],
+ "events": [
+  {"id": "zho-e01", "person": "zhang-hao", "kind": "出自", "layer": "本文", "summary": "字は叔明。犍為武陽の人。六世の祖は留侯の張良。若いころ京師に遊学した。", "evidence": ["zho-p01"]},
+  {"id": "zho-e02", "person": "zhang-hao", "kind": "辟召", "office": "尚書僕射、彭城相、廷尉", "layer": "本文", "count_status": "1件", "summary": "州郡に仕え、大將軍の鄧騭の府に辟された。五たび遷って尚書僕射となり、八年務めて彭城相に出た。永寧元年、廷尉となり、疑獄を詳しく弁じた。", "participants": [{"role": "辟した者", "name": "鄧騭", "person": "deng-zhi"}], "evidence": ["zho-p02"]},
+  {"id": "zho-e03", "person": "zhang-hao", "kind": "議", "date_reading": {"era": "延光", "year": 3, "certainty": "文脈", "reason": "孝順帝紀の初めに、延光三年に太子が譖られたとある。"}, "layer": "本文", "summary": "安帝が皇太子（順帝）を濟隂王に廃すると、桓焉・来歴と廷で争い、退いてまた上疏した。江充の讒言で戾太子が死んだ例を引き、十歳の太子に賢い師をつけるよう求めたが、省みられなかった。", "participants": [{"role": "共同者", "name": "桓焉", "person": "huan-yan"}, {"role": "共同者", "name": "来歴", "person": "lai-li"}], "evidence": ["zho-p03", "zho-p04"], "links": [{"to": "zho-e04", "kind": "作用"}]},
+  {"id": "zho-e04", "person": "zhang-hao", "kind": "任命", "office": "司空", "date_reading": {"era": "永建", "year": 1, "certainty": "文脈", "reason": "孝順帝紀の永建元年。"}, "layer": "本文", "summary": "順帝が即位すると、司空に拝された。多くの士を薦め、天下は「士を推す」と称えた。", "evidence": ["zho-p05", "zho-a01"], "links": [{"to": "zho-e06", "kind": "経路"}]},
+  {"id": "zho-e05", "person": "zhang-hao", "kind": "救済", "layer": "本文", "summary": "趙騰が災変を言って朝政を譏り、連なる八十余人が重い罪に当てられるところを、「忠を尽くして諫めた者を誅せば、天下は口を閉ざす」と上疏した。騰は死罪を一等減じられた。", "participants": [{"role": "救われた者", "name": "騰"}], "evidence": ["zho-p06", "zho-p07"]},
+  {"id": "zho-e06", "person": "zhang-hao", "kind": "免職", "office": "司空", "date_original": "四年", "date_reading": {"era": "永建", "year": 4, "certainty": "文脈", "reason": "孝順帝紀の永建四年八月丁巳。"}, "layer": "本文", "summary": "隂陽の不和で免じられた。", "evidence": ["zho-p08"]},
+  {"id": "zho-e07", "person": "zhang-hao", "kind": "死", "office": "廷尉", "date_original": "陽嘉元年", "layer": "本文", "summary": "ふたたび廷尉となり、その年に卒した。八十三歳。", "evidence": ["zho-p09"]}
+ ],
+ "relations": [
+  {"id": "zho-r01", "person": "zhang-hao", "kind": "父", "other": "zhang-gang", "layer": "本文", "note": "晧が父、綱が子。", "evidence": ["zho-p10"]}
+ ],
+ "notes": [
+  {"id": "zho-q01", "kind": "未解決点", "person": "zhang-hao", "persons": ["yang-zhen"], "title": "趙騰の事件は、楊震伝と同じものか", "detail": "張晧伝は、順帝のとき司空の張晧が趙騰を救い、死罪を減じさせたと書く。楊震伝にも、河間の趙騰が上書して罪を得、楊震が救おうとして及ばなかった話がある（安帝のとき）。名と筋が似るが、時・郷里・結末が違う。別の人か、一つの事件が二つの伝に分かれたかは決めない。", "author": "AI", "certainty": "文脈", "status": "未着手", "date": "2026-12-22", "events": ["zho-e05"], "evidence": ["zho-p11", "zho-p07"]}
+ ],
+ "surveys": [
+  {"person": "zhang-hao", "topic": "孝廉", "status": "記載なし", "note": "張晧伝を終わりまで読んだ。孝廉の記載は無い。州郡に仕え、大將軍府の辟から尚書僕射。上疏は要点だけ。"}
+ ]
+}

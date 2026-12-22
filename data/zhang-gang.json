@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 86, "juan_common": "56", "biography": "張晧傳（子綱）"},
+ "passages": [
+  {"id": "zgn-p01", "layer": "本文", "quote": "子綱綱字文紀少明經學雖為公子而厲布衣之節"},
+  {"id": "zgn-p02", "layer": "本文", "quote": "舉孝亷不就司徒高第辟為御史"},
+  {"id": "zgn-p03", "layer": "本文", "quote": "時順帝委縱宦官有識危心綱常感激慨然歎曰穢惡滿朝不能奮身出命埽國家之難雖生吾不願也"},
+  {"id": "zgn-p04", "layer": "本文", "quote": "中官常侍不過兩人近倖賞賜裁滿數金"},
+  {"id": "zgn-p05", "layer": "本文", "quote": "書奏不省漢安元年"},
+  {"id": "zgn-p06", "layer": "本文", "quote": "漢安元年選遣八使徇行風俗皆耆儒知名多歴顯位"},
+  {"id": "zgn-p07", "layer": "本文", "quote": "唯綱年少官次最㣲餘人受命之部而綱獨埋其車輪於洛陽都亭曰豺狼當路安問狐狸遂奏曰大將軍冀河南尹不疑𫎇外戚之援"},
+  {"id": "zgn-p08", "layer": "本文", "quote": "謹條其無君之心十五事"},
+  {"id": "zgn-p09", "layer": "本文", "quote": "帝雖知綱言直終不忍用"},
+  {"id": "zgn-p10", "layer": "本文", "quote": "冀乃諷尚書以綱為廣陵太守因欲以事中之前遣郡守率多求兵馬綱獨請單車之職"},
+  {"id": "zgn-p11", "layer": "本文", "quote": "既到乃將吏卒十餘人徑造嬰壘以慰安之"},
+  {"id": "zgn-p12", "layer": "本文", "quote": "前後二千石多肆貪暴故致公等懷憤相聚二千石信有罪矣然為之者又非義也"},
+  {"id": "zgn-p13", "layer": "本文", "quote": "若魚遊釡中喘息湏臾間耳"},
+  {"id": "zgn-p14", "layer": "本文", "quote": "明日將所部萬餘人與妻子面縛歸䧏"},
+  {"id": "zgn-p15", "layer": "本文", "quote": "親為卜居宅相田疇子弟欲為吏者皆引召之"},
+  {"id": "zgn-a01", "layer": "本文", "juan": 6, "juan_common": "6", "biography": null, "quote": "是歳廣陵賊張嬰等詣太守張綱降"},
+  {"id": "zgn-p16", "layer": "本文", "quote": "朝廷論功當封梁冀遏絶乃止天子嘉美徵欲擢用綱而嬰等上書乞留乃許之"},
+  {"id": "zgn-p17", "layer": "本文", "quote": "綱在郡一年年三十六卒"},
+  {"id": "zgn-p18", "layer": "本文", "quote": "張嬰等五百餘人制服行喪送到犍為負土成墳"},
+  {"id": "zgn-p19", "layer": "本文", "quote": "拜綱子續為郎中賜錢百萬"},
+  {"id": "zgn-a02", "layer": "本文", "juan": 6, "juan_common": "6", "biography": null, "quote": "廣陵賊張嬰等復反攻殺堂邑江都長"},
+  {"id": "zgn-a03", "layer": "本文", "juan": 6, "juan_common": "6", "biography": null, "quote": "丙午中郎將滕撫擊廣陵賊張嬰破之"}
+ ],
+ "events": [
+  {"id": "zgn-e01", "person": "zhang-gang", "kind": "出自", "layer": "本文", "summary": "字は文紀。張晧の子。経学に明るく、公の子でありながら布衣の節を守った。", "evidence": ["zgn-p01"]},
+  {"id": "zgn-e02", "person": "zhang-gang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["zgn-p02"]},
+  {"id": "zgn-e03", "person": "zhang-gang", "kind": "辞退", "layer": "本文", "summary": "孝廉に就かなかった。", "evidence": ["zgn-p02"], "links": [{"to": "zgn-e02", "kind": "応答"}]},
+  {"id": "zgn-e04", "person": "zhang-gang", "kind": "任命", "office": "御史", "layer": "本文", "summary": "司徒の髙第で辟され、御史となった。", "evidence": ["zgn-p02"]},
+  {"id": "zgn-e05", "person": "zhang-gang", "kind": "上書", "layer": "本文", "summary": "順帝が宦官をほしいままにさせるのを憂え、「文帝・明帝のとき中官の常侍は二人に過ぎなかった。無功の小人がみな官爵を得ている」と、左右を減らすよう求めた。省みられなかった。", "participants": [{"role": "諫められた者", "name": "順帝", "person": "shun-di"}], "evidence": ["zgn-p03", "zgn-p04", "zgn-p05"], "links": [{"to": "zgn-e06", "kind": "作用"}]},
+  {"id": "zgn-e06", "person": "zhang-gang", "kind": "弾劾", "date_original": "漢安元年", "layer": "本文", "summary": "八人の使者が各地の視察に選ばれた。綱だけ若く官が低かった。ほかの者は出発したが、綱は洛陽の都亭に車輪を埋め、「豺狼が道に当たっているのに、どうして狐狸を問うのか」と言い、大將軍の梁冀と弟の不疑の十五の罪を奏した。京師は震えた。帝は正しいと知りながら用いなかった。", "participants": [{"role": "弾劾された者", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "弾劾された者", "name": "不疑", "person": "liang-buyi"}], "evidence": ["zgn-p06", "zgn-p07", "zgn-p08", "zgn-p09"], "links": [{"to": "zgn-e07", "kind": "作用"}]},
+  {"id": "zgn-e07", "person": "zhang-gang", "kind": "任命", "office": "廣陵太守", "date_reading": {"era": "漢安", "year": 1, "certainty": "文脈", "reason": "孝順帝紀の漢安元年に、張嬰が太守の張綱に降ったとある。"}, "layer": "本文", "summary": "梁冀は、十余年平らげられない廣陵の賊、張嬰の地の太守にして、事にかこつけて陥れようとした。綱は兵を求めず、単車で赴いた。", "participants": [{"role": "害そうとした者", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zgn-p10"], "links": [{"to": "zgn-e08", "kind": "作用"}]},
+  {"id": "zgn-e08", "person": "zhang-gang", "kind": "治績", "office": "廣陵太守", "date_reading": {"era": "漢安", "year": 1, "certainty": "文脈", "reason": "孝順帝紀の漢安元年。"}, "layer": "本文", "summary": "吏卒十余人で張嬰の砦に行き、苦しみを問い、「前の太守たちの貪りがあなたたちを怒らせた。しかし、これも義ではない」と説いた。嬰は「釜の中を泳ぐ魚が、少し息をしていただけだ」と泣き、一万余人で降った。綱は宅地や田を世話し、子弟を吏に召した。", "participants": [{"role": "従った者", "name": "張嬰", "person": "zhang-ying"}], "evidence": ["zgn-p11", "zgn-p12", "zgn-p13", "zgn-p14", "zgn-p15", "zgn-a01"]},
+  {"id": "zgn-e09", "person": "zhang-gang", "kind": "妨害", "layer": "本文", "summary": "封じられるはずだったが、梁冀が止めた。帝が徴そうとすると、張嬰らが留めるよう上書した。", "participants": [{"role": "止めた者", "name": "梁冀", "person": "liang-ji"}, {"role": "留めた者", "name": "嬰", "person": "zhang-ying", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zgn-p16"]},
+  {"id": "zgn-e10", "person": "zhang-gang", "kind": "死", "layer": "本文", "summary": "郡に一年いて、三十六歳で卒した。張嬰ら五百余人が喪服して犍為まで送り、土を負って墳を作った。子の續が郎中となった。", "participants": [{"role": "葬った者", "name": "張嬰", "person": "zhang-ying"}], "evidence": ["zgn-p17", "zgn-p18", "zgn-p19"]}
+ ],
+ "notes": [
+  {"id": "zgn-q01", "kind": "考察", "person": "zhang-gang", "persons": ["zhang-ying"], "title": "張嬰は、張綱の死後にまた背いた", "detail": "張綱伝は、張嬰らが喪に服して終わる。孝冲孝質帝紀には、質帝の即位のころ「廣陵賊張嬰等復反」とあり、堂邑・江都の長を殺し、その年の冬に滕撫に破られた。伝だけを読むと感化の美談だが、一人の良い太守がいなくなると元に戻ったことになる。乱のもとは「二千石多肆貪暴」にあると綱自身が言う。同じころ、賊を兵で討つ滕撫と、慰めて降す張綱と、二つのやり方があった。", "author": "AI", "certainty": "文脈", "status": "未着手", "next_step": "滕撫伝（通行の巻38、底本の巻68。底本は取ってある）を読む。", "date": "2026-12-22", "events": ["zgn-e08", "zgn-e10"], "evidence": ["zgn-p18", "zgn-a02", "zgn-a03", "zgn-p12"]}
+ ],
+ "surveys": [
+  {"person": "zhang-gang", "topic": "孝廉", "status": "記載あり", "note": "張晧伝の附伝を終わりまで読んだ。孝廉に挙げられ、就かなかった。上書と、張嬰への言葉は要点だけ。"}
+ ]
+}

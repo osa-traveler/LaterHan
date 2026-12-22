@@ -1,0 +1,48 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 93, "juan_common": "63", "biography": "杜喬傳"},
+ "passages": [
+  {"id": "dqi-p01", "layer": "本文", "quote": "杜喬字叔榮河内林慮人也"},
+  {"id": "dqi-n01", "layer": "注", "cited_work": "續漢書", "quote": "雖二千石子常歩擔求師"},
+  {"id": "dqi-p02", "layer": "本文", "quote": "少為諸生舉孝廉辟司徒楊震府稍遷為南郡太守"},
+  {"id": "dqi-p03", "layer": "本文", "quote": "轉東海相入拜侍中"},
+  {"id": "dqi-p04", "layer": "本文", "quote": "漢安元年以喬守光禄大夫使徇察兖州表奏太山太守李固政為天下第一陳留太守梁讓濟隂太守氾宫濟北相崔瑗等臧罪千萬以上"},
+  {"id": "dqi-p05", "layer": "本文", "quote": "時梁冀子弟五人及中常侍等以無功並封喬上書諫曰"},
+  {"id": "dqi-p06", "layer": "本文", "quote": "喪身亡國可不愼哉書奏不省"},
+  {"id": "dqi-p07", "layer": "本文", "quote": "以金蛇遺梁冀事發覺以蛇輸司農冀從喬借觀之喬不肯與冀始為恨"},
+  {"id": "dqi-p08", "layer": "本文", "quote": "令公卿會喪喬獨不徃冀又衘之"},
+  {"id": "dqi-p09", "layer": "本文", "quote": "建和元年代胡廣為太尉桓帝將納梁冀妹冀欲令以厚禮迎之喬據執舊典不聽"},
+  {"id": "dqi-p10", "layer": "本文", "quote": "喬以宫臧罪明著遂不肯用因此日忤於冀"},
+  {"id": "dqi-p11", "layer": "本文", "quote": "先是李固見廢内外喪氣羣臣側足而立唯喬正色無所回橈由是海内歎息朝野瞻望焉"},
+  {"id": "dqi-p12", "layer": "本文", "quote": "在位數月以地震免宦者唐衡左悺等因共譖於帝曰陛下前當即位喬與李固抗議言上不堪奉漢宗祀帝亦怨之"},
+  {"id": "dqi-p13", "layer": "本文", "quote": "及清河王蒜事起梁冀遂諷有司劾喬及李固與劉鮪等交通請逮案罪而梁太后素知喬忠但䇿免而已"},
+  {"id": "dqi-p14", "layer": "本文", "quote": "冀愈怒使人脇喬曰早從宜妻子可得全喬不肯明日冀遣騎至其門不聞哭者遂白執繫之死獄中妻子歸故郡與李固俱暴尸於城北"},
+  {"id": "dqi-p15", "layer": "本文", "quote": "喬故掾陳留楊匡聞之號泣星行到洛陽乃著故赤幘託為夏門亭吏守衞尸喪驅䕶蠅蟲積十二日"},
+  {"id": "dqi-p16", "layer": "本文", "quote": "太后義而不罪匡於是帶鈇鑕詣闕上書并乞李杜二公骸骨太后許之"},
+  {"id": "dqi-p17", "layer": "本文", "quote": "順桓之間國統三絶太后稱制賊臣虎視李固據位持重以爭大義確乎而不可奪"},
+  {"id": "dqi-p18", "layer": "本文", "quote": "其顧視胡廣趙戒猶糞土也"},
+  {"id": "dqi-a01", "layer": "本文", "juan": 7, "juan_common": "7", "biography": null, "quote": "前太尉李固杜喬皆下獄死"}
+ ],
+ "events": [
+  {"id": "dqi-e01", "person": "du-qiao", "kind": "出自", "layer": "本文", "summary": "字は叔榮。河内林慮の人。注の『續漢書』は、代々二千石の家だが、歩いて荷を担ぎ師を求めたとする。", "evidence": ["dqi-p01", "dqi-n01"]},
+  {"id": "dqi-e02", "person": "du-qiao", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "諸生から孝廉に挙げられた。", "note": "孝廉のあとの官は書かれず、辟の記事に続く。", "evidence": ["dqi-p02"]},
+  {"id": "dqi-e03", "person": "du-qiao", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司徒の楊震の府に辟された。", "participants": [{"role": "辟した者", "name": "楊震", "person": "yang-zhen"}], "evidence": ["dqi-p02"], "links": [{"to": "dqi-e04", "kind": "経路"}]},
+  {"id": "dqi-e04", "person": "du-qiao", "kind": "任命", "office": "南郡太守、東海相、侍中", "layer": "本文", "summary": "南郡太守、東海相を経て、侍中となった。", "evidence": ["dqi-p02", "dqi-p03"]},
+  {"id": "dqi-e05", "person": "du-qiao", "kind": "使者", "office": "光禄大夫", "date_original": "漢安元年", "layer": "本文", "summary": "八人の使者の一人として兖州を巡り、太山太守の李固の政を天下第一と奏した。梁冀の季父の讓、冀と親しい氾宫・崔瑗らの一千万以上の臧罪も奏した。", "participants": [{"role": "ほめられた者", "name": "李固", "person": "li-gu"}, {"role": "弾劾された者", "name": "梁讓"}, {"role": "弾劾された者", "name": "氾宫"}], "evidence": ["dqi-p04"]},
+  {"id": "dqi-e06", "person": "du-qiao", "kind": "上書", "office": "大司農", "layer": "本文", "summary": "梁冀の子弟五人と中常侍らが功なく封じられると、「功があって賞せず、姦を問わなければ、身を喪い国を亡ぼす」と諫めた。省みられなかった。", "participants": [{"role": "封じられた者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["dqi-p05", "dqi-p06"]},
+  {"id": "dqi-e07", "person": "du-qiao", "kind": "謝絶", "office": "大司農", "layer": "本文", "summary": "梁冀への賂の金の蛇が没収されて司農にあった。冀が見せてくれと頼んだが、断り、恨まれ始めた。冀の幼い女の葬にも、杜喬だけ行かなかった。", "participants": [{"role": "頼んだ者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["dqi-p07", "dqi-p08"], "links": [{"to": "dqi-e08", "kind": "作用"}]},
+  {"id": "dqi-e08", "person": "du-qiao", "kind": "任命", "office": "太尉", "date_original": "建和元年", "layer": "本文", "summary": "胡廣に代わって太尉となった。冀が桓帝に妹を嫁がせる礼を厚くしようとするのを、旧典を守って許さず、氾宫を尚書に挙げるのも断った。冀と日ごとに対立した。", "participants": [{"role": "前任", "name": "胡廣", "person": "hu-guang"}, {"role": "退けられた者", "name": "宫"}, {"role": "退けられた者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["dqi-p09", "dqi-p10"], "links": [{"to": "dqi-e10", "kind": "作用"}]},
+  {"id": "dqi-e09", "person": "du-qiao", "kind": "評価", "layer": "本文", "summary": "李固が廃されて羣臣が足をすくめるなか、杜喬だけが正しい色で立ち、朝野が望みをかけた。", "participants": [{"role": "廃された者", "name": "李固", "person": "li-gu"}], "evidence": ["dqi-p11"]},
+  {"id": "dqi-e10", "person": "du-qiao", "kind": "免職", "office": "太尉", "date_reading": {"era": "建和", "year": 1, "certainty": "文脈", "reason": "孝桓帝紀の建和元年九月に、太尉杜喬の免。"}, "layer": "本文", "summary": "数か月で、地震を理由に免じられた。宦者の唐衡・左悺らは、「前に李固とともに、陛下は漢の祀りを奉じるに堪えないと抗議した」と帝に譖り、帝も怨んだ。", "participants": [{"role": "譖った者", "name": "唐衡"}, {"role": "譖った者", "name": "左悺"}, {"role": "ともに譖られた者", "name": "李固", "person": "li-gu"}], "evidence": ["dqi-p12"], "links": [{"to": "dqi-e12", "kind": "作用"}]},
+  {"id": "dqi-e11", "person": "du-qiao", "kind": "誣告", "date_reading": {"era": "建和", "year": 1, "certainty": "文脈", "reason": "孝桓帝紀の建和元年十一月。"}, "layer": "本文", "summary": "清河王蒜の事が起こると、梁冀は、杜喬と李固が劉鮪らと通じたと劾させ、捕えるよう求めた。梁太后は喬の忠を知り、策免だけにとどめた。", "participants": [{"role": "陥れた者", "name": "梁冀", "person": "liang-ji"}, {"role": "ともに劾された者", "name": "李固", "person": "li-gu"}, {"role": "救済者", "name": "梁太后", "person": "liang-taihou"}], "evidence": ["dqi-p13"], "links": [{"to": "dqi-e12", "kind": "作用"}]},
+  {"id": "dqi-e12", "person": "du-qiao", "kind": "死", "date_reading": {"era": "建和", "year": 1, "certainty": "文脈", "reason": "孝桓帝紀の建和元年十一月。"}, "layer": "本文", "summary": "冀に「早く死ねば妻子は全うできる」と脅されたが、聴かなかった。捕えられて獄中で死に、李固とともに洛陽の城北に屍をさらされた。", "participants": [{"role": "殺した者", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "害された者", "name": "李固", "person": "li-gu"}], "evidence": ["dqi-p14"], "links": [{"to": "lj-e09", "kind": "経路"}]},
+  {"id": "dqi-e13", "person": "du-qiao", "kind": "葬送", "layer": "本文", "summary": "故の掾の楊匡が、泣きながら夜も歩いて洛陽に来た。夏門の亭吏のふりをして、十二日、屍に付いて虫を払った。捕えられたが太后は罪せず、李固・杜喬の遺骸を請うのを許した。匡は喪を送り、行服し、隠れて仕えなかった。", "participants": [{"role": "葬った者", "name": "楊匡", "person": "yang-kuang"}, {"role": "救済者", "name": "太后", "person": "liang-taihou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dqi-p15", "dqi-p16"]},
+  {"id": "dqi-e14", "person": "du-qiao", "kind": "評価", "layer": "本文", "summary": "范曄の論：順帝・桓帝の間、国の統は三たび絶え、太后が制を称し、賊臣が虎のように見ていた。李固は位にあって大義を争い、奪えなかった。胡廣・趙戒を見れば、糞土のようだ。", "participants": [{"role": "合わせて書かれる者", "name": "胡廣", "person": "hu-guang"}, {"role": "評された者", "name": "李固", "person": "li-gu"}], "evidence": ["dqi-p17", "dqi-p18"]}
+ ],
+ "notes": [
+  {"id": "dqi-q01", "kind": "未解決点", "person": "du-qiao", "persons": ["liang-taihou", "liang-ji"], "title": "杜喬は、策免のあと、だれの命で死んだか", "detail": "伝は、太后が策免にとどめたのち、冀が脅し、「白して」執え、獄中で死んだと書く。孝桓帝紀は「前太尉李固杜喬皆下獄死」とだけ書く。冀がだれに白したかは書かれない。太后が止めきれなかったのか、知らされなかったのかは分からない。", "author": "AI", "status": "未着手", "date": "2026-12-22", "events": ["dqi-e11", "dqi-e12"], "evidence": ["dqi-p14", "dqi-a01"]}
+ ],
+ "surveys": [
+  {"person": "du-qiao", "topic": "孝廉", "status": "記載あり", "note": "杜喬伝と李杜列傳の論を終わりまで読んだ。孝廉に挙げられた。そのあとの官は書かれず、司徒府の辟に続く。上書は要点だけ。"}
+ ]
+}

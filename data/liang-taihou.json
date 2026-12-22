@@ -1,0 +1,39 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10下", "juan_common": "10下", "biography": "梁皇后紀"},
+ "passages": [
+  {"id": "lth-p01", "layer": "本文", "quote": "順烈梁皇后諱妠大将軍商之女"},
+  {"id": "lth-p02", "layer": "本文", "quote": "少善女工好史書九嵗能誦論語治韓詩大義畧舉常以列女圖畫置於左右以自監戒父商深異之"},
+  {"id": "lth-p03", "layer": "本文", "quote": "永建三年與姑俱選入掖庭時年十三"},
+  {"id": "lth-p04", "layer": "本文", "quote": "願陛下思雲雨之均澤識貫魚之次序使小妾得免罪謗之累由是帝加敬焉"},
+  {"id": "lth-p05", "layer": "本文", "quote": "陽嘉元年春有司奏立長秋宫"},
+  {"id": "lth-p06", "layer": "本文", "quote": "雖以徳進不敢有驕専之心每日月見讁輒降服求愆"},
+  {"id": "lth-a01", "layer": "本文", "juan": 6, "juan_common": "6", "biography": null, "quote": "乙巳立皇后梁氏"},
+  {"id": "lth-p07", "layer": "本文", "quote": "建康元年帝崩后無子羙人虞氏子炳立是為冲帝尊后為皇太后太后臨朝冲帝尋崩復立質帝猶秉朝政"},
+  {"id": "lth-p08", "layer": "本文", "quote": "太后夙夜勤勞推心仗賢委任太尉李固等㧞用忠良務崇節儉其貪叨罪慝多見誅廢分兵討伐羣宼消夷故海内肅然宗廟以寧"},
+  {"id": "lth-p09", "layer": "本文", "quote": "而兄大将軍冀鴆殺質帝專權暴濫忌害忠良數以邪説疑誤太后遂立桓帝而誅李固太后又溺於宦官多所封寵以此天下失望"},
+  {"id": "lth-p10", "layer": "本文", "quote": "和平元年春歸政於帝太后寝疾遂篤"},
+  {"id": "lth-p11", "layer": "本文", "quote": "後二日而崩在位十九年年四十五合葬憲陵"},
+  {"id": "lth-a02", "layer": "本文", "juan": 7, "juan_common": "7", "biography": null, "quote": "甲寅皇太后梁氏崩"}
+ ],
+ "events": [
+  {"id": "lth-e01", "person": "liang-taihou", "kind": "出自", "layer": "本文", "summary": "諱は妠。大将軍の梁商の女。", "participants": [{"role": "父", "name": "商", "person": "liang-shang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lth-p01"]},
+  {"id": "lth-e02", "person": "liang-taihou", "kind": "学業", "layer": "本文", "summary": "九歳で論語を誦し、韓詩を治めた。列女の図画を左右に置いて自ら戒めた。父の商は、一族を興すのはこの女かもしれないと、弟たちに言った。", "participants": [{"role": "評価者", "name": "商", "person": "liang-shang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lth-p02"]},
+  {"id": "lth-e03", "person": "liang-taihou", "kind": "任命", "office": "貴人", "date_original": "永建三年", "layer": "本文", "summary": "十三歳で姑とともに掖庭に入り、貴人となった。寵を独り占めせず、均しく恩を施すよう帝に願い、帝はいっそう敬った。", "evidence": ["lth-p03", "lth-p04"]},
+  {"id": "lth-e04", "person": "liang-taihou", "kind": "任命", "office": "皇后", "date_original": "陽嘉元年", "layer": "本文", "summary": "皇后に立った。日月の異変があるたび、服を改めて過ちを省みた。", "evidence": ["lth-p05", "lth-p06", "lth-a01"]},
+  {"id": "lth-e05", "person": "liang-taihou", "kind": "参政", "office": "皇太后", "date_original": "建康元年", "layer": "本文", "summary": "順帝が崩じ、二歳の冲帝を立てて朝に臨んだ。冲帝も崩じ、質帝を立て、なお政を執った。", "participants": [{"role": "立てられた者", "name": "冲帝", "person": "chong-di"}, {"role": "立てられた者", "name": "質帝", "person": "zhi-di"}], "evidence": ["lth-p07"]},
+  {"id": "lth-e06", "person": "liang-taihou", "kind": "任用", "layer": "本文", "summary": "各地の乱と重い賦役のなか、太尉の李固らに委ね、忠良を抜き、節約に務めた。貪る者を誅し廃し、賊を討って、海内は静まった。", "participants": [{"role": "用いられた者", "name": "李固", "person": "li-gu"}], "evidence": ["lth-p08"]},
+  {"id": "lth-e07", "person": "liang-taihou", "kind": "事件", "layer": "本文", "summary": "兄の冀が質帝を鴆で殺し、権を専らにして、邪説で太后を惑わした。太后は桓帝を立て、李固を誅した。また宦官に溺れて多く封じ、天下は望みを失った。", "participants": [{"role": "説いた者", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "誅された者", "name": "李固", "person": "li-gu"}, {"role": "立てられた者", "name": "桓帝", "person": "huan-di"}, {"role": "殺された者", "name": "質帝", "person": "zhi-di"}], "evidence": ["lth-p09"], "links": [{"to": "lj-e08", "kind": "経路"}]},
+  {"id": "lth-e08", "person": "liang-taihou", "kind": "死", "date_original": "和平元年春", "layer": "本文", "summary": "政を帝に返し、二日ののち崩じた。「皇帝と将軍の兄弟を、公卿に委ねる」と詔した。在位十九年、年四十五。", "note": "年齢は、入宫の年と合わない（lth-q01）。", "evidence": ["lth-p10", "lth-p11", "lth-a02"]}
+ ],
+ "relations": [
+  {"id": "lth-r01", "person": "liang-taihou", "kind": "兄", "other": "liang-ji", "layer": "本文", "note": "冀が兄、太后が妹。", "evidence": ["lth-p09"]}
+ ],
+ "notes": [
+  {"id": "lth-q01", "kind": "未解決点", "person": "liang-taihou", "title": "梁太后の享年は四十五か、三十五か", "detail": "伝は、永建三年（128）に「時年十三」で入宫し、和平元年（150）に崩じて「年四十五」と書く。十三から数えると、150 年には三十五歳。「在位十九年」は、陽嘉元年（132）の立后から数えて合う。「四」は「三」の写し誤りかもしれないが、底本のほかの版は見ていない。底本のまま置く。鄧太后の年（永元八年に十六、永寜二年に四十一）は、同じ数え方で合う。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "影印と、ほかの版の本文を見る。", "date": "2026-12-22", "events": ["lth-e03", "lth-e04", "lth-e08"], "evidence": ["lth-p03", "lth-p11"]},
+  {"id": "lth-q02", "kind": "考察", "person": "liang-taihou", "persons": ["li-gu", "du-qiao", "liang-ji"], "title": "良い始まりが、なぜ李固の死に終わったか", "detail": "伝は、梁太后の前半（李固に委ねて海内が静まる）と後半（冀に惑わされ李固を誅す）を続けて書く。分かれ目は、質帝の死のあとの帝選び。李固・杜喬は清河王を推し、冀は蠡吾侯（桓帝）を推した。太后は杜喬について、忠と知って免官だけで済ませ、死後に掾の楊匡が遺骸を請うのも許した（dqi-e10、dqi-e13）。士を認めながら、兄を止められない立場だったと読める。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-22", "events": ["lth-e06", "lth-e07", "lg-e48", "dqi-e10", "dqi-e13"], "evidence": ["lth-p08", "lth-p09"]}
+ ],
+ "surveys": [
+  {"person": "liang-taihou", "topic": "孝廉", "status": "該当なし", "note": "皇后紀の順烈梁皇后の紀を読んだ。女性で、郡国の推薦の経路に乗らない。後ろに付く虞羙人・陳夫人の記事は入れていない。"}
+ ]
+}

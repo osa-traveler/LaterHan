@@ -1,0 +1,37 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10下", "juan_common": "10下", "biography": "閻皇后紀"},
+ "passages": [
+  {"id": "yth-p01", "layer": "本文", "quote": "安思閻皇后諱姬河南滎陽人也祖父章永平中為尚書以二妹為貴人章精力曉舊典久次當遷以重職顯宗為後宫親屬竟不用"},
+  {"id": "yth-p02", "layer": "本文", "quote": "元初元年以選入掖庭甚見寵愛為貴人二年立為皇后"},
+  {"id": "yth-p03", "layer": "本文", "quote": "后専房妬忌帝幸宫人李氏生皇子保遂鴆殺李氏"},
+  {"id": "yth-p04", "layer": "本文", "quote": "建光元年鄧太后崩帝始親政事顯及弟景耀晏並為卿校典禁兵"},
+  {"id": "yth-p05", "layer": "本文", "quote": "后遂與大長秋江京中常侍樊豐等共譖皇太子保廢為濟隂王"},
+  {"id": "yth-p06", "layer": "本文", "quote": "今晏駕道次濟隂王在内邂逅公卿立之還為大害乃偽云帝疾甚徙御卧車行四日驅馳還宫"},
+  {"id": "yth-p07", "layer": "本文", "quote": "太后欲久專國政貪立幼年與顯等定䇿禁中迎濟北恵王子北鄉侯懿立為皇帝"},
+  {"id": "yth-p08", "layer": "本文", "quote": "顯忌大将軍耿寳位尊權重威行前朝"},
+  {"id": "yth-p09", "layer": "本文", "quote": "豐惲廣皆下獄死"},
+  {"id": "yth-p10", "layer": "本文", "quote": "貶寳為則亭侯遣就國自殺王聖母子徙鴈門"},
+  {"id": "yth-p11", "layer": "本文", "quote": "兄弟權要威福自由"},
+  {"id": "yth-p12", "layer": "本文", "quote": "少帝立二百餘日而疾篤"},
+  {"id": "yth-p13", "layer": "本文", "quote": "王子未至而中黄門孫程合謀殺江京等立濟隂王是為順帝顯景晏及黨與皆伏誅遷太后於離宫"},
+  {"id": "yth-p14", "layer": "本文", "quote": "明年太后崩在位十二年合𦵏恭陵帝母李氏瘞在洛陽城北帝初不知莫敢以聞及太后崩左右白之帝感悟發哀親到瘞所更以禮殯"},
+  {"id": "yth-a01", "layer": "本文", "juan": 6, "juan_common": "6", "biography": null, "quote": "辛未皇太后閻氏崩"}
+ ],
+ "events": [
+  {"id": "yth-e01", "person": "yan-taihou", "kind": "出自", "layer": "本文", "summary": "諱は姬。河南滎陽の人。祖父の章は尚書で、才があったが、妹二人が貴人だったため、明帝は後宮の親属として重く用いなかった。", "evidence": ["yth-p01"]},
+  {"id": "yth-e02", "person": "yan-taihou", "kind": "任命", "office": "貴人、皇后", "date_original": "元初元年", "layer": "本文", "summary": "才色で掖庭に選ばれて貴人となり、翌年、皇后に立った。", "evidence": ["yth-p02"]},
+  {"id": "yth-e03", "person": "yan-taihou", "kind": "暴虐", "layer": "本文", "summary": "嫉み深く、宮人の李氏が皇子の保（順帝）を生むと、李氏を鴆で殺した。", "participants": [{"role": "子", "name": "保", "person": "shun-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺された者", "name": "李氏"}], "evidence": ["yth-p03"]},
+  {"id": "yth-e04", "person": "yan-taihou", "kind": "誣告", "layer": "本文", "summary": "鄧太后が崩じて安帝が親政し、兄弟の顯・景・耀・晏が禁兵を典った。后は江京・樊豐らと皇太子の保を譖り、濟隂王に廃させた。", "participants": [{"role": "廃された者", "name": "保", "person": "shun-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "共同者", "name": "江京", "person": "jiang-jing"}, {"role": "共同者", "name": "樊豐", "person": "fan-feng"}, {"role": "兄", "name": "顯", "person": "yan-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yth-p04", "yth-p05"], "links": [{"to": "zho-e03", "kind": "作用"}]},
+  {"id": "yth-e05", "person": "yan-taihou", "kind": "事件", "date_original": "四年春", "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "延光元年に続く「四年」。孝安帝紀も延光四年三月。"}, "layer": "本文", "summary": "帝が巡幸の道中で崩じた。濟隂王が立つのを恐れ、「帝の病が重い」と偽って四日で宮に還り、それから喪を発した。太后となって朝に臨み、幼い者を立てて長く政を専らにしようと、北鄉侯を立てた。", "participants": [{"role": "共同者", "name": "顯", "person": "yan-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "立てられた者", "name": "北鄉侯懿", "person": "beixiang-hou"}], "evidence": ["yth-p06", "yth-p07"], "links": [{"to": "yth-e07", "kind": "作用"}]},
+  {"id": "yth-e06", "person": "yan-taihou", "kind": "誣告", "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "延光四年の記事に続く。"}, "layer": "本文", "summary": "顯は大将軍の耿寳を忌み、耿寳・樊豐・王聖らを大不道と奏させた。豐らは獄で死に、寳は自殺し、王聖母子は鴈門に徙された。閻氏の兄弟が権要を占めた。", "note": "皇太子をともに譖った樊豐らを、今度は除いた。", "participants": [{"role": "陥れた者", "name": "顯", "person": "yan-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "陥れられた者", "name": "耿寳", "person": "geng-bao"}, {"role": "陥れられた者", "name": "豐", "person": "fan-feng", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "陥れられた者", "name": "王聖", "person": "wang-sheng"}], "evidence": ["yth-p08", "yth-p09", "yth-p10", "yth-p11"]},
+  {"id": "yth-e07", "person": "yan-taihou", "kind": "誅", "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "延光四年の記事に続く。"}, "layer": "本文", "summary": "少帝が二百余日で薨じた。次の王子を選んでいるうちに、中黄門の孫程らが江京らを殺して濟隂王を立てた。順帝である。顯・景・晏と一党は誅され、太后は離宫に遷された。", "participants": [{"role": "誅した者", "name": "孫程", "person": "sun-cheng"}, {"role": "殺された者", "name": "江京", "person": "jiang-jing"}, {"role": "誅された者", "name": "顯", "person": "yan-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "立てられた者", "name": "順帝", "person": "shun-di"}], "evidence": ["yth-p12", "yth-p13"], "links": [{"to": "sc-e05", "kind": "経路"}]},
+  {"id": "yth-e08", "person": "yan-taihou", "kind": "死", "date_original": "明年", "date_reading": {"era": "永建", "year": 1, "certainty": "文脈", "reason": "孝順帝紀の永建元年正月辛未。"}, "layer": "本文", "summary": "翌年崩じた。順帝は、生母の李氏が洛陽城の北に埋められていることを、太后の崩じたあとに初めて知り、礼をもって葬り直した。", "evidence": ["yth-p14", "yth-a01"]}
+ ],
+ "relations": [
+  {"id": "yth-r01", "person": "yan-taihou", "kind": "兄", "other": "yan-xian", "layer": "本文", "note": "閻顯が兄、太后が妹。", "evidence": ["yz-p28"]}
+ ],
+ "surveys": [
+  {"person": "yan-taihou", "topic": "孝廉", "status": "該当なし", "note": "皇后紀の安思閻皇后の紀を終わりまで読んだ。女性で、郡国の推薦の経路に乗らない。"}
+ ]
+}
