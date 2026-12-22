@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "104下", "juan_common": "74下", "biography": "袁紹傳（子譚）"},
+ "passages": [
+  {"id": "ysg-p01", "layer": "本文", "quote": "尚逆擊破操操軍還許"},
+  {"id": "ysg-p02", "layer": "本文", "quote": "尚疑而不許既不益兵又不易甲譚大怒"},
+  {"id": "ysg-p03", "layer": "本文", "quote": "尚聞鄴急将軍萬餘人還救城操逆擊破之"},
+  {"id": "ysg-p04", "layer": "本文", "quote": "尚奔中山盡收其輜重得尚印綬節鉞及衣物以示城中城中崩沮"},
+  {"id": "ysg-p05", "layer": "本文", "quote": "自五月至八月城中餓死者過半"},
+  {"id": "ysg-p06", "layer": "本文", "quote": "配意氣壯烈終無撓辭見者莫不歎息遂斬之全尚母妻子還其財寶"},
+  {"id": "ysg-p07", "layer": "本文", "quote": "尚敗走故安從熙"},
+  {"id": "ysg-p08", "layer": "本文", "quote": "熙尚為其将焦觸張南所攻奔遼西烏桓"},
+  {"id": "ysg-p09", "layer": "本文", "quote": "十二年曹操征遼西擊烏桓尚熙與烏桓逆操軍戰敗走"},
+  {"id": "ysg-p10", "layer": "本文", "quote": "奔公孫康於遼東"},
+  {"id": "ysg-p11", "layer": "本文", "quote": "康必見我我獨為兄手擊之且據其郡"},
+  {"id": "ysg-p12", "layer": "本文", "quote": "康曰卿頭顱方行萬里何席之為遂斬首送之"},
+  {"id": "ysg-p13", "layer": "本文", "quote": "我獨為兄手擊之"},
+  {"id": "ysg-p14", "layer": "本文", "quote": "兄弟者左右手也譬人将鬬而斷其右手"},
+  {"id": "ysg-p15", "layer": "本文", "quote": "然或欲以成王業或欲以定霸功皆所謂逆取順守"}
+ ],
+ "events": [
+  {"id": "ysg-e01", "person": "yuan-shang", "kind": "敗北", "layer": "本文", "summary": "曹操の軍を鄴で逆に撃ち破り、操は許に還った。追い討ちを願う譚を疑って、兵も甲も渡さなかった。", "participants": [{"role": "相手", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "怒った者", "name": "譚", "person": "yuan-tan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ysg-p01", "ysg-p02"]},
+  {"id": "ysg-e02", "person": "yuan-shang", "kind": "敗北", "layer": "本文", "summary": "平原の譚を攻めるすきに鄴を囲まれ、救いに還って敗れ、中山に奔った。印綬と衣物を奪われ、城中に見せられて、守りが崩れた。", "participants": [{"role": "勝った者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ysg-p03", "ysg-p04"]},
+  {"id": "ysg-e03", "person": "yuan-shang", "kind": "家族の被害", "layer": "本文", "summary": "鄴の審配は囲みに五か月たえ、餓死する者が半ばを過ぎた。生け捕られても屈せず斬られ、尚の母と妻子は返された。", "participants": [{"role": "殺された者", "name": "配", "person": "shen-pei", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ysg-p05", "ysg-p06"], "links": [{"to": "ysg-e02", "kind": "応答"}]},
+  {"id": "ysg-e04", "person": "yuan-shang", "kind": "亡命", "layer": "本文", "summary": "譚に攻められて故安の熙に従い、将の焦觸らに背かれて遼西の烏桓に奔った。", "participants": [{"role": "共同者", "name": "熙", "person": "yuan-xi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ysg-p07", "ysg-p08"]},
+  {"id": "ysg-e05", "person": "yuan-shang", "kind": "敗北", "date_original": "十二年", "date_reading": {"era": "建安", "year": 12, "certainty": "文脈", "reason": "前の「九年」「十一年」に続く年の数え。"}, "layer": "本文", "summary": "建安十二年、烏桓とともに曹操と戦って敗れ、数千人で遼東の公孫康に奔った。", "participants": [{"role": "勝った者", "name": "曹操", "person": "cao-cao"}, {"role": "身を寄せた相手", "name": "公孫康", "person": "gongsun-kang"}], "evidence": ["ysg-p09", "ysg-p10"], "links": [{"to": "ysg-e04", "kind": "応答"}]},
+  {"id": "ysg-e06", "person": "yuan-shang", "kind": "死", "layer": "本文", "summary": "会見の席で康を襲って郡を奪おうと謀ったが、先に伏兵に捕えられた。凍った地で席を求めると「首が万里を行くのに席がいるか」と言われ、斬られて送られた。", "participants": [{"role": "殺した者", "name": "康", "person": "gongsun-kang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ysg-p11", "ysg-p12"], "links": [{"to": "ysg-e05", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "ysg-r01", "person": "yuan-shang", "kind": "兄", "other": "yuan-xi", "layer": "本文", "note": "熙が兄。", "evidence": ["ysg-p13"]}
+ ],
+ "notes": [
+  {"id": "ysg-q01", "kind": "考察", "person": "yuan-shang", "persons": ["yuan-tan", "cao-cao", "liu-biao", "wang-xiu-yt"], "title": "兄弟の争いが、曹操に河北を渡した", "detail": "黎陽では兄弟がともに防いで操を退けた。操が引くと互いに攻めあい、譚は仇の操に救いを請う。劉表・王脩・審配の三人が、ちがう立場から同じことを諫めていた。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["ysg-p14", "ysg-p15"]}
+ ],
+ "surveys": [
+  {"person": "yuan-shang", "topic": "孝廉", "status": "記載なし", "note": "袁紹傳の附の袁譚・袁尚のところを、公孫度の附まで読んだ。推薦の記事は無い。"}
+ ]
+}

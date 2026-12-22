@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "61", "juan_common": "31", "biography": "孔奮傳"},
+ "passages": [
+  {"id": "kfn-p01", "layer": "本文", "quote": "孔奮字君魚扶風茂陵人也"},
+  {"id": "kfn-p02", "layer": "本文", "quote": "歆稱之謂門人曰吾已從君魚受道矣"},
+  {"id": "kfn-p03", "layer": "本文", "quote": "河西大將軍竇融請奮署議曹掾守姑臧長"},
+  {"id": "kfn-p04", "layer": "本文", "quote": "或以為身處脂膏不能以自潤徒益苦辛耳"},
+  {"id": "kfn-p05", "layer": "本文", "quote": "事母孝謹雖為儉約奉養極求珍膳躬率妻子同甘菜茹"},
+  {"id": "kfn-p06", "layer": "本文", "quote": "太守梁統深相敬待不以官屬禮之常迎於大門引入見母"},
+  {"id": "kfn-p07", "layer": "本文", "quote": "唯奮無資單車就路"},
+  {"id": "kfn-p08", "layer": "本文", "quote": "遂相賦歛牛馬器物千萬以上追送數百里奮謝之而已一無所受"},
+  {"id": "kfn-p09", "layer": "本文", "quote": "奮年已五十唯有一子終不顧望遂窮力討之"},
+  {"id": "kfn-p10", "layer": "本文", "quote": "賊窘懼逼急乃推奮妻子以置軍前"},
+  {"id": "kfn-p11", "layer": "本文", "quote": "奮妻子亦為所殺"},
+  {"id": "kfn-p12", "layer": "本文", "quote": "世祖下詔褒美拜為武都太守"},
+  {"id": "kfn-p13", "layer": "本文", "quote": "奮以奇經明當仕上病去官"}
+ ],
+ "events": [
+  {"id": "kfn-e01", "person": "kong-fen", "kind": "出自", "layer": "本文", "summary": "字は君魚、扶風茂陵の人。劉歆に左氏春秋を学び、歆は「私が君魚から道を受けた」と言った。", "evidence": ["kfn-p01", "kfn-p02"]},
+  {"id": "kfn-e02", "person": "kong-fen", "kind": "任命", "office": "姑臧長", "layer": "本文", "summary": "河西に避け、竇融に請われて姑臧長を守った。", "evidence": ["kfn-p03"]},
+  {"id": "kfn-e03", "person": "kong-fen", "kind": "行状", "layer": "本文", "summary": "富んだ市の縣に四年いて財を増やさず、「脂の中にいて自ら潤えない」と笑われた。母には珍味を供し、妻子とは菜を食べた。", "evidence": ["kfn-p04", "kfn-p05"], "links": [{"to": "kfn-e02", "kind": "作用"}]},
+  {"id": "kfn-e04", "person": "kong-fen", "kind": "評価", "layer": "本文", "summary": "太守の梁統は属官の礼で遇さず、大門に迎えて母に会わせた。", "participants": [{"role": "評価者", "name": "梁統", "person": "liang-tong"}], "evidence": ["kfn-p06"]},
+  {"id": "kfn-e05", "person": "kong-fen", "kind": "謝絶", "layer": "本文", "summary": "京師に徴され、ほかの長官の車が財物で道を埋めるなか一車で発った。吏民と羌胡が千万の牛馬や品を集めて追ったが、受けなかった。", "evidence": ["kfn-p07", "kfn-p08"], "links": [{"to": "kfn-e03", "kind": "応答"}]},
+  {"id": "kfn-e06", "person": "kong-fen", "kind": "家族の被害", "office": "武都郡丞", "layer": "本文", "summary": "武都郡丞のとき、賊が妻子を質に取ったが、五十で一人子でも顧みず、氐の人と攻めて討った。妻子は殺された。", "evidence": ["kfn-p09", "kfn-p10", "kfn-p11"]},
+  {"id": "kfn-e07", "person": "kong-fen", "kind": "任命", "office": "武都太守", "layer": "本文", "summary": "詔で褒められて武都太守となり、清平と称された。弟の学が成ると官を去った。", "evidence": ["kfn-p12", "kfn-p13"], "links": [{"to": "kfn-e06", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "kong-fen", "topic": "孝廉", "status": "記載なし", "note": "孔奮伝を終わりまで読んだ。竇融に請われて出仕した。孝廉の記事は無い。"}
+ ]
+}

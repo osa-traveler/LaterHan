@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "106", "juan_common": "76", "biography": "任延傳"},
+ "passages": [
+  {"id": "ryn-p01", "layer": "本文", "quote": "任延字長孫南陽宛人也年十二為諸生學於長安明詩易春秋顯名太學學中號為任聖童"},
+  {"id": "ryn-p02", "layer": "本文", "quote": "更始元年以延為大司馬屬拜㑹稽都尉時年十九迎官驚其壯"},
+  {"id": "ryn-p03", "layer": "本文", "quote": "延到皆聘請高行如董子儀嚴子陵等敬待以師友之禮"},
+  {"id": "ryn-p04", "layer": "本文", "quote": "吴有龍丘萇者隠居太末志不降辱"},
+  {"id": "ryn-p05", "layer": "本文", "quote": "都尉埽灑其門猶懼辱焉召之不可"},
+  {"id": "ryn-p06", "layer": "本文", "quote": "積一嵗萇乃乗輦詣府門願得先死備錄"},
+  {"id": "ryn-p07", "layer": "本文", "quote": "延乃令鑄作田器敎之墾闢田疇"},
+  {"id": "ryn-p08", "layer": "本文", "quote": "同時相娶者二千餘人"},
+  {"id": "ryn-p09", "layer": "本文", "quote": "使我有是子者任君也多名子為任"},
+  {"id": "ryn-p10", "layer": "本文", "quote": "善事上官無失名譽"},
+  {"id": "ryn-p11", "layer": "本文", "quote": "上下雷同非陛下之福善事上官臣不敢奉詔帝歎息曰卿言是也"},
+  {"id": "ryn-p12", "layer": "本文", "quote": "延收紺繋之父子賔客伏法者五六人"},
+  {"id": "ryn-p13", "layer": "本文", "quote": "乃為置水官吏修理溝渠皆蒙其利"},
+  {"id": "ryn-p14", "layer": "本文", "quote": "郡遂有儒雅之士"},
+  {"id": "ryn-p15", "layer": "本文", "quote": "顯宗即位拜潁川太守永平二年徴㑹辟雍因以為河内太守視事九年病卒"},
+  {"id": "ryn-p16", "layer": "本文", "quote": "善事上官臣不敢奉詔帝歎息曰卿言是也"}
+ ],
+ "events": [
+  {"id": "ryn-e01", "person": "ren-yan", "kind": "学業", "layer": "本文", "summary": "字は長孫、南陽宛の人。十二で太學に名を顯し「任聖童」と呼ばれた。", "evidence": ["ryn-p01"]},
+  {"id": "ryn-e02", "person": "ren-yan", "kind": "任命", "office": "㑹稽都尉", "date_original": "更始元年", "layer": "本文", "summary": "更始元年、十九で㑹稽都尉となり、迎えの官がその若さに驚いた。", "evidence": ["ryn-p02"]},
+  {"id": "ryn-e03", "person": "ren-yan", "kind": "招聘", "layer": "本文", "summary": "乱を避けた董子儀・嚴子陵（嚴光）らを聘して師友の礼で待った。", "participants": [{"role": "招かれた者", "name": "嚴子陵", "person": "yan-guang"}], "evidence": ["ryn-p03"], "links": [{"to": "ryn-e02", "kind": "作用"}]},
+  {"id": "ryn-e04", "person": "ren-yan", "kind": "人物の推薦", "layer": "本文", "summary": "召し出そうという掾吏に「門を掃くのさえ畏れ多い」と言い、隠者の龍丘萇に礼を尽くした。一年して萇は自ら府門に来た。", "participants": [{"role": "招かれた者", "name": "龍丘萇", "person": "longqiu-chang"}], "evidence": ["ryn-p04", "ryn-p05", "ryn-p06"]},
+  {"id": "ryn-e05", "person": "ren-yan", "kind": "治績", "office": "九眞太守", "layer": "本文", "summary": "九眞太守として牛耕の田器を鋳させ、婚姻の礼を教えて二千余人をめあわせた。生まれた子に「任」と名づける者が多かった。", "evidence": ["ryn-p07", "ryn-p08", "ryn-p09"]},
+  {"id": "ryn-e06", "person": "ren-yan", "kind": "問答", "office": "武威太守", "layer": "本文", "summary": "武威太守となるとき、帝に「上官によく仕えよ」と戒められ「忠臣は私せず、上下が雷同するのは陛下の福でない」と詔を断った。帝は「そのとおりだ」と歎じた。", "evidence": ["ryn-p10", "ryn-p11"]},
+  {"id": "ryn-e07", "person": "ren-yan", "kind": "治績", "layer": "本文", "summary": "暴れる大姓の田紺を裁き、河西に水官を置いて溝渠を修め、校官を立てて掾吏の子弟を学ばせた。", "evidence": ["ryn-p12", "ryn-p13", "ryn-p14"], "links": [{"to": "ryn-e06", "kind": "作用"}]},
+  {"id": "ryn-e08", "person": "ren-yan", "kind": "死", "office": "潁川太守・河内太守", "layer": "本文", "summary": "顯宗の時に潁川・河内の太守となり、九年務めて病死した。", "evidence": ["ryn-p15"]}
+ ],
+ "notes": [
+  {"id": "ryn-q01", "kind": "考察", "person": "ren-yan", "persons": ["guangwu-di", "dong-xuan"], "title": "上官によく仕えよ、に詔を奉じない", "detail": "光武の言葉は、官の世渡りとしては普通の助言だった。任延はそれを国の害として返し、帝が引いた。獨行・循吏の伝には、こうして帝に正面から返して許される場面が、光武と明帝の代に多い。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["ryn-e06"], "evidence": ["ryn-p16"]}
+ ],
+ "surveys": [
+  {"person": "ren-yan", "topic": "孝廉", "status": "記載なし", "note": "任延伝を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

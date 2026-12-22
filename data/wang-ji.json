@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "107", "juan_common": "77", "biography": "王吉傳"},
+ "passages": [
+  {"id": "wji-p01", "layer": "本文", "quote": "王吉者陳留浚儀人中常侍甫之養子也"},
+  {"id": "wji-p02", "layer": "本文", "quote": "吉少好誦讀書傳喜名聲而性殘忍"},
+  {"id": "wji-p03", "layer": "本文", "quote": "以父秉權寵年二十餘為沛相曉逹政事能斷察疑獄"},
+  {"id": "wji-p04", "layer": "本文", "quote": "若有生子不養即斬其父母合土棘埋之"},
+  {"id": "wji-p05", "layer": "本文", "quote": "夏月腐爛則以繩連其骨周徧一郡乃止"},
+  {"id": "wji-p06", "layer": "本文", "quote": "視事五年凡殺萬餘人"},
+  {"id": "wji-p07", "layer": "本文", "quote": "及陽球奏甫乃就收執死於洛陽獄"},
+  {"id": "wji-p08", "layer": "本文", "quote": "中常侍甫之養子也"},
+  {"id": "wji-p09", "layer": "本文", "quote": "若有生子不養即斬其父母"}
+ ],
+ "events": [
+  {"id": "wji-e01", "person": "wang-ji", "kind": "出自", "layer": "本文", "summary": "陳留浚儀の人。中常侍の王甫の養子。読書と名声を好んだが、性は残忍だった。", "evidence": ["wji-p01", "wji-p02"]},
+  {"id": "wji-e02", "person": "wang-ji", "kind": "任命", "office": "沛相", "layer": "本文", "summary": "父の権で、二十余で沛相となった。", "evidence": ["wji-p03"]},
+  {"id": "wji-e03", "person": "wang-ji", "kind": "暴虐", "layer": "本文", "summary": "子を産んで育てない者は父母を斬り、棘と土で埋めた。殺した者は車に磔にし、腐れば骨を繩でつないで郡を一巡させた。五年で万余人を殺した。", "evidence": ["wji-p04", "wji-p05", "wji-p06"], "links": [{"to": "wji-e02", "kind": "作用"}]},
+  {"id": "wji-e04", "person": "wang-ji", "kind": "死", "layer": "本文", "summary": "陽球が王甫を奏すると、捕えられて洛陽の獄で死んだ。", "participants": [{"role": "弾劾した者", "name": "陽球", "person": "yang-qiu"}], "evidence": ["wji-p07"], "links": [{"to": "wji-e03", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "wji-r01", "person": "wang-ji", "kind": "父", "other": "wang-fu", "layer": "本文", "note": "甫が養父。", "evidence": ["wji-p08"]}
+ ],
+ "notes": [
+  {"id": "wji-q01", "kind": "考察", "person": "wang-ji", "persons": ["wang-fu", "yang-qiu", "cao-cao"], "title": "子を棄てる者を斬る、という記事", "detail": "間引きの父母を殺した記事は、残忍さの例として書かれる。裏を返せば、沛では子を育てられない家が少なくなかった。同じ沛の人の曹操は、このころ二十代。曹氏の側の記事には、この沛相は出てこない（未調査）。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["wji-e03"], "evidence": ["wji-p09"]}
+ ],
+ "surveys": [
+  {"person": "wang-ji", "topic": "孝廉", "status": "該当なし", "note": "王吉伝を終わりまで読んだ。宦官の養父の力で沛相となった。"}
+ ]
+}

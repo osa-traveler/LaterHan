@@ -1,0 +1,36 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "106", "juan_common": "76", "biography": "王渙傳"},
+ "passages": [
+  {"id": "whn-p01", "layer": "本文", "quote": "王渙字稚子廣漢郪人也父順安定太守渙少好俠尚氣力數通剽輕少年晩而改節敦儒學習尚書讀律令"},
+  {"id": "whn-p02", "layer": "本文", "quote": "為太守陳寵功曹當職割斷不避豪右"},
+  {"id": "whn-p03", "layer": "本文", "quote": "臣任功曹王渙以簡賢選能主簿鐔顯拾遺補闕臣奉宣詔書而已"},
+  {"id": "whn-p04", "layer": "本文", "quote": "州舉茂才除温令縣多姦猾積為人患"},
+  {"id": "whn-p05", "layer": "本文", "quote": "除温令縣多姦猾積為人患"},
+  {"id": "whn-p06", "layer": "本文", "quote": "商人露宿於道其有放牛者輒云以屬稚子終無侵犯"},
+  {"id": "whn-p07", "layer": "本文", "quote": "遷兗州刺史繩正部郡風威大行後坐考妖言不實論"},
+  {"id": "whn-p08", "layer": "本文", "quote": "永元十五年從駕南廵還為洛陽令"},
+  {"id": "whn-p09", "layer": "本文", "quote": "京師稱歎以為渙有神算"},
+  {"id": "whn-p10", "layer": "本文", "quote": "元興元年病卒百姓市道莫不咨嗟"},
+  {"id": "whn-p11", "layer": "本文", "quote": "平常持米到洛為卒司所鈔恒亡其半自王君在事不見侵枉故來報恩"},
+  {"id": "whn-p12", "layer": "本文", "quote": "今以渙子石為郎中以勸勞勤"},
+  {"id": "whn-p13", "layer": "本文", "quote": "桓帝事黄老道悉毁諸房祀唯特詔密縣存故太傅卓茂廟洛陽留王渙祠焉"},
+  {"id": "whn-p14", "layer": "本文", "quote": "平常持米到洛為卒司所鈔恒亡其半"}
+ ],
+ "events": [
+  {"id": "whn-e01", "person": "wang-huan", "kind": "行状", "layer": "本文", "summary": "字は稚子、廣漢郪の人。若いころは俠を好み荒い少年と交わったが、のち尚書と律令を学んだ。", "evidence": ["whn-p01"]},
+  {"id": "whn-e02", "person": "wang-huan", "kind": "地方属吏", "office": "功曹", "layer": "本文", "summary": "太守の陳寵の功曹となり、豪右を避けずに断じた。寵は和帝に、治めは王渙と鐔顯に任せたおかげだと答えた。", "participants": [{"role": "上官", "name": "陳寵", "person": "chen-chong"}, {"role": "同僚", "name": "鐔顯", "person": "tan-xian-lyl"}], "evidence": ["whn-p02", "whn-p03"]},
+  {"id": "whn-e03", "person": "wang-huan", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "州が茂才に挙げた。", "evidence": ["whn-p04"], "links": [{"to": "whn-e04", "kind": "経路"}]},
+  {"id": "whn-e04", "person": "wang-huan", "kind": "任命", "office": "温令", "layer": "本文", "summary": "温令。姦猾を討ち、商人が道に露宿できた。牛を放す者は「稚子に預けた」と言った。", "evidence": ["whn-p05", "whn-p06"], "links": [{"to": "whn-e02", "kind": "作用"}]},
+  {"id": "whn-e05", "person": "wang-huan", "kind": "免職", "office": "兗州刺史", "layer": "本文", "summary": "兗州刺史のとき、妖言を調べて實でなかったために罪を論じられた。", "evidence": ["whn-p07"]},
+  {"id": "whn-e06", "person": "wang-huan", "kind": "任命", "office": "洛陽令", "date_original": "永元十五年", "layer": "本文", "summary": "永元十五年、洛陽令となった。長年決まらない訴えを裁き、神のような算と称された。", "evidence": ["whn-p08", "whn-p09"]},
+  {"id": "whn-e07", "person": "wang-huan", "kind": "死", "date_original": "元興元年", "layer": "本文", "summary": "元興元年に病死した。柩が弘農を通ると、民が膳を並べた。「洛陽へ米を運ぶと卒に半ば掠められたが、王君が来てからそれが無い」と答えた。", "evidence": ["whn-p10", "whn-p11"], "links": [{"to": "whn-e06", "kind": "応答"}]},
+  {"id": "whn-e08", "person": "wang-huan", "kind": "顕彰", "layer": "本文", "summary": "鄧太后が詔で子の石を郎中とした。桓帝が諸祠を毀ったときも、卓茂の廟と王渙の祠だけは残された。", "evidence": ["whn-p12", "whn-p13"], "links": [{"to": "whn-e07", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "whn-q01", "kind": "考察", "person": "wang-huan", "persons": ["chen-chong"], "title": "役人の抜き取りを数えた民の言葉", "detail": "米を持って行けば半分は卒に取られるのが常だった、という弘農の民の話は、税の表に出ない重さを言っている。名吏の伝のなかで、ふだんの世の中がいちばんよく見えるところ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["whn-e07"], "evidence": ["whn-p14"]}
+ ],
+ "surveys": [
+  {"person": "wang-huan", "topic": "孝廉", "status": "記載なし", "note": "王渙伝を終わりまで読んだ。茂才。孝廉の記事は無い。"}
+ ]
+}

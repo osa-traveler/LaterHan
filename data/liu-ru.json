@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "劉儒傳"},
+ "passages": [
+  {"id": "lru-p01", "layer": "本文", "quote": "劉儒字叔林東郡陽平人也"},
+  {"id": "lru-p02", "layer": "本文", "quote": "郭林宗常謂儒口訥心辯有珪璋之質"},
+  {"id": "lru-p03", "layer": "本文", "quote": "察孝亷舉髙第三遷侍中"},
+  {"id": "lru-p04", "layer": "本文", "quote": "桓帝時數有災異下䇿博求直言儒上封事十條極言得失辭甚忠切帝不能納出為任城相"},
+  {"id": "lru-p05", "layer": "本文", "quote": "徴拜議郎㑹竇武事下獄自殺"}
+ ],
+ "events": [
+  {"id": "lru-e01", "person": "liu-ru", "kind": "出自", "layer": "本文", "summary": "字は叔林、東郡陽平の人。", "evidence": ["lru-p01"]},
+  {"id": "lru-e02", "person": "liu-ru", "kind": "評価", "layer": "本文", "summary": "郭林宗が「口は訥だが心は辯じ、珪璋の質がある」と評した。", "participants": [{"role": "評価者", "name": "郭林宗", "person": "guo-linzong"}], "evidence": ["lru-p02"]},
+  {"id": "lru-e03", "person": "liu-ru", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に察せられた。", "evidence": ["lru-p03"], "links": [{"to": "lru-e04", "kind": "経路"}]},
+  {"id": "lru-e04", "person": "liu-ru", "kind": "任命", "office": "侍中", "layer": "本文", "summary": "髙第に挙げられ、三たび遷って侍中。", "evidence": ["lru-p03"]},
+  {"id": "lru-e05", "person": "liu-ru", "kind": "上書", "layer": "本文", "summary": "災異について広く直言を求められ、封事十条で得失を極言した。帝は納れず、任城相に出した。", "evidence": ["lru-p04"]},
+  {"id": "lru-e06", "person": "liu-ru", "kind": "死", "layer": "本文", "summary": "議郎に徴されたが、竇武の事で獄に下り、自殺した。", "participants": [{"role": "連坐のもと", "name": "竇武", "person": "dou-wu"}], "evidence": ["lru-p05"]}
+ ],
+ "surveys": [
+  {"person": "liu-ru", "topic": "孝廉", "status": "記載あり", "note": "黨錮列傳の劉儒の項を終わりまで読んだ。「察孝亷舉髙第三遷侍中」。"}
+ ]
+}

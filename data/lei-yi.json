@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "111", "juan_common": "81", "biography": "雷義傳"},
+ "passages": [
+  {"id": "lyi-p01", "layer": "本文", "quote": "雷義字仲公豫章鄱陽人也初為郡功曹嘗擢舉善人不伐其功"},
+  {"id": "lyi-p02", "layer": "本文", "quote": "罪者後以金二斤謝之義不受"},
+  {"id": "lyi-p03", "layer": "本文", "quote": "投金於承塵上後葺理屋宇乃得金"},
+  {"id": "lyi-p04", "layer": "本文", "quote": "義乃以付縣曹"},
+  {"id": "lyi-p05", "layer": "本文", "quote": "後舉孝廉拜尚書侍郎有同時郎坐事當居刑作"},
+  {"id": "lyi-p06", "layer": "本文", "quote": "義黙自表取其罪以此論司寇同臺郎覺之委位自上乞贖義罪順帝詔皆除刑"},
+  {"id": "lyi-p07", "layer": "本文", "quote": "義歸舉茂才讓於陳重刺史不聼"},
+  {"id": "lyi-p08", "layer": "本文", "quote": "義歸舉茂才讓於陳重刺史不聼義遂佯狂被髪走不應命"},
+  {"id": "lyi-p09", "layer": "本文", "quote": "鄉里為之語曰膠漆自謂堅不如雷與陳三府同時俱辟二人"},
+  {"id": "lyi-p10", "layer": "本文", "quote": "使持節督郡國行風俗太守令長坐者凡七十人旋拜侍御史除南頓令卒官"},
+  {"id": "lyi-a01", "layer": "本文", "juan": 111, "juan_common": "81", "biography": "陳重傳", "quote": "少與同郡雷義為友"}
+ ],
+ "events": [
+  {"id": "lyi-e01", "person": "lei-yi", "kind": "地方属吏", "office": "功曹", "layer": "本文", "summary": "字は仲公、豫章鄱陽の人。郡の功曹として善人を薦め、功を誇らなかった。", "evidence": ["lyi-p01"]},
+  {"id": "lyi-e02", "person": "lei-yi", "kind": "謝絶", "layer": "本文", "summary": "死罪を救った人が金二斤を持って来たが受けず、天井に投げこまれた金は、後に見つけて縣に納めた。", "evidence": ["lyi-p02", "lyi-p03", "lyi-p04"], "links": [{"to": "lyi-e01", "kind": "作用"}]},
+  {"id": "lyi-e03", "person": "lei-yi", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられ、尚書侍郎となった。", "evidence": ["lyi-p05"], "links": [{"to": "lyi-e04", "kind": "経路"}]},
+  {"id": "lyi-e04", "person": "lei-yi", "kind": "任命", "office": "尚書侍郎", "layer": "本文", "summary": "尚書侍郎となった。", "evidence": ["lyi-p05"]},
+  {"id": "lyi-e05", "person": "lei-yi", "kind": "処罰", "layer": "本文", "summary": "同僚の罪を黙って自分のものと申し出て罪を論じられた。同僚が気づいて官を棄て、順帝が詔で刑を除いた。", "participants": [{"role": "救済者", "name": "順帝", "person": "shun-di"}], "evidence": ["lyi-p06"], "links": [{"to": "lyi-e04", "kind": "作用"}]},
+  {"id": "lyi-e06", "person": "lei-yi", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "茂才に挙げられた。", "evidence": ["lyi-p07"], "links": [{"to": "lyi-e05", "kind": "作用"}]},
+  {"id": "lyi-e07", "person": "lei-yi", "kind": "辞退", "layer": "本文", "summary": "陳重に譲って聴かれず、狂ったふりをして髪を乱して走り、命に応じなかった。", "participants": [{"role": "対象", "name": "陳重", "person": "chen-zhong-jg"}], "evidence": ["lyi-p08"], "links": [{"to": "lyi-e06", "kind": "応答"}]},
+  {"id": "lyi-e08", "person": "lei-yi", "kind": "評価", "layer": "本文", "summary": "鄉里は「膠と漆は堅いというが、雷と陳に如かず」と言い、三府が同時に二人を辟した。", "evidence": ["lyi-p09"], "links": [{"to": "lyi-e07", "kind": "作用"}]},
+  {"id": "lyi-e09", "person": "lei-yi", "kind": "使者", "office": "侍御史・南頓令", "layer": "本文", "summary": "郡國の風俗を督し、太守・令長の七十人を坐させた。侍御史、南頓令となり、官で死んだ。", "evidence": ["lyi-p10"]}
+ ],
+ "relations": [
+  {"id": "lyi-r01", "person": "lei-yi", "kind": "友人", "other": "chen-zhong-jg", "layer": "本文", "note": "同郡の友。", "evidence": ["lyi-a01"]}
+ ],
+ "surveys": [
+  {"person": "lei-yi", "topic": "孝廉", "status": "記載あり", "note": "雷義伝を終わりまで読んだ。「後舉孝廉拜尚書侍郎」。"}
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "104下", "juan_common": "74下", "biography": "袁紹傳（子譚）"},
+ "passages": [
+  {"id": "ytn-p01", "layer": "本文", "quote": "譚自稱車騎将軍出軍黎陽尚少與其兵而使逢紀隨之譚求益兵審配等又議不與譚怒殺逢紀"},
+  {"id": "ytn-p02", "layer": "本文", "quote": "曹操度河攻譚譚告急於尚"},
+  {"id": "ytn-p03", "layer": "本文", "quote": "大戰城下譚尚敗退"},
+  {"id": "ytn-p04", "layer": "本文", "quote": "郭圖辛評因此謂譚曰使先公出将軍為兄後者皆是審配之所搆也譚然之遂引兵攻尚戰於外門譚敗"},
+  {"id": "ytn-p05", "layer": "本文", "quote": "脩曰兄弟者左右手也"},
+  {"id": "ytn-p06", "layer": "本文", "quote": "譚不從尚復自将攻譚"},
+  {"id": "ytn-p07", "layer": "本文", "quote": "譚奔平原而遣潁川辛毗詣曹操請救"},
+  {"id": "ytn-p08", "layer": "本文", "quote": "劉表以書諫譚曰天降災害"},
+  {"id": "ytn-p09", "layer": "本文", "quote": "又與尚書諫之並不從"},
+  {"id": "ytn-p10", "layer": "本文", "quote": "配獻書於譚曰"},
+  {"id": "ytn-p11", "layer": "本文", "quote": "操知譚詐乃以子整聘譚女以安之"},
+  {"id": "ytn-p12", "layer": "本文", "quote": "譚墮馬顧曰咄兒過我我能富貴汝言未絶口頭已斷地於是斬郭圖等戮其妻子"},
+  {"id": "ytn-p13", "layer": "本文", "quote": "使先公出将軍為兄後者"},
+  {"id": "ytn-p14", "layer": "本文", "quote": "譚謂尚曰我鎧甲不精"}
+ ],
+ "events": [
+  {"id": "ytn-e01", "person": "yuan-tan", "kind": "起兵", "layer": "本文", "summary": "父の跡を尚に取られ、車騎將軍を自称して黎陽に出た。兵を増やす願いを断られ、怒って逢紀を殺した。", "participants": [{"role": "殺された者", "name": "逢紀", "person": "feng-ji"}, {"role": "妨害者", "name": "審配", "person": "shen-pei"}], "evidence": ["ytn-p01"]},
+  {"id": "ytn-e02", "person": "yuan-tan", "kind": "敗北", "layer": "本文", "summary": "曹操に攻められ、尚と黎陽で防いだが、城下に大敗して鄴に逃げた。", "participants": [{"role": "勝った者", "name": "曹操", "person": "cao-cao"}, {"role": "共同者", "name": "尚", "person": "yuan-shang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ytn-p02", "ytn-p03"]},
+  {"id": "ytn-e03", "person": "yuan-tan", "kind": "事件", "layer": "本文", "summary": "郭圖らに「兄の後に出されたのは審配の仕業」と言われ、兵を引いて尚を攻めたが敗れた。", "participants": [{"role": "説いた者", "name": "郭圖", "person": "guo-tu"}, {"role": "相手", "name": "尚", "person": "yuan-shang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ytn-p04"]},
+  {"id": "ytn-e04", "person": "yuan-tan", "kind": "進言", "layer": "本文", "summary": "王脩が「兄弟は左右の手」と諫め、佞臣を斬って睦めと説いたが、従わなかった。", "participants": [{"role": "進言者", "name": "脩", "person": "wang-xiu-yt", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ytn-p05", "ytn-p06"], "links": [{"to": "ytn-e03", "kind": "作用"}]},
+  {"id": "ytn-e05", "person": "yuan-tan", "kind": "請託", "layer": "本文", "summary": "尚に囲まれて平原に奔り、辛毗を遣って曹操に救いを請うた。", "participants": [{"role": "使い", "name": "辛毗", "person": "xin-pi"}, {"role": "依頼先", "name": "曹操", "person": "cao-cao"}], "evidence": ["ytn-p07"], "links": [{"to": "ytn-e03", "kind": "応答"}]},
+  {"id": "ytn-e06", "person": "yuan-tan", "kind": "書", "layer": "本文", "summary": "劉表が、親を棄てて異族につくなと諫める書を送ったが、従わなかった。審配も書を献じたが、納れなかった。", "participants": [{"role": "諫めた者", "name": "劉表", "person": "liu-biao"}, {"role": "諫めた者", "name": "配", "person": "shen-pei", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ytn-p08", "ytn-p09", "ytn-p10"], "links": [{"to": "ytn-e05", "kind": "作用"}]},
+  {"id": "ytn-e07", "person": "yuan-tan", "kind": "婚姻", "layer": "本文", "summary": "曹操は譚の偽りを知りながら、子の整に譚の女を娶らせて安心させた。", "participants": [{"role": "相手", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ytn-p11"]},
+  {"id": "ytn-e08", "person": "yuan-tan", "kind": "死", "layer": "本文", "summary": "曹操に背いて南皮に囲まれ、髪を乱して馬で逃げて落ち、「私を見逃せば富貴にする」と言い終わらぬうちに斬られた。郭圖らも斬られた。", "participants": [{"role": "殺された者", "name": "郭圖", "person": "guo-tu"}], "evidence": ["ytn-p12"], "links": [{"to": "ytn-e05", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "ytn-r01", "person": "yuan-tan", "kind": "父", "other": "yuan-shao", "layer": "本文", "note": "袁紹が父（先公）。", "evidence": ["ytn-p13"]},
+  {"id": "ytn-r02", "person": "yuan-tan", "kind": "弟", "other": "yuan-shang", "layer": "本文", "note": "尚が弟。", "evidence": ["ytn-p14"]}
+ ],
+ "surveys": [
+  {"person": "yuan-tan", "topic": "孝廉", "status": "記載なし", "note": "袁紹傳の附の袁譚・袁尚のところを、公孫度の附まで読んだ。推薦の記事は無い。初めの官の青州刺史は袁紹傳にある。"}
+ ]
+}

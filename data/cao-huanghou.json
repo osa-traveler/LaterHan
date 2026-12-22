@@ -1,0 +1,37 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10下", "juan_common": "10下", "biography": "曹皇后紀"},
+ "passages": [
+  {"id": "cjh-p01", "layer": "本文", "quote": "獻穆曹皇后諱節魏公曹操之中女也"},
+  {"id": "cjh-p02", "layer": "本文", "quote": "建安十八年操進三女憲節華為夫人"},
+  {"id": "cjh-p03", "layer": "本文", "quote": "十九年並拜為貴人"},
+  {"id": "cjh-p04", "layer": "本文", "quote": "及伏皇后被弑明年立節為皇后"},
+  {"id": "cjh-p05", "layer": "本文", "quote": "魏受禪遣使求璽綬后怒不與如此數輩"},
+  {"id": "cjh-p06", "layer": "本文", "quote": "以璽綬抵軒下因涕泣橫流曰天不祚爾左右皆莫能仰視"},
+  {"id": "cjh-p07", "layer": "本文", "quote": "魏氏既立以后為山陽公夫人"},
+  {"id": "cjh-p08", "layer": "本文", "quote": "魏景初元年薨合葬禪陵車服禮儀皆依漢制"},
+  {"id": "cjh-p09", "layer": "本文", "quote": "魏公曹操之中女也"},
+  {"id": "cjh-p10", "layer": "本文", "quote": "獻穆曹皇后諱節"},
+  {"id": "cjh-p11", "layer": "本文", "quote": "自後四十一年魏景初元年薨"},
+  {"id": "cjh-p12", "layer": "本文", "quote": "后怒不與如此數輩"}
+ ],
+ "events": [
+  {"id": "cjh-e01", "person": "cao-huanghou", "kind": "出自", "layer": "本文", "summary": "諱は節、魏公曹操の中女。", "participants": [{"role": "父", "name": "曹操", "person": "cao-cao"}], "evidence": ["cjh-p01"]},
+  {"id": "cjh-e02", "person": "cao-huanghou", "kind": "婚姻", "date_original": "建安十八年", "layer": "本文", "summary": "建安十八年、曹操が三人の女を獻帝の夫人として進め、十九年に貴人となった。", "participants": [{"role": "推薦者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cjh-p02", "cjh-p03"]},
+  {"id": "cjh-e03", "person": "cao-huanghou", "kind": "任命", "office": "皇后", "layer": "本文", "summary": "伏皇后が殺された翌年、皇后に立てられた。", "participants": [{"role": "前任", "name": "伏皇后", "person": "fu-shou"}], "evidence": ["cjh-p04"]},
+  {"id": "cjh-e04", "person": "cao-huanghou", "kind": "譴責", "layer": "本文", "summary": "魏が禅りを受け、使いが璽綬を求めたが、怒って数度渡さなかった。使いを責めて璽を軒下に投げ「天はおまえに幸いしない」と泣き、左右は顔を上げられなかった。", "evidence": ["cjh-p05", "cjh-p06"]},
+  {"id": "cjh-e05", "person": "cao-huanghou", "kind": "任命", "office": "山陽公夫人", "layer": "本文", "summary": "魏のもとで山陽公夫人となった。", "evidence": ["cjh-p07"], "links": [{"to": "cjh-e04", "kind": "作用"}]},
+  {"id": "cjh-e06", "person": "cao-huanghou", "kind": "死", "date_original": "魏景初元年", "layer": "本文", "summary": "魏の景初元年に薨じ、漢の礼で禪陵に合葬された。", "evidence": ["cjh-p08"]}
+ ],
+ "relations": [
+  {"id": "cjh-r01", "person": "cao-huanghou", "kind": "父", "other": "cao-cao", "layer": "本文", "note": "曹操が父。", "evidence": ["cjh-p09"]},
+  {"id": "cjh-r02", "person": "cao-huanghou", "kind": "夫", "other": "xian-di", "layer": "本文", "note": "獻帝が夫。", "evidence": ["cjh-p10"]}
+ ],
+ "notes": [
+  {"id": "cjh-q01", "kind": "未解決点", "person": "cao-huanghou", "title": "「自後四十一年」と景初元年", "detail": "紀は「自後四十一年、魏景初元年薨」と書く。魏が立った年（二二〇年）から景初元年（二三七年）までは十七年で、合わない。年号か年数のどちらかに誤りがあると見えるが、底本のまま置く。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "ほかの版本の年号（景元元年とする本があるか）を見る。", "date": "2026-12-23", "events": ["cjh-e06"], "evidence": ["cjh-p11"]},
+  {"id": "cjh-q02", "kind": "考察", "person": "cao-huanghou", "persons": ["cao-cao", "fu-shou"], "title": "漢の側に立った曹操の女", "detail": "兄の家が受けた禅りに、皇后だけが怒った。父の曹操が前の伏皇后を殺して据えた皇后が、最後に漢の璽を守ろうとしたと、この紀は書く。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["cjh-e04"], "evidence": ["cjh-p12", "cjh-p04"]}
+ ],
+ "surveys": [
+  {"person": "cao-huanghou", "topic": "孝廉", "status": "該当なし", "note": "皇后。孝廉の経路に乗らない。皇后紀の獻穆曹皇后の項を終わりまで読んだ。"}
+ ]
+}

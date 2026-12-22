@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "114", "juan_common": "84", "biography": "孝女曹娥"},
+ "passages": [
+  {"id": "cae-p01", "layer": "本文", "quote": "孝女曹娥者會稽上虞人也父盱能絃歌為巫祝漢安二年五月五日於縣江泝濤迎婆娑神溺死不得屍骸"},
+  {"id": "cae-p02", "layer": "本文", "quote": "娥年十四乃㳂江號哭晝夜不絶聲旬有七日遂投江而死"},
+  {"id": "cae-p03", "layer": "本文", "quote": "至元嘉元年縣長度尚改葬娥於江南道傍為立碑焉"},
+  {"id": "cae-p04", "layer": "本文", "quote": "父盱能絃歌為巫祝"},
+  {"id": "cae-p05", "layer": "本文", "quote": "為立碑焉"}
+ ],
+ "events": [
+  {"id": "cae-e01", "person": "cao-e", "kind": "家族の被害", "date_original": "漢安二年五月五日", "layer": "本文", "summary": "㑹稽上虞の人。父の盱は巫祝で、漢安二年五月五日、江に神を迎えて溺れ、屍が得られなかった。", "participants": [{"role": "父", "name": "盱", "person": "cao-xu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cae-p01"]},
+  {"id": "cae-e02", "person": "cao-e", "kind": "死", "layer": "本文", "summary": "十四歳で、江に沿って十七日、昼夜泣き続け、江に身を投げた。", "evidence": ["cae-p02"], "links": [{"to": "cae-e01", "kind": "応答"}]},
+  {"id": "cae-e03", "person": "cao-e", "kind": "顕彰", "date_original": "元嘉元年", "layer": "本文", "summary": "元嘉元年、縣長の度尚が道のそばに改めて葬り、碑を立てた。", "participants": [{"role": "葬った者", "name": "度尚", "person": "du-shang"}], "evidence": ["cae-p03"], "links": [{"to": "cae-e02", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "cae-r01", "person": "cao-e", "kind": "父", "other": "cao-xu", "layer": "本文", "note": "盱が父。", "evidence": ["cae-p04"]}
+ ],
+ "notes": [
+  {"id": "cae-q01", "kind": "調べたいこと", "question": "曹娥碑の文は、だれが書いたか。", "person": "cao-e", "persons": ["du-shang", "yang-xiu"], "title": "曹娥碑の文", "detail": "伝は碑を立てたことだけを書く。碑の文と、それをめぐる曹操と楊脩の話は、この伝には無い。", "author": "AI", "status": "未着手", "next_step": "碑文を引く注や世説新語を、出どころを分けて確かめる。", "date": "2026-12-23", "evidence": ["cae-p05"]}
+ ],
+ "surveys": [
+  {"person": "cao-e", "topic": "孝廉", "status": "該当なし", "note": "孝女曹娥の伝を終わりまで読んだ。官の推薦の外にいる人。"}
+ ]
+}

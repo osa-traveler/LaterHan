@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "78", "juan_common": "48", "biography": "爰延傳"},
+ "passages": [
+  {"id": "yyn-p01", "layer": "本文", "quote": "爰延字季平陳留外黄人也清苦好學能通經教授性質慤少言辭"},
+  {"id": "yyn-p02", "layer": "本文", "quote": "縣令隴西牛述好士知人乃禮請延為廷掾范丹為功曹濮陽潛為主簿常共言談而已"},
+  {"id": "yyn-p03", "layer": "本文", "quote": "後令史昭以為鄉嗇夫仁化大行人但聞嗇夫不知郡縣"},
+  {"id": "yyn-p04", "layer": "本文", "quote": "桓帝時徴博士太尉楊秉等舉賢良方正再遷為侍中"},
+  {"id": "yyn-p05", "layer": "本文", "quote": "舉賢良方正再遷為侍中"},
+  {"id": "yyn-p06", "layer": "本文", "quote": "帝游上林苑從容問延曰朕何如主也"},
+  {"id": "yyn-p07", "layer": "本文", "quote": "對曰陛下為漢中主"},
+  {"id": "yyn-p08", "layer": "本文", "quote": "尚書令陳蕃任事則化中常侍黄門豫政則亂"},
+  {"id": "yyn-p09", "layer": "本文", "quote": "敬聞闕矣拜五官中郎將"},
+  {"id": "yyn-p10", "layer": "本文", "quote": "陛下以河南尹鄧萬有龍潛之舊封為通侯"},
+  {"id": "yyn-p11", "layer": "本文", "quote": "引見與之對博上下媟黷有虧尊嚴"},
+  {"id": "yyn-p12", "layer": "本文", "quote": "帝省其奏因以病自上乞骸骨還家"},
+  {"id": "yyn-p13", "layer": "本文", "quote": "靈帝復特徴不行病卒"}
+ ],
+ "events": [
+  {"id": "yyn-e01", "person": "yuan-yan", "kind": "出自", "layer": "本文", "summary": "字は季平、陳留外黄の人。貧しくとも学を好み、教えた。素朴で言葉が少なかった。", "evidence": ["yyn-p01"]},
+  {"id": "yyn-e02", "person": "yuan-yan", "kind": "招聘", "office": "廷掾", "layer": "本文", "count_status": "件数不定", "summary": "縣令の牛述に人物を認められて廷掾に請われ、功曹の范丹、主簿の濮陽潛と、ともに語るだけで治まった。", "participants": [{"role": "招聘者", "name": "牛述", "person": "niu-shu"}, {"role": "同僚", "name": "范丹", "person": "fan-ran"}], "evidence": ["yyn-p02"]},
+  {"id": "yyn-e03", "person": "yuan-yan", "kind": "治績", "office": "鄉嗇夫", "layer": "本文", "summary": "鄉嗇夫となると、民は嗇夫だけを知って郡縣を知らないほどになった。", "evidence": ["yyn-p03"]},
+  {"id": "yyn-e04", "person": "yuan-yan", "kind": "推薦", "category": "賢良方正", "layer": "本文", "count_status": "1件", "summary": "桓帝のとき博士に徴され、太尉の楊秉らに賢良方正に挙げられて侍中となった。", "participants": [{"role": "推薦者", "name": "楊秉", "person": "yang-bing"}], "evidence": ["yyn-p04"], "links": [{"to": "yyn-e05", "kind": "経路"}]},
+  {"id": "yyn-e05", "person": "yuan-yan", "kind": "任命", "office": "侍中", "layer": "本文", "summary": "侍中。", "evidence": ["yyn-p05"]},
+  {"id": "yyn-e06", "person": "yuan-yan", "kind": "問答", "office": "五官中郎將", "layer": "本文", "summary": "桓帝に「朕はどんな主か」と問われ「漢の中くらいの主です。陳蕃が事に当たれば治まり、宦官があずかれば乱れます」と答えた。帝は過ちを聞いたと言った。", "participants": [{"role": "問うた者", "name": "帝", "person": "huan-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "ほめられた者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["yyn-p06", "yyn-p07", "yyn-p08", "yyn-p09"]},
+  {"id": "yyn-e07", "person": "yuan-yan", "kind": "上書", "office": "大鴻臚", "layer": "本文", "summary": "客星が帝座をよぎり、帝が鄧萬を侯に封じて博を打つのを、親しむ相手を慎めと諫めた。用いられず、病と言って帰った。", "participants": [{"role": "弾劾された者", "name": "鄧萬", "person": "deng-wanshi"}], "evidence": ["yyn-p10", "yyn-p11", "yyn-p12"]},
+  {"id": "yyn-e08", "person": "yuan-yan", "kind": "死", "layer": "本文", "summary": "靈帝が特に徴したが行かず、病死した。", "participants": [{"role": "徴した者", "name": "靈帝", "person": "ling-di"}], "evidence": ["yyn-p13"]}
+ ],
+ "surveys": [
+  {"person": "yuan-yan", "topic": "孝廉", "status": "記載なし", "note": "爰延伝を終わりまで読んだ。縣の吏、博士の徴、賢良方正。孝廉の記事は無い。"}
+ ]
+}

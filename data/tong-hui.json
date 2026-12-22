@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "106", "juan_common": "76", "biography": "童恢傳"},
+ "passages": [
+  {"id": "thi-p01", "layer": "本文", "quote": "童恢字漢宗琅邪姑幕人也父仲玉遭世凶荒傾家賑恤九族鄉里賴全者以百數"},
+  {"id": "thi-p02", "layer": "本文", "quote": "司徒楊賜聞其執法亷平乃辟之"},
+  {"id": "thi-p03", "layer": "本文", "quote": "及賜被劾當免掾屬悉投刺去恢獨詣闕爭之及得理掾屬悉歸府恢杖策而逝"},
+  {"id": "thi-p04", "layer": "本文", "quote": "復辟公府除不其令"},
+  {"id": "thi-p05", "layer": "本文", "quote": "牢獄連年無囚比縣流人歸化徙居二萬餘"},
+  {"id": "thi-p06", "layer": "本文", "quote": "汝若是殺人者當垂頭服罪自知非者當號呼稱寃一虎低頭閉目狀如震懼即時殺之其一視恢鳴吼踊躍自奮遂令放釋"},
+  {"id": "thi-p07", "layer": "本文", "quote": "青州舉尤異遷丹陽太守𭧂疾而卒"},
+  {"id": "thi-p08", "layer": "本文", "quote": "弟翊字漢文名高於恢宰府先辟之翊陽喑不肯仕及恢被命乃就孝亷除須昌長"},
+  {"id": "thi-p09", "layer": "本文", "quote": "乃就孝亷除須昌長化有異政吏人生為立碑"},
+  {"id": "thi-p10", "layer": "本文", "quote": "弟翊字漢文"}
+ ],
+ "events": [
+  {"id": "thi-e01", "person": "tong-hui", "kind": "出自", "layer": "本文", "summary": "字は漢宗、琅邪姑幕の人。父の仲玉は凶荒に家を傾けて百を数える人を救った。", "evidence": ["thi-p01"]},
+  {"id": "thi-e02", "person": "tong-hui", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司徒の楊賜に、法を執ること廉平と聞かれて辟された。", "participants": [{"role": "辟した者", "name": "楊賜", "person": "yang-ci"}], "evidence": ["thi-p02"]},
+  {"id": "thi-e03", "person": "tong-hui", "kind": "行状", "layer": "本文", "summary": "賜が劾されて掾屬がみな去るなか、一人で闕に行って争った。理を得て皆が戻ると、杖をついて去った。", "evidence": ["thi-p03"], "links": [{"to": "thi-e02", "kind": "応答"}]},
+  {"id": "thi-e04", "person": "tong-hui", "kind": "任命", "office": "不其令", "layer": "本文", "summary": "再び公府に辟されて不其令となった。獄に囚はなく、二万余戸が移ってきた。", "evidence": ["thi-p04", "thi-p05"], "links": [{"to": "thi-e03", "kind": "作用"}]},
+  {"id": "thi-e05", "person": "tong-hui", "kind": "逸話", "layer": "本文", "summary": "人を害した虎を二頭捕え「人を殺したなら頭を垂れて罪に服せ、違うなら呼んで冤を称せ」と呪した。頭を垂れた虎を殺し、吼えた虎を放した。", "evidence": ["thi-p06"], "links": [{"to": "thi-e04", "kind": "作用"}]},
+  {"id": "thi-e06", "person": "tong-hui", "kind": "死", "office": "丹陽太守", "layer": "本文", "summary": "尤異に挙げられて丹陽太守となり、にわかに病んで死んだ。", "evidence": ["thi-p07"]},
+  {"id": "thi-e07", "person": "tong-yi", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "弟の翊は、兄が用いられるまで口がきけないふりをして仕えず、兄が命を受けてから孝廉に就いた。", "evidence": ["thi-p08"], "links": [{"to": "thi-e08", "kind": "経路"}]},
+  {"id": "thi-e08", "person": "tong-yi", "kind": "任命", "office": "須昌長", "layer": "本文", "summary": "翊は須昌長となり、生きているうちに碑を立てられた。", "evidence": ["thi-p09"]}
+ ],
+ "relations": [
+  {"id": "thi-r01", "person": "tong-hui", "kind": "弟", "other": "tong-yi", "layer": "本文", "note": "翊が弟。", "evidence": ["thi-p10"]}
+ ],
+ "surveys": [
+  {"person": "tong-hui", "topic": "孝廉", "status": "記載なし", "note": "童恢伝を終わりまで読んだ。本人は公府の辟。弟の翊が孝廉に就いた。"}
+ ]
+}

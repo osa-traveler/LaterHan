@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10下", "juan_common": "10下", "biography": "宋皇后紀"},
+ "passages": [
+  {"id": "shl-p01", "layer": "本文", "quote": "靈帝宋皇后諱某扶風平陵人也肅宗宋貴人之從曾孫也"},
+  {"id": "shl-p02", "layer": "本文", "quote": "建寧三年選入掖庭爲貴人眀年立為皇后父酆執金吾"},
+  {"id": "shl-p03", "layer": "本文", "quote": "初中常侍王甫枉誅勃海王悝及妃宋氏妃即后之姑也甫恐后怨之乃與太中大夫程阿共構言皇后挾左道祝詛"},
+  {"id": "shl-p04", "layer": "本文", "quote": "光和元年遂䇿收璽綬后自致暴室以憂死在位八年父及兄弟並被誅"},
+  {"id": "shl-p05", "layer": "本文", "quote": "諸常侍小黄門在省闥者皆憐宋氏無辜共合錢物收葬廢后及酆父子"},
+  {"id": "shl-p06", "layer": "本文", "quote": "帝後夢見桓帝怒曰宋皇后有何罪過"},
+  {"id": "shl-p07", "layer": "本文", "quote": "事問於羽林左監許永"},
+  {"id": "shl-p08", "layer": "本文", "quote": "帝弗能用尋亦崩焉"},
+  {"id": "shl-p09", "layer": "本文", "quote": "靈帝宋皇后諱某"},
+  {"id": "shl-p10", "layer": "本文", "quote": "父酆執金吾"},
+  {"id": "shl-p11", "layer": "本文", "quote": "父及兄弟並被誅"}
+ ],
+ "events": [
+  {"id": "shl-e01", "person": "song-huanghou", "kind": "出自", "layer": "本文", "summary": "扶風平陵の人。章帝の宋貴人の從曾孫。", "evidence": ["shl-p01"]},
+  {"id": "shl-e02", "person": "song-huanghou", "kind": "任命", "office": "皇后", "date_original": "眀年", "date_reading": {"era": "建寧", "year": 4, "certainty": "文脈", "reason": "前の「建寧三年」の翌年。"}, "layer": "本文", "summary": "建寧三年に貴人となり、翌年、皇后に立てられた。父の酆は執金吾、不其鄉侯。", "participants": [{"role": "父", "name": "酆", "person": "song-feng", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["shl-p02"]},
+  {"id": "shl-e03", "person": "song-huanghou", "kind": "誣告", "layer": "本文", "summary": "中常侍の王甫は、勃海王悝と、その妃で后の姑の宋氏を枉げて殺していた。怨みを恐れ、程阿と「皇后が左道で祝詛した」と誣いた。", "participants": [{"role": "誣告者", "name": "王甫", "person": "wang-fu"}], "evidence": ["shl-p03"]},
+  {"id": "shl-e04", "person": "song-huanghou", "kind": "死", "date_original": "光和元年", "layer": "本文", "summary": "光和元年、璽綬を取り上げられ、自ら暴室に行って憂死した。父と兄弟も誅された。", "evidence": ["shl-p04"], "links": [{"to": "shl-e03", "kind": "応答"}]},
+  {"id": "shl-e05", "person": "song-huanghou", "kind": "葬送", "layer": "本文", "summary": "宮中の常侍と小黄門が罪無きを憐れみ、銭を出しあって后と父子を葬った。", "evidence": ["shl-p05"], "links": [{"to": "shl-e04", "kind": "作用"}]},
+  {"id": "shl-e06", "person": "song-huanghou", "kind": "逸話", "layer": "本文", "summary": "帝の夢に桓帝が現れて怒った。許永は冤を説いて改葬を勧めたが、帝は用いず、まもなく崩じた。", "participants": [{"role": "進言者", "name": "許永", "person": "xu-yong-yl"}], "evidence": ["shl-p06", "shl-p07", "shl-p08"], "links": [{"to": "shl-e04", "kind": "作用"}]}
+ ],
+ "relations": [
+  {"id": "shl-r01", "person": "song-huanghou", "kind": "夫", "other": "ling-di", "layer": "本文", "note": "靈帝が夫。", "evidence": ["shl-p09"]},
+  {"id": "shl-r02", "person": "song-huanghou", "kind": "父", "other": "song-feng", "layer": "本文", "note": "酆が父。", "evidence": ["shl-p10"]}
+ ],
+ "notes": [
+  {"id": "shl-q01", "kind": "調べたいこと", "question": "宋氏の誅に連なって曹操が免官された、という記事はどこにあるか。", "person": "song-huanghou", "persons": ["cao-cao"], "title": "曹操の連座と宋皇后", "detail": "三国志の注に、曹操が宋氏の縁者の罪に連なって免官されたとある、という話が知られる。後漢書のこの紀には曹氏の名は出ない。", "author": "AI", "status": "未着手", "next_step": "三国志の武帝紀の注に当たる。底本は決めていない。", "date": "2026-12-23", "events": ["shl-e04"], "evidence": ["shl-p11"]}
+ ],
+ "surveys": [
+  {"person": "song-huanghou", "topic": "孝廉", "status": "該当なし", "note": "皇后。孝廉の経路に乗らない。皇后紀の宋皇后の項を終わりまで読んだ。"}
+ ]
+}

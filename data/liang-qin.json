@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "77", "juan_common": "47", "biography": "梁慬傳"},
+ "passages": [
+  {"id": "lqn-p01", "layer": "本文", "quote": "梁慬字伯威北地弋居人也父諷歴州宰"},
+  {"id": "lqn-p02", "layer": "本文", "quote": "後坐失憲意髠輸武威武威太守承㫖殺之"},
+  {"id": "lqn-p03", "layer": "本文", "quote": "竇氏既滅和帝知其為憲所誣徴慬除為郎中"},
+  {"id": "lqn-p04", "layer": "本文", "quote": "延平元年拜西域副校尉"},
+  {"id": "lqn-p05", "layer": "本文", "quote": "尚上書求救詔慬將河西四郡羌胡五千騎馳赴之"},
+  {"id": "lqn-p06", "layer": "本文", "quote": "慬等出戰大破之連兵數月胡衆敗走乘勝追擊凡斬首萬餘級"},
+  {"id": "lqn-p07", "layer": "本文", "quote": "龜兹乃定"},
+  {"id": "lqn-p08", "layer": "本文", "quote": "慬進兵擊大破之乘勝追至昭武"},
+  {"id": "lqn-p09", "layer": "本文", "quote": "羌大豪三百餘人詣慬降並慰譬遣還故地河西四郡復安"},
+  {"id": "lqn-p10", "layer": "本文", "quote": "轉戰武功美陽關慬臨陣被創不顧連破走之"},
+  {"id": "lqn-p11", "layer": "本文", "quote": "慬被甲奔擊所向皆破"},
+  {"id": "lqn-p12", "layer": "本文", "quote": "單于脱㡌徒跣靣縛稽顙納質"},
+  {"id": "lqn-p13", "layer": "本文", "quote": "會熙卒于師即拜慬度遼將軍"},
+  {"id": "lqn-p14", "layer": "本文", "quote": "輙授以羌侯印綬坐專擅徴下獄扺罪明年校書郎馬融上書訟慬與護羌校尉龎參有詔原刑"},
+  {"id": "lqn-p15", "layer": "本文", "quote": "拜慬謁者將兵擊之至湖縣病卒"}
+ ],
+ "events": [
+  {"id": "lqn-e01", "person": "liang-qin", "kind": "出自", "layer": "本文", "summary": "字は伯威、北地弋居の人。父の諷は竇憲の意を失って武威で殺された。", "participants": [{"role": "怨みの相手", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lqn-p01", "lqn-p02"]},
+  {"id": "lqn-e02", "person": "liang-qin", "kind": "恩蔭", "office": "郎中", "layer": "本文", "summary": "竇氏が滅ぶと、和帝は父が誣いられたと知り、慬を郎中とした。", "participants": [{"role": "命じた者", "name": "和帝", "person": "he-di"}], "evidence": ["lqn-p03"], "links": [{"to": "lqn-e01", "kind": "応答"}]},
+  {"id": "lqn-e03", "person": "liang-qin", "kind": "任命", "office": "西域副校尉", "date_original": "延平元年", "layer": "本文", "summary": "延平元年、西域副校尉。都護の任尚の救いに向かった。", "participants": [{"role": "救おうとした相手", "name": "尚", "person": "ren-shang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lqn-p04", "lqn-p05"]},
+  {"id": "lqn-e04", "person": "liang-qin", "kind": "戦功", "layer": "本文", "summary": "龜兹の它乾城に入り、数万の兵に囲まれて数か月戦い、万余の首を斬って龜兹を定めた。", "evidence": ["lqn-p06", "lqn-p07"], "links": [{"to": "lqn-e03", "kind": "応答"}]},
+  {"id": "lqn-e05", "person": "liang-qin", "kind": "戦功", "layer": "本文", "summary": "都護が罷められて還る途中、反した羌を昭武まで追い、姑臧で三百余の大豪を降した。", "evidence": ["lqn-p08", "lqn-p09"]},
+  {"id": "lqn-e06", "person": "liang-qin", "kind": "戦功", "layer": "本文", "summary": "三輔の園陵が近いので、すぐ兵を引いて武功で羌と戦い、傷を負っても顧みず破った。", "evidence": ["lqn-p10"]},
+  {"id": "lqn-e07", "person": "liang-qin", "kind": "戦功", "office": "度遼將軍", "layer": "本文", "summary": "南單于の反に、甲を着けて奔り撃ち、虎澤で單于を降した。何熙の死のあと、度遼將軍となった。", "participants": [{"role": "上官", "name": "熙", "person": "he-xi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lqn-p11", "lqn-p12", "lqn-p13"]},
+  {"id": "lqn-e08", "person": "liang-qin", "kind": "下獄", "layer": "本文", "summary": "羌侯の印綬を勝手に授けたとして獄に下った。馬融が龎參とともに訴えて許された。", "participants": [{"role": "救済者", "name": "馬融", "person": "ma-rong"}, {"role": "同坐", "name": "龎參", "person": "pang-can"}], "evidence": ["lqn-p14"], "links": [{"to": "lqn-e07", "kind": "応答"}]},
+  {"id": "lqn-e09", "person": "liang-qin", "kind": "死", "office": "謁者", "layer": "本文", "summary": "謁者として羌を討ちに出、湖縣で病死した。", "evidence": ["lqn-p15"]}
+ ],
+ "surveys": [
+  {"person": "liang-qin", "topic": "孝廉", "status": "記載なし", "note": "梁慬伝を終わりまで読んだ。父の冤で郎中とされた。孝廉の記事は無い。"}
+ ]
+}

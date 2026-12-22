@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110下", "juan_common": "80下", "biography": "髙彪傳"},
+ "passages": [
+  {"id": "gbo-p01", "layer": "本文", "quote": "髙彪字義方吳郡無錫人也家本單寒至彪為諸生遊太學有雅才而訥於言"},
+  {"id": "gbo-p02", "layer": "本文", "quote": "常從馬融欲訪大義融疾不獲見"},
+  {"id": "gbo-p03", "layer": "本文", "quote": "公今養痾傲士故其宜也融省書慙追還之彪逝而不顧"},
+  {"id": "gbo-p04", "layer": "本文", "quote": "後郡舉孝廉試經第一除郎中校書東觀"},
+  {"id": "gbo-p05", "layer": "本文", "quote": "後郡舉孝廉試經第一除郎中校書東觀數奏賦頌竒文因事諷諫靈帝異之"},
+  {"id": "gbo-p06", "layer": "本文", "quote": "時京兆第五永為督軍御史使督幽州"},
+  {"id": "gbo-p07", "layer": "本文", "quote": "議郎蔡邕等皆賦詩彪乃獨作箴"},
+  {"id": "gbo-p08", "layer": "本文", "quote": "邕等甚美其文以為莫尚也"},
+  {"id": "gbo-p09", "layer": "本文", "quote": "後遷内黄令帝勑同僚臨送祖於上東門詔東觀畫彪像以勸學者"},
+  {"id": "gbo-p10", "layer": "本文", "quote": "上書薦縣人申屠蟠等病卒於官"},
+  {"id": "gbo-p11", "layer": "本文", "quote": "詔東觀畫彪像以勸學者"},
+  {"id": "gbo-p12", "layer": "本文", "quote": "上書薦縣人申屠蟠等"}
+ ],
+ "events": [
+  {"id": "gbo-e01", "person": "gao-biao", "kind": "出自", "layer": "本文", "summary": "字は義方、吳郡無錫の人。家は單寒。太學に遊び、才はあるが口が重かった。", "evidence": ["gbo-p01"]},
+  {"id": "gbo-e02", "person": "gao-biao", "kind": "書", "layer": "本文", "summary": "馬融を訪ねて病と会われず、「周公は髪を握り食を吐いて士に会った。公が病を養って士に傲るのはもっともだ」と書を置いた。融は慙じて追ったが、顧みなかった。", "participants": [{"role": "訪ねられた者", "name": "馬融", "person": "ma-rong"}], "evidence": ["gbo-p02", "gbo-p03"]},
+  {"id": "gbo-e03", "person": "gao-biao", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "郡が孝廉に挙げた。", "evidence": ["gbo-p04"], "links": [{"to": "gbo-e04", "kind": "経路"}]},
+  {"id": "gbo-e04", "person": "gao-biao", "kind": "任命", "office": "郎中", "layer": "本文", "summary": "試經で第一となり、郎中として東觀で書を校した。奇文で諷諫し、靈帝に異とされた。", "participants": [{"role": "評価者", "name": "靈帝", "person": "ling-di"}], "evidence": ["gbo-p05"]},
+  {"id": "gbo-e05", "person": "gao-biao", "kind": "著作", "layer": "本文", "summary": "督軍御史の第五永の送別に、蔡邕らが詩を賦すなか、一人だけ箴を作った。邕らは及ぶものなしとした。", "participants": [{"role": "評価者", "name": "蔡邕", "person": "cai-yong"}, {"role": "見送られた者", "name": "第五永", "person": "diwu-yong"}], "evidence": ["gbo-p06", "gbo-p07", "gbo-p08"], "links": [{"to": "gbo-e04", "kind": "作用"}]},
+  {"id": "gbo-e06", "person": "gao-biao", "kind": "任命", "office": "内黄令", "layer": "本文", "summary": "内黄令となり、帝は同僚に見送らせ、東觀に彪の像を画かせて学ぶ者を励ました。申屠蟠らを薦め、官で病死した。", "participants": [{"role": "被推薦者", "name": "申屠蟠", "person": "shentu-pan"}], "evidence": ["gbo-p09", "gbo-p10"]}
+ ],
+ "notes": [
+  {"id": "gbo-q01", "kind": "考察", "person": "gao-biao", "persons": ["shentu-pan", "ma-rong", "cai-yong"], "title": "生きているうちに像を画かれた人", "detail": "東觀に像を画いたという記事があるが、姿は書かれていない。「縣人申屠蟠」とあるが、申屠蟠は陳留外黄の人で、内黄（魏郡）とは合わない。どちらかの字の誤りの疑いがある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["gbo-p11", "gbo-p12"]}
+ ],
+ "surveys": [
+  {"person": "gao-biao", "topic": "孝廉", "status": "記載あり", "note": "髙彪伝を終わりまで読んだ。「郡舉孝廉試經第一除郎中」。"}
+ ]
+}

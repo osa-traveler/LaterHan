@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "106", "juan_common": "76", "biography": "仇覽傳"},
+ "passages": [
+  {"id": "qln-p01", "layer": "本文", "quote": "仇覽字季智一名香陳留考城人也少為書生淳黙鄉里無知者年四十縣召補吏選為蒲亭長"},
+  {"id": "qln-p02", "layer": "本文", "quote": "至於果菜為限雞豕有數農事既畢乃令子弟羣居還就黌學"},
+  {"id": "qln-p03", "layer": "本文", "quote": "期年稱大化"},
+  {"id": "qln-p04", "layer": "本文", "quote": "人有陳元者獨與母居而母詣覽告元不孝"},
+  {"id": "qln-p05", "layer": "本文", "quote": "母守寡養孤苦身投老柰何肆忿於一朝欲致子以不義乎"},
+  {"id": "qln-p06", "layer": "本文", "quote": "化我鳴梟哺所生"},
+  {"id": "qln-p07", "layer": "本文", "quote": "考城令河内王渙政尚嚴猛聞覽以德化人署為主簿"},
+  {"id": "qln-p08", "layer": "本文", "quote": "以為鷹鸇不若鸞鳯"},
+  {"id": "qln-p09", "layer": "本文", "quote": "枳棘非鸞鳯所棲百里豈大賢之路"},
+  {"id": "qln-p10", "layer": "本文", "quote": "以一月奉為資勉卒景行"},
+  {"id": "qln-p11", "layer": "本文", "quote": "與先生同郡壌鄰房牖今京師英雄四集"},
+  {"id": "qln-p12", "layer": "本文", "quote": "天子修設太學豈但使人游談其中高揖而去"},
+  {"id": "qln-p13", "layer": "本文", "quote": "融以告郭林宗"},
+  {"id": "qln-p14", "layer": "本文", "quote": "林宗嗟歎下牀為拜"},
+  {"id": "qln-p15", "layer": "本文", "quote": "覽學畢歸鄉里州郡並請皆以疾辭"},
+  {"id": "qln-p16", "layer": "本文", "quote": "後徴方正遇疾而卒"},
+  {"id": "qln-p17", "layer": "本文", "quote": "考城令河内王渙政尚嚴猛"}
+ ],
+ "events": [
+  {"id": "qln-e01", "person": "qiu-lan", "kind": "地方属吏", "office": "蒲亭長", "layer": "本文", "summary": "字は季智、一名は香、陳留考城の人。鄉里に知られず、四十で縣に召されて蒲亭長となった。", "evidence": ["qln-p01"]},
+  {"id": "qln-e02", "person": "qiu-lan", "kind": "治績", "layer": "本文", "summary": "果樹・野菜・鶏・豚に決まりを設け、農が終わると子弟を学ばせ、喪を助けた。一年で大いに化した。", "evidence": ["qln-p02", "qln-p03"], "links": [{"to": "qln-e01", "kind": "作用"}]},
+  {"id": "qln-e03", "person": "qiu-lan", "kind": "逸話", "layer": "本文", "summary": "母が不孝を訴えた陳元を罰せず、母を諭して帰し、家に行って共に飲んで説いた。元は孝子となり、諺が生まれた。", "participants": [{"role": "対象", "name": "陳元", "person": "chen-yuan-kc"}], "evidence": ["qln-p04", "qln-p05", "qln-p06"]},
+  {"id": "qln-e04", "person": "qiu-lan", "kind": "問答", "office": "主簿", "layer": "本文", "summary": "考城令の王渙に主簿とされ、罰しないのは「鷹鸇の志」を欠くかと問われて「鷹鸇は鸞鳯に及ばない」と答えた。渙は一月の奉を与えて太學に送った。", "participants": [{"role": "問うた者", "name": "王渙", "person": "wang-huan-kc"}], "evidence": ["qln-p07", "qln-p08", "qln-p09", "qln-p10"], "links": [{"to": "qln-e03", "kind": "作用"}]},
+  {"id": "qln-e05", "person": "qiu-lan", "kind": "交友", "layer": "本文", "summary": "太學で隣の部屋の符融に、英雄が集う時になぜ引きこもるかと言われ「天子が太學を設けたのは、人に遊談させるためか」と去った。融は郭林宗と訪ね、林宗は牀を下りて拝した。", "evidence": ["qln-p11", "qln-p12", "qln-p13", "qln-p14"], "links": [{"to": "qln-e04", "kind": "作用"}]},
+  {"id": "qln-e06", "person": "qiu-lan", "kind": "辞退", "layer": "本文", "summary": "帰ると州郡の請いに病と言って応じなかった。", "evidence": ["qln-p15"]},
+  {"id": "qln-e07", "person": "qiu-lan", "kind": "徴召", "category": "方正", "layer": "本文", "count_status": "1件", "summary": "方正に徴されたが、病で死んだ。", "evidence": ["qln-p16"]}
+ ],
+ "notes": [
+  {"id": "qln-q01", "kind": "未解決点", "person": "qiu-lan", "persons": ["wang-huan", "wang-huan-kc"], "title": "考城令の王渙は、循吏伝の王渙ではない", "detail": "同じ循吏列傳の王渙は廣漢の人で、元興元年に死んでいる。仇覽の時の考城令は河内の人で、符融・郭林宗と同じ桓帝のころ。名が同じ別人として番号を分けた。", "author": "AI", "status": "未着手", "date": "2026-12-23", "events": ["qln-e04"], "evidence": ["qln-p17"]}
+ ],
+ "surveys": [
+  {"person": "qiu-lan", "topic": "孝廉", "status": "記載なし", "note": "仇覽伝を終わりまで読んだ。縣の吏から。方正の徴。孝廉の記事は無い。"}
+ ]
+}

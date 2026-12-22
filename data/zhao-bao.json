@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "111", "juan_common": "81", "biography": "趙苞傳"},
+ "passages": [
+  {"id": "zbo-p01", "layer": "本文", "quote": "趙苞字威豪甘陵東武城人從兄忠為中常侍苞深耻其門族有宦官名埶不與忠交通"},
+  {"id": "zbo-p02", "layer": "本文", "quote": "初仕州郡舉孝廉再遷廣陵令"},
+  {"id": "zbo-p03", "layer": "本文", "quote": "舉孝廉再遷廣陵令視事三年政教清明郡表其狀"},
+  {"id": "zbo-p04", "layer": "本文", "quote": "遷遼西太守抗厲威嚴名振邊俗"},
+  {"id": "zbo-p05", "layer": "本文", "quote": "遣使迎母及妻子垂當到郡道經柳城值鮮卑萬餘人入塞寇鈔苞母及妻子遂為所劫質載以撃郡"},
+  {"id": "zbo-p06", "layer": "本文", "quote": "苞悲號謂母曰為子無狀"},
+  {"id": "zbo-p07", "layer": "本文", "quote": "威豪人各有命何得相顧以虧忠義"},
+  {"id": "zbo-p08", "layer": "本文", "quote": "苞即時進戰賊悉摧破其母妻皆為所害"},
+  {"id": "zbo-p09", "layer": "本文", "quote": "封鄃侯苞葬訖謂鄉人曰食祿而避難非忠也殺母以全義非孝也如是有何面目立於天下遂歐血而死"},
+  {"id": "zbo-p10", "layer": "本文", "quote": "殺母以全義非孝也"}
+ ],
+ "events": [
+  {"id": "zbo-e01", "person": "zhao-bao", "kind": "出自", "layer": "本文", "summary": "字は威豪、甘陵東武城の人。從兄の趙忠は中常侍だが、宦官の名勢を恥じて交わらなかった。", "participants": [{"role": "宦者", "name": "忠", "person": "zhao-zhong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zbo-p01"]},
+  {"id": "zbo-e02", "person": "zhao-bao", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "州郡に仕え、孝廉に挙げられた。", "evidence": ["zbo-p02"], "links": [{"to": "zbo-e03", "kind": "経路"}]},
+  {"id": "zbo-e03", "person": "zhao-bao", "kind": "任命", "office": "廣陵令", "layer": "本文", "summary": "再び遷って廣陵令。清明と称された。", "evidence": ["zbo-p03"]},
+  {"id": "zbo-e04", "person": "zhao-bao", "kind": "任命", "office": "遼西太守", "layer": "本文", "summary": "遼西太守となり、威名が辺りに振るった。", "evidence": ["zbo-p04"], "links": [{"to": "zbo-e03", "kind": "作用"}]},
+  {"id": "zbo-e05", "person": "zhao-bao", "kind": "家族の被害", "layer": "本文", "summary": "迎えに遣った母と妻子が、柳城で鮮卑の万余人に捕えられ、車に載せて城攻めの質とされた。", "evidence": ["zbo-p05"], "links": [{"to": "zbo-e04", "kind": "作用"}]},
+  {"id": "zbo-e06", "person": "zhao-bao", "kind": "戦功", "layer": "本文", "summary": "二万騎で対し、母に泣いて詫びた。母は「人にはそれぞれ命がある。私のために忠義を欠くな」と叫んだ。苞は進んで破り、母と妻は殺された。", "evidence": ["zbo-p06", "zbo-p07", "zbo-p08"], "links": [{"to": "zbo-e05", "kind": "応答"}]},
+  {"id": "zbo-e07", "person": "zhao-bao", "kind": "死", "layer": "本文", "summary": "葬りを終えると、「禄を食んで難を避けるのは忠でなく、母を殺して義を全うするのは孝でない」と言い、血を吐いて死んだ。", "evidence": ["zbo-p09"], "links": [{"to": "zbo-e06", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "zbo-q01", "kind": "考察", "person": "zhao-bao", "persons": ["zhao-zhong"], "title": "忠と孝が、一人の中でぶつかる", "detail": "孝を官の入口とする国で、孝と忠が両立しないときの答えは、制度の中に無い。伝は勝ちを褒めず、本人の言葉で終わる。宦官の趙忠の一門の人であることも、人を一色で見られないことを示す。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zbo-e06"], "evidence": ["zbo-p10"]}
+ ],
+ "surveys": [
+  {"person": "zhao-bao", "topic": "孝廉", "status": "記載あり", "note": "趙苞伝を終わりまで読んだ。「初仕州郡舉孝廉再遷廣陵令」。"}
+ ]
+}

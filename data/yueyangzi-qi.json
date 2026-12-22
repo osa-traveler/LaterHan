@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "114", "juan_common": "84", "biography": "樂羊子妻"},
+ "passages": [
+  {"id": "yyq-p01", "layer": "本文", "quote": "河南樂羊子之妻者不知何氏之女也"},
+  {"id": "yyq-p02", "layer": "本文", "quote": "羊子嘗行路得遺金一餅還以與妻"},
+  {"id": "yyq-p03", "layer": "本文", "quote": "志士不飲盜泉之水廉者不受嗟來之食"},
+  {"id": "yyq-p04", "layer": "本文", "quote": "羊子大慙乃捐金於野而遠尋師學"},
+  {"id": "yyq-p05", "layer": "本文", "quote": "妻乃引刀趨機而言"},
+  {"id": "yyq-p06", "layer": "本文", "quote": "若中道而歸何異斷斯織乎羊子感其言復還終業遂七年不返"},
+  {"id": "yyq-p07", "layer": "本文", "quote": "嘗有它舍鷄謬入園中姑盜殺而食之妻對鷄不餐而泣"},
+  {"id": "yyq-p08", "layer": "本文", "quote": "自傷居貧使食有它肉姑竟棄之"},
+  {"id": "yyq-p09", "layer": "本文", "quote": "妻仰天而歎舉刀刎頸而死盜亦不殺其姑"},
+  {"id": "yyq-p10", "layer": "本文", "quote": "以禮葬之號曰貞義"},
+  {"id": "yyq-p11", "layer": "本文", "quote": "河南樂羊子之妻者"}
+ ],
+ "events": [
+  {"id": "yyq-e01", "person": "yueyangzi-qi", "kind": "出自", "layer": "本文", "summary": "河南の人。だれの女か分からない。", "participants": [{"role": "夫", "name": "樂羊子", "person": "yueyangzi"}], "evidence": ["yyq-p01"]},
+  {"id": "yyq-e02", "person": "yueyangzi-qi", "kind": "問答", "layer": "本文", "summary": "夫が拾った金を「志士は盗泉の水を飲まず」と戒め、夫は金を野に棄てて学びに出た。", "evidence": ["yyq-p02", "yyq-p03", "yyq-p04"]},
+  {"id": "yyq-e03", "person": "yueyangzi-qi", "kind": "問答", "layer": "本文", "summary": "一年で恋しくて帰った夫に、刀で機に向かい「中道で帰るのは、この織物を断つのと同じだ」と言った。夫は戻って七年帰らず、学を終えた。", "evidence": ["yyq-p05", "yyq-p06"], "links": [{"to": "yyq-e02", "kind": "作用"}]},
+  {"id": "yyq-e04", "person": "yueyangzi-qi", "kind": "逸話", "layer": "本文", "summary": "姑が隣の鶏を盗んで煮ると、食べずに泣いた。貧しくて他人の肉を食べさせるのが悲しいと言い、姑は棄てた。", "evidence": ["yyq-p07", "yyq-p08"]},
+  {"id": "yyq-e05", "person": "yueyangzi-qi", "kind": "死", "layer": "本文", "summary": "盗に姑を質にされ、従えと言われて、刀で頸を刎ねて死んだ。盗は姑を殺さず、太守が礼で葬り「貞義」と号した。", "evidence": ["yyq-p09", "yyq-p10"]}
+ ],
+ "relations": [
+  {"id": "yyq-r01", "person": "yueyangzi-qi", "kind": "夫", "other": "yueyangzi", "layer": "本文", "note": "羊子が夫。", "evidence": ["yyq-p11"]}
+ ],
+ "surveys": [
+  {"person": "yueyangzi-qi", "topic": "孝廉", "status": "該当なし", "note": "樂羊子妻の伝を終わりまで読んだ。官の推薦の外にいる人。"}
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "68", "juan_common": "38", "biography": "馮緄傳"},
+ "passages": [
+  {"id": "fgn-p01", "layer": "本文", "quote": "馮緄字鴻卿巴郡宕渠人也少學春秋司馬兵法父煥安帝時為幽州刺史"},
+  {"id": "fgn-p02", "layer": "本文", "quote": "緄疑詔文有異止煥曰"},
+  {"id": "fgn-p03", "layer": "本文", "quote": "果詐者所為徴奮抵罪㑹煥病死獄中"},
+  {"id": "fgn-p04", "layer": "本文", "quote": "以子為郎中緄由是知名"},
+  {"id": "fgn-p05", "layer": "本文", "quote": "初舉孝廉七遷為廣漢屬國都尉"},
+  {"id": "fgn-p06", "layer": "本文", "quote": "七遷為廣漢屬國都尉徴拜御史中丞"},
+  {"id": "fgn-p07", "layer": "本文", "quote": "緄持節督揚州諸郡軍事與中郎將滕撫擊破羣賊"},
+  {"id": "fgn-p08", "layer": "本文", "quote": "於是拜緄為車騎將軍將兵十餘萬討之"},
+  {"id": "fgn-p09", "layer": "本文", "quote": "願請中常侍一人監軍財費尚書朱穆奏緄以財自嫌失大臣之節有詔勿劾"},
+  {"id": "fgn-p10", "layer": "本文", "quote": "進擊武陵蠻夷斬首四千餘級受降十萬餘人荆州平定"},
+  {"id": "fgn-p11", "layer": "本文", "quote": "推功於從事中郎應奉薦以為司隸校尉"},
+  {"id": "fgn-p12", "layer": "本文", "quote": "監軍使者張敞承宦官旨奏緄將傅婢二人戎服自隨又輒於江陵刻石紀功"},
+  {"id": "fgn-p13", "layer": "本文", "quote": "緄以軍還盗賊復發策免"},
+  {"id": "fgn-p14", "layer": "本文", "quote": "山陽太守單遷以罪繫獄緄考致其死遷故車騎將軍單超之弟"},
+  {"id": "fgn-p15", "layer": "本文", "quote": "緄坐與司隸校尉李膺大司農劉祐俱輸左校"},
+  {"id": "fgn-p16", "layer": "本文", "quote": "應奉上疏理緄等得免後拜屯騎校尉復為廷尉卒於官"},
+  {"id": "fgn-p17", "layer": "本文", "quote": "父煥安帝時為幽州刺史"},
+  {"id": "fgn-p18", "layer": "本文", "quote": "應奉上疏理緄等得免"}
+ ],
+ "events": [
+  {"id": "fgn-e01", "person": "feng-gun", "kind": "出自", "layer": "本文", "summary": "字は鴻卿、巴郡宕渠の人。春秋と司馬兵法を学んだ。父の煥は幽州刺史。", "participants": [{"role": "父", "name": "煥", "person": "feng-huan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fgn-p01"]},
+  {"id": "fgn-e02", "person": "feng-gun", "kind": "救済", "layer": "本文", "summary": "父に自殺を命じる璽書が届いたが、文がおかしいと見て止め、偽りを暴いた。父は獄で病死し、緄は郎中とされた。", "participants": [{"role": "救われた者", "name": "煥", "person": "feng-huan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fgn-p02", "fgn-p03", "fgn-p04"]},
+  {"id": "fgn-e03", "person": "feng-gun", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["fgn-p05"], "links": [{"to": "fgn-e04", "kind": "経路"}]},
+  {"id": "fgn-e04", "person": "feng-gun", "kind": "任命", "office": "廣漢屬國都尉・御史中丞", "layer": "本文", "summary": "七たび遷って廣漢屬國都尉、御史中丞。", "evidence": ["fgn-p06"]},
+  {"id": "fgn-e05", "person": "feng-gun", "kind": "戦功", "layer": "本文", "summary": "順帝の末、滕撫とともに揚州の賊を破った。", "participants": [{"role": "共同者", "name": "滕撫", "person": "teng-fu"}], "evidence": ["fgn-p07"]},
+  {"id": "fgn-e06", "person": "feng-gun", "kind": "任命", "office": "車騎將軍", "layer": "本文", "summary": "延熹五年、荆州の蠻が反し、車騎將軍として十余万を率いた。", "evidence": ["fgn-p08"]},
+  {"id": "fgn-e07", "person": "feng-gun", "kind": "上疏", "layer": "本文", "summary": "出征の将は宦官に軍資のことで陥れられるので、先に中常侍一人に財を監させるよう願った。朱穆は、大臣の節を失うと奏した。", "participants": [{"role": "弾劾した者", "name": "朱穆", "person": "zhu-mu"}], "evidence": ["fgn-p09"], "links": [{"to": "fgn-e06", "kind": "作用"}]},
+  {"id": "fgn-e08", "person": "feng-gun", "kind": "戦功", "layer": "本文", "summary": "武陵蠻を破って十余万を降し、荆州を平らげた。功を從事中郎の應奉に譲り、司隸校尉に薦めた。", "participants": [{"role": "被推薦者", "name": "應奉", "person": "ying-feng"}], "evidence": ["fgn-p10", "fgn-p11"], "links": [{"to": "fgn-e06", "kind": "応答"}]},
+  {"id": "fgn-e09", "person": "feng-gun", "kind": "誣告", "layer": "本文", "summary": "監軍使者の張敞が宦官の意を承け、婢に軍服を着せて従えたなどと奏し、賊が再び起ると免じられた。", "evidence": ["fgn-p12", "fgn-p13"], "links": [{"to": "fgn-e08", "kind": "応答"}]},
+  {"id": "fgn-e10", "person": "feng-gun", "kind": "処罰", "layer": "本文", "summary": "廷尉として、宦官の單超の弟の單遷を獄で死なせた。中官に誹られ、李膺・劉祐とともに左校に送られた。", "participants": [{"role": "同坐", "name": "李膺", "person": "li-ying"}, {"role": "同坐", "name": "劉祐", "person": "liu-you"}], "evidence": ["fgn-p14", "fgn-p15"]},
+  {"id": "fgn-e11", "person": "feng-gun", "kind": "救済", "layer": "本文", "summary": "應奉の上疏で免れ、屯騎校尉、廷尉に戻って、官で死んだ。", "participants": [{"role": "救済者", "name": "應奉", "person": "ying-feng"}], "evidence": ["fgn-p16"], "links": [{"to": "fgn-e10", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "fgn-r01", "person": "feng-gun", "kind": "父", "other": "feng-huan", "layer": "本文", "note": "煥が父。", "evidence": ["fgn-p17"]}
+ ],
+ "notes": [
+  {"id": "fgn-q01", "kind": "考察", "person": "feng-gun", "persons": ["ying-feng", "li-ying", "liu-you"], "title": "薦めた人に、薦められた人が救われる", "detail": "馮緄は應奉の功を推して司隸校尉に薦め、のち左校に送られたとき、應奉の上疏で免れた。李膺伝の應奉の上疏と、同じ事件を別の側から書く。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["fgn-e08", "fgn-e10"], "evidence": ["fgn-p11", "fgn-p18"]}
+ ],
+ "surveys": [
+  {"person": "feng-gun", "topic": "孝廉", "status": "記載あり", "note": "馮緄伝を終わりまで読んだ。「初舉孝廉七遷為廣漢屬國都尉」。先に父のことで郎中とされている。"}
+ ]
+}

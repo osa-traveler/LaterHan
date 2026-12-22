@@ -1,0 +1,41 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "61", "juan_common": "31", "biography": "廉范傳"},
+ "passages": [
+  {"id": "lfn-p01", "layer": "本文", "quote": "廉范字叔度京兆杜陵人趙將廉頗之後也"},
+  {"id": "lfn-p02", "layer": "本文", "quote": "范無所受與客歩負喪歸葭萌載船觸石破没范抱持棺柩遂俱沈溺衆傷其義鉤求得之"},
+  {"id": "lfn-p03", "layer": "本文", "quote": "詣京師受業事博士薛漢"},
+  {"id": "lfn-p04", "layer": "本文", "quote": "隴西太守鄧融備禮謁范為功曹"},
+  {"id": "lfn-p05", "layer": "本文", "quote": "變名姓求代廷尉獄卒"},
+  {"id": "lfn-p06", "layer": "本文", "quote": "及死竟不言身自將車送喪至南陽葬畢乃去"},
+  {"id": "lfn-p07", "layer": "本文", "quote": "薛漢坐楚王事誅故人門生莫敢視范獨往收歛之"},
+  {"id": "lfn-p08", "layer": "本文", "quote": "不勝師資之情罪當萬坐"},
+  {"id": "lfn-p09", "layer": "本文", "quote": "怪卿志膽敢爾因貰之由是顯名"},
+  {"id": "lfn-p10", "layer": "本文", "quote": "舉茂才數月再遷為雲中太守"},
+  {"id": "lfn-p11", "layer": "本文", "quote": "令軍士各交縛兩炬三頭爇火營中星列虜遙望火多謂漢兵救至大驚"},
+  {"id": "lfn-p12", "layer": "本文", "quote": "范乃毁削先令但嚴使儲水而已"},
+  {"id": "lfn-p13", "layer": "本文", "quote": "廉叔度來何暮不禁火民安作平生無襦今五絝"},
+  {"id": "lfn-p14", "layer": "本文", "quote": "命從騎下馬與之不告而去"},
+  {"id": "lfn-p15", "layer": "本文", "quote": "故蜀郡太守廉叔度好周人窮急今奔國喪獨當是耳"},
+  {"id": "lfn-p16", "layer": "本文", "quote": "然依倚大將軍竇憲以此為譏"},
+  {"id": "lfn-p17", "layer": "本文", "quote": "范與洛陽慶鴻為刎頸交時人稱曰前有管鮑後有慶廉"}
+ ],
+ "events": [
+  {"id": "lfn-e01", "person": "lian-fan", "kind": "出自", "layer": "本文", "summary": "字は叔度、京兆杜陵の人。趙の将の廉頗の子孫。", "evidence": ["lfn-p01"]},
+  {"id": "lfn-e02", "person": "lian-fan", "kind": "葬送", "layer": "本文", "summary": "十五で蜀に父の喪を迎えに行き、太守の贈り物を断った。舟が割れても柩を抱いて沈み、鉤で引き上げられた。", "evidence": ["lfn-p02"]},
+  {"id": "lfn-e03", "person": "lian-fan", "kind": "学業", "layer": "本文", "summary": "京師で博士の薛漢に学んだ。", "participants": [{"role": "師", "name": "薛漢", "person": "xue-han"}], "evidence": ["lfn-p03"]},
+  {"id": "lfn-e04", "person": "lian-fan", "kind": "逸話", "layer": "本文", "summary": "隴西太守の鄧融に功曹と請われたが、融に罪が及ぶと見て病と言って去り、怨まれた。名を変えて廷尉の獄卒となり、下獄した融を世話し、最後まで名乗らなかった。", "participants": [{"role": "救おうとした相手", "name": "鄧融", "person": "deng-rong"}], "evidence": ["lfn-p04", "lfn-p05", "lfn-p06"]},
+  {"id": "lfn-e05", "person": "lian-fan", "kind": "葬送", "layer": "本文", "summary": "薛漢が楚王の事で誅され、だれも近づかないなか、一人で骸を収めた。", "participants": [{"role": "葬られた者", "name": "薛漢", "person": "xue-han"}], "evidence": ["lfn-p07"], "links": [{"to": "lfn-e03", "kind": "応答"}]},
+  {"id": "lfn-e06", "person": "lian-fan", "kind": "問答", "layer": "本文", "summary": "怒る顯宗に「師資の情に勝えなかった」と答え、廉頗・廉丹の子孫と知られて「その胆を怪しんだ」と許された。", "evidence": ["lfn-p08", "lfn-p09"], "links": [{"to": "lfn-e05", "kind": "応答"}]},
+  {"id": "lfn-e07", "person": "lian-fan", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "茂才に挙げられた。", "evidence": ["lfn-p10"], "links": [{"to": "lfn-e08", "kind": "経路"}]},
+  {"id": "lfn-e08", "person": "lian-fan", "kind": "任命", "office": "雲中太守", "layer": "本文", "summary": "数か月で雲中太守。", "evidence": ["lfn-p10"]},
+  {"id": "lfn-e09", "person": "lian-fan", "kind": "戦功", "layer": "本文", "summary": "少ない兵で匈奴に当たり、夜に兵ごとに十字に縛った松明の三つの端を燃やさせて、援軍と思わせ、退くところを撃った。", "evidence": ["lfn-p11"], "links": [{"to": "lfn-e08", "kind": "応答"}]},
+  {"id": "lfn-e10", "person": "lian-fan", "kind": "治績", "office": "蜀郡太守", "layer": "本文", "summary": "蜀郡太守として、夜なべの仕事を禁じる令をやめ、水を貯えさせた。「廉叔度、来ることの何ぞ暮き。平生襦なし、今は五袴」と歌われた。", "evidence": ["lfn-p12", "lfn-p13"]},
+  {"id": "lfn-e11", "person": "lian-fan", "kind": "逸話", "layer": "本文", "summary": "肅宗の喪に奔る途中、馬の死んだ嚴麟に、名を告げずに馬を与えた。麟は聞いて「廉叔度にちがいない」と返しに行った。", "evidence": ["lfn-p14", "lfn-p15"]},
+  {"id": "lfn-e12", "person": "lian-fan", "kind": "批判", "layer": "本文", "summary": "竇憲に頼ったことで譏られた。", "participants": [{"role": "身を寄せた相手", "name": "竇憲", "person": "dou-xian"}], "evidence": ["lfn-p16"]},
+  {"id": "lfn-e13", "person": "lian-fan", "kind": "交友", "layer": "本文", "summary": "洛陽の慶鴻と刎頸の交わりをし、「前に管鮑、後に慶廉」と言われた。", "participants": [{"role": "友", "name": "慶鴻", "person": "qing-hong"}], "evidence": ["lfn-p17"]}
+ ],
+ "surveys": [
+  {"person": "lian-fan", "topic": "孝廉", "status": "記載なし", "note": "廉范伝を終わりまで読んだ。公府の辟、茂才。孝廉の記事は無い。"}
+ ]
+}

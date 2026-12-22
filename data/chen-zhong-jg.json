@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "111", "juan_common": "81", "biography": "陳重傳"},
+ "passages": [
+  {"id": "czj-p01", "layer": "本文", "quote": "陳重字景公豫章宜春人也少與同郡雷義為友俱學魯詩顔氏春秋"},
+  {"id": "czj-p02", "layer": "本文", "quote": "太守張雲舉重孝廉重以讓義前後十餘通記雲不聼"},
+  {"id": "czj-p03", "layer": "本文", "quote": "重以讓義前後十餘通記雲不聼義明年舉孝廉"},
+  {"id": "czj-p04", "layer": "本文", "quote": "義明年舉孝廉重與俱在郎署"},
+  {"id": "czj-p05", "layer": "本文", "quote": "重乃密以錢代還郎後覺知而厚辭謝之重曰非我之為將有同姓名者"},
+  {"id": "czj-p06", "layer": "本文", "quote": "主疑重所取重不自申說而市絝以償之"},
+  {"id": "czj-p07", "layer": "本文", "quote": "義代同時人受罪以此黜退重見義去亦以病免"},
+  {"id": "czj-p08", "layer": "本文", "quote": "後舉茂才除細陽令政有異化舉尤異"},
+  {"id": "czj-p09", "layer": "本文", "quote": "當遷為會稽太守遭姊憂去官後為司徒所辟拜侍御史卒"},
+  {"id": "czj-p10", "layer": "本文", "quote": "少與同郡雷義為友"}
+ ],
+ "events": [
+  {"id": "czj-e01", "person": "chen-zhong-jg", "kind": "学業", "layer": "本文", "summary": "字は景公、豫章宜春の人。同郡の雷義と友で、ともに魯詩と顔氏春秋を学んだ。", "participants": [{"role": "同学", "name": "雷義", "person": "lei-yi"}], "evidence": ["czj-p01"]},
+  {"id": "czj-e02", "person": "chen-zhong-jg", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "太守の張雲に孝廉に挙げられた。", "evidence": ["czj-p02"]},
+  {"id": "czj-e03", "person": "chen-zhong-jg", "kind": "請託", "layer": "本文", "summary": "雷義に譲ろうと十余通の書を出したが、太守は聴かなかった。", "participants": [{"role": "対象", "name": "義", "person": "lei-yi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["czj-p03"], "links": [{"to": "czj-e02", "kind": "応答"}]},
+  {"id": "czj-e04", "person": "chen-zhong-jg", "kind": "任命", "office": "郎", "layer": "本文", "summary": "翌年、義も挙げられ、ともに郎署にいた。", "participants": [{"role": "同僚", "name": "義", "person": "lei-yi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["czj-p04"]},
+  {"id": "czj-e05", "person": "chen-zhong-jg", "kind": "逸話", "layer": "本文", "summary": "同僚の郎の借金を密かに払い「同じ姓名の人だろう」と言った。袴を盗ったと疑われると、黙って買って弁償した。", "evidence": ["czj-p05", "czj-p06"], "links": [{"to": "czj-e04", "kind": "作用"}]},
+  {"id": "czj-e06", "person": "chen-zhong-jg", "kind": "辞任", "layer": "本文", "summary": "義が人の代わりに罪を受けて退けられると、自分も病と言って去った。", "evidence": ["czj-p07"]},
+  {"id": "czj-e07", "person": "chen-zhong-jg", "kind": "推薦", "category": "茂才", "office": "細陽令", "layer": "本文", "count_status": "1件", "summary": "茂才に挙げられ、細陽令となった。", "evidence": ["czj-p08"], "links": [{"to": "czj-e06", "kind": "応答"}]},
+  {"id": "czj-e08", "person": "chen-zhong-jg", "kind": "死", "office": "侍御史", "layer": "本文", "summary": "㑹稽太守に遷るところで姊の憂に遭って去り、司徒に辟されて侍御史で死んだ。", "evidence": ["czj-p09"]}
+ ],
+ "relations": [
+  {"id": "czj-r01", "person": "chen-zhong-jg", "kind": "友人", "other": "lei-yi", "layer": "本文", "note": "同郡の友。", "evidence": ["czj-p10"]}
+ ],
+ "surveys": [
+  {"person": "chen-zhong-jg", "topic": "孝廉", "status": "記載あり", "note": "陳重伝を終わりまで読んだ。「太守張雲舉重孝廉重以讓義前後十餘通記雲不聼」。"}
+ ]
+}

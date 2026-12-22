@@ -1,0 +1,40 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "106", "juan_common": "76", "biography": "王景傳"},
+ "passages": [
+  {"id": "wjg-p01", "layer": "本文", "quote": "王景字仲通樂浪𧦦邯人也"},
+  {"id": "wjg-p02", "layer": "本文", "quote": "仲懼禍及乃浮海東奔樂浪山中因而家焉"},
+  {"id": "wjg-p03", "layer": "本文", "quote": "閎獨譲爵帝竒而徴之"},
+  {"id": "wjg-p04", "layer": "本文", "quote": "又好天文術數之事沈深多伎藝辟司空伏恭府"},
+  {"id": "wjg-p05", "layer": "本文", "quote": "時有薦景能理水者顯宗詔與將作謁者王吴共修作浚儀渠"},
+  {"id": "wjg-p06", "layer": "本文", "quote": "吴用景墕流法水乃不復為害"},
+  {"id": "wjg-p07", "layer": "本文", "quote": "永平十二年議修汴渠"},
+  {"id": "wjg-p08", "layer": "本文", "quote": "自滎陽東至千乗海口千餘里"},
+  {"id": "wjg-p09", "layer": "本文", "quote": "十里立一水門令更相洄注無復潰漏之患景雖簡省役費然猶以百億計明年夏渠成"},
+  {"id": "wjg-p10", "layer": "本文", "quote": "景三遷為侍御史十五年從駕東廵狩至無鹽帝美其功績拜河堤謁者"},
+  {"id": "wjg-p11", "layer": "本文", "quote": "先是杜陵杜篤奏上論遷都"},
+  {"id": "wjg-p12", "layer": "本文", "quote": "乃作金人論頌洛邑之美天人之符文有可採"},
+  {"id": "wjg-p13", "layer": "本文", "quote": "遷廬江太守先是百姓不知牛耕"},
+  {"id": "wjg-p14", "layer": "本文", "quote": "郡界有楚相孫叔敖所起芍陂稻田景乃驅率吏民修起蕪廢"},
+  {"id": "wjg-p15", "layer": "本文", "quote": "又訓令蠶織為作法制皆著于鄉亭"},
+  {"id": "wjg-p16", "layer": "本文", "quote": "乃參紀衆家數術文書冢宅禁忌堪輿日相之屬適於事用者集為大衍𤣥基云"},
+  {"id": "wjg-p17", "layer": "本文", "quote": "光武得此遂止後汴渠東侵日月彌廣"},
+  {"id": "wjg-p18", "layer": "本文", "quote": "以為縣官恒興佗役不先民急"}
+ ],
+ "events": [
+  {"id": "wjg-e01", "person": "wang-jing", "kind": "出自", "layer": "本文", "summary": "字は仲通、樂浪𧦦邯の人。八世の祖の仲が諸呂の乱を避けて海を渡った。父の閎は樂浪の反乱者の王調を殺し、一人だけ爵を譲った。", "evidence": ["wjg-p01", "wjg-p02", "wjg-p03"]},
+  {"id": "wjg-e02", "person": "wang-jing", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "易と天文術數に通じ、伎藝が多く、司空の伏恭の府に辟された。", "evidence": ["wjg-p04"]},
+  {"id": "wjg-e03", "person": "wang-jing", "kind": "推薦", "category": "薦", "layer": "本文", "count_status": "1件", "summary": "水を治められると薦められ、王吴と浚儀渠を修めた。堰に水を流す法を用いて、害が止んだ。", "participants": [{"role": "共同者", "name": "王吴", "person": "wang-wu-sk"}, {"role": "詔した者", "name": "顯宗", "person": "ming-di"}], "evidence": ["wjg-p05", "wjg-p06"], "links": [{"to": "wjg-e02", "kind": "作用"}]},
+  {"id": "wjg-e04", "person": "wang-jing", "kind": "治績", "date_original": "永平十二年", "layer": "本文", "summary": "永平十二年、數十万の卒で滎陽から千乗の海口まで千余里の渠と堤を築き、十里ごとに水門を立てた。費えは百億を數えた。翌年の夏に成った。", "evidence": ["wjg-p07", "wjg-p08", "wjg-p09"], "links": [{"to": "wjg-e03", "kind": "応答"}]},
+  {"id": "wjg-e05", "person": "wang-jing", "kind": "昇進", "office": "侍御史・河堤謁者", "date_original": "十五年", "date_reading": {"era": "永平", "year": 15, "certainty": "文脈", "reason": "前の「永平十二年」に続く年の数え。"}, "layer": "本文", "summary": "三たび遷って侍御史、河堤謁者。", "evidence": ["wjg-p10"], "links": [{"to": "wjg-e04", "kind": "作用"}]},
+  {"id": "wjg-e06", "person": "wang-jing", "kind": "著作", "layer": "本文", "summary": "長安への遷都論で人の心が揺れると、金人論を作って洛邑の美を頌した。", "evidence": ["wjg-p11", "wjg-p12"]},
+  {"id": "wjg-e07", "person": "wang-jing", "kind": "治績", "office": "廬江太守", "layer": "本文", "summary": "廬江太守として、孫叔敖の芍陂を修め、牛耕と養蚕を教え、法を石に刻んだ。", "evidence": ["wjg-p13", "wjg-p14", "wjg-p15"]},
+  {"id": "wjg-e08", "person": "wang-jing", "kind": "著作", "layer": "本文", "summary": "卜筮の書の食い違いを集めて、大衍𤣥基にまとめた。", "evidence": ["wjg-p16"]}
+ ],
+ "notes": [
+  {"id": "wjg-q01", "kind": "考察", "person": "wang-jing", "persons": ["guangwu-di", "ming-di"], "title": "六十年放っておかれた決壊", "detail": "平帝の時に決壊した黄河と汴渠は、光武が一度手を付けて、民が疲れているという進言でやめた。王景の工事はその三十五年あと。その間「縣官はいつも別の役を起こし、民の急を先にしない」と怨まれた、と伝は書く。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["wjg-e04"], "evidence": ["wjg-p17", "wjg-p18"]}
+ ],
+ "surveys": [
+  {"person": "wang-jing", "topic": "孝廉", "status": "記載なし", "note": "王景伝を終わりまで読んだ。司空府の辟と、理水の薦め。孝廉の記事は無い。"}
+ ]
+}

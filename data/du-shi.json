@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "61", "juan_common": "31", "biography": "杜詩傳"},
+ "passages": [
+  {"id": "dsh-p01", "layer": "本文", "quote": "杜詩字公君河内汲人也少有才能仕郡功曹有公平稱"},
+  {"id": "dsh-p02", "layer": "本文", "quote": "建武元年歲中三遷為侍御史"},
+  {"id": "dsh-p03", "layer": "本文", "quote": "時將軍蕭廣放縱兵士暴横民間百姓惶擾詩敕曉不改遂格殺廣"},
+  {"id": "dsh-p04", "layer": "本文", "quote": "世祖召見賜以棨㦸"},
+  {"id": "dsh-p05", "layer": "本文", "quote": "造作水排鑄為農器用力少見功多百姓便之"},
+  {"id": "dsh-p06", "layer": "本文", "quote": "前有召父後有杜母"},
+  {"id": "dsh-p07", "layer": "本文", "quote": "願退大郡受小職"},
+  {"id": "dsh-p08", "layer": "本文", "quote": "帝惜其能遂不許之"},
+  {"id": "dsh-p09", "layer": "本文", "quote": "詩雅好推賢數進知名士清河劉統及魯陽長董崇等"},
+  {"id": "dsh-p10", "layer": "本文", "quote": "可立虎符以絶姦端"},
+  {"id": "dsh-p11", "layer": "本文", "quote": "書奏從之"},
+  {"id": "dsh-p12", "layer": "本文", "quote": "坐遣客為弟報仇被徵㑹病卒司𨽻校尉鮑永上書言詩貧困無田宅䘮無所歸"}
+ ],
+ "events": [
+  {"id": "dsh-e01", "person": "du-shi", "kind": "出自", "layer": "本文", "summary": "字は公君、河内汲の人。郡の功曹として公平と称された。", "evidence": ["dsh-p01"]},
+  {"id": "dsh-e02", "person": "du-shi", "kind": "任命", "office": "侍御史", "date_original": "建武元年", "layer": "本文", "summary": "建武元年、一年に三たび遷って侍御史。", "evidence": ["dsh-p02"]},
+  {"id": "dsh-e03", "person": "du-shi", "kind": "治績", "layer": "本文", "summary": "洛陽で兵の横暴を止めない将軍の蕭廣を撃ち殺し、世祖に棨㦸を賜った。", "participants": [{"role": "賜った者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["dsh-p03", "dsh-p04"], "links": [{"to": "dsh-e02", "kind": "応答"}]},
+  {"id": "dsh-e04", "person": "du-shi", "kind": "治績", "office": "南陽太守", "date_original": "七年", "date_reading": {"era": "建武", "year": 7, "certainty": "文脈", "reason": "前の「建武元年」に続く年の数え。"}, "layer": "本文", "summary": "南陽太守として水排（水力のふいご）を作って農具を鋳させ、力少なく功が多かった。田を広げ、「前に召父あり、後に杜母あり」と言われた。", "evidence": ["dsh-p05", "dsh-p06"]},
+  {"id": "dsh-e05", "person": "du-shi", "kind": "上疏", "layer": "本文", "summary": "功臣に郡を譲って自分は小さな職に移りたいと願ったが、帝は許さなかった。", "participants": [{"role": "許さなかった者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dsh-p07", "dsh-p08"], "links": [{"to": "dsh-e04", "kind": "作用"}]},
+  {"id": "dsh-e06", "person": "du-shi", "kind": "人物の推薦", "layer": "本文", "summary": "賢人を推すことを好み、清河の劉統、董崇らを進めた。", "evidence": ["dsh-p09"]},
+  {"id": "dsh-e07", "person": "du-shi", "kind": "制度", "layer": "本文", "summary": "発兵に虎符を用いるよう上疏し、従われた。", "evidence": ["dsh-p10", "dsh-p11"]},
+  {"id": "dsh-e08", "person": "du-shi", "kind": "死", "date_original": "十四年", "date_reading": {"era": "建武", "year": 14, "certainty": "文脈", "reason": "前の「建武元年」に続く年の数え。"}, "layer": "本文", "summary": "客を遣って弟の仇を討ったとして徴され、病死した。田宅が無く、葬る所も無く、鮑永の上書で郡邸で喪を治めた。", "evidence": ["dsh-p12"]}
+ ],
+ "surveys": [
+  {"person": "du-shi", "topic": "孝廉", "status": "記載なし", "note": "杜詩伝を終わりまで読んだ。郡の功曹から。孝廉の記事は無い。"}
+ ]
+}

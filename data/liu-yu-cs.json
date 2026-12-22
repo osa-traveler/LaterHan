@@ -1,0 +1,28 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "87", "juan_common": "57", "biography": "劉瑜傳"},
+ "passages": [
+  {"id": "lyc-p01", "layer": "本文", "quote": "劉瑜字季節廣陵人也高祖父廣陵靖王"},
+  {"id": "lyc-p02", "layer": "本文", "quote": "瑜少好經學尤善圗䜟天文歴筭之術"},
+  {"id": "lyc-p03", "layer": "本文", "quote": "州郡禮請不就延熹八年太尉楊秉舉賢良方正"},
+  {"id": "lyc-p04", "layer": "本文", "quote": "及到京師上書陳事"},
+  {"id": "lyc-p05", "layer": "本文", "quote": "又常侍黄門亦廣妻娶"},
+  {"id": "lyc-p06", "layer": "本文", "quote": "貧困之民或有賣其首級以要酬賞"},
+  {"id": "lyc-p07", "layer": "本文", "quote": "執政者欲令瑜依違其辭而更䇿以它事瑜復悉心以對八千餘言有切於前帝竟不能用拜為議郎"},
+  {"id": "lyc-p08", "layer": "本文", "quote": "大將軍竇武欲大誅宦官乃引瑜為侍中又以侍中尹勲為尚書令共同謀畫"},
+  {"id": "lyc-p09", "layer": "本文", "quote": "及武敗瑜勲並被誅"},
+  {"id": "lyc-p10", "layer": "本文", "quote": "瑜誅後宦官悉焚其上書以為訛言"}
+ ],
+ "events": [
+  {"id": "lyc-e01", "person": "liu-yu-cs", "kind": "出自", "layer": "本文", "summary": "字は季節、廣陵の人。高祖父は廣陵靖王。", "evidence": ["lyc-p01"]},
+  {"id": "lyc-e02", "person": "liu-yu-cs", "kind": "学業", "layer": "本文", "summary": "經学を好み、圖讖・天文・暦算に最も長けた。", "evidence": ["lyc-p02"]},
+  {"id": "lyc-e03", "person": "liu-yu-cs", "kind": "推薦", "category": "賢良方正", "date_original": "延熹八年", "layer": "本文", "count_status": "1件", "summary": "州郡の招きに応じず、延熹八年、太尉の楊秉に賢良方正に挙げられた。", "participants": [{"role": "推薦者", "name": "楊秉", "person": "yang-bing"}], "evidence": ["lyc-p03"]},
+  {"id": "lyc-e04", "person": "liu-yu-cs", "kind": "上書", "layer": "本文", "summary": "京師に来て上書した。宦官が妻を娶り爵を伝え、後宮に女が満ち、貧しい民が自分の首を売って賞金に当てる、と訴えた。", "evidence": ["lyc-p04", "lyc-p05", "lyc-p06"], "links": [{"to": "lyc-e03", "kind": "応答"}]},
+  {"id": "lyc-e05", "person": "liu-yu-cs", "kind": "試験", "office": "議郎", "layer": "本文", "summary": "執政は当たりさわりの無い答えをさせようとしたが、八千余言で、前よりも切に答えた。議郎となった。", "evidence": ["lyc-p07"], "links": [{"to": "lyc-e04", "kind": "応答"}]},
+  {"id": "lyc-e06", "person": "liu-yu-cs", "kind": "事績", "layer": "本文", "summary": "竇武が宦官を誅そうとして、瑜を侍中に、尹勲を尚書令に引き、ともに謀った。", "participants": [{"role": "用いた者", "name": "竇武", "person": "dou-wu"}, {"role": "共同者", "name": "尹勲", "person": "yin-xun"}], "evidence": ["lyc-p08"]},
+  {"id": "lyc-e07", "person": "liu-yu-cs", "kind": "死", "layer": "本文", "summary": "竇武が敗れ、尹勲とともに誅された。宦官はその上書を焼き、訛言とした。", "participants": [{"role": "連坐のもと", "name": "武", "person": "dou-wu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "誅された者", "name": "勲", "person": "yin-xun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lyc-p09", "lyc-p10"], "links": [{"to": "lyc-e06", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "liu-yu-cs", "topic": "孝廉", "status": "記載なし", "note": "劉瑜伝を終わりまで読んだ。賢良方正に挙げられた。孝廉の記事は無い。附伝の尹勲は、黨錮列傳のほうで記録した。"}
+ ]
+}

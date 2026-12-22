@@ -1,0 +1,33 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "75", "juan_common": "45", "biography": "韓棱傳"},
+ "passages": [
+  {"id": "hln-p01", "layer": "本文", "quote": "韓棱字伯師潁川舞陽人"},
+  {"id": "hln-p02", "layer": "本文", "quote": "棱四嵗而孤養母弟以孝友稱及壯推先父餘財數百萬與從昆弟"},
+  {"id": "hln-p03", "layer": "本文", "quote": "太守葛興中風病不能聽政棱隂代興視事出入二年令無違者"},
+  {"id": "hln-p04", "layer": "本文", "quote": "遂致禁錮顯宗知其忠後詔特原之"},
+  {"id": "hln-p05", "layer": "本文", "quote": "五遷為尚書令"},
+  {"id": "hln-p06", "layer": "本文", "quote": "韓棱楚龍淵郅壽蜀漢文陳寵濟南椎成時論者為之説以棱淵深有謀故得龍淵"},
+  {"id": "hln-p07", "layer": "本文", "quote": "侍中竇憲使人刺殺齊殤王子都鄉侯暢"},
+  {"id": "hln-p08", "layer": "本文", "quote": "不宜捨近問遠恐為姦臣所笑"},
+  {"id": "hln-p09", "layer": "本文", "quote": "及事發果如所言"},
+  {"id": "hln-p10", "layer": "本文", "quote": "尚書以下議欲拜之伏稱萬嵗"},
+  {"id": "hln-p11", "layer": "本文", "quote": "禮無人臣稱萬嵗之制議者皆慙而止"},
+  {"id": "hln-p12", "layer": "本文", "quote": "棱在朝數薦舉良吏應順呂昌周紆等皆有名當時"},
+  {"id": "hln-p13", "layer": "本文", "quote": "及竇氏敗棱典案其事深竟黨與數月不休沐"},
+  {"id": "hln-p14", "layer": "本文", "quote": "九年冬代張奮為司空明年薨"}
+ ],
+ "events": [
+  {"id": "hln-e01", "person": "han-leng", "kind": "出自", "layer": "本文", "summary": "字は伯師、潁川舞陽の人。四歳で父を失い、財産数百万を從兄弟に譲った。", "evidence": ["hln-p01", "hln-p02"]},
+  {"id": "hln-e02", "person": "han-leng", "kind": "事績", "office": "功曹", "layer": "本文", "summary": "郡の功曹のとき、中風の太守の葛興に代わってひそかに二年治め、令に違いは無かった。告げられて禁錮されたが、顯宗に忠を知られ許された。", "participants": [{"role": "上官", "name": "葛興", "person": "ge-xing"}, {"role": "救済者", "name": "顯宗", "person": "ming-di"}], "evidence": ["hln-p03", "hln-p04"]},
+  {"id": "hln-e03", "person": "han-leng", "kind": "褒賞", "office": "尚書令", "layer": "本文", "summary": "尚書令となり、肅宗から宝剣「楚の龍淵」を賜った。深い謀があるからと評された。", "participants": [{"role": "同列", "name": "郅壽", "person": "zhi-shou"}, {"role": "同列", "name": "陳寵", "person": "chen-chong"}], "evidence": ["hln-p05", "hln-p06"]},
+  {"id": "hln-e04", "person": "han-leng", "kind": "上疏", "layer": "本文", "summary": "都鄉侯の劉暢の暗殺に、近くの賊を捨てて遠くを問うなと言い、果たして竇憲の仕業だった。", "participants": [{"role": "弾劾された者", "name": "竇憲", "person": "dou-xian"}, {"role": "殺された者", "name": "都鄉侯暢", "person": "liu-chang-dx"}], "evidence": ["hln-p07", "hln-p08", "hln-p09"]},
+  {"id": "hln-e05", "person": "han-leng", "kind": "議", "layer": "本文", "summary": "長安に来た竇憲に、尚書たちが拝して萬歳と称そうとすると「人臣に萬歳と称する制は無い」と止めた。", "evidence": ["hln-p10", "hln-p11"], "links": [{"to": "hln-e04", "kind": "作用"}]},
+  {"id": "hln-e06", "person": "han-leng", "kind": "人物の推薦", "layer": "本文", "summary": "應順・呂昌・周紆ら、よい吏を薦めた。", "participants": [{"role": "被推薦者", "name": "周紆", "person": "zhou-yu-wt"}], "evidence": ["hln-p12"]},
+  {"id": "hln-e07", "person": "han-leng", "kind": "処罰", "layer": "本文", "summary": "竇氏が敗れると、数か月休まず党与を裁いた。", "evidence": ["hln-p13"]},
+  {"id": "hln-e08", "person": "han-leng", "kind": "死", "office": "司空", "date_original": "九年冬", "date_reading": {"era": "永元", "year": 9, "certainty": "文脈", "reason": "竇氏の敗（永元四年）のあとの数え。"}, "layer": "本文", "summary": "南陽太守、太僕、永元九年に司空となり、翌年薨じた。", "evidence": ["hln-p14"]}
+ ],
+ "surveys": [
+  {"person": "han-leng", "topic": "孝廉", "status": "記載なし", "note": "韓棱伝を終わりまで読んだ。徴辟されて五遷。孝廉の記事は無い。"}
+ ]
+}

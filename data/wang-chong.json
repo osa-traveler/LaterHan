@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "79", "juan_common": "49", "biography": "王充傳"},
+ "passages": [
+  {"id": "wcg-p01", "layer": "本文", "quote": "王充字仲任會稽上虞人也其先自魏郡元城徙焉充少孤鄉里稱孝"},
+  {"id": "wcg-p02", "layer": "本文", "quote": "受業太學師事扶風班彪好博覽而不守章句家貧無書常游洛陽市肆閲所賣書一見輙能誦憶"},
+  {"id": "wcg-p03", "layer": "本文", "quote": "仕郡為功曹以數諫争不合去"},
+  {"id": "wcg-p04", "layer": "本文", "quote": "以為俗儒守文多失其真乃閉門潛思絶慶弔之禮户牖牆壁各置刀筆著論衡八十五篇二十餘萬言"},
+  {"id": "wcg-p05", "layer": "本文", "quote": "刺史董勤辟為從事轉治中自免還家"},
+  {"id": "wcg-p06", "layer": "本文", "quote": "友人同郡謝夷吾上書薦充才學"},
+  {"id": "wcg-p07", "layer": "本文", "quote": "肅宗特詔公車徴病不行"},
+  {"id": "wcg-p08", "layer": "本文", "quote": "乃造養性書十六篇裁節嗜欲頤神自守永元中病卒於家"},
+  {"id": "wcg-p09", "layer": "本文", "quote": "著論衡八十五篇二十餘萬言"}
+ ],
+ "events": [
+  {"id": "wcg-e01", "person": "wang-chong", "kind": "出自", "layer": "本文", "summary": "字は仲任、㑹稽上虞の人。幼くして父を失い、郷里で孝と称された。", "evidence": ["wcg-p01"]},
+  {"id": "wcg-e02", "person": "wang-chong", "kind": "学業", "layer": "本文", "summary": "太學で班彪に師事し、博く読んで章句を守らなかった。貧しく本が無く、洛陽の市で売り物の書を読み、一度見れば覚えた。", "participants": [{"role": "師", "name": "班彪", "person": "ban-biao"}], "evidence": ["wcg-p02"]},
+  {"id": "wcg-e03", "person": "wang-chong", "kind": "地方属吏", "office": "功曹", "layer": "本文", "summary": "郡の功曹となったが、たびたび諫めて合わず去った。", "evidence": ["wcg-p03"]},
+  {"id": "wcg-e04", "person": "wang-chong", "kind": "著作", "layer": "本文", "summary": "俗儒が文にとらわれて真を失うとして、門を閉じ、戸や窓や壁に筆と刀を置いて、論衡八十五篇を著した。", "evidence": ["wcg-p04"], "links": [{"to": "wcg-e03", "kind": "作用"}]},
+  {"id": "wcg-e05", "person": "wang-chong", "kind": "辟召", "office": "從事・治中", "layer": "本文", "count_status": "1件", "summary": "刺史の董勤に辟されて從事、治中となり、自ら免じて帰った。", "participants": [{"role": "辟した者", "name": "董勤", "person": "dong-qin"}], "evidence": ["wcg-p05"]},
+  {"id": "wcg-e06", "person": "wang-chong", "kind": "推薦", "category": "薦", "layer": "本文", "count_status": "1件", "summary": "友人の謝夷吾が才学を薦めた。", "participants": [{"role": "推薦者", "name": "謝夷吾", "person": "xie-yiwu"}], "evidence": ["wcg-p06"]},
+  {"id": "wcg-e07", "person": "wang-chong", "kind": "辞退", "layer": "本文", "summary": "肅宗が公車で徴したが、病で行かなかった。", "participants": [{"role": "徴した者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["wcg-p07"], "links": [{"to": "wcg-e06", "kind": "応答"}]},
+  {"id": "wcg-e08", "person": "wang-chong", "kind": "死", "date_original": "永元中", "layer": "本文", "summary": "養性書十六篇を作り、永元中に家で病死した。", "evidence": ["wcg-p08"]}
+ ],
+ "notes": [
+  {"id": "wcg-q01", "kind": "調べたいこと", "question": "王充は、推薦による登用をどう見ていたか。", "person": "wang-chong", "title": "論衡の中の、推薦と登用の論", "detail": "論衡には、逢遇・程材・量知など、人が用いられるかどうかを論じる篇がある。この伝は書名と篇の数だけを書く。", "author": "AI", "status": "未着手", "next_step": "論衡の底本と権利を確かめる。伝の記録と混ぜない。", "date": "2026-12-23", "evidence": ["wcg-p09"]}
+ ],
+ "surveys": [
+  {"person": "wang-chong", "topic": "孝廉", "status": "記載なし", "note": "王充伝を終わりまで読んだ。郡の功曹と州の辟。孝廉の記事は無い。"}
+ ]
+}

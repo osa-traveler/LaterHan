@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10上", "juan_common": "10上", "biography": "隂皇后紀"},
+ "passages": [
+  {"id": "ylh-p01", "layer": "本文", "quote": "光烈陰皇后諱麗華南陽新野人"},
+  {"id": "ylh-p02", "layer": "本文", "quote": "聞后羙心悦之後至長安見執金吾車騎甚盛因歎曰仕宦當作執金吾娶妻當得陰麗華"},
+  {"id": "ylh-p03", "layer": "本文", "quote": "更始元年六月遂納后於宛當成里時年十九"},
+  {"id": "ylh-p04", "layer": "本文", "quote": "欲崇以尊位后固辭以郭氏有子終不肯當故遂立郭皇后"},
+  {"id": "ylh-p05", "layer": "本文", "quote": "九年有盜刼殺后母鄧氏及弟訢"},
+  {"id": "ylh-p06", "layer": "本文", "quote": "以貴人有母儀之羙宜立為后而固辭弗敢當列於媵妾朕嘉其義讓"},
+  {"id": "ylh-p07", "layer": "本文", "quote": "十七年廢皇后郭氏而立貴人"},
+  {"id": "ylh-p08", "layer": "本文", "quote": "后在位恭儉少嗜玩不喜笑謔性仁孝多矜慈七嵗失父雖已數十年言及未甞不流涕"},
+  {"id": "ylh-p09", "layer": "本文", "quote": "七年崩在位二十四年年六十合葬原陵"},
+  {"id": "ylh-p10", "layer": "本文", "quote": "視太后鏡奩中物感動悲涕令易脂澤装具左右皆泣"},
+  {"id": "ylh-p11", "layer": "本文", "quote": "及光武為司隸校尉方西之洛陽令后歸新野"},
+  {"id": "ylh-p12", "layer": "本文", "quote": "建武四年從征彭寵生顯宗於元氏"},
+  {"id": "ylh-p13", "layer": "本文", "quote": "后兄識為之将"}
+ ],
+ "events": [
+  {"id": "ylh-e01", "person": "yin-lihua", "kind": "出自", "layer": "本文", "summary": "諱は麗華、南陽新野の人。", "evidence": ["ylh-p01"]},
+  {"id": "ylh-e02", "person": "yin-lihua", "kind": "評価", "layer": "本文", "summary": "光武はその美しさを聞いて心を悦ばせ、長安で執金吾の車騎を見て「官につくなら執金吾、妻を娶るなら陰麗華」と歎じた。", "evidence": ["ylh-p02"]},
+  {"id": "ylh-e03", "person": "yin-lihua", "kind": "婚姻", "date_original": "更始元年六月", "layer": "本文", "summary": "更始元年六月、宛で納れられた。十九歳。", "evidence": ["ylh-p03"], "links": [{"to": "ylh-e02", "kind": "応答"}]},
+  {"id": "ylh-e04", "person": "yin-lihua", "kind": "辞退", "layer": "本文", "summary": "光武が尊位につけようとしたが、郭氏に子があるからと固辞し、郭皇后が立った。", "participants": [{"role": "相手", "name": "郭皇后", "person": "guo-huanghou"}], "evidence": ["ylh-p04"]},
+  {"id": "ylh-e05", "person": "yin-lihua", "kind": "家族の被害", "date_original": "九年", "date_reading": {"era": "建武", "year": 9, "certainty": "文脈", "reason": "前の「建武四年」に続く年の数え。"}, "layer": "本文", "summary": "盗賊に母の鄧氏と弟の訢を殺され、帝は詔して、かつて皇后の位を辞したことを褒めた。", "evidence": ["ylh-p05", "ylh-p06"], "links": [{"to": "ylh-e04", "kind": "作用"}]},
+  {"id": "ylh-e06", "person": "yin-lihua", "kind": "任命", "office": "皇后", "date_original": "十七年", "date_reading": {"era": "建武", "year": 17, "certainty": "文脈", "reason": "前の「建武四年」に続く年の数え。"}, "layer": "本文", "summary": "建武十七年、郭皇后が廃され、皇后に立てられた。", "evidence": ["ylh-p07"], "links": [{"to": "ylh-e04", "kind": "応答"}]},
+  {"id": "ylh-e07", "person": "yin-lihua", "kind": "行状", "layer": "本文", "summary": "恭しく倹しく、玩び物や戯れ笑いを好まなかった。七歳で父を失い、数十年たっても、話が及ぶと涙を流した。", "evidence": ["ylh-p08"]},
+  {"id": "ylh-e08", "person": "yin-lihua", "kind": "死", "date_original": "七年", "date_reading": {"era": "永平", "year": 7, "certainty": "文脈", "reason": "前の「永平三年」に続く年の数え。"}, "layer": "本文", "summary": "永平七年に崩じた。年六十。原陵に合葬された。", "evidence": ["ylh-p09"]},
+  {"id": "ylh-e09", "person": "yin-lihua", "kind": "葬送", "layer": "本文", "summary": "明帝は十七年正月、陵で母の鏡の箱の品を見て涙を流し、左右もみな泣いた。", "evidence": ["ylh-p10"]}
+ ],
+ "relations": [
+  {"id": "ylh-r01", "person": "yin-lihua", "kind": "夫", "other": "guangwu-di", "layer": "本文", "note": "光武帝が夫。", "evidence": ["ylh-p11"]},
+  {"id": "ylh-r02", "person": "yin-lihua", "kind": "子", "other": "ming-di", "layer": "本文", "note": "顯宗（明帝）が子。", "evidence": ["ylh-p12"]},
+  {"id": "ylh-r03", "person": "yin-lihua", "kind": "兄", "other": "yin-shi", "layer": "本文", "note": "識が兄。", "evidence": ["ylh-p13"]}
+ ],
+ "surveys": [
+  {"person": "yin-lihua", "topic": "孝廉", "status": "該当なし", "note": "皇后。孝廉の経路に乗らない。皇后紀の光烈隂皇后の項を終わりまで読んだ。"}
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "費長房傳"},
+ "passages": [
+  {"id": "fcf-p01", "layer": "本文", "quote": "費長房者汝南人也曾為市掾市中有老翁賣藥懸一壺於肆頭"},
+  {"id": "fcf-p02", "layer": "本文", "quote": "及市罷輒跳入壺中市人莫之見唯長房於樓上覩之"},
+  {"id": "fcf-p03", "layer": "本文", "quote": "翁乃與俱入壺中唯見玉堂嚴麗旨酒甘肴盈衍其中"},
+  {"id": "fcf-p04", "layer": "本文", "quote": "翁乃斷一青竹度與長房身齊使懸之舍後家人見之即長房形也"},
+  {"id": "fcf-p05", "layer": "本文", "quote": "復使食糞糞中有三蟲臭穢特甚長房意惡之翁曰子幾得道恨於此不成"},
+  {"id": "fcf-p06", "layer": "本文", "quote": "長房乘杖須臾來歸自謂去家適經旬日而已十餘年矣即以杖投陂顧視則龍也"},
+  {"id": "fcf-p07", "layer": "本文", "quote": "遂能醫療衆病鞭笞百鬼及驅使社公"},
+  {"id": "fcf-p08", "layer": "本文", "quote": "即成老鼈也"},
+  {"id": "fcf-p09", "layer": "本文", "quote": "此狸也盜社公馬耳"},
+  {"id": "fcf-p10", "layer": "本文", "quote": "後失其符為衆鬼所殺"},
+  {"id": "fcf-p11", "layer": "本文", "quote": "唯長房於樓上覩之異焉"}
+ ],
+ "events": [
+  {"id": "fcf-e01", "person": "fei-changfang", "kind": "地方属吏", "office": "市掾", "layer": "本文", "summary": "汝南の人。市掾。", "evidence": ["fcf-p01"]},
+  {"id": "fcf-e02", "person": "fei-changfang", "kind": "逸話", "layer": "本文", "summary": "市が終わると店先の壺に跳び入る薬売りの翁を、楼から見つけた。翌日いっしょに壺に入ると、玉堂に酒と肴が満ちていた。", "evidence": ["fcf-p02", "fcf-p03"]},
+  {"id": "fcf-e03", "person": "fei-changfang", "kind": "学業", "layer": "本文", "summary": "背丈に切った竹を自分の屍に見せて家を出て、虎の群れと、頭上の大石の試しに耐えた。糞を食べる試しで悪み、道を得られなかった。", "evidence": ["fcf-p04", "fcf-p05"], "links": [{"to": "fcf-e02", "kind": "作用"}]},
+  {"id": "fcf-e04", "person": "fei-changfang", "kind": "帰郷", "layer": "本文", "summary": "竹杖に乗って帰り、十日のつもりが十余年たっていた。杖を葛陂に投げると龍になった。", "evidence": ["fcf-p06"], "links": [{"to": "fcf-e03", "kind": "応答"}]},
+  {"id": "fcf-e05", "person": "fei-changfang", "kind": "事績", "layer": "本文", "summary": "病を治し、鬼を鞭打ち、太守に化けた老鼈や、社公の馬を盗んだ狸を見破った。", "evidence": ["fcf-p07", "fcf-p08", "fcf-p09"], "links": [{"to": "fcf-e04", "kind": "作用"}]},
+  {"id": "fcf-e06", "person": "fei-changfang", "kind": "死", "layer": "本文", "summary": "符を失い、衆鬼に殺された。", "evidence": ["fcf-p10"]}
+ ],
+ "notes": [
+  {"id": "fcf-q01", "kind": "考察", "person": "fei-changfang", "title": "この伝の話を、どう置くか", "detail": "実際にあったこととしてではなく、汝南でこう語られていた話として記録する。「壺中天」の話のもと。市の楼から市を見張る市掾の仕事、鼈と狸の怪、旱の神話に、暮らしの場所が出ている。年を定める記事は無い。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["fcf-e02"], "evidence": ["fcf-p11"]}
+ ],
+ "surveys": [
+  {"person": "fei-changfang", "topic": "孝廉", "status": "記載なし", "note": "費長房伝を終わりまで読んだ。市掾。孝廉の記事は無い。"}
+ ]
+}

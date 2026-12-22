@@ -1,0 +1,43 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "71", "juan_common": "41", "biography": "鍾離意傳"},
+ "passages": [
+  {"id": "zly-p01", "layer": "本文", "quote": "鍾離意字子阿㑹稽山陰人也少爲郡督郵"},
+  {"id": "zly-p02", "layer": "本文", "quote": "今宜先淸府内且濶畧逺縣細㣲之愆太守甚賢之"},
+  {"id": "zly-p03", "layer": "本文", "quote": "建武十四年㑹稽大疫死者萬數意獨身自隱親經給醫藥所部多䝉全濟"},
+  {"id": "zly-p04", "layer": "本文", "quote": "舉孝廉再選辟大司徒侯霸府"},
+  {"id": "zly-p05", "layer": "本文", "quote": "光武得奏以見霸曰君所使掾何乃仁於用心誠良吏也"},
+  {"id": "zly-p06", "layer": "本文", "quote": "意遂於道解徒桎梏恣所欲過與尅期俱至無或違者"},
+  {"id": "zly-p07", "layer": "本文", "quote": "意憐傷之乃聽廣歸家使得殯歛丞掾皆爭意曰罪自我歸義不累下遂遣之"},
+  {"id": "zly-p08", "layer": "本文", "quote": "時交阯太守張恢坐臧千金徵還伏法"},
+  {"id": "zly-p09", "layer": "本文", "quote": "此臧穢之寳誠不敢拜帝嗟歎曰淸乎尚書之言"},
+  {"id": "zly-p10", "layer": "本文", "quote": "永平三年夏旱而大起北宫意詣闕免冠上疏曰"},
+  {"id": "zly-p11", "layer": "本文", "quote": "今又勑大匠止作諸宮減省不急"},
+  {"id": "zly-p12", "layer": "本文", "quote": "意因入叩頭曰過誤之失常人所容"},
+  {"id": "zly-p13", "layer": "本文", "quote": "乃解衣就格帝意解使復冠而貰郎"},
+  {"id": "zly-p14", "layer": "本文", "quote": "帝雖不能用然知其至誠亦以此故不得久留出爲魯相"},
+  {"id": "zly-p15", "layer": "本文", "quote": "鍾離尚書若在此殿不立"},
+  {"id": "zly-p16", "layer": "本文", "quote": "以久病卒官遺言上書陳升平之世難以急化宜少寛假"},
+  {"id": "zly-p17", "layer": "本文", "quote": "常以事怒郎藥崧以杖撞之崧走入牀下"},
+  {"id": "zly-p18", "layer": "本文", "quote": "未聞人君自起撞郎帝赦之"}
+ ],
+ "events": [
+  {"id": "zly-e01", "person": "zhongli-yi", "kind": "地方属吏", "office": "督郵", "layer": "本文", "summary": "字は子阿、㑹稽山陰の人。郡の督郵のとき、まず府の内を清くせよと太守に言い、縣の事を任された。", "evidence": ["zly-p01", "zly-p02"]},
+  {"id": "zly-e02", "person": "zhongli-yi", "kind": "治績", "date_original": "建武十四年", "layer": "本文", "summary": "建武十四年の大疫に、一人で身をもって見舞い、醫薬を届けた。", "evidence": ["zly-p03"]},
+  {"id": "zly-e03", "person": "zhongli-yi", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["zly-p04"], "links": [{"to": "zly-e04", "kind": "経路"}, {"to": "zly-e02", "kind": "作用"}]},
+  {"id": "zly-e04", "person": "zhongli-yi", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "大司徒の侯霸の府に辟された。", "participants": [{"role": "辟した者", "name": "侯霸", "person": "hou-ba"}], "evidence": ["zly-p04"]},
+  {"id": "zly-e05", "person": "zhongli-yi", "kind": "治績", "layer": "本文", "summary": "凍える徒刑者に縣で衣を作らせ、枷を解いて期日を約すと、みな着いた。光武は霸に「良吏だ」と言った。", "participants": [{"role": "評価者", "name": "光武", "person": "guangwu-di"}], "evidence": ["zly-p05", "zly-p06"]},
+  {"id": "zly-e06", "person": "zhongli-yi", "kind": "治績", "office": "堂邑令", "layer": "本文", "summary": "堂邑令のとき、父の仇を討って獄にいる防廣を、母の葬りのために帰した。廣は戻り、死を減じられた。", "evidence": ["zly-p07"]},
+  {"id": "zly-e07", "person": "zhongli-yi", "kind": "謝絶", "office": "尚書", "layer": "本文", "summary": "尚書のとき、贓で誅された張恢の珠を分け与えられると、地に置いて拝さなかった。「臧穢の宝は拝せない」と言い、帝は歎じた。", "evidence": ["zly-p08", "zly-p09"]},
+  {"id": "zly-e08", "person": "zhongli-yi", "kind": "上疏", "office": "尚書僕射", "date_original": "永平三年", "layer": "本文", "summary": "旱のさなかの北宮の造営を、湯の六つの自責を引いて諫め、帝は工事をやめた。", "evidence": ["zly-p10", "zly-p11"]},
+  {"id": "zly-e09", "person": "zhongli-yi", "kind": "救済", "layer": "本文", "summary": "縑の数を誤った郎を帝が笞打とうとすると、「罪は臣にある」と衣を脱いで格に就いた。帝は解けて郎を許した。", "evidence": ["zly-p12", "zly-p13"]},
+  {"id": "zly-e10", "person": "zhongli-yi", "kind": "転任", "office": "魯相", "layer": "本文", "summary": "苛察を緩めるよう重ねて上疏し、帝は至誠を知りながら用いず、魯相に出した。徳陽殿が成ると「鍾離尚書がいたら、この殿は建たなかった」と言った。", "evidence": ["zly-p14", "zly-p15"], "links": [{"to": "zly-e08", "kind": "作用"}]},
+  {"id": "zly-e11", "person": "zhongli-yi", "kind": "死", "layer": "本文", "summary": "魯相を五年務めて病死し、急な治めを寛くせよと遺言して上書した。", "evidence": ["zly-p16"]}
+ ],
+ "notes": [
+  {"id": "zly-q01", "kind": "考察", "person": "zhongli-yi", "persons": ["ming-di", "yao-song", "han-lang", "yuan-an", "ma-huanghou"], "title": "明帝の厳しさを、内側から書いた伝", "detail": "帝が杖で郎の藥崧を追い、崧が牀の下から「人君が自ら郎を撞つとは聞いたことがない」と言い返す場面が、この伝にある。寒朗伝・袁安伝・馬皇后紀の楚の獄とあわせて、明帝の時代の裁きの重さが四方から見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["zly-p17", "zly-p18"]}
+ ],
+ "surveys": [
+  {"person": "zhongli-yi", "topic": "孝廉", "status": "記載あり", "note": "鍾離意伝を終わりまで読んだ。「舉孝廉再選辟大司徒侯霸府」。"}
+ ]
+}

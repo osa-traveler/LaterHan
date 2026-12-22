@@ -1,0 +1,36 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "71", "juan_common": "41", "biography": "寒朗傳"},
+ "passages": [
+  {"id": "hlg-p01", "layer": "本文", "quote": "寒朗字伯竒魯國薛人也生三日遭天下亂棄之荆棘數日兵解母往視猶尚氣息遂收養之"},
+  {"id": "hlg-p02", "layer": "本文", "quote": "博通書傳以尚書教授舉孝廉"},
+  {"id": "hlg-p03", "layer": "本文", "quote": "永平中以謁者守侍御史與三府掾屬共考案楚獄"},
+  {"id": "hlg-p04", "layer": "本文", "quote": "試以建等物色獨問忠平而二人錯愕不能對"},
+  {"id": "hlg-p05", "layer": "本文", "quote": "乃上言建等無姦專爲忠平所誣疑天下無辜類多如此"},
+  {"id": "hlg-p06", "layer": "本文", "quote": "是以考一連十考十連百"},
+  {"id": "hlg-p07", "layer": "本文", "quote": "口雖不言而仰屋竊歎莫不知其多寃無敢牾陛下者"},
+  {"id": "hlg-p08", "layer": "本文", "quote": "理出千餘人"},
+  {"id": "hlg-p09", "layer": "本文", "quote": "後平忠死獄中朗乃自繫㑹赦免官"},
+  {"id": "hlg-p10", "layer": "本文", "quote": "復舉孝廉建初中肅宗大㑹羣臣朗前謝恩"},
+  {"id": "hlg-p11", "layer": "本文", "quote": "詔以朗納忠先帝拜爲易長歳餘遷濟陽令"},
+  {"id": "hlg-p12", "layer": "本文", "quote": "永初三年太尉張禹薦朗爲博士徵詣公車㑹卒時年八十四"},
+  {"id": "hlg-p13", "layer": "本文", "quote": "今出之不如入之可無後責"}
+ ],
+ "events": [
+  {"id": "hlg-e01", "person": "han-lang", "kind": "境遇", "layer": "本文", "summary": "字は伯竒、魯國薛の人。生まれて三日、乱で荊棘に棄てられたが、数日後もまだ息があり、母が収めて育てた。", "evidence": ["hlg-p01"]},
+  {"id": "hlg-e02", "person": "han-lang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "尚書を教え、孝廉に挙げられた。", "evidence": ["hlg-p02"], "links": [{"to": "hlg-e03", "kind": "経路"}]},
+  {"id": "hlg-e03", "person": "han-lang", "kind": "任命", "office": "謁者・守侍御史", "layer": "本文", "summary": "永平中、謁者として侍御史を守り、楚の獄を調べた。", "evidence": ["hlg-p03"]},
+  {"id": "hlg-e04", "person": "han-lang", "kind": "上言", "layer": "本文", "summary": "顔忠と王平が引いた四人の侯に会わせると、二人は答えられなかった。朗は偽りと知り、天下の無辜はみなこの類だと上言した。", "evidence": ["hlg-p04", "hlg-p05"], "links": [{"to": "hlg-e03", "kind": "応答"}]},
+  {"id": "hlg-e05", "person": "han-lang", "kind": "問答", "layer": "本文", "summary": "怒って打たせようとする帝に「一を考えれば十を連ね、十を考えれば百を連ねる。公卿は帰って屋を仰いで歎くが、だれも逆らって言わない」と述べた。帝は二日後に獄に行き、千余人を出した。", "evidence": ["hlg-p06", "hlg-p07", "hlg-p08"], "links": [{"to": "hlg-e04", "kind": "応答"}]},
+  {"id": "hlg-e06", "person": "han-lang", "kind": "免職", "layer": "本文", "summary": "顔忠らが獄で死ぬと、自ら繋がれ、赦で免官となった。", "evidence": ["hlg-p09"], "links": [{"to": "hlg-e05", "kind": "作用"}]},
+  {"id": "hlg-e07", "person": "han-lang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "再び孝廉に挙げられた。", "evidence": ["hlg-p10"], "links": [{"to": "hlg-e08", "kind": "経路"}]},
+  {"id": "hlg-e08", "person": "han-lang", "kind": "任命", "office": "易長・濟陽令", "layer": "本文", "summary": "肅宗は先帝に忠を納れたとして易長とし、濟陽令に遷した。", "evidence": ["hlg-p11"]},
+  {"id": "hlg-e09", "person": "han-lang", "kind": "死", "date_original": "永初三年", "layer": "本文", "summary": "淸河太守を免じられ、永初三年に張禹に博士に薦められて、着いて死んだ。八十四歳。", "participants": [{"role": "推薦者", "name": "張禹", "person": "zhang-yu"}], "evidence": ["hlg-p12"]}
+ ],
+ "notes": [
+  {"id": "hlg-q01", "kind": "考察", "person": "han-lang", "persons": ["ming-di", "yuan-an", "ma-huanghou"], "title": "だれも言わないことを、みな知っていた", "detail": "寒朗の答えは、恐れられた帝のまわりで何が起きるかを正確に言う。調べる者は「入れるほうが、出すより後の咎が無い」と考えて連座を増やす。のちの党錮の獄でも、同じ仕組みがはたらいたと読める。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["hlg-e05"], "evidence": ["hlg-p13", "hlg-p06"]}
+ ],
+ "surveys": [
+  {"person": "han-lang", "topic": "孝廉", "status": "記載あり", "note": "寒朗伝を終わりまで読んだ。「舉孝廉」と「復舉孝廉」。二度。"}
+ ]
+}

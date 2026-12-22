@@ -1,0 +1,37 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10上", "juan_common": "10上", "biography": "郭皇后紀"},
+ "passages": [
+  {"id": "ghg-p01", "layer": "本文", "quote": "光武郭皇后諱聖通眞定槀人也為郡著姓"},
+  {"id": "ghg-p02", "layer": "本文", "quote": "娶眞定恭王女號郭主生后及子况"},
+  {"id": "ghg-p03", "layer": "本文", "quote": "更始二年春光武擊王郎至眞定因納后有寵"},
+  {"id": "ghg-p04", "layer": "本文", "quote": "二年貴人立為皇后彊為皇太子封况緜蠻侯"},
+  {"id": "ghg-p05", "layer": "本文", "quote": "其後后以寵稍衰數懐怨懟十七年遂廢為中山王太后"},
+  {"id": "ghg-p06", "layer": "本文", "quote": "况遷大鴻臚帝數幸其第"},
+  {"id": "ghg-p07", "layer": "本文", "quote": "京師號况家為金穴"},
+  {"id": "ghg-p08", "layer": "本文", "quote": "二十八年后薨葬于北芒"},
+  {"id": "ghg-p09", "layer": "本文", "quote": "光武郭皇后諱聖通"},
+  {"id": "ghg-p10", "layer": "本文", "quote": "郭主生后及子况"},
+  {"id": "ghg-p11", "layer": "本文", "quote": "建武元年生皇子彊"},
+  {"id": "ghg-p12", "layer": "本文", "quote": "而猶恩加别館增寵黨戚"}
+ ],
+ "events": [
+  {"id": "ghg-e01", "person": "guo-huanghou", "kind": "出自", "layer": "本文", "summary": "諱は聖通、眞定槀の人。郡の名族で、母は眞定恭王の女。", "evidence": ["ghg-p01", "ghg-p02"]},
+  {"id": "ghg-e02", "person": "guo-huanghou", "kind": "婚姻", "date_original": "更始二年", "layer": "本文", "summary": "更始二年、光武が王郎を討って眞定に来たとき納れられた。", "evidence": ["ghg-p03"]},
+  {"id": "ghg-e03", "person": "guo-huanghou", "kind": "任命", "office": "皇后", "date_original": "二年", "date_reading": {"era": "建武", "year": 2, "certainty": "文脈", "reason": "前の「建武元年」に続く年。"}, "layer": "本文", "summary": "貴人から皇后となり、子の彊が皇太子となった。", "participants": [{"role": "子", "name": "彊", "person": "liu-qiang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ghg-p04"]},
+  {"id": "ghg-e04", "person": "guo-huanghou", "kind": "免職", "date_original": "十七年", "date_reading": {"era": "建武", "year": 17, "certainty": "文脈", "reason": "前の「建武元年」に続く年の数え。"}, "layer": "本文", "summary": "寵が衰えて怨みを抱き、建武十七年に廃されて中山王太后とされた。", "evidence": ["ghg-p05"], "links": [{"to": "ghg-e03", "kind": "応答"}]},
+  {"id": "ghg-e05", "person": "guo-huanghou", "kind": "褒賞", "layer": "本文", "summary": "廃された后の弟の况は、大鴻臚に遷り、帝がたびたび訪ねて金と絹を賜った。京師は况の家を「金穴」と呼んだ。", "participants": [{"role": "賜った者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "况", "person": "guo-kuang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ghg-p06", "ghg-p07"], "links": [{"to": "ghg-e04", "kind": "作用"}]},
+  {"id": "ghg-e06", "person": "guo-huanghou", "kind": "死", "date_original": "二十八年", "date_reading": {"era": "建武", "year": 28, "certainty": "文脈", "reason": "前の「建武元年」に続く年の数え。"}, "layer": "本文", "summary": "建武二十八年に沛太后として薨じ、北芒に葬られた。", "evidence": ["ghg-p08"]}
+ ],
+ "relations": [
+  {"id": "ghg-r01", "person": "guo-huanghou", "kind": "夫", "other": "guangwu-di", "layer": "本文", "note": "光武帝が夫。", "evidence": ["ghg-p09"]},
+  {"id": "ghg-r02", "person": "guo-huanghou", "kind": "弟", "other": "guo-kuang", "layer": "本文", "note": "况が弟。", "evidence": ["ghg-p10"]},
+  {"id": "ghg-r03", "person": "guo-huanghou", "kind": "子", "other": "liu-qiang", "layer": "本文", "note": "彊が子。", "evidence": ["ghg-p11"]}
+ ],
+ "notes": [
+  {"id": "ghg-q01", "kind": "考察", "person": "guo-huanghou", "persons": ["yin-lihua"], "title": "廃されても、家は栄えた皇后", "detail": "廃后の家は滅ぶのがふつうなのに、弟は九卿となり「金穴」と呼ばれた。論は、これを後世に薄情を見せない礼として褒める。一方、隂皇后を立てる詔は、郭后を「呂霍の風あり」と責めている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["ghg-e04", "ghg-e05"], "evidence": ["ghg-p07", "ghg-p12"]}
+ ],
+ "surveys": [
+  {"person": "guo-huanghou", "topic": "孝廉", "status": "該当なし", "note": "皇后。孝廉の経路に乗らない。皇后紀の郭皇后の項を、論まで読んだ。"}
+ ]
+}

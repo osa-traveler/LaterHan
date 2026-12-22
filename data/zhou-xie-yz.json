@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "83", "juan_common": "53", "biography": "周爕傳"},
+ "passages": [
+  {"id": "zxy-p01", "layer": "本文", "quote": "周燮字彥祖汝南安城人"},
+  {"id": "zxy-p02", "layer": "本文", "quote": "燮生而欽頤折頞醜狀駭人其母欲棄之其父不聽曰吾聞賢聖多有異貌興我宗者乃此兒也"},
+  {"id": "zxy-p03", "layer": "本文", "quote": "有先人草廬結于岡畔下有陂田常肆勤以自給非身所耕漁則不食也"},
+  {"id": "zxy-p04", "layer": "本文", "quote": "舉孝廉賢良方正特徴皆以疾辭"},
+  {"id": "zxy-p05", "layer": "本文", "quote": "延光二年安帝以𤣥纁羔幣聘燮及南陽馮良二郡各遣丞掾致禮"},
+  {"id": "zxy-p06", "layer": "本文", "quote": "夫脩道者度其時而動動而不時焉得亨乎因自載到潁川陽城遣生送敬遂辭疾而歸"},
+  {"id": "zxy-p07", "layer": "本文", "quote": "燮良年皆七十餘終"},
+  {"id": "zxy-p08", "layer": "本文", "quote": "即路慨然耻在厮役因壊車殺馬毁裂衣冠乃遁至犍為從杜撫學"}
+ ],
+ "events": [
+  {"id": "zxy-e01", "person": "zhou-xie-yz", "kind": "容貌", "layer": "本文", "summary": "字は彦祖、汝南安城の人。生まれつき顎が上がり鼻が折れて、醜さは人を驚かせた。母は棄てようとしたが、父は「賢聖には異貌が多い。家を興すのはこの子だ」と止めた。", "evidence": ["zxy-p01", "zxy-p02"]},
+  {"id": "zxy-e02", "person": "zhou-xie-yz", "kind": "行状", "layer": "本文", "summary": "岡のほとりの先人の草廬に住み、自分で耕し漁ったものでなければ食べなかった。", "evidence": ["zxy-p03"]},
+  {"id": "zxy-e03", "person": "zhou-xie-yz", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉と賢良方正に挙げられた。", "evidence": ["zxy-p04"]},
+  {"id": "zxy-e04", "person": "zhou-xie-yz", "kind": "辞退", "layer": "本文", "summary": "孝廉も賢良方正も特徴も、みな病と言って辞した。", "evidence": ["zxy-p04"], "links": [{"to": "zxy-e03", "kind": "応答"}]},
+  {"id": "zxy-e05", "person": "zhou-xie-yz", "kind": "徴召", "date_original": "延光二年", "layer": "本文", "count_status": "1件", "summary": "延光二年、安帝が𤣥纁と羔幣で馮良とともに聘した。", "participants": [{"role": "徴した者", "name": "安帝", "person": "an-di"}, {"role": "ともに徴された者", "name": "馮良", "person": "feng-liang"}], "evidence": ["zxy-p05"]},
+  {"id": "zxy-e06", "person": "zhou-xie-yz", "kind": "辞退", "layer": "本文", "summary": "一族に、なぜ東岡の陂を守るのかと言われ「道を修める者は時を度って動く。時でなければ亨らない」と答え、潁川まで車で行って病と告げて帰った。", "evidence": ["zxy-p06"], "links": [{"to": "zxy-e05", "kind": "応答"}]},
+  {"id": "zxy-e07", "person": "zhou-xie-yz", "kind": "死", "layer": "本文", "summary": "七十余歳で終わった。", "evidence": ["zxy-p07"]}
+ ],
+ "notes": [
+  {"id": "zxy-q01", "kind": "考察", "person": "zhou-xie-yz", "persons": ["feng-liang"], "title": "聘の行列の中の、馮良", "detail": "いっしょに聘された馮良は、三十で縣の使い走りを恥じ、車を壊し衣冠を裂いて逃げ、家には虎に食われたと思われて、十年余り学んで帰った。小吏から学者へ変わる、めずらしい話が附されている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zxy-e05"], "evidence": ["zxy-p08"]}
+ ],
+ "surveys": [
+  {"person": "zhou-xie-yz", "topic": "孝廉", "status": "記載あり", "note": "周燮伝を終わりまで読んだ。「舉孝廉賢良方正特徴皆以疾辭」。"}
+ ]
+}

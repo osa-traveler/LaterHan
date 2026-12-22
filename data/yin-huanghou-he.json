@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10上", "juan_common": "10上", "biography": "隂皇后紀"},
+ "passages": [
+  {"id": "yhe-p01", "layer": "本文", "quote": "和帝隂皇后諱某光烈皇后兄執金吾識之曾孫也后少聰慧善書蓺"},
+  {"id": "yhe-p02", "layer": "本文", "quote": "永元四年選入掖庭以先后近屬故得為貴人有殊寵八年遂立為皇后"},
+  {"id": "yhe-p03", "layer": "本文", "quote": "自和熹鄧后入宫愛寵稍衰數有恚恨"},
+  {"id": "yhe-p04", "layer": "本文", "quote": "十四年夏有言后與朱共挾巫蠱道事發覺"},
+  {"id": "yhe-p05", "layer": "本文", "quote": "奉毅輔考死獄中"},
+  {"id": "yhe-p06", "layer": "本文", "quote": "帝使司徒魯恭持節賜后䇿上璽綬遷于桐宫以憂死立七年"},
+  {"id": "yhe-p07", "layer": "本文", "quote": "永初四年鄧太后詔赦隂氏徙者歸故郡還其資財五百餘萬"},
+  {"id": "yhe-p08", "layer": "本文", "quote": "和帝隂皇后諱某"},
+  {"id": "yhe-p09", "layer": "本文", "quote": "永初四年鄧太后詔赦隂氏徙者"}
+ ],
+ "events": [
+  {"id": "yhe-e01", "person": "yin-huanghou-he", "kind": "出自", "layer": "本文", "summary": "光烈皇后の兄、執金吾の識の曾孫。聡明で、書と技芸に長けた。", "evidence": ["yhe-p01"]},
+  {"id": "yhe-e02", "person": "yin-huanghou-he", "kind": "任命", "office": "皇后", "date_original": "八年", "date_reading": {"era": "永元", "year": 8, "certainty": "文脈", "reason": "前の「永元四年」に続く年の数え。"}, "layer": "本文", "summary": "永元四年に選ばれて宮に入り貴人となり、八年に皇后に立てられた。", "evidence": ["yhe-p02"]},
+  {"id": "yhe-e03", "person": "yin-huanghou-he", "kind": "行状", "layer": "本文", "summary": "鄧綏（和熹皇后）が宮に入ると寵が衰え、恨みを抱いた。", "participants": [{"role": "相手", "name": "和熹鄧后", "person": "deng-taihou"}], "evidence": ["yhe-p03"]},
+  {"id": "yhe-e04", "person": "yin-huanghou-he", "kind": "下獄", "date_original": "十四年夏", "date_reading": {"era": "永元", "year": 14, "certainty": "文脈", "reason": "前の「永元四年」に続く年の数え。"}, "layer": "本文", "summary": "十四年、外祖母の鄧朱と巫蠱を行ったと告げられ、鄧朱と二人の子、弟の輔が獄で死んだ。", "participants": [{"role": "共同者", "name": "朱", "person": "deng-zhu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yhe-p04", "yhe-p05"], "links": [{"to": "yhe-e03", "kind": "応答"}]},
+  {"id": "yhe-e05", "person": "yin-huanghou-he", "kind": "免職", "layer": "本文", "summary": "璽綬を取り上げられ桐宮に移されて、憂えて死んだ。立って七年。父の綱は自殺した。", "evidence": ["yhe-p06"], "links": [{"to": "yhe-e04", "kind": "応答"}]},
+  {"id": "yhe-e06", "person": "yin-huanghou-he", "kind": "赦免", "date_original": "永初四年", "layer": "本文", "summary": "永初四年、鄧太后が隂氏の徙された者を赦し、資財五百余万を還した。", "participants": [{"role": "救済者", "name": "鄧太后", "person": "deng-taihou"}], "evidence": ["yhe-p07"]}
+ ],
+ "relations": [
+  {"id": "yhe-r01", "person": "yin-huanghou-he", "kind": "夫", "other": "he-di", "layer": "本文", "note": "和帝が夫。", "evidence": ["yhe-p08"]}
+ ],
+ "notes": [
+  {"id": "yhe-q01", "kind": "考察", "person": "yin-huanghou-he", "persons": ["deng-taihou"], "title": "訴えた人の名が書かれない巫蠱", "detail": "紀は「言う有り」とだけ書き、だれが告げたかを書かない。得をしたのは次に立った鄧皇后で、のちに隂氏を赦したのも鄧太后だった。紀は、つながりを言わない。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["yhe-e04"], "evidence": ["yhe-p04", "yhe-p09"]}
+ ],
+ "surveys": [
+  {"person": "yin-huanghou-he", "topic": "孝廉", "status": "該当なし", "note": "皇后。孝廉の経路に乗らない。皇后紀の和帝隂皇后の項を終わりまで読んだ。"}
+ ]
+}

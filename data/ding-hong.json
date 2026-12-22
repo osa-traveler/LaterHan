@@ -1,0 +1,47 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "67", "juan_common": "37", "biography": "丁鴻傳"},
+ "passages": [
+  {"id": "dhg-p01", "layer": "本文", "quote": "丁鴻字孝公潁川定陵人也父綝字㓜春"},
+  {"id": "dhg-p02", "layer": "本文", "quote": "唯綝願封本鄉"},
+  {"id": "dhg-p03", "layer": "本文", "quote": "鴻年十三從桓榮受歐陽尚書三年而明章句善論難為都講"},
+  {"id": "dhg-p04", "layer": "本文", "quote": "上書讓國於盛不報"},
+  {"id": "dhg-p05", "layer": "本文", "quote": "而逃去留書與盛曰鴻貪經書不顧恩義"},
+  {"id": "dhg-p06", "layer": "本文", "quote": "封與駿遇於東海陽狂不識駿"},
+  {"id": "dhg-p07", "layer": "本文", "quote": "今子以兄弟私恩而絶父不滅之基可謂智乎鴻感悟垂涕歎息乃還就國"},
+  {"id": "dhg-p08", "layer": "本文", "quote": "鮑駿亦上書言鴻經學至行顯宗甚賢之永平十年詔徴鴻至"},
+  {"id": "dhg-p09", "layer": "本文", "quote": "論定五經同異於北宫白虎觀"},
+  {"id": "dhg-p10", "layer": "本文", "quote": "鴻以才髙論難最明"},
+  {"id": "dhg-p11", "layer": "本文", "quote": "殿中無雙丁孝公"},
+  {"id": "dhg-p12", "layer": "本文", "quote": "永元四年代袁安為司徒"},
+  {"id": "dhg-p13", "layer": "本文", "quote": "鴻因日食上封事曰"},
+  {"id": "dhg-p14", "layer": "本文", "quote": "此乃上威損下權盛也"},
+  {"id": "dhg-p15", "layer": "本文", "quote": "於是收竇憲大將軍印綬憲及諸弟皆自殺"},
+  {"id": "dhg-p16", "layer": "本文", "quote": "自今郡國率二十萬口嵗舉孝廉一人四十萬二人"},
+  {"id": "dhg-p17", "layer": "本文", "quote": "不滿二十萬二嵗一人不滿十萬三嵗一人帝從之"},
+  {"id": "dhg-p18", "layer": "本文", "quote": "六年鴻薨賜贈有加常禮"},
+  {"id": "dhg-p19", "layer": "本文", "quote": "父綝字㓜春"},
+  {"id": "dhg-p20", "layer": "本文", "quote": "至夫鄧彪劉愷讓其弟以取義使弟受非服而已厚其名於義不亦薄乎"}
+ ],
+ "events": [
+  {"id": "dhg-e01", "person": "ding-hong", "kind": "出自", "layer": "本文", "summary": "字は孝公、潁川定陵の人。父の綝は光武に従って城を落とし、豊かな縣でなく本郷を望んで鄉侯となった。", "participants": [{"role": "父", "name": "綝", "person": "ding-lin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dhg-p01", "dhg-p02"]},
+  {"id": "dhg-e02", "person": "ding-hong", "kind": "学業", "layer": "本文", "summary": "十三で桓榮に歐陽尚書を学び、三年で都講となった。", "participants": [{"role": "師", "name": "桓榮", "person": "huan-rong"}], "evidence": ["dhg-p03"]},
+  {"id": "dhg-e03", "person": "ding-hong", "kind": "行状", "layer": "本文", "summary": "父の封を弟の盛に譲る上書が取り上げられず、喪服を廬に掛けて逃げた。", "participants": [{"role": "相手", "name": "盛", "person": "ding-sheng-dh", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dhg-p04", "dhg-p05"]},
+  {"id": "dhg-e04", "person": "ding-hong", "kind": "進言", "layer": "本文", "summary": "東海で友の鮑駿に会い、狂ったふりをしたが、「兄弟の私恩で父の滅びない基を絶つのか」と責められ、泣いて国に就いた。", "participants": [{"role": "説いた者", "name": "駿", "person": "bao-jun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dhg-p06", "dhg-p07"], "links": [{"to": "dhg-e03", "kind": "応答"}]},
+  {"id": "dhg-e05", "person": "ding-hong", "kind": "徴召", "date_original": "永平十年", "layer": "本文", "count_status": "1件", "summary": "鮑駿が経学と至行を上書し、永平十年に顯宗が徴して侍中とした。", "participants": [{"role": "推薦者", "name": "鮑駿", "person": "bao-jun"}, {"role": "徴した者", "name": "顯宗", "person": "ming-di"}], "evidence": ["dhg-p08"], "links": [{"to": "dhg-e04", "kind": "作用"}]},
+  {"id": "dhg-e06", "person": "ding-hong", "kind": "議", "date_original": "建初四年", "layer": "本文", "summary": "建初四年、白虎觀で五經の同異を論じ、最も明らかで「殿中無雙丁孝公」と言われた。", "evidence": ["dhg-p09", "dhg-p10", "dhg-p11"]},
+  {"id": "dhg-e07", "person": "ding-hong", "kind": "任命", "office": "司徒", "date_original": "永元四年", "layer": "本文", "summary": "永元四年、袁安に代わって司徒となった。", "participants": [{"role": "前任", "name": "袁安", "person": "yuan-an"}], "evidence": ["dhg-p12"]},
+  {"id": "dhg-e08", "person": "ding-hong", "kind": "上書", "layer": "本文", "summary": "日食によって封事を上し、竇憲の威権を「背王室、向私門」と論じた。帝は鴻に太尉と衛尉を行わせて兵を宮に置き、憲の印綬を収め、憲と弟たちは自殺した。", "participants": [{"role": "誅された者", "name": "竇憲", "person": "dou-xian"}], "evidence": ["dhg-p13", "dhg-p14", "dhg-p15"], "links": [{"to": "dhg-e07", "kind": "作用"}]},
+  {"id": "dhg-e09", "person": "ding-hong", "kind": "制度", "category": "孝廉", "layer": "本文", "summary": "大郡も小郡も孝廉は二人という不均に、郡国の口二十万ごとに年一人とするよう劉方と奏し、帝が従った。", "evidence": ["dhg-p16", "dhg-p17"]},
+  {"id": "dhg-e10", "person": "ding-hong", "kind": "死", "date_original": "六年", "date_reading": {"era": "永元", "year": 6, "certainty": "文脈", "reason": "前の「永元四年」に続く年の数え。"}, "layer": "本文", "summary": "永元六年に薨じた。", "evidence": ["dhg-p18"]}
+ ],
+ "relations": [
+  {"id": "dhg-r01", "person": "ding-hong", "kind": "父", "other": "ding-lin", "layer": "本文", "note": "綝が父。", "evidence": ["dhg-p19"]}
+ ],
+ "notes": [
+  {"id": "dhg-q01", "kind": "考察", "person": "ding-hong", "persons": ["deng-biao", "xu-fang-xg", "guo-zhen"], "title": "封を譲る人たちへの、論の批判", "detail": "論は、鄧彪や劉愷が弟に譲ったのは、自分の名を厚くし、弟に受けるべきでないものを着せたと批判し、悟って戻った丁鴻を別とする。徐防の子や郭鎭の子も同じことをしている。譲ることが評判になる世の中での、譲りの作法が見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["dhg-e03", "dhg-e04"], "evidence": ["dhg-p20"]}
+ ],
+ "surveys": [
+  {"person": "ding-hong", "topic": "孝廉", "status": "記載なし", "note": "丁鴻伝を終わりまで読んだ。封を継ぎ、經学で徴された。本人の孝廉の記事は無い。孝廉の人口比を定めた。"}
+ ]
+}

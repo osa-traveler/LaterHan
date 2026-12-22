@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "106", "juan_common": "76", "biography": "許荆傳"},
+ "passages": [
+  {"id": "xjg-p01", "layer": "本文", "quote": "祖父武太守第五倫舉為孝亷"},
+  {"id": "xjg-p02", "layer": "本文", "quote": "武以二弟晏普未顯欲令成名"},
+  {"id": "xjg-p03", "layer": "本文", "quote": "武自取肥田廣宅奴婢彊者二弟所得並悉劣少鄉人皆稱弟克譲而鄙武貪婪晏等以此並得選舉"},
+  {"id": "xjg-p04", "layer": "本文", "quote": "所以求得分財自取大譏今理産所増三倍於前悉以推二弟一無所留於是郡中翕然"},
+  {"id": "xjg-p05", "layer": "本文", "quote": "兄子世嘗報讐殺人怨者操兵攻之"},
+  {"id": "xjg-p06", "layer": "本文", "quote": "願殺身代之怨家扶荆起曰許掾郡中稱賢吾何敢相侵因遂委去"},
+  {"id": "xjg-p07", "layer": "本文", "quote": "荆名譽益著太守黄兢舉孝亷和帝時稍遷桂陽太守"},
+  {"id": "xjg-p08", "layer": "本文", "quote": "和帝時稍遷桂陽太守"},
+  {"id": "xjg-p09", "layer": "本文", "quote": "荆為設喪紀婚姻制度使知禮禁"},
+  {"id": "xjg-p10", "layer": "本文", "quote": "吾荷國重任而敎化不行咎在太守乃顧使吏上書陳狀乞詣廷尉均兄弟感悔"},
+  {"id": "xjg-p11", "layer": "本文", "quote": "在事十二年父老稱歌以病自上徴拜諫議大夫卒於官桂陽人為立廟樹碑"},
+  {"id": "xjg-p12", "layer": "本文", "quote": "晏等以此並得選舉"},
+  {"id": "xjg-p13", "layer": "本文", "quote": "吾為兄不肖盗聲竊位"}
+ ],
+ "events": [
+  {"id": "xjg-e01", "person": "xu-wu", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "祖父の武は、太守の第五倫に孝廉に挙げられた。", "participants": [{"role": "推薦者", "name": "第五倫", "person": "diwu-lun"}], "evidence": ["xjg-p01"]},
+  {"id": "xjg-e02", "person": "xu-wu", "kind": "逸話", "layer": "本文", "summary": "武は、弟の晏と普も世に出そうと、財を三つに分けて良いものを自分が取った。鄉人は弟を譲ると称し、武を貪ると鄙しみ、弟たちは選舉された。", "evidence": ["xjg-p02", "xjg-p03"], "links": [{"to": "xjg-e01", "kind": "作用"}]},
+  {"id": "xjg-e03", "person": "xu-wu", "kind": "逸話", "layer": "本文", "summary": "そこで一族を集めて泣いて明かし、三倍に増えた財をすべて弟に渡した。郡中が称え、武は長樂少府に至った。", "evidence": ["xjg-p04"], "links": [{"to": "xjg-e02", "kind": "応答"}]},
+  {"id": "xjg-e04", "person": "xu-jing-gy", "kind": "行状", "layer": "本文", "summary": "荆は郡吏のとき、仇討ちをした兄の子の代わりに命を差し出し、怨む家に「許掾は賢だ」と言って去らせた。", "evidence": ["xjg-p05", "xjg-p06"]},
+  {"id": "xjg-e05", "person": "xu-jing-gy", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "太守の黄兢に孝廉に挙げられた。", "evidence": ["xjg-p07"], "links": [{"to": "xjg-e04", "kind": "作用"}, {"to": "xjg-e06", "kind": "経路"}]},
+  {"id": "xjg-e06", "person": "xu-jing-gy", "kind": "任命", "office": "桂陽太守", "layer": "本文", "summary": "和帝の時、桂陽太守となり、喪紀と婚姻の制度を設けた。", "evidence": ["xjg-p08", "xjg-p09"]},
+  {"id": "xjg-e07", "person": "xu-jing-gy", "kind": "治績", "layer": "本文", "summary": "財を争う兄弟に「教えが行われない咎は太守にある」と、自分を廷尉に送るよう上書させた。兄弟は悔いた。", "evidence": ["xjg-p10"], "links": [{"to": "xjg-e06", "kind": "作用"}]},
+  {"id": "xjg-e08", "person": "xu-jing-gy", "kind": "死", "office": "諫議大夫", "layer": "本文", "summary": "十二年務めて諫議大夫となり、死ぬと桂陽の人が廟と碑を立てた。", "evidence": ["xjg-p11"]}
+ ],
+ "relations": [
+  {"id": "xjg-r01", "person": "xu-jing-gy", "kind": "祖父", "other": "xu-wu", "layer": "本文", "note": "武が祖父。", "evidence": ["xjg-p01"]}
+ ],
+ "notes": [
+  {"id": "xjg-q01", "kind": "考察", "person": "xu-jing-gy", "persons": ["xu-wu", "diwu-lun", "ding-hong"], "title": "孝廉のための芝居", "detail": "親や兄弟への行いが官の入口になると、行いを見せる工夫が生まれる。許武は弟のために悪役を演じ、挙げられたあとで種を明かした。伝はこれを美談として書くが、譲りの評判が選舉に直に効いたことの、いちばんはっきりした記録でもある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["xjg-e02", "xjg-e03"], "evidence": ["xjg-p12", "xjg-p13"]}
+ ],
+ "surveys": [
+  {"person": "xu-jing-gy", "topic": "孝廉", "status": "記載あり", "note": "許荆伝を終わりまで読んだ。「太守黄兢舉孝亷」。"}
+ ]
+}

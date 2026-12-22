@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10下", "juan_common": "10下", "biography": "梁皇后紀"},
+ "passages": [
+  {"id": "lny-p01", "layer": "本文", "quote": "諱女瑩順烈皇后之女弟也"},
+  {"id": "lny-p02", "layer": "本文", "quote": "今大将軍冀女弟膺紹聖善"},
+  {"id": "lny-p03", "layer": "本文", "quote": "聘黄金二萬斤納采鴈璧乗馬束帛一如舊典建和元年六月始入掖庭八月立為皇后"},
+  {"id": "lny-p04", "layer": "本文", "quote": "后藉姊兄廕埶恣極奢靡宫幄彫麗服御珍華巧飾制度兼倍前世"},
+  {"id": "lny-p05", "layer": "本文", "quote": "后既無子潛懐怨忌每宫人孕育鮮得全者帝雖廹畏梁冀不敢譴怒然見御轉稀"},
+  {"id": "lny-p06", "layer": "本文", "quote": "至延熹二年后以憂恚崩在位十三年葬懿陵其嵗誅梁冀廢懿陵為貴人冢焉"},
+  {"id": "lny-p07", "layer": "本文", "quote": "帝初為蠡吾侯梁太后徵欲與后為㛰"}
+ ],
+ "events": [
+  {"id": "lny-e01", "person": "liang-nvying", "kind": "出自", "layer": "本文", "summary": "諱は女瑩。順烈梁皇后の妹、大將軍の梁冀の妹。", "participants": [{"role": "兄", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lny-p01", "lny-p02"]},
+  {"id": "lny-e02", "person": "liang-nvying", "kind": "任命", "office": "皇后", "date_original": "建和元年", "layer": "本文", "summary": "建和元年六月に宮に入り、八月に皇后に立てられた。聘は黄金二万斤、惠帝の故事によった。", "evidence": ["lny-p03"]},
+  {"id": "lny-e03", "person": "liang-nvying", "kind": "行状", "layer": "本文", "summary": "姊と兄の権勢を頼んで奢りを極め、宮の飾りは前の世に倍した。", "evidence": ["lny-p04"]},
+  {"id": "lny-e04", "person": "liang-nvying", "kind": "暴虐", "layer": "本文", "summary": "子が無く、宮人が身ごもるたび、無事に済む者は少なかった。帝は梁冀を畏れて責めず、訪れなくなった。", "evidence": ["lny-p05"], "links": [{"to": "lny-e03", "kind": "作用"}]},
+  {"id": "lny-e05", "person": "liang-nvying", "kind": "死", "date_original": "延熹二年", "layer": "本文", "summary": "延熹二年、憂えと怒りで崩じた。その年に梁冀が誅され、懿陵は貴人の冢に下げられた。", "participants": [{"role": "誅された者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["lny-p06"], "links": [{"to": "lny-e04", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "lny-r01", "person": "liang-nvying", "kind": "夫", "other": "huan-di", "layer": "本文", "note": "桓帝が夫。", "evidence": ["lny-p07"]},
+  {"id": "lny-r02", "person": "liang-nvying", "kind": "兄", "other": "liang-ji", "layer": "本文", "note": "冀が兄。", "evidence": ["lny-p02"]}
+ ],
+ "surveys": [
+  {"person": "liang-nvying", "topic": "孝廉", "status": "該当なし", "note": "皇后。孝廉の経路に乗らない。皇后紀の懿獻梁皇后の項を終わりまで読んだ。"}
+ ]
+}

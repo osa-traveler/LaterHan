@@ -1,0 +1,45 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "67", "juan_common": "37", "biography": "桓榮傳（子郁孫焉曾孫鸞𤣥孫典𤣥孫彬）"},
+ "passages": [
+  {"id": "hrg-p01", "layer": "本文", "quote": "桓榮字春卿沛郡龍亢人也少學長安習歐陽尚書事博士九江朱普貧窶無資常客傭以自給精力不倦十五年不闚家園"},
+  {"id": "hrg-p02", "layer": "本文", "quote": "榮抱其經書與弟子逃匿山谷雖常飢困而講論不輟"},
+  {"id": "hrg-p03", "layer": "本文", "quote": "元卿嗤榮曰但自苦氣力何時復施用乎"},
+  {"id": "hrg-p04", "layer": "本文", "quote": "建武十九年年六十餘始辟大司徒府"},
+  {"id": "hrg-p05", "layer": "本文", "quote": "世祖從容問湯本師為誰湯對曰事沛國桓榮帝即召榮"},
+  {"id": "hrg-p06", "layer": "本文", "quote": "拜為議郎賜錢十萬入使授太子"},
+  {"id": "hrg-p07", "layer": "本文", "quote": "因拜榮為博士"},
+  {"id": "hrg-p08", "layer": "本文", "quote": "每以禮讓相厭不以辭長勝人"},
+  {"id": "hrg-p09", "layer": "本文", "quote": "羣臣承望上意皆言太子舅執金吾原鹿侯隂識可博士張佚正色曰"},
+  {"id": "hrg-p10", "layer": "本文", "quote": "即拜佚為太子太傅而以榮為少傅"},
+  {"id": "hrg-p11", "layer": "本文", "quote": "榮大㑹諸生陳其車馬印綬曰今日所蒙稽古之力也可不勉哉"},
+  {"id": "hrg-p12", "layer": "本文", "quote": "顯宗即位尊以師禮"},
+  {"id": "hrg-p13", "layer": "本文", "quote": "拜榮為五更"},
+  {"id": "hrg-p14", "layer": "本文", "quote": "乃封榮為關内侯食邑五千戸"},
+  {"id": "hrg-p15", "layer": "本文", "quote": "帝幸其家問起居入街下車擁經而前撫榮垂涕"},
+  {"id": "hrg-p16", "layer": "本文", "quote": "榮卒帝親自變服臨喪送𦵏"},
+  {"id": "hrg-p17", "layer": "本文", "quote": "子郁嗣"},
+  {"id": "hrg-p18", "layer": "本文", "quote": "湯對曰事沛國桓榮"},
+  {"id": "hrg-p19", "layer": "本文", "quote": "其餘門徒多至公卿"}
+ ],
+ "events": [
+  {"id": "hrg-e01", "person": "huan-rong", "kind": "学業", "layer": "本文", "summary": "字は春卿、沛郡龍亢の人。長安で朱普に歐陽尚書を学び、貧しくて雇われて暮らし、十五年家を見なかった。", "participants": [{"role": "師", "name": "朱普", "person": "zhu-pu"}], "evidence": ["hrg-p01"]},
+  {"id": "hrg-e02", "person": "huan-rong", "kind": "境遇", "layer": "本文", "summary": "乱に經書を抱いて山谷に逃れ、飢えても講論をやめなかった。同族の元卿に「いつ役に立つ」と笑われた。", "evidence": ["hrg-p02", "hrg-p03"]},
+  {"id": "hrg-e03", "person": "huan-rong", "kind": "辟召", "date_original": "建武十九年", "layer": "本文", "count_status": "1件", "summary": "建武十九年、六十余で初めて大司徒府に辟された。", "evidence": ["hrg-p04"]},
+  {"id": "hrg-e04", "person": "huan-rong", "kind": "発見", "office": "議郎", "layer": "本文", "summary": "弟子の何湯が太子に尚書を授けており、師を問われて「沛國の桓榮です」と答えた。光武は召して議郎とし、太子に教えさせた。", "participants": [{"role": "答えた者", "name": "湯", "person": "he-tang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "弟子", "name": "太子", "person": "ming-di"}], "evidence": ["hrg-p05", "hrg-p06"]},
+  {"id": "hrg-e05", "person": "huan-rong", "kind": "任命", "office": "博士", "layer": "本文", "summary": "博士となった。論難では礼で譲り、長い言葉で人に勝とうとしなかった。", "evidence": ["hrg-p07", "hrg-p08"]},
+  {"id": "hrg-e06", "person": "huan-rong", "kind": "任命", "office": "太子少傅", "layer": "本文", "summary": "太子の傅を問われて、群臣は舅の隂識を推したが、博士の張佚が「天下のために賢才を用いよ」と言い、佚は太傅、榮は少傅となった。", "participants": [{"role": "退けられた者", "name": "隂識", "person": "yin-shi"}, {"role": "進言者", "name": "張佚", "person": "zhang-yi-bs"}], "evidence": ["hrg-p09", "hrg-p10"], "links": [{"to": "hrg-e04", "kind": "応答"}]},
+  {"id": "hrg-e07", "person": "huan-rong", "kind": "教授", "layer": "本文", "summary": "弟子を集めて賜った車馬と印綬を並べ「今日のこれは、稽古の力だ。勉めずにいられようか」と言った。", "evidence": ["hrg-p11"], "links": [{"to": "hrg-e06", "kind": "作用"}, {"to": "hrg-e02", "kind": "応答"}]},
+  {"id": "hrg-e08", "person": "huan-rong", "kind": "褒賞", "office": "太常・五更", "layer": "本文", "summary": "顯宗は即位後も師の礼で遇し、太常府で几杖を設けて自ら業を執った。五更、關内侯とした。", "participants": [{"role": "時の帝", "name": "顯宗", "person": "ming-di"}], "evidence": ["hrg-p12", "hrg-p13", "hrg-p14"]},
+  {"id": "hrg-e09", "person": "huan-rong", "kind": "死", "layer": "本文", "summary": "病むと帝が自ら見舞い、街に入ると車を下り、經を抱いて進み、榮を撫でて涙を流した。葬りに喪服で臨んだ。", "evidence": ["hrg-p15", "hrg-p16"], "links": [{"to": "hrg-e08", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "hrg-r01", "person": "huan-rong", "kind": "子", "other": "huan-yu", "layer": "本文", "note": "郁が子。", "evidence": ["hrg-p17"]}
+ ],
+ "notes": [
+  {"id": "hrg-q01", "kind": "考察", "person": "huan-rong", "persons": ["huan-yu", "huan-yan", "huang-qiong", "yang-ci"], "title": "帝師の家", "detail": "桓榮から郁・焉と三代が帝の師となり、焉の弟子から黄瓊・楊賜が出る。六十を過ぎて初めて辟された学者の一門が、楊氏・袁氏と並ぶ經学の名門になった。その始まりは、弟子が師の名を答えた一言だった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["hrg-e04"], "evidence": ["hrg-p18", "hrg-p19"]}
+ ],
+ "surveys": [
+  {"person": "huan-rong", "topic": "孝廉", "status": "記載なし", "note": "桓榮傳を、子の郁の初めまで読んだ。大司徒府の辟。孝廉の記事は無い。"}
+ ]
+}

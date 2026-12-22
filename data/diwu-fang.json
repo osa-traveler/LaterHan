@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "106", "juan_common": "76", "biography": "第五訪傳"},
+ "passages": [
+  {"id": "dwf-p01", "layer": "本文", "quote": "第五訪字仲謀京兆長陵人司空倫之族孫也少孤貧常傭耕以養兄嫂有閒暇則以學文"},
+  {"id": "dwf-p02", "layer": "本文", "quote": "仕郡為功曹察孝亷補新都令"},
+  {"id": "dwf-p03", "layer": "本文", "quote": "察孝亷補新都令政平化行三年之間鄰縣歸之戸口十倍"},
+  {"id": "dwf-p04", "layer": "本文", "quote": "若上須報是棄民也太守樂以一身救百姓遂出榖賦人順帝璽書嘉之"},
+  {"id": "dwf-p05", "layer": "本文", "quote": "遷南陽太守去官拜䕶羌校尉邉境服其威信卒於官"}
+ ],
+ "events": [
+  {"id": "dwf-e01", "person": "diwu-fang", "kind": "境遇", "layer": "本文", "summary": "字は仲謀、京兆長陵の人。第五倫の族孫。孤で貧しく、雇われて耕して兄嫂を養い、暇に学んだ。", "evidence": ["dwf-p01"]},
+  {"id": "dwf-e02", "person": "diwu-fang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "郡の功曹となり、孝廉に察せられた。", "evidence": ["dwf-p02"], "links": [{"to": "dwf-e03", "kind": "経路"}]},
+  {"id": "dwf-e03", "person": "diwu-fang", "kind": "任命", "office": "新都令", "layer": "本文", "summary": "新都令。三年で隣の縣から人が来て、戸口が十倍になった。", "evidence": ["dwf-p03"]},
+  {"id": "dwf-e04", "person": "diwu-fang", "kind": "救済", "office": "張掖太守", "layer": "本文", "summary": "張掖太守のとき飢饉となり、上の許しを待てば民を棄てることになると、独断で倉を開いた。順帝が璽書で褒めた。", "participants": [{"role": "評価者", "name": "順帝", "person": "shun-di"}], "evidence": ["dwf-p04"], "links": [{"to": "dwf-e03", "kind": "作用"}]},
+  {"id": "dwf-e05", "person": "diwu-fang", "kind": "死", "office": "南陽太守・䕶羌校尉", "layer": "本文", "summary": "南陽太守、䕶羌校尉。官で死んだ。", "evidence": ["dwf-p05"]}
+ ],
+ "surveys": [
+  {"person": "diwu-fang", "topic": "孝廉", "status": "記載あり", "note": "第五訪伝を終わりまで読んだ。「察孝亷補新都令」。"}
+ ]
+}

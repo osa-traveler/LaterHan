@@ -1,0 +1,61 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "75", "juan_common": "45", "biography": "袁安傳（子敞𤣥孫閎）"},
+ "passages": [
+  {"id": "yan-p01", "layer": "本文", "quote": "袁安字邵公汝南汝陽人也祖父良習孟氏易"},
+  {"id": "yan-p02", "layer": "本文", "quote": "安少傳良學為人嚴重有威見敬於州里"},
+  {"id": "yan-p03", "layer": "本文", "quote": "安曰公事自有郵驛私請則非功曹所持辭不肯受"},
+  {"id": "yan-p04", "layer": "本文", "quote": "後舉孝亷除隂平長任城令"},
+  {"id": "yan-p05", "layer": "本文", "quote": "後舉孝亷除隂平長任城令所在吏人畏而愛之"},
+  {"id": "yan-p06", "layer": "本文", "quote": "永平十三年楚王英謀為逆事下郡覆考眀年三府舉安能理劇拜楚郡太守"},
+  {"id": "yan-p07", "layer": "本文", "quote": "安到郡不入府先往案獄理其無眀驗者條上出之"},
+  {"id": "yan-p08", "layer": "本文", "quote": "太守自當坐之不以相及也"},
+  {"id": "yan-p09", "layer": "本文", "quote": "得出者四百餘家"},
+  {"id": "yan-p10", "layer": "本文", "quote": "凡學仕者髙則望宰相下則希牧守錮人於聖世尹所不忍為也"},
+  {"id": "yan-p11", "layer": "本文", "quote": "安獨曰北虜遣使奉獻和親"},
+  {"id": "yan-p12", "layer": "本文", "quote": "司空第五倫皆恨之"},
+  {"id": "yan-p13", "layer": "本文", "quote": "帝竟從安議"},
+  {"id": "yan-p14", "layer": "本文", "quote": "代第五倫為司空章和元年代桓虞為司徒"},
+  {"id": "yan-p15", "layer": "本文", "quote": "唯安獨與任隗守正不移至免冠朝堂固爭者十上太后不聽衆皆為之危懼安正色自若"},
+  {"id": "yan-p16", "layer": "本文", "quote": "安乃劾景擅發邊兵驚惑吏人"},
+  {"id": "yan-p17", "layer": "本文", "quote": "貶秩免官者四十餘人竇氏大恨但安隗素行高亦未有以害之"},
+  {"id": "yan-p18", "layer": "本文", "quote": "若失信於一屯則百蠻不敢復保誓矣"},
+  {"id": "yan-p19", "layer": "本文", "quote": "憲險急負埶言辭驕訐"},
+  {"id": "yan-p20", "layer": "本文", "quote": "後遂反叛卒如安策"},
+  {"id": "yan-p21", "layer": "本文", "quote": "未嘗不噫嗚流涕自天子及大臣皆恃頼之四年春薨朝廷痛惜焉後數月竇氏敗"},
+  {"id": "yan-p22", "layer": "本文", "quote": "乃除安子賞為郎"},
+  {"id": "yan-p23", "layer": "本文", "quote": "安為言其故生乃指一處云葬此地當世為上公湏㬰不見"},
+  {"id": "yan-p24", "layer": "本文", "quote": "安子京敞最知名"},
+  {"id": "yan-p25", "layer": "本文", "quote": "長子成左中郎早卒次子逢嗣"},
+  {"id": "yan-p26", "layer": "本文", "quote": "中常侍袁赦隗之宗也用事於中"},
+  {"id": "yan-p27", "layer": "本文", "quote": "故袁氏貴寵於世富奢甚不與它公族同"},
+  {"id": "yan-p28", "layer": "本文", "quote": "成子紹逢子術自有傳"}
+ ],
+ "events": [
+  {"id": "yan-e01", "person": "yuan-an", "kind": "出自", "layer": "本文", "summary": "字は邵公、汝南汝陽の人。祖父の良から孟氏易を伝えた。人となりは厳重で、州里に敬われた。", "evidence": ["yan-p01", "yan-p02"]},
+  {"id": "yan-e02", "person": "yuan-an", "kind": "謝絶", "office": "功曹", "layer": "本文", "summary": "縣の功曹のとき、從事に私の書を託されて「公の事には郵驛がある。私の頼みは功曹の持つものでない」と断った。", "evidence": ["yan-p03"]},
+  {"id": "yan-e03", "person": "yuan-an", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["yan-p04"], "links": [{"to": "yan-e04", "kind": "経路"}]},
+  {"id": "yan-e04", "person": "yuan-an", "kind": "任命", "office": "隂平長・任城令", "layer": "本文", "summary": "隂平長、任城令。吏民は畏れて愛した。", "evidence": ["yan-p05"]},
+  {"id": "yan-e05", "person": "yuan-an", "kind": "推薦", "category": "理劇", "office": "楚郡太守", "date_original": "眀年", "date_reading": {"era": "永平", "year": 14, "certainty": "文脈", "reason": "前の「永平十三年」の翌年。"}, "layer": "本文", "count_status": "1件", "summary": "楚王英の獄で、三府に理劇と挙げられ、楚郡太守となった。", "participants": [{"role": "坐した者", "name": "楚王英", "person": "liu-ying-chu"}], "evidence": ["yan-p06"]},
+  {"id": "yan-e06", "person": "yuan-an", "kind": "治績", "layer": "本文", "summary": "府に入る前に獄へ行き、証の無い者を条上して、四百余家を出した。「合わなければ太守が坐す」と言った。", "evidence": ["yan-p07", "yan-p08", "yan-p09"], "links": [{"to": "yan-e05", "kind": "応答"}]},
+  {"id": "yan-e07", "person": "yuan-an", "kind": "治績", "office": "河南尹", "layer": "本文", "summary": "河南尹に十年。贓罪で人を調べず「聖世に人を錮するのは忍びない」と言った。", "evidence": ["yan-p10"]},
+  {"id": "yan-e08", "person": "yuan-an", "kind": "議", "layer": "本文", "summary": "北匈奴に捕虜を還すべきだと一人で言い、第五倫らと対立したが、章帝は安の議に従った。", "participants": [{"role": "怨んだ者", "name": "第五倫", "person": "diwu-lun"}], "evidence": ["yan-p11", "yan-p12", "yan-p13"]},
+  {"id": "yan-e09", "person": "yuan-an", "kind": "任命", "office": "司空・司徒", "date_original": "章和元年", "layer": "本文", "summary": "司空、章和元年に桓虞に代わって司徒。", "participants": [{"role": "前任", "name": "第五倫", "person": "diwu-lun"}, {"role": "前任", "name": "桓虞", "person": "huan-yu-st"}], "evidence": ["yan-p14"]},
+  {"id": "yan-e10", "person": "yuan-an", "kind": "議", "layer": "本文", "summary": "竇憲の北征に反対し、任隗と冠を脱いで朝堂で十度争った。人は危ぶんだが顔色を変えなかった。", "participants": [{"role": "共同者", "name": "任隗", "person": "ren-wei"}], "evidence": ["yan-p15"], "links": [{"to": "yan-e09", "kind": "作用"}]},
+  {"id": "yan-e11", "person": "yuan-an", "kind": "弾劾", "layer": "本文", "summary": "竇景が辺郡の騎兵を勝手に集めたのを死罪に当たると劾し、竇氏に附く二千石ら四十余人を免じさせた。竇氏は恨んだが、行いが高く害せなかった。", "participants": [{"role": "弾劾された者", "name": "景", "person": "dou-jing", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yan-p16", "yan-p17"], "links": [{"to": "yan-e10", "kind": "応答"}]},
+  {"id": "yan-e12", "person": "yuan-an", "kind": "議", "layer": "本文", "summary": "憲が北匈奴の単于を立てるのを、南単于への信を失うと争い、罵られても譲らなかった。のち安の言のとおり叛いた。", "participants": [{"role": "相手", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yan-p18", "yan-p19", "yan-p20"]},
+  {"id": "yan-e13", "person": "yuan-an", "kind": "死", "date_original": "四年春", "date_reading": {"era": "永元", "year": 4, "certainty": "文脈", "reason": "後の「後數月竇氏敗」が永元四年。"}, "layer": "本文", "summary": "天子が幼く外戚が権を握るのを憂え、国事を語るたびに涙を流した。永元四年の春に薨じ、数か月後に竇氏が敗れて、子の賞が郎とされた。", "evidence": ["yan-p21", "yan-p22"]},
+  {"id": "yan-e14", "person": "yuan-an", "kind": "逸話", "layer": "本文", "summary": "父の葬地を探すと、道で三人の書生に「ここに葬れば代々上公となる」と教えられた。のち家は隆盛した。", "evidence": ["yan-p23"]}
+ ],
+ "relations": [
+  {"id": "yan-r01", "person": "yuan-an", "kind": "子", "other": "yuan-jing", "layer": "本文", "note": "京が子。", "evidence": ["yan-p24"]},
+  {"id": "yan-r02", "person": "yuan-an", "kind": "子", "other": "yuan-chang", "layer": "本文", "note": "敞が子。", "evidence": ["yan-p24"]},
+  {"id": "yan-r03", "person": "yuan-an", "kind": "曾孫", "other": "yuan-feng", "layer": "本文", "note": "逢は京の子の湯の子で、安の曾孫。", "evidence": ["yan-p25"]}
+ ],
+ "notes": [
+  {"id": "yan-q01", "kind": "考察", "person": "yuan-an", "persons": ["yuan-shao", "yuan-shu", "yuan-wei"], "title": "外戚に抗した人の家が、外戚のような家になる", "detail": "袁安は竇氏に抗し、廉直で名を得た。四代あと、同族の宦官の袁赦の力で「貴寵は世に、富奢は甚し」と書かれ、さらに次の袁紹・袁術が乱世の盟主と僭帝になる。四世三公の出発点と行き先が、一つの伝の中にある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["yan-p26", "yan-p27", "yan-p28"]}
+ ],
+ "surveys": [
+  {"person": "yuan-an", "topic": "孝廉", "status": "記載あり", "note": "袁安傳を、子の敞の附まで読んだ。「後舉孝亷除隂平長任城令」。"}
+ ]
+}

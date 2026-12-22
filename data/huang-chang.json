@@ -1,0 +1,28 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "107", "juan_common": "77", "biography": "黄昌傳"},
+ "passages": [
+  {"id": "hch-p01", "layer": "本文", "quote": "黄昌字聖真㑹稽餘姚人也本出孤微居近學宫數見諸生修庠序之禮因好之遂就經學又曉習文法"},
+  {"id": "hch-p02", "layer": "本文", "quote": "仕郡為決曹刺史行部見昌甚竒之辟從事"},
+  {"id": "hch-p03", "layer": "本文", "quote": "人有盜其車蓋者昌初無所言後乃密遣親客至門下賊曹家掩取得之悉收其家一時殺戮"},
+  {"id": "hch-p04", "layer": "本文", "quote": "遷蜀郡太守先太守李根年老多悖政"},
+  {"id": "hch-p05", "layer": "本文", "quote": "吏人訟者七百餘人悉為斷理"},
+  {"id": "hch-p06", "layer": "本文", "quote": "密捕盜帥一人脅使條諸縣彊𭧂之人姓名居處"},
+  {"id": "hch-p07", "layer": "本文", "quote": "昌為州書佐其婦歸寧於家遇賊被獲遂流轉入蜀為人妻"},
+  {"id": "hch-p08", "layer": "本文", "quote": "昌左足心有黒子常自言當為二千石昌乃出足示之因相持悲泣還為夫婦"},
+  {"id": "hch-p09", "layer": "本文", "quote": "彭氏婦人輒升樓而觀昌不喜遂勑收付獄案殺之"},
+  {"id": "hch-p10", "layer": "本文", "quote": "永和五年徴拜將作大匠漢安元年進補大司農左轉大中大夫卒於官"}
+ ],
+ "events": [
+  {"id": "hch-e01", "person": "huang-chang", "kind": "学業", "layer": "本文", "summary": "字は聖真、㑹稽餘姚の人。孤で微しく、学宮の近くに住んで諸生の礼を見て好きになり、經学と文法を習った。", "evidence": ["hch-p01"]},
+  {"id": "hch-e02", "person": "huang-chang", "kind": "辟召", "office": "決曹・從事", "layer": "本文", "count_status": "1件", "summary": "郡の決曹のとき、行部の刺史に竒とされて從事に辟された。", "evidence": ["hch-p02"]},
+  {"id": "hch-e03", "person": "huang-chang", "kind": "処罰", "office": "宛令", "layer": "本文", "summary": "宛令のとき、車の蓋を盗まれた。黙って門下賊曹の家を探らせて見つけ、その家を皆殺しにした。", "evidence": ["hch-p03"], "links": [{"to": "hch-e02", "kind": "作用"}]},
+  {"id": "hch-e04", "person": "huang-chang", "kind": "治績", "office": "蜀郡太守", "layer": "本文", "summary": "蜀郡太守となり、前の太守の悪政の訴え七百余人を裁き、盗の頭一人に仲間を書き出させて捕えた。", "evidence": ["hch-p04", "hch-p05", "hch-p06"]},
+  {"id": "hch-e05", "person": "huang-chang", "kind": "逸話", "layer": "本文", "summary": "昔、里帰りの途中で賊にさらわれた妻が、蜀で人の妻となっていた。子の罪を訴えに来て、訛りから出自を問われ「夫は左足の裏に黒子があり、二千石になると言っていた」と答えた。昌は足を見せ、泣いて夫婦に戻った。", "evidence": ["hch-p07", "hch-p08"], "links": [{"to": "hch-e04", "kind": "作用"}]},
+  {"id": "hch-e06", "person": "huang-chang", "kind": "処罰", "office": "陳相", "layer": "本文", "summary": "陳相のとき、高楼から行列を見る豪族の彭氏の婦人を、喜ばずに殺した。", "evidence": ["hch-p09"]},
+  {"id": "hch-e07", "person": "huang-chang", "kind": "任命", "office": "將作大匠・大司農", "date_original": "永和五年", "layer": "本文", "summary": "河内・潁川太守、將作大匠、漢安元年に大司農。大中大夫で死んだ。", "evidence": ["hch-p10"]}
+ ],
+ "surveys": [
+  {"person": "huang-chang", "topic": "孝廉", "status": "記載なし", "note": "黄昌伝を終わりまで読んだ。刺史の辟。孝廉の記事は無い。"}
+ ]
+}

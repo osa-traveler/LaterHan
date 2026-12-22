@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "74", "juan_common": "44", "biography": "鄧彪傳"},
+ "passages": [
+  {"id": "dbo-p01", "layer": "本文", "quote": "鄧彪字智伯南陽新野人太傅禹之宗也"},
+  {"id": "dbo-p02", "layer": "本文", "quote": "父卒讓國於異母弟荆鳯顯宗高其節下詔許焉"},
+  {"id": "dbo-p03", "layer": "本文", "quote": "後仕州郡辟公府五遷桂陽太守"},
+  {"id": "dbo-p04", "layer": "本文", "quote": "數月代鮑昱為太尉彪在位清白為百僚式"},
+  {"id": "dbo-p05", "layer": "本文", "quote": "和帝卽位以彪為太傅録尚書事賜爵關中侯"},
+  {"id": "dbo-p06", "layer": "本文", "quote": "彪在位脩身而已不能有所匡正又嘗奏免御史中丞周紆紆前失竇氏㫖故頗以此致譏"},
+  {"id": "dbo-p07", "layer": "本文", "quote": "及竇氏誅以老病上還樞機職"},
+  {"id": "dbo-p08", "layer": "本文", "quote": "五年春薨于位天子親臨弔臨"}
+ ],
+ "events": [
+  {"id": "dbo-e01", "person": "deng-biao", "kind": "出自", "layer": "本文", "summary": "字は智伯、南陽新野の人。太傅の鄧禹の一族。", "evidence": ["dbo-p01"]},
+  {"id": "dbo-e02", "person": "deng-biao", "kind": "行状", "layer": "本文", "summary": "父の死後、国を異母弟の荆鳯に譲り、顯宗に高い節とされた。", "participants": [{"role": "評価者", "name": "顯宗", "person": "ming-di"}], "evidence": ["dbo-p02"]},
+  {"id": "dbo-e03", "person": "deng-biao", "kind": "辟召", "office": "桂陽太守", "layer": "本文", "count_status": "1件", "summary": "州郡に仕え、公府に辟されて、五たび遷って桂陽太守。", "evidence": ["dbo-p03"]},
+  {"id": "dbo-e04", "person": "deng-biao", "kind": "任命", "office": "太尉", "layer": "本文", "summary": "大司農から、鮑昱に代わって太尉。四年、清白で百官の手本となった。", "participants": [{"role": "前任", "name": "鮑昱", "person": "bao-yu"}], "evidence": ["dbo-p04"]},
+  {"id": "dbo-e05", "person": "deng-biao", "kind": "任命", "office": "太傅", "layer": "本文", "summary": "和帝の即位で太傅、錄尚書事となった。", "evidence": ["dbo-p05"]},
+  {"id": "dbo-e06", "person": "deng-biao", "kind": "批判", "layer": "本文", "summary": "竇氏の専横を多くの人が諫めるなか、身を修めるだけで正さず、竇氏に逆らった周紆を奏して免じ、譏られた。", "participants": [{"role": "免じられた者", "name": "周紆", "person": "zhou-yu-wt"}], "evidence": ["dbo-p06"], "links": [{"to": "dbo-e05", "kind": "作用"}, {"to": "dbo-e02", "kind": "作用"}]},
+  {"id": "dbo-e07", "person": "deng-biao", "kind": "死", "date_original": "五年春", "date_reading": {"era": "永元", "year": 5, "certainty": "文脈", "reason": "前の「永元初」に続く年の数え。"}, "layer": "本文", "summary": "竇氏が誅されると職を返し、永元五年に薨じた。", "evidence": ["dbo-p07", "dbo-p08"]}
+ ],
+ "surveys": [
+  {"person": "deng-biao", "topic": "孝廉", "status": "記載なし", "note": "鄧彪伝を終わりまで読んだ。公府の辟。孝廉の記事は無い。"}
+ ]
+}

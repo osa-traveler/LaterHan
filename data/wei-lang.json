@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "魏朗傳"},
+ "passages": [
+  {"id": "wlg-p01", "layer": "本文", "quote": "魏朗字少英㑹稽上虞人也少為縣吏"},
+  {"id": "wlg-p02", "layer": "本文", "quote": "兄為鄉人所殺朗白日操刃報讐於縣中遂亡命到陳國"},
+  {"id": "wlg-p03", "layer": "本文", "quote": "從博士郤仲信學春秋圗緯又詣太學受五經京師長者李膺之徒争從之"},
+  {"id": "wlg-p04", "layer": "本文", "quote": "初辟司徒府再遷彭城令"},
+  {"id": "wlg-p05", "layer": "本文", "quote": "時中官子弟為相國多行非法朗與更相章奏"},
+  {"id": "wlg-p06", "layer": "本文", "quote": "㑹九真賊起乃共薦朗為九真都尉到官奨厲吏兵討破羣賊斬首二千級"},
+  {"id": "wlg-p07", "layer": "本文", "quote": "尚書令陳蕃薦朗公忠亮直宜在機宻復徴為尚書"},
+  {"id": "wlg-p08", "layer": "本文", "quote": "㑹被黨議免歸家朗性矜嚴閉門整法度家人不見墯容"},
+  {"id": "wlg-p09", "layer": "本文", "quote": "後竇武等誅朗以黨被急徴行至牛渚自殺著書數篇號魏子"}
+ ],
+ "events": [
+  {"id": "wlg-e01", "person": "wei-lang", "kind": "出自", "layer": "本文", "summary": "字は少英、㑹稽上虞の人。若くして縣の吏。", "evidence": ["wlg-p01"]},
+  {"id": "wlg-e02", "person": "wei-lang", "kind": "事件", "layer": "本文", "summary": "兄を殺した者に、縣の中で白昼に刃をとって仇を討ち、陳國に逃げた。", "evidence": ["wlg-p02"]},
+  {"id": "wlg-e03", "person": "wei-lang", "kind": "学業", "layer": "本文", "summary": "博士の郤仲信に春秋と圖緯を、太學で五經を学んだ。李膺らの一党が争って従った。", "participants": [{"role": "師", "name": "郤仲信", "person": "xi-zhongxin"}, {"role": "従った者", "name": "李膺", "person": "li-ying"}], "evidence": ["wlg-p03"], "links": [{"to": "wlg-e02", "kind": "応答"}]},
+  {"id": "wlg-e04", "person": "wei-lang", "kind": "辟召", "office": "彭城令", "layer": "本文", "count_status": "1件", "summary": "司徒府に辟され、彭城令となった。", "evidence": ["wlg-p04"]},
+  {"id": "wlg-e05", "person": "wei-lang", "kind": "弾劾", "layer": "本文", "summary": "宦官の子弟が國相となって法を破るのと、互いに奏しあった。", "evidence": ["wlg-p05"]},
+  {"id": "wlg-e06", "person": "wei-lang", "kind": "任命", "office": "九真都尉", "layer": "本文", "summary": "恨んだ幸臣に、九真の賊にあてて都尉に薦められたが、二千級を斬って破り、議郎に徴された。", "evidence": ["wlg-p06"], "links": [{"to": "wlg-e05", "kind": "応答"}]},
+  {"id": "wlg-e07", "person": "wei-lang", "kind": "推薦", "category": "薦", "layer": "本文", "count_status": "1件", "summary": "河内太守として三河第一と称され、尚書令の陳蕃に「公忠亮直」と薦められて尚書に戻った。", "participants": [{"role": "推薦者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["wlg-p07"]},
+  {"id": "wlg-e08", "person": "wei-lang", "kind": "免職", "layer": "本文", "summary": "黨議で免じられて家に帰った。門を閉ざし、家の者も、だらけた顔を見なかった。", "evidence": ["wlg-p08"]},
+  {"id": "wlg-e09", "person": "wei-lang", "kind": "死", "layer": "本文", "summary": "竇武らが誅されると急に徴され、牛渚で自殺した。書を著して魏子といった。", "evidence": ["wlg-p09"], "links": [{"to": "wlg-e08", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "wei-lang", "topic": "孝廉", "status": "記載なし", "note": "黨錮列傳の魏朗の項を終わりまで読んだ。縣の吏から司徒府の辟。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "61", "juan_common": "31", "biography": "王堂傳"},
+ "passages": [
+  {"id": "wtg-p01", "layer": "本文", "quote": "王堂字敬伯廣漢郪人也初舉光禄茂才遷穀城令"},
+  {"id": "wtg-p02", "layer": "本文", "quote": "遷穀城令治有名迹"},
+  {"id": "wtg-p03", "layer": "本文", "quote": "三府舉堂治劇拜巴郡太守堂馳兵赴賊斬虜千餘級巴庸清靜吏民生為立祠"},
+  {"id": "wtg-p04", "layer": "本文", "quote": "阿母王聖中常侍江京等並請屬於堂堂不為用"},
+  {"id": "wtg-p05", "layer": "本文", "quote": "豈可為權寵阿意以死守之"},
+  {"id": "wtg-p06", "layer": "本文", "quote": "㑹帝崩京等悉誅堂以守正見稱"},
+  {"id": "wtg-p07", "layer": "本文", "quote": "委功曹陳蕃匡政理務拾遺補闕任主簿應嗣"},
+  {"id": "wtg-p08", "layer": "本文", "quote": "自是委誠求當不復妄有辭教郡内稱治"},
+  {"id": "wtg-p09", "layer": "本文", "quote": "時大將軍梁商及尚書令袁湯以求屬不行並恨之"},
+  {"id": "wtg-p10", "layer": "本文", "quote": "州奏堂在任無警免歸家"},
+  {"id": "wtg-p11", "layer": "本文", "quote": "年八十六卒遺令薄歛瓦棺以葬"}
+ ],
+ "events": [
+  {"id": "wtg-e01", "person": "wang-tang", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "字は敬伯、廣漢郪の人。光祿の茂才に挙げられ、穀城令となった。", "evidence": ["wtg-p01"], "links": [{"to": "wtg-e02", "kind": "経路"}]},
+  {"id": "wtg-e02", "person": "wang-tang", "kind": "任命", "office": "穀城令", "layer": "本文", "summary": "穀城令。", "evidence": ["wtg-p02"]},
+  {"id": "wtg-e03", "person": "wang-tang", "kind": "推薦", "category": "理劇", "office": "巴郡太守", "layer": "本文", "count_status": "1件", "summary": "西羌が巴郡を侵し、三府に治劇と挙げられて巴郡太守。賊を討ち、生きながら祠を立てられた。", "evidence": ["wtg-p03"]},
+  {"id": "wtg-e04", "person": "wang-tang", "kind": "請託", "office": "右扶風", "layer": "本文", "summary": "右扶風のとき、安帝の乳母の王聖、中常侍の江京らの頼みを断り「死をもって守る」と家族を帰し門を閉じた。帝が崩じて京らが誅され、助かった。", "participants": [{"role": "依頼者", "name": "王聖", "person": "wang-sheng"}, {"role": "依頼者", "name": "江京", "person": "jiang-jing"}], "evidence": ["wtg-p04", "wtg-p05", "wtg-p06"]},
+  {"id": "wtg-e05", "person": "wang-tang", "kind": "人選", "office": "汝南太守", "layer": "本文", "summary": "汝南太守として、功曹の陳蕃に政を委ね、主簿の應嗣に欠けを補わせ、口を出さなかった。郡は治まった。", "participants": [{"role": "用いられた者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["wtg-p07", "wtg-p08"]},
+  {"id": "wtg-e06", "person": "wang-tang", "kind": "免職", "layer": "本文", "summary": "梁商と袁湯の頼みを断って恨まれ、賊を追い払ったのに、警めが無かったと奏されて免じられた。", "participants": [{"role": "怨んだ者", "name": "梁商", "person": "liang-shang"}], "evidence": ["wtg-p09", "wtg-p10"]},
+  {"id": "wtg-e07", "person": "wang-tang", "kind": "死", "layer": "本文", "summary": "八十六で死に、薄く葬り瓦の棺とせよと遺した。", "evidence": ["wtg-p11"]}
+ ],
+ "notes": [
+  {"id": "wtg-q01", "kind": "考察", "person": "wang-tang", "persons": ["liang-shang", "chen-fan"], "title": "梁商は「よい外戚」だけではない", "detail": "梁商の伝は、慎み深く士を用いた大將軍とする。王堂伝では、人事の頼みを断られたことを恨み、罪に落とす側にいる。袁湯は袁紹・袁術の祖父の代である。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["wtg-e06"], "evidence": ["wtg-p09"]}
+ ],
+ "surveys": [
+  {"person": "wang-tang", "topic": "孝廉", "status": "記載なし", "note": "王堂伝を終わりまで読んだ。光祿の茂才。孝廉の記事は無い。"}
+ ]
+}

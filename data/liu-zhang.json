@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "105", "juan_common": "75", "biography": "劉焉傳"},
+ "passages": [
+  {"id": "lzg-p01", "layer": "本文", "quote": "州大吏趙韙等貪璋溫仁立為刺史詔書因以璋為監軍使者領益州牧"},
+  {"id": "lzg-p02", "layer": "本文", "quote": "璋性柔寛無威畧東州人侵暴為民患不能禁制舊士頗有離怨"},
+  {"id": "lzg-p03", "layer": "本文", "quote": "於是徙居成都遂疽發背卒"},
+  {"id": "lzg-p04", "layer": "本文", "quote": "乃隂結州中大姓建安五年還共擊璋"},
+  {"id": "lzg-p05", "layer": "本文", "quote": "東州人畏見誅滅乃同心幷力為璋死戰遂破反者進攻韙於江州斬之"},
+  {"id": "lzg-p06", "layer": "本文", "quote": "張魯以璋闇懦不復承順璋怒殺魯母及弟"},
+  {"id": "lzg-p07", "layer": "本文", "quote": "魯因襲取之遂雄於巴漢"},
+  {"id": "lzg-p08", "layer": "本文", "quote": "璋因遣别駕從事張松詣操而操不相接禮松懷恨而還勸璋絶曹氏而結好劉備璋從之"},
+  {"id": "lzg-p09", "layer": "本文", "quote": "璋聞曹操當遣兵向漢中討張魯内懷恐懼松復說璋迎劉備以拒操璋即遣法正将兵迎備"},
+  {"id": "lzg-p10", "layer": "本文", "quote": "璋主簿巴西黄權諫曰劉備有梟名"},
+  {"id": "lzg-p11", "layer": "本文", "quote": "從事廣漢王累自倒懸於州門以諫璋一無所納"},
+  {"id": "lzg-p12", "layer": "本文", "quote": "松兄廣漢太守肅懼禍及已乃以松謀白璋收松斬之"},
+  {"id": "lzg-p13", "layer": "本文", "quote": "備大怒還兵擊璋所在戰剋"},
+  {"id": "lzg-p14", "layer": "本文", "quote": "十九年進圍成都數十日城中有精兵三萬人穀支一年"},
+  {"id": "lzg-p15", "layer": "本文", "quote": "無恩德以加百姓而攻戰三載肌膏草野者以璋故也"},
+  {"id": "lzg-p16", "layer": "本文", "quote": "遂開城出降羣下莫不流涕"},
+  {"id": "lzg-p17", "layer": "本文", "quote": "備遷璋於公安歸其財寶後以病卒"},
+  {"id": "lzg-p18", "layer": "本文", "quote": "操不相接禮松懷恨而還"},
+  {"id": "lzg-p19", "layer": "本文", "quote": "言父子在州二十餘歲無恩德以加百姓"}
+ ],
+ "events": [
+  {"id": "lzg-e01", "person": "liu-zhang", "kind": "任命", "office": "益州牧", "layer": "本文", "summary": "父の劉焉の死後、州の大吏の趙韙らに、温仁なのを貪って益州刺史に立てられ、詔で益州牧となった。", "evidence": ["lzg-p01"]},
+  {"id": "lzg-e02", "person": "liu-zhang", "kind": "評価", "layer": "本文", "summary": "性は柔らかく威略が無く、流民から成る東州の兵の乱暴を抑えられなかった。", "evidence": ["lzg-p02"]},
+  {"id": "lzg-e03", "person": "liu-zhang", "kind": "起兵", "date_original": "建安五年", "layer": "本文", "summary": "趙韙が州の大姓と結んで攻めたが、東州の人が力を合わせて破り、江州で斬った。", "evidence": ["lzg-p04", "lzg-p05"]},
+  {"id": "lzg-e04", "person": "liu-zhang", "kind": "敗北", "layer": "本文", "summary": "張魯が従わないので、その母と弟を殺した。魯は巴郡を襲い取り、巴漢に雄となった。", "participants": [{"role": "敵", "name": "張魯", "person": "zhang-lu"}], "evidence": ["lzg-p06", "lzg-p07"]},
+  {"id": "lzg-e05", "person": "liu-zhang", "kind": "使者", "layer": "本文", "summary": "曹操が荆州を征すると張松を遣った。操に礼遇されなかった松は、曹氏と絶って劉備と結ぶよう勧め、璋は従った。", "participants": [{"role": "使い", "name": "張松", "person": "zhang-song"}, {"role": "相手", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "結んだ者", "name": "劉備", "person": "liu-bei"}], "evidence": ["lzg-p08"]},
+  {"id": "lzg-e06", "person": "liu-zhang", "kind": "招聘", "layer": "本文", "summary": "曹操が張魯を討つと聞いて恐れ、法正を遣って劉備を迎えた。", "participants": [{"role": "説いた者", "name": "松", "person": "zhang-song", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "使い", "name": "法正", "person": "fa-zheng-lz"}, {"role": "招かれた者", "name": "備", "person": "liu-bei", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lzg-p09"], "links": [{"to": "lzg-e05", "kind": "作用"}]},
+  {"id": "lzg-e07", "person": "liu-zhang", "kind": "進言", "layer": "本文", "summary": "黄權は「一国に二主を容れず」と諫め、王累は州門に逆さに懸かって諫めたが、どちらも納れなかった。", "participants": [{"role": "諫めた者", "name": "黄權", "person": "huang-quan"}, {"role": "諫めた者", "name": "王累", "person": "wang-lei"}], "evidence": ["lzg-p10", "lzg-p11"], "links": [{"to": "lzg-e06", "kind": "作用"}]},
+  {"id": "lzg-e08", "person": "liu-zhang", "kind": "誅", "layer": "本文", "summary": "張松の謀が、罪の及ぶのを恐れた兄の肅から告げられ、松を斬った。劉備は怒って兵を返した。", "participants": [{"role": "殺された者", "name": "松", "person": "zhang-song", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "怒った者", "name": "備", "person": "liu-bei", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lzg-p12", "lzg-p13"]},
+  {"id": "lzg-e09", "person": "liu-zhang", "kind": "帰属", "date_original": "十九年", "date_reading": {"era": "建安", "year": 19, "certainty": "文脈", "reason": "前の「建安五年」に続く年の数え。"}, "layer": "本文", "summary": "成都を囲まれた。兵三万、穀は一年分あり、民は戦おうとしたが、「二十余年、恩徳を加えず、三年も野に屍をさらさせた」と言って城を開いた。みな涙を流した。", "evidence": ["lzg-p14", "lzg-p15", "lzg-p16"], "links": [{"to": "lzg-e08", "kind": "応答"}]},
+  {"id": "lzg-e10", "person": "liu-zhang", "kind": "死", "layer": "本文", "summary": "公安に遷され、のち病死した。", "participants": [{"role": "遣わした者", "name": "備", "person": "liu-bei", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lzg-p17"], "links": [{"to": "lzg-e09", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "lzg-r01", "person": "liu-zhang", "kind": "父", "other": "liu-yan", "layer": "本文", "note": "焉が父、璋が子。", "evidence": ["lzg-p03"]}
+ ],
+ "notes": [
+  {"id": "lzg-q01", "kind": "考察", "person": "liu-zhang", "persons": ["cao-cao", "liu-bei", "liu-yan", "zhang-song"], "title": "張松を軽んじた一日が、蜀の主を変えた", "detail": "曹操が張松を礼遇しなかったことから、劉璋は曹氏と絶って劉備を招き、州を失う。降るときの言葉は、父の劉焉が天子の車を造らせた野心と、対をなす。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lzg-e05", "lzg-e09"], "evidence": ["lzg-p18", "lzg-p19"]}
+ ],
+ "surveys": [
+  {"person": "liu-zhang", "topic": "孝廉", "status": "記載なし", "note": "劉焉傳の附の劉璋と張魯のところを、論まで読んだ。推薦の記事は無い。"}
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "謝該傳"},
+ "passages": [
+  {"id": "xga-p01", "layer": "本文", "quote": "謝該字文儀南陽章陵人也善明春秋左氏為世名儒門徒數百千人"},
+  {"id": "xga-p02", "layer": "本文", "quote": "河東人樂詳條左氏疑滯數十事以問該皆為通解之名為謝氏釋行於世"},
+  {"id": "xga-p03", "layer": "本文", "quote": "仕為公車司馬令以父母老託疾去官欲歸鄉里會荆州道斷不得去"},
+  {"id": "xga-p04", "layer": "本文", "quote": "少府孔融上書薦之"},
+  {"id": "xga-p05", "layer": "本文", "quote": "猥使良才抱璞而逃踰越山河沈淪荆楚"},
+  {"id": "xga-p06", "layer": "本文", "quote": "書奏詔即徴還拜議郎以壽終"}
+ ],
+ "events": [
+  {"id": "xga-e01", "person": "xie-gai", "kind": "学業", "layer": "本文", "summary": "字は文儀、南陽章陵の人。左氏春秋に明るく、門徒は數百千人。", "evidence": ["xga-p01"]},
+  {"id": "xga-e02", "person": "xie-gai", "kind": "著作", "layer": "本文", "summary": "樂詳の問うた左氏の疑い數十事に答え、「謝氏釋」と名づけられた。", "participants": [{"role": "問うた者", "name": "樂詳", "person": "yue-xiang"}], "evidence": ["xga-p02"]},
+  {"id": "xga-e03", "person": "xie-gai", "kind": "辞任", "office": "公車司馬令", "layer": "本文", "summary": "公車司馬令のとき、父母の老いで官を去ったが、荆州の道が断えて帰れなかった。", "evidence": ["xga-p03"]},
+  {"id": "xga-e04", "person": "xie-gai", "kind": "推薦", "category": "薦", "office": "議郎", "layer": "本文", "count_status": "1件", "summary": "少府の孔融が「良才に璞を抱いて逃げさせるな」と上書し、詔で徴して議郎とした。", "participants": [{"role": "推薦者", "name": "孔融", "person": "kong-rong"}], "evidence": ["xga-p04", "xga-p05", "xga-p06"], "links": [{"to": "xga-e03", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "xie-gai", "topic": "孝廉", "status": "記載なし", "note": "謝該伝を終わりまで読んだ。孔融の薦め。孝廉の記事は無い。"}
+ ]
+}

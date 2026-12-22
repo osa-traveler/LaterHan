@@ -1,0 +1,37 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "111", "juan_common": "81", "biography": "范式傳"},
+ "passages": [
+  {"id": "fsi-p01", "layer": "本文", "quote": "范式字巨卿山陽金鄉人也"},
+  {"id": "fsi-p02", "layer": "本文", "quote": "與汝南張劭為友"},
+  {"id": "fsi-p03", "layer": "本文", "quote": "後二年當還將過拜尊親見孺子焉乃共尅期日"},
+  {"id": "fsi-p04", "layer": "本文", "quote": "至其日巨卿果到升堂拜飲盡歡而别"},
+  {"id": "fsi-p05", "layer": "本文", "quote": "若二子者吾生友耳山陽范巨卿所謂死友也尋而卒"},
+  {"id": "fsi-p06", "layer": "本文", "quote": "式忽夢見元伯𤣥冕垂纓屣履而呼曰巨卿吾以某日死當以爾時葬"},
+  {"id": "fsi-p07", "layer": "本文", "quote": "既至壙將窆而柩不肻進"},
+  {"id": "fsi-p08", "layer": "本文", "quote": "式因執紼而引柩於是乃前"},
+  {"id": "fsi-p09", "layer": "本文", "quote": "長沙陳平子亦同在學與式未相見"},
+  {"id": "fsi-p10", "layer": "本文", "quote": "可以託死"},
+  {"id": "fsi-p11", "layer": "本文", "quote": "營䕶平子妻兒身自送䘮於臨湘未至四五里乃委素書於柩上哭别而去"},
+  {"id": "fsi-p12", "layer": "本文", "quote": "三府並辟不應舉州茂才四遷荆州刺史"},
+  {"id": "fsi-p13", "layer": "本文", "quote": "友人南陽孔嵩家貧親老乃變姓名傭為新野縣阿里街卒"},
+  {"id": "fsi-p14", "layer": "本文", "quote": "子非孔仲山邪對之歎息"},
+  {"id": "fsi-p15", "layer": "本文", "quote": "嵩以為先傭未竟不肻去"},
+  {"id": "fsi-p16", "layer": "本文", "quote": "式後遷廬江太守有威名卒於官"}
+ ],
+ "events": [
+  {"id": "fsi-e01", "person": "fan-shi", "kind": "交友", "layer": "本文", "summary": "字は巨卿、山陽金鄉の人。太學で張劭と友となり、二年後の日を約して別れた。その日、劭の母が疑うなか、式は来た。", "participants": [{"role": "友", "name": "張劭", "person": "zhang-shao"}], "evidence": ["fsi-p01", "fsi-p02", "fsi-p03", "fsi-p04"]},
+  {"id": "fsi-e02", "person": "fan-shi", "kind": "評価", "layer": "本文", "summary": "死に臨んだ劭は、看病する二人の友を「生友」、范巨卿を「死友」と言った。", "evidence": ["fsi-p05"], "links": [{"to": "fsi-e01", "kind": "作用"}]},
+  {"id": "fsi-e03", "person": "fan-shi", "kind": "葬送", "layer": "本文", "summary": "夢で劭の死と葬りの日を告げられ、駆けつけた。壙まで来て進まなかった柩は、素車白馬の式が綱を執ると進んだ。", "participants": [{"role": "葬られた者", "name": "元伯", "person": "zhang-shao"}], "evidence": ["fsi-p06", "fsi-p07", "fsi-p08"], "links": [{"to": "fsi-e02", "kind": "応答"}]},
+  {"id": "fsi-e04", "person": "fan-shi", "kind": "葬送", "layer": "本文", "summary": "会ったことのない陳平子に死後を託され、妻子を守って臨湘まで送り、名乗らず去った。", "participants": [{"role": "葬られた者", "name": "陳平子", "person": "chen-pingzi"}], "evidence": ["fsi-p09", "fsi-p10", "fsi-p11"]},
+  {"id": "fsi-e05", "person": "fan-shi", "kind": "推薦", "category": "茂才", "office": "荆州刺史", "layer": "本文", "count_status": "1件", "summary": "三府の辟に応じず、茂才に挙げられて四遷し、荆州刺史となった。", "evidence": ["fsi-p12"], "links": [{"to": "fsi-e04", "kind": "応答"}]},
+  {"id": "fsi-e06", "person": "fan-shi", "kind": "逸話", "layer": "本文", "summary": "行部の途中、名を変えて縣の卒となっていた友の孔嵩を見つけ、腕をとって歎いた。嵩は、雇いの期が終わらないと去らなかった。", "participants": [{"role": "友", "name": "孔嵩", "person": "kong-song"}], "evidence": ["fsi-p13", "fsi-p14", "fsi-p15"], "links": [{"to": "fsi-e05", "kind": "作用"}]},
+  {"id": "fsi-e07", "person": "fan-shi", "kind": "死", "office": "廬江太守", "layer": "本文", "summary": "廬江太守に遷り、官で死んだ。", "evidence": ["fsi-p16"]}
+ ],
+ "relations": [
+  {"id": "fsi-r01", "person": "fan-shi", "kind": "友人", "other": "zhang-shao", "layer": "本文", "note": "死友。", "evidence": ["fsi-p02"]}
+ ],
+ "surveys": [
+  {"person": "fan-shi", "topic": "孝廉", "status": "記載なし", "note": "范式伝を終わりまで読んだ。州の茂才。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "61", "juan_common": "31", "biography": "郭伋傳"},
+ "passages": [
+  {"id": "gji-p01", "layer": "本文", "quote": "郭伋字細侯扶風茂陵人也髙祖父解武帝時以任俠聞"},
+  {"id": "gji-p02", "layer": "本文", "quote": "哀平間辟大司空府三遷為漁陽都尉王莽時為上谷大尹遷幷州牧"},
+  {"id": "gji-p03", "layer": "本文", "quote": "世祖即位拜雍州牧再轉為尚書令"},
+  {"id": "gji-p04", "layer": "本文", "quote": "匈奴畏憚逺迹不敢復入塞民得安業在職五歲户口增倍"},
+  {"id": "gji-p05", "layer": "本文", "quote": "招懐山賊陽夏趙宏襄城召呉等數百人皆束手詣伋降悉遣歸務農因自劾専命帝美其䇿"},
+  {"id": "gji-p06", "layer": "本文", "quote": "伋因言選補衆職當簡天下賢俊不宜專用南陽人帝納之"},
+  {"id": "gji-p07", "layer": "本文", "quote": "有童兒數百各騎竹馬於道次迎拜"},
+  {"id": "gji-p08", "layer": "本文", "quote": "既還先期一日伋為違信於諸兒遂止于野亭湏期乃入"},
+  {"id": "gji-p09", "layer": "本文", "quote": "徵為太中大夫賜宅一區及帷帳錢穀以充其家伋輙散與宗親九族"},
+  {"id": "gji-p10", "layer": "本文", "quote": "明年卒時年八十六"},
+  {"id": "gji-p11", "layer": "本文", "quote": "不宜專用南陽人帝納之"}
+ ],
+ "events": [
+  {"id": "gji-e01", "person": "guo-ji", "kind": "出自", "layer": "本文", "summary": "字は細侯、扶風茂陵の人。高祖父は任侠で知られた郭解。", "evidence": ["gji-p01"]},
+  {"id": "gji-e02", "person": "guo-ji", "kind": "任命", "office": "漁陽都尉・上谷大尹・幷州牧・左馮翊・雍州牧・尚書令", "layer": "本文", "summary": "哀帝・平帝のころ大司空府に辟され漁陽都尉、王莽の時は上谷大尹、幷州牧。更始の左馮翊、世祖の雍州牧、尚書令。", "participants": [{"role": "命じた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["gji-p02", "gji-p03"]},
+  {"id": "gji-e03", "person": "guo-ji", "kind": "治績", "office": "漁陽太守", "layer": "本文", "summary": "漁陽太守として盗賊を散らし、匈奴を寄せつけず、五年で戸口が倍になった。", "evidence": ["gji-p04"]},
+  {"id": "gji-e04", "person": "guo-ji", "kind": "治績", "office": "潁川太守", "layer": "本文", "summary": "潁川太守として山賊数百人を降し、みな帰して農に就かせ、専断を自ら劾した。帝は策を褒めた。", "evidence": ["gji-p05"]},
+  {"id": "gji-e05", "person": "guo-ji", "kind": "進言", "office": "幷州牧", "layer": "本文", "summary": "幷州牧となり、官は天下の賢俊から選ぶべきで、南陽の人ばかり用いるなと言い、帝は納れた。", "participants": [{"role": "納れた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gji-p06"]},
+  {"id": "gji-e06", "person": "guo-ji", "kind": "逸話", "layer": "本文", "summary": "巡回のとき、数百の童が竹馬に乗って道で迎えた。帰る日を告げ、一日早く着くと、約束を守るため野の亭に泊まって待った。", "evidence": ["gji-p07", "gji-p08"]},
+  {"id": "gji-e07", "person": "guo-ji", "kind": "死", "layer": "本文", "summary": "老いて退き、賜った銭穀はみな一族に分けた。八十六歳。", "evidence": ["gji-p09", "gji-p10"]}
+ ],
+ "notes": [
+  {"id": "gji-q01", "kind": "考察", "person": "guo-ji", "persons": ["guangwu-di", "ding-hong"], "title": "光武の人事への、最初の批判", "detail": "光武帝の功臣と高官には南陽の同郷が多い。郭伋は帝の前で、それを正面から言い、帝は納れたと書かれる。推薦の地域の偏りは、のちの孝廉の人口比（丁鴻伝）でもう一度問題になる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["gji-e05"], "evidence": ["gji-p11"]}
+ ],
+ "surveys": [
+  {"person": "guo-ji", "topic": "孝廉", "status": "記載なし", "note": "郭伋伝を終わりまで読んだ。前漢末の大司空府の辟。孝廉の記事は無い。"}
+ ]
+}

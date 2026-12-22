@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "106", "juan_common": "76", "biography": "秦彭傳"},
+ "passages": [
+  {"id": "qpg-p01", "layer": "本文", "quote": "秦彭字伯平扶風茂陵人也"},
+  {"id": "qpg-p02", "layer": "本文", "quote": "同時為二千石者五人故三輔號曰萬石秦氏"},
+  {"id": "qpg-p03", "layer": "本文", "quote": "彭同産女弟顯宗時入掖庭為貴人有寵永平七年以彭貴人兄隨四姓小侯擢為開陽城門候"},
+  {"id": "qpg-p04", "layer": "本文", "quote": "十五年拜騎都尉副駙馬都尉耿秉北征匈奴"},
+  {"id": "qpg-p05", "layer": "本文", "quote": "以禮訓人不任刑罰崇好儒雅敦明庠序"},
+  {"id": "qpg-p06", "layer": "本文", "quote": "乃為人設四誡以定六親長幼之禮有遵奉敎化者擢為鄉三老"},
+  {"id": "qpg-p07", "layer": "本文", "quote": "分别肥塉差為三品各立文簿藏之鄉縣"},
+  {"id": "qpg-p08", "layer": "本文", "quote": "詔書以其所立條式班令三府並下州郡"},
+  {"id": "qpg-p09", "layer": "本文", "quote": "轉潁川太守仍有鳯凰麒麟嘉禾甘露之瑞集其郡境"},
+  {"id": "qpg-p10", "layer": "本文", "quote": "章和二年卒"}
+ ],
+ "events": [
+  {"id": "qpg-e01", "person": "qin-peng", "kind": "出自", "layer": "本文", "summary": "字は伯平、扶風茂陵の人。六世の祖の時、二千石が五人出て「萬石秦氏」と号した。", "evidence": ["qpg-p01", "qpg-p02"]},
+  {"id": "qpg-e02", "person": "qin-peng", "kind": "任命", "office": "開陽城門候", "date_original": "永平七年", "layer": "本文", "summary": "妹が顯宗の貴人となり、永平七年に開陽城門候に擢でられた。", "participants": [{"role": "時の帝", "name": "顯宗", "person": "ming-di"}], "evidence": ["qpg-p03"]},
+  {"id": "qpg-e03", "person": "qin-peng", "kind": "戦功", "office": "騎都尉", "date_original": "十五年", "date_reading": {"era": "永平", "year": 15, "certainty": "文脈", "reason": "前の「永平七年」に続く年の数え。"}, "layer": "本文", "summary": "騎都尉として耿秉を助けて匈奴を征した。", "evidence": ["qpg-p04"], "links": [{"to": "qpg-e02", "kind": "作用"}]},
+  {"id": "qpg-e04", "person": "qin-peng", "kind": "治績", "office": "山陽太守", "date_original": "建初元年", "layer": "本文", "summary": "山陽太守として刑罰に任せず、饗射の礼を行い、四誡を設け、教えに従う者を鄉三老にした。", "evidence": ["qpg-p05", "qpg-p06"]},
+  {"id": "qpg-e05", "person": "qin-peng", "kind": "制度", "layer": "本文", "summary": "田の肥え具合を三等に分けて帳面にし、縣と鄉に置いて吏の詐りを防いだ。天下で同じにするよう上言し、三府と州郡に下された。", "evidence": ["qpg-p07", "qpg-p08"], "links": [{"to": "qpg-e04", "kind": "作用"}]},
+  {"id": "qpg-e06", "person": "qin-peng", "kind": "死", "office": "潁川太守", "date_original": "章和二年", "layer": "本文", "summary": "潁川太守となり、鳯凰などの瑞が現れて肅宗に賞された。章和二年に死んだ。", "evidence": ["qpg-p09", "qpg-p10"]}
+ ],
+ "surveys": [
+  {"person": "qin-peng", "topic": "孝廉", "status": "記載なし", "note": "秦彭伝を終わりまで読んだ。貴人の兄として官に就いた。孝廉の記事は無い。"}
+ ]
+}

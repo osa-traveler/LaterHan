@@ -1,0 +1,37 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "73", "juan_common": "43", "biography": "樂恢傳"},
+ "passages": [
+  {"id": "yhi-p01", "layer": "本文", "quote": "樂恢字伯竒京兆長陵人也"},
+  {"id": "yhi-p02", "layer": "本文", "quote": "恢年十一常俯伏寺門晝夜號泣令聞而矜之即解出親"},
+  {"id": "yhi-p03", "layer": "本文", "quote": "事博士焦永永為河東太守恢隨之官閉廬精誦"},
+  {"id": "yhi-p04", "layer": "本文", "quote": "恢獨曒然不汚於法"},
+  {"id": "yhi-p05", "layer": "本文", "quote": "信陽侯隂就數致禮請恢恢絶不答"},
+  {"id": "yhi-p06", "layer": "本文", "quote": "太守坐法誅故人莫敢往恢獨奔喪行服坐以抵罪"},
+  {"id": "yhi-p07", "layer": "本文", "quote": "復為功曹選舉不阿請託無所容同郡楊政數衆毁恢後舉政子為孝亷"},
+  {"id": "yhi-p08", "layer": "本文", "quote": "辟司空牟融府㑹蜀郡太守第五倫代融為司空恢以與倫同郡不肯留薦潁川杜安而退"},
+  {"id": "yhi-p09", "layer": "本文", "quote": "是時河南尹王調洛陽令李阜與竇憲厚善縱舍自由恢劾奏調阜"},
+  {"id": "yhi-p10", "layer": "本文", "quote": "恢歎曰吾何忍素餐立人之朝乎遂上疏諫曰"},
+  {"id": "yhi-p11", "layer": "本文", "quote": "諸舅不宜幹正王室以示天下之私"},
+  {"id": "yhi-p12", "layer": "本文", "quote": "恢薦任城郭均成陽髙鳳而遂稱篤"},
+  {"id": "yhi-p13", "layer": "本文", "quote": "詔聽上印綬乃歸鄉里"},
+  {"id": "yhi-p14", "layer": "本文", "quote": "竇憲因是風厲州郡廹脅恢遂飲藥死弟子縗絰輓者數百人"},
+  {"id": "yhi-p15", "layer": "本文", "quote": "後竇氏誅帝始親事恢門生何融等上書陳恢忠節除子已為郎中"}
+ ],
+ "events": [
+  {"id": "yhi-e01", "person": "yue-hui", "kind": "出自", "layer": "本文", "summary": "字は伯竒、京兆長陵の人。十一歳のとき、令に殺されかけた父のために寺の門で昼夜泣き、父は許された。", "evidence": ["yhi-p01", "yhi-p02"]},
+  {"id": "yhi-e02", "person": "yue-hui", "kind": "学業", "layer": "本文", "summary": "博士の焦永に学び、任地にも従った。永の事で弟子たちが繋がれても、恢だけは法に触れなかった。", "participants": [{"role": "師", "name": "焦永", "person": "jiao-yong"}], "evidence": ["yhi-p03", "yhi-p04"]},
+  {"id": "yhi-e03", "person": "yue-hui", "kind": "謝絶", "layer": "本文", "summary": "隂就の礼の招きに答えなかった。", "participants": [{"role": "招いた者", "name": "隂就", "person": "yin-jiu"}], "evidence": ["yhi-p05"]},
+  {"id": "yhi-e04", "person": "yue-hui", "kind": "葬送", "layer": "本文", "summary": "太守が法で誅され、だれも行かないなか、一人で喪に奔り、罪を受けた。", "evidence": ["yhi-p06"]},
+  {"id": "yhi-e05", "person": "yue-hui", "kind": "人選", "office": "功曹", "layer": "本文", "summary": "功曹として推薦に頼みを容れなかった。自分を毀った楊政の子を、孝廉に挙げた。", "participants": [{"role": "批判者", "name": "楊政", "person": "yang-zheng"}], "evidence": ["yhi-p07"]},
+  {"id": "yhi-e06", "person": "yue-hui", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司空の牟融に辟されたが、同郡の第五倫が代わると留まらず、杜安を薦めて退いた。", "participants": [{"role": "上官", "name": "第五倫", "person": "diwu-lun"}], "evidence": ["yhi-p08"]},
+  {"id": "yhi-e07", "person": "yue-hui", "kind": "弾劾", "office": "尚書僕射", "layer": "本文", "summary": "尚書僕射として、竇憲と親しい河南尹の王調、洛陽令の李阜を劾し、貴戚に憎まれた。", "participants": [{"role": "相手", "name": "竇憲", "person": "dou-xian"}], "evidence": ["yhi-p09"]},
+  {"id": "yhi-e08", "person": "yue-hui", "kind": "上疏", "layer": "本文", "summary": "妻に身を避けよと諫められても「素餐して朝に立つに忍びない」と、諸舅が王室を幹るべきでないと上疏した。", "evidence": ["yhi-p10", "yhi-p11"], "links": [{"to": "yhi-e07", "kind": "作用"}]},
+  {"id": "yhi-e09", "person": "yue-hui", "kind": "辞任", "layer": "本文", "summary": "用いられず、病と称して郭均と髙鳳を薦め、印綬を返して帰った。", "participants": [{"role": "薦められた者", "name": "髙鳳", "person": "gao-feng"}], "evidence": ["yhi-p12", "yhi-p13"], "links": [{"to": "yhi-e08", "kind": "応答"}]},
+  {"id": "yhi-e10", "person": "yue-hui", "kind": "死", "layer": "本文", "summary": "竇憲が州郡に迫らせ、毒を飲んで死んだ。弟子数百人が喪服で柩を引いた。", "participants": [{"role": "迫った者", "name": "竇憲", "person": "dou-xian"}], "evidence": ["yhi-p14"], "links": [{"to": "yhi-e09", "kind": "応答"}]},
+  {"id": "yhi-e11", "person": "yue-hui", "kind": "顕彰", "layer": "本文", "summary": "竇氏が誅されると、門生の何融らが忠節を訴え、子が郎中とされた。", "evidence": ["yhi-p15"]}
+ ],
+ "surveys": [
+  {"person": "yue-hui", "topic": "孝廉", "status": "記載なし", "note": "樂恢伝を終わりまで読んだ。功曹として人を孝廉に挙げた。本人は司空府の辟と議郎の徴で、孝廉の記事は無い。"}
+ ]
+}

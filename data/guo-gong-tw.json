@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "76", "juan_common": "46", "biography": "郭躬傳（弟子鎭）"},
+ "passages": [
+  {"id": "gog-p01", "layer": "本文", "quote": "郭躬字仲孫潁川陽翟人也"},
+  {"id": "gog-p02", "layer": "本文", "quote": "父𢎞習小杜律太守寇恂以𢎞爲決曹掾斷獄至三十年用法平"},
+  {"id": "gog-p03", "layer": "本文", "quote": "躬少傳父業講授徒衆常數百人後爲郡吏辟公府"},
+  {"id": "gog-p04", "layer": "本文", "quote": "固奏彭專擅請誅之"},
+  {"id": "gog-p05", "layer": "本文", "quote": "躬獨曰於法彭得斬之"},
+  {"id": "gog-p06", "layer": "本文", "quote": "於法不合罪帝從躬議"},
+  {"id": "gog-p07", "layer": "本文", "quote": "躬對章應罸金"},
+  {"id": "gog-p08", "layer": "本文", "quote": "君王法天刑不可以委曲生意帝曰善遷躬廷尉正"},
+  {"id": "gog-p09", "layer": "本文", "quote": "元和三年拜為廷尉"},
+  {"id": "gog-p10", "layer": "本文", "quote": "乃條諸重文可從輕者四十一事奏之事皆施行著于令"},
+  {"id": "gog-p11", "layer": "本文", "quote": "赦前犯死罪而繫在赦後者可皆勿笞詣金城以全人命有益於邊肅宗善之"},
+  {"id": "gog-p12", "layer": "本文", "quote": "躬奏讞法科多所生全永元六年卒官"},
+  {"id": "gog-p13", "layer": "本文", "quote": "父𢎞習小杜律"},
+  {"id": "gog-p14", "layer": "本文", "quote": "郭氏自𢎞後數世皆傳法律子孫至公者一人廷尉七人"}
+ ],
+ "events": [
+  {"id": "gog-e01", "person": "guo-gong-tw", "kind": "出自", "layer": "本文", "summary": "字は仲孫、潁川陽翟の人。父の𢎞は小杜律を習い、三十年の決獄に怨みが無かった。", "participants": [{"role": "父", "name": "𢎞", "person": "guo-hong-yz", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gog-p01", "gog-p02"]},
+  {"id": "gog-e02", "person": "guo-gong-tw", "kind": "教授", "layer": "本文", "summary": "父の業を継ぎ、いつも数百人に教えた。郡吏となり、公府に辟された。", "evidence": ["gog-p03"]},
+  {"id": "gog-e03", "person": "guo-gong-tw", "kind": "議", "layer": "本文", "summary": "竇固が、別将の秦彭が勝手に人を斬ったと誅を請うと、別に駐屯する將は斬れると一人で弁じ、帝は従った。", "participants": [{"role": "救われた者", "name": "彭", "person": "qin-peng", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "固", "person": "dou-gu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gog-p04", "gog-p05", "gog-p06"]},
+  {"id": "gog-e04", "person": "guo-gong-tw", "kind": "問答", "office": "廷尉正", "layer": "本文", "summary": "詔を伝え誤った中常侍の孫章は、罰金に当たると答えた。帝が故意を疑うと「君子は詐りを逆えず、刑を委曲に意をもって生じさせてはならない」と言った。", "participants": [{"role": "納れた者", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gog-p07", "gog-p08"], "links": [{"to": "gog-e03", "kind": "作用"}]},
+  {"id": "gog-e05", "person": "guo-gong-tw", "kind": "任命", "office": "廷尉", "date_original": "元和三年", "layer": "本文", "summary": "元和三年、廷尉。重い条四十一を軽くするよう奏し、施行された。", "evidence": ["gog-p09", "gog-p10"]},
+  {"id": "gog-e06", "person": "guo-gong-tw", "kind": "上書", "layer": "本文", "summary": "赦で死を減じるとき、まだ捕えられていない亡命者にも及ぼすよう上し、従われた。", "participants": [{"role": "納れた者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["gog-p11"], "links": [{"to": "gog-e05", "kind": "応答"}]},
+  {"id": "gog-e07", "person": "guo-gong-tw", "kind": "死", "date_original": "永元六年", "layer": "本文", "summary": "永元六年、官で死んだ。", "evidence": ["gog-p12"]}
+ ],
+ "relations": [
+  {"id": "gog-r01", "person": "guo-gong-tw", "kind": "父", "other": "guo-hong-yz", "layer": "本文", "note": "𢎞が父。", "evidence": ["gog-p13"]}
+ ],
+ "notes": [
+  {"id": "gog-q01", "kind": "考察", "person": "guo-gong-tw", "persons": ["chen-chong"], "title": "法を家業とする家", "detail": "郭氏は𢎞から数代で公一人、廷尉七人を出した。陳寵の家も律令を伝え、郭躬のあとの廷尉になる。經学で挙げられる道と並んで、法律の家が廷尉を継ぐ道があった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["gog-e05"], "evidence": ["gog-p14"]}
+ ],
+ "surveys": [
+  {"person": "guo-gong-tw", "topic": "孝廉", "status": "記載なし", "note": "郭躬傳を、弟の子の鎭と、附の吳雄・趙興・陳伯敬まで読んだ。郡吏から公府の辟。孝廉の記事は無い。"}
+ ]
+}

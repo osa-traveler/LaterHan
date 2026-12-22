@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "74", "juan_common": "44", "biography": "徐防傳"},
+ "passages": [
+  {"id": "xfg-p01", "layer": "本文", "quote": "徐防字謁卿沛國銍人也祖父宣為講學大夫以易教授王莽"},
+  {"id": "xfg-p02", "layer": "本文", "quote": "永平中舉孝廉除為郎"},
+  {"id": "xfg-p03", "layer": "本文", "quote": "防體貌矜嚴占對可觀顯宗異之特補尚書郎職典樞機周密畏愼奉事二帝未常有過"},
+  {"id": "xfg-p04", "layer": "本文", "quote": "十四年拜司空"},
+  {"id": "xfg-p05", "layer": "本文", "quote": "伏見太學試博士弟子皆以意説不脩家法私相容隠開生姦路"},
+  {"id": "xfg-p06", "layer": "本文", "quote": "宜從其家章句開五十難以試之"},
+  {"id": "xfg-p07", "layer": "本文", "quote": "詔書下公卿皆從防言"},
+  {"id": "xfg-p08", "layer": "本文", "quote": "十六年拜為司徒延平元年遷太尉"},
+  {"id": "xfg-p09", "layer": "本文", "quote": "安帝即位以定策封龍鄉侯"},
+  {"id": "xfg-p10", "layer": "本文", "quote": "其年以灾異宼賊策免就國凡三公以灾異策免始自防也"},
+  {"id": "xfg-p11", "layer": "本文", "quote": "防卒子衡當嗣譲封於其弟崇數歲不得已乃出就爵云"},
+  {"id": "xfg-p12", "layer": "本文", "quote": "凡三公以灾異策免始自防也"}
+ ],
+ "events": [
+  {"id": "xfg-e01", "person": "xu-fang-xg", "kind": "出自", "layer": "本文", "summary": "字は謁卿、沛國銍の人。祖父の宣は易を王莽に授けた。", "evidence": ["xfg-p01"]},
+  {"id": "xfg-e02", "person": "xu-fang-xg", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "永平中、孝廉に挙げられて郎となった。", "evidence": ["xfg-p02"], "links": [{"to": "xfg-e03", "kind": "経路"}]},
+  {"id": "xfg-e03", "person": "xu-fang-xg", "kind": "任命", "office": "尚書郎", "layer": "本文", "summary": "郎。姿が整い受け答えがよいので、顯宗が尚書郎に補した。二帝に過ちなく仕えた。", "participants": [{"role": "命じた者", "name": "顯宗", "person": "ming-di"}], "evidence": ["xfg-p03"]},
+  {"id": "xfg-e04", "person": "xu-fang-xg", "kind": "任命", "office": "司空", "date_original": "十四年", "date_reading": {"era": "永元", "year": 14, "certainty": "文脈", "reason": "前の「永元十年」に続く年の数え。"}, "layer": "本文", "summary": "永元十四年、司空となった。", "evidence": ["xfg-p04"]},
+  {"id": "xfg-e05", "person": "xu-fang-xg", "kind": "上疏", "layer": "本文", "summary": "太學の博士弟子の試しが家法によらず私に通じあうとして、各家の章句から五十問を出して試すよう上疏し、従われた。", "evidence": ["xfg-p05", "xfg-p06", "xfg-p07"], "links": [{"to": "xfg-e04", "kind": "作用"}]},
+  {"id": "xfg-e06", "person": "xu-fang-xg", "kind": "任命", "office": "司徒・太尉", "date_original": "十六年", "date_reading": {"era": "永元", "year": 16, "certainty": "文脈", "reason": "前の「永元十年」に続く年の数え。"}, "layer": "本文", "summary": "十六年に司徒、延平元年に太尉。安帝を立てて龍鄉侯。", "evidence": ["xfg-p08", "xfg-p09"]},
+  {"id": "xfg-e07", "person": "xu-fang-xg", "kind": "免職", "layer": "本文", "summary": "その年、災異と寇賊で策免された。三公が災異で免じられるのは、防から始まる。", "evidence": ["xfg-p10"], "links": [{"to": "xfg-e06", "kind": "応答"}]},
+  {"id": "xfg-e08", "person": "xu-fang-xg", "kind": "死", "layer": "本文", "summary": "子の衡は封を弟の崇に数年譲り、やむを得ず受けた。", "evidence": ["xfg-p11"]}
+ ],
+ "notes": [
+  {"id": "xfg-q01", "kind": "考察", "person": "xu-fang-xg", "persons": ["chen-zhong", "yang-zhen"], "title": "災異で三公を免じる習い", "detail": "このあと楊震・李固・陳蕃・楊賜の時代まで、三公は日食や地震のたびに免じられる。陳忠伝の「実権は尚書にあるのに、咎は三公に帰す」という批判は、ここから始まる習いへのもの。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["xfg-e07"], "evidence": ["xfg-p12"]}
+ ],
+ "surveys": [
+  {"person": "xu-fang-xg", "topic": "孝廉", "status": "記載あり", "note": "徐防伝を終わりまで読んだ。「永平中舉孝廉除為郎」。"}
+ ]
+}

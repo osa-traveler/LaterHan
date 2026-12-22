@@ -1,0 +1,37 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10下", "juan_common": "10下", "biography": "董皇后紀"},
+ "passages": [
+  {"id": "dgt-p01", "layer": "本文", "quote": "孝仁董皇后諱某河間人為解犢亭侯萇夫人生靈帝"},
+  {"id": "dgt-p02", "layer": "本文", "quote": "上尊號曰孝仁皇后居南宫嘉徳殿宫稱永樂"},
+  {"id": "dgt-p03", "layer": "本文", "quote": "及竇太后崩始與朝政使帝賣官求貨自納金錢盈滿堂室"},
+  {"id": "dgt-p04", "layer": "本文", "quote": "初后自養皇子協數勸帝立為太子而何皇后恨之議未及定而帝崩"},
+  {"id": "dgt-p05", "layer": "本文", "quote": "汝今輈張怙汝兄耶當勑驃騎斷何進頭来何太后聞以告進"},
+  {"id": "dgt-p06", "layer": "本文", "quote": "蕃后故事不得留京師"},
+  {"id": "dgt-p07", "layer": "本文", "quote": "何進遂舉兵圍驃騎府收重重免官自殺"},
+  {"id": "dgt-p08", "layer": "本文", "quote": "后憂怖疾病暴崩在位二十二年民間歸咎何氏"},
+  {"id": "dgt-p09", "layer": "本文", "quote": "為解犢亭侯萇夫人生靈帝"},
+  {"id": "dgt-p10", "layer": "本文", "quote": "幷徵貴人兄寵到京師"},
+  {"id": "dgt-p11", "layer": "本文", "quote": "初后自養皇子協數勸帝立為太子"},
+  {"id": "dgt-p12", "layer": "本文", "quote": "何進遂舉兵圍驃騎府"}
+ ],
+ "events": [
+  {"id": "dgt-e01", "person": "dong-taihou", "kind": "出自", "layer": "本文", "summary": "河間の人。解犢亭侯の萇の夫人で、靈帝を生んだ。", "evidence": ["dgt-p01"]},
+  {"id": "dgt-e02", "person": "dong-taihou", "kind": "任命", "office": "孝仁皇后", "layer": "本文", "summary": "竇氏が誅された翌年に京師に迎えられ、孝仁皇后の尊号を受け、永樂宮に居た。", "evidence": ["dgt-p02"]},
+  {"id": "dgt-e03", "person": "dong-taihou", "kind": "収賄", "layer": "本文", "summary": "竇太后が崩じると朝政にあずかり、帝に官を売らせて銭を取り、堂と室に満たした。", "evidence": ["dgt-p03"]},
+  {"id": "dgt-e04", "person": "dong-taihou", "kind": "進言", "layer": "本文", "summary": "皇子の協（獻帝）を自ら養い、太子に立てるよう帝に勧めたが、何皇后に恨まれ、決まらぬうちに帝が崩じた。", "participants": [{"role": "怨んだ者", "name": "何皇后", "person": "he-taihou"}, {"role": "立てられた者", "name": "協", "person": "xian-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dgt-p04"]},
+  {"id": "dgt-e05", "person": "dong-taihou", "kind": "侮辱", "layer": "本文", "summary": "政に口を出すたびに何太后に止められ、「おまえが威張るのは兄を頼むからだ。驃騎に何進の頭を取らせる」と罵った。", "participants": [{"role": "相手", "name": "何太后", "person": "he-taihou"}], "evidence": ["dgt-p05"], "links": [{"to": "dgt-e04", "kind": "作用"}]},
+  {"id": "dgt-e06", "person": "dong-taihou", "kind": "誅", "layer": "本文", "summary": "何進らが、蕃后は京師に留まれないと奏し、兵で驃騎の府を囲んで、甥の重は自殺した。", "participants": [{"role": "攻めた者", "name": "何進", "person": "he-jin"}, {"role": "殺された者", "name": "重", "person": "dong-zhong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dgt-p06", "dgt-p07"], "links": [{"to": "dgt-e05", "kind": "応答"}]},
+  {"id": "dgt-e07", "person": "dong-taihou", "kind": "死", "layer": "本文", "summary": "憂え怖れて、にわかに崩じた。民間は罪を何氏に帰した。", "evidence": ["dgt-p08"], "links": [{"to": "dgt-e06", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "dgt-r01", "person": "dong-taihou", "kind": "子", "other": "ling-di", "layer": "本文", "note": "靈帝が子。", "evidence": ["dgt-p09"]},
+  {"id": "dgt-r02", "person": "dong-taihou", "kind": "兄", "other": "dong-chong", "layer": "本文", "note": "寵が兄。", "evidence": ["dgt-p10"]}
+ ],
+ "notes": [
+  {"id": "dgt-q01", "kind": "考察", "person": "dong-taihou", "persons": ["xian-di", "he-jin", "jian-shuo", "dong-zhuo"], "title": "獻帝を立てたかった人たち", "detail": "靈帝の母は協を養って太子に推し、靈帝は蹇碩に協を託し、のちに董卓が協を立てる。何進の権力は、この董太后の家を兵で倒して固まり、数か月で宦官に覆される。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["dgt-e04", "dgt-e06"], "evidence": ["dgt-p11", "dgt-p12"]}
+ ],
+ "surveys": [
+  {"person": "dong-taihou", "topic": "孝廉", "status": "該当なし", "note": "皇后。孝廉の経路に乗らない。皇后紀の孝仁董皇后の項を終わりまで読んだ。"}
+ ]
+}

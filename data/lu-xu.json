@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "111", "juan_common": "81", "biography": "陸續傳"},
+ "passages": [
+  {"id": "lxu-p01", "layer": "本文", "quote": "陸續字智初會稽吳人也世為族姓祖父閎字子春建武中為尚書令美姿貎喜着越布單衣光武見而好之"},
+  {"id": "lxu-p02", "layer": "本文", "quote": "太守尹興使續於都亭賦民饘粥"},
+  {"id": "lxu-p03", "layer": "本文", "quote": "續因口說六百餘人皆分别姓名無有差謬興異之"},
+  {"id": "lxu-p04", "layer": "本文", "quote": "刺史行部見續辟為别駕從事以病去還為郡門下掾"},
+  {"id": "lxu-p05", "layer": "本文", "quote": "是時楚王英謀反陰疏天下善士"},
+  {"id": "lxu-p06", "layer": "本文", "quote": "有尹興名"},
+  {"id": "lxu-p07", "layer": "本文", "quote": "詣洛陽詔獄就考諸吏不堪痛楚死者太半唯續宏勲掠考五毒肌肉消爛終無異辭"},
+  {"id": "lxu-p08", "layer": "本文", "quote": "續雖見考苦毒而辭色慷慨未嘗易容唯對食悲泣不能自勝"},
+  {"id": "lxu-p09", "layer": "本文", "quote": "母嘗截肉未嘗不方斷葱以寸為度是以知之"},
+  {"id": "lxu-p10", "layer": "本文", "quote": "帝即赦興等事還鄉里禁錮終身"},
+  {"id": "lxu-p11", "layer": "本文", "quote": "少子襃力行好學"},
+  {"id": "lxu-p12", "layer": "本文", "quote": "襃子康已見前傳"}
+ ],
+ "events": [
+  {"id": "lxu-e01", "person": "lu-xu", "kind": "出自", "layer": "本文", "summary": "字は智初、㑹稽吳の人。祖父の閎は越布の單衣を好み、光武が見て好んでから、㑹稽は越布を獻じ続けることになった。", "evidence": ["lxu-p01"]},
+  {"id": "lxu-e02", "person": "lu-xu", "kind": "地方属吏", "office": "戸曹史", "layer": "本文", "summary": "戸曹史として飢えた民に粥を配り、六百余人の名を口で言い分けて、太守の尹興に異とされた。", "participants": [{"role": "評価者", "name": "尹興", "person": "yin-xing-hj"}], "evidence": ["lxu-p02", "lxu-p03"]},
+  {"id": "lxu-e03", "person": "lu-xu", "kind": "辟召", "office": "别駕從事・門下掾", "layer": "本文", "count_status": "1件", "summary": "行部の刺史に別駕從事に辟され、病で去って郡の門下掾となった。", "evidence": ["lxu-p04"], "links": [{"to": "lxu-e02", "kind": "作用"}]},
+  {"id": "lxu-e04", "person": "lu-xu", "kind": "下獄", "layer": "本文", "summary": "楚王英の録に尹興の名があり、掾史五百余人が洛陽の獄に送られた。半ばが死ぬなか、續・梁宏・駟勲だけは肉が爛れても異なる言葉を出さなかった。", "participants": [{"role": "坐した者", "name": "楚王英", "person": "liu-ying-chu"}], "evidence": ["lxu-p05", "lxu-p06", "lxu-p07"]},
+  {"id": "lxu-e05", "person": "lu-xu", "kind": "逸話", "layer": "本文", "summary": "差し入れの羮を見て泣いた。肉は必ず四角に、葱は一寸に切るので、母が来ていると知ったと言う。使者が上書し、帝は興らを赦して終身禁錮とした。", "evidence": ["lxu-p08", "lxu-p09", "lxu-p10"], "links": [{"to": "lxu-e04", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "lxu-r01", "person": "lu-xu", "kind": "子", "other": "lu-bao", "layer": "本文", "note": "襃が少子。", "evidence": ["lxu-p11"]}
+ ],
+ "notes": [
+  {"id": "lxu-q01", "kind": "考察", "person": "lu-xu", "persons": ["lu-kang", "liu-ying-chu", "yin-xing-hj"], "title": "吳の陸氏の、伝の上でのはじまり", "detail": "孫の陸康は廬江太守として袁術・孫策に抗した。その一族から陸績・陸遜が出る（この伝には出ない）。越布と粥と葱の記事に、㑹稽の郡の仕事と台所が見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["lxu-p12"]}
+ ],
+ "surveys": [
+  {"person": "lu-xu", "topic": "孝廉", "status": "記載なし", "note": "陸續伝を終わりまで読んだ。郡の吏と州の辟。禁錮終身。孝廉の記事は無い。"}
+ ]
+}

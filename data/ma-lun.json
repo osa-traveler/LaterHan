@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "114", "juan_common": "84", "biography": "袁隗妻"},
+ "passages": [
+  {"id": "mln-p01", "layer": "本文", "quote": "汝南袁隗妻者扶風馬融之女也字倫隗已見前傳倫少有才辯"},
+  {"id": "mln-p02", "layer": "本文", "quote": "隗問之曰婦奉箕箒而已何乃過珎麗乎"},
+  {"id": "mln-p03", "layer": "本文", "quote": "君若欲慕鮑宣梁鴻之高者妾亦請從少君孟光之事矣"},
+  {"id": "mln-p04", "layer": "本文", "quote": "今處姊未適先行可乎對曰妾姊高行殊邈未遭良匹不似鄙薄茍然而已"},
+  {"id": "mln-p05", "layer": "本文", "quote": "南郡君學窮道奥文為辭宗而所在之職輒以貨財為損何邪"},
+  {"id": "mln-p06", "layer": "本文", "quote": "孔子大聖不免武叔之毁子路至賢猶有伯寮之愬家君獲此固其宜耳隗黙然不能屈帳外聽者為慙"},
+  {"id": "mln-p07", "layer": "本文", "quote": "倫亦有名於世年六十餘卒倫妹芝亦有才義"},
+  {"id": "mln-p08", "layer": "本文", "quote": "汝南袁隗妻者扶風馬融之女也"},
+  {"id": "mln-p09", "layer": "本文", "quote": "倫妹芝亦有才義"},
+  {"id": "mln-p10", "layer": "本文", "quote": "隗既寵貴當時倫亦有名於世年六十餘卒"}
+ ],
+ "events": [
+  {"id": "mln-e01", "person": "ma-lun", "kind": "出自", "layer": "本文", "summary": "扶風の馬融の女。字は倫。若くして才と弁があった。", "participants": [{"role": "父", "name": "馬融", "person": "ma-rong"}], "evidence": ["mln-p01"]},
+  {"id": "mln-e02", "person": "ma-lun", "kind": "婚姻", "layer": "本文", "summary": "袁隗に嫁ぎ、豪華な支度を問われて「鮑宣・梁鴻の高さを慕うなら、少君・孟光のことを請う」と返した。", "participants": [{"role": "夫", "name": "隗", "person": "yuan-wei", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mln-p02", "mln-p03"]},
+  {"id": "mln-e03", "person": "ma-lun", "kind": "問答", "layer": "本文", "summary": "姉がまだ嫁がないのにと問われ「姉は行いが高く、良い相手に遇わないだけ。鄙薄な私とは違う」と返した。", "evidence": ["mln-p04"], "links": [{"to": "mln-e02", "kind": "作用"}]},
+  {"id": "mln-e04", "person": "ma-lun", "kind": "問答", "layer": "本文", "summary": "父が任地で貨財の評判を落としたのはなぜかと問われ「孔子にも武叔の毀り、子路にも伯寮の愬えがあった」と返した。隗は黙り、帳の外で聴く者が慙じた。", "evidence": ["mln-p05", "mln-p06"], "links": [{"to": "mln-e03", "kind": "作用"}]},
+  {"id": "mln-e05", "person": "ma-lun", "kind": "死", "layer": "本文", "summary": "隗の寵貴の時に名があり、六十余で死んだ。妹の芝は申情賦を作った。", "evidence": ["mln-p07"]}
+ ],
+ "relations": [
+  {"id": "mln-r01", "person": "ma-lun", "kind": "夫", "other": "yuan-wei", "layer": "本文", "note": "隗が夫。", "evidence": ["mln-p08"]},
+  {"id": "mln-r02", "person": "ma-lun", "kind": "父", "other": "ma-rong", "layer": "本文", "note": "融が父。", "evidence": ["mln-p08"]},
+  {"id": "mln-r03", "person": "ma-lun", "kind": "妹", "other": "ma-zhi", "layer": "本文", "note": "芝が妹。", "evidence": ["mln-p09"]}
+ ],
+ "notes": [
+  {"id": "mln-q01", "kind": "考察", "person": "ma-lun", "persons": ["yuan-wei", "ma-rong", "bao-xuan-qi"], "title": "四世三公の家と、經学の家の縁", "detail": "袁隗は袁紹・袁術の叔父で、董卓に一族ごと殺される。倫の死がその前か後かは書かれない。馬融の弟子の盧植が袁紹に招かれるなど、二つの家のつながりはほかの伝にも出る。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["mln-p10"]}
+ ],
+ "surveys": [
+  {"person": "ma-lun", "topic": "孝廉", "status": "該当なし", "note": "袁隗妻の伝を終わりまで読んだ。官の推薦の外にいる人。"}
+ ]
+}

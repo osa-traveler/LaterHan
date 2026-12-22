@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "74", "juan_common": "44", "biography": "張敏傳"},
+ "passages": [
+  {"id": "zmn-p01", "layer": "本文", "quote": "張敏字伯達河間鄚人也建初二年舉孝亷四遷五年為尚書"},
+  {"id": "zmn-p02", "layer": "本文", "quote": "建初二年舉孝亷四遷五年為尚書"},
+  {"id": "zmn-p03", "layer": "本文", "quote": "建初中有人侮辱人父者而其子殺之肅宗貰其死刑而降宥之自後因以爲比"},
+  {"id": "zmn-p04", "layer": "本文", "quote": "敏駮議曰夫輕侮之法先帝一切之恩不有成科"},
+  {"id": "zmn-p05", "layer": "本文", "quote": "一人不死天下受敝"},
+  {"id": "zmn-p06", "layer": "本文", "quote": "和帝從之"},
+  {"id": "zmn-p07", "layer": "本文", "quote": "徵拜司空在位奉法而已"},
+  {"id": "zmn-p08", "layer": "本文", "quote": "六年春行大射禮陪位頓仆乃策罷之因病篤卒于家"},
+  {"id": "zmn-p09", "layer": "本文", "quote": "又輕侮之比寖以繁滋至有四五百科"}
+ ],
+ "events": [
+  {"id": "zmn-e01", "person": "zhang-min", "kind": "推薦", "category": "孝廉", "date_original": "建初二年", "layer": "本文", "count_status": "1件", "summary": "字は伯達、河間鄚の人。建初二年、孝廉に挙げられた。", "evidence": ["zmn-p01"], "links": [{"to": "zmn-e02", "kind": "経路"}]},
+  {"id": "zmn-e02", "person": "zhang-min", "kind": "任命", "office": "尚書", "date_original": "五年", "date_reading": {"era": "建初", "year": 5, "certainty": "文脈", "reason": "前の「建初二年」に続く年の数え。"}, "layer": "本文", "summary": "四たび遷り、建初五年に尚書。", "evidence": ["zmn-p02"]},
+  {"id": "zmn-e03", "person": "zhang-min", "kind": "議", "layer": "本文", "summary": "父を辱めた者を殺した子を許した例から定められた輕侮法を「殺しあいの路を開く」と駮議した。", "evidence": ["zmn-p03", "zmn-p04"], "links": [{"to": "zmn-e02", "kind": "作用"}]},
+  {"id": "zmn-e04", "person": "zhang-min", "kind": "上疏", "layer": "本文", "summary": "取り上げられず、重ねて「一人が死なないために天下が弊を受ける」と上疏し、和帝が従った。", "participants": [{"role": "納れた者", "name": "和帝", "person": "he-di"}], "evidence": ["zmn-p05", "zmn-p06"], "links": [{"to": "zmn-e03", "kind": "応答"}]},
+  {"id": "zmn-e05", "person": "zhang-min", "kind": "任命", "office": "司空", "layer": "本文", "summary": "司隸校尉、汝南太守、潁川太守、司空。奉法するだけだったと書かれる。", "evidence": ["zmn-p07"]},
+  {"id": "zmn-e06", "person": "zhang-min", "kind": "死", "date_original": "六年春", "date_reading": {"era": "永初", "year": 6, "certainty": "文脈", "reason": "張禹伝で永初四年に司空として出る。"}, "layer": "本文", "summary": "永初六年、大射の礼で倒れ、策免されて家で死んだ。", "evidence": ["zmn-p08"]}
+ ],
+ "notes": [
+  {"id": "zmn-q01", "kind": "考察", "person": "zhang-min", "persons": ["su-buwei", "pangyu-mu"], "title": "孝が法を曲げるとき", "detail": "親の恥をすすぐ殺人を、章帝は孝として許し、四、五百条の例が積み重なった。張敏は孔子と皐陶を引いて止めた。蘇不韋や龐淯母のように仇討ちを褒める記事は、この法のあとも続く。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zmn-e03"], "evidence": ["zmn-p09"]}
+ ],
+ "surveys": [
+  {"person": "zhang-min", "topic": "孝廉", "status": "記載あり", "note": "張敏伝を終わりまで読んだ。「建初二年舉孝亷四遷五年為尚書」。"}
+ ]
+}

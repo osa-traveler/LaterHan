@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "劉淑傳"},
+ "passages": [
+  {"id": "lsu-p01", "layer": "本文", "quote": "劉淑字仲承河間樂成人也祖父稱司隸校尉"},
+  {"id": "lsu-p02", "layer": "本文", "quote": "淑少學明五經遂隠居立精舍講授諸生常數百人"},
+  {"id": "lsu-p03", "layer": "本文", "quote": "州郡禮請五府連辟並不就"},
+  {"id": "lsu-p04", "layer": "本文", "quote": "永興二年司徒种暠舉淑賢良方正"},
+  {"id": "lsu-p05", "layer": "本文", "quote": "舉淑賢良方正辭以疾"},
+  {"id": "lsu-p06", "layer": "本文", "quote": "桓帝聞淑髙名切責州郡使輿病詣京師淑不得已而赴洛陽"},
+  {"id": "lsu-p07", "layer": "本文", "quote": "對䇿為天下第一拜議郎"},
+  {"id": "lsu-p08", "layer": "本文", "quote": "又再遷侍中虎賁中郎將上疏以為宜罷宦官辭甚切直帝雖不能用亦不罪焉"},
+  {"id": "lsu-p09", "layer": "本文", "quote": "靈帝即位宦官譖淑與竇武等通謀下獄自殺"}
+ ],
+ "events": [
+  {"id": "lsu-e01", "person": "liu-shu", "kind": "出自", "layer": "本文", "summary": "字は仲承、河間樂成の人。祖父の稱は司隸校尉。", "evidence": ["lsu-p01"]},
+  {"id": "lsu-e02", "person": "liu-shu", "kind": "教授", "layer": "本文", "summary": "五經に明るく、隠れ住んで精舍を立て、いつも数百人に教えた。", "evidence": ["lsu-p02"]},
+  {"id": "lsu-e03", "person": "liu-shu", "kind": "辞退", "layer": "本文", "summary": "州郡の招きにも、五府の続けての辟にも応じなかった。", "evidence": ["lsu-p03"]},
+  {"id": "lsu-e04", "person": "liu-shu", "kind": "推薦", "category": "賢良方正", "date_original": "永興二年", "layer": "本文", "count_status": "1件", "summary": "永興二年、司徒の种暠が賢良方正に挙げた。", "participants": [{"role": "推薦者", "name": "种暠", "person": "chong-gao"}], "evidence": ["lsu-p04"]},
+  {"id": "lsu-e05", "person": "liu-shu", "kind": "辞退", "layer": "本文", "summary": "病として辞した。", "evidence": ["lsu-p05"], "links": [{"to": "lsu-e04", "kind": "応答"}]},
+  {"id": "lsu-e06", "person": "liu-shu", "kind": "徴召", "layer": "本文", "summary": "桓帝が州郡を責め、病のまま車に乗せて京師に来させた。", "participants": [{"role": "徴した者", "name": "桓帝", "person": "huan-di"}], "evidence": ["lsu-p06"]},
+  {"id": "lsu-e07", "person": "liu-shu", "kind": "試験", "office": "議郎", "layer": "本文", "summary": "対策は天下第一。議郎となった。", "evidence": ["lsu-p07"], "links": [{"to": "lsu-e06", "kind": "応答"}]},
+  {"id": "lsu-e08", "person": "liu-shu", "kind": "上疏", "layer": "本文", "summary": "侍中・虎賁中郎將として宦官を罷めるよう上疏した。帝は用いなかったが、罪にもしなかった。", "evidence": ["lsu-p08"]},
+  {"id": "lsu-e09", "person": "liu-shu", "kind": "死", "layer": "本文", "summary": "靈帝が即位すると、竇武らと通謀したと宦官に譖られ、獄で自殺した。", "participants": [{"role": "同志", "name": "竇武", "person": "dou-wu"}], "evidence": ["lsu-p09"], "links": [{"to": "lsu-e08", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "liu-shu", "topic": "孝廉", "status": "記載なし", "note": "黨錮列傳の劉淑の項を終わりまで読んだ。州郡の招き、五府の辟、賢良方正。孝廉の記事は無い。"}
+ ]
+}

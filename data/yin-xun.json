@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "尹勲傳"},
+ "passages": [
+  {"id": "yxn-p01", "layer": "本文", "quote": "尹勲字伯元河南鞏人也家世衣冠伯父睦為司徒兄頌為太尉"},
+  {"id": "yxn-p02", "layer": "本文", "quote": "而勲獨持清操不以地埶尚人"},
+  {"id": "yxn-p03", "layer": "本文", "quote": "州郡連辟察孝亷三遷邯鄲令"},
+  {"id": "yxn-p04", "layer": "本文", "quote": "三遷邯鄲令政有異迹後舉髙第五遷尚書令"},
+  {"id": "yxn-p05", "layer": "本文", "quote": "及桓帝誅大將軍梁冀勲參建大謀封都鄉侯"},
+  {"id": "yxn-p06", "layer": "本文", "quote": "遷汝南太守上書觧釋范滂袁忠等黨議禁錮"},
+  {"id": "yxn-a01", "layer": "本文", "juan": 87, "juan_common": "57", "biography": "劉瑜傳", "quote": "少時毎讀書得忠臣義士之事未嘗不投書而仰歎"},
+  {"id": "yxn-p07", "layer": "本文", "quote": "坐竇武等事下獄自殺"},
+  {"id": "yxn-p08", "layer": "本文", "quote": "封都鄉侯遷汝南太守"},
+  {"id": "yxn-a02", "layer": "本文", "juan": 87, "juan_common": "57", "biography": "劉瑜傳", "quote": "從祖睦為太尉睦孫頌為司徒"},
+  {"id": "yxn-a03", "layer": "本文", "juan": 87, "juan_common": "57", "biography": "劉瑜傳", "quote": "封宜陽鄉侯"}
+ ],
+ "events": [
+  {"id": "yxn-e01", "person": "yin-xun", "kind": "出自", "layer": "本文", "summary": "字は伯元、河南鞏の人。伯父の睦は司徒、兄の頌は太尉。一族に高官が多いなか、独り清く、家柄で人に臨まなかった。", "evidence": ["yxn-p01", "yxn-p02"]},
+  {"id": "yxn-e02", "person": "yin-xun", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "州郡に続けて辟され、孝廉に察せられた。", "evidence": ["yxn-p03"], "links": [{"to": "yxn-e03", "kind": "経路"}]},
+  {"id": "yxn-e03", "person": "yin-xun", "kind": "任命", "office": "邯鄲令・尚書令", "layer": "本文", "summary": "三たび遷って邯鄲令。治績がすぐれ、髙第に挙げられて尚書令に至った。", "evidence": ["yxn-p04"]},
+  {"id": "yxn-e04", "person": "yin-xun", "kind": "事績", "layer": "本文", "summary": "桓帝が梁冀を誅するとき大謀に加わり、都鄉侯に封じられた。", "participants": [{"role": "誅された者", "name": "梁冀", "person": "liang-ji"}, {"role": "主", "name": "桓帝", "person": "huan-di"}], "evidence": ["yxn-p05"]},
+  {"id": "yxn-e05", "person": "yin-xun", "kind": "救済", "layer": "本文", "summary": "汝南太守として、范滂と袁忠らの禁錮を解くよう上書した。", "participants": [{"role": "救われた者", "name": "范滂", "person": "fan-pang"}, {"role": "救われた者", "name": "袁忠", "person": "yuan-zhong"}], "evidence": ["yxn-p06"]},
+  {"id": "yxn-e06", "person": "yin-xun", "kind": "逸話", "layer": "本文", "summary": "忠臣義士の事を読むたび、書を投げて天を仰ぎ歎いた。", "evidence": ["yxn-a01"]},
+  {"id": "yxn-e07", "person": "yin-xun", "kind": "死", "layer": "本文", "summary": "竇武らの事に坐して獄に下り、自殺した。", "participants": [{"role": "連坐のもと", "name": "竇武", "person": "dou-wu"}], "evidence": ["yxn-p07"]}
+ ],
+ "notes": [
+  {"id": "yxn-q01", "kind": "未解決点", "person": "yin-xun", "title": "封の名と、伯父・兄の官が二つの伝で違う", "detail": "黨錮列傳は「都鄉侯」「伯父睦為司徒、兄頌為太尉」、劉瑜伝の附は「宜陽鄉侯」「從祖睦為太尉、睦孫頌為司徒」。続柄も官も入れ替わる。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "本紀の三公の任免と、袁安伝の「以尹睦為太尉」に当てる。", "date": "2026-12-23", "evidence": ["yxn-p08", "yxn-a02", "yxn-a03"]}
+ ],
+ "surveys": [
+  {"person": "yin-xun", "topic": "孝廉", "status": "記載あり", "note": "黨錮列傳の尹勲の項を終わりまで読んだ。「州郡連辟察孝亷三遷邯鄲令」。劉瑜伝の附には、州郡公府の礼命に応じず有道で徴されたとあり、入口の書き方が違う。"}
+ ]
+}

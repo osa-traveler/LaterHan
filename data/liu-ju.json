@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "106", "juan_common": "76", "biography": "劉矩傳"},
+ "passages": [
+  {"id": "ljv-p01", "layer": "本文", "quote": "劉矩字叔方沛國蕭人也"},
+  {"id": "ljv-p02", "layer": "本文", "quote": "矩少有高節以叔父遼未得仕進遂絶州郡之命"},
+  {"id": "ljv-p03", "layer": "本文", "quote": "太尉朱寵太傅桓焉嘉其志義故叔遼以此為諸公所辟拜議郎矩乃舉孝亷"},
+  {"id": "ljv-p04", "layer": "本文", "quote": "稍遷雍丘令以禮譲化之"},
+  {"id": "ljv-p05", "layer": "本文", "quote": "矩常引之於前提耳訓告以為忿恚可忍縣官不可入使歸更尋思"},
+  {"id": "ljv-p06", "layer": "本文", "quote": "後太尉胡廣舉矩賢良方正四遷為尚書令"},
+  {"id": "ljv-p07", "layer": "本文", "quote": "以是失大將軍梁冀意出為常山相"},
+  {"id": "ljv-p08", "layer": "本文", "quote": "時冀妻兄孫社為沛相矩懼為所害不敢還鄉里乃投彭城友人家"},
+  {"id": "ljv-p09", "layer": "本文", "quote": "延熹四年代黄瓊為太尉瓊復為司空矩與瓊及司徒种暠同心輔政號為賢相"},
+  {"id": "ljv-p10", "layer": "本文", "quote": "尚書朱穆上疏稱矩等良輔"},
+  {"id": "ljv-p11", "layer": "本文", "quote": "帝不省竟以蠻夷反叛免"},
+  {"id": "ljv-p12", "layer": "本文", "quote": "靈帝初代周景為太尉"},
+  {"id": "ljv-p13", "layer": "本文", "quote": "復以日食免因乞骸骨卒於家"}
+ ],
+ "events": [
+  {"id": "ljv-e01", "person": "liu-ju", "kind": "謝絶", "layer": "本文", "summary": "字は叔方、沛國蕭の人。叔父の遼が仕えられないうちは、自分も州郡の命を絶った。", "evidence": ["ljv-p01", "ljv-p02"]},
+  {"id": "ljv-e02", "person": "liu-ju", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "朱寵と桓焉が志を嘉し、叔父が諸公に辟されて議郎となると、矩は孝廉に挙げられた。", "participants": [{"role": "評価者", "name": "朱寵", "person": "zhu-chong"}, {"role": "評価者", "name": "桓焉", "person": "huan-yan"}], "evidence": ["ljv-p03"], "links": [{"to": "ljv-e01", "kind": "応答"}, {"to": "ljv-e03", "kind": "経路"}]},
+  {"id": "ljv-e03", "person": "liu-ju", "kind": "治績", "office": "雍丘令", "layer": "本文", "summary": "雍丘令。訴えに来た者の耳をとって諭し、忿りは忍べ、縣官には入るなと言って帰した。", "evidence": ["ljv-p04", "ljv-p05"]},
+  {"id": "ljv-e04", "person": "liu-ju", "kind": "推薦", "category": "賢良方正", "office": "尚書令", "layer": "本文", "count_status": "1件", "summary": "太尉の胡廣に賢良方正に挙げられ、四遷して尚書令となった。", "participants": [{"role": "推薦者", "name": "胡廣", "person": "hu-guang"}], "evidence": ["ljv-p06"]},
+  {"id": "ljv-e05", "person": "liu-ju", "kind": "妨害", "office": "常山相", "layer": "本文", "summary": "梁冀の意を失って常山相に出され、冀の妻の兄の孫が沛相になると、鄉里に帰れず彭城の友の家に身を寄せた。", "participants": [{"role": "怨んだ者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["ljv-p07", "ljv-p08"], "links": [{"to": "ljv-e04", "kind": "作用"}]},
+  {"id": "ljv-e06", "person": "liu-ju", "kind": "任命", "office": "太尉", "date_original": "延熹四年", "layer": "本文", "summary": "延熹四年、黄瓊に代わって太尉。瓊・种暠と輔政し、賢相と号された。", "participants": [{"role": "前任", "name": "黄瓊", "person": "huang-qiong"}, {"role": "同僚", "name": "种暠", "person": "chong-gao"}], "evidence": ["ljv-p09"]},
+  {"id": "ljv-e07", "person": "liu-ju", "kind": "免職", "layer": "本文", "summary": "災異で劾され、朱穆が弁じたが、蠻夷の反乱で免じられた。", "participants": [{"role": "庇護者", "name": "朱穆", "person": "zhu-mu"}], "evidence": ["ljv-p10", "ljv-p11"], "links": [{"to": "ljv-e06", "kind": "応答"}]},
+  {"id": "ljv-e08", "person": "liu-ju", "kind": "任命", "office": "太尉", "layer": "本文", "summary": "靈帝の初め、周景に代わって再び太尉。日食で免じられ、家で死んだ。", "participants": [{"role": "前任", "name": "周景", "person": "zhou-jing"}], "evidence": ["ljv-p12", "ljv-p13"]}
+ ],
+ "surveys": [
+  {"person": "liu-ju", "topic": "孝廉", "status": "記載あり", "note": "劉矩伝を終わりまで読んだ。「矩乃舉孝亷稍遷雍丘令」。"}
+ ]
+}

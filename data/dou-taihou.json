@@ -1,0 +1,40 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10上", "juan_common": "10上", "biography": "竇皇后紀"},
+ "passages": [
+  {"id": "dzh-p01", "layer": "本文", "quote": "章徳竇皇后諱某扶風平陵人大司徒融之曾孫也祖穆父勳坐事死"},
+  {"id": "dzh-p02", "layer": "本文", "quote": "勳尚東海恭王彊女泚陽公主"},
+  {"id": "dzh-p03", "layer": "本文", "quote": "見后者皆言當大尊貴非臣妾容貎年六嵗能書"},
+  {"id": "dzh-p04", "layer": "本文", "quote": "建初二年后與女弟俱以選例入見長樂宫"},
+  {"id": "dzh-p05", "layer": "本文", "quote": "明年遂立為皇后妹為貴人"},
+  {"id": "dzh-p06", "layer": "本文", "quote": "因誣宋貴人挾邪媚道遂自殺廢慶為清河王"},
+  {"id": "dzh-p07", "layer": "本文", "quote": "后養為己子欲専名外家而忌梁氏八年乃作飛書以陷竦竦坐誅貴人姊妹以憂卒"},
+  {"id": "dzh-p08", "layer": "本文", "quote": "和帝即位尊后為皇太后皇太后臨朝"},
+  {"id": "dzh-p09", "layer": "本文", "quote": "兄憲弟篤景並顯貴擅威權"},
+  {"id": "dzh-p10", "layer": "本文", "quote": "後遂密謀不軌永元四年發覺被誅"},
+  {"id": "dzh-p11", "layer": "本文", "quote": "九年太后崩未及葬而梁貴人姊嬺上書陳貴人枉殁之状"},
+  {"id": "dzh-p12", "layer": "本文", "quote": "恩不忍離義不忍虧"},
+  {"id": "dzh-p13", "layer": "本文", "quote": "肅宗先聞后有才色"},
+  {"id": "dzh-p14", "layer": "本文", "quote": "朕奉事十年深惟大義禮臣子無貶尊上之文"}
+ ],
+ "events": [
+  {"id": "dzh-e01", "person": "dou-taihou", "kind": "出自", "layer": "本文", "summary": "扶風平陵の人、竇融の曾孫。祖父の穆と父の勳は事に坐して死に、家は廃れていた。母は東海恭王彊の女。", "participants": [{"role": "父", "name": "勳", "person": "dou-xun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dzh-p01", "dzh-p02"]},
+  {"id": "dzh-e02", "person": "dou-taihou", "kind": "評価", "layer": "本文", "summary": "相を見る者がみな、臣妾の顔ではないと言った。六歳で書を能くした。", "evidence": ["dzh-p03"]},
+  {"id": "dzh-e03", "person": "dou-taihou", "kind": "任命", "office": "皇后", "date_original": "明年", "date_reading": {"era": "建初", "year": 3, "certainty": "文脈", "reason": "前の「建初二年」の翌年。"}, "layer": "本文", "summary": "建初二年に妹とともに宮に入り、翌年、皇后に立てられた。", "evidence": ["dzh-p04", "dzh-p05"]},
+  {"id": "dzh-e04", "person": "dou-taihou", "kind": "誣告", "layer": "本文", "summary": "子が無く、太子慶の母の宋貴人を「邪な媚びの道を挾む」と誣いて自殺させ、慶は廃されて清河王となった。", "participants": [{"role": "誣いられた者", "name": "宋貴人", "person": "song-guiren-zhang"}, {"role": "被害者", "name": "慶", "person": "liu-qing", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dzh-p06"]},
+  {"id": "dzh-e05", "person": "dou-taihou", "kind": "誣告", "date_original": "八年", "date_reading": {"era": "建初", "year": 8, "certainty": "文脈", "reason": "前の「建初二年」に続く年の数え。"}, "layer": "本文", "summary": "梁貴人の生んだ和帝を養って自分の子とし、飛書で父の梁竦を陥れて誅させ、貴人の姊妹は憂えて死んだ。", "participants": [{"role": "殺された者", "name": "竦", "person": "liang-song-shu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "害された者", "name": "貴人", "person": "liang-guiren"}], "evidence": ["dzh-p07"]},
+  {"id": "dzh-e06", "person": "dou-taihou", "kind": "専権", "layer": "本文", "summary": "和帝が即位すると太后として臨朝し、兄の憲、弟の篤と景が権威をほしいままにした。", "participants": [{"role": "共同者", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dzh-p08", "dzh-p09"]},
+  {"id": "dzh-e07", "person": "dou-taihou", "kind": "誅", "date_original": "永元四年", "layer": "本文", "summary": "憲らは密かに謀反を図り、永元四年に発覚して誅された。", "evidence": ["dzh-p10"], "links": [{"to": "dzh-e06", "kind": "応答"}]},
+  {"id": "dzh-e08", "person": "dou-taihou", "kind": "死", "date_original": "九年", "date_reading": {"era": "永元", "year": 9, "certainty": "文脈", "reason": "前の「永元四年」に続く年の数え。"}, "layer": "本文", "summary": "永元九年に崩じた。梁貴人の死の事情が明かされ、尊号を貶せと百官が言ったが、和帝は「恩に離れるに忍びない」と退け、敬陵に合葬した。", "evidence": ["dzh-p11", "dzh-p12"], "links": [{"to": "dzh-e05", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "dzh-r01", "person": "dou-taihou", "kind": "夫", "other": "zhang-di", "layer": "本文", "note": "肅宗（章帝）が夫。", "evidence": ["dzh-p13"]},
+  {"id": "dzh-r02", "person": "dou-taihou", "kind": "兄", "other": "dou-xian", "layer": "本文", "note": "憲が兄。", "evidence": ["dzh-p09"]}
+ ],
+ "notes": [
+  {"id": "dzh-q01", "kind": "考察", "person": "dou-taihou", "persons": ["he-di", "liang-guiren"], "title": "和帝は、母の仇の太后を、母として葬った", "detail": "和帝は生母を竇后の謀で失い、竇氏を自ら誅した。それでも十年仕えた礼を重んじ、尊号を下げなかった。鄧太后が臨朝する次の代へ、太后の権威がそのまま渡ったことになる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["dzh-e05"], "evidence": ["dzh-p14"]}
+ ],
+ "surveys": [
+  {"person": "dou-taihou", "topic": "孝廉", "status": "該当なし", "note": "皇后。孝廉の経路に乗らない。皇后紀の章德竇皇后の項を終わりまで読んだ。"}
+ ]
+}

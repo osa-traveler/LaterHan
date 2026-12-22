@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "78", "juan_common": "48", "biography": "應奉傳"},
+ "passages": [
+  {"id": "yfg-p01", "layer": "本文", "quote": "應奉字世叔汝南南頓人也曾祖父順字華仲"},
+  {"id": "yfg-p02", "layer": "本文", "quote": "凡所經履莫不暗記讀書五行並下為郡決曹史行部四十二縣録囚徒數百千人"},
+  {"id": "yfg-p03", "layer": "本文", "quote": "奉口説罪繫姓名坐狀輕重無所遺脱"},
+  {"id": "yfg-p04", "layer": "本文", "quote": "大將軍梁冀舉茂才"},
+  {"id": "yfg-p05", "layer": "本文", "quote": "四府舉奉才堪將帥永興元年拜武陵太守"},
+  {"id": "yfg-p06", "layer": "本文", "quote": "到官慰納山等皆悉降散於是興學校舉側陋政稱變俗"},
+  {"id": "yfg-p07", "layer": "本文", "quote": "車騎將軍馮緄以奉有威恩為蠻夷所服上請與俱征拜從事中郎"},
+  {"id": "yfg-p08", "layer": "本文", "quote": "緄推功於奉薦為司𨽻校尉"},
+  {"id": "yfg-p09", "layer": "本文", "quote": "奉以田氏微賤不宜超登后位上書諫曰"},
+  {"id": "yfg-p10", "layer": "本文", "quote": "帝納其言竟立竇皇后"},
+  {"id": "yfg-p11", "layer": "本文", "quote": "及黨事起奉乃慨然以疾自退追愍屈原因以自傷著感騷三十篇"},
+  {"id": "yfg-p12", "layer": "本文", "quote": "子劭劭字仲逺少篤學"}
+ ],
+ "events": [
+  {"id": "yfg-e01", "person": "ying-feng", "kind": "出自", "layer": "本文", "summary": "字は世叔、汝南南頓の人。曾祖父の順は河南尹。", "evidence": ["yfg-p01"]},
+  {"id": "yfg-e02", "person": "ying-feng", "kind": "逸話", "layer": "本文", "summary": "見聞きしたものは皆おぼえ、五行を一度に読んだ。四十二縣を回って数百千人の囚徒を調べ、名と罪を口で述べて漏らさなかった。", "evidence": ["yfg-p02", "yfg-p03"]},
+  {"id": "yfg-e03", "person": "ying-feng", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "大將軍の梁冀が茂才に挙げた。", "participants": [{"role": "推薦者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["yfg-p04"]},
+  {"id": "yfg-e04", "person": "ying-feng", "kind": "推薦", "category": "將帥", "office": "武陵太守", "date_original": "永興元年", "layer": "本文", "count_status": "1件", "summary": "武陵蠻が反し、四府に将帥に堪えると挙げられて、永興元年に武陵太守となった。", "evidence": ["yfg-p05"]},
+  {"id": "yfg-e05", "person": "ying-feng", "kind": "治績", "layer": "本文", "summary": "慰めて降らせ、学校を興し、埋もれた者を挙げた。", "evidence": ["yfg-p06"], "links": [{"to": "yfg-e04", "kind": "応答"}]},
+  {"id": "yfg-e06", "person": "ying-feng", "kind": "戦功", "office": "從事中郎・司𨽻校尉", "layer": "本文", "summary": "延熹中、馮緄に請われて從事中郎となり、功を推されて司隸校尉に薦められた。", "participants": [{"role": "推薦者", "name": "馮緄", "person": "feng-gun"}], "evidence": ["yfg-p07", "yfg-p08"]},
+  {"id": "yfg-e07", "person": "ying-feng", "kind": "上書", "layer": "本文", "summary": "桓帝が田貴人を皇后に立てようとすると、微賤だと諫め、帝は竇皇后を立てた。", "participants": [{"role": "退けられた者", "name": "田氏", "person": "tian-guiren"}, {"role": "立てられた者", "name": "竇皇后", "person": "dou-miao"}], "evidence": ["yfg-p09", "yfg-p10"]},
+  {"id": "yfg-e08", "person": "ying-feng", "kind": "辞任", "layer": "本文", "summary": "黨事が起ると病と称して退き、屈原を悼んで感騷三十篇を著した。薦める者は多かったが、病死した。", "evidence": ["yfg-p11"], "links": [{"to": "yfg-e06", "kind": "作用"}]}
+ ],
+ "relations": [
+  {"id": "yfg-r01", "person": "ying-feng", "kind": "子", "other": "ying-shao", "layer": "本文", "note": "劭が子。", "evidence": ["yfg-p12"]}
+ ],
+ "surveys": [
+  {"person": "ying-feng", "topic": "孝廉", "status": "記載なし", "note": "應奉傳を、子の劭の前まで読んだ。梁冀が茂才に挙げた。孝廉の記事は無い。"}
+ ]
+}

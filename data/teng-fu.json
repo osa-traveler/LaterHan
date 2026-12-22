@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "68", "juan_common": "38", "biography": "滕撫傳"},
+ "passages": [
+  {"id": "tgf-p01", "layer": "本文", "quote": "滕撫字叔輔北海劇人也"},
+  {"id": "tgf-p02", "layer": "本文", "quote": "稍遷為涿令有文武才用太守以其能委任郡職兼領六縣"},
+  {"id": "tgf-p03", "layer": "本文", "quote": "在事七年道不拾遺"},
+  {"id": "tgf-p04", "layer": "本文", "quote": "勉皮冠黄衣帶玉印稱皇帝築營於當塗山中"},
+  {"id": "tgf-p05", "layer": "本文", "quote": "三公舉撫有文武才拜為九江都尉"},
+  {"id": "tgf-p06", "layer": "本文", "quote": "與中郎將趙序助馮緄合州郡兵數萬人共討之"},
+  {"id": "tgf-p07", "layer": "本文", "quote": "進擊大破之斬馬勉"},
+  {"id": "tgf-p08", "layer": "本文", "quote": "撫復進擊張嬰斬獲千餘人"},
+  {"id": "tgf-p09", "layer": "本文", "quote": "於是東南悉平"},
+  {"id": "tgf-p10", "layer": "本文", "quote": "撫所得賞賜盡分於麾下"},
+  {"id": "tgf-p11", "layer": "本文", "quote": "性方直不交權勢宦官懐忿及論功當封太尉胡廣時録尚書事承㫖奏黜撫天下怨之卒於家"},
+  {"id": "tgf-p12", "layer": "本文", "quote": "太尉胡廣時録尚書事承㫖奏黜撫天下怨之"}
+ ],
+ "events": [
+  {"id": "tgf-e01", "person": "teng-fu", "kind": "出自", "layer": "本文", "summary": "字は叔輔、北海劇の人。", "evidence": ["tgf-p01"]},
+  {"id": "tgf-e02", "person": "teng-fu", "kind": "治績", "office": "涿令", "layer": "本文", "summary": "涿令となり、太守に六縣を兼ね治めさせられた。七年のあいだ、道に落ちた物を拾う者が無かった。", "evidence": ["tgf-p02", "tgf-p03"]},
+  {"id": "tgf-e03", "person": "teng-fu", "kind": "推薦", "category": "才兼文武", "office": "九江都尉", "layer": "本文", "count_status": "1件", "summary": "馬勉が皇帝を称するなど揚州・徐州の賊が起り、三公に文武の才を挙げられて九江都尉となった。", "evidence": ["tgf-p04", "tgf-p05"]},
+  {"id": "tgf-e04", "person": "teng-fu", "kind": "戦功", "layer": "本文", "summary": "馮緄を助けて数万の兵で馬勉らを斬り、張嬰と、黑帝を称した華孟も破って、東南を平らげた。", "participants": [{"role": "共同者", "name": "馮緄", "person": "feng-gun"}, {"role": "敗れた者", "name": "張嬰", "person": "zhang-ying"}], "evidence": ["tgf-p06", "tgf-p07", "tgf-p08", "tgf-p09"], "links": [{"to": "tgf-e03", "kind": "応答"}]},
+  {"id": "tgf-e05", "person": "teng-fu", "kind": "行状", "layer": "本文", "summary": "賞賜はすべて部下に分けた。", "evidence": ["tgf-p10"]},
+  {"id": "tgf-e06", "person": "teng-fu", "kind": "免職", "layer": "本文", "summary": "権門と交わらず、宦官に憎まれた。封を論じるとき、錄尚書事の胡廣が意を承けて奏し、退けられた。天下が怨んだ。", "participants": [{"role": "退けた者", "name": "胡廣", "person": "hu-guang"}], "evidence": ["tgf-p11"], "links": [{"to": "tgf-e04", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "tgf-q01", "kind": "考察", "person": "teng-fu", "persons": ["hu-guang", "li-gu"], "title": "胡廣のもう一つの顔", "detail": "胡廣の伝は、六帝に仕えて温厚で故事に明るい人とし、この退けのことは書かない。滕撫伝は「承旨して奏し黜けた」「天下これを怨む」と名を挙げて書く。李固の死のときの沈黙と並ぶ、もう一つの記事になる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["tgf-e06"], "evidence": ["tgf-p12"]}
+ ],
+ "surveys": [
+  {"person": "teng-fu", "topic": "孝廉", "status": "記載なし", "note": "滕撫伝を終わりまで読んだ。「初仕州郡稍遷為涿令」。孝廉の記事は無い。"}
+ ]
+}

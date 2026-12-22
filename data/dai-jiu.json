@@ -1,0 +1,28 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "111", "juan_common": "81", "biography": "戴就傳"},
+ "passages": [
+  {"id": "dji-p01", "layer": "本文", "quote": "戴就字景成㑹稽上虞人也仕郡倉曹掾"},
+  {"id": "dji-p02", "layer": "本文", "quote": "揚州刺史歐陽參奏太守成公浮臧罪遣部從事薛安案倉庫簿領收就於錢塘縣獄"},
+  {"id": "dji-p03", "layer": "本文", "quote": "就語獄卒可熟燒斧勿令冷"},
+  {"id": "dji-p04", "layer": "本文", "quote": "肉焦毁墯地者掇而食之"},
+  {"id": "dji-p05", "layer": "本文", "quote": "何不益火而使滅絶"},
+  {"id": "dji-p06", "layer": "本文", "quote": "令臣謗其君子證其父"},
+  {"id": "dji-p07", "layer": "本文", "quote": "與羣鬼殺汝於亭中如䝉生全當手刃相裂安深竒其壯節即解械"},
+  {"id": "dji-p08", "layer": "本文", "quote": "太守劉寵舉就孝廉光祿主事病卒"},
+  {"id": "dji-p09", "layer": "本文", "quote": "太守剖符大臣當以死報國"}
+ ],
+ "events": [
+  {"id": "dji-e01", "person": "dai-jiu", "kind": "地方属吏", "office": "倉曹掾", "layer": "本文", "summary": "字は景成、㑹稽上虞の人。郡の倉曹掾。", "evidence": ["dji-p01"]},
+  {"id": "dji-e02", "person": "dai-jiu", "kind": "下獄", "layer": "本文", "summary": "太守の成公浮が臧罪で奏され、從事の薛安に拷問された。焼いた斧を腋に挟まされ「もっと熱くしろ」と言い、落ちた肉を拾って食べ、馬糞で燻されても死なず、爪に針を刺されても屈しなかった。", "participants": [{"role": "坐した者", "name": "太守成公浮", "person": "chenggong-fu"}, {"role": "詰問者", "name": "薛安", "person": "xue-an"}], "evidence": ["dji-p02", "dji-p03", "dji-p04", "dji-p05"]},
+  {"id": "dji-e03", "person": "dai-jiu", "kind": "問答", "layer": "本文", "summary": "「臣に君を謗らせ、子に父を証させるのか。死ねば天に訴え、鬼と亭でお前を殺す」と言い、安は壮節に感じて枷を解いた。浮は京師に還され免じられた。", "evidence": ["dji-p06", "dji-p07"], "links": [{"to": "dji-e02", "kind": "応答"}]},
+  {"id": "dji-e04", "person": "dai-jiu", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "太守の劉寵に孝廉に挙げられた。", "participants": [{"role": "推薦者", "name": "劉寵", "person": "liu-chong"}], "evidence": ["dji-p08"], "links": [{"to": "dji-e03", "kind": "作用"}, {"to": "dji-e05", "kind": "経路"}]},
+  {"id": "dji-e05", "person": "dai-jiu", "kind": "任命", "office": "光祿主事", "layer": "本文", "summary": "光祿主事となり、病死した。", "evidence": ["dji-p08"]}
+ ],
+ "notes": [
+  {"id": "dji-q01", "kind": "考察", "person": "dai-jiu", "persons": ["lu-xu", "liu-chong", "chenggong-fu"], "title": "太守は、無実だったのか", "detail": "戴就は「誣枉」と言うが、成公浮の罪が事実かどうかは書かれない。書かれるのは、郡の吏は太守を親のように守るもの、という感覚。陸續が尹興のために耐えたのと同じ型で、のちの故吏と主の結びつきにつながる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["dji-e03"], "evidence": ["dji-p09", "dji-p06"]}
+ ],
+ "surveys": [
+  {"person": "dai-jiu", "topic": "孝廉", "status": "記載あり", "note": "戴就伝を終わりまで読んだ。「太守劉寵舉就孝廉」。"}
+ ]
+}

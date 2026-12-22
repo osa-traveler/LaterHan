@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "陳翔傳"},
+ "passages": [
+  {"id": "cxg-p01", "layer": "本文", "quote": "陳翔字子麟汝南邵陵人也祖父珍司隸校尉"},
+  {"id": "cxg-p02", "layer": "本文", "quote": "察孝亷太尉周景辟舉髙第拜侍御史"},
+  {"id": "cxg-p03", "layer": "本文", "quote": "太尉周景辟舉髙第拜侍御史"},
+  {"id": "cxg-p04", "layer": "本文", "quote": "時正旦朝賀大將軍梁冀威儀不整翔奏冀恃貴不敬請收案罪時人竒之"},
+  {"id": "cxg-p05", "layer": "本文", "quote": "吳郡太守徐參在職貪穢並徴詣廷尉參中常侍璜之弟也由此威名大振"},
+  {"id": "cxg-p06", "layer": "本文", "quote": "補御史中丞坐黨事考黄門北寺獄以無驗見原卒于家"},
+  {"id": "cxg-p07", "layer": "本文", "quote": "太尉周景辟舉髙第拜侍御史時正旦朝賀大將軍梁冀威儀不整"}
+ ],
+ "events": [
+  {"id": "cxg-e01", "person": "chen-xiang", "kind": "出自", "layer": "本文", "summary": "字は子麟、汝南邵陵の人。祖父の珍は司隸校尉。", "evidence": ["cxg-p01"]},
+  {"id": "cxg-e02", "person": "chen-xiang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に察せられた。", "evidence": ["cxg-p02"], "links": [{"to": "cxg-e03", "kind": "経路"}]},
+  {"id": "cxg-e03", "person": "chen-xiang", "kind": "辟召", "office": "侍御史", "layer": "本文", "count_status": "1件", "summary": "太尉の周景に辟され、髙第で侍御史となった。", "participants": [{"role": "辟した者", "name": "周景", "person": "zhou-jing"}], "evidence": ["cxg-p03"]},
+  {"id": "cxg-e04", "person": "chen-xiang", "kind": "弾劾", "layer": "本文", "summary": "正月の朝賀で大將軍の梁冀の威儀が乱れたのを、罪に問うよう奏した。人は驚いた。", "participants": [{"role": "弾劾された者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["cxg-p04"]},
+  {"id": "cxg-e05", "person": "chen-xiang", "kind": "弾劾", "layer": "本文", "summary": "揚州刺史として、中常侍の徐璜の弟、吳郡太守の徐參らの貪りを奏し、廷尉に送らせた。", "participants": [{"role": "弾劾された者", "name": "徐參", "person": "xu-can"}], "evidence": ["cxg-p05"]},
+  {"id": "cxg-e06", "person": "chen-xiang", "kind": "下獄", "layer": "本文", "summary": "御史中丞のとき黨事に坐して北寺獄で調べられ、証拠なく許された。家で死んだ。", "evidence": ["cxg-p06"]}
+ ],
+ "notes": [
+  {"id": "cxg-q01", "kind": "未解決点", "person": "chen-xiang", "persons": ["zhou-jing", "liang-ji"], "title": "梁冀の弾劾と周景の辟の順", "detail": "伝は、太尉の周景に辟されて侍御史となり、梁冀を劾したと書く。だが周榮伝では、周景は梁冀の故吏で、冀の誅のあと延熹年間に司空、のち太尉となる。冀の生前に「太尉周景」が辟したとは読めない。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "本紀で周景の太尉の年を確かめる。", "date": "2026-12-23", "events": ["cxg-e03"], "evidence": ["cxg-p07"]}
+ ],
+ "surveys": [
+  {"person": "chen-xiang", "topic": "孝廉", "status": "記載あり", "note": "黨錮列傳の陳翔の項を終わりまで読んだ。「察孝亷太尉周景辟」。"}
+ ]
+}

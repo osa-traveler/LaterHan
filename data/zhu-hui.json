@@ -1,0 +1,53 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "73", "juan_common": "43", "biography": "朱暉傳（孫穆）"},
+ "passages": [
+  {"id": "zhh-p01", "layer": "本文", "quote": "朱暉字文季南陽宛人也家世衣冠暉早孤有氣決"},
+  {"id": "zhh-p02", "layer": "本文", "quote": "暉拔劒前曰財物皆可取耳諸母衣不可得今日朱暉死日也賊見其小壯其志笑曰童子内刀"},
+  {"id": "zhh-p03", "layer": "本文", "quote": "初光武與暉父岑俱學長安有舊故"},
+  {"id": "zhh-p04", "layer": "本文", "quote": "乃召暉拜為郎暉尋以病去卒業於太學"},
+  {"id": "zhh-p05", "layer": "本文", "quote": "新陽侯隂就慕暉賢自往候之暉避不見"},
+  {"id": "zhh-p06", "layer": "本文", "quote": "就聞歎曰志士也勿奪其節"},
+  {"id": "zhh-p07", "layer": "本文", "quote": "太守阮況嘗欲市暉婢暉不從及況卒暉乃厚贈送其家人"},
+  {"id": "zhh-p08", "layer": "本文", "quote": "誠恐以財貨汚君今而相送眀吾非有愛也"},
+  {"id": "zhh-p09", "layer": "本文", "quote": "驃騎將軍東平王蒼聞而辟之甚禮敬焉"},
+  {"id": "zhh-p10", "layer": "本文", "quote": "暉望見少府主簿持璧即往紿之"},
+  {"id": "zhh-p11", "layer": "本文", "quote": "就曰朱掾義士勿復求"},
+  {"id": "zhh-p12", "layer": "本文", "quote": "再遷臨淮太守"},
+  {"id": "zhh-p13", "layer": "本文", "quote": "曰彊直自遂南陽朱季吏畏其威人懷其惠數年坐法免"},
+  {"id": "zhh-p14", "layer": "本文", "quote": "初暉同縣張堪素有名稱"},
+  {"id": "zhh-p15", "layer": "本文", "quote": "乃把暉臂曰欲以妻子託朱生"},
+  {"id": "zhh-p16", "layer": "本文", "quote": "堪卒暉聞其妻子貧困乃自往候視厚賑贍之"},
+  {"id": "zhh-p17", "layer": "本文", "quote": "堪嘗有知己之言吾以信於心也"},
+  {"id": "zhh-p18", "layer": "本文", "quote": "及司徒桓虞爲南陽太守召暉子駢為吏暉辭駢而薦友虞歎息遂召之"},
+  {"id": "zhh-p19", "layer": "本文", "quote": "元和中肅宗巡狩召南陽太守問暉起居召拜為尚書僕射"},
+  {"id": "zhh-p20", "layer": "本文", "quote": "今均輸之法與賈販無異鹽利歸官則下人窮怨"},
+  {"id": "zhh-p21", "layer": "本文", "quote": "帝卒以林等言為然得暉重議因發怒切責諸尚書暉等皆自繋獄"},
+  {"id": "zhh-p22", "layer": "本文", "quote": "暉曰行年八十䝉恩得在機宻當以死報"},
+  {"id": "zhh-p23", "layer": "本文", "quote": "帝意解寢其事"},
+  {"id": "zhh-p24", "layer": "本文", "quote": "後遷為尚書令"},
+  {"id": "zhh-p25", "layer": "本文", "quote": "和帝即位竇憲北征匈奴暉復上疏諫頃之病卒"},
+  {"id": "zhh-p26", "layer": "本文", "quote": "子頡修儒術安帝時至陳相頡子穆"}
+ ],
+ "events": [
+  {"id": "zhh-e01", "person": "zhu-hui", "kind": "出自", "layer": "本文", "summary": "字は文季、南陽宛の人。早く父を失い、気概があった。", "evidence": ["zhh-p01"]},
+  {"id": "zhh-e02", "person": "zhu-hui", "kind": "逸話", "layer": "本文", "summary": "十三歳のとき、女たちの衣を奪う賊に剣を抜き「財は取れ、母たちの衣は渡せない。今日は朱暉の死ぬ日だ」と言った。賊は笑って去った。", "evidence": ["zhh-p02"]},
+  {"id": "zhh-e03", "person": "zhu-hui", "kind": "恩蔭", "office": "郎", "layer": "本文", "summary": "父の岑と光武が長安で同学だった縁で郎に召された。病で去り、太學に学んだ。", "participants": [{"role": "召した者", "name": "光武", "person": "guangwu-di"}], "evidence": ["zhh-p03", "zhh-p04"]},
+  {"id": "zhh-e04", "person": "zhu-hui", "kind": "謝絶", "layer": "本文", "summary": "外戚の隂就が自ら訪ね、礼物を贈ったが、門を閉ざして会わなかった。就は「志士だ」と歎じた。", "participants": [{"role": "評価者", "name": "隂就", "person": "yin-jiu"}], "evidence": ["zhh-p05", "zhh-p06"]},
+  {"id": "zhh-e05", "person": "zhu-hui", "kind": "行状", "layer": "本文", "summary": "太守の阮況に婢を求められて断り、況の死後に手厚く贈った。「前に断ったのは、財で君を汚すのを恐れたから」と言った。", "participants": [{"role": "求めた者", "name": "阮況", "person": "ruan-kuang"}], "evidence": ["zhh-p07", "zhh-p08"]},
+  {"id": "zhh-e06", "person": "zhu-hui", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "驃騎將軍の東平王蒼に辟された。正旦の朝賀で、隂就の吏が璧を渡さないと、だまし取って蒼に渡した。帝も壮とした。", "participants": [{"role": "辟した者", "name": "東平王蒼", "person": "liu-cang"}], "evidence": ["zhh-p09", "zhh-p10", "zhh-p11"], "links": [{"to": "zhh-e04", "kind": "作用"}]},
+  {"id": "zhh-e07", "person": "zhu-hui", "kind": "治績", "office": "臨淮太守", "layer": "本文", "summary": "臨淮太守。吏民は畏れ愛し「彊直自ら遂ぐ南陽の朱季」と歌った。上に忌まれて免じられた。", "evidence": ["zhh-p12", "zhh-p13"]},
+  {"id": "zhh-e08", "person": "zhu-hui", "kind": "交友", "layer": "本文", "summary": "同縣の張堪に、太學で臂を取られて「妻子を託したい」と言われ、返事をしなかった。堪の死後、貧しい妻子を助け「知己の言を心で信じていた」と言った。", "participants": [{"role": "頼んだ者", "name": "張堪", "person": "zhang-kan-yy"}], "evidence": ["zhh-p14", "zhh-p15", "zhh-p16", "zhh-p17"]},
+  {"id": "zhh-e09", "person": "zhu-hui", "kind": "人物の推薦", "layer": "本文", "summary": "桓虞が息子の駢を吏に召すと、辞して、死んだ友の陳揖の遺児の友を薦めた。", "participants": [{"role": "推薦先", "name": "桓虞", "person": "huan-yu-st"}], "evidence": ["zhh-p18"]},
+  {"id": "zhh-e10", "person": "zhu-hui", "kind": "任命", "office": "尚書僕射", "layer": "本文", "summary": "元和中、肅宗に起居を問われて尚書僕射。", "participants": [{"role": "召した者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["zhh-p19"]},
+  {"id": "zhh-e11", "person": "zhu-hui", "kind": "議", "layer": "本文", "summary": "張林の均輸・塩の専売に反対し、「食禄の家は百姓と利を争わない」と奏した。帝が怒って尚書たちを責めると、自ら獄に繋がれた。", "participants": [{"role": "怒った帝", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhh-p20", "zhh-p21"], "links": [{"to": "zhh-e10", "kind": "作用"}]},
+  {"id": "zhh-e12", "person": "zhu-hui", "kind": "応答", "office": "尚書令", "layer": "本文", "summary": "三日で出され、議に署せよと迫られたが「機密にある八十の身、死をもって報いる」と口を閉ざした。帝は解け、尚書令に遷した。", "evidence": ["zhh-p22", "zhh-p23", "zhh-p24"], "links": [{"to": "zhh-e11", "kind": "応答"}]},
+  {"id": "zhh-e13", "person": "zhu-hui", "kind": "死", "layer": "本文", "summary": "和帝のとき、竇憲の北征を諫め、まもなく病死した。", "evidence": ["zhh-p25"]}
+ ],
+ "notes": [
+  {"id": "zhh-q01", "kind": "考察", "person": "zhu-hui", "persons": ["zhang-kan-yy", "zhu-mu"], "title": "託された言葉を守る家", "detail": "朱暉は友の妻子を、返事をしなかった約束のために養った。孫の朱穆は絶交論を書いて交わりの薄さを嘆く。祖父の話は、その背景として読める。張堪の側の伝には、この託しは書かれない。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["zhh-p17", "zhh-p26"]}
+ ],
+ "surveys": [
+  {"person": "zhu-hui", "topic": "孝廉", "status": "記載なし", "note": "朱暉傳を、孫の穆の前まで読んだ。父の縁で郎。孝廉の記事は無い。"}
+ ]
+}

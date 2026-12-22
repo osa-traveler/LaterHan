@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "75", "juan_common": "45", "biography": "周榮傳（孫景）"},
+ "passages": [
+  {"id": "zrg-p01", "layer": "本文", "quote": "周榮字平孫廬江舒人也肅宗時舉明經"},
+  {"id": "zrg-p02", "layer": "本文", "quote": "辟司徒袁安府安數與論議甚器之及安舉奏竇景及與竇憲爭立北單于事皆榮所具草"},
+  {"id": "zrg-p03", "layer": "本文", "quote": "竇氏悍士刺客滿城中謹備之矣"},
+  {"id": "zrg-p04", "layer": "本文", "quote": "冀以區區腐身覺悟朝廷"},
+  {"id": "zrg-p05", "layer": "本文", "quote": "及竇氏敗榮由此顯名自郾令擢為尚書令"},
+  {"id": "zrg-p06", "layer": "本文", "quote": "坐法當下獄和帝思榮忠節左轉共令歲餘復以為山陽太守"},
+  {"id": "zrg-p07", "layer": "本文", "quote": "除子男興為郎中"},
+  {"id": "zrg-p08", "layer": "本文", "quote": "尚書陳忠上疏薦興曰"}
+ ],
+ "events": [
+  {"id": "zrg-e01", "person": "zhou-rong", "kind": "推薦", "category": "明經", "layer": "本文", "count_status": "1件", "summary": "字は平孫、廬江舒の人。肅宗の時、明經に挙げられた。", "evidence": ["zrg-p01"]},
+  {"id": "zrg-e02", "person": "zhou-rong", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司徒の袁安の府に辟され、重んじられた。竇景・竇憲を論じる奏は、みな榮が草した。", "participants": [{"role": "辟した者", "name": "袁安", "person": "yuan-an"}], "evidence": ["zrg-p02"]},
+  {"id": "zrg-e03", "person": "zhou-rong", "kind": "危難", "layer": "本文", "summary": "竇氏の客の徐齮に、刺客が満ちていると脅されたが「害されても甘んじる」と言い、妻子に、死んでも葬るな、屍で朝廷を悟らせると命じた。", "evidence": ["zrg-p03", "zrg-p04"], "links": [{"to": "zrg-e02", "kind": "作用"}]},
+  {"id": "zrg-e04", "person": "zhou-rong", "kind": "昇進", "office": "尚書令", "layer": "本文", "summary": "竇氏が敗れて名を知られ、郾令から尚書令に擢でられた。", "evidence": ["zrg-p05"], "links": [{"to": "zrg-e03", "kind": "応答"}]},
+  {"id": "zrg-e05", "person": "zhou-rong", "kind": "任命", "office": "潁川太守・共令・山陽太守", "layer": "本文", "summary": "潁川太守のとき法に触れたが、和帝が忠節を思って共令に左轉とした。山陽太守となり、家で死んだ。", "participants": [{"role": "救済者", "name": "和帝", "person": "he-di"}], "evidence": ["zrg-p06"]}
+ ],
+ "relations": [
+  {"id": "zrg-r01", "person": "zhou-rong", "kind": "子", "other": "zhou-xing-lj", "layer": "本文", "note": "興が子。", "evidence": ["zrg-p07"]}
+ ],
+ "notes": [
+  {"id": "zrg-q01", "kind": "考察", "person": "zhou-rong", "persons": ["zhou-jing", "chen-zhong"], "title": "廬江の周氏のはじまり", "detail": "孫の周景は太尉、その子の忠も太尉となる。陳忠は、子の周興を「公文の書ける郎が少ない」と尚書郎に薦めた。三国の周瑜を出す廬江舒の周氏の、伝の上での初代にあたる（周瑜の名は、この伝には出ない）。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["zrg-p08"]}
+ ],
+ "surveys": [
+  {"person": "zhou-rong", "topic": "孝廉", "status": "記載なし", "note": "周榮傳を、孫の景、その子の忠まで読んだ。明經に挙げられた。孝廉の記事は無い。"}
+ ]
+}

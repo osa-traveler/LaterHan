@@ -546,6 +546,20 @@ class DatabaseTest(unittest.TestCase):
         # 蔡邕伝の「楊球」と本伝の「陽球」は同じ人物
         self.assertEqual(q("SELECT id FROM persons WHERE name IN ('陽球', '楊球')"), ["yang-qiu"])
 
+    def test_empresses_officials_and_plain_people(self):
+        q = lambda sql, *a: [r[0] for r in self.con.execute(sql, a)]
+        # 名の同じ別人を分ける
+        for name, ids in (("王渙", {"wang-huan", "wang-huan-kc"}), ("陳重", {"chen-zhong-jg"})):
+            self.assertEqual({i for i, n in self.con.execute("SELECT id, name FROM persons") if n.startswith(name)}, ids)
+        # 寒朗は二度挙げられた。回数を一度にまとめない
+        self.assertEqual(len(q("SELECT id FROM events WHERE person_id = 'han-lang' AND kind = '推薦' AND category = '孝廉'")), 2)
+        # 孝廉に挙げられて就かなかった人
+        for person in ("zhou-xie-yz", "xiang-xu", "liu-yi"):
+            self.assertIn("辞退", q("SELECT kind FROM events WHERE person_id = ?", person), person)
+        # 皇后と列女と宦者の養子は対象外
+        for person in ("yin-lihua", "ma-huanghou", "cao-e", "ma-lun", "wang-ji"):
+            self.assertEqual(q("SELECT status FROM surveys WHERE person_id = ?", person), ["該当なし"], person)
+
     def test_note_at_end_of_biography_belongs_to_it(self):
         # 伝の末の字に付く注は、次の伝の見出しの位置と重なるが、前の伝のもの
         p = {"id": "x", "layer": "注", "quote": "君公明易為郎"}

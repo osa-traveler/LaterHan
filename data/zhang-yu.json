@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "74", "juan_common": "44", "biography": "張禹傳"},
+ "passages": [
+  {"id": "zyu-p01", "layer": "本文", "quote": "張禹字伯達趙國襄國人也祖父况族姊為皇祖考夫人"},
+  {"id": "zyu-p02", "layer": "本文", "quote": "㑹赤眉攻關城況戰殁"},
+  {"id": "zyu-p03", "layer": "本文", "quote": "父卒汲吏人賻送前後數百萬悉無所受又以田宅推與伯父"},
+  {"id": "zyu-p04", "layer": "本文", "quote": "永平八年舉孝亷稍遷建初中拜揚州刺史"},
+  {"id": "zyu-p05", "layer": "本文", "quote": "建初中拜揚州刺史"},
+  {"id": "zyu-p06", "layer": "本文", "quote": "子胥如有靈知吾志在理察枉訟豈危我哉遂鼓楫而過"},
+  {"id": "zyu-p07", "layer": "本文", "quote": "禹為開水門通引灌溉遂成孰田数百頃"},
+  {"id": "zyu-p08", "layer": "本文", "quote": "鄰郡貧者歸之千餘户"},
+  {"id": "zyu-p09", "layer": "本文", "quote": "永元六年入為大司農拜太尉"},
+  {"id": "zyu-p10", "layer": "本文", "quote": "延平元年遷為太傅録尚書事鄧太后以殤帝初育欲令重臣居禁内乃詔禹舍宫中"},
+  {"id": "zyu-p11", "layer": "本文", "quote": "永初元年以定策功封安鄉侯"},
+  {"id": "zyu-p12", "layer": "本文", "quote": "其秋以宼賊水雨策免防勤而禹不自安上書乞骸骨更拜太尉"},
+  {"id": "zyu-p13", "layer": "本文", "quote": "禹與司徒夏勤司空張敏俱上表言"},
+  {"id": "zyu-p14", "layer": "本文", "quote": "比三上固爭乃還宫"},
+  {"id": "zyu-p15", "layer": "本文", "quote": "求入三歲租税以助郡國稟假詔許之五年以隂陽不和策免七年卒于家"}
+ ],
+ "events": [
+  {"id": "zyu-e01", "person": "zhang-yu", "kind": "出自", "layer": "本文", "summary": "字は伯達、趙國襄國の人。祖父の况は光武の父方の縁者で、關を守って戦死した。", "evidence": ["zyu-p01", "zyu-p02"]},
+  {"id": "zyu-e02", "person": "zhang-yu", "kind": "行状", "layer": "本文", "summary": "父の死に、汲の吏民の贈る数百万を受けず、田宅を伯父に譲った。", "evidence": ["zyu-p03"]},
+  {"id": "zyu-e03", "person": "zhang-yu", "kind": "推薦", "category": "孝廉", "date_original": "永平八年", "layer": "本文", "count_status": "1件", "summary": "永平八年、孝廉に挙げられた。", "evidence": ["zyu-p04"], "links": [{"to": "zyu-e04", "kind": "経路"}]},
+  {"id": "zyu-e04", "person": "zhang-yu", "kind": "任命", "office": "揚州刺史", "layer": "本文", "summary": "建初中に揚州刺史。子胥の神を恐れる民をよそに江を渡り、奥の地まで回って囚徒を調べた。", "evidence": ["zyu-p05", "zyu-p06"]},
+  {"id": "zyu-e05", "person": "zhang-yu", "kind": "治績", "office": "下邳相", "layer": "本文", "summary": "下邳相として蒲陽坡の水門を開き、数百頃を熟田とした。隣郡の貧しい者千余戸が移ってきた。", "evidence": ["zyu-p07", "zyu-p08"]},
+  {"id": "zyu-e06", "person": "zhang-yu", "kind": "昇進", "office": "大司農・太尉・太傅", "date_original": "永元六年", "layer": "本文", "summary": "永元六年に大司農、太尉。延平元年に太傅となり、鄧太后は幼い帝のため、宮中に住まわせた。", "participants": [{"role": "用いた者", "name": "鄧太后", "person": "deng-taihou"}, {"role": "時の帝", "name": "殤帝", "person": "shang-di"}], "evidence": ["zyu-p09", "zyu-p10"]},
+  {"id": "zyu-e07", "person": "zhang-yu", "kind": "封爵", "office": "太尉", "date_original": "永初元年", "layer": "本文", "summary": "安帝を立てた功で安鄉侯。徐防と尹勤が水雨と賊のことで免じられると、自分も辞し、改めて太尉となった。", "evidence": ["zyu-p11", "zyu-p12"], "links": [{"to": "zyu-e06", "kind": "作用"}]},
+  {"id": "zyu-e08", "person": "zhang-yu", "kind": "上言", "layer": "本文", "summary": "鄧太后が母の病の家に連日泊まるのを、夏勤・張敏と諫め、三度争って宮に還らせた。", "participants": [{"role": "共同者", "name": "張敏", "person": "zhang-min"}], "evidence": ["zyu-p13", "zyu-p14"]},
+  {"id": "zyu-e09", "person": "zhang-yu", "kind": "死", "date_original": "七年", "date_reading": {"era": "永初", "year": 7, "certainty": "文脈", "reason": "前の「永初元年」に続く年の数え。"}, "layer": "本文", "summary": "凶年に租税三年分を先に入れて郡国を助けた。永初五年に免じられ、七年に死んだ。", "evidence": ["zyu-p15"]}
+ ],
+ "surveys": [
+  {"person": "zhang-yu", "topic": "孝廉", "status": "記載あり", "note": "張禹伝を終わりまで読んだ。「永平八年舉孝亷稍遷」。"}
+ ]
+}

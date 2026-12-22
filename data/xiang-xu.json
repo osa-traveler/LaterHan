@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "111", "juan_common": "81", "biography": "向栩傳"},
+ "passages": [
+  {"id": "xxu-p01", "layer": "本文", "quote": "向栩字甫興河内朝歌人向長之後也"},
+  {"id": "xxu-p02", "layer": "本文", "quote": "好被髪著絳綃頭常於竈北坐板床上如是積久板乃有膝踝足指之處不好語言而喜長嘯"},
+  {"id": "xxu-p03", "layer": "本文", "quote": "有弟子名為顔淵子貢季路冉有之輩或騎驢入市乞匄於人或悉邀諸乞兒俱歸止宿"},
+  {"id": "xxu-p04", "layer": "本文", "quote": "郡禮請辟舉孝廉賢良方正有道公府辟皆不到"},
+  {"id": "xxu-p05", "layer": "本文", "quote": "又與彭城姜肱京兆韋著並徵栩不應"},
+  {"id": "xxu-p06", "layer": "本文", "quote": "後特徵到拜趙相"},
+  {"id": "xxu-p07", "layer": "本文", "quote": "栩更乘鮮車御良馬世疑其始偽及到官畧不視文書舎中生蒿萊"},
+  {"id": "xxu-p08", "layer": "本文", "quote": "徵拜侍中毎朝廷大事侃然正色百官憚之"},
+  {"id": "xxu-p09", "layer": "本文", "quote": "會張角作亂栩上便宜頗譏刺左右不欲國家興兵但遣將於河上北向讀孝經賊自當消滅"},
+  {"id": "xxu-p10", "layer": "本文", "quote": "中常侍張讓讒栩不欲令國家命將出師疑與角同心欲為内應收送黄門北寺獄殺之"},
+  {"id": "xxu-p11", "layer": "本文", "quote": "頗譏刺左右不欲國家興兵"},
+  {"id": "xxu-p12", "layer": "本文", "quote": "但遣將於河上北向讀孝經賊自當消滅"}
+ ],
+ "events": [
+  {"id": "xxu-e01", "person": "xiang-xu", "kind": "行状", "layer": "本文", "summary": "字は甫興、河内朝歌の人。向長の後裔。老子を読み、髪を乱して赤い絹の頭巾を着け、竈の北の板の牀に座り続け、板に膝と足指の跡がついた。長嘯を好んだ。", "evidence": ["xxu-p01", "xxu-p02"]},
+  {"id": "xxu-e02", "person": "xiang-xu", "kind": "逸話", "layer": "本文", "summary": "弟子に顔淵・子貢・季路・冉有の名があった。驢に乗って市で乞い、乞食を連れ帰って酒食をふるまった。", "evidence": ["xxu-p03"]},
+  {"id": "xxu-e03", "person": "xiang-xu", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉、賢良方正、有道に挙げられた。", "evidence": ["xxu-p04"]},
+  {"id": "xxu-e04", "person": "xiang-xu", "kind": "辞退", "layer": "本文", "summary": "どれにも行かなかった。", "evidence": ["xxu-p04"], "links": [{"to": "xxu-e03", "kind": "応答"}]},
+  {"id": "xxu-e05", "person": "xiang-xu", "kind": "徴召", "layer": "本文", "count_status": "1件", "summary": "姜肱・韋著とともに徴されて応じなかった。", "participants": [{"role": "ともに徴された者", "name": "姜肱", "person": "jiang-gong"}, {"role": "ともに徴された者", "name": "韋著", "person": "wei-zhu"}], "evidence": ["xxu-p05"]},
+  {"id": "xxu-e06", "person": "xiang-xu", "kind": "任命", "office": "趙相", "layer": "本文", "summary": "のち特に徴されて趙相となった。質素だろうと思われたが、新しい車と良馬で赴き、偽りを疑われた。文書を見ず、舎に草が生えた。", "evidence": ["xxu-p06", "xxu-p07"]},
+  {"id": "xxu-e07", "person": "xiang-xu", "kind": "任命", "office": "侍中", "layer": "本文", "summary": "侍中となり、朝廷で正色して百官に憚られた。", "evidence": ["xxu-p08"], "links": [{"to": "xxu-e06", "kind": "作用"}]},
+  {"id": "xxu-e08", "person": "xiang-xu", "kind": "上書", "layer": "本文", "summary": "張角の乱に、兵を起こさず、河のほとりで北に向かって孝經を読めば賊は自ら消えると上した。左右（宦官）も譏った。", "participants": [{"role": "敵", "name": "張角", "person": "zhang-jue"}], "evidence": ["xxu-p09"], "links": [{"to": "xxu-e07", "kind": "作用"}]},
+  {"id": "xxu-e09", "person": "xiang-xu", "kind": "死", "layer": "本文", "summary": "張讓に、張角と内応すると讒られ、黄門北寺獄で殺された。", "participants": [{"role": "譖った者", "name": "張讓", "person": "zhang-rang"}], "evidence": ["xxu-p10"], "links": [{"to": "xxu-e08", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "xxu-q01", "kind": "考察", "person": "xiang-xu", "persons": ["zhang-rang", "zhang-jue"], "title": "孝經で賊を退ける", "detail": "笑い話として読まれるが、同じ上書で宦官を譏っており、殺された理由はそちらにある。蓋勳伝でも、宋梟が涼州の乱に、家ごとに孝經を習わせよと言っている。孝を治めの根とする考えの、極まったかたち。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["xxu-e08"], "evidence": ["xxu-p11", "xxu-p12"]}
+ ],
+ "surveys": [
+  {"person": "xiang-xu", "topic": "孝廉", "status": "記載あり", "note": "向栩伝を終わりまで読んだ。「舉孝廉賢良方正有道公府辟皆不到」。"}
+ ]
+}

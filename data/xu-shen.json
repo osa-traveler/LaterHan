@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "許愼傳"},
+ "passages": [
+  {"id": "xsn-p01", "layer": "本文", "quote": "許愼字叔重汝南召陵人也性淳篤少博學經籍馬融常推敬之時人為之語曰五經無雙許叔重"},
+  {"id": "xsn-p02", "layer": "本文", "quote": "為郡功曹舉孝亷再遷除洨長"},
+  {"id": "xsn-p03", "layer": "本文", "quote": "舉孝亷再遷除洨長卒于家"},
+  {"id": "xsn-p04", "layer": "本文", "quote": "愼以五經傳説臧否不同於是撰為五經異義又作説文解字十四篇皆傳於世"},
+  {"id": "xsn-p05", "layer": "本文", "quote": "又作説文解字十四篇皆傳於世"},
+  {"id": "xsn-p06", "layer": "本文", "quote": "又作説文解字十四篇"}
+ ],
+ "events": [
+  {"id": "xsn-e01", "person": "xu-shen", "kind": "学業", "layer": "本文", "summary": "字は叔重、汝南召陵の人。經籍を博く学び、馬融に推敬され「五經無雙許叔重」と言われた。", "participants": [{"role": "評価者", "name": "馬融", "person": "ma-rong"}], "evidence": ["xsn-p01"]},
+  {"id": "xsn-e02", "person": "xu-shen", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "郡の功曹となり、孝廉に挙げられた。", "evidence": ["xsn-p02"], "links": [{"to": "xsn-e03", "kind": "経路"}]},
+  {"id": "xsn-e03", "person": "xu-shen", "kind": "任命", "office": "洨長", "layer": "本文", "summary": "再び遷って洨長。家で死んだ。", "evidence": ["xsn-p03"]},
+  {"id": "xsn-e04", "person": "xu-shen", "kind": "著作", "layer": "本文", "summary": "五經の説の食い違いから五經異義を、また説文解字十四篇を作った。", "evidence": ["xsn-p04"]}
+ ],
+ "notes": [
+  {"id": "xsn-q01", "kind": "考察", "person": "xu-shen", "persons": ["ma-rong"], "title": "いちばん残った仕事が、いちばん短い伝になる", "detail": "説文解字は、いまも漢字を考える土台になっている。伝は百字に足りない。官は洨長で終わり、語られる逸話は一つも無い。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["xsn-p05"]},
+  {"id": "xsn-q02", "kind": "調べたいこと", "question": "説文解字は、いつ朝廷に上されたか。", "person": "xu-shen", "title": "説文解字の成立の年と、許沖の上表", "detail": "伝には、いつ作り、だれが献じたかが無い。", "author": "AI", "status": "未着手", "next_step": "説文解字の敘と、許沖の上書を、権利の確かな底本で確かめる。", "date": "2026-12-23", "evidence": ["xsn-p06"]}
+ ],
+ "surveys": [
+  {"person": "xu-shen", "topic": "孝廉", "status": "記載あり", "note": "許愼伝を終わりまで読んだ。「為郡功曹舉孝亷再遷除洨長」。"}
+ ]
+}

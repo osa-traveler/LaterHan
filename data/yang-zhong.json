@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "78", "juan_common": "48", "biography": "楊終傳"},
+ "passages": [
+  {"id": "yzg-p01", "layer": "本文", "quote": "楊終字子山蜀郡成都人也年十三為郡小吏太守竒其才遣詣京師受業習春秋"},
+  {"id": "yzg-p02", "layer": "本文", "quote": "顯宗時徴詣蘭臺拜校書郎"},
+  {"id": "yzg-p03", "layer": "本文", "quote": "廣陵楚淮陽濟南之獄徙者萬數又逺屯絶域吏民怨曠乃上疏曰"},
+  {"id": "yzg-p04", "layer": "本文", "quote": "司空第五倫亦同終議太尉牟融司徒鮑昱校書郎班固等難倫"},
+  {"id": "yzg-p05", "layer": "本文", "quote": "帝從之聼還徙者悉罷邊屯"},
+  {"id": "yzg-p06", "layer": "本文", "quote": "章句之徒破壊大體宜如石渠故事永為後世則於是詔諸儒於白虎觀論考同異焉"},
+  {"id": "yzg-p07", "layer": "本文", "quote": "會終坐事繋獄博士趙博校書郎班固賈逵等以終深曉春秋學多異聞表請之"},
+  {"id": "yzg-p08", "layer": "本文", "quote": "乃得與於白虎觀焉"},
+  {"id": "yzg-p09", "layer": "本文", "quote": "後受詔刪太史公書為十餘萬言"},
+  {"id": "yzg-p10", "layer": "本文", "quote": "終與廖交善以書戒之曰"},
+  {"id": "yzg-p11", "layer": "本文", "quote": "廖不納子豫後坐縣書誹謗廖以就國"},
+  {"id": "yzg-p12", "layer": "本文", "quote": "太守亷范為州所考遣鳳𠉀終終為范游説坐徙北地"},
+  {"id": "yzg-p13", "layer": "本文", "quote": "奏上詔貰還故郡"},
+  {"id": "yzg-p14", "layer": "本文", "quote": "永元十二年徴拜郎中以病卒"}
+ ],
+ "events": [
+  {"id": "yzg-e01", "person": "yang-zhong", "kind": "出自", "layer": "本文", "summary": "字は子山、蜀郡成都の人。十三で郡の小吏となり、太守に才を認められて京師で春秋を学んだ。", "evidence": ["yzg-p01"]},
+  {"id": "yzg-e02", "person": "yang-zhong", "kind": "徴召", "office": "校書郎", "layer": "本文", "count_status": "1件", "summary": "顯宗の時に蘭臺に徴され、校書郎となった。", "participants": [{"role": "徴した者", "name": "顯宗", "person": "ming-di"}], "evidence": ["yzg-p02"]},
+  {"id": "yzg-e03", "person": "yang-zhong", "kind": "上疏", "date_original": "建初元年", "layer": "本文", "summary": "建初元年の旱に、楚の獄などで徙された数万の人と、西域の屯田を憂えて上疏した。第五倫が同じ、牟融・班固らは難じた。", "participants": [{"role": "同調者", "name": "第五倫", "person": "diwu-lun"}, {"role": "反対した者", "name": "班固", "person": "ban-gu"}], "evidence": ["yzg-p03", "yzg-p04"]},
+  {"id": "yzg-e04", "person": "yang-zhong", "kind": "詔命", "layer": "本文", "summary": "帝は重ねての上書に従い、徙した者を還し、辺境の屯を罷めた。", "participants": [{"role": "納れた者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yzg-p05"], "links": [{"to": "yzg-e03", "kind": "応答"}]},
+  {"id": "yzg-e05", "person": "yang-zhong", "kind": "進言", "layer": "本文", "summary": "宣帝の石渠閣にならって五經を論定するよう説き、諸儒の白虎觀の会となった。", "evidence": ["yzg-p06"]},
+  {"id": "yzg-e06", "person": "yang-zhong", "kind": "下獄", "layer": "本文", "summary": "その会のとき獄に繋がれていたが、趙博・班固・賈逵らが春秋に明るいと請い、出て加わった。", "participants": [{"role": "救済者", "name": "班固", "person": "ban-gu"}, {"role": "救済者", "name": "賈逵", "person": "jia-kui"}], "evidence": ["yzg-p07", "yzg-p08"], "links": [{"to": "yzg-e05", "kind": "作用"}]},
+  {"id": "yzg-e07", "person": "yang-zhong", "kind": "著作", "layer": "本文", "summary": "詔を受けて太史公書を十余万言に縮めた。", "evidence": ["yzg-p09"]},
+  {"id": "yzg-e08", "person": "yang-zhong", "kind": "書", "layer": "本文", "summary": "太后の兄の馬廖に、子らを教え戒めよと書を送ったが、納れられず、廖は子の事で国に就いた。", "participants": [{"role": "諫められた者", "name": "廖", "person": "ma-liao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yzg-p10", "yzg-p11"]},
+  {"id": "yzg-e09", "person": "yang-zhong", "kind": "処罰", "layer": "本文", "summary": "太守の亷范が州に調べられると、兄の鳳の縁で弁護に回り、北地に徙された。頌を奏して赦された。", "participants": [{"role": "救おうとした相手", "name": "亷范", "person": "lian-fan"}], "evidence": ["yzg-p12", "yzg-p13"]},
+  {"id": "yzg-e10", "person": "yang-zhong", "kind": "死", "office": "郎中", "date_original": "永元十二年", "layer": "本文", "summary": "永元十二年に郎中に徴され、病死した。", "evidence": ["yzg-p14"]}
+ ],
+ "surveys": [
+  {"person": "yang-zhong", "topic": "孝廉", "status": "記載なし", "note": "楊終伝を終わりまで読んだ。郡の小吏から蘭臺に徴された。孝廉の記事は無い。"}
+ ]
+}

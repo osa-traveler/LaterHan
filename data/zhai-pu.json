@@ -1,0 +1,36 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "78", "juan_common": "48", "biography": "翟酺傳"},
+ "passages": [
+  {"id": "zpu-p01", "layer": "本文", "quote": "翟酺字子超廣漢雒人也四世傳詩酺好老子尤善圖緯天文歴算"},
+  {"id": "zpu-p02", "layer": "本文", "quote": "以報舅讐當徙日南亡於長安為卜相工後牧羊涼州遇赦還"},
+  {"id": "zpu-p03", "layer": "本文", "quote": "恐其先用乃往𠉀懿既坐言無所及唯涕泣流連"},
+  {"id": "zpu-p04", "layer": "本文", "quote": "懿憂懼移病不試由是酺對第一拜尚書"},
+  {"id": "zpu-p05", "layer": "本文", "quote": "元舅耿寳及皇后兄弟閻顯等並用威權酺上疏諫曰"},
+  {"id": "zpu-p06", "layer": "本文", "quote": "書奏不省而外戚寵臣咸畏惡之"},
+  {"id": "zpu-p07", "layer": "本文", "quote": "延光三年出為酒泉太守"},
+  {"id": "zpu-p08", "layer": "本文", "quote": "酺赴擊斬首九百級羌衆幾盡威名大震"},
+  {"id": "zpu-p09", "layer": "本文", "quote": "權貴共誣酺及尚書令高堂芝等交通屬託坐减死歸家"},
+  {"id": "zpu-p10", "layer": "本文", "quote": "云酺前與河南張楷等謀反"},
+  {"id": "zpu-p11", "layer": "本文", "quote": "及杜真等上書訟之事得明釋"},
+  {"id": "zpu-p12", "layer": "本文", "quote": "而頃者頽廢至為園採芻牧之處宜更脩繕誘進後學帝從之"},
+  {"id": "zpu-p13", "layer": "本文", "quote": "學者為酺立碑銘於學云"},
+  {"id": "zpu-p14", "layer": "本文", "quote": "酺免後遂起太學更開拓房室"},
+  {"id": "zpu-p15", "layer": "本文", "quote": "由是酺對第一拜尚書"}
+ ],
+ "events": [
+  {"id": "zpu-e01", "person": "zhai-pu", "kind": "出自", "layer": "本文", "summary": "字は子超、廣漢雒の人。代々詩を伝え、老子と圖緯・天文・暦算に長けた。", "evidence": ["zpu-p01"]},
+  {"id": "zpu-e02", "person": "zhai-pu", "kind": "亡命", "layer": "本文", "summary": "舅の仇を討って日南に徙されるところを逃げ、長安で占い師、涼州で羊飼いをし、赦にあって還った。", "evidence": ["zpu-p02"]},
+  {"id": "zpu-e03", "person": "zhai-pu", "kind": "試験", "office": "尚書", "layer": "本文", "summary": "尚書の欠員の試しで、競う孫懿を、圖書にことよせて「宦官に害される相だ」と涙を流して欺き、病と称させた。酺は対策第一で尚書となった。", "participants": [{"role": "退けられた者", "name": "懿", "person": "sun-yi-tsl", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zpu-p03", "zpu-p04"]},
+  {"id": "zpu-e04", "person": "zhai-pu", "kind": "上疏", "layer": "本文", "summary": "安帝が耿寳や閻顯らの外戚に権を与えるのを、竇氏・鄧氏の滅びを引いて諫めた。納れられなかった。", "participants": [{"role": "弾劾された者", "name": "耿寳", "person": "geng-bao"}, {"role": "弾劾された者", "name": "閻顯", "person": "yan-xian"}], "evidence": ["zpu-p05", "zpu-p06"], "links": [{"to": "zpu-e03", "kind": "作用"}]},
+  {"id": "zpu-e05", "person": "zhai-pu", "kind": "戦功", "office": "酒泉太守", "date_original": "延光三年", "layer": "本文", "summary": "延光三年、酒泉太守に出され、攻めて来た羌を斬って威名を上げた。", "evidence": ["zpu-p07", "zpu-p08"], "links": [{"to": "zpu-e04", "kind": "応答"}]},
+  {"id": "zpu-e06", "person": "zhai-pu", "kind": "誣告", "layer": "本文", "summary": "順帝のとき将作大匠として費用を省き、権貴に誣いられて家に帰った。張楷らと謀反したとの訴えは、杜真らが訟えて晴れた。", "participants": [{"role": "同坐", "name": "張楷", "person": "zhang-kai"}], "evidence": ["zpu-p09", "zpu-p10", "zpu-p11"]},
+  {"id": "zpu-e07", "person": "zhai-pu", "kind": "治績", "layer": "本文", "summary": "荒れて菜園や牧草地になっていた太學を建て直すよう上言し、房室が広がった。学者は碑を立てた。", "evidence": ["zpu-p12", "zpu-p13"]}
+ ],
+ "notes": [
+  {"id": "zpu-q01", "kind": "考察", "person": "zhai-pu", "persons": ["sun-yi-tsl"], "title": "後漢の太學の、第二の出発", "detail": "順帝のときの太學の拡張は、この人の上言による。のちに三万の太學生が清議の場になり、党錮へつながる。その人が、試しでは相手を騙して勝っている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zpu-e03"], "evidence": ["zpu-p14", "zpu-p15"]}
+ ],
+ "surveys": [
+  {"person": "zhai-pu", "topic": "孝廉", "status": "記載なし", "note": "翟酺伝を終わりまで読んだ。「仕郡徴拜議郎」。孝廉の記事は無い。"}
+ ]
+}

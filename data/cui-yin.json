@@ -1,0 +1,41 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "82", "juan_common": "52", "biography": "崔駰傳（子瑗孫實）"},
+ "passages": [
+  {"id": "cyi-p01", "layer": "本文", "quote": "崔駰字亭伯涿郡安平人也"},
+  {"id": "cyi-p02", "layer": "本文", "quote": "篆自以宗門受莽偽寵慚愧漢朝遂辭歸不仕"},
+  {"id": "cyi-p03", "layer": "本文", "quote": "毅生駰年十三能通詩易春秋博學有偉才"},
+  {"id": "cyi-p04", "layer": "本文", "quote": "少游太學與班固傅毅同時齊名"},
+  {"id": "cyi-p05", "layer": "本文", "quote": "駰上四廵頌以稱漢德"},
+  {"id": "cyi-p06", "layer": "本文", "quote": "帝曰公愛班固而忽崔駰此葉公之好龍也"},
+  {"id": "cyi-p07", "layer": "本文", "quote": "憲屣履迎門笑謂駰曰亭伯吾受詔交公公何得薄哉遂揖入為上客"},
+  {"id": "cyi-p08", "layer": "本文", "quote": "憲以重戚出内詔命駰獻書誡之曰"},
+  {"id": "cyi-p09", "layer": "本文", "quote": "外家二十保族全身四人而已"},
+  {"id": "cyi-p10", "layer": "本文", "quote": "及憲為車騎將軍辟駰為掾"},
+  {"id": "cyi-p11", "layer": "本文", "quote": "駰為主簿前後奏記數十指切長短"},
+  {"id": "cyi-p12", "layer": "本文", "quote": "憲不能容稍疏之因察駰高第出為長岑長駰自以逺去不得意遂不之官而歸"},
+  {"id": "cyi-p13", "layer": "本文", "quote": "永元四年卒於家所著詩賦銘頌書記表七依婚禮結言達㫖酒警合二十一篇"},
+  {"id": "cyi-p14", "layer": "本文", "quote": "篆生毅以疾隱身不仕毅生駰"},
+  {"id": "cyi-p15", "layer": "本文", "quote": "中子瑗瑗字子玉"}
+ ],
+ "events": [
+  {"id": "cyi-e01", "person": "cui-yin", "kind": "出自", "layer": "本文", "summary": "字は亭伯、涿郡安平の人。祖父の篆は王莽の大尹となり、二千余人の囚を出して、漢に恥じて仕えなかった。", "evidence": ["cyi-p01", "cyi-p02"]},
+  {"id": "cyi-e02", "person": "cui-yin", "kind": "学業", "layer": "本文", "summary": "十三で詩・易・春秋に通じ、太學で班固・傅毅と名を並べた。", "participants": [{"role": "同列", "name": "班固", "person": "ban-gu"}, {"role": "同列", "name": "傅毅", "person": "fu-yi"}], "evidence": ["cyi-p03", "cyi-p04"]},
+  {"id": "cyi-e03", "person": "cui-yin", "kind": "評価", "layer": "本文", "summary": "四廵頌を上し、肅宗が竇憲に「班固を愛して崔駰をゆるがせにするのは、葉公が龍を好むのと同じだ」と言った。", "evidence": ["cyi-p05", "cyi-p06"]},
+  {"id": "cyi-e04", "person": "cui-yin", "kind": "任用", "layer": "本文", "summary": "憲は履を引きずって門に迎え、上客とした。", "participants": [{"role": "用いた者", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cyi-p07"], "links": [{"to": "cyi-e03", "kind": "応答"}]},
+  {"id": "cyi-e05", "person": "cui-yin", "kind": "書", "layer": "本文", "summary": "憲が詔命を出すようになると、外家二十のうち身を全うしたのは四人だけだと、書を献じて戒めた。", "participants": [{"role": "諫められた者", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cyi-p08", "cyi-p09"], "links": [{"to": "cyi-e04", "kind": "作用"}]},
+  {"id": "cyi-e06", "person": "cui-yin", "kind": "辟召", "office": "掾・主簿", "layer": "本文", "count_status": "1件", "summary": "車騎將軍となった憲の掾に辟され、前後数十の奏記で短所を指した。", "participants": [{"role": "辟した者", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cyi-p10", "cyi-p11"]},
+  {"id": "cyi-e07", "person": "cui-yin", "kind": "辞任", "layer": "本文", "summary": "憲は容れられず、長岑長に出した。遠くに去るのを喜ばず、官に行かず帰った。", "evidence": ["cyi-p12"], "links": [{"to": "cyi-e06", "kind": "応答"}]},
+  {"id": "cyi-e08", "person": "cui-yin", "kind": "死", "date_original": "永元四年", "layer": "本文", "summary": "永元四年、家で死んだ。著した詩賦などは二十一篇。", "evidence": ["cyi-p13"]}
+ ],
+ "relations": [
+  {"id": "cyi-r01", "person": "cui-yin", "kind": "祖父", "other": "cui-zhuan", "layer": "本文", "note": "篆が祖父。", "evidence": ["cyi-p14"]},
+  {"id": "cyi-r02", "person": "cui-yin", "kind": "子", "other": "cui-yuan", "layer": "本文", "note": "瑗が子。", "evidence": ["cyi-p15"]}
+ ],
+ "notes": [
+  {"id": "cyi-q01", "kind": "考察", "person": "cui-yin", "persons": ["ban-gu", "cui-yuan", "dou-xian"], "title": "竇憲のまわりの文人たち", "detail": "班固は憲に従って罪に連なり獄死し、崔駰は諫めて遠ざけられ、憲の敗れた年に家で死んだ。子の崔瑗も、鄧氏・閻氏の府に辟されて二度免じられる。外戚の府は、文人の登用の口であり、危うい場所でもあった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["cyi-e04", "cyi-e06"], "evidence": ["cyi-p09"]}
+ ],
+ "surveys": [
+  {"person": "cui-yin", "topic": "孝廉", "status": "記載なし", "note": "崔駰傳を、子の瑗の初めまで読んだ。達旨の全文は要点も採っていない。竇憲の辟。孝廉の記事は無い。"}
+ ]
+}

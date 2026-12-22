@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "107", "juan_common": "77", "biography": "樊曄傳"},
+ "passages": [
+  {"id": "fyh-p01", "layer": "本文", "quote": "樊曄字仲華南陽新野人也與光武少游舊"},
+  {"id": "fyh-p02", "layer": "本文", "quote": "初光武微時嘗以事拘於新野曄為市吏餽餌一笥"},
+  {"id": "fyh-p03", "layer": "本文", "quote": "建武初徴為侍御史遷河東都尉"},
+  {"id": "fyh-p04", "layer": "本文", "quote": "一笥餌得都尉何如曄頓首辭謝"},
+  {"id": "fyh-p05", "layer": "本文", "quote": "遷揚州牧敎民耕田種樹理家之術視事十餘年"},
+  {"id": "fyh-p06", "layer": "本文", "quote": "政嚴猛好申韓法善惡立斷"},
+  {"id": "fyh-p07", "layer": "本文", "quote": "道不拾遺"},
+  {"id": "fyh-p08", "layer": "本文", "quote": "寧見乳虎穴不入冀府寺"},
+  {"id": "fyh-p09", "layer": "本文", "quote": "視事十四年卒官永平中顯宗追思曄在天水時政能以為後人莫之及詔賜家錢百萬"}
+ ],
+ "events": [
+  {"id": "fyh-e01", "person": "fan-ye-sl", "kind": "逸話", "layer": "本文", "summary": "字は仲華、南陽新野の人。市吏のとき、拘えられていた若い光武に餌（もち）を一笥贈った。", "participants": [{"role": "故人", "name": "光武", "person": "guangwu-di"}], "evidence": ["fyh-p01", "fyh-p02"]},
+  {"id": "fyh-e02", "person": "fan-ye-sl", "kind": "任命", "office": "侍御史・河東都尉", "layer": "本文", "summary": "河東都尉となり、帝は「餅一笥で都尉を得たのはどうだ」と戯れた。", "evidence": ["fyh-p03", "fyh-p04"], "links": [{"to": "fyh-e01", "kind": "応答"}]},
+  {"id": "fyh-e03", "person": "fan-ye-sl", "kind": "治績", "office": "揚州牧", "layer": "本文", "summary": "揚州牧として十余年、民に耕作と家を治める術を教えた。", "evidence": ["fyh-p05"]},
+  {"id": "fyh-e04", "person": "fan-ye-sl", "kind": "治績", "office": "天水太守", "layer": "本文", "summary": "天水太守。申韓の法を好んで厳しく、獄に入れば生きて出ず、道に落とし物を拾う者がなかった。涼州は「乳虎の穴を見るとも、冀の府寺に入るな」と歌った。", "evidence": ["fyh-p06", "fyh-p07", "fyh-p08"]},
+  {"id": "fyh-e05", "person": "fan-ye-sl", "kind": "顕彰", "layer": "本文", "summary": "十四年務めて死んだ。永平中、顯宗は、後に及ぶ者がないとして家に百万錢を賜った。", "participants": [{"role": "賜った者", "name": "顯宗", "person": "ming-di"}], "evidence": ["fyh-p09"], "links": [{"to": "fyh-e04", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "fan-ye-sl", "topic": "孝廉", "status": "記載なし", "note": "樊曄伝を終わりまで読んだ。徴されて侍御史。孝廉の記事は無い。"}
+ ]
+}

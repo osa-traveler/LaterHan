@@ -1,0 +1,57 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "10上", "juan_common": "10上", "biography": "馬皇后紀"},
+ "passages": [
+  {"id": "mhg-p01", "layer": "本文", "quote": "明徳馬皇后諱某伏波将軍援之小女也少喪父母"},
+  {"id": "mhg-p02", "layer": "本文", "quote": "后時年十嵗幹理家事"},
+  {"id": "mhg-p03", "layer": "本文", "quote": "初援征五溪蠻卒於師虎賁中郎将梁松黄門侍郎竇固等因譖之由是家益失埶"},
+  {"id": "mhg-p04", "layer": "本文", "quote": "后從兄嚴不勝憂憤白太夫人絶竇氏婚求進女掖庭乃上書"},
+  {"id": "mhg-p05", "layer": "本文", "quote": "由是選后入太子宫時年十三奉承隂后傍接同列禮則修備上下安之"},
+  {"id": "mhg-p06", "layer": "本文", "quote": "生肅宗帝以后無子命令養之"},
+  {"id": "mhg-p07", "layer": "本文", "quote": "后於是盡心撫育勞悴過於所生"},
+  {"id": "mhg-p08", "layer": "本文", "quote": "永平三年春有司奏立長秋宫帝未有所言皇太后曰馬貴人徳冠後宫即其人也遂立為皇后"},
+  {"id": "mhg-p09", "layer": "本文", "quote": "身長七尺二寸方口羙髮"},
+  {"id": "mhg-p10", "layer": "本文", "quote": "能誦易好讀春秋楚辭尤善周官董仲舒書"},
+  {"id": "mhg-p11", "layer": "本文", "quote": "常衣大練裙不加緣朔望諸姬主朝請望見后袍衣疏麤反以為綺縠就視乃笑"},
+  {"id": "mhg-p12", "layer": "本文", "quote": "時楚獄連年不斷囚相證引坐繫者甚衆后慮其多濫乗間言及惻然帝感悟之"},
+  {"id": "mhg-p13", "layer": "本文", "quote": "自撰顯宗起居注削去兄防參醫藥事"},
+  {"id": "mhg-p14", "layer": "本文", "quote": "建初元年欲封爵諸舅太后不聽"},
+  {"id": "mhg-p15", "layer": "本文", "quote": "見外家問起居者車如流水馬如游龍"},
+  {"id": "mhg-p16", "layer": "本文", "quote": "吾但當含飴弄孫不能復闗政矣"},
+  {"id": "mhg-p17", "layer": "本文", "quote": "乃置織室蠶於濯龍中數往觀視以為娛樂常與帝旦夕言道政事及敎授諸小王論語經書"},
+  {"id": "mhg-p18", "layer": "本文", "quote": "太后其年寢疾不信巫祝小醫數敕絶禱祀至六月崩在位二十三年年四十餘"},
+  {"id": "mhg-p19", "layer": "本文", "quote": "伏波将軍援之小女也"},
+  {"id": "mhg-p20", "layer": "本文", "quote": "顯宗即位以后為貴人"},
+  {"id": "mhg-p21", "layer": "本文", "quote": "帝遂封三舅廖防光為列侯"},
+  {"id": "mhg-p22", "layer": "本文", "quote": "昔王氏五侯同日俱封其時黄霧四塞"},
+  {"id": "mhg-p23", "layer": "本文", "quote": "故先帝防愼舅氏不令在樞機之位"}
+ ],
+ "events": [
+  {"id": "mhg-e01", "person": "ma-huanghou", "kind": "出自", "layer": "本文", "summary": "伏波將軍の馬援の小女。幼くして父母を失い、十歳で家事を取りしきり、大人のようだった。", "participants": [{"role": "父", "name": "援", "person": "ma-yuan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mhg-p01", "mhg-p02"]},
+  {"id": "mhg-e02", "person": "ma-huanghou", "kind": "家族の被害", "layer": "本文", "summary": "父の援が五溪蠻の征討で死ぬと、梁松と竇固らに譖られ、家は勢いを失った。", "participants": [{"role": "譖った者", "name": "梁松", "person": "liang-song"}], "evidence": ["mhg-p03"]},
+  {"id": "mhg-e03", "person": "ma-huanghou", "kind": "推薦", "layer": "本文", "summary": "從兄の嚴が竇氏との縁を絶ち、援の三人の女を後宮に入れるよう上書した。", "participants": [{"role": "推薦者", "name": "嚴", "person": "ma-yan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mhg-p04"], "links": [{"to": "mhg-e02", "kind": "応答"}]},
+  {"id": "mhg-e04", "person": "ma-huanghou", "kind": "任命", "office": "太子宫", "layer": "本文", "summary": "十三歳で太子の宮に選び入れられ、隂皇后に仕えて認められた。", "evidence": ["mhg-p05"], "links": [{"to": "mhg-e03", "kind": "応答"}]},
+  {"id": "mhg-e05", "person": "ma-huanghou", "kind": "詔命", "layer": "本文", "summary": "子が無く、賈氏の生んだ肅宗（章帝）を養うよう命じられ、実の子以上に心を尽くした。", "participants": [{"role": "命じた者", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "子", "name": "肅宗", "person": "zhang-di"}], "evidence": ["mhg-p06", "mhg-p07"]},
+  {"id": "mhg-e06", "person": "ma-huanghou", "kind": "任命", "office": "皇后", "date_original": "永平三年", "layer": "本文", "summary": "永平三年、隂太后の「馬貴人の徳は後宮に冠たり」の一言で皇后に立てられた。", "participants": [{"role": "推薦者", "name": "皇太后", "person": "yin-lihua"}], "evidence": ["mhg-p08"]},
+  {"id": "mhg-e07", "person": "ma-huanghou", "kind": "容貌", "layer": "本文", "summary": "身の丈七尺二寸、口が大きく、髪が美しかった。", "evidence": ["mhg-p09"]},
+  {"id": "mhg-e08", "person": "ma-huanghou", "kind": "学業", "layer": "本文", "summary": "易を誦し、春秋・楚辞を読み、周官と董仲舒の書を善くした。", "evidence": ["mhg-p10"]},
+  {"id": "mhg-e09", "person": "ma-huanghou", "kind": "行状", "layer": "本文", "summary": "いつも縁飾りの無い粗い練絹の裙を着た。遠目に綾絹と思った姫たちが、近づいて笑った。", "evidence": ["mhg-p11"]},
+  {"id": "mhg-e10", "person": "ma-huanghou", "kind": "救済", "layer": "本文", "summary": "楚王の獄で連座が絶えないのを憂え、折をみて帝に説き、多くの人が罪を減じられた。", "participants": [{"role": "説かれた者", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mhg-p12"]},
+  {"id": "mhg-e11", "person": "ma-huanghou", "kind": "著作", "layer": "本文", "summary": "顯宗起居注を自ら撰び、兄の防が帝の薬に仕えたことを削った。外戚を近づけたと後世に知られるのを嫌った。", "participants": [{"role": "相手", "name": "防", "person": "ma-fang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mhg-p13"]},
+  {"id": "mhg-e12", "person": "ma-huanghou", "kind": "謝絶", "date_original": "建初元年", "layer": "本文", "summary": "章帝が舅たちを侯に封じようとするのを、王氏五侯や竇嬰の例を挙げて許さなかった。「外家の車は流水のごとく、馬は游龍のごとし」と戒めた。", "evidence": ["mhg-p14", "mhg-p15"]},
+  {"id": "mhg-e13", "person": "ma-huanghou", "kind": "問答", "layer": "本文", "summary": "重ねて請う帝に「飴を含んで孫をあやし、政にはもう関わらない」と答えた。", "evidence": ["mhg-p16"], "links": [{"to": "mhg-e12", "kind": "作用"}]},
+  {"id": "mhg-e14", "person": "ma-huanghou", "kind": "教授", "layer": "本文", "summary": "濯龍に織室と蠶室を置き、帝と政道を語り、小王たちに論語と経書を教えた。", "evidence": ["mhg-p17"]},
+  {"id": "mhg-e15", "person": "ma-huanghou", "kind": "死", "date_original": "其年", "date_reading": {"era": "建初", "year": 4, "certainty": "文脈", "reason": "前の「四年天下豐稔」の年。"}, "layer": "本文", "summary": "建初四年に病み、巫祝も小醫も信じず、祈りを禁じて六月に崩じた。四十余歳。", "evidence": ["mhg-p18"]}
+ ],
+ "relations": [
+  {"id": "mhg-r01", "person": "ma-huanghou", "kind": "父", "other": "ma-yuan", "layer": "本文", "note": "援が父。", "evidence": ["mhg-p19"]},
+  {"id": "mhg-r02", "person": "ma-huanghou", "kind": "夫", "other": "ming-di", "layer": "本文", "note": "顯宗（明帝）が夫。", "evidence": ["mhg-p20"]},
+  {"id": "mhg-r03", "person": "ma-huanghou", "kind": "兄", "other": "ma-fang", "layer": "本文", "note": "防が兄。", "evidence": ["mhg-p21"]}
+ ],
+ "notes": [
+  {"id": "mhg-q01", "kind": "考察", "person": "ma-huanghou", "persons": ["ma-fang", "dou-taihou"], "title": "外戚を抑えた皇后と、その後", "detail": "馬太后は兄たちの封を三年こばみ、起居注からも一族を消した。だが次の代の竇皇后の家は大將軍の専権に進み、和帝・鄧・閻・梁と続く。この紀の詔は、後漢の外戚の歴史の、始まりに置かれた戒めとして読める。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["mhg-e12"], "evidence": ["mhg-p22", "mhg-p23"]}
+ ],
+ "surveys": [
+  {"person": "ma-huanghou", "topic": "孝廉", "status": "該当なし", "note": "皇后。孝廉の経路に乗らない。皇后紀の明德馬皇后の項を終わりまで読んだ。詔の中身は要点だけ。"}
+ ]
+}

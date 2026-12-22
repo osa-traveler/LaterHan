@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "75", "juan_common": "45", "biography": "張酺傳"},
+ "passages": [
+  {"id": "zpb-p01", "layer": "本文", "quote": "張酺字孟侯汝南細陽人"},
+  {"id": "zpb-p02", "layer": "本文", "quote": "酺少從祖父充受尚書能傳其業又事太常桓榮勤力不怠"},
+  {"id": "zpb-p03", "layer": "本文", "quote": "顯宗為四姓小侯開學於南宮置五經師酺以尚書教授"},
+  {"id": "zpb-p04", "layer": "本文", "quote": "遂令入授皇太子"},
+  {"id": "zpb-p05", "layer": "本文", "quote": "出為東郡太守酺自以嘗經親近未悟見出意不自得"},
+  {"id": "zpb-p06", "layer": "本文", "quote": "豈有一門忠義而爵賞不及乎遂擢用極右曹乃上疏薦青三世死節宜蒙顯異"},
+  {"id": "zpb-p07", "layer": "本文", "quote": "元和二年東廵狩幸東郡引酺及門生并郡縣掾史竝㑹庭中帝先備弟子之儀使酺講尚書一篇然後修君臣之禮"},
+  {"id": "zpb-p08", "layer": "本文", "quote": "酺大怒即收猛繫獄"},
+  {"id": "zpb-p09", "layer": "本文", "quote": "徙朔方景忿怨"},
+  {"id": "zpb-p10", "layer": "本文", "quote": "伏見夏陽侯瓌每存忠善"},
+  {"id": "zpb-p11", "layer": "本文", "quote": "和帝感酺言徙瓌封就國而已"},
+  {"id": "zpb-p12", "layer": "本文", "quote": "永元五年遷酺為太僕數月代尹睦為太尉"},
+  {"id": "zpb-p13", "layer": "本文", "quote": "酺從容謂稱曰三府辟吏多非其人"},
+  {"id": "zpb-p14", "layer": "本文", "quote": "酺怒遂廷叱之稱乃劾奏酺有怨言"},
+  {"id": "zpb-p15", "layer": "本文", "quote": "於是策免"},
+  {"id": "zpb-p16", "layer": "本文", "quote": "數月代魯恭為司徒月餘薨"},
+  {"id": "zpb-p17", "layer": "本文", "quote": "其無起祠堂可作槀蓋廡施祭其下而已"},
+  {"id": "zpb-p18", "layer": "本文", "quote": "曽孫濟好儒學光和中至司空"},
+  {"id": "zpb-p19", "layer": "本文", "quote": "三府辟吏多非其人"}
+ ],
+ "events": [
+  {"id": "zpb-e01", "person": "zhang-pu", "kind": "学業", "layer": "本文", "summary": "字は孟侯、汝南細陽の人。祖父の充と太常の桓榮に尚書を学んだ。", "participants": [{"role": "師", "name": "桓榮", "person": "huan-rong"}], "evidence": ["zpb-p01", "zpb-p02"]},
+  {"id": "zpb-e02", "person": "zhang-pu", "kind": "教授", "date_original": "永平九年", "layer": "本文", "summary": "顯宗が四姓小侯のために開いた學で尚書を教え、皇太子（章帝）に授けた。", "participants": [{"role": "用いた者", "name": "顯宗", "person": "ming-di"}, {"role": "弟子", "name": "皇太子", "person": "zhang-di"}], "evidence": ["zpb-p03", "zpb-p04"]},
+  {"id": "zpb-e03", "person": "zhang-pu", "kind": "任命", "office": "東郡太守", "layer": "本文", "summary": "肅宗が即位すると東郡太守に出された。親しい者を遠ざけたと思って辞したが、許されなかった。", "evidence": ["zpb-p05"]},
+  {"id": "zpb-e04", "person": "zhang-pu", "kind": "人物の推薦", "layer": "本文", "summary": "王莽に抗した祖父から三代、節に死んだ家の王青を取り立て、薦めた。", "participants": [{"role": "被推薦者", "name": "青", "person": "wang-qing-dj", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zpb-p06"]},
+  {"id": "zpb-e05", "person": "zhang-pu", "kind": "召見", "date_original": "元和二年", "layer": "本文", "summary": "元和二年、章帝が東郡に行幸し、まず弟子の礼をとって酺に尚書を講じさせ、それから君臣の礼を修めた。", "evidence": ["zpb-p07"], "links": [{"to": "zpb-e02", "kind": "応答"}]},
+  {"id": "zpb-e06", "person": "zhang-pu", "kind": "治績", "office": "魏郡太守・河南尹", "layer": "本文", "summary": "魏郡太守のとき、竇景の頼みで人を陥れに来た掾を獄に下した。河南尹のとき、市の吏を殴った景の部下を朔方に徙した。", "participants": [{"role": "怨んだ者", "name": "景", "person": "dou-jing", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zpb-p08", "zpb-p09"]},
+  {"id": "zpb-e07", "person": "zhang-pu", "kind": "上疏", "layer": "本文", "summary": "竇氏が敗れると、法に照らして裁くよう求め、忠善だった竇瓌には寛くするよう願った。", "participants": [{"role": "救われた者", "name": "夏陽侯瓌", "person": "dou-gui"}, {"role": "納れた者", "name": "和帝", "person": "he-di"}], "evidence": ["zpb-p10", "zpb-p11"], "links": [{"to": "zpb-e06", "kind": "作用"}]},
+  {"id": "zpb-e08", "person": "zhang-pu", "kind": "任命", "office": "太僕・太尉", "date_original": "永元五年", "layer": "本文", "summary": "永元五年に太僕、尹睦に代わって太尉。", "evidence": ["zpb-p12"]},
+  {"id": "zpb-e09", "person": "zhang-pu", "kind": "免職", "layer": "本文", "summary": "「三府の辟する吏は、人を得ていない」と私に語ったのを司隸校尉の晏稱に奏され、廷で叱りつけて、策免された。", "participants": [{"role": "弾劾した者", "name": "稱", "person": "yan-cheng", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zpb-p13", "zpb-p14", "zpb-p15"], "links": [{"to": "zpb-e08", "kind": "応答"}]},
+  {"id": "zpb-e10", "person": "zhang-pu", "kind": "死", "office": "司徒", "layer": "本文", "summary": "司徒となって月余で薨じた。祠堂を起こすなと遺した。", "evidence": ["zpb-p16", "zpb-p17"]}
+ ],
+ "relations": [
+  {"id": "zpb-r01", "person": "zhang-pu", "kind": "曾孫", "other": "zhang-ji", "layer": "本文", "note": "濟が曾孫。司空。", "evidence": ["zpb-p18"]}
+ ],
+ "notes": [
+  {"id": "zpb-q01", "kind": "考察", "person": "zhang-pu", "persons": ["chen-chong"], "title": "公府の辟への、内からの評", "detail": "太尉の張酺が「三府の辟する吏は多くその人にあらず」と言った。陳寵伝にも、掾屬が交遊ばかりして事を見ないとある。同じころの三公の府の様子を、別の二人が言っている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["zpb-p19"]}
+ ],
+ "surveys": [
+  {"person": "zhang-pu", "topic": "孝廉", "status": "記載なし", "note": "張酺伝を終わりまで読んだ。論難が意に当たって郎。孝廉の記事は無い。"}
+ ]
+}

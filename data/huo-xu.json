@@ -1,0 +1,28 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "78", "juan_common": "48", "biography": "霍諝傳"},
+ "passages": [
+  {"id": "hxq-p01", "layer": "本文", "quote": "霍諝字叔智魏郡鄴人也少為諸生明經"},
+  {"id": "hxq-p02", "layer": "本文", "quote": "有人誣諝舅宋光於大將軍梁商者"},
+  {"id": "hxq-p03", "layer": "本文", "quote": "諝時年十五奏記於商曰"},
+  {"id": "hxq-p04", "layer": "本文", "quote": "商高諝才志即為奏原光罪由是顯名"},
+  {"id": "hxq-p05", "layer": "本文", "quote": "仕郡舉孝亷稍遷金城太守"},
+  {"id": "hxq-p06", "layer": "本文", "quote": "稍遷金城太守性明逹篤厚能以恩信化誘殊俗甚為羌胡所敬服"},
+  {"id": "hxq-p07", "layer": "本文", "quote": "諝與尚書令尹勲數奏其事又因陛見陳聞罪失"},
+  {"id": "hxq-p08", "layer": "本文", "quote": "及冀誅後桓帝嘉其忠節封鄴都亭侯前後固讓不許"},
+  {"id": "hxq-p09", "layer": "本文", "quote": "出為河南尹遷司𨽻校尉轉少府廷尉卒官"}
+ ],
+ "events": [
+  {"id": "hxq-e01", "person": "huo-xu", "kind": "出自", "layer": "本文", "summary": "字は叔智、魏郡鄴の人。", "evidence": ["hxq-p01"]},
+  {"id": "hxq-e02", "person": "huo-xu", "kind": "救済", "layer": "本文", "summary": "舅の宋光が、詔書を勝手に改めたと誣いられて洛陽の獄に繋がれた。十五歳の諝が大將軍の梁商に奏記して訴えた。", "participants": [{"role": "救われた者", "name": "宋光", "person": "song-guang"}, {"role": "説かれた者", "name": "梁商", "person": "liang-shang"}], "evidence": ["hxq-p02", "hxq-p03"]},
+  {"id": "hxq-e03", "person": "huo-xu", "kind": "評価", "layer": "本文", "summary": "商はその才志を高しとして光の罪を許させ、諝は名を知られた。", "participants": [{"role": "評価者", "name": "商", "person": "liang-shang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hxq-p04"], "links": [{"to": "hxq-e02", "kind": "応答"}]},
+  {"id": "hxq-e04", "person": "huo-xu", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["hxq-p05"], "links": [{"to": "hxq-e05", "kind": "経路"}]},
+  {"id": "hxq-e05", "person": "huo-xu", "kind": "任命", "office": "金城太守", "layer": "本文", "summary": "金城太守となり、恩信で羌胡に敬われた。", "evidence": ["hxq-p06"]},
+  {"id": "hxq-e06", "person": "huo-xu", "kind": "弾劾", "layer": "本文", "summary": "尚書僕射として、だれも逆らえない梁冀のことを、尚書令の尹勲と何度も奏した。", "participants": [{"role": "共同者", "name": "尹勲", "person": "yin-xun"}], "evidence": ["hxq-p07"]},
+  {"id": "hxq-e07", "person": "huo-xu", "kind": "封爵", "layer": "本文", "summary": "冀が誅されると、忠節を嘉されて鄴都亭侯に封じられた。固く譲ったが許されなかった。", "participants": [{"role": "封じた者", "name": "桓帝", "person": "huan-di"}, {"role": "誅された者", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hxq-p08"], "links": [{"to": "hxq-e06", "kind": "応答"}]},
+  {"id": "hxq-e08", "person": "huo-xu", "kind": "任命", "office": "河南尹・司𨽻校尉・少府・廷尉", "layer": "本文", "summary": "河南尹、司隸校尉、少府、廷尉。官で死んだ。", "evidence": ["hxq-p09"]}
+ ],
+ "surveys": [
+  {"person": "huo-xu", "topic": "孝廉", "status": "記載あり", "note": "霍諝伝を終わりまで読んだ。「仕郡舉孝亷稍遷金城太守」。"}
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "111", "juan_common": "81", "biography": "劉翊傳"},
+ "passages": [
+  {"id": "lyz-p01", "layer": "本文", "quote": "劉翊字子相潁川潁陰人也家世豐産常能周施而不有其惠"},
+  {"id": "lyz-p02", "layer": "本文", "quote": "有陳國張季禮逺赴師䘮遇寒氷車毁頓滯道路"},
+  {"id": "lyz-p03", "layer": "本文", "quote": "即下車與之不告姓名自䇿馬而去"},
+  {"id": "lyz-p04", "layer": "本文", "quote": "河南种拂臨郡引為功曹翊以拂名公之子乃為起焉"},
+  {"id": "lyz-p05", "layer": "本文", "quote": "陽翟黄綱恃程夫人權力求占山澤以自營植"},
+  {"id": "lyz-p06", "layer": "本文", "quote": "名山大澤不以封盖為民也明府聼之則被佞倖之名矣"},
+  {"id": "lyz-p07", "layer": "本文", "quote": "拂從翊言遂不與之"},
+  {"id": "lyz-p08", "layer": "本文", "quote": "乃舉翊為孝廉不就後黄巾賊起"},
+  {"id": "lyz-p09", "layer": "本文", "quote": "郡縣饑荒翊救給乏絶資其食者數百人"},
+  {"id": "lyz-p10", "layer": "本文", "quote": "嫠獨則助營妻娶"},
+  {"id": "lyz-p11", "layer": "本文", "quote": "獻帝遷都西京翊舉上計掾"},
+  {"id": "lyz-p12", "layer": "本文", "quote": "翊夜行晝伏乃到長安詔書嘉其忠勤特拜議郎遷陳留太守"},
+  {"id": "lyz-p13", "layer": "本文", "quote": "以馬易棺脫衣歛之"},
+  {"id": "lyz-p14", "layer": "本文", "quote": "因殺所駕牛以救其乏衆人止之翊曰視沒不救非志士也遂俱餓死"}
+ ],
+ "events": [
+  {"id": "lyz-e01", "person": "liu-yi", "kind": "行状", "layer": "本文", "summary": "字は子相、潁川潁陰の人。家は豊かで、施して恩に着せなかった。喪に赴く張季禮の車が毀れたのを見て、自分の車を与え、名を告げずに去った。", "participants": [{"role": "救われた者", "name": "張季禮", "person": "zhang-jili"}], "evidence": ["lyz-p01", "lyz-p02", "lyz-p03"]},
+  {"id": "lyz-e02", "person": "liu-yi", "kind": "地方属吏", "office": "功曹", "layer": "本文", "summary": "聘に応じなかったが、种拂が太守となると、時を択んで出て功曹となった。", "participants": [{"role": "上官", "name": "种拂", "person": "chong-fu"}], "evidence": ["lyz-p04"]},
+  {"id": "lyz-e03", "person": "liu-yi", "kind": "進言", "layer": "本文", "summary": "程夫人の力で山澤を求める黄綱に、名山大澤は封じないものだ、それで禍を得ても孤ではない、と答え、与えさせなかった。", "participants": [{"role": "退けられた者", "name": "黄綱", "person": "huang-gang"}], "evidence": ["lyz-p05", "lyz-p06", "lyz-p07"], "links": [{"to": "lyz-e02", "kind": "作用"}]},
+  {"id": "lyz-e04", "person": "liu-yi", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "种拂に孝廉に挙げられた。", "evidence": ["lyz-p08"], "links": [{"to": "lyz-e03", "kind": "作用"}]},
+  {"id": "lyz-e05", "person": "liu-yi", "kind": "辞退", "layer": "本文", "summary": "就かなかった。", "evidence": ["lyz-p08"], "links": [{"to": "lyz-e04", "kind": "応答"}]},
+  {"id": "lyz-e06", "person": "liu-yi", "kind": "救済", "layer": "本文", "summary": "黄巾の乱と飢えに、數百人を養い、死者を葬り、やもめに縁組を助けた。", "evidence": ["lyz-p09", "lyz-p10"]},
+  {"id": "lyz-e07", "person": "liu-yi", "kind": "任命", "office": "議郎・陳留太守", "layer": "本文", "summary": "都が長安に移ると上計掾として、夜に行き昼に伏せて着いた。議郎、陳留太守となった。", "participants": [{"role": "時の帝", "name": "獻帝", "person": "xian-di"}], "evidence": ["lyz-p11", "lyz-p12"]},
+  {"id": "lyz-e08", "person": "liu-yi", "kind": "死", "layer": "本文", "summary": "任地への道で、馬を棺に易え、衣を脱いで死者を包み、牛を殺して飢えた知人を救い、ともに餓死した。", "evidence": ["lyz-p13", "lyz-p14"], "links": [{"to": "lyz-e07", "kind": "作用"}]}
+ ],
+ "surveys": [
+  {"person": "liu-yi", "topic": "孝廉", "status": "記載あり", "note": "劉翊伝を終わりまで読んだ。「乃舉翊為孝廉不就」。"}
+ ]
+}

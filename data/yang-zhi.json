@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "羊陟傳"},
+ "passages": [
+  {"id": "yzh-p01", "layer": "本文", "quote": "羊陟字嗣祖太山梁父人也家世衣冠族"},
+  {"id": "yzh-p02", "layer": "本文", "quote": "陟少清直有學行舉孝亷"},
+  {"id": "yzh-p03", "layer": "本文", "quote": "辟太尉李固府舉髙第拜侍御史"},
+  {"id": "yzh-p04", "layer": "本文", "quote": "㑹固被誅陟以故吏禁錮厯年"},
+  {"id": "yzh-p05", "layer": "本文", "quote": "時大尉張顥司徒樊陵大鴻臚郭防太僕曹陵大司農馮方並與宦豎相姻私公行貨賂並奏罷黜之不納"},
+  {"id": "yzh-p06", "layer": "本文", "quote": "以前太尉劉寵司隸校尉許永幽州刺史楊熙涼州刺史劉恭益州刺史龎艾清亮在公薦舉升進"},
+  {"id": "yzh-p07", "layer": "本文", "quote": "帝嘉之拜陟河南尹計日受奉常食乾飯茹菜禁制豪右京師憚之"},
+  {"id": "yzh-p08", "layer": "本文", "quote": "㑹黨事起免官禁錮卒於家"}
+ ],
+ "events": [
+  {"id": "yzh-e01", "person": "yang-zhi", "kind": "出自", "layer": "本文", "summary": "字は嗣祖、太山梁父の人。代々の名家。", "evidence": ["yzh-p01"]},
+  {"id": "yzh-e02", "person": "yang-zhi", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["yzh-p02"], "links": [{"to": "yzh-e03", "kind": "経路"}]},
+  {"id": "yzh-e03", "person": "yang-zhi", "kind": "辟召", "office": "侍御史", "layer": "本文", "count_status": "1件", "summary": "太尉の李固の府に辟され、髙第で侍御史となった。", "participants": [{"role": "辟した者", "name": "李固", "person": "li-gu"}], "evidence": ["yzh-p03"]},
+  {"id": "yzh-e04", "person": "yang-zhi", "kind": "連坐", "layer": "本文", "summary": "李固が誅されると、故吏として何年も禁錮された。", "participants": [{"role": "連坐のもと", "name": "固", "person": "li-gu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yzh-p04"], "links": [{"to": "yzh-e03", "kind": "応答"}]},
+  {"id": "yzh-e05", "person": "yang-zhi", "kind": "弾劾", "layer": "本文", "summary": "尚書令として、宦官と縁を結び賂を行う太尉の張顥、司徒の樊陵らを罷めるよう奏したが、納れられなかった。", "participants": [{"role": "弾劾された者", "name": "樊陵", "person": "fan-ling"}], "evidence": ["yzh-p05"]},
+  {"id": "yzh-e06", "person": "yang-zhi", "kind": "人物の推薦", "layer": "本文", "summary": "前の太尉の劉寵、許永、龎艾らを、清く公に尽くすとして薦めた。", "participants": [{"role": "被推薦者", "name": "劉寵", "person": "liu-chong"}], "evidence": ["yzh-p06"], "links": [{"to": "yzh-e05", "kind": "作用"}]},
+  {"id": "yzh-e07", "person": "yang-zhi", "kind": "任命", "office": "河南尹", "layer": "本文", "summary": "帝は嘉して河南尹とした。日割りで俸を受け、乾した飯と菜を食べ、豪族を抑えた。", "evidence": ["yzh-p07"], "links": [{"to": "yzh-e06", "kind": "応答"}]},
+  {"id": "yzh-e08", "person": "yang-zhi", "kind": "免職", "layer": "本文", "summary": "黨事で免官され、禁錮のまま家で死んだ。", "evidence": ["yzh-p08"]}
+ ],
+ "surveys": [
+  {"person": "yang-zhi", "topic": "孝廉", "status": "記載あり", "note": "黨錮列傳の羊陟の項を終わりまで読んだ。「舉孝亷辟太尉李固府」。"}
+ ]
+}

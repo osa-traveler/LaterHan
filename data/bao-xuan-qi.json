@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "114", "juan_common": "84", "biography": "鮑宣妻"},
+ "passages": [
+  {"id": "bxq-p01", "layer": "本文", "quote": "勃海鮑宣妻者桓氏之女也字少君宣嘗就少君父學父奇其清苦故以女妻之"},
+  {"id": "bxq-p02", "layer": "本文", "quote": "妻乃悉歸侍御服飾更著短布裳與宣共挽鹿車歸鄉里拜姑禮畢提甕出汲"},
+  {"id": "bxq-p03", "layer": "本文", "quote": "永子昱從容問少君曰太夫人寧復識挽鹿車時不對曰先姑有言存不忘亡安不忘危吾焉敢忘乎"},
+  {"id": "bxq-p04", "layer": "本文", "quote": "勃海鮑宣妻者桓氏之女也"},
+  {"id": "bxq-p05", "layer": "本文", "quote": "宣哀帝時官至司隸校尉子永中興初為魯郡太守"}
+ ],
+ "events": [
+  {"id": "bxq-e01", "person": "bao-xuan-qi", "kind": "婚姻", "layer": "本文", "summary": "桓氏の女、字は少君。父が弟子の鮑宣の清苦を奇として嫁がせた。", "participants": [{"role": "夫", "name": "鮑宣", "person": "bao-xuan"}], "evidence": ["bxq-p01"]},
+  {"id": "bxq-e02", "person": "bao-xuan-qi", "kind": "行状", "layer": "本文", "summary": "豪華な支度を宣が悦ばないと、服と侍女を返し、短い布の裳に着がえ、宣とともに鹿車を挽いて鄉里に帰った。姑に拝して甕を提げて水を汲んだ。", "evidence": ["bxq-p02"], "links": [{"to": "bxq-e01", "kind": "応答"}]},
+  {"id": "bxq-e03", "person": "bao-xuan-qi", "kind": "問答", "layer": "本文", "summary": "孫の昱に、鹿車を挽いたのを覚えているかと問われ、「存して亡を忘れず、安きに危うきを忘れず」と答えた。", "participants": [{"role": "問うた者", "name": "昱", "person": "bao-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["bxq-p03"], "links": [{"to": "bxq-e02", "kind": "作用"}]}
+ ],
+ "relations": [
+  {"id": "bxq-r01", "person": "bao-xuan-qi", "kind": "夫", "other": "bao-xuan", "layer": "本文", "note": "宣が夫。", "evidence": ["bxq-p04"]},
+  {"id": "bxq-r02", "person": "bao-xuan-qi", "kind": "子", "other": "bao-yong", "layer": "本文", "note": "永が子。", "evidence": ["bxq-p05"]}
+ ],
+ "surveys": [
+  {"person": "bao-xuan-qi", "topic": "孝廉", "status": "該当なし", "note": "鮑宣妻の伝を終わりまで読んだ。官の推薦の外にいる人。"}
+ ]
+}

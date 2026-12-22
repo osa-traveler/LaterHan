@@ -1,0 +1,47 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "76", "juan_common": "46", "biography": "陳寵傳（子忠）"},
+ "passages": [
+  {"id": "ccg-p01", "layer": "本文", "quote": "陳寵字昭公沛國洨人也曾祖父咸成哀間以律令為尚書"},
+  {"id": "ccg-p02", "layer": "本文", "quote": "乃收斂其家律令書文皆壁藏之"},
+  {"id": "ccg-p03", "layer": "本文", "quote": "辟司徒鮑昱府是時三府掾屬專尚交遊以不肯視事為高寵常非之獨勤心物務"},
+  {"id": "ccg-p04", "layer": "本文", "quote": "轉為辭曹掌天下獄訟"},
+  {"id": "ccg-p05", "layer": "本文", "quote": "寵為昱撰辭訟比七卷決事科條皆以事類相從昱奏上之其後公府奉以為法"},
+  {"id": "ccg-p06", "layer": "本文", "quote": "宜隆先王之道蕩滌煩苛之法輕薄箠楚以濟羣生"},
+  {"id": "ccg-p07", "layer": "本文", "quote": "遂詔有司絶鉆鑽諸慘酷之科解妖惡之禁"},
+  {"id": "ccg-p08", "layer": "本文", "quote": "寵奏曰夫冬至之節陽氣始萌"},
+  {"id": "ccg-p09", "layer": "本文", "quote": "書奏帝納之遂不復改"},
+  {"id": "ccg-p10", "layer": "本文", "quote": "皇后弟侍中竇憲薦眞定令張林為尚書帝以問寵寵對林雖有才能而素行貪濁憲以此深恨寵"},
+  {"id": "ccg-p11", "layer": "本文", "quote": "乃白太后令典喪事欲因過中之"},
+  {"id": "ccg-p12", "layer": "本文", "quote": "瓌亦好士深然之故得出為太山太守後轉廣漢太守"},
+  {"id": "ccg-p13", "layer": "本文", "quote": "寵到顯用良吏王渙鐔顯等以為腹心訟者日減"},
+  {"id": "ccg-p14", "layer": "本文", "quote": "洛縣城南每陰雨常有哭聲聞於府中"},
+  {"id": "ccg-p15", "layer": "本文", "quote": "即勑縣盡收歛葬之自是哭聲遂絶"},
+  {"id": "ccg-p16", "layer": "本文", "quote": "後和帝聞之擢寵為大司農"},
+  {"id": "ccg-p17", "layer": "本文", "quote": "永元六年寵代郭躬為廷尉"},
+  {"id": "ccg-p18", "layer": "本文", "quote": "寵又鉤校律令條法溢於甫刑者除之"},
+  {"id": "ccg-p19", "layer": "本文", "quote": "未及施行會坐詔獄吏與囚交通抵罪"},
+  {"id": "ccg-p20", "layer": "本文", "quote": "十六年代徐防為司空寵雖傳法律而兼通經書"},
+  {"id": "ccg-p21", "layer": "本文", "quote": "在位三年薨"},
+  {"id": "ccg-p22", "layer": "本文", "quote": "寵子忠忠字伯始"}
+ ],
+ "events": [
+  {"id": "ccg-e01", "person": "chen-chong", "kind": "出自", "layer": "本文", "summary": "字は昭公、沛國洨の人。曾祖父の咸は王莽に仕えず、漢の暦の祭りを守り、律令の書を壁に隠した。", "evidence": ["ccg-p01", "ccg-p02"]},
+  {"id": "ccg-e02", "person": "chen-chong", "kind": "辟召", "office": "辭曹", "layer": "本文", "count_status": "1件", "summary": "司徒の鮑昱の府に辟された。掾屬が交遊して事を見ないのを高しとするなか、一人務め、辭曹として天下の獄訟を平らかに裁いた。", "participants": [{"role": "辟した者", "name": "鮑昱", "person": "bao-yu"}], "evidence": ["ccg-p03", "ccg-p04"]},
+  {"id": "ccg-e03", "person": "chen-chong", "kind": "著作", "layer": "本文", "summary": "鮑昱のために、辭訟比七巻を事類で分けて編んだ。公府の法となった。", "participants": [{"role": "上官", "name": "昱", "person": "bao-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ccg-p05"], "links": [{"to": "ccg-e02", "kind": "応答"}]},
+  {"id": "ccg-e04", "person": "chen-chong", "kind": "上疏", "office": "尚書", "layer": "本文", "summary": "肅宗の初め、尚書として、永平の厳しい刑を寛くするよう上疏した。帝は納れ、惨い刑を絶ち、五十余事を令に定めた。", "evidence": ["ccg-p06", "ccg-p07"]},
+  {"id": "ccg-e05", "person": "chen-chong", "kind": "議", "layer": "本文", "summary": "断獄を冬の初めに終える改めを、旱の因とする議に、三正の暦を引いて反対し、改めなかった。", "evidence": ["ccg-p08", "ccg-p09"], "links": [{"to": "ccg-e04", "kind": "作用"}]},
+  {"id": "ccg-e06", "person": "chen-chong", "kind": "妨害", "layer": "本文", "summary": "竇憲の薦めた張林を「才はあるが貪濁」と答えて恨まれた。帝が崩じると太后の喪事を任され、過ちで陥れられかけた。", "participants": [{"role": "怨んだ者", "name": "竇憲", "person": "dou-xian"}, {"role": "退けられた者", "name": "張林", "person": "zhang-lin"}], "evidence": ["ccg-p10", "ccg-p11"]},
+  {"id": "ccg-e07", "person": "chen-chong", "kind": "任命", "office": "太山太守・廣漢太守", "layer": "本文", "summary": "竇瓌の取りなしで太山太守、廣漢太守に出された。王渙と鐔顯を腹心に用い、訴えが減った。", "participants": [{"role": "救済者", "name": "瓌", "person": "dou-gui", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "用いられた者", "name": "王渙", "person": "wang-huan"}, {"role": "用いられた者", "name": "鐔顯", "person": "tan-xian-lyl"}], "evidence": ["ccg-p12", "ccg-p13"], "links": [{"to": "ccg-e06", "kind": "応答"}]},
+  {"id": "ccg-e08", "person": "chen-chong", "kind": "逸話", "layer": "本文", "summary": "雨のたびに城南で哭く声がした。乱の骸骨が葬られていないと聞いて収めさせると、声は絶えた。", "evidence": ["ccg-p14", "ccg-p15"]},
+  {"id": "ccg-e09", "person": "chen-chong", "kind": "任命", "office": "大司農・廷尉", "date_original": "永元六年", "layer": "本文", "summary": "竇憲に使いを送らなかったことを和帝が聞き、大司農に擢でた。永元六年、郭躬に代わって廷尉。", "participants": [{"role": "抜擢した者", "name": "和帝", "person": "he-di"}, {"role": "前任", "name": "郭躬", "person": "guo-gong-tw"}], "evidence": ["ccg-p16", "ccg-p17"]},
+  {"id": "ccg-e10", "person": "chen-chong", "kind": "上言", "layer": "本文", "summary": "律の刑が甫刑の三千を千九百八十九超えているとして、除くよう奏した。施行の前に罪を受けた。", "evidence": ["ccg-p18", "ccg-p19"], "links": [{"to": "ccg-e09", "kind": "応答"}]},
+  {"id": "ccg-e11", "person": "chen-chong", "kind": "死", "office": "司空", "date_original": "十六年", "date_reading": {"era": "永元", "year": 16, "certainty": "文脈", "reason": "前の「永元六年」に続く年の数え。"}, "layer": "本文", "summary": "十六年、徐防に代わって司空。三年で薨じた。", "participants": [{"role": "前任", "name": "徐防", "person": "xu-fang-xg"}], "evidence": ["ccg-p20", "ccg-p21"]}
+ ],
+ "relations": [
+  {"id": "ccg-r01", "person": "chen-chong", "kind": "子", "other": "chen-zhong", "layer": "本文", "note": "忠が子。", "evidence": ["ccg-p22"]}
+ ],
+ "surveys": [
+  {"person": "chen-chong", "topic": "孝廉", "status": "記載なし", "note": "陳寵傳を、子の忠の初めまで読んだ。州郡の吏から司徒府の辟。孝廉の記事は無い。"}
+ ]
+}

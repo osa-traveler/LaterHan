@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "107", "juan_common": "77", "biography": "董宣傳"},
+ "passages": [
+  {"id": "dxn-p01", "layer": "本文", "quote": "董宣字少平陳留圉人也初為司徒侯霸所辟舉高第累遷北海相"},
+  {"id": "dxn-p02", "layer": "本文", "quote": "丹乃令其子殺道行人置屍舍内以塞其咎宣知即收丹父子殺之"},
+  {"id": "dxn-p03", "layer": "本文", "quote": "使門下書佐水丘岑盡殺之"},
+  {"id": "dxn-p04", "layer": "本文", "quote": "董宣生平未曽食人之食況死乎升車而去"},
+  {"id": "dxn-p05", "layer": "本文", "quote": "次應及宣光武馳使騶騎特原宣刑"},
+  {"id": "dxn-p06", "layer": "本文", "quote": "水丘岑受臣㫖意罪不由之願殺臣活岑"},
+  {"id": "dxn-p07", "layer": "本文", "quote": "以宣為江夏太守"},
+  {"id": "dxn-p08", "layer": "本文", "quote": "喜等聞懼即時降散外戚隂氏為郡都尉宣輕慢之坐免"},
+  {"id": "dxn-p09", "layer": "本文", "quote": "時湖陽公主蒼頭白日殺人因匿主家"},
+  {"id": "dxn-p10", "layer": "本文", "quote": "駐車叩馬以刀畫地大言數主之失叱奴下車因格殺之"},
+  {"id": "dxn-p11", "layer": "本文", "quote": "陛下聖德中興而縱奴殺良人將何以理天下乎"},
+  {"id": "dxn-p12", "layer": "本文", "quote": "宣兩手據地終不肯俯"},
+  {"id": "dxn-p13", "layer": "本文", "quote": "天子不與白衣同因勑彊項令出賜錢三十萬"},
+  {"id": "dxn-p14", "layer": "本文", "quote": "京師號為卧虎歌之曰枹鼔不鳴董少平"},
+  {"id": "dxn-p15", "layer": "本文", "quote": "在縣五年年七十四卒於官"},
+  {"id": "dxn-p16", "layer": "本文", "quote": "唯見布被覆屍妻子對哭有大麥數斛敝車一乗帝傷之曰董宣亷潔死乃知之"}
+ ],
+ "events": [
+  {"id": "dxn-e01", "person": "dong-xuan", "kind": "辟召", "office": "北海相", "layer": "本文", "count_status": "1件", "summary": "字は少平、陳留圉の人。司徒の侯霸に辟され、高第に挙げられて北海相に至った。", "participants": [{"role": "辟した者", "name": "侯霸", "person": "hou-ba"}], "evidence": ["dxn-p01"]},
+  {"id": "dxn-e02", "person": "dong-xuan", "kind": "処罰", "layer": "本文", "summary": "大姓の公孫丹が、新居の咎を塞ぐため通りがかりの人を殺して屍を置いたので父子を殺し、騒いだ親党三十余人も殺した。", "participants": [{"role": "殺された者", "name": "丹", "person": "gongsun-dan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "配下", "name": "水丘岑", "person": "shuiqiu-cen"}], "evidence": ["dxn-p02", "dxn-p03"], "links": [{"to": "dxn-e01", "kind": "作用"}]},
+  {"id": "dxn-e03", "person": "dong-xuan", "kind": "下獄", "office": "懐令", "layer": "本文", "summary": "濫りに殺したと廷尉に繋がれ、刑の日に出された食事を「人の食を食べたことはない」と断った。次が宣の番のとき、光武の騎が刑を止めた。罪は自分にあるので岑を活かせと言い、懐令に左轉となった。", "participants": [{"role": "救済者", "name": "光武", "person": "guangwu-di"}, {"role": "救おうとした相手", "name": "水丘岑", "person": "shuiqiu-cen"}], "evidence": ["dxn-p04", "dxn-p05", "dxn-p06"], "links": [{"to": "dxn-e02", "kind": "応答"}]},
+  {"id": "dxn-e04", "person": "dong-xuan", "kind": "任命", "office": "江夏太守", "layer": "本文", "summary": "江夏太守のとき、名だけで賊が散った。隂氏の都尉を軽んじて免じられた。", "evidence": ["dxn-p07", "dxn-p08"]},
+  {"id": "dxn-e05", "person": "dong-xuan", "kind": "処罰", "office": "洛陽令", "layer": "本文", "summary": "洛陽令として、湖陽公主の車を止め、人を殺して匿われていた奴を引き出して格殺した。", "participants": [{"role": "相手", "name": "湖陽公主", "person": "huyang-gongzhu"}], "evidence": ["dxn-p09", "dxn-p10"]},
+  {"id": "dxn-e06", "person": "dong-xuan", "kind": "問答", "layer": "本文", "summary": "箠殺しようとする帝に「奴に良人を殺させて、どう天下を治めるのか」と言い、頭を柱に打って血を流した。公主に謝れと押さえられても首を曲げず、帝は笑って「天子は白衣と同じではない」と「彊項令」を出させ、三十万を賜った。", "evidence": ["dxn-p11", "dxn-p12", "dxn-p13"], "links": [{"to": "dxn-e05", "kind": "応答"}]},
+  {"id": "dxn-e07", "person": "dong-xuan", "kind": "評価", "layer": "本文", "summary": "豪彊が震え、京師は「卧虎」と号し、「枹鼔鳴らず董少平」と歌った。", "evidence": ["dxn-p14"], "links": [{"to": "dxn-e06", "kind": "作用"}]},
+  {"id": "dxn-e08", "person": "dong-xuan", "kind": "死", "layer": "本文", "summary": "五年務めて七十四で死んだ。布の被で屍を覆い、大麥數斛と破れた車一つしか無かった。帝は「廉潔を死んで初めて知った」と傷んだ。", "evidence": ["dxn-p15", "dxn-p16"]}
+ ],
+ "notes": [
+  {"id": "dxn-q01", "kind": "考察", "person": "dong-xuan", "persons": ["guangwu-di", "yang-qiu", "zhou-yu-wt"], "title": "酷吏伝に入れられた、強い首", "detail": "董宣は人を多く殺し、一族三十余人も殺している。同じ人が、帝の姉の奴を殺して首を曲げず、貧しく死んだ。酷吏と清官は、この時代には一人の中にある。黄昌・周䊸・陽球も、同じ見方で読める。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["dxn-e02", "dxn-e06"], "evidence": ["dxn-p03", "dxn-p12"]}
+ ],
+ "surveys": [
+  {"person": "dong-xuan", "topic": "孝廉", "status": "記載なし", "note": "董宣伝を終わりまで読んだ。司徒侯霸の辟。孝廉の記事は無い。"}
+ ]
+}

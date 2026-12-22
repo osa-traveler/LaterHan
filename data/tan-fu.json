@@ -1,0 +1,28 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "97", "juan_common": "67", "biography": "檀敷傳"},
+ "passages": [
+  {"id": "tfu-p01", "layer": "本文", "quote": "檀敷字文有山陽瑕丘人也少為諸生家貧而志清不受鄉里施恵"},
+  {"id": "tfu-p02", "layer": "本文", "quote": "舉孝亷連辟公府皆不就"},
+  {"id": "tfu-p03", "layer": "本文", "quote": "立精舍教授逺方至者常數百人"},
+  {"id": "tfu-p04", "layer": "本文", "quote": "桓帝時博士徴不就"},
+  {"id": "tfu-p05", "layer": "本文", "quote": "靈帝即位太尉黄瓊舉方正對䇿合時宜再遷議郎補䝉令"},
+  {"id": "tfu-p06", "layer": "本文", "quote": "以郡守非其人棄官去家無産業子孫同衣而出年八十卒于家"},
+  {"id": "tfu-p07", "layer": "本文", "quote": "靈帝即位太尉黄瓊舉方正"}
+ ],
+ "events": [
+  {"id": "tfu-e01", "person": "tan-fu", "kind": "出自", "layer": "本文", "summary": "字は文有、山陽瑕丘の人。貧しいが志が清く、郷里の施しを受けなかった。", "evidence": ["tfu-p01"]},
+  {"id": "tfu-e02", "person": "tan-fu", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["tfu-p02"]},
+  {"id": "tfu-e03", "person": "tan-fu", "kind": "辞退", "layer": "本文", "summary": "孝廉にも、続けての公府の辟にも、みな就かなかった。", "evidence": ["tfu-p02"], "links": [{"to": "tfu-e02", "kind": "応答"}]},
+  {"id": "tfu-e04", "person": "tan-fu", "kind": "教授", "layer": "本文", "summary": "精舍を立てて教え、遠方から来る者がいつも数百人。", "evidence": ["tfu-p03"]},
+  {"id": "tfu-e05", "person": "tan-fu", "kind": "辞退", "layer": "本文", "summary": "桓帝のとき博士に徴されたが就かなかった。", "evidence": ["tfu-p04"]},
+  {"id": "tfu-e06", "person": "tan-fu", "kind": "推薦", "category": "方正", "layer": "本文", "count_status": "1件", "summary": "靈帝のとき太尉の黄瓊が方正に挙げた。対策が時宜にかない、議郎、䝉令となった。", "participants": [{"role": "推薦者", "name": "黄瓊", "person": "huang-qiong"}], "evidence": ["tfu-p05"]},
+  {"id": "tfu-e07", "person": "tan-fu", "kind": "辞任", "layer": "本文", "summary": "郡守がその人でないとして去った。財産は無く、子孫は一枚の衣を代わるがわる着て出た。八十歳。", "evidence": ["tfu-p06"], "links": [{"to": "tfu-e06", "kind": "作用"}]}
+ ],
+ "notes": [
+  {"id": "tfu-q01", "kind": "未解決点", "person": "tan-fu", "persons": ["huang-qiong"], "title": "靈帝のときに「太尉黄瓊」", "detail": "伝は、靈帝の即位のあと太尉の黄瓊が方正に挙げたと書く。黄瓊は桓帝の延熹七年に死んでおり、合わない。別の太尉か、時期の誤りと見える。底本のまま置く。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "黄瓊の死の年を、黄瓊伝と本紀で確かめ、靈帝初めの太尉を並べる。", "date": "2026-12-23", "events": ["tfu-e06"], "evidence": ["tfu-p07"]}
+ ],
+ "surveys": [
+  {"person": "tan-fu", "topic": "孝廉", "status": "記載あり", "note": "黨錮列傳の檀敷の項を終わりまで読んだ。「舉孝亷連辟公府皆不就」。"}
+ ]
+}

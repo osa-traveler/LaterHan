@@ -1,0 +1,45 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "73", "juan_common": "43", "biography": "何敞傳"},
+ "passages": [
+  {"id": "hcg-p01", "layer": "本文", "quote": "何敞字文髙扶風平陵人也"},
+  {"id": "hcg-p02", "layer": "本文", "quote": "六世祖比干學尚書於晁錯武帝時為廷尉正"},
+  {"id": "hcg-p03", "layer": "本文", "quote": "元和中辟太尉宋由府由待以殊禮"},
+  {"id": "hcg-p04", "layer": "本文", "quote": "乃言於二公曰夫瑞應依徳而至災異緣政而生"},
+  {"id": "hcg-p05", "layer": "本文", "quote": "由安懼然不敢答"},
+  {"id": "hcg-p06", "layer": "本文", "quote": "敞奏記由曰"},
+  {"id": "hcg-p07", "layer": "本文", "quote": "由不能用"},
+  {"id": "hcg-p08", "layer": "本文", "quote": "侍中竇憲遂令人刺殺暢於城門屯衛之中"},
+  {"id": "hcg-p09", "layer": "本文", "quote": "請獨奏案由乃許焉二府聞敞行皆遣主者随之於是推舉具得事實"},
+  {"id": "hcg-p10", "layer": "本文", "quote": "以髙第拜侍御史"},
+  {"id": "hcg-p11", "layer": "本文", "quote": "後拜為尚書"},
+  {"id": "hcg-p12", "layer": "本文", "quote": "匈奴無逆節之罪漢朝無可慙之恥"},
+  {"id": "hcg-p13", "layer": "本文", "quote": "咸謂叔段州吁復生於漢"},
+  {"id": "hcg-p14", "layer": "本文", "quote": "憲乃白出敞為濟南太傅敞至國輔康以道義數引法度諫正之康敬禮焉"},
+  {"id": "hcg-p15", "layer": "本文", "quote": "敞疾文俗吏以苛刻求當時名譽故在職以寛和為政"},
+  {"id": "hcg-p16", "layer": "本文", "quote": "脩理鮦陽舊渠百姓頼其利墾田增三萬餘頃"},
+  {"id": "hcg-p17", "layer": "本文", "quote": "及竇氏敗有司奏敞子與夏陽侯瓌厚善坐免官"},
+  {"id": "hcg-p18", "layer": "本文", "quote": "常忿疾中常侍蔡倫倫深憾之"},
+  {"id": "hcg-p19", "layer": "本文", "quote": "倫因奏敞詐病坐抵罪卒於家"},
+  {"id": "hcg-p20", "layer": "本文", "quote": "常忿疾中常侍蔡倫倫深憾之元興元年"}
+ ],
+ "events": [
+  {"id": "hcg-e01", "person": "he-chang", "kind": "出自", "layer": "本文", "summary": "字は文髙、扶風平陵の人。六世の祖の比干は張湯と争った廷尉正。", "evidence": ["hcg-p01", "hcg-p02"]},
+  {"id": "hcg-e02", "person": "he-chang", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "招きをいつも断っていたが、元和中に太尉の宋由の府に辟され、特に礼遇された。", "participants": [{"role": "辟した者", "name": "宋由", "person": "song-you"}], "evidence": ["hcg-p03"]},
+  {"id": "hcg-e03", "person": "he-chang", "kind": "進言", "layer": "本文", "summary": "奇鳥や草木を瑞祥とするのを、災異だと宋由と袁安に説いた。安は答えなかった。まもなく肅宗が崩じた。", "participants": [{"role": "説かれた者", "name": "安", "person": "yuan-an", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "説かれた者", "name": "由", "person": "song-you", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hcg-p04", "hcg-p05"]},
+  {"id": "hcg-e04", "person": "he-chang", "kind": "奏記", "layer": "本文", "summary": "賞賜が度を過ぎて倉が空だと、宋由に奏記した。用いられなかった。", "participants": [{"role": "説かれた者", "name": "由", "person": "song-you", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hcg-p06", "hcg-p07"]},
+  {"id": "hcg-e05", "person": "he-chang", "kind": "事績", "layer": "本文", "summary": "竇憲が都鄉侯の劉暢を刺し殺させると、三公は盗賊に関わらないという故事を破り、自ら出て調べ、事実を明らかにした。", "participants": [{"role": "殺した者", "name": "竇憲", "person": "dou-xian"}, {"role": "殺された者", "name": "暢", "person": "liu-chang-dx", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hcg-p08", "hcg-p09"], "links": [{"to": "hcg-e02", "kind": "作用"}]},
+  {"id": "hcg-e06", "person": "he-chang", "kind": "昇進", "office": "侍御史・尚書", "layer": "本文", "summary": "髙第で侍御史、のち尚書。", "evidence": ["hcg-p10", "hcg-p11"], "links": [{"to": "hcg-e05", "kind": "応答"}]},
+  {"id": "hcg-e07", "person": "he-chang", "kind": "上疏", "layer": "本文", "summary": "匈奴への出兵と、竇篤・竇景の邸の造営を諫め、尚書として竇憲兄弟の専権を、叔段・州吁にたとえて封事を上した。", "evidence": ["hcg-p12", "hcg-p13"]},
+  {"id": "hcg-e08", "person": "he-chang", "kind": "転任", "office": "濟南太傅", "layer": "本文", "summary": "憲らに怨まれて濟南太傅に出され、驕った王の康を道義で正した。康は敬った。", "participants": [{"role": "退けた者", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["hcg-p14"], "links": [{"to": "hcg-e07", "kind": "応答"}]},
+  {"id": "hcg-e09", "person": "he-chang", "kind": "治績", "office": "汝南太守", "layer": "本文", "summary": "汝南太守として寛和に治め、春秋の義で寃獄を断じ、鮦陽の旧渠を修めて田三万余頃を増した。", "evidence": ["hcg-p15", "hcg-p16"]},
+  {"id": "hcg-e10", "person": "he-chang", "kind": "免職", "layer": "本文", "summary": "竇氏が敗れると、子が竇瓌と親しかったとして免じられた。", "participants": [{"role": "連坐のもと", "name": "夏陽侯瓌", "person": "dou-gui"}], "evidence": ["hcg-p17"]},
+  {"id": "hcg-e11", "person": "he-chang", "kind": "誣告", "layer": "本文", "summary": "中常侍の蔡倫をいつも憎み、倫に恨まれた。病で斎戒に加わらず、のち行列にいたのを偽りの病と奏されて罪を受けた。", "participants": [{"role": "弾劾した者", "name": "蔡倫", "person": "cai-lun"}], "evidence": ["hcg-p18", "hcg-p19"]}
+ ],
+ "notes": [
+  {"id": "hcg-q01", "kind": "考察", "person": "he-chang", "persons": ["cai-lun"], "title": "紙の蔡倫の、もう一つの記事", "detail": "蔡倫伝は、倫を才学と実直で帝を諫めた人と書く。何敞伝では、病の届けの穴を突いて恨みを晴らす人として出る。宋貴人の件と並べて読む材料になる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["hcg-e11"], "evidence": ["hcg-p20"]}
+ ],
+ "surveys": [
+  {"person": "he-chang", "topic": "孝廉", "status": "記載なし", "note": "何敞伝を終わりまで読んだ。太尉府の辟。孝廉の記事は無い。"}
+ ]
+}
