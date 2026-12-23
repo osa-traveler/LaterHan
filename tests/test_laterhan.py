@@ -571,6 +571,16 @@ class DatabaseTest(unittest.TestCase):
                      if l["kind"] == "経路" and order.get(l["to"], len(events)) < order[e["id"]]]
         self.assertEqual(back, [])
 
+    def test_reading_refs(self):
+        """読み物が引く番号は、すべて記録にある。"""
+        import re
+        from pathlib import Path
+        text = (Path(__file__).resolve().parent.parent / "Docs" / "road-to-sanguo.md").read_text(encoding="utf-8")
+        refs = set(re.findall(r"`([a-z]+-[eq]\d+)`", text))
+        have = {r[0] for r in self.con.execute("SELECT id FROM events UNION SELECT id FROM notes")}
+        self.assertTrue(refs)
+        self.assertEqual(refs - have, set())
+
     def test_no_missing_recommendation(self):
         """記載ありとした人には、推薦の記録がある。"""
         self.assertIn("欠損（記載ありとしたのに推薦の記録が無い）：0 人", self.run_cli("stats", "孝廉"))

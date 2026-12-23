@@ -116,6 +116,9 @@
   ],
   "origins": [
     {"person": "diwu-lun", "place": "jingzhao-changling", "passage": "wl-p01"},
+    {"person": "huan-di", "place": "nanyang-caiyang", "passage": "gw-p01", "via": ["liu-yi-lw", "liu-kai-hj", "zhang-di", "ming-di", "guangwu-di"], "via_evidence": ["hdi-p01", "org-p60", "org-p56", "org-p57", "org-p51"], "certainty": "文脈"},
+    {"person": "ling-di", "place": "nanyang-caiyang", "passage": "gw-p01", "via": ["liu-kai-hj", "zhang-di", "ming-di", "guangwu-di"], "via_evidence": ["ldi-p01", "org-p56", "org-p57", "org-p51"], "certainty": "文脈"},
+    {"person": "xian-di", "place": "nanyang-caiyang", "passage": "gw-p01", "via": ["ling-di", "liu-kai-hj", "zhang-di", "ming-di", "guangwu-di"], "via_evidence": ["xdi-p01", "ldi-p01", "org-p56", "org-p57", "org-p51"], "certainty": "文脈"},
     {"person": "zhao-qi", "place": "jingzhao-changling", "passage": "zqi-p01"},
     {"person": "diwu-zhong", "place": "jingzhao-changling", "passage": "wl-p01", "via": ["diwu-lun"], "via_evidence": ["wl-p57"], "certainty": "文脈"},
     {"person": "han-kang", "place": "jingzhao-baling", "passage": "hk-p01"},
