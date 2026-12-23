@@ -19,7 +19,7 @@ python3 -m laterhan load
 python3 -m unittest discover -s tests -t .
 ```
 
-コマンドの一覧は README。よく使うもの：`timeline <人>`、`notes [人]`、`stats 孝廉`、`edicts [語] [--full]`、`edicts --for <人>`、`patrons [人]`、`check [人か巻]`、`kinds`、`offices [官]`、`compare [人]`、`text <語>`（底本の全文検索）。中身についての問いに答えるときは、スキル `research` に従う。
+コマンドの一覧は README。よく使うもの：`timeline <人>`、`notes [人]`、`stats 孝廉`、`edicts [語] [--full]`、`edicts --for <人>`、`patrons [人]`、`check [人か巻]`、`kinds`、`offices [官]`、`sangong [官か人]`（三公の在任）、`compare [人]`、`text <語>`（底本の全文検索）。中身についての問いに答えるときは、スキル `research` に従う。
 
 ## 記録を足すときに知っておくこと
 

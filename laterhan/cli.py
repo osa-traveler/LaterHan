@@ -12,6 +12,7 @@
   python3 -m laterhan eras [延熹]        年号と西暦の一覧（名を付けると根拠も）
   python3 -m laterhan check [曹騰|108]    影印と見比べるための一覧（ページごと。--done で照合済み）
   python3 -m laterhan kinds [官歴]       出来事の種類と分類、件数（分類か種類を付けると出来事も）
+  python3 -m laterhan sangong [太尉]      三公の在任を年の順に（人物でも引ける。--full で根拠）
   python3 -m laterhan text 黨錮          底本の本文と注を語で探す（記録に拾っていない記事も出る）
   python3 -m laterhan view               ビューワを開く（http://127.0.0.1:8025/。止めるのは Ctrl+C）
   python3 -m laterhan export             ビューワを build/site/ に書き出す（置けばそのまま動く）
@@ -338,6 +339,44 @@ def cmd_offices(con, args) -> None:
             " ほかの官と一緒" if r["together"] > 1 else ""))
 
 
+SEAT_WAS = {"太尉": "大司馬", "司徒": "大司徒", "司空": "大司空"}
+
+
+def cmd_sangong(con, args) -> None:
+    """三公の在任を、席ごとに年の順で出す。人を付ければ、その人の分だけ。"""
+    seat = next((s for s, was in SEAT_WAS.items() if args.name in (s, was)), None)
+    where, key = ("t.seat = ?", (seat,)) if seat else ("1", ())
+    if args.name and not seat:
+        rows = con.execute("SELECT 1 FROM tenures WHERE name = ?", (args.name,)).fetchone()
+        where, key = ("t.name = ?", (args.name,)) if rows else ("t.person_id = ?", (find_person(con, args.name)["id"],))
+    rows = con.execute(
+        "SELECT t.*, a.name AS sera, a.start_year + t.start_year - 1 AS swest, b.name AS eera, "
+        "b.start_year + t.end_year - 1 AS ewest FROM tenures t JOIN eras a ON a.id = t.start_era "
+        "JOIN eras b ON b.id = t.end_era WHERE " + where +
+        " ORDER BY CASE t.seat WHEN '太尉' THEN 1 WHEN '司徒' THEN 2 ELSE 3 END, t.seq", key).fetchall()
+    if not rows:
+        raise SystemExit("三公の在任が見つからない: %s" % args.name)
+    print("# 三公の在任（%d 件、%d 人）" % (len(rows), len({r["person_id"] or r["name"] for r in rows})))
+    print("本紀の任免の記事による。西暦は年号の年を直したもので、年の終わりの月は翌年に入ることがある。")
+    print("建武二十七年（51）に、大司馬を太尉に改め、大司徒・大司空から「大」を取った。\n")
+    shown = None
+    for r in rows:
+        if r["seat"] != shown:
+            shown = r["seat"]
+            print("## %s（建武二十七年より前は%s）" % (shown, SEAT_WAS[shown]))
+        when = lambda s, era, west: "%d（%s%s年%s%s）" % (west, era, "元" if r[s + "_year"] == 1 else r[s + "_year"], r[s + "_month"] or "", r[s + "_day"] or "")
+        end = "%sへ" % r["end_to"] if r["end_to"] else r["end_kind"]
+        print("  %s %s：%s 〜 %s %s%s" % (
+            r["id"], r["name"], when("start", r["sera"], r["swest"]), when("end", r["eera"], r["ewest"]), end,
+            "［%s%s］" % (r["duty"], r["title"]) if r["duty"] else ""))
+        if args.full:
+            for key in ("start_passage", "end_passage"):
+                p = con.execute("SELECT p.*, s.title FROM passages p JOIN sources s ON s.id = p.source_id WHERE p.id = ?", (r[key],)).fetchone()
+                print("    根拠 " + passage_line(p))
+        if r["note"]:
+            print("    注記：" + r["note"])
+
+
 def cmd_compare(con, args) -> None:
     """二つの書が書いた同じ出来事を、引用つきで並べる。"""
     person = find_person(con, args.person)["id"] if args.person else None
@@ -630,6 +669,9 @@ def main(argv=None) -> int:
     p.add_argument("name", nargs="?")
     p = sub.add_parser("offices", help="官の一覧と、その官が出る人")
     p.add_argument("name", nargs="?", help="官名（太尉、潁川太守 など）")
+    p = sub.add_parser("sangong", help="三公（太尉・司徒・司空）の在任を年の順に")
+    p.add_argument("name", nargs="?", help="官（太尉 など）か、人物")
+    p.add_argument("--full", action="store_true", help="根拠の原文を出す")
     p = sub.add_parser("compare", help="二つの書が書いた同じ出来事を並べる")
     p.add_argument("person", nargs="?", help="人物（番号か名）")
     p = sub.add_parser("edicts", help="推薦を命じる詔と、選挙の制度の年表")
@@ -662,7 +704,7 @@ def main(argv=None) -> int:
             report = db.load_all(args.db)
             con = db.connect(args.db)
             counts = ["%s %d" % (t, con.execute("SELECT COUNT(*) FROM %s" % t).fetchone()[0])
-                      for t in ("persons", "passages", "events", "relations", "event_links", "notes", "mentions", "eras")]
+                      for t in ("persons", "passages", "events", "relations", "event_links", "notes", "mentions", "eras", "tenures")]
             print("投入した: " + "、".join(counts))
             for line in report:
                 print("  保護: " + line)
@@ -675,7 +717,7 @@ def main(argv=None) -> int:
             print("書き出した: %s" % args.out)
             return 0
         con = db.connect(args.db)
-        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "offices": cmd_offices, "compare": cmd_compare, "check": cmd_check, "edicts": cmd_edicts, "patrons": cmd_patrons, "text": cmd_text}[args.command](con, args)
+        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "offices": cmd_offices, "sangong": cmd_sangong, "compare": cmd_compare, "check": cmd_check, "edicts": cmd_edicts, "patrons": cmd_patrons, "text": cmd_text}[args.command](con, args)
     except db.DataError as e:
         print("エラー: %s" % e, file=sys.stderr)
         return 1

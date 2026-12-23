@@ -473,6 +473,41 @@ def western(era, year: Optional[int]) -> str:
     return "西暦%d年" % (era["start_year"] + year - 1)
 
 
+def load_tenures(con, records: dict) -> List[str]:
+    """三公の在任を入れる。人物・年号・根拠が全部入ってから呼ぶ。"""
+    report: List[str] = []
+    names = era_names(con)
+    seqs: Dict[str, int] = {}
+    last: Dict[str, int] = {}
+    for t in records.get("tenures", []):
+        seat = t["seat"]
+        seqs[seat] = seqs.get(seat, 0) + 1
+        row = {"id": t["id"], "seat": seat, "seq": seqs[seat], "title": t["title"], "duty": t.get("duty"),
+               "name": t["name"], "person_id": t.get("person"), "end_kind": t["end"]["kind"],
+               "end_to": t["end"].get("to"), "note": t.get("note"), "review": t.get("review") or records.get("review")}
+        if t.get("person") and not con.execute("SELECT 1 FROM persons WHERE id = ?", (t["person"],)).fetchone():
+            raise DataError("在任 %s が指す人物が無い: %s" % (t["id"], t["person"]))
+        west = {}
+        for side in ("start", "end"):
+            d = t[side]
+            if d["era"] not in names:
+                raise DataError("在任 %s が指す年号が無い: %s" % (t["id"], d["era"]))
+            if not con.execute("SELECT 1 FROM passages WHERE id = ?", (d["passage"],)).fetchone():
+                raise DataError("在任 %s が指す根拠が無い: %s" % (t["id"], d["passage"]))
+            era = con.execute("SELECT * FROM eras WHERE id = ?", (names[d["era"]],)).fetchone()
+            if not 1 <= d["year"] <= era["end_year"] - era["start_year"] + 1:
+                raise DataError("在任 %s：%s に %d 年は無い" % (t["id"], d["era"], d["year"]))
+            west[side] = era["start_year"] + d["year"] - 1
+            row.update({side + "_era": era["id"], side + "_year": d["year"], side + "_month": d.get("month"),
+                        side + "_day": d.get("day"), side + "_passage": d["passage"]})
+        if not last.get(seat, 0) <= west["start"] <= west["end"]:
+            raise DataError("在任 %s の年が、前の人か本人の退任と前後する" % t["id"])
+        last[seat] = west["end"]
+        if not _protected(con, "tenures", t["id"], row["review"], report):
+            _upsert(con, "tenures", row)
+    return report
+
+
 def load_notes(con, records: dict, default_review: Optional[str] = None) -> List[str]:
     """メモを入れる。指す先の記録があることを確かめるので、記録を全部入れた後に呼ぶ。"""
     report: List[str] = []
@@ -673,7 +708,7 @@ def check_unique_origins(files: List[dict]) -> None:
 
 def check_unique_ids(files: List[dict]) -> None:
     """記録の番号が、ファイルの中でも間でも重なっていないことを確かめる。重なると、後のものが前のものを黙って置き換える。"""
-    for key in ("passages", "events", "relations", "notes", "places"):
+    for key in ("passages", "events", "relations", "notes", "places", "tenures"):
         seen = set()
         for records in files:
             for r in records.get(key, []):
@@ -707,6 +742,7 @@ def load_all(path: Path, data_dir: Path = DATA_DIR, sources_dir: Path = SOURCES_
         for records in files:  # 時の読み・登場・メモは、指す先の記録が全部入ってから
             load_dates(con, records)
             load_mentions(con, records)
+            report += load_tenures(con, records)
             report += load_notes(con, records)
         for records in files:
             report += load_places(con, records)

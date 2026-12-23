@@ -34,6 +34,7 @@ python3 -m laterhan edicts          # 命令荐举的诏书与选举制度的记
 python3 -m laterhan edicts --for 李膺  # 把某人入仕的记事与邻近年份的诏书、当时有效的制度对照
 python3 -m laterhan patrons         # 从荐举、辟召、征召一方列出“谁举了谁”（patrons 胡廣 只看一人）
 python3 -m laterhan offices 太尉    # 按年列出任某官的人（省略官名则列出官职一览）
+python3 -m laterhan sangong 太尉    # 按年列出三公（太尉、司徒、司空）的任期（省略则列出全部，也可用人名查询；--full 附依据）
 python3 -m laterhan compare 曹操    # 并列《三国志》与《后汉书》对同一事件的记载
 python3 -m laterhan text 黨錮       # 在底本的正文与注中全文检索；异体字一并匹配，尚未录入的地方标为“記録：無し”
 python3 -m laterhan check 曹騰      # 供与影印本逐页核对的清单（也可按卷筛选；--done 列出已核对者）

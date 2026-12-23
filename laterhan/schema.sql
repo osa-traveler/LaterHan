@@ -250,6 +250,33 @@ CREATE TABLE IF NOT EXISTS era_evidence (
     PRIMARY KEY (era_id, passage_id)
 );
 
+-- 三公の在任。本紀の任免の記事から、就任と退任を一組にしたもの（data/sangong.json）。
+-- 出来事（events）とは別に持つ。人物として登録していない人もいるので、person_id は空でもよい。
+CREATE TABLE IF NOT EXISTS tenures (
+    id            TEXT PRIMARY KEY,
+    seat          TEXT NOT NULL CHECK (seat IN ('太尉', '司徒', '司空')), -- 三公のどの席か。改称の前もここに寄せる
+    seq           INTEGER NOT NULL,   -- 席の中での順（年代の順）
+    title         TEXT NOT NULL,      -- そのときの官名（大司馬、大司徒、大司空 など）
+    duty          TEXT CHECK (duty IN ('行')), -- 行（代行）。ふつうの任命なら空
+    name          TEXT NOT NULL,      -- 底本の表記
+    person_id     TEXT REFERENCES persons(id),
+    start_era     TEXT NOT NULL REFERENCES eras(id),
+    start_year    INTEGER NOT NULL,   -- その年号の何年か
+    start_month   TEXT,               -- 原文の書き方（七月、閏月）
+    start_day     TEXT,               -- 干支。その記事に付いていると読めるものだけ
+    start_passage TEXT NOT NULL REFERENCES passages(id),
+    end_era       TEXT NOT NULL REFERENCES eras(id),
+    end_year      INTEGER NOT NULL,
+    end_month     TEXT,
+    end_day       TEXT,
+    end_passage   TEXT NOT NULL REFERENCES passages(id),
+    end_kind      TEXT NOT NULL CHECK (end_kind IN ('免罷', '死', '転任', '廃官')),
+    end_to        TEXT,               -- 転任の先
+    note          TEXT,
+    review        TEXT NOT NULL,
+    CHECK ((end_kind = '転任') = (end_to IS NOT NULL))
+);
+
 -- 人物ごと・問いごとの調べの状態。無い行は「未調査」。
 CREATE TABLE IF NOT EXISTS surveys (
     person_id TEXT NOT NULL REFERENCES persons(id) ON DELETE CASCADE,
@@ -322,6 +349,9 @@ CREATE INDEX IF NOT EXISTS ix_relations_other ON relations (other_id);
 CREATE INDEX IF NOT EXISTS ix_relation_evidence_passage ON relation_evidence (passage_id);
 CREATE INDEX IF NOT EXISTS ix_note_persons_person ON note_persons (person_id);
 CREATE INDEX IF NOT EXISTS ix_era_evidence_passage ON era_evidence (passage_id);
+CREATE INDEX IF NOT EXISTS ix_tenures_person ON tenures (person_id);
+CREATE INDEX IF NOT EXISTS ix_tenures_start ON tenures (start_passage);
+CREATE INDEX IF NOT EXISTS ix_tenures_end ON tenures (end_passage);
 CREATE INDEX IF NOT EXISTS ix_origins_passage ON origins (passage_id);
 CREATE INDEX IF NOT EXISTS ix_origins_place ON origins (place_id);
 CREATE INDEX IF NOT EXISTS ix_origin_via_passage ON origin_via (passage_id);

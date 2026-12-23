@@ -34,6 +34,7 @@ python3 -m laterhan edicts          # edicts ordering recommendations and entrie
 python3 -m laterhan edicts --for 李膺  # set a person's recruitment events beside the edicts of nearby years and the rules then in force
 python3 -m laterhan patrons         # who recommended, summoned or put forward whom, listed by the recommending side (patrons 胡廣 for one person)
 python3 -m laterhan offices 太尉    # who held an office, in order of year (omit the name for the list of offices)
+python3 -m laterhan sangong 太尉    # tenures of the Three Excellencies in order of year (omit the name for all three seats; a person also works; --full adds the passages)
 python3 -m laterhan compare 曹操    # the same events as told by the Sanguozhi and the Hou Hanshu, side by side
 python3 -m laterhan text 黨錮       # search the full source text and commentary for a word; character variants are matched, and places not yet entered as records are marked 記録：無し
 python3 -m laterhan check 曹騰      # checklist for comparing quotations with the facsimile, page by page (a chapter number also works; --done lists those already compared)

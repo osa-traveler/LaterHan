@@ -84,7 +84,7 @@ class DatabaseTest(unittest.TestCase):
         tables = ["sources", "source_pages", "persons", "person_names", "passages", "events",
                   "event_participants", "event_evidence", "event_links", "relations",
                   "relation_evidence", "surveys", "notes", "note_persons", "note_refs", "mentions", "identifications",
-                  "eras", "era_names", "era_evidence", "places", "origins", "origin_via", "origin_gaps"]
+                  "eras", "era_names", "era_evidence", "places", "origins", "origin_via", "origin_gaps", "tenures"]
         return {t: self.con.execute("SELECT COUNT(*) FROM %s" % t).fetchone()[0] for t in tables}
 
     def run_cli(self, *argv):
@@ -347,6 +347,38 @@ class DatabaseTest(unittest.TestCase):
         self.assertEqual(missing, [])
         # 通行の表記でも引ける
         self.assertEqual(db.era_names(self.con)["建寧"], db.era_names(self.con)["建寜"])
+
+    def test_tenures_follow_the_annals(self):
+        """三公の在任：席ごとに、就任の記事が本紀に出る順に並ぶ。退任は就任より後で、次の人の就任より後にならない。"""
+        order = {j: i for i, j in enumerate(["1上", "1下", "2", "3", "4", "5", "6", "7", "8", "9"])}
+        at = {r["id"]: (order.get(r["juan"], -1), r["char_offset"], r["char_offset"] + len(r["quote"])) for r in
+              self.con.execute("SELECT id, juan, char_offset, quote FROM passages WHERE id LIKE 'sg-%'")}
+        for seat in ("太尉", "司徒", "司空"):
+            rows = self.con.execute("SELECT * FROM tenures WHERE seat = ? ORDER BY seq", (seat,)).fetchall()
+            self.assertGreater(len(rows), 60)
+            for r in rows:
+                self.assertLess(at[r["start_passage"]][:2], at[r["end_passage"]][::2], r["id"])
+            for a, b in zip(rows, rows[1:]):
+                self.assertLess(at[a["start_passage"]][:2], at[b["start_passage"]][:2], b["id"])
+                self.assertLessEqual(at[a["end_passage"]][:2], at[b["start_passage"]][::2], b["id"])
+
+    def test_tenure_titles_change_in_jianwu_27(self):
+        old = {"太尉": "大司馬", "司徒": "大司徒", "司空": "大司空"}
+        for r in self.con.execute("SELECT t.*, e.name AS era FROM tenures t JOIN eras e ON e.id = t.start_era"):
+            before = r["era"] == "建武" and r["start_year"] < 27
+            self.assertEqual(r["title"], old[r["seat"]] if before else r["seat"], r["id"])
+
+    def test_tenures_name_known_persons(self):
+        """登録した人と同じ姓名なら、結び付けるか、注記にわけを書く。"""
+        rows = self.con.execute("SELECT t.id FROM tenures t JOIN persons p ON p.name = t.name "
+                                "WHERE t.person_id IS NULL AND t.note IS NULL").fetchall()
+        self.assertEqual([tuple(r) for r in rows], [])
+
+    def test_sangong_command(self):
+        out = self.run_cli("sangong", "太尉")
+        self.assertIn("李固：144（建康元年八月）", out)
+        self.assertNotIn("## 司徒", out)
+        self.assertIn("司徒", self.run_cli("sangong", "胡廣", "--full"))
 
     def test_year_numbers(self):
         self.assertEqual([db.year_number(x) for x in ("元", "九", "十", "十一", "二十", "二十五")], [1, 9, 10, 11, 20, 25])
