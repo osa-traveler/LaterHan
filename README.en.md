@@ -2,6 +2,10 @@
 
 [日本語](README.md) | English | [中文](README.cn.md)
 
+![The viewer's "relations" view, centred on Chen Fan: ties grouped by kind, with the source passage and records on the right](Docs/images/viewer.png)
+
+*The viewer's "relations" view (Chen Fan 陳蕃). The faces are imagined, AI-generated portraits. To open it, see `view` under Usage. The interface is in Japanese.*
+
 A personal research database built from the *Hou Hanshu* (後漢書, Book of the Later Han). It traces what kind of family a person grew up in, who noticed them, which recommendations they received or declined, and how they came to hold office.
 
 The *Hou Hanshu* is the standard history of the Later (Eastern) Han dynasty (25–220 CE), written in annals-and-biographies form. The 10 chapters of annals and 80 chapters of biographies are by Fan Ye (范曄) of the Liu Song dynasty. The 30 chapters of treatises come from the *Xu Hanshu* (續漢書) by Sima Biao (司馬彪) of the Western Jin and were added later. There are 120 chapters in all.
@@ -87,7 +91,7 @@ build/     database and exported viewer (rebuildable; not in git)
 | Programs (`laterhan/`, `viewer/`, `tools/`, `tests/`) | MIT ([LICENSE](LICENSE)) |
 | Records and documents (`data/`, `Docs/`, `devlog/`, READMEs) | CC BY 4.0 ([data/LICENSE](data/LICENSE)). Credit "LaterHan (osa-traveler)" and give the location of this repository. Coordinates in `data/places.json` come from Wikidata (CC0) |
 | Base map (`viewer/geo/`) | Natural Earth v5.1.2 (public domain). Coastlines and rivers are modern |
-| Portraits (images in `portraits/`) | AI-generated imagined portraits; not covered by CC BY 4.0, terms of reuse not yet decided |
+| Portraits (images in `portraits/`, and the faces shown in the screenshot in `Docs/images/`) | AI-generated imagined portraits; not covered by CC BY 4.0, terms of reuse not yet decided |
 | Retrieved base text (`sources/`) | Not covered. It follows the terms of its origin ([sources/README.md](sources/README.md)) |
 
 The text of the *Hou Hanshu* itself is in the public domain, but modern collations, punctuation and annotated translations may carry rights. The provenance of anything added here is checked before it goes in.

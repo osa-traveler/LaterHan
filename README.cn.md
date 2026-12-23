@@ -2,6 +2,10 @@
 
 [日本語](README.md) | [English](README.en.md) | 中文
 
+![浏览界面的“人物关系”：以陈蕃为中心，按种类排列各种关系，右侧显示所依据的原文与记录](Docs/images/viewer.png)
+
+*浏览界面的“人物关系”（陈蕃）。面容为 AI 生成的想象图。打开方法见“用法”中的 `view`。界面为日文。*
+
 以《后汉书》为材料的个人研究用数据库：考察一个人出身于怎样的家庭，被谁发现，接受或辞却了哪些察举与征辟，又是经由什么途径任官的。
 
 《后汉书》是记载东汉（25–220 年）历史的纪传体史书。本纪 10 卷、列传 80 卷为南朝宋范晔所撰；志 30 卷出自西晋司马彪的《续汉书》，后来才合入。共 120 卷。
@@ -87,7 +91,7 @@ build/     数据库与导出的浏览界面（可重建，不纳入 git）
 | 程序（`laterhan/`、`viewer/`、`tools/`、`tests/`） | MIT（[LICENSE](LICENSE)） |
 | 记录与文档（`data/`、`Docs/`、`devlog/`、各 README） | CC BY 4.0（[data/LICENSE](data/LICENSE)）。使用时请注明「LaterHan（osa-traveler）」及本仓库的地址。`data/places.json` 的坐标取自维基数据（CC0） |
 | 地图底图（`viewer/geo/`） | Natural Earth v5.1.2（公有领域）。海岸线与河流为现代的 |
-| 肖像（`portraits/` 中的图像） | AI 生成的想象图；不适用上述 CC BY 4.0，使用条件尚未确定 |
+| 肖像（`portraits/` 中的图像，以及 `Docs/images/` 截图中的面容） | AI 生成的想象图；不适用上述 CC BY 4.0，使用条件尚未确定 |
 | 取得的底本（`sources/`） | 不在上述许可之内，依其来源的条件（[sources/README.md](sources/README.md)） |
 
 《后汉书》的正文本身已进入公有领域，但现代的校勘、标点、译注可能仍有权利。收入本仓库的材料，都先确认来源。

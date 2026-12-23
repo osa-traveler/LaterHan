@@ -2,6 +2,10 @@
 
 日本語 | [English](README.en.md) | [中文](README.cn.md)
 
+![ビューワの「人の関係」。陳蕃を中心に、つながりを種類ごとに並べ、右に根拠の原文と記録を出す](Docs/images/viewer.png)
+
+*ビューワの「人の関係」（陳蕃）。顔は想像図（AI生成）。開き方は「使い方」の `view`。*
+
 > **English** — A personal research database built from the *Hou Hanshu* (Book of the Later Han). It traces how people of the Later Han were noticed, recommended, and appointed to office, with every record linked back to its source passage. → [README.en.md](README.en.md)
 >
 > **中文** — 以《后汉书》为材料的个人研究用数据库，考察东汉人物如何被发现、被举荐而任官，每条记录都能回到所依据的原文。→ [README.cn.md](README.cn.md)
@@ -105,7 +109,7 @@ build/     データベースと、書き出したビューワ（作り直せる
 |---|---|
 | プログラム（`laterhan/`・`viewer/`・`tools/`・`tests/`） | MIT（[LICENSE](LICENSE)） |
 | 記録と文書（`data/`・`Docs/`・`devlog/`・各 README） | CC BY 4.0（[data/LICENSE](data/LICENSE)）。`data/places.json` の座標はウィキデータ（CC0）。使うときは「LaterHan（osa-traveler）」とこのリポジトリの場所を示す |
-| 肖像（`portraits/` の絵） | AI が描いた想像図。上の CC BY 4.0 の対象外で、使う条件はまだ決めていない（[portraits/README.md](portraits/README.md)） |
+| 肖像（`portraits/` の絵と、`Docs/images/` の画面の写しに写る顔） | AI が描いた想像図。上の CC BY 4.0 の対象外で、使う条件はまだ決めていない（[portraits/README.md](portraits/README.md)） |
 | 地図の下絵（`viewer/geo/`） | Natural Earth（パブリックドメイン） |
 | 取ってきた底本（`sources/`） | 対象外。出どころの条件に従う（[sources/README.md](sources/README.md)） |
 
