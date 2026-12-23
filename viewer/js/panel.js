@@ -1,13 +1,13 @@
 // 横の欄。選んでいる人物・つながり・年の記録と、その根拠を出す。どのビューでも同じ。
 
 import { h } from "./dom.js";
-import { UNGROUPED, tieLine, tiesUntil } from "./data.js";
+import { UNGROUPED, placeName, tieLine, tiesUntil } from "./data.js";
 import { createRecords } from "./event.js";
 import { mark } from "./mark.js";
 import { PORTRAIT_LABEL, avatar, portraitFigure } from "./portrait.js";
 
 export function createPanel(el, { data, store, yearMode }) {
-  const { eventCard, quote } = createRecords({ data, store });
+  const { eventCard, quote, personButton } = createRecords({ data, store });
   const faceNote = (ids) => ids.some((id) => data.portrait(id)) && h("p", { class: "meta" }, `顔は${PORTRAIT_LABEL}`);
 
   const eventsTab = (state) => {
@@ -99,13 +99,36 @@ export function createPanel(el, { data, store, yearMode }) {
       h("p", { class: "meta" }, "没年　", p.span?.death ? [h("b", null, `${p.span.death.year}年`), `（${p.span.death.event}）`] : "年の分かる記事が無い"),
       !p.surveyed && h("p", { class: "meta" }, "この人の伝は、まだ調べていない。")));
 
+  // 本貫。生まれた場所とは限らない。父祖の記事によるときは、たどった人を出す
+  const originBox = (id) => {
+    const o = data.originOf(id);
+    if (!o) {
+      return h("section", { class: "origin-box none" }, h("p", null, h("span", { class: "label" }, "本貫"), "いまの記録に無い"),
+        h("p", { class: "meta" }, data.originGap(id) ?? "まだ記録を作っていない。"));
+    }
+    const p = data.place(o.place);
+    return h("section", { class: "origin-box" },
+      h("div", { class: "head" }, h("span", { class: "label" }, "本貫"), h("strong", { lang: "zh-Hant" }, placeName(p)),
+        h("span", { class: "tag" + (o.via.length ? " unchecked" : "") }, o.via.length ? "父祖の記事から" : "本人の記事")),
+      o.via.length > 0 && h("p", null, `${data.name(id)}の記事だけでは決まらない。`,
+        o.via.map((v, i) => [i ? " → " : "たどった人：", personButton(v.person)]), `。下は、${data.name(o.via.at(-1).person)}の伝。`),
+      quote(o.passage),
+      o.note && h("p", { class: "meta" }, o.note),
+      h("details", null, h("summary", null, "地図の位置：" + (p.lat === null ? "座標が無い" : p.precision)),
+        o.via.length > 0 && [h("p", { class: "meta" }, "つながりの根拠"), o.via.map((v) => quote(v.evidence))],
+        h("dl", null, [["位置の根拠", p.coordBasis], ["座標", p.lat !== null && `北緯${p.lat}度・東経${p.lon}度　${p.coordSource}　${p.coordDate}`],
+          ["州の分け方", `${p.province}：${p.provinceBasis}`], ["読みの確かさ", o.certainty], ["確認", o.review]]
+          .filter(([, v]) => v).map(([k, v]) => h("div", null, h("dt", null, k), h("dd", null, v))))),
+      h("p", { class: "meta" }, "「〜の人」と書かれた本貫。生まれた場所とは限らない。"));
+  };
+
   return (state) => {
     const p = data.person(state.person);
     const pairing = state.tab === "ties" && state.pair;
     const tabs = [["events", "記録"], ["ties", `つながり ${partners(state).length}`], ["year", "この年"]];
     const content = { events: eventsTab, ties: tiesTab, year: yearTab }[state.tab](state);
     el.replaceChildren(...[
-      pairing ? h("h2", null, p.name) : profile(p),   // 二人の間を見るときは、根拠に場所をゆずる
+      pairing ? h("h2", null, p.name) : [profile(p), originBox(p.id)],   // 二人の間を見るときは、根拠に場所をゆずる
       h("div", { class: "segment", role: "tablist" }, tabs.map(([id, title]) =>
         h("button", { type: "button", role: "tab", "aria-selected": String(state.tab === id), onclick: () => store.set({ tab: id }) }, title))),
       content,

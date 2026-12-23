@@ -20,6 +20,10 @@
   --g5: light-dark(#44701c, #9cc46d);
   --g6: light-dark(#6a4aa5, #b9a0ea);
   --g7: light-dark(#b3261e, #f08a7e);
+  --sea: light-dark(#dfe7e8, #161a19);
+  --land: light-dark(#f7f6f1, #1f2422);
+  --shore: light-dark(#a9c0ca, #46545a);
+  --water: light-dark(#4b7285, #8fb0bf);
   --gothic: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", sans-serif;
   /* 後ろの並びは、日本語の書体に無い字（𤣥・𨽻・𢎞 など）のため */
   --mincho: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", "Songti TC", "Songti SC", "PMingLiU-ExtB", "MingLiU-ExtB", "SimSun-ExtB", serif;
@@ -50,7 +54,8 @@ main { display: grid; grid-template-columns: minmax(0, 1fr) 420px; min-height: 0
 .toolbar .status { flex-basis: 100%; }
 .toolbar .row { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center; }
 .toolbar .trail:empty { display: none; }
-.toolbar .tools { margin-left: auto; display: flex; gap: 6px; }
+.toolbar .tools { margin-left: auto; display: flex; gap: 6px; align-items: center; }
+.toolbar .link { white-space: nowrap; }
 .toolbar strong { color: var(--ink); }
 .button, .chip { border: 1px solid var(--edge); border-radius: 6px; background: var(--surface); color: var(--ink); }
 .button { min-width: 36px; min-height: 34px; padding: 2px 12px; }
@@ -99,6 +104,18 @@ main { display: grid; grid-template-columns: minmax(0, 1fr) 420px; min-height: 0
 .pair .face { display: grid; justify-items: center; gap: 4px; max-width: 96px; }
 .pair ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; text-align: center; }
 .pair li .mark { margin-right: 6px; }
+
+/* 本貫の囲み */
+.origin-box { margin-top: 16px; padding: 12px 14px 8px; border: 1px solid var(--edge); border-radius: 8px; }
+.origin-box p { margin: 4px 0; }
+.origin-box .head { display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: center; }
+.origin-box .head .tag { margin-left: auto; }
+.origin-box strong { font: 600 22px/1.5 var(--mincho); }
+.origin-box .label { margin-right: 10px; color: var(--ink2); font-size: 13px; }
+.origin-box .head .label { margin: 0; }
+.origin-box .quote { margin: 8px 0; }
+.origin-box summary { cursor: pointer; color: var(--ink2); font-size: 13px; }
+.origin-box.none { border-style: dashed; }
 
 /* 記録のカードと引用 */
 .event { border-bottom: 1px solid var(--line); }
@@ -205,6 +222,58 @@ dd { margin: 0; overflow-wrap: anywhere; }
 .spans .tick { fill: var(--ink2); stroke: var(--bg); stroke-width: 1; }
 .spans .death { stroke: var(--ink); stroke-width: 2; }
 
+/* 出身のビュー */
+/* 凡例の行数が変わっても、地図の高さが動かないようにする */
+@media (min-width: 821px) { .origin-view .legend { min-height: 84px; align-content: flex-start; } }
+.map { position: relative; flex: 1; min-height: 0; overflow: hidden; background: var(--sea); }
+.map > svg { display: block; touch-action: none; cursor: grab; }
+.map .land { fill: var(--land); stroke: var(--shore); stroke-width: .8; }
+.map .river { fill: none; stroke: var(--shore); stroke-width: 1.6; stroke-linejoin: round; }
+.map .branch { stroke-width: .9; opacity: .8; }
+.map .land, .map .river { vector-effect: non-scaling-stroke; }
+.map text { fill: var(--ink); font-size: 13px; }
+.map .river-name { fill: var(--water); text-anchor: middle; font-size: 12.5px; paint-order: stroke; stroke: var(--land); stroke-width: 4px; }
+.map .capital rect { fill: var(--surface); stroke: var(--g1); stroke-width: 2; }
+.map .capital text { fill: var(--g1); font-size: 12.5px; font-weight: 600; text-anchor: middle; paint-order: stroke; stroke: var(--land); stroke-width: 4px; }
+.map .dot { cursor: pointer; fill: var(--ink); stroke: var(--land); stroke-width: 1; }
+.map .dot.unknown { fill: var(--surface); stroke: var(--ink); stroke-width: 1.6; }
+.map .dot.selected { fill: var(--accent); stroke: var(--surface); stroke-width: 2; }
+.map .dot.out { opacity: .3; }
+.map .lead { fill: var(--surface); stroke: var(--edge); stroke-width: 1; stroke-linejoin: round; }
+.map .lead.selected { stroke: var(--accent); stroke-width: 2; }
+.map .frame { fill: var(--surface); stroke: var(--edge); }
+.map .selected > .frame { stroke: var(--accent); stroke-width: 2; }
+.map .bubble.out > .frame { opacity: .85; }
+.map .bubble.out > .title { opacity: .55; }
+.map .title { font-size: 13px; }
+.map .title .strong { font-weight: 600; }
+.map .title .more { fill: var(--ink2); }
+.map .press { fill: transparent; cursor: pointer; }
+.map .press:hover, .map .face:hover .press { fill: color-mix(in srgb, var(--accent) 14%, transparent); }
+.map .face { cursor: pointer; }
+.map .face.out { opacity: .38; }
+.map .face .ring { fill: var(--paper); stroke: var(--edge); }
+.map .face.kin .ring { stroke: var(--ink); stroke-width: 1.8; stroke-dasharray: 5 3.5; }
+.map .face.selected .ring { stroke: var(--accent); stroke-width: 3.5; }
+.map .face .initial { fill: var(--paper-ink); font: 18px var(--mincho); text-anchor: middle; }
+.map .face .label { font-family: var(--mincho); text-anchor: middle; }
+.map .face.selected .label { font-weight: 700; }
+.map .mini rect.back { fill: var(--sea); stroke: var(--edge); }
+.map .mini .here { fill: color-mix(in srgb, var(--accent) 15%, transparent); stroke: var(--accent); stroke-width: 1.6; }
+.map .card { position: absolute; z-index: 3; width: 260px; max-height: calc(100% - 16px); overflow-y: auto; padding: 10px 14px 12px; border: 1px solid var(--edge); border-radius: 8px; background: var(--surface); box-shadow: 0 4px 18px rgb(0 0 0 / .18); }
+.map .card h3, .places h3 { margin: 0 0 6px; font-size: 15px; }
+.people { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0; padding: 0; list-style: none; }
+.people button { display: inline-flex; gap: 6px; align-items: center; min-height: 32px; }
+.people .out { opacity: .5; }
+.people [aria-current=true] { font-weight: 700; }
+.people .kin circle { stroke-dasharray: 9 6; stroke: var(--ink); stroke-width: 3; }
+.places { flex: 1; min-height: 0; overflow-y: auto; padding: 16px 24px 28px; background: var(--surface); border-block: 1px solid var(--line); }
+.places section { margin-bottom: 22px; }
+.places dl { font-size: 14px; }
+.places dl div { grid-template-columns: 150px minmax(0, 1fr); }
+.places dt { color: var(--ink); }
+.link { border: 0; background: none; padding: 0; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+
 @media (max-width: 1180px) {
   main { grid-template-columns: minmax(0, 1fr) 360px; }
   #panel { padding: 16px 18px 30px; }
@@ -218,4 +287,8 @@ dd { margin: 0; overflow-wrap: anywhere; }
   #panel { border-left: 0; border-top: 1px solid var(--line); }
   #search { margin-left: 0; }
   #yearbar { position: fixed; inset: auto 0 0 0; grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  #view.origin-view { height: auto; }
+  .origin-view .map { flex: none; height: 74vw; }
+  .origin-view .places { flex: none; }
+  .places dl div { grid-template-columns: 110px minmax(0, 1fr); }
 }

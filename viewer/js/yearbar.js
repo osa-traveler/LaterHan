@@ -6,7 +6,7 @@ import { h, s } from "./dom.js";
 
 const PAD = 8, BASE = 40, HIGH = 32;   // PAD は、つまみの半分（style.css の 16px と揃える）
 
-export function createYearbar(el, { data, store, yearMode }) {
+export function createYearbar(el, { data, store, yearMode, yearText }) {
   const { firstYear, lastYear } = data;
   const recorded = [];
   let most = 1;
@@ -81,7 +81,7 @@ export function createYearbar(el, { data, store, yearMode }) {
     eras.textContent = year === null ? `${firstYear}〜${lastYear}年` : data.erasIn(year).join("・");
     meaning.replaceChildren(year === null ? "年を選ぶと、" : "", ...(until
       ? ["この年", h("b", null, "までの"), "記録に絞る"]
-      : ["この年", h("b", null, "に"), "線がかかる人を見る"]));
+      : ["この年", h("b", null, "に"), yearText?.() ?? "線がかかる人を見る"]));
     const p = data.person(person);
     legend.replaceChildren(
       h("span", null, "棒＝その年の、全員の記録の数" + (year === null ? "" : `（${year}年は${data.eventsIn(year).length}件）`)),

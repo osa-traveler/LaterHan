@@ -38,6 +38,11 @@ export function indexData(raw) {
   const portraits = new Map();   // 人物 → 肖像（一覧で先のもの）
   for (const p of raw.portraits) if (!portraits.has(p.person)) portraits.set(p.person, p);
 
+  const places = new Map((raw.places ?? []).map((p) => [p.id, p]));
+  const origins = new Map((raw.origins ?? []).map((o) => [o.person, o]));   // 人物 → 本貫
+  const natives = new Map();     // 場所 → そこを本貫とする人の番号
+  for (const o of origins.values()) push(natives, o.place, o.person);
+
   const groups = raw.tieGroups;
   const colors = new Map(groups.map((g, i) => [g, g === UNGROUPED || i > 6 ? "var(--g0)" : `var(--g${i + 1})`]));
   const years = [...byYear.keys()];
@@ -55,6 +60,11 @@ export function indexData(raw) {
     eventsIn: (year) => byYear.get(year) ?? [],
     tiesOf: (id) => ties.get(id) ?? new Map(),
     mark: (group) => MARKS[group] ?? firstChar(group),
+    places: [...places.values()],
+    place: (id) => places.get(id),
+    originOf: (id) => origins.get(id),
+    originsAt: (place) => natives.get(place) ?? [],
+    originGap: (id) => raw.originGaps?.[id],   // 本貫を置けないわけ
     // 代表の分類。記録の多いもの。同じ数なら、分類の順で先のもの。「そのほか」は、それしか無いときだけ
     mainGroup: (list) => {
       const count = new Map();
@@ -67,6 +77,9 @@ export function indexData(raw) {
       .map((a) => a.name + (year === a.start ? "元" : year - a.start + 1) + "年"),
   };
 }
+
+// 「潁川襄城」「潁川（県は不明）」
+export const placeName = (p) => (p.commandery ?? "") + (p.county ?? "（県は不明）");
 
 // その年までのつながり。年の分からないものは、year を選んでいても残す（薄く・破線で描き分ける）。
 export const tiesUntil = (list, year) => list.filter((t) => year === null || t.year === null || t.year <= year);

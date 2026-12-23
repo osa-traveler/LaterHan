@@ -83,7 +83,7 @@ class DatabaseTest(unittest.TestCase):
         tables = ["sources", "source_pages", "persons", "person_names", "passages", "events",
                   "event_participants", "event_evidence", "event_links", "relations",
                   "relation_evidence", "surveys", "notes", "note_persons", "note_refs", "mentions", "identifications",
-                  "eras", "era_names", "era_evidence"]
+                  "eras", "era_names", "era_evidence", "places", "origins", "origin_via", "origin_gaps"]
         return {t: self.con.execute("SELECT COUNT(*) FROM %s" % t).fetchone()[0] for t in tables}
 
     def run_cli(self, *argv):
@@ -589,6 +589,64 @@ class DatabaseTest(unittest.TestCase):
         finally:
             self.con.rollback()
 
+    # ---- 本貫 ----
+
+    def origin(self, person):
+        row = self.con.execute(
+            "SELECT o.*, p.province, p.commandery, p.county, g.quote FROM origins o JOIN places p ON p.id = o.place_id "
+            "JOIN passages g ON g.id = o.passage_id WHERE o.person_id = ?", (person,)).fetchone()
+        via = [r["via_person_id"] for r in self.con.execute(
+            "SELECT via_person_id FROM origin_via WHERE person_id = ? ORDER BY seq", (person,))]
+        return row, via
+
+    def reject_origin(self, message, **change):
+        base = {"person": "li-ying", "place": "yingchuan-xiangcheng", "passage": "ly-p01"}
+        with self.assertRaisesRegex(db.DataError, message):
+            db.load_origins(self.con, {"review": "AI入力", "origins": [dict(base, **change)]})
+        self.con.rollback()
+
+    def test_origins(self):
+        row, via = self.origin("yang-biao")
+        self.assertEqual((row["commandery"], row["county"]), ("𢎞農", "華隂"))
+        self.assertEqual(via, ["yang-ci", "yang-bing", "yang-zhen"])
+        row, via = self.origin("dong-zhuo")  # 生まれたと伝えられる潁川ではない
+        self.assertEqual((row["commandery"], row["county"], via), ("隴西", "臨洮", []))
+        self.assertEqual(self.origin("cao-jie")[0]["county"], "新野")
+        self.assertEqual(self.origin("zuo-xiong")[0]["commandery"], "南郡")  # 底本の字のまま
+        self.assertIsNone(self.origin("huangfu-gui-qi")[0])  # 夫の本貫を入れない
+
+    def test_origin_without_county_stays_without_county(self):
+        for person in ("zhang-rang", "cai-lun", "chen-gui", "ban-zhao"):
+            row, _ = self.origin(person)
+            self.assertEqual(row["county"], "", person)
+            place = self.con.execute("SELECT * FROM places WHERE id = ?", (row["place_id"],)).fetchone()
+            self.assertEqual(place["precision"], "郡のどこか")
+
+    def test_every_place_is_used_and_gaps_are_separate(self):
+        self.assertEqual([r["id"] for r in self.con.execute(
+            "SELECT id FROM places WHERE id NOT IN (SELECT place_id FROM origins)")], [])
+        both = self.con.execute("SELECT person_id FROM origin_gaps WHERE person_id IN (SELECT person_id FROM origins)")
+        self.assertEqual(both.fetchall(), [])
+
+    def test_origin_pointing_to_missing_record_is_rejected(self):
+        self.reject_origin("人物が無い", person="nobody")
+        self.reject_origin("場所が無い", place="nowhere")
+        self.reject_origin("引用が無い", passage="nothing")
+
+    def test_origin_place_must_be_in_quote(self):
+        self.reject_origin("引用 ly-p01 に", place="longxi-lintao")
+        self.reject_origin("引用 ly-p01 に", place="longxi-lintao", variant=True)  # わけを書かなければ通さない
+        self.reject_origin("variant が付いている", variant=True, note="字体の違い")
+
+    def test_origin_via_must_end_at_biography_of_ancestor(self):
+        base = {"person": "yang-biao", "place": "hongnong-huayin", "passage": "yz-p01"}
+        self.reject_origin("伝のものでない", via=["yang-ci"], via_evidence=["yc-p36"], **base)
+        self.reject_origin("数が合わない", via=["yang-zhen"], **base)
+
+    def test_two_origins_for_one_person_are_rejected(self):
+        with self.assertRaisesRegex(db.DataError, "二つ以上"):
+            db.check_unique_origins([{"origins": [{"person": "cao-jie"}]}, {"origins": [{"person": "cao-jie"}]}])
+
     def test_viewer_data_points_to_existing_records(self):
         data = export.build(self.path)
         persons = {p["id"] for p in data["persons"]}
@@ -598,6 +656,22 @@ class DatabaseTest(unittest.TestCase):
             self.assertTrue(t["event"] in events if t["event"] else t["evidence"])
         for e in data["events"]:
             self.assertTrue(e["evidence"] and all(p in data["passages"] for p in e["evidence"]))
+
+    def test_viewer_origins(self):
+        data = export.build(self.path)
+        persons, places = {p["id"]: p for p in data["persons"]}, {p["id"]: p for p in data["places"]}
+        for o in data["origins"]:
+            self.assertTrue({o["person"], *(v["person"] for v in o["via"])} <= set(persons), o)
+            self.assertTrue({o["passage"], *(v["evidence"] for v in o["via"])} <= set(data["passages"]), o)
+            self.assertIn(o["place"], places)
+        by = {o["person"]: o for o in data["origins"]}
+        self.assertEqual([v["person"] for v in by["yang-biao"]["via"]], ["yang-ci", "yang-bing", "yang-zhen"])
+        for person in ("zhang-rang", "cai-lun"):  # 県が無いのに、県があるように見せない
+            self.assertIsNone(places[by[person]["place"]]["county"])
+        # 地図に置いた人と置けない人は重ならない
+        gaps = set(data["originGaps"])
+        self.assertFalse(gaps & set(by))
+        self.assertTrue(gaps <= set(persons))
 
     def test_spans_do_not_go_past_death(self):
         spans = {p["id"]: p["span"] for p in export.build(self.path)["persons"]}
@@ -636,6 +710,7 @@ class DatabaseTest(unittest.TestCase):
         export.write_site(self.path, out)
         export.write_site(self.path, out)  # 二度目は置き換える
         self.assertTrue((out / "index.html").exists())
+        self.assertTrue(json.loads((out / "geo" / "base.json").read_text(encoding="utf-8"))["source"])  # 地図の下絵も入る
         self.assertEqual(len(json.loads((out / "data.json").read_text(encoding="utf-8"))["events"]),
                          self.con.execute("SELECT COUNT(*) FROM events").fetchone()[0])
         other = Path(self.tmp.name) / "other"

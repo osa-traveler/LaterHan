@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_DB = ROOT / "build" / "laterhan.sqlite"
 SOURCES_DIR = ROOT / "sources"
 DATA_DIR = ROOT / "data"
+SCHEMA = Path(__file__).resolve().parent / "schema.sql"
 SOURCE_ID = "wikisource-skqs"
 REVIEW_RANK = {"機械抽出": 0, "AI入力": 1, "人手確認済": 2}
 
@@ -42,7 +43,7 @@ def init_db(path: Path, force: bool = False) -> None:
         path.unlink()
     path.parent.mkdir(parents=True, exist_ok=True)
     con = connect(path)
-    con.executescript((Path(__file__).parent / "schema.sql").read_text(encoding="utf-8"))
+    con.executescript(SCHEMA.read_text(encoding="utf-8"))
     con.commit()
     con.close()
 
@@ -102,11 +103,11 @@ def locate(volume: Volume, passage: dict) -> dict:
 # ---- 投入 ----
 
 
-def _protected(con, table: str, row_id: str, review: str, report: list) -> bool:
+def _protected(con, table: str, row_id: str, review: str, report: list, key: str = "id") -> bool:
     """既にある行のほうが確認状態が高ければ、上書きしない。"""
     if review not in REVIEW_RANK:
         raise DataError("確認状態が決まりに無い（%s）: %s" % (row_id, review))
-    old = con.execute("SELECT review FROM %s WHERE id = ?" % table, (row_id,)).fetchone()
+    old = con.execute("SELECT review FROM %s WHERE %s = ?" % (table, key), (row_id,)).fetchone()
     if old and REVIEW_RANK[old["review"]] > REVIEW_RANK[review]:
         report.append("%s %s は「%s」なので、「%s」の記録で上書きしない" % (table, row_id, old["review"], review))
         return True
@@ -549,9 +550,95 @@ def load_mentions(con, records: dict) -> None:
         _identify(con, m["passage"], m["name"], m["person"], m)
 
 
+def load_places(con, records: dict) -> List[str]:
+    """場所の表を入れる。"""
+    report: List[str] = []
+    for p in records.get("places", []):
+        review = p.get("review") or records.get("review")
+        if _protected(con, "places", p["id"], review, report):
+            continue
+        if not (p["commandery"] or p["county"]):
+            raise DataError("郡も県も無い場所: %s" % p["id"])
+        if p.get("lat") is not None and not all(p.get(k) for k in ("coord_source", "coord_date", "coord_basis")):
+            raise DataError("座標の出どころ・取った日・根拠が無い: %s" % p["id"])
+        row = {k: p.get(k) for k in ("id", "province", "commandery", "county", "lat", "lon", "coord_source",
+                                     "coord_date", "coord_basis", "precision")}
+        _upsert(con, "places", dict(
+            row, province_basis=p.get("province_basis") or records.get("province_basis"), review=review))
+    return report
+
+
+def _is_biography_of(con, biography: Optional[str], person_id: str) -> bool:
+    """伝の見出し（附伝の括弧を除く）が、その人のものか。"""
+    head = re.split("[（(]", biography or "")[0]
+    names = [r["name"] for r in con.execute(
+        "SELECT name FROM persons WHERE id = ? UNION SELECT name FROM person_names WHERE person_id = ? "
+        "AND (kind LIKE '%表記%' OR kind LIKE '%別名%')", (person_id, person_id))]
+    return any(head.startswith(n) for n in names)
+
+
+def load_origins(con, records: dict) -> List[str]:
+    """本貫を入れる。人物・場所・引用が全部入ってから呼ぶ。"""
+    report: List[str] = []
+
+    def need(table: str, row_id: str, person: str, what: str):
+        row = con.execute("SELECT * FROM %s WHERE id = ?" % table, (row_id,)).fetchone()
+        if not row:
+            raise DataError("本貫（%s）が指す%sが無い: %s" % (person, what, row_id))
+        return row
+
+    for o in records.get("origins", []):
+        person, review = o["person"], o.get("review") or records.get("review")
+        need("persons", person, person, "人物")
+        if _protected(con, "origins", person, review, report, key="person_id"):
+            continue
+        place = need("places", o["place"], person, "場所")
+        passage = need("passages", o["passage"], person, "引用")
+        via, links = o.get("via", []), o.get("via_evidence", [])
+        missing = [n for n in (place["commandery"], place["county"]) if n and n not in passage["quote"]]
+        if missing and not (o.get("variant") and o.get("note")):
+            raise DataError("本貫（%s）の引用 %s に「%s」が無い。字体の違いなら variant を付け、note に書く"
+                            % (person, o["passage"], "・".join(missing)))
+        if o.get("variant") and not missing:
+            raise DataError("本貫（%s）は引用と字が合っているのに、variant が付いている" % person)
+        if len(via) != len(links):
+            raise DataError("本貫（%s）の、たどった人とつながりの根拠の数が合わない" % person)
+        if person in via or len(set(via)) != len(via):
+            raise DataError("本貫（%s）の、たどった人が重なっている" % person)
+        for v, l in zip(via, links):
+            need("persons", v, person, "たどった人")
+            need("passages", l, person, "つながりの根拠")
+        if via and not _is_biography_of(con, passage["biography"], via[-1]):
+            raise DataError("本貫（%s）の引用 %s は、たどった先の人（%s）の伝のものでない" % (person, o["passage"], via[-1]))
+        _upsert(con, "origins", {
+            "person_id": person, "place_id": o["place"], "passage_id": o["passage"],
+            "certainty": o.get("certainty", "明記"), "variant": 1 if o.get("variant") else 0,
+            "note": o.get("note"), "review": review})
+        con.execute("DELETE FROM origin_via WHERE person_id = ?", (person,))
+        con.execute("DELETE FROM origin_gaps WHERE person_id = ?", (person,))
+        for seq, (v, l) in enumerate(zip(via, links), start=1):
+            _upsert(con, "origin_via", {"person_id": person, "seq": seq, "via_person_id": v, "passage_id": l})
+    for g in records.get("origin_gaps", []):
+        need("persons", g["person"], g["person"], "人物")
+        if not g.get("reason"):
+            raise DataError("本貫を置けないわけが無い: %s" % g["person"])
+        _upsert(con, "origin_gaps", {"person_id": g["person"], "reason": g["reason"]})
+    return report
+
+
+def check_unique_origins(files: List[dict]) -> None:
+    """一人に本貫が二つ以上あれば止める。移った家は note に書く。"""
+    seen = set()
+    for records in files:
+        for o in records.get("origins", []) + records.get("origin_gaps", []):
+            if o["person"] in seen:
+                raise DataError("一人に本貫が二つ以上ある（置けない人の一覧を含む）: %s" % o["person"])
+            seen.add(o["person"])
+
+
 def check_unique_ids(files: List[dict]) -> None:
     """記録の番号が、ファイルの中でも間でも重なっていないことを確かめる。重なると、後のものが前のものを黙って置き換える。"""
-    for key in ("passages", "events", "relations", "notes"):
+    for key in ("passages", "events", "relations", "notes", "places"):
         seen = set()
         for records in files:
             for r in records.get(key, []):
@@ -564,6 +651,7 @@ def load_all(path: Path, data_dir: Path = DATA_DIR, sources_dir: Path = SOURCES_
     """sources/ と data/*.json を全部入れる。失敗したら何も入れない。"""
     volumes = load_volumes(sources_dir)
     con = connect(path)
+    con.executescript(SCHEMA.read_text(encoding="utf-8"))  # あとから足した表が無ければ作る
     report: List[str] = []
     try:
         con.execute("BEGIN")
@@ -571,6 +659,7 @@ def load_all(path: Path, data_dir: Path = DATA_DIR, sources_dir: Path = SOURCES_
         load_sources(con, sources_dir)
         files = [json.loads(f.read_text(encoding="utf-8")) for f in sorted(Path(data_dir).glob("*.json"))]
         check_unique_ids(files)
+        check_unique_origins(files)
         for records in files:
             load_kinds(con, records)
             load_ties(con, records)
@@ -583,6 +672,10 @@ def load_all(path: Path, data_dir: Path = DATA_DIR, sources_dir: Path = SOURCES_
             load_dates(con, records)
             load_mentions(con, records)
             report += load_notes(con, records)
+        for records in files:
+            report += load_places(con, records)
+        for records in files:  # 本貫は、場所と引用が全部入ってから
+            report += load_origins(con, records)
         con.commit()
     except Exception:
         con.rollback()

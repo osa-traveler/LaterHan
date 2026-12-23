@@ -1,0 +1,21 @@
+<noinclude><pagequality level="1" user="CollationBot" /></noinclude><!-- 册252 葉1588：整葉圖版，無文字記錄 -->
+<section begin="葉1589a" />
+欽定四庫全書<br>
+{{gap|1em}}後漢書卷三十三<br>
+{{gap|2em}}梁　　　　剡　　　　令劉　昭補并注<br>
+{{gap|1em}}郡國志第二十三<br>
+{{gap|2em}}郡國五<br>
+{{gap|3em}}益州　{{DL|漢中{{gap|1em}}巴郡{{gap|1em}}廣漢{{gap|1em}}蜀郡{{gap|1em}}犍為|牂牁{{gap|1em}}越嶲{{gap|1em}}益州{{gap|1em}}永昌}}<br>
+{{gap|6em}}{{DL|廣漢屬國{{gap|2em}}蜀郡屬國|犍為屬國}}<br>
+{{gap|3em}}涼州　{{DL|隴西{{gap|1em}}漢陽{{gap|1em}}武都{{gap|1em}}金城{{gap|1em}}安定|北地{{gap|1em}}武威{{gap|1em}}張掖{{gap|1em}}酒泉{{gap|1em}}敦煌}}<br>
+<section end="葉1589a" />
+<section begin="葉1589b" />
+{{gap|6em}}{{DL|張掖屬國|張掖居延屬國}}<br>
+{{gap|3em}}并州　{{DL|上黨{{gap|1em}}太原{{gap|1em}}上郡{{gap|1em}}西河{{gap|1em}}五原|雲中{{gap|1em}}定襄{{gap|1em}}鴈門{{gap|1em}}朔方}}<br>
+{{gap|3em}}幽州　{{DL|涿郡{{gap|1em}}廣陽{{gap|1em}}代郡{{gap|1em}}上谷{{gap|1em}}漁陽|右北平{{gap|3em}}遼西{{gap|1em}}遼東{{gap|1em}}𤣥莵}}<br>
+{{gap|6em}}{{DL|樂浪|遼東屬國}}<br>
+{{gap|3em}}交州　{{DL|南海{{gap|1em}}蒼梧{{gap|1em}}鬱林{{gap|1em}}合浦{{gap|1em}}交趾|九真{{gap|1em}}日南}}<br>
+漢中郡{{DL|秦置雒陽西千|九百九十里}}九城户五萬七千三百四十四<br>
+口二十六萬七千四百二　南鄭{{DL|華陽國志曰有|池水從旱山來}}　成<br>
+固媯墟在西北{{DL|前書曰在西城帝王世紀|亦云姚墟在西北有舜祠}}　西城{{DL|巴漢|志云}}<br>
+<section end="葉1589b" /><noinclude></noinclude>

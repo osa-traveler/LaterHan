@@ -20,9 +20,21 @@ python3 -m laterhan export    # build/site/ に書き出す
 | `js/event.js` | 記録のカード（要約・引用・関わった者・確かさ）。横の欄が使う |
 | `js/mark.js` | 分類の一字印（血・師・登・評・救・協・対・他） |
 | `js/portrait.js` | 肖像（想像図）。置き方は `portraits/README.md` |
+| `js/views/layout.js` | 地図の吹き出しの置き場所を決める。乱数を使わず、いつも同じ所に置く |
+| `geo/base.json` | 地図の下絵（今の海岸線と川。Natural Earth）。`tools/make_basemap.py` が作る |
 | `js/views/` | ビュー。`index.js` に並べた順に、上の切り替えに出る |
 
 `data.json` は `laterhan/export.py` がデータベースから作る。
+
+## 出身のビュー
+
+人物の本貫（「〜の人」と書かれた籍の土地）を地図に置く。記録は `data/origins.json` と `data/places.json`。
+
+- 生まれた場所と書かない。董卓のように、生まれたと伝えられる土地と違う人がいる。
+- 本人の記事に無く、父祖の伝から取った人は、顔の縁を破線にする。
+- 県の分からない人は、全土の図だけに中の抜けた点（郡の治所）を打つ。県ごとの図では、点を打たずに吹き出しだけを出す。
+- 置けない人は、数と、わけの付いた一覧で出す。黙って落とさない。
+- 今の国境と行政区画の名は描かない。
 
 ## ビューを足す
 
@@ -32,6 +44,7 @@ python3 -m laterhan export    # build/site/ に書き出す
 export default {
   id: "map",            // URL に出る名
   title: "地図",        // 切り替えに出る名
+  yearText: "",         // 省ける。年の目盛りの説明を、このビューの言い方に替える
   yearMode: "at",       // 年の意味。"until" はその年まで、"at" はその年に。省くと "at"
   create(el, { data, store }) {
     // el の中に画面を作る

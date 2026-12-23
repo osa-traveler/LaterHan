@@ -110,6 +110,23 @@ def _spans(con, events: list) -> dict:
     return out
 
 
+def _origins(con) -> tuple:
+    """場所と、人物ごとの本貫、本貫を置けないわけ。県の分からない場所は county を None にし、県があるように見せない。"""
+    places = [{
+        "id": p["id"], "province": p["province"], "commandery": p["commandery"] or None, "county": p["county"] or None,
+        "provinceBasis": p["province_basis"], "lat": p["lat"], "lon": p["lon"], "precision": p["precision"],
+        "coordSource": p["coord_source"], "coordDate": p["coord_date"], "coordBasis": p["coord_basis"],
+        "review": p["review"]} for p in con.execute("SELECT * FROM places ORDER BY id")]
+    via = {}
+    for r in con.execute("SELECT * FROM origin_via ORDER BY person_id, seq"):
+        via.setdefault(r["person_id"], []).append({"person": r["via_person_id"], "evidence": r["passage_id"]})
+    origins = [{
+        "person": o["person_id"], "place": o["place_id"], "passage": o["passage_id"], "via": via.get(o["person_id"], []),
+        "certainty": o["certainty"], "variant": bool(o["variant"]), "note": o["note"], "review": o["review"],
+    } for o in con.execute("SELECT * FROM origins ORDER BY person_id")]
+    return places, origins, {r["person_id"]: r["reason"] for r in con.execute("SELECT * FROM origin_gaps ORDER BY person_id")}
+
+
 def load_portraits(persons: set, events: set, base: Path = PORTRAITS_DIR) -> list:
     """肖像（想像図）の一覧。史料の記録ではないので、データベースには入れず、ここで読む。"""
     index = Path(base) / "index.json"
@@ -142,10 +159,11 @@ def build(path: Path) -> dict:
     """ビューワに渡すデータ。どのビューもこれだけを読む。"""
     con = db.connect(path)
     try:
-        if not con.execute("SELECT 1 FROM sqlite_master WHERE name = 'tie_kinds'").fetchone():
+        if not con.execute("SELECT 1 FROM sqlite_master WHERE name = 'origins'").fetchone():
             raise db.DataError("データベースが古い。init --force と load で作り直す。")
         events = _events(con)
         spans = _spans(con, events)
+        places, origins, gaps = _origins(con)
         names, surveyed = {}, {r["person_id"] for r in con.execute("SELECT person_id FROM surveys")}
         for r in con.execute("SELECT * FROM person_names ORDER BY rowid"):
             names.setdefault(r["person_id"], []).append({"name": r["name"], "kind": r["kind"]})
@@ -162,6 +180,7 @@ def build(path: Path) -> dict:
                 "quote": p["quote"], "juan": p["juan"], "common": p["juan_common"], "biography": p["biography"],
                 "layer": p["layer"], "work": p["cited_work"], "leaf": p["leaf_from"], "url": p["url"],
                 "checked": bool(p["scan_checked"])} for p in con.execute("SELECT * FROM passages")},
+            "places": places, "origins": origins, "originGaps": gaps,
             "sources": _rows(con, "SELECT title, edition, site, url, license FROM sources"),
         }
     finally:

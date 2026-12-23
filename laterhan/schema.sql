@@ -239,3 +239,48 @@ CREATE TABLE IF NOT EXISTS surveys (
     note      TEXT,
     PRIMARY KEY (person_id, topic)
 );
+
+-- 場所（州・郡・県）。字は底本のもの。座標は出どころを決めてから入れる。
+CREATE TABLE IF NOT EXISTS places (
+    id             TEXT PRIMARY KEY,
+    province       TEXT,
+    commandery     TEXT NOT NULL,     -- 郡・国。引用に書かれていなければ空の文字列
+    county         TEXT NOT NULL,     -- 県。分からなければ空の文字列。推測で埋めない
+    province_basis TEXT NOT NULL,     -- 州の分け方の根拠
+    lat            REAL,
+    lon            REAL,
+    coord_source   TEXT,
+    coord_date     TEXT,
+    coord_basis    TEXT,              -- どの今の場所に当てたかと、その根拠
+    precision      TEXT CHECK (precision IN ('県城の跡', '今の県のあたり', '郡のどこか')),
+    review         TEXT NOT NULL,
+    CHECK (commandery <> '' OR county <> ''),
+    CHECK ((lat IS NULL) = (lon IS NULL)),
+    CHECK (lat IS NULL OR (coord_source IS NOT NULL AND coord_date IS NOT NULL AND coord_basis IS NOT NULL))
+);
+
+-- 本貫（「〜の人」と書かれた籍の土地）。生まれた場所とは限らない。一人に一つ。
+CREATE TABLE IF NOT EXISTS origins (
+    person_id  TEXT PRIMARY KEY REFERENCES persons(id),
+    place_id   TEXT NOT NULL REFERENCES places(id),
+    passage_id TEXT NOT NULL REFERENCES passages(id),  -- 地名の書かれている引用
+    certainty  TEXT NOT NULL CHECK (certainty IN ('明記', '文脈', '推定')),
+    variant    INTEGER NOT NULL DEFAULT 0,  -- 引用と場所の表で字体が違う（note に書く）
+    note       TEXT,
+    review     TEXT NOT NULL
+);
+
+-- 父祖の記事によるとき、たどった人。seq の順。本人の記事によるなら行は無い。
+CREATE TABLE IF NOT EXISTS origin_via (
+    person_id     TEXT NOT NULL REFERENCES origins(person_id) ON DELETE CASCADE,
+    seq           INTEGER NOT NULL,
+    via_person_id TEXT NOT NULL REFERENCES persons(id),
+    passage_id    TEXT NOT NULL REFERENCES passages(id),  -- 一つ手前の人とのつながりの根拠
+    PRIMARY KEY (person_id, seq)
+);
+
+-- 調べたが、本貫を置けない人と、そのわけ。
+CREATE TABLE IF NOT EXISTS origin_gaps (
+    person_id TEXT PRIMARY KEY REFERENCES persons(id),
+    reason    TEXT NOT NULL
+);

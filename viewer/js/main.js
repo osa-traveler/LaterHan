@@ -28,7 +28,8 @@ async function start() {
       tab: (v) => ["events", "ties", "year"].includes(v),
     });
   // 年の意味（その年まで／その年に）は、開いているビューが決める
-  const app = { data, store, yearMode: () => VIEWS.find((v) => v.id === store.get().view).yearMode ?? "at" };
+  const app = { data, store, yearMode: () => VIEWS.find((v) => v.id === store.get().view).yearMode ?? "at",
+    yearText: () => VIEWS.find((v) => v.id === store.get().view).yearText };
 
   // ビューの切り替え
   const tabs = new Map(VIEWS.map((v) => [v.id, h("button", { type: "button", role: "tab", onclick: () => store.set({ view: v.id }) }, v.title)]));

@@ -2,5 +2,6 @@
 
 import relations from "./relations.js";
 import spans from "./spans.js";
+import origin from "./origin.js";
 
-export const VIEWS = [relations, spans];
+export const VIEWS = [relations, spans, origin];

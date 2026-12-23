@@ -47,11 +47,11 @@ python3 -m unittest discover -s tests -t .
 | | |
 |---|---|
 | Base text | *Hou Hanshu*, Siku Quanshu edition (文淵閣四庫全書; facsimile, vols. 252–253) |
-| Retrieved from | Chinese Wikisource, 「後漢書 (四庫全書本)」, the annals (chapters 1上 to 9), the annals of the empresses (10上, 10下) and chapters 34 (treatise on officials), 39 and 40 (treatise on carriages and dress), and biography chapters 45, 46, 55, 61, 64, 65, 67, 68, 71, 73–79, 81–108, 109下 and 110–114 (retrieved 2026-12-21 to 23; revision ids are in `sources/wikisource-skqs/manifest.json`) |
+| Retrieved from | Chinese Wikisource, 「後漢書 (四庫全書本)」, the annals (chapters 1上 to 9), the annals of the empresses (10上, 10下) and chapters 29–33 (treatise on commanderies and kingdoms), 34 (treatise on officials), 39 and 40 (treatise on carriages and dress), and biography chapters 45, 46, 55, 61, 64, 65, 67, 68, 71, 73–79, 81–108, 109下 and 110–114 (retrieved 2026-12-21 to 23; revision ids are in `sources/wikisource-skqs/manifest.json`) |
 | Rights | The text and commentary are in the public domain. The Wikisource transcription is used under CC BY-SA 4.0 |
 | Caveats | The transcription was made by a bot and is marked "not proofread" on Wikisource. It has no punctuation. No characters have been corrected. Chapter numbers differ from the common edition: the annals are the same, but biographies are numbered 30 higher, so common chapter 44 is chapter 74, 63 is 93, and so on |
 
-To fetch the text again: `python3 tools/fetch_wikisource.py 1上 1下 2 3 4 5 6 7 8 9 10上 10下 34 39 40 45 46 55 61 64 65 67 68 71 73 74 75 76 77 78 79 81 82 83 84 85 86 87 88 89 90上 90下 91 92 93 94 95 96 97 98 99 100 101 102 103 104上 104下 105 106 107 108 109下 110上 110下 111 112上 112下 113 114` (needs network access; pages already fetched are not fetched again).
+To fetch the text again: `python3 tools/fetch_wikisource.py 1上 1下 2 3 4 5 6 7 8 9 10上 10下 29 30 31 32 33 34 39 40 45 46 55 61 64 65 67 68 71 73 74 75 76 77 78 79 81 82 83 84 85 86 87 88 89 90上 90下 91 92 93 94 95 96 97 98 99 100 101 102 103 104上 104下 105 106 107 108 109下 110上 110下 111 112上 112下 113 114` (needs network access; pages already fetched are not fetched again).
 
 ## Documents
 
@@ -70,8 +70,8 @@ sources/   transcriptions of the base text as retrieved (never edited), with the
 data/      records of people, passages and events (written by hand; quotations come from sources/)
 laterhan/  schema, loader and query commands
 portraits/ imagined portraits of people (AI-generated, not historical sources) and how each was made
-viewer/    viewer in plain JavaScript, no build step (relations between people; timeline of people)
-tools/     scripts that fetch the base text and make the imagined portraits
+viewer/    viewer in plain JavaScript, no build step (relations between people; timeline of people; places of origin on a map)
+tools/     scripts that fetch the base text and make the imagined portraits and the base map
 tests/     tests
 build/     database and exported viewer (rebuildable; not in git)
 ```
@@ -81,7 +81,8 @@ build/     database and exported viewer (rebuildable; not in git)
 | Covers | License |
 |---|---|
 | Programs (`laterhan/`, `viewer/`, `tools/`, `tests/`) | MIT ([LICENSE](LICENSE)) |
-| Records and documents (`data/`, `Docs/`, `devlog/`, READMEs) | CC BY 4.0 ([data/LICENSE](data/LICENSE)). Credit "LaterHan (osa-traveler)" and give the location of this repository |
+| Records and documents (`data/`, `Docs/`, `devlog/`, READMEs) | CC BY 4.0 ([data/LICENSE](data/LICENSE)). Credit "LaterHan (osa-traveler)" and give the location of this repository. Coordinates in `data/places.json` come from Wikidata (CC0) |
+| Base map (`viewer/geo/`) | Natural Earth v5.1.2 (public domain). Coastlines and rivers are modern |
 | Portraits (images in `portraits/`) | AI-generated imagined portraits; not covered by CC BY 4.0, terms of reuse not yet decided |
 | Retrieved base text (`sources/`) | Not covered. It follows the terms of its origin ([sources/README.md](sources/README.md)) |
 
