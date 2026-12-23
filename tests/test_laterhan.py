@@ -12,7 +12,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from laterhan import cli, db, export
+from laterhan import cli, db, export, search
 from laterhan.offices import Catalog
 from laterhan.wikitext import UnknownMarkup, build_volume, page_segments
 
@@ -161,6 +161,19 @@ class DatabaseTest(unittest.TestCase):
         kinds = {r["kind"] for r in self.con.execute(
             "SELECT kind FROM events WHERE id IN ('hg-e02', 'hg-e03')")}
         self.assertEqual(kinds, {"官歴の記載", "境遇"})
+
+    def test_text_search_folds_variants_and_shows_records(self):
+        out = self.run_cli("text", "初仕郡挙孝廉", "--juan", "96")  # 底本は「舉」「亷」
+        self.assertIn("【初仕郡舉孝亷】", out)
+        self.assertIn("cf-e", out)
+        self.assertIn("1 件（本文 1、注 0）", out)
+        self.assertIn("0 件", self.run_cli("text", "無此語無此語"))
+
+    def test_text_search_keeps_positions(self):
+        table = search.fold_table(db.DATA_DIR)
+        for key, char in table.items():  # 1 字を 1 字にならす。ならした先は、もう動かない
+            self.assertEqual(len(char), 1)
+            self.assertNotIn(ord(char), table)
 
     def test_li_gu_decline_is_not_counted_as_appointment(self):
         self.assertEqual(cli.outcome(self.con, "lg-e05"), "辞退")

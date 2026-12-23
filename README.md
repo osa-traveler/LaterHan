@@ -37,6 +37,7 @@ python3 -m laterhan edicts --for 李膺  # 人物の登用の出来事に、近�
 python3 -m laterhan patrons         # 人を挙げた・辟した・徴した・薦めた側から見た一覧（patrons 胡廣 で一人）
 python3 -m laterhan offices 太尉    # 官に就いた人を年の順に（官を省くと、官の一覧と件数）
 python3 -m laterhan compare 曹操    # 『三國志』と『後漢書』が書いた同じ出来事を並べる（人を省くと全部）
+python3 -m laterhan text 黨錮       # 底本の本文と注を語で通しに探す。字体の違いはならし、記録に拾っていない箇所は「記録：無し」と出る
 python3 -m laterhan check 曹騰      # 影印と見比べるための一覧（ページごと。巻でも絞れる。--done で照合済み）
 python3 -m laterhan view            # ビューワを手元で開く（http://127.0.0.1:8025/。止めるのは Ctrl+C）
 python3 -m laterhan export          # ビューワを build/site/ に書き出す（置けばそのまま動く）

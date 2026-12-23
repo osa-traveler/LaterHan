@@ -12,6 +12,7 @@
   python3 -m laterhan eras [延熹]        年号と西暦の一覧（名を付けると根拠も）
   python3 -m laterhan check [曹騰|108]    影印と見比べるための一覧（ページごと。--done で照合済み）
   python3 -m laterhan kinds [官歴]       出来事の種類と分類、件数（分類か種類を付けると出来事も）
+  python3 -m laterhan text 黨錮          底本の本文と注を語で探す（記録に拾っていない記事も出る）
   python3 -m laterhan view               ビューワを開く（http://127.0.0.1:8025/。止めるのは Ctrl+C）
   python3 -m laterhan export             ビューワを build/site/ に書き出す（置けばそのまま動く）
 """
@@ -20,7 +21,7 @@ import argparse
 import sys
 from pathlib import Path
 
-from . import db, export
+from . import db, export, search
 
 
 def find_person(con, key: str):
@@ -567,6 +568,36 @@ def cmd_stats(con, args) -> None:
     print("\n根拠は evidence <番号> で見る。")
 
 
+def cmd_text(con, args) -> None:
+    """底本を語で探し、前後の文と、その箇所を根拠にした記録の番号を出す。"""
+    hits = search.search(db.load_volumes(), args.word, search.fold_table(db.DATA_DIR), args.juan)
+    if args.layer:
+        hits = [h for h in hits if h["layer"] == args.layer]
+    size = len(args.word)
+    for h in hits[: args.limit]:
+        used = []
+        for p in con.execute("SELECT id, quote, char_offset FROM passages WHERE juan = ? AND layer = ?",
+                             (h["juan"], h["layer"])):
+            start = p["char_offset"] if h["layer"] == "本文" else h["text"].find(p["quote"])
+            if h["layer"] == "注" and (p["char_offset"] != h["offset"] or start == -1):
+                continue
+            if start < h["at"] + size and h["at"] < start + len(p["quote"]):
+                used += [r[0] for r in con.execute(
+                    "SELECT event_id FROM event_evidence WHERE passage_id = ? ORDER BY event_id", (p["id"],))]
+        common = con.execute("SELECT juan_common FROM passages WHERE juan = ? AND juan_common IS NOT NULL LIMIT 1",
+                             (h["juan"],)).fetchone()
+        title = con.execute("SELECT title FROM sources WHERE id = ?", (h["source_id"],)).fetchone()
+        text, at = h["text"], h["at"]
+        print("%s 巻%s%s %s［%s・%s］ 記録：%s" % (
+            title[0] if title else h["source_id"], h["juan"], "（通行の巻%s）" % common[0] if common else "",
+            h["biography"] or "", h["leaf"], h["layer"], "、".join(dict.fromkeys(used)) or "無し"))
+        print("    …%s【%s】%s…" % (text[max(at - args.width, 0) : at], text[at : at + size],
+                                   text[at + size : at + size + args.width]))
+    more = "（はじめの %d 件を出した。--limit で増やす）" % args.limit if len(hits) > args.limit else ""
+    print("\n%d 件（本文 %d、注 %d）%s" % (len(hits), sum(h["layer"] == "本文" for h in hits),
+                                      sum(h["layer"] == "注" for h in hits), more))
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(prog="laterhan", description="後漢社会データベース（第一段階）")
     parser.add_argument("--db", type=Path, default=db.DEFAULT_DB, help="データベースの場所")
@@ -608,6 +639,12 @@ def main(argv=None) -> int:
     p = sub.add_parser("patrons", help="人を挙げた・用いた側から見た一覧")
     p.add_argument("person", nargs="?")
     p.add_argument("--brief", action="store_true", help="要約を出さない")
+    p = sub.add_parser("text", help="底本の本文と注を語で探す")
+    p.add_argument("word", help="探す語（字体の違いはならして探す）")
+    p.add_argument("--juan", help="底本の巻（96、104上、魏1 など）")
+    p.add_argument("--layer", choices=["本文", "注"])
+    p.add_argument("--limit", type=int, default=30, help="出す件数")
+    p.add_argument("--width", type=int, default=40, help="前後に出す字数")
     p = sub.add_parser("view", help="ビューワを手元で開く")
     p.add_argument("--port", type=int, default=8025)
     p = sub.add_parser("export", help="ビューワを、置けばそのまま動くファイルに書き出す")
@@ -638,7 +675,7 @@ def main(argv=None) -> int:
             print("書き出した: %s" % args.out)
             return 0
         con = db.connect(args.db)
-        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "offices": cmd_offices, "compare": cmd_compare, "check": cmd_check, "edicts": cmd_edicts, "patrons": cmd_patrons}[args.command](con, args)
+        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "offices": cmd_offices, "compare": cmd_compare, "check": cmd_check, "edicts": cmd_edicts, "patrons": cmd_patrons, "text": cmd_text}[args.command](con, args)
     except db.DataError as e:
         print("エラー: %s" % e, file=sys.stderr)
         return 1
