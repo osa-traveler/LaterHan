@@ -1,0 +1,18 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "116", "juan_common": "86", "biography": "西南夷"},
+ "passages": [
+  {"id": "yla-p01", "layer": "本文", "quote": "初有女子浣於遯水有三節大竹流入足間聞其中有號聲剖竹視之得一男兒歸而養之及長有才武自立為夜郎侯以竹為姓"},
+  {"id": "yla-p02", "layer": "本文", "quote": "今夜郎縣有竹王三郎神是也"},
+  {"id": "yla-p03", "layer": "本文", "quote": "牂柯地多雨潦俗好巫鬼禁忌寡畜生又無蠶桑"},
+  {"id": "yla-p04", "layer": "本文", "quote": "有桄桹木可以為麫百姓資之"},
+  {"id": "yla-p05", "layer": "本文", "quote": "公孫述時大姓龍傅尹董氏與郡功曹謝暹保境為漢乃遣使從番禺江奉貢光武嘉之並加襃賞"},
+  {"id": "yla-p06", "layer": "本文", "quote": "桓帝時郡人尹珍自以生於荒裔不知禮義乃從汝南許愼應奉受經書圖緯學成還鄉里教授於是南域始有學焉"}
+ ],
+ "events": [
+  {"id": "yla-e01", "person": "yelang", "kind": "起源", "layer": "本文", "summary": "遯水で洗っていた女の足もとに、節の三つある大竹が流れて来た。中の声を聞いて割ると男児がいた。長じて夜郎侯となり、竹を姓とした。漢に殺されたあと、三人の子が侯に封じられ、竹王三郎の神として祠られる。", "evidence": ["yla-p01", "yla-p02"]},
+  {"id": "yla-e02", "person": "yelang", "kind": "風俗", "layer": "本文", "summary": "雨が多く、巫と鬼と禁忌を好む。蠶桑が無くて郡はもっとも貧しいが、桄桹の木が麫になり、百姓の頼りとなる。", "evidence": ["yla-p03", "yla-p04"]},
+  {"id": "yla-e03", "person": "yelang", "kind": "朝貢", "layer": "本文", "summary": "公孫述のとき、大姓の龍・傅・尹・董と功曹の謝暹が境を保ち、番禺江から貢を奉じた。光武帝が賞した。", "participants": [{"role": "贈った者", "name": "謝暹"}, {"role": "会った帝", "name": "光武", "person": "guangwu-di"}], "evidence": ["yla-p05"]},
+  {"id": "yla-e04", "person": "yelang", "kind": "学業", "layer": "本文", "summary": "郡の人、尹珍は、荒れた果てに生まれて礼義を知らないとして、汝南の許慎と應奉に經書と圖緯を受け、還って教えた。南の域にはじめて学ができた。", "participants": [{"role": "弟子", "name": "尹珍"}, {"role": "師", "name": "許愼", "person": "xu-shen"}, {"role": "師", "name": "應奉", "person": "ying-feng"}], "evidence": ["yla-p06"]}
+ ]
+}

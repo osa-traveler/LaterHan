@@ -104,10 +104,10 @@ def print_event(con, e, with_evidence: bool = True) -> None:
 
 
 def cmd_people(con, args) -> None:
-    for p in con.execute("SELECT * FROM persons ORDER BY id"):
+    for p in con.execute("SELECT * FROM persons ORDER BY sort, id"):
         n = con.execute("SELECT COUNT(*) FROM events WHERE person_id = ?", (p["id"],)).fetchone()[0]
         names = [r["name"] for r in con.execute("SELECT name FROM person_names WHERE person_id = ? ORDER BY kind", (p["id"],))]
-        print("%-12s %s%s 出来事 %d 件" % (p["id"], p["name"], "（%s）" % "、".join(names) if names else "", n))
+        print("%-12s %s%s%s 出来事 %d 件" % (p["id"], p["name"], "［国・部族］" if p["sort"] != "人物" else "", "（%s）" % "、".join(names) if names else "", n))
 
 
 def cmd_timeline(con, args) -> None:
@@ -517,7 +517,7 @@ def cmd_stats(con, args) -> None:
     surveyed = [s for s in all_surveyed if s["status"] != "該当なし"]
     not_applicable = [s for s in all_surveyed if s["status"] == "該当なし"]
     excluded = con.execute(
-        "SELECT id, name FROM persons WHERE id NOT IN (SELECT person_id FROM surveys WHERE topic = ?) ORDER BY id",
+        "SELECT id, name FROM persons WHERE sort = '人物' AND id NOT IN (SELECT person_id FROM surveys WHERE topic = ?) ORDER BY id",
         (topic,)).fetchall()
     print("## 分母（この科目について伝を調べた人物）：%d 人" % len(surveyed))
     for s in surveyed:

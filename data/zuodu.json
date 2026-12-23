@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "116", "juan_common": "86", "biography": "西南夷"},
+ "passages": [
+  {"id": "zdu-p01", "layer": "本文", "quote": "永平中益州刺史梁國朱輔好立功名慷慨有大畧在州數歲宣示漢德威懷遠夷自汶山以西前世所不至正朔所未加白狼槃木唐菆等百餘國戸百三十餘萬口六百萬以上舉種奉貢稱為臣僕"},
+  {"id": "zdu-p02", "layer": "本文", "quote": "今白狼王唐菆等慕化歸義作詩三章"},
+  {"id": "zdu-p03", "layer": "本文", "quote": "有犍為郡掾田恭與之習狎頗曉其言臣輒令訊其風俗譯其辭語"},
+  {"id": "zdu-p04", "layer": "本文", "quote": "帝嘉之事下史官錄其歌焉"},
+  {"id": "zdu-p05", "layer": "本文", "quote": "和帝永元十二年旄牛徼外白狼樓薄蠻夷王唐繒等遂率種人十七萬口歸義内屬詔賜金印紫綬"},
+  {"id": "zdu-p06", "layer": "本文", "quote": "延光二年春旄牛夷叛攻零關殺長吏益州刺史張喬與西部都尉擊破之於是分置蜀郡屬國都尉領四縣如太守"},
+  {"id": "zdu-p07", "layer": "本文", "quote": "靈帝時以蜀郡屬國為漢嘉郡"}
+ ],
+ "events": [
+  {"id": "zdu-e01", "person": "zuodu", "kind": "朝貢", "layer": "本文", "summary": "益州刺史の朱輔が漢の徳を示すと、白狼・槃木・唐菆など百余国、六百万口以上が貢を奉じ、臣と称した。", "participants": [{"role": "招いた者", "name": "朱輔"}], "evidence": ["zdu-p01"], "links": [{"to": "zdu-e02", "kind": "経路"}]},
+  {"id": "zdu-e02", "person": "zuodu", "kind": "著作", "layer": "本文", "summary": "白狼王の唐菆らが漢を慕って詩三章を作った。その言葉のわかる犍為の田恭が訳し、闕に送られ、史官が歌を録した。", "note": "伝は「遠夷樂徳歌」「慕徳歌」「懷徳歌」の三章を載せる。", "participants": [{"role": "作者", "name": "唐菆"}, {"role": "相手", "name": "田恭"}], "evidence": ["zdu-p02", "zdu-p03", "zdu-p04"]},
+  {"id": "zdu-e03", "person": "zuodu", "kind": "内属", "date_original": "永元十二年", "date_reading": {"era": "永元", "year": 12, "certainty": "文脈", "reason": "引用に「和帝永元十二年」とある。"}, "layer": "本文", "summary": "白狼・樓薄の王の唐繒らが、十七万口を率いて内属し、金印紫綬を与えられた。", "participants": [{"role": "従った者", "name": "唐繒"}], "evidence": ["zdu-p05"]},
+  {"id": "zdu-e04", "person": "zuodu", "kind": "侵攻", "date_original": "延光二年春", "layer": "本文", "summary": "旄牛夷が叛いて零關を攻め、張喬らが破った。蜀郡屬國都尉を分けて置いた。靈帝のとき漢嘉郡となった。", "participants": [{"role": "敗った者", "name": "張喬"}], "evidence": ["zdu-p06", "zdu-p07"]}
+ ],
+ "notes": [
+  {"id": "zdu-q01", "kind": "調べたいこと", "person": "zuodu", "title": "白狼の歌の、もとの音", "detail": "底本の本文は漢訳だけを載せる。注に、もとの言葉の音を写したものがあるとされる。古い言葉の資料として知られるので、注を読んで足す価値がある。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "底本の注の、歌の音の写しを読む。", "date": "2026-12-23", "evidence": ["zdu-p04"]}
+ ]
+}

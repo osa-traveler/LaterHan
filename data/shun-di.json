@@ -1,0 +1,60 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "6", "juan_common": "6", "biography": null},
+ "passages": [
+  {"id": "sdi-p01", "layer": "本文", "quote": "孝順皇帝諱保安帝之子也母李氏為閻皇后所害"},
+  {"id": "sdi-p02", "layer": "本文", "quote": "延光三年安帝乳母王聖大長秋江京中常侍樊豐譖太子乳母王男厨監邴吉殺之太子數為歎息王聖等懼有後禍遂與豐京共搆陷太子太子坐廢為濟陰王"},
+  {"id": "sdi-p03", "layer": "本文", "quote": "濟陰王以廢黜不得上殿親臨梓宮悲號不食内外羣僚莫不哀之"},
+  {"id": "sdi-p04", "layer": "本文", "quote": "十一月丁巳京師及郡國十六地震是夜中黄門孫程等十九人共斬江京劉安陳逹等迎濟陰王於德陽殿西鍾下即皇帝位年十一"},
+  {"id": "sdi-p05", "layer": "本文", "quote": "閻顯兄弟聞帝立率兵入北宮尚書郭鎮與交鋒刃遂斬顯弟衞尉景戊午遣使者入省奪得璽綬乃幸嘉德殿遣侍御史持節收閻顯及其弟城門校尉耀執金吾晏竝下獄誅"},
+  {"id": "sdi-p06", "layer": "本文", "quote": "壬戌詔司隸校尉惟閻顯江京近親當伏辜誅其餘務崇寛貸"},
+  {"id": "sdi-p07", "layer": "本文", "quote": "其與閻顯江京等交通者悉勿考"},
+  {"id": "sdi-p08", "layer": "本文", "quote": "夏六月乙酉追尊諡皇妣李氏為恭愍皇后𦵏于恭北陵"},
+  {"id": "sdi-p09", "layer": "本文", "quote": "夏五月壬辰詔曰海内頗有災異朝廷修政太官減膳珍玩不御而桂陽太守文礱不惟竭忠宣暢本朝而逺獻大珠以求幸媚今封以還之"},
+  {"id": "sdi-p10", "layer": "本文", "quote": "秋九月辛巳繕起太學"},
+  {"id": "sdi-p11", "layer": "本文", "quote": "陽嘉元年春正月乙巳立皇后梁氏"},
+  {"id": "sdi-p12", "layer": "本文", "quote": "秋七月史官始作候風地動銅儀"},
+  {"id": "sdi-p13", "layer": "本文", "quote": "四年春二月丙子初聽中官得以養子為後世襲封爵"},
+  {"id": "sdi-p14", "layer": "本文", "quote": "戊寅執金吾梁商為大將軍"},
+  {"id": "sdi-p15", "layer": "本文", "quote": "五月日南叛蠻攻郡府秋七月九真交阯二郡兵反"},
+  {"id": "sdi-p16", "layer": "本文", "quote": "九真太守祝良交阯刺史張喬慰誘日南叛蠻降之嶺外平"},
+  {"id": "sdi-p17", "layer": "本文", "quote": "四年春正月庚辰中常侍張逵蘧政楊定等有罪誅"},
+  {"id": "sdi-p18", "layer": "本文", "quote": "六年春正月丙子征西將軍馬賢與且凍羌戰於射姑山賢軍敗沒"},
+  {"id": "sdi-p19", "layer": "本文", "quote": "徙安定居扶風北地居馮翊"},
+  {"id": "sdi-p20", "layer": "本文", "quote": "八月丙辰大將軍梁商薨壬戌河南尹梁冀為大將軍"},
+  {"id": "sdi-p21", "layer": "本文", "quote": "丁夘遣侍中杜喬光祿大夫周舉守光祿大夫郭遵馮羡欒巴張綱周栩劉班等八人分行州郡班宣風化舉實臧否"},
+  {"id": "sdi-p22", "layer": "本文", "quote": "是歳廣陵賊張嬰等詣太守張綱降"},
+  {"id": "sdi-p23", "layer": "本文", "quote": "庚午帝崩於玉堂前殿時年三十遺詔無起寢廟斂以故服珠玉玩好皆不得下"},
+  {"id": "sdi-p24", "layer": "本文", "quote": "古之人君離幽放而反國祚者有矣莫不矯鑒前違審識情偽無忘在外之憂故能中興其業觀夫順朝之政殆不然乎何其傚僻之多與"},
+  {"id": "sdi-p25", "layer": "本文", "quote": "初聽中官得以養子為後世襲封爵"}
+ ],
+ "events": [
+  {"id": "sdi-e01", "person": "shun-di", "kind": "出自", "layer": "本文", "summary": "諱は保。安帝の子。母の李氏は閻皇后に害された。", "participants": [{"role": "父", "name": "安帝", "person": "an-di"}, {"role": "母", "name": "李氏"}, {"role": "ほかの人を殺した者", "name": "閻皇后", "person": "yan-taihou"}], "evidence": ["sdi-p01"]},
+  {"id": "sdi-e02", "person": "shun-di", "kind": "事件", "date_original": "延光三年", "layer": "本文", "summary": "皇太子のとき、安帝の乳母の王聖と江京・樊豐が、太子の乳母の王男と厨監の邴吉を譖って殺した。太子がしばしば嘆くと、後の禍を恐れて太子を陥れ、廃して濟陰王とした。", "participants": [{"role": "陥れた者", "name": "王聖", "person": "wang-sheng"}, {"role": "陥れた者", "name": "江京", "person": "jiang-jing"}, {"role": "陥れた者", "name": "樊豐", "person": "fan-feng"}, {"role": "殺された者", "name": "王男"}, {"role": "殺された者", "name": "邴吉"}], "evidence": ["sdi-p02"], "links": [{"to": "sdi-e04", "kind": "経路"}]},
+  {"id": "sdi-e03", "person": "shun-di", "kind": "危難", "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "順帝紀の並びで「延光」の4年の下にある。"}, "layer": "本文", "summary": "安帝が崩じても、廃されていたので殿に上って棺に臨めず、悲しみ叫んで食べなかった。内外の群僚に哀れまない者は無かった。", "evidence": ["sdi-p03"]},
+  {"id": "sdi-e04", "person": "shun-di", "kind": "即位", "date_original": "十一月丁巳", "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "順帝紀の並びで「延光」の4年の下にある。"}, "layer": "本文", "summary": "北鄉侯が薨じると、夜、孫程ら十九人の宦者が江京らを斬り、德陽殿の西鍾の下に迎えて即位させた。十一歳。", "participants": [{"role": "立てた者", "name": "孫程", "person": "sun-cheng"}, {"role": "誅された者", "name": "江京", "person": "jiang-jing"}], "evidence": ["sdi-p04"]},
+  {"id": "sdi-e05", "person": "shun-di", "kind": "誅", "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "順帝紀の並びで「延光」の4年の下にある。"}, "layer": "本文", "summary": "閻顯の兄弟が兵を率いて北宮に入ろうとし、尚書の郭鎮が刃を交えて弟の景を斬った。閻顯と弟の耀・晏は獄に下されて誅された。", "participants": [{"role": "誅された者", "name": "閻顯", "person": "yan-xian"}, {"role": "配下", "name": "郭鎮", "person": "guo-zhen"}], "evidence": ["sdi-p05"], "links": [{"to": "sdi-e04", "kind": "応答"}]},
+  {"id": "sdi-e06", "person": "shun-di", "kind": "赦免", "date_original": "壬戌", "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "順帝紀の並びで「延光」の4年の下にある。"}, "layer": "本文", "summary": "閻顯と江京の近親は誅に服させ、ほかは寛く許せと詔した。翌年の大赦でも、交わった者を調べるなとした。", "note": "同じ人たちの知り合い・姻戚の禁錮は、永建四年に解かれる。", "evidence": ["sdi-p06", "sdi-p07"]},
+  {"id": "sdi-e07", "person": "shun-di", "kind": "追贈", "date_original": "夏六月乙酉", "date_reading": {"era": "永建", "year": 2, "certainty": "文脈", "reason": "順帝紀の並びで「永建」の2年の下にある。"}, "layer": "本文", "summary": "生みの母の李氏を恭愍皇后と追尊し、恭北陵に葬った。", "participants": [{"role": "母", "name": "李氏"}], "evidence": ["sdi-p08"], "links": [{"to": "sdi-e01", "kind": "応答"}]},
+  {"id": "sdi-e08", "person": "shun-di", "kind": "謝絶", "date_original": "夏五月壬辰", "date_reading": {"era": "永建", "year": 4, "certainty": "文脈", "reason": "順帝紀の並びで「永建」の4年の下にある。"}, "layer": "本文", "summary": "桂陽太守の文礱が大きな珠を献じると、災異の折に忠を尽くさず、媚びて寵を求めるものとして、封じて還した。", "participants": [{"role": "贈ろうとした者", "name": "文礱"}], "evidence": ["sdi-p09"]},
+  {"id": "sdi-e09", "person": "shun-di", "kind": "治績", "date_original": "秋九月辛巳", "date_reading": {"era": "永建", "year": 6, "certainty": "文脈", "reason": "順帝紀の並びで「永建」の6年の下にある。"}, "layer": "本文", "summary": "太學を修め起こした。", "evidence": ["sdi-p10"]},
+  {"id": "sdi-e10", "person": "shun-di", "kind": "婚姻", "date_original": "陽嘉元年春正月乙巳", "layer": "本文", "summary": "梁氏を皇后に立てた。", "participants": [{"role": "妻", "name": "梁氏", "person": "liang-taihou"}], "evidence": ["sdi-p11"]},
+  {"id": "sdi-e11", "person": "shun-di", "kind": "事績", "date_original": "秋七月", "date_reading": {"era": "陽嘉", "year": 1, "certainty": "文脈", "reason": "順帝紀の並びで「陽嘉」の元年の下にある。"}, "layer": "本文", "summary": "史官がはじめて候風地動銅儀を作った。", "note": "張衡の伝は、陽嘉元年に張衡が候風地動儀を造ったと書く。", "evidence": ["sdi-p12"]},
+  {"id": "sdi-e12", "person": "shun-di", "kind": "制度", "date_original": "四年春二月丙子", "date_reading": {"era": "陽嘉", "year": 4, "certainty": "文脈", "reason": "順帝紀の並びで「陽嘉」の4年の下にある。"}, "layer": "本文", "summary": "宦官が養子に後を継がせ、封爵を襲わせることを、はじめて許した。", "note": "曹騰の養子の嵩が爵を継ぐ道は、この決まりで開いた。紀は、だれのためとは書かない。", "evidence": ["sdi-p13"]},
+  {"id": "sdi-e13", "person": "shun-di", "kind": "人選", "date_original": "戊寅", "date_reading": {"era": "陽嘉", "year": 4, "certainty": "文脈", "reason": "順帝紀の並びで「陽嘉」の4年の下にある。"}, "layer": "本文", "summary": "執金吾の梁商を大將軍とした。", "participants": [{"role": "用いられた者", "name": "梁商", "person": "liang-shang"}], "evidence": ["sdi-p14"], "links": [{"to": "sdi-e10", "kind": "応答"}]},
+  {"id": "sdi-e14", "person": "shun-di", "kind": "敗北", "date_original": "五月", "date_reading": {"era": "永和", "year": 2, "certainty": "文脈", "reason": "順帝紀の並びで「永和」の2年の下にある。"}, "layer": "本文", "summary": "日南の蠻夷が郡府を攻め、救いに出るはずの九眞・交阯の兵も叛いた。翌年、祝良と張喬が招いて降し、嶺外が平らいだ。", "participants": [{"role": "配下", "name": "祝良", "person": "zhu-liang"}, {"role": "敵", "name": "日南叛蠻", "person": "jiaozhi-man"}], "evidence": ["sdi-p15", "sdi-p16"]},
+  {"id": "sdi-e15", "person": "shun-di", "kind": "誅", "date_original": "四年春正月庚辰", "date_reading": {"era": "永和", "year": 4, "certainty": "文脈", "reason": "順帝紀の並びで「永和」の4年の下にある。"}, "layer": "本文", "summary": "中常侍の張逵・蘧政・楊定らを誅した。", "participants": [{"role": "誅された者", "name": "張逵", "person": "zhang-kui"}], "evidence": ["sdi-p17"]},
+  {"id": "sdi-e16", "person": "shun-di", "kind": "敗北", "date_original": "六年春正月丙子", "date_reading": {"era": "永和", "year": 6, "certainty": "文脈", "reason": "順帝紀の並びで「永和」の6年の下にある。"}, "layer": "本文", "summary": "征西將軍の馬賢が且凍羌と射姑山で戦い、敗れて死んだ。安定・北地の役所をまた内へ移した。", "participants": [{"role": "配下", "name": "馬賢", "person": "ma-xian"}], "evidence": ["sdi-p18", "sdi-p19"]},
+  {"id": "sdi-e17", "person": "shun-di", "kind": "人選", "date_original": "八月丙辰", "date_reading": {"era": "永和", "year": 6, "certainty": "文脈", "reason": "順帝紀の並びで「永和」の6年の下にある。"}, "layer": "本文", "summary": "大將軍の梁商が薨じ、子の河南尹の梁冀が大將軍となった。", "participants": [{"role": "前任", "name": "梁商", "person": "liang-shang"}, {"role": "用いられた者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["sdi-p20"]},
+  {"id": "sdi-e18", "person": "shun-di", "kind": "人選", "date_original": "丁夘", "date_reading": {"era": "漢安", "year": 1, "certainty": "文脈", "reason": "順帝紀の並びで「漢安」の元年の下にある。"}, "layer": "本文", "summary": "杜喬・周舉・張綱・欒巴ら八人を州郡に分けて行かせ、善し悪しを挙げさせた。", "participants": [{"role": "遣わされた者", "name": "杜喬", "person": "du-qiao"}, {"role": "遣わされた者", "name": "周舉", "person": "zhou-ju"}, {"role": "遣わされた者", "name": "張綱", "person": "zhang-gang"}, {"role": "遣わされた者", "name": "欒巴", "person": "luan-ba"}], "evidence": ["sdi-p21"]},
+  {"id": "sdi-e19", "person": "shun-di", "kind": "治績", "date_reading": {"era": "漢安", "year": 1, "certainty": "文脈", "reason": "順帝紀の並びで「漢安」の元年の下にある。"}, "layer": "本文", "summary": "廣陵の賊の張嬰が、太守の張綱に降った。", "participants": [{"role": "配下", "name": "張綱", "person": "zhang-gang"}, {"role": "敵", "name": "張嬰", "person": "zhang-ying"}], "evidence": ["sdi-p22"]},
+  {"id": "sdi-e20", "person": "shun-di", "kind": "死", "date_original": "庚午", "date_reading": {"era": "建康", "year": 1, "certainty": "文脈", "reason": "順帝紀の並びで「建康」の元年の下にある。"}, "layer": "本文", "summary": "玉堂前殿で崩じた。三十歳。寢廟を起こさず、もとの服で斂め、珠玉や玩好を下すなと遺詔した。", "evidence": ["sdi-p23"]},
+  {"id": "sdi-e21", "person": "shun-di", "kind": "評価", "layer": "本文", "summary": "論は、幽閉や追放から国に返った君は、前の過ちに鑑みて中興するものなのに、順帝の政はそうでなかったと言い、「なんと僻に倣うことの多いことか」と書く。", "evidence": ["sdi-p24"]}
+ ],
+ "notes": [
+  {"id": "sdi-q01", "kind": "考察", "person": "shun-di", "persons": ["sun-cheng", "cao-teng", "cao-song"], "title": "宦官に立てられた帝と、宦官の世襲", "detail": "孫程らの決起で位に即いた帝が、十年後に、宦官の養子の襲封を許している。孫程の伝にも、程の爵の継ぎ方が書かれる。三国への線では、曹騰から曹嵩への継承がこの決まりの上にある。紀は理由を書かない。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["sdi-e04", "sdi-e12"], "evidence": ["sdi-p25"]}
+ ],
+ "surveys": [
+  {"person": "shun-di", "topic": "孝廉", "status": "該当なし", "note": "順帝紀（巻6）を通して読んだ。帝で、推薦を受ける側の経路に乗らない。羌・鮮卑・盗賊の寇と、災異は、大きな節目だけを入れた。"}
+ ]
+}

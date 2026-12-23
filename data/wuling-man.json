@@ -1,0 +1,44 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "116", "juan_common": "86", "biography": "南蠻"},
+ "passages": [
+  {"id": "wlm-p01", "layer": "本文", "quote": "時帝有畜狗其毛五采名曰槃瓠下令之後槃瓠遂銜人頭造闕下羣臣怪而診之乃吳將軍首也"},
+  {"id": "wlm-p02", "layer": "本文", "quote": "女聞之以為帝皇下令不可違信因請行帝不得已乃以女配槃瓠槃瓠得女負而走入南山止石室中"},
+  {"id": "wlm-p03", "layer": "本文", "quote": "今長沙武陵蠻是也"},
+  {"id": "wlm-p04", "layer": "本文", "quote": "織績木皮染以草實好五色衣服製裁皆有尾形"},
+  {"id": "wlm-p05", "layer": "本文", "quote": "田作賈販無關梁符傳租稅之賦有邑君長皆賜印綬冠用獺皮名渠帥曰精夫相呼為姎徒"},
+  {"id": "wlm-p06", "layer": "本文", "quote": "建武二十三年精夫相單程等據其險隘大寇郡縣遣武威將軍劉尚發南郡長沙武陵兵萬餘人乘舩泝沅水入武谿擊之"},
+  {"id": "wlm-p07", "layer": "本文", "quote": "尚輕敵入險山深水疾舟舩不得上蠻氏知尚糧少入遠又不曉道徑遂屯聚守險尚食盡引還蠻緣路徼戰尚軍大敗悉為所没"},
+  {"id": "wlm-p08", "layer": "本文", "quote": "明年春遣伏波將軍馬援中郎將劉匡馬武孫永等將兵至臨沅擊破之單程等飢困乞降會援病卒謁者宗均聽悉受降為置吏司羣蠻遂平"},
+  {"id": "wlm-p09", "layer": "本文", "quote": "三年冬漊中蠻覃兒健等復反攻燒零陽作唐孱陵界中明年春發荆州七郡及汝南潁川弛刑徒吏士五千餘人拒守零陽"},
+  {"id": "wlm-p10", "layer": "本文", "quote": "募充中五里蠻精夫不叛者四千人擊澧中賊五年春覃兒健等請降不許郡因進兵與戰於宏下大破之斬兒健首"},
+  {"id": "wlm-p11", "layer": "本文", "quote": "安帝元初二年澧中蠻以郡縣徭稅失平懷怨恨遂結充中諸種二千餘人攻城殺長吏州郡募五里蠻六亭兵追擊破之皆散降"},
+  {"id": "wlm-p12", "layer": "本文", "quote": "順帝永和元年武陵太守上書以蠻夷率服可比漢人増其租賦議者皆以為可"},
+  {"id": "wlm-p13", "layer": "本文", "quote": "尚書令虞詡獨奏曰"},
+  {"id": "wlm-p14", "layer": "本文", "quote": "計其所得不償所費必有後悔帝不從"},
+  {"id": "wlm-p15", "layer": "本文", "quote": "其冬澧中漊中蠻果爭貢布非舊約遂殺鄉吏舉種反叛"},
+  {"id": "wlm-p16", "layer": "本文", "quote": "遣武陵太守李進討破之斬首數百級餘皆降服進乃簡選良吏得其情和"},
+  {"id": "wlm-p17", "layer": "本文", "quote": "桓帝元嘉元年秋武陵蠻詹山等四千餘人反叛拘執縣令屯結深山至永興元年太守應奉以恩信招誘皆悉降散"},
+  {"id": "wlm-p18", "layer": "本文", "quote": "於是以右校令度尚為荆州刺史討長沙賊平之又遣車騎將軍馮緄討武陵蠻並皆降散"},
+  {"id": "wlm-p19", "layer": "本文", "quote": "肅主簿胡爽扣馬首諫曰蠻夷見郡無儆備故敢乘間而進明府為國大臣連城千里舉旄鳴鼓應聲十萬奈何委符守之重而為逋逃之人乎"},
+  {"id": "wlm-p20", "layer": "本文", "quote": "爽抱馬固諫肅遂殺爽而走帝聞之徵肅棄市度睦減死一等復爽門閭拜家一人為郎"},
+  {"id": "wlm-p21", "layer": "本文", "quote": "必有後悔帝不從"},
+  {"id": "wlm-p22", "layer": "本文", "quote": "其冬澧中漊中蠻"}
+ ],
+ "events": [
+  {"id": "wlm-e01", "person": "wuling-man", "kind": "起源", "layer": "本文", "summary": "高辛氏が犬戎の呉將軍の首に少女を懸けると、五色の毛の犬、槃瓠が首をくわえて来た。帝が迷うと、女は「命は違えられない」とみずから行くことを願い、南山の石室で六男六女を生んだ。その後が長沙と武陵の蠻だという。", "evidence": ["wlm-p01", "wlm-p02", "wlm-p03"]},
+  {"id": "wlm-e02", "person": "wuling-man", "kind": "風俗", "layer": "本文", "summary": "木の皮を績いで草の実で染め、五色の衣を好み、みな尾の形がある。渠帥を精夫と呼び合い、田作や賈販に関の符も租税も無い。", "evidence": ["wlm-p04", "wlm-p05"]},
+  {"id": "wlm-e03", "person": "wuling-man", "kind": "侵攻", "date_original": "建武二十三年", "layer": "本文", "summary": "精夫の相單程らが郡縣を侵した。武威將軍の劉尚が万余人で沅水をさかのぼったが、険しい山と疾い水で進めず、糧が尽きて退くところを撃たれ、みな沒した。", "participants": [{"role": "敵", "name": "劉尚", "person": "liu-shang-ww"}], "evidence": ["wlm-p06", "wlm-p07"]},
+  {"id": "wlm-e04", "person": "wuling-man", "kind": "征討", "date_reading": {"era": "建武", "year": 25, "certainty": "文脈", "reason": "「二十四年」の「明年春」。"}, "layer": "本文", "summary": "伏波將軍の馬援らが臨沅で破った。單程らは飢え疲れて降り、馬援が病で死んだので、謁者の宗均が降を受け、吏を置いた。", "note": "宋均の名は、この伝では「宗均」と書く。", "participants": [{"role": "討った者", "name": "馬援", "person": "ma-yuan"}, {"role": "討った者", "name": "馬武", "person": "ma-wu"}, {"role": "招いた者", "name": "宗均", "person": "song-jun"}], "evidence": ["wlm-p08"], "links": [{"to": "wlm-e03", "kind": "応答"}]},
+  {"id": "wlm-e05", "person": "wuling-man", "kind": "侵攻", "date_original": "三年冬", "date_reading": {"era": "建初", "year": 3, "certainty": "文脈", "reason": "南蠻西南夷列傳で、前の文の「建初元年」を受ける。"}, "layer": "本文", "summary": "澧中蠻の陳從ら、漊中蠻の覃兒健らが続けて反いた。荊州七郡の兵と、叛かなかった五里蠻四千人が討ち、兒健を斬って武陵の屯兵を罷めた。", "participants": [{"role": "殺された者", "name": "兒健"}], "evidence": ["wlm-p09", "wlm-p10"]},
+  {"id": "wlm-e06", "person": "wuling-man", "kind": "侵攻", "date_original": "元初二年", "date_reading": {"era": "元初", "year": 2, "certainty": "文脈", "reason": "引用に「安帝元初二年」とある。"}, "layer": "本文", "summary": "澧中蠻が、郡縣の徭税が公平でないと怨んで二千余人で城を攻め、長吏を殺した。州郡は五里蠻と六亭の兵を募って破らせた。", "evidence": ["wlm-p11"]},
+  {"id": "wlm-e07", "person": "wuling-man", "kind": "交渉", "date_original": "永和元年", "date_reading": {"era": "永和", "year": 1, "certainty": "文脈", "reason": "引用に「順帝永和元年」とある。"}, "layer": "本文", "summary": "武陵太守が、蠻夷の租賦を漢人なみに増すよう上書した。尚書令の虞詡だけが「得るものは費えを償わず、必ず後悔する」と反対したが、帝は従わなかった。", "participants": [{"role": "反対した者", "name": "虞詡", "person": "yu-xu"}, {"role": "詔した者", "name": "帝", "person": "shun-di", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["wlm-p12", "wlm-p13", "wlm-p14"]},
+  {"id": "wlm-e08", "person": "wuling-man", "kind": "侵攻", "date_reading": {"era": "永和", "year": 1, "certainty": "文脈", "reason": "同じ年の「其冬」。"}, "layer": "本文", "summary": "その冬、澧中と漊中の蠻が、貢の布が旧い約束と違うと争い、鄉吏を殺して種を挙げて反いた。太守の李進が討ち、よい吏を選んで和を得た。", "participants": [{"role": "討った者", "name": "李進"}], "evidence": ["wlm-p15", "wlm-p16"], "links": [{"to": "wlm-e07", "kind": "応答"}]},
+  {"id": "wlm-e09", "person": "wuling-man", "kind": "内属", "date_original": "元嘉元年秋", "date_reading": {"era": "元嘉", "year": 1, "certainty": "文脈", "reason": "引用に「桓帝元嘉元年」とある。"}, "layer": "本文", "summary": "詹山ら四千余人が反いて縣令を捕えたが、太守の應奉が恩と信で招くと、みな降った。", "participants": [{"role": "招いた者", "name": "應奉", "person": "ying-feng"}], "evidence": ["wlm-p17"]},
+  {"id": "wlm-e10", "person": "wuling-man", "kind": "征討", "date_reading": {"era": "延熹", "year": 5, "certainty": "推定", "reason": "桓帝紀と馮緄の伝が、この討伐を延熹五年に置く。"}, "layer": "本文", "summary": "長沙・零陵・武陵の蠻が続けて寇した。荊州刺史の度尚が長沙の賊を、車騎將軍の馮緄が武陵蠻を討って降した。", "participants": [{"role": "討った者", "name": "度尚", "person": "du-shang"}, {"role": "討った者", "name": "馮緄", "person": "feng-gun"}], "evidence": ["wlm-p18"]},
+  {"id": "wlm-e11", "person": "wuling-man", "kind": "逸話", "layer": "本文", "summary": "南郡太守の李肅が、蠻の寇に走ろうとした。主簿の胡爽が馬の首をとらえて諫めると、斬って走った。帝は李肅を棄市にし、胡爽の家の一人を郎とした。", "participants": [{"role": "殺された者", "name": "胡爽"}], "evidence": ["wlm-p19", "wlm-p20"]}
+ ],
+ "notes": [
+  {"id": "wlm-q01", "kind": "考察", "person": "wuling-man", "persons": ["yu-xu", "ba-nan-man"], "title": "増税の是非が、二度くり返される", "detail": "元初二年の反いた理由は「徭税の不公平」、永和元年は「貢の布が旧い約束と違う」。伝は、虞詡の反対と、その冬の反乱を続けて書き、言葉のとおりになったことを示す。巫蠻（永元十三年）も「税の取り方が均しくない」と怨んで反いた。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["wlm-e07", "bnm-e04"], "evidence": ["wlm-p21", "wlm-p22"]}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "116", "juan_common": "86", "biography": "西南夷"},
+ "passages": [
+  {"id": "rma-p01", "layer": "本文", "quote": "土氣多寒在盛夏氷猶不釋故夷人冬則避寒入蜀為傭夏則違暑反其邑衆皆依山居止累石為室高者至十餘丈為卭籠"},
+  {"id": "rma-p02", "layer": "本文", "quote": "其王侯頗知文書而法嚴重貴婦人黨母族死則燒其尸"},
+  {"id": "rma-p03", "layer": "本文", "quote": "元鼎六年以為汶山郡至地節三年夷人以立郡賦重宣帝乃省幷蜀郡為北部都尉"},
+  {"id": "rma-p04", "layer": "本文", "quote": "靈帝時復分蜀郡北部為汶山郡"}
+ ],
+ "events": [
+  {"id": "rma-e01", "person": "ranmang", "kind": "風俗", "layer": "本文", "summary": "みな山に依って住み、石を重ねて家とし、高いものは十余丈で卭籠と言う。夏も氷が解けず、冬は寒さを避けて蜀に入って雇われ、夏は暑さを避けて帰る。", "evidence": ["rma-p01"]},
+  {"id": "rma-e02", "person": "ranmang", "kind": "風俗", "layer": "本文", "summary": "婦人を貴び、母の族を党とする。死ねば尸を焼く。王侯は文書を知り、法は厳しい。", "evidence": ["rma-p02"]},
+  {"id": "rma-e03", "person": "ranmang", "kind": "起源", "layer": "本文", "summary": "武帝が汶山郡としたが、賦が重いので宣帝が蜀郡に併せた。靈帝のとき、また汶山郡を分けた。", "evidence": ["rma-p03", "rma-p04"]}
+ ]
+}

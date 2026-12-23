@@ -1,0 +1,41 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "116", "juan_common": "86", "biography": "南蠻"},
+ "passages": [
+  {"id": "jzm-p01", "layer": "本文", "quote": "越裳以三象重譯而獻白雉"},
+  {"id": "jzm-p02", "layer": "本文", "quote": "公曰德不加焉則君子不饗其質"},
+  {"id": "jzm-p03", "layer": "本文", "quote": "至武帝元鼎五年遂滅之分置九郡交阯刺史領焉"},
+  {"id": "jzm-p04", "layer": "本文", "quote": "後頗徙中國罪人使雜居其間乃稍知言語漸見禮化"},
+  {"id": "jzm-p05", "layer": "本文", "quote": "光武中興錫光為交阯任延守九眞於是教其耕稼制為冠履初設媒娉始知姻娶建立學校導之禮義"},
+  {"id": "jzm-p06", "layer": "本文", "quote": "建武十二年九眞徼外蠻里張游率種人慕化内屬封為歸漢里君明年南越徼外蠻夷獻白雉白莵"},
+  {"id": "jzm-p07", "layer": "本文", "quote": "九眞日南合浦蠻里皆應之凡畧六十五城自立為王交阯刺史及諸太守僅得自守"},
+  {"id": "jzm-p08", "layer": "本文", "quote": "至十六年交阯女子徵側及其妹徵貳反攻郡"},
+  {"id": "jzm-p09", "layer": "本文", "quote": "肅宗元和元年日南徼外蠻夷究不事人邑豪獻生犀白雉"},
+  {"id": "jzm-p10", "layer": "本文", "quote": "和帝永元十二年夏四月日南象林蠻夷二千餘人寇掠百姓燔燒官寺郡縣發兵討擊斬其渠帥餘衆乃降於是置象林將兵長史以防其患"},
+  {"id": "jzm-p11", "layer": "本文", "quote": "順帝永建六年日南徼外葉調王便遣使貢獻帝賜調便金印紫綬"},
+  {"id": "jzm-p12", "layer": "本文", "quote": "永和二年日南象林徼外蠻夷區憐等數千人攻象林縣燒城寺殺長吏交阯刺史樊演發交阯九眞二郡兵萬餘人救之兵士憚遠役遂反攻其府"},
+  {"id": "jzm-p13", "layer": "本文", "quote": "會侍御史賈昌使在日南即與州郡幷力討之不利遂為所攻圍歲餘而兵穀不繼"},
+  {"id": "jzm-p14", "layer": "本文", "quote": "大將軍從事中郎李固駮曰若荆揚無事發之可也今二州盜賊槃結不散武陵南郡蠻夷未輯長沙桂陽數被徵發如復擾動必更生患其不可一也"},
+  {"id": "jzm-p15", "layer": "本文", "quote": "益州諺曰虜來尚可尹來殺我"},
+  {"id": "jzm-p16", "layer": "本文", "quote": "喬至開示慰誘並皆降散良到九眞單車入賊中設方畧招以威信降者數萬人皆為良築起府寺由是嶺外復平"},
+  {"id": "jzm-p17", "layer": "本文", "quote": "桓帝永壽三年居風令貪暴無度縣人朱達等及蠻夷相聚攻殺縣令衆至四五千人進攻九眞九眞太守兒式戰死"},
+  {"id": "jzm-p18", "layer": "本文", "quote": "延熹三年詔復拜夏方為交阯刺史方威惠素著日南宿賊聞之二萬餘人相率詣方降"},
+  {"id": "jzm-p19", "layer": "本文", "quote": "靈帝建寧三年鬱林太守谷永以恩信招降烏滸人十餘萬内屬皆受冠帶開置七縣"},
+  {"id": "jzm-p20", "layer": "本文", "quote": "光和元年交阯合浦烏滸蠻反叛招誘九眞日南合數萬人攻没郡縣四年刺史朱儁擊破之"}
+ ],
+ "events": [
+  {"id": "jzm-e01", "person": "jiaozhi-man", "kind": "朝貢", "layer": "本文", "summary": "周公のとき、越裳國が三度訳を重ねて白雉を献じた。周公は「徳が加わらなければ、君子はその贈り物を受けない」と言い、宗廟に薦めた。", "evidence": ["jzm-p01", "jzm-p02"]},
+  {"id": "jzm-e02", "person": "jiaozhi-man", "kind": "起源", "layer": "本文", "summary": "武帝が南越を滅ぼして九郡を置いた。珠崖と儋耳は、数年ごとに反いて、初元三年に罷めた。中国の罪人を移して交ぜて住まわせ、だんだん言葉を知り、礼化を見るようになった。", "evidence": ["jzm-p03", "jzm-p04"]},
+  {"id": "jzm-e03", "person": "jiaozhi-man", "kind": "治績", "layer": "本文", "summary": "錫光が交阯を、任延が九眞を治め、耕稼を教え、冠と履を作らせ、媒による婚姻と学校を設けた。", "participants": [{"role": "相手", "name": "錫光"}, {"role": "相手", "name": "任延", "person": "ren-yan"}], "evidence": ["jzm-p05"]},
+  {"id": "jzm-e04", "person": "jiaozhi-man", "kind": "内属", "date_original": "建武十二年", "layer": "本文", "summary": "九眞の徼外の蠻里の張游が、種人を率いて内属し、歸漢里君に封じられた。翌年、南越の徼外の蠻夷が白雉と白莵を献じた。", "participants": [{"role": "封じられた者", "name": "張游"}], "evidence": ["jzm-p06"]},
+  {"id": "jzm-e05", "person": "jiaozhi-man", "kind": "侵攻", "date_original": "十六年", "date_reading": {"era": "建武", "year": 16, "certainty": "文脈", "reason": "前の文の「十六年」を受ける。"}, "layer": "本文", "summary": "徵側と徵貳が反いて郡を攻め、九眞・日南・合浦の蠻里が応じて、六十五城を取った。くわしくは徵側の履歴。", "evidence": ["jzm-p08", "jzm-p07"], "participants": [{"role": "従った相手", "name": "徵側", "person": "zheng-ce"}]},
+  {"id": "jzm-e06", "person": "jiaozhi-man", "kind": "朝貢", "date_original": "元和元年", "date_reading": {"era": "元和", "year": 1, "certainty": "文脈", "reason": "引用に「肅宗元和元年」とある。"}, "layer": "本文", "summary": "日南の徼外の蠻夷、究不事人の邑豪が、生きた犀と白雉を献じた。", "evidence": ["jzm-p09"]},
+  {"id": "jzm-e07", "person": "jiaozhi-man", "kind": "侵攻", "date_original": "永元十二年夏", "date_reading": {"era": "永元", "year": 12, "certainty": "文脈", "reason": "引用に「和帝永元十二年」とある。"}, "layer": "本文", "summary": "日南の象林の蠻夷二千余人が官寺を焼き、渠帥を斬られて降った。象林に將兵長史を置いた。", "evidence": ["jzm-p10"]},
+  {"id": "jzm-e08", "person": "jiaozhi-man", "kind": "朝貢", "date_original": "永建六年", "date_reading": {"era": "永建", "year": 6, "certainty": "文脈", "reason": "引用に「順帝永建六年」とある。"}, "layer": "本文", "summary": "日南の徼外の葉調王の便が使いを送り、金印紫綬を与えられた。", "participants": [{"role": "贈った者", "name": "便"}], "evidence": ["jzm-p11"]},
+  {"id": "jzm-e09", "person": "jiaozhi-man", "kind": "侵攻", "date_original": "永和二年", "layer": "本文", "summary": "象林の徼外の區憐ら数千人が、縣を攻めて長吏を殺した。交阯刺史の樊演が二郡の兵を出すと、兵は遠い役を憚って反いた。侍御史の賈昌も一年余り囲まれた。", "participants": [{"role": "敵", "name": "樊演"}, {"role": "敵", "name": "賈昌"}], "evidence": ["jzm-p12", "jzm-p13"]},
+  {"id": "jzm-e10", "person": "jiaozhi-man", "kind": "交渉", "date_reading": {"era": "永和", "year": 3, "certainty": "文脈", "reason": "「永和二年」の「明年」。"}, "layer": "本文", "summary": "四万の兵を出す議に、李固が七つの不可を挙げた。益州の諺「虜が来るのはまだよい、尹が来れば我を殺す」を引き、祝良と張喬を選ぶよう求めた。張喬が招いて降し、祝良が單車で賊の中に入ると、降る者は数万人、みなで府寺を築いた。", "participants": [{"role": "反対した者", "name": "李固", "person": "li-gu"}, {"role": "招いた者", "name": "喬"}, {"role": "招いた者", "name": "良", "person": "zhu-liang", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["jzm-p14", "jzm-p15", "jzm-p16"], "links": [{"to": "jzm-e09", "kind": "応答"}]},
+  {"id": "jzm-e11", "person": "jiaozhi-man", "kind": "侵攻", "date_original": "永壽三年", "date_reading": {"era": "永壽", "year": 3, "certainty": "文脈", "reason": "引用に「桓帝永壽三年」とある。"}, "layer": "本文", "summary": "居風の令が貪り暴んだので、朱達らと蠻夷が令を殺し、九眞太守の兒式を戦死させた。日南に拠った賊は、夏方がまた刺史になると聞いて、二万余人が連れ立って降った。", "participants": [{"role": "殺された者", "name": "兒式"}, {"role": "招いた者", "name": "夏方"}], "evidence": ["jzm-p17", "jzm-p18"]},
+  {"id": "jzm-e12", "person": "jiaozhi-man", "kind": "内属", "date_original": "建寧三年", "date_reading": {"era": "建寜", "year": 3, "certainty": "文脈", "reason": "引用に「靈帝建寧三年」とある。"}, "layer": "本文", "summary": "鬱林太守の谷永が恩と信で烏滸の十余万人を招き、冠帯を与えて七縣を開いた。", "participants": [{"role": "招いた者", "name": "谷永"}], "evidence": ["jzm-p19"]},
+  {"id": "jzm-e13", "person": "jiaozhi-man", "kind": "侵攻", "date_original": "光和元年", "layer": "本文", "summary": "交阯・合浦の烏滸蠻が反き、數万人で郡縣を攻め沒した。四年に、刺史の朱儁が破った。", "participants": [{"role": "敗った者", "name": "朱儁", "person": "zhu-jun"}], "evidence": ["jzm-p20"]}
+ ]
+}

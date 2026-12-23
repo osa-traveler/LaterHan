@@ -1,0 +1,18 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "anx-p01", "layer": "本文", "quote": "章帝章和元年遣使獻師子符拔符拔形似麟而無角"},
+  {"id": "anx-p02", "layer": "本文", "quote": "和帝永元九年都䕶班超遣甘英使大秦抵條支臨大海欲度而安息西界船人謂英曰海水廣大往來者逢善風三月乃得度若遇遲風亦有二嵗者故入海人皆齎三嵗糧海中善使人思土戀慕數有死亡者英聞之乃止"},
+  {"id": "anx-p03", "layer": "本文", "quote": "十三年安息王滿屈復獻師子及條支大鳥時謂之安息雀"},
+  {"id": "anx-p04", "layer": "本文", "quote": "而安息欲以漢繒綵與之交市故遮閡不得自逹"}
+ ],
+ "events": [
+  {"id": "anx-e01", "person": "anxi", "kind": "朝貢", "date_original": "章和元年", "date_reading": {"era": "章和", "year": 1, "certainty": "文脈", "reason": "引用に「章帝章和元年」とある。"}, "layer": "本文", "summary": "使いを送って獅子と符拔を献じた。符拔は麟に似て角が無い。", "participants": [{"role": "会った帝", "name": "章帝", "person": "zhang-di"}], "evidence": ["anx-p01"]},
+  {"id": "anx-e02", "person": "anxi", "kind": "交渉", "date_original": "永元九年", "date_reading": {"era": "永元", "year": 9, "certainty": "文脈", "reason": "引用に「和帝永元九年」とある。"}, "layer": "本文", "summary": "條支で海を渡ろうとした甘英に、安息の西界の船人が「善い風なら三月、遅い風なら二年かかる者もある。三年の糧を持つ。海は人に土を恋わせ、死ぬ者がある」と言い、甘英はやめた。", "participants": [{"role": "相手", "name": "甘英"}, {"role": "遣わした者", "name": "班超", "person": "ban-chao"}], "evidence": ["anx-p02"]},
+  {"id": "anx-e03", "person": "anxi", "kind": "朝貢", "date_original": "十三年", "date_reading": {"era": "永元", "year": 13, "certainty": "文脈", "reason": "西域傳で、前の文の「和帝永元九年」を受ける。"}, "layer": "本文", "summary": "王の滿屈がまた獅子と條支の大鳥を献じた。安息雀と呼ばれた。", "participants": [{"role": "贈った者", "name": "滿屈"}], "evidence": ["anx-p03"]}
+ ],
+ "notes": [
+  {"id": "anx-q01", "kind": "考察", "person": "anxi", "persons": ["daqin", "tiaozhi"], "title": "船人は、なぜ甘英を止めたか", "detail": "大秦の項は「大秦の王はいつも漢に使いを通じたかったが、安息が漢の繒綵で交易しようとして、遮って通じさせなかった」と書く。伝は船人の言葉と、この文を結びつけていない。二つを並べると、商いの利を守った言葉とも読めるが、AI の推測にとどまる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["anx-e02"], "evidence": ["anx-p04"]}
+ ]
+}

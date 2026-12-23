@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "115", "juan_common": "85", "biography": "東夷"},
+ "passages": [
+  {"id": "fuy-p01", "layer": "本文", "quote": "初北夷索離國王出行其侍兒於後𡜟身王還欲殺之侍兒曰前見天上有氣大如雞子來降我因以有身王囚之後遂生男王令置於豕牢豕以口氣嘘之不死復徙於馬蘭馬亦如之王以為神乃聽母收養名曰東明"},
+  {"id": "fuy-p02", "layer": "本文", "quote": "東明長而善射王忌其猛復欲殺之東明奔走南至掩㴲水以弓擊水魚鼈皆聚浮水上東明乘之得度因至夫餘而王之焉"},
+  {"id": "fuy-p03", "layer": "本文", "quote": "於東夷之域最為平敞土宜五穀出名馬赤玉貂豽大珠如酸棗以員栅為城有宫室倉庫牢獄其人麤大彊勇而謹厚不為宼鈔以弓矢刀矛為兵以六畜名官有馬加牛加狗加"},
+  {"id": "fuy-p04", "layer": "本文", "quote": "以臘月祭天大會連日飲食歌舞名曰迎鼓是時斷刑獄解囚徒有軍事亦祭天殺牛以蹏占其吉凶"},
+  {"id": "fuy-p05", "layer": "本文", "quote": "盗一責十二男女淫皆殺之尤治惡妒婦旣殺復尸於山上兄死妻嫂"},
+  {"id": "fuy-p06", "layer": "本文", "quote": "其王葬用玉匣漢朝常豫以玉匣付𤣥菟郡王死則迎取以葬焉"},
+  {"id": "fuy-p07", "layer": "本文", "quote": "二十五年夫餘王遣使奉貢光武厚答報之於是使命歲通"},
+  {"id": "fuy-p08", "layer": "本文", "quote": "至安帝永初五年夫餘王始將步騎七八千人宼鈔樂浪殺傷吏民後復歸附"},
+  {"id": "fuy-p09", "layer": "本文", "quote": "永寧元年乃遣嗣子尉仇台詣闕貢獻天子賜尉仇台印綬金綵"},
+  {"id": "fuy-p10", "layer": "本文", "quote": "順帝永和元年其王來朝京師帝作黄門鼓吹角抵戲以遣之"},
+  {"id": "fuy-p11", "layer": "本文", "quote": "永康元年王夫台將二萬餘人宼𤣥菟𤣥菟太守公孫域擊破之斬首千餘級至靈帝熹平三年復奉章貢獻"},
+  {"id": "fuy-p12", "layer": "本文", "quote": "夫餘本屬𤣥菟獻帝時其王求屬遼東云"},
+  {"id": "fuy-p13", "layer": "本文", "quote": "漢朝常豫以玉匣付𤣥菟郡"}
+ ],
+ "events": [
+  {"id": "fuy-e01", "person": "fuyu", "kind": "起源", "layer": "本文", "summary": "索離國の王の侍児が、天から下った卵のような気で身ごもり、男子を生んだ。豕も馬も息を吹きかけて死なせず、東明と名づけて養った。王に殺されかけて南へ走り、弓で水を撃つと魚と鼈が浮いて渡し、夫餘に至って王となった。", "evidence": ["fuy-p01", "fuy-p02"]},
+  {"id": "fuy-e02", "person": "fuyu", "kind": "風俗", "layer": "本文", "summary": "東夷でいちばん平らで広く、五穀がよく実り、名馬と赤玉を出す。六畜を官の名とし、馬加・牛加・狗加がある。", "evidence": ["fuy-p03"]},
+  {"id": "fuy-e03", "person": "fuyu", "kind": "風俗", "layer": "本文", "summary": "臘月の迎鼓に日を連ねて飲み食い歌い舞い、このとき刑獄を断ち囚徒を解く。戦のときは天を祭り、牛を殺して蹄で吉凶を占う。", "evidence": ["fuy-p04"]},
+  {"id": "fuy-e04", "person": "fuyu", "kind": "風俗", "layer": "本文", "summary": "盗みは一に十二を償わせ、嫉妬する婦は殺して山の上にさらす。兄が死ねば兄嫁を妻とする。王の葬りには玉匣を用い、漢はあらかじめ玄菟郡に預けておいた。", "evidence": ["fuy-p05", "fuy-p06"]},
+  {"id": "fuy-e05", "person": "fuyu", "kind": "朝貢", "date_original": "二十五年", "date_reading": {"era": "建武", "year": 25, "certainty": "文脈", "reason": "東夷列傳で、前の文の「建武中」を受ける。"}, "layer": "本文", "summary": "夫餘王が使いを送って貢を奉じ、光武帝が厚く答えた。それから使いが年ごとに通じた。", "participants": [{"role": "会った帝", "name": "光武", "person": "guangwu-di"}], "evidence": ["fuy-p07"]},
+  {"id": "fuy-e06", "person": "fuyu", "kind": "侵攻", "date_original": "永初五年", "date_reading": {"era": "永初", "year": 5, "certainty": "文脈", "reason": "引用に「安帝永初五年」とある。"}, "layer": "本文", "summary": "夫餘王がはじめて歩騎七八千人で樂浪を侵し、吏民を殺傷した。のちにまた付いた。", "evidence": ["fuy-p08"]},
+  {"id": "fuy-e07", "person": "fuyu", "kind": "朝貢", "date_original": "永寧元年", "date_reading": {"era": "永寜", "year": 1, "certainty": "文脈", "reason": "引用に「永寧元年」とある。"}, "layer": "本文", "summary": "嗣子の尉仇台を闕に行かせ、天子は印綬と金綵を与えた。", "participants": [{"role": "使い", "name": "尉仇台"}, {"role": "会った帝", "name": "天子", "person": "an-di", "id_certainty": "文脈", "id_reason": "永寧元年の帝。"}], "evidence": ["fuy-p09"]},
+  {"id": "fuy-e08", "person": "fuyu", "kind": "朝貢", "date_original": "永和元年", "date_reading": {"era": "永和", "year": 1, "certainty": "文脈", "reason": "引用に「順帝永和元年」とある。"}, "layer": "本文", "summary": "王が京師に来朝した。帝は黄門鼓吹と角抵の戯を作って送り出した。", "participants": [{"role": "会った帝", "name": "順帝", "person": "shun-di"}], "evidence": ["fuy-p10"]},
+  {"id": "fuy-e09", "person": "fuyu", "kind": "征討", "date_original": "永康元年", "layer": "本文", "summary": "王の夫台が二万余人で玄菟を侵し、太守の公孫域が破って千余級を斬った。熹平三年にまた貢を献じた。", "participants": [{"role": "敗った者", "name": "公孫域"}], "evidence": ["fuy-p11"]},
+  {"id": "fuy-e10", "person": "fuyu", "kind": "内属", "layer": "本文", "summary": "もと玄菟に属していたが、獻帝のとき、王が遼東に属することを求めた。", "note": "そのころの遼東には公孫氏がいた。伝は名を書かない。", "evidence": ["fuy-p12"]}
+ ],
+ "notes": [
+  {"id": "fuy-q01", "kind": "考察", "person": "fuyu", "persons": ["gaogouli"], "title": "漢を助けて高句驪を討った国", "detail": "尉仇台は永寧元年に闕に詣り、翌年には二万余人を率いて玄菟の囲みを解いている（高句驪の項）。夫餘は樂浪も玄菟も侵したが、ならすと漢の側に立つことが多い。王の葬りの玉匣を漢が用意していたことも、この近さを示す。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["fuy-e07", "ggj-e07"], "evidence": ["fuy-p13"]}
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "120", "juan_common": "90", "biography": "鮮卑"},
+ "passages": [
+  {"id": "xbei-p01", "layer": "本文", "quote": "鮮卑者亦東胡之支也别依鮮卑山故因號焉其言語習俗與烏桓同唯婚姻先髠頭以季春月大㑹於饒樂水上飲讌畢然後配合"},
+  {"id": "xbei-p02", "layer": "本文", "quote": "又禽獸異於中國者野馬原羊角端牛以角為弓俗謂之角端弓者又有貂豽鼲子皮毛柔蝡故天下以為名裘"},
+  {"id": "xbei-p03", "layer": "本文", "quote": "建武二十一年鮮卑與匈奴入遼東太守祭肜擊破之斬獲殆盡事已具肜傳由是震怖"},
+  {"id": "xbei-p04", "layer": "本文", "quote": "其後都䕶偏何等詣祭肜求自效功因令擊北匈奴左伊育訾部斬首二千餘級其後偏何連嵗出兵擊北虜還輙持首級詣遼東受賞賜"},
+  {"id": "xbei-p05", "layer": "本文", "quote": "永平元年祭肜復賂偏何擊歆志賁破斬之於是鮮卑大人皆來歸附並詣遼東受賞賜青徐二州給錢嵗二億七千萬為常"},
+  {"id": "xbei-p06", "layer": "本文", "quote": "和帝永元中大將軍竇憲遣右校尉耿䕫擊破匈奴北單于逃走鮮卑因此轉徙據其地匈奴餘種留者尚有十餘萬落皆自號鮮卑鮮卑由此漸盛"},
+  {"id": "xbei-p07", "layer": "本文", "quote": "延平元年鮮卑復寇漁陽太守張顯率數百人出塞追之兵馬掾嚴授諫曰前道險阻賊埶難量宜且結營先令輕騎偵視之顯意甚鋭怒欲斬之因復進兵遇虜伏發士卒悉走唯授力戰身被十創手殺數人而死顯中流矢主簿衛福功曹徐咸皆自投赴顯俱歿陣"},
+  {"id": "xbei-p08", "layer": "本文", "quote": "鄧太后䇿書褒歎賜顯錢六十萬以家二人為郎"},
+  {"id": "xbei-p09", "layer": "本文", "quote": "安帝永初中鮮卑大人燕荔陽詣闕朝賀鄧太后賜燕荔陽王印綬赤車參駕令止烏桓校尉所居寗城下通胡市因築南北兩部質館鮮卑邑落百二十部各遣入質"},
+  {"id": "xbei-p10", "layer": "本文", "quote": "建光元年秋其至鞬復畔寇居庸雲中太守成嚴擊之兵敗散功曹楊穆以身捍嚴與俱戰歿鮮卑於是圍烏桓校尉徐常於馬城度遼將軍耿䕫與幽州刺史龎參發廣陽漁陽涿郡甲卒分為兩道救之常夜得潜出與䕫等并力並進攻賊圍解之"},
+  {"id": "xbei-p11", "layer": "本文", "quote": "順帝永建元年秋鮮卑其至鞬寇代郡太守李超戰死"},
+  {"id": "xbei-p12", "layer": "本文", "quote": "後其至鞬死鮮卑抄盗差稀"},
+  {"id": "xbei-p13", "layer": "本文", "quote": "建光元年秋其至鞬復畔寇居庸雲中太守成嚴擊之兵敗散功曹楊穆以身捍嚴與俱戰歿"},
+  {"id": "xbei-p14", "layer": "本文", "quote": "靈帝立幽并涼三州縁邊諸郡無嵗不被鮮卑寇抄殺略不可勝數"},
+  {"id": "xbei-p15", "layer": "本文", "quote": "子和連代立和連才力不及父亦數為寇抄性貪淫斷法不平衆畔者半後出攻北地㢘人善弩射者射中和連即死"},
+  {"id": "xbei-p16", "layer": "本文", "quote": "後騫曼長大與魁頭爭國衆遂離散魁頭死弟歩度根立自檀石槐後諸大人遂世相傳襲"},
+  {"id": "xbei-p17", "layer": "本文", "quote": "匈奴熾於隆漢西羌猛於中興而靈獻之間二虜迭盛石槐驍猛盡有單于之地蹋頓凶傑公據遼西之土"},
+  {"id": "xbei-p18", "layer": "本文", "quote": "周漢之䇿僅得中下"},
+  {"id": "xbei-p19", "layer": "本文", "quote": "匈奴餘種留者尚有十餘萬落皆自號鮮卑鮮卑由此漸盛"}
+ ],
+ "events": [
+  {"id": "xbei-e01", "person": "xianbei", "kind": "起源", "layer": "本文", "summary": "これも東胡の別れで、鮮卑山に依って号とした。言葉と習わしは烏桓と同じ。春の末に饒樂水のほとりで大会をし、宴のあとに配り合う。", "evidence": ["xbei-p01"]},
+  {"id": "xbei-e02", "person": "xianbei", "kind": "風俗", "layer": "本文", "summary": "野馬、原羊、角を弓にする角端牛がいる。貂や鼲の皮は柔らかく、天下が名高い裘とした。", "evidence": ["xbei-p02"]},
+  {"id": "xbei-e03", "person": "xianbei", "kind": "侵攻", "date_original": "建武二十一年", "layer": "本文", "summary": "匈奴とともに遼東を寇し、祭肜に破られてほとんど斬り獲られた。ここから恐れ震えた。", "participants": [{"role": "敗った者", "name": "祭肜", "person": "zhai-rong"}, {"role": "共同者", "name": "匈奴", "person": "xiongnu"}], "evidence": ["xbei-p03"]},
+  {"id": "xbei-e04", "person": "xianbei", "kind": "内属", "date_original": "永平元年", "date_reading": {"era": "永平", "year": 1, "certainty": "文脈", "reason": "引用に「永平元年」とある。"}, "layer": "本文", "summary": "大都護の偏何が祭肜に功を立てることを求め、匈奴を撃っては首を持って遼東に来て賞を受けた。永平元年に赤山の烏桓を斬ると、大人がみな付いた。青州と徐州が、年に二億七千万錢を給した。", "participants": [{"role": "賂を贈った者", "name": "祭肜", "person": "zhai-rong"}, {"role": "従った者", "name": "偏何"}], "evidence": ["xbei-p04", "xbei-p05"], "links": [{"to": "xbei-e03", "kind": "応答"}]},
+  {"id": "xbei-e05", "person": "xianbei", "kind": "侵攻", "layer": "本文", "summary": "北單于が逃げると移ってその地に拠った。残った匈奴十余万落がみな鮮卑を号し、これから盛んになった。", "participants": [{"role": "相手", "name": "北單于", "person": "xiongnu"}], "evidence": ["xbei-p06"], "links": [{"to": "xbei-e09", "kind": "経路"}]},
+  {"id": "xbei-e06", "person": "xianbei", "kind": "侵攻", "date_original": "延平元年", "layer": "本文", "summary": "漁陽太守の張顯が、嚴授の諫めを怒って進み、伏兵に遇った。嚴授は十の傷を負って数人を手ずから殺して死に、主簿の衛福と功曹の徐咸は張顯に身を投げかけて共に死んだ。鄧太后が銭を賜り、家の者を郎とした。", "participants": [{"role": "殺された者", "name": "張顯"}, {"role": "殺された者", "name": "授"}, {"role": "殺された者", "name": "衛福"}, {"role": "殺された者", "name": "徐咸"}, {"role": "賜った者", "name": "鄧太后", "person": "deng-taihou"}], "evidence": ["xbei-p07", "xbei-p08"]},
+  {"id": "xbei-e07", "person": "xianbei", "kind": "朝貢", "layer": "本文", "summary": "大人の燕荔陽が闕に詣り、鄧太后が王の印綬を与えた。寗城の下で胡市を通じ、南北の質館を築くと、百二十部が質を入れた。", "participants": [{"role": "贈った者", "name": "燕荔陽"}, {"role": "賜った者", "name": "鄧太后", "person": "deng-taihou"}], "evidence": ["xbei-p09"]},
+  {"id": "xbei-e08", "person": "xianbei", "kind": "侵攻", "date_original": "建光元年", "layer": "本文", "summary": "其至鞬が降っては叛き、雲中太守の成嚴を破り、烏桓校尉の徐常を馬城に囲んだ。弓を引く者は数万騎となり、鴈門・太原・代郡を寇した。死んでから、抄盗はやや稀になった。", "participants": [{"role": "殺された者", "name": "李超"}, {"role": "敵", "name": "成嚴"}], "evidence": ["xbei-p13", "xbei-p11", "xbei-p12"]},
+  {"id": "xbei-e09", "person": "xianbei", "kind": "侵攻", "layer": "本文", "summary": "檀石槐が匈奴の故地をすべて取り、三部に分けて、幽・并・涼の三州を毎年寇した。くわしくは檀石槐の履歴。", "evidence": ["xbei-p14"]},
+  {"id": "xbei-e10", "person": "xianbei", "kind": "内紛", "layer": "本文", "summary": "檀石槐の子の和連は才力が父に及ばず、貪り淫で断は平らかでなく、衆の半ばが叛いた。北地を攻めて弩で射殺された。兄の子の魁頭と、子の騫曼が国を争って衆が散った。檀石槐から後、大人は代々相い伝えた。", "evidence": ["xbei-p15", "xbei-p16"], "links": [{"to": "xbei-e09", "kind": "応答"}]},
+  {"id": "xbei-e11", "person": "xianbei", "kind": "評価", "layer": "本文", "summary": "論は、匈奴は前漢の盛りに、西羌は中興に、靈帝と獻帝の間には烏桓と鮮卑が代わるがわる盛んだったとまとめ、「周と漢の策は、わずかに中と下を得た」と書く。", "participants": [{"role": "評された者", "name": "石槐", "person": "tanshihuai"}, {"role": "評された者", "name": "蹋頓", "person": "tadun"}], "evidence": ["xbei-p17", "xbei-p18"]}
+ ],
+ "notes": [
+  {"id": "xbei-q01", "kind": "考察", "person": "xianbei", "persons": ["xiongnu", "tanshihuai"], "title": "名は「鮮卑」、人は匈奴", "detail": "十余万落の匈奴が鮮卑を自称したという一文は、族の名が血筋よりも、だれの号に付くかで決まったことを示す。姓も「大人の健やかな者の名を姓とする」（烏桓の項）と書かれる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["xbei-e05"], "evidence": ["xbei-p19"]}
+ ]
+}

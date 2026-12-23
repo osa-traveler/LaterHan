@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "116", "juan_common": "86", "biography": "南蠻"},
+ "passages": [
+  {"id": "bnm-p01", "layer": "本文", "quote": "乃共擲劒於石穴約能中者奉以為君巴氏子務相乃獨中之衆皆歎又令各乘土舩約能浮者當以為君餘姓悉沈唯務相獨浮因共立之是為廪君"},
+  {"id": "bnm-p02", "layer": "本文", "quote": "鹽神暮輒來取宿旦即化為蟲與諸蟲羣飛掩蔽日光天地晦㝠積十餘日廪君思其便因射殺之天乃開明"},
+  {"id": "bnm-p03", "layer": "本文", "quote": "廪君死魂魄世為白虎巴氏以虎飲人血遂以人祠焉"},
+  {"id": "bnm-p04", "layer": "本文", "quote": "以巴氏為蠻夷君長世尚秦女其民爵比不更有罪得以爵除其君長歲出賦二千一十六錢三歲一出義賦千八百錢其民戸出幏布八丈二尺雞羽三十鍭"},
+  {"id": "bnm-p05", "layer": "本文", "quote": "至建武二十三年南郡潳山蠻雷遷等始反叛寇掠百姓遣武威將軍劉尚將萬餘人討破之徙其種人七千餘口置江夏界中"},
+  {"id": "bnm-p06", "layer": "本文", "quote": "和帝永元十三年巫蠻許聖等以郡收稅不均懷怨恨遂屯聚反叛明年夏遣使者督荆州諸郡兵萬餘人討之聖等依憑阻隘久不破諸軍乃分道並進或自巴郡魚復數路攻之蠻乃散走斬其渠帥乘勝追之大破聖等聖等乞降復悉徙置江夏"},
+  {"id": "bnm-p07", "layer": "本文", "quote": "光和三年江夏蠻復反與廬江賊黄穰相連結十餘萬人攻没四縣寇患累年廬江太守陸康討破之餘悉降散"}
+ ],
+ "events": [
+  {"id": "bnm-e01", "person": "ba-nan-man", "kind": "起源", "layer": "本文", "summary": "五姓が石の穴に剣を投げ、土の船を浮かべて君を決めた。どちらも務相だけができ、廪君となった。留めようとして虫の群れとなり日を覆う鹽水の神女を射て、夷城に君となった。死んで白虎となったといい、人を虎に祠る。", "evidence": ["bnm-p01", "bnm-p02", "bnm-p03"]},
+  {"id": "bnm-e02", "person": "ba-nan-man", "kind": "風俗", "layer": "本文", "summary": "君長は代々秦の女を娶り、賦は年に二千一十六錢。民は幏布と雞羽を出した。", "evidence": ["bnm-p04"]},
+  {"id": "bnm-e03", "person": "ba-nan-man", "kind": "征討", "date_original": "建武二十三年", "layer": "本文", "summary": "潳山蠻の雷遷らが反き、劉尚に破られて、七千余口が江夏に移された。", "participants": [{"role": "討った者", "name": "劉尚", "person": "liu-shang-ww"}], "evidence": ["bnm-p05"]},
+  {"id": "bnm-e04", "person": "ba-nan-man", "kind": "侵攻", "date_original": "永元十三年", "date_reading": {"era": "永元", "year": 13, "certainty": "文脈", "reason": "引用に「和帝永元十三年」とある。"}, "layer": "本文", "summary": "巫蠻の許聖らが、税の取り方が均しくないと怨んで反いた。荊州の兵が道を分けて攻めて破り、また江夏に移した。", "participants": [{"role": "従った者", "name": "許聖"}], "evidence": ["bnm-p06"]},
+  {"id": "bnm-e05", "person": "ba-nan-man", "kind": "侵攻", "date_original": "光和三年", "layer": "本文", "summary": "江夏蠻が廬江の賊の黄穰と十余万人で結び、四縣を攻め沒した。太守の陸康が破った。", "participants": [{"role": "共同者", "name": "黄穰", "person": "huang-rang"}, {"role": "敗った者", "name": "陸康", "person": "lu-kang"}], "evidence": ["bnm-p07"]}
+ ]
+}

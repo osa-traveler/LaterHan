@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "116", "juan_common": "86", "biography": "南蠻"},
+ "passages": [
+  {"id": "zce-p01", "layer": "本文", "quote": "交阯女子徵側及其妹徵貳反攻郡徵側者麊泠縣雒將之女也嫁為朱䳒人詩索妻甚雄勇"},
+  {"id": "zce-p02", "layer": "本文", "quote": "至十六年交阯女子徵側及其妹徵貳反攻郡"},
+  {"id": "zce-p03", "layer": "本文", "quote": "交阯太守蘇定以法繩之側忿故反於是九眞日南合浦蠻里皆應之凡畧六十五城自立為王"},
+  {"id": "zce-p04", "layer": "本文", "quote": "十八年遣伏波將軍馬援樓舩將軍段志發長沙桂陽零陵蒼梧兵萬餘人討之"},
+  {"id": "zce-p05", "layer": "本文", "quote": "明年夏四月援破交阯斬徵側徵貳等餘皆降散進擊九眞賊都陽等破降之徙其渠帥三百餘口於零陵於是領表悉平"},
+  {"id": "zce-p06", "layer": "本文", "quote": "側忿故反"}
+ ],
+ "events": [
+  {"id": "zce-e01", "person": "zheng-ce", "kind": "出自", "layer": "本文", "summary": "交阯の麊泠縣の雒將の女。朱䳒の人、詩索の妻となった。甚だ雄勇だった。", "participants": [{"role": "父", "name": "雒將"}, {"role": "夫", "name": "詩索"}], "evidence": ["zce-p01"]},
+  {"id": "zce-e02", "person": "zheng-ce", "kind": "即位", "date_original": "十六年", "date_reading": {"era": "建武", "year": 16, "certainty": "文脈", "reason": "「建武十二年」「明年」に続く「十六年」。"}, "layer": "本文", "summary": "交阯太守の蘇定が法で縛ったので怒り、妹の徵貳と反いて郡を攻めた。九眞・日南・合浦がみな応じ、およそ六十五城を取って、みずから王となった。", "note": "馬援伝・光武帝紀にも記事がある。", "participants": [{"role": "怨みの相手", "name": "蘇定"}, {"role": "共同者", "name": "徵貳"}], "evidence": ["zce-p02", "zce-p03"]},
+  {"id": "zce-e03", "person": "zheng-ce", "kind": "死", "date_reading": {"era": "建武", "year": 19, "certainty": "文脈", "reason": "「十八年」の「明年」。"}, "layer": "本文", "summary": "馬援と段志が万余人で討ち、交阯が破れ、徵貳とともに斬られた。渠帥三百余口が零陵に移された。", "participants": [{"role": "殺した者", "name": "馬援", "person": "ma-yuan"}], "evidence": ["zce-p04", "zce-p05"], "links": [{"to": "zce-e02", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "zce-q01", "kind": "考察", "person": "zheng-ce", "persons": ["ma-yuan"], "title": "馬援の「落ちる鳶」の相手", "detail": "馬援の伝で、毒気の中を飛ぶ鳶が水に落ちるのを見て、弟の少游の言葉を思い出したという話は、この遠征のこと。南蠻の伝は、反いた理由を「太守が法で縛った」ことに置き、姉妹を賊とだけは書かない。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zce-e02"], "evidence": ["zce-p06"]}
+ ],
+ "surveys": [
+  {"person": "zheng-ce", "topic": "孝廉", "status": "該当なし", "note": "南蠻西南夷列傳の交阯の記事を読み終えた。交阯の人で、漢の推薦の経路に乗らない。"}
+ ]
+}

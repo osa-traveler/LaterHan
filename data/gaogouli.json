@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "115", "juan_common": "85", "biography": "東夷"},
+ "passages": [
+  {"id": "gjl-p01", "layer": "本文", "quote": "多大山深谷人隨而為居少田業力作不足以自資故其俗節於飲食而好脩宫室東夷相傳以為夫餘别種故言語法則多同而跪拜曵一脚行歩皆走"},
+  {"id": "gjl-p02", "layer": "本文", "quote": "東夷相傳以為夫餘别種故言語法則多同"},
+  {"id": "gjl-p03", "layer": "本文", "quote": "本消奴部為王稍微弱後桂婁部代之"},
+  {"id": "gjl-p04", "layer": "本文", "quote": "以十月祭天大會名曰東盟其國東有大穴號禭神亦以十月迎而祭之"},
+  {"id": "gjl-p05", "layer": "本文", "quote": "其婚姻皆就婦家生子長大然後將還"},
+  {"id": "gjl-p06", "layer": "本文", "quote": "王莽初發句驪兵以伐匈奴其人不欲行彊廹遣之皆亡出塞為寇盜"},
+  {"id": "gjl-p07", "layer": "本文", "quote": "誘句驪侯騶入塞斬之傳首長安莽大說更名高句驪王為下句驪侯於是貊人寇邊愈甚"},
+  {"id": "gjl-p08", "layer": "本文", "quote": "建武八年高句驪遣使朝貢光武復其王號"},
+  {"id": "gjl-p09", "layer": "本文", "quote": "二十三年冬句驪蠶支落大加戴升等萬餘口詣樂浪内屬"},
+  {"id": "gjl-p10", "layer": "本文", "quote": "二十五年春句驪寇右北平漁陽上谷太原而遼東太守祭肜以恩信招之皆復欵塞"},
+  {"id": "gjl-p11", "layer": "本文", "quote": "後句驪王宫生而開目能視國人懐之及長勇壯數犯邊境"},
+  {"id": "gjl-p12", "layer": "本文", "quote": "是歲宮死子遂成立姚光上言欲因其喪發兵擊之議者皆以為可許尚書陳忠曰宮前桀黠光不能討死而擊之非義也宜遣弔問因責讓前罪赦不加誅取其後善安帝從之"},
+  {"id": "gjl-p13", "layer": "本文", "quote": "明年遂成還漢生口詣𤣥菟降"},
+  {"id": "gjl-p14", "layer": "本文", "quote": "自今以後不與縣官戰鬬而自以親附送生口者皆與贖直縑人四十匹小口半之"},
+  {"id": "gjl-p15", "layer": "本文", "quote": "質桓之間復犯遼東西安平殺帶方令掠得樂浪太守妻子"},
+  {"id": "gjl-p16", "layer": "本文", "quote": "建寧二年𤣥菟太守耿臨討之斬首數百級伯固降服乞屬𤣥菟云"}
+ ],
+ "events": [
+  {"id": "gjl-e01", "person": "gaogouli", "kind": "風俗", "layer": "本文", "summary": "山が大きく谷が深く、田が少ないので、飲食を節し、宮室を修めることを好む。拝むとき片足を引き、歩くときはみな走る。", "evidence": ["gjl-p01"]},
+  {"id": "gjl-e02", "person": "gaogouli", "kind": "起源", "layer": "本文", "summary": "五族があり、もとは消奴部が王だったが、弱くなって桂婁部が代わった。東夷は、夫餘の別種と言い伝える。", "evidence": ["gjl-p02", "gjl-p03"]},
+  {"id": "gjl-e03", "person": "gaogouli", "kind": "風俗", "layer": "本文", "summary": "十月に天を祭る東盟の大会をする。国の東の大きな穴を禭神（底本の字は「禭」）と呼び、これも十月に迎えて祭る。婚姻は婦の家に行き、子が大きくなってから連れ帰る。", "evidence": ["gjl-p04", "gjl-p05"]},
+  {"id": "gjl-e04", "person": "gaogouli", "kind": "征討", "layer": "本文", "summary": "王莽が句驪の兵を匈奴に向けようとすると、行きたがらず塞を出て寇となった。厳尤が侯の騶を誘って斬り、王莽は喜んで高句驪王を下句驪侯と改めた。貊人の寇はますます甚だしくなった。", "participants": [{"role": "殺された者", "name": "騶"}], "evidence": ["gjl-p06", "gjl-p07"]},
+  {"id": "gjl-e05", "person": "gaogouli", "kind": "朝貢", "date_original": "建武八年", "layer": "本文", "summary": "使いを送って朝貢し、光武帝が王の号を復した。", "participants": [{"role": "会った帝", "name": "光武", "person": "guangwu-di"}], "evidence": ["gjl-p08"]},
+  {"id": "gjl-e06", "person": "gaogouli", "kind": "内属", "date_original": "二十三年冬", "date_reading": {"era": "建武", "year": 23, "certainty": "文脈", "reason": "東夷列傳で、前の文の「建武八年」を受ける。"}, "layer": "本文", "summary": "蠶支落の大加の戴升ら万余口が、樂浪に来て内属した。", "participants": [{"role": "従った者", "name": "戴升"}], "evidence": ["gjl-p09"]},
+  {"id": "gjl-e07", "person": "gaogouli", "kind": "侵攻", "date_original": "二十五年春", "date_reading": {"era": "建武", "year": 25, "certainty": "文脈", "reason": "東夷列傳で、前の文の「建武八年」を受ける。"}, "layer": "本文", "summary": "右北平・漁陽・上谷・太原を侵したが、遼東太守の祭肜が恩と信で招くと、また塞に付いた。", "participants": [{"role": "招いた者", "name": "祭肜", "person": "zhai-rong"}], "evidence": ["gjl-p10"]},
+  {"id": "gjl-e08", "person": "gaogouli", "kind": "侵攻", "layer": "本文", "summary": "王の宮が玄菟を攻め、蔡諷ら漢の将兵が死んだ。くわしくは宮の履歴。", "participants": [{"role": "相手", "name": "宫", "person": "gong-gjl", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["gjl-p11"]},
+  {"id": "gjl-e09", "person": "gaogouli", "kind": "交渉", "date_reading": {"era": "建光", "year": 1, "certainty": "文脈", "reason": "東夷列傳で、前の文の「建光元年」を受ける。"}, "layer": "本文", "summary": "宮が死ぬと、玄菟太守の姚光が喪に乗じて討とうとした。尚書の陳忠が「宮が生きているうちは討てず、死んでから撃つのは義でない」と言い、安帝は弔問を遣った。", "participants": [{"role": "葬られた者", "name": "宮", "person": "gong-gjl", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}, {"role": "反対した者", "name": "陳忠", "person": "chen-zhong"}, {"role": "奏した者", "name": "姚光"}, {"role": "詔した者", "name": "安帝", "person": "an-di"}], "evidence": ["gjl-p12"]},
+  {"id": "gjl-e10", "person": "gaogouli", "kind": "交渉", "date_reading": {"era": "延光", "year": 1, "certainty": "文脈", "reason": "「建光元年」の「明年」。"}, "layer": "本文", "summary": "遂成が漢の捕われ人を返して降った。詔は、これからみずから送り返す者には、一人に縑四十匹、子どもは半分を払うとした。", "participants": [{"role": "従った者", "name": "遂成"}], "evidence": ["gjl-p13", "gjl-p14"], "links": [{"to": "gjl-e09", "kind": "応答"}]},
+  {"id": "gjl-e11", "person": "gaogouli", "kind": "征討", "date_original": "建寧二年", "date_reading": {"era": "建寜", "year": 2, "certainty": "文脈", "reason": "引用に「建寧二年」とある。"}, "layer": "本文", "summary": "質帝・桓帝のころ、また遼東の西安平を犯し、帶方の令を殺して樂浪太守の妻子を掠めた。建寧二年、玄菟太守の耿臨に討たれて伯固が降った。", "participants": [{"role": "討った者", "name": "耿臨"}, {"role": "従った者", "name": "伯固"}], "evidence": ["gjl-p15", "gjl-p16"]}
+ ]
+}

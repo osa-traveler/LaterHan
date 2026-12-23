@@ -1,0 +1,24 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "116", "juan_common": "86", "biography": "西南夷"},
+ "passages": [
+  {"id": "qdu-p01", "layer": "本文", "quote": "武帝所開以為卭都縣無幾而地陷為汙澤因名為卭池南人以為卭河"},
+  {"id": "qdu-p02", "layer": "本文", "quote": "更始二年長貴率種人攻殺枚根自立為卭穀王"},
+  {"id": "qdu-p03", "layer": "本文", "quote": "光武封長貴為卭穀王"},
+  {"id": "qdu-p04", "layer": "本文", "quote": "多釀毒酒欲先以勞軍因襲擊尚尚知其謀即分兵先據卭都遂掩長貴誅之"},
+  {"id": "qdu-p05", "layer": "本文", "quote": "後太守巴郡張翕政化清平得夷人和在郡十七年卒夷人愛慕如喪父母蘇祈叟二百餘人齎牛羊送喪至翕本縣安漢起墳祭祀"},
+  {"id": "qdu-p06", "layer": "本文", "quote": "時郡縣賦斂煩數五年以巻夷大牛種封離等反畔殺遂久令明年永昌益州及蜀郡夷皆叛應之衆遂十餘萬破壞二十餘縣殺長吏燔燒邑郭剽畧百姓骸骨委積千里無人"},
+  {"id": "qdu-p07", "layer": "本文", "quote": "喬乃遣從事楊竦將兵至楪榆擊之賊盛未敢進先以詔書"},
+  {"id": "qdu-p08", "layer": "本文", "quote": "與封離等戰大破之斬首三萬餘級"},
+  {"id": "qdu-p09", "layer": "本文", "quote": "其餘三十六種皆求降附竦因奏長吏姦猾侵犯蠻夷者九十人皆減死州中論功未及上會竦病創卒張喬深痛惜之乃刻石勒銘圖畫其像"},
+  {"id": "qdu-p10", "layer": "本文", "quote": "天子以張翕有遺愛乃拜其子湍為太守夷人懽喜奉迎道路曰郎君儀貌類我府君後湍頗失其心有欲叛者諸夷耆老相曉語曰當為先府君故遂以得安"}
+ ],
+ "events": [
+  {"id": "qdu-e01", "person": "qiongdu", "kind": "起源", "layer": "本文", "summary": "武帝が卭都縣を開くとすぐ、地が落ちて汙れた沢となり、卭池と呼ばれた。", "evidence": ["qdu-p01"]},
+  {"id": "qdu-e02", "person": "qiongdu", "kind": "侵攻", "date_reading": {"era": "建武", "year": 19, "certainty": "文脈", "reason": "引用のあいだの文に「十九年武威將軍劉尚」とある。"}, "layer": "本文", "summary": "長貴が枚根を殺して卭穀王となり、公孫述が敗れると光武帝に封じられた。劉尚が益州の夷を撃つ道に越巂を通ると、毒酒で襲おうとし、先に掩われて誅された。", "participants": [{"role": "殺された者", "name": "長貴"}, {"role": "殺した者", "name": "尚", "person": "liu-shang-ww", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}, {"role": "封じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["qdu-p02", "qdu-p03", "qdu-p04"]},
+  {"id": "qdu-e03", "person": "qiongdu", "kind": "治績", "layer": "本文", "summary": "巴郡の張翕が太守となり、清く平らで、十七年いて死んだ。夷人は父母を失ったように慕い、蘇祈の叟二百余人が牛羊を携えて、巴郡の安漢まで喪を送った。", "participants": [{"role": "相手", "name": "張翕"}], "evidence": ["qdu-p05"]},
+  {"id": "qdu-e04", "person": "qiongdu", "kind": "侵攻", "date_original": "五年", "date_reading": {"era": "元初", "year": 5, "certainty": "文脈", "reason": "「元初三年」に続く「五年」。"}, "layer": "本文", "summary": "賦が煩わしいので、卷夷の大牛種の封離らが反いた。永昌・益州・蜀郡の夷がみな応じ、十余万となって二十余縣を破り、骸骨が千里に積もった。", "participants": [{"role": "従った者", "name": "封離"}], "evidence": ["qdu-p06"]},
+  {"id": "qdu-e05", "person": "qiongdu", "kind": "征討", "date_reading": {"era": "元初", "year": 6, "certainty": "文脈", "reason": "「五年」の「明年」のあとに書かれる。"}, "layer": "本文", "summary": "從事の楊竦が破って三万余級を斬ると、三十六種が降った。楊竦は、蠻夷を侵した長吏九十人を奏した。功を論じるより先に傷で死に、刺史の張喬が石に刻み像を画いた。", "participants": [{"role": "討った者", "name": "楊竦"}, {"role": "命じた者", "name": "張喬"}], "evidence": ["qdu-p07", "qdu-p08", "qdu-p09"], "links": [{"to": "qdu-e04", "kind": "応答"}]},
+  {"id": "qdu-e06", "person": "qiongdu", "kind": "逸話", "layer": "本文", "summary": "天子は張翕の遺した愛を思い、子の張湍を太守とした。夷人は「顔が我が府君に似ている」と喜んだ。のちに心を失い、叛こうとする者が出たが、古老が「先の府君のために」となだめて安らいだ。", "participants": [{"role": "父", "name": "張翕"}, {"role": "相手", "name": "湍"}], "evidence": ["qdu-p10"], "links": [{"to": "qdu-e03", "kind": "応答"}]}
+ ]
+}

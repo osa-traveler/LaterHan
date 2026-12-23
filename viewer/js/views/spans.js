@@ -11,9 +11,9 @@ export default {
   title: "人の年表",
   yearMode: "at",
   create(el, { data, store }) {
-    const people = data.persons.filter((p) => p.span)
+    const people = data.persons.filter((p) => p.span && p.sort === "人物")
       .sort((a, b) => a.span.first - b.span.first || a.span.last - b.span.last);
-    const without = data.persons.length - people.length;
+    const without = data.persons.filter((p) => p.sort === "人物").length - people.length;
     let only = false, width = 0, shownYear = null;
 
     const status = h("span", { class: "status" });

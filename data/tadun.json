@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "120", "juan_common": "90", "biography": "烏桓"},
+ "passages": [
+  {"id": "tdn-p01", "layer": "本文", "quote": "獻帝初平中丘力居死子樓班年少從子蹋頓有武略代立總攝三郡衆皆從其號令"},
+  {"id": "tdn-p02", "layer": "本文", "quote": "建安初冀州牧袁紹與前將軍公孫瓉相持不決蹋頓遣使詣紹求和親遂遣兵助擊瓉破之紹矯制賜蹋頓難樓蘇僕延烏桓烏延等皆以單于印綬"},
+  {"id": "tdn-p03", "layer": "本文", "quote": "後難樓蘇僕延率其部衆奉樓班為單于蹋頓為王然蹋頓猶秉計䇿"},
+  {"id": "tdn-p04", "layer": "本文", "quote": "及紹子尚敗奔蹋頓時幽冀吏人奔烏桓者十萬餘戸尚欲憑其兵力復圖中國"},
+  {"id": "tdn-p05", "layer": "本文", "quote": "建安十二年曹操自征烏桓大破蹋頓於栁城斬之首虜二十餘萬人袁尚與樓班烏延等皆走遼東遼東太守公孫康並斬送之"}
+ ],
+ "events": [
+  {"id": "tdn-e01", "person": "tadun", "kind": "即位", "layer": "本文", "summary": "遼西の丘力居が死に、子の樓班が年少なので、從子の蹋頓が武略によって代わり立った。三郡の衆を総べ、みな号令に従った。", "evidence": ["tdn-p01"]},
+  {"id": "tdn-e02", "person": "tadun", "kind": "戦功", "layer": "本文", "summary": "相持して決しない袁紹に和親を求め、兵を遣って公孫瓚を撃つのを助けた。袁紹は制を偽って、蹋頓らに單于の印綬を与えた。", "participants": [{"role": "共同者", "name": "袁紹", "person": "yuan-shao"}, {"role": "敵", "name": "公孫瓉", "person": "gongsun-zan"}], "evidence": ["tdn-p02"], "links": [{"to": "tdn-e04", "kind": "経路"}]},
+  {"id": "tdn-e03", "person": "tadun", "kind": "境遇", "layer": "本文", "summary": "難樓と蘇僕延が樓班を單于に奉じ、蹋頓は王となった。それでもなお計策を握った。", "evidence": ["tdn-p03"]},
+  {"id": "tdn-e04", "person": "tadun", "kind": "事績", "layer": "本文", "summary": "敗れた袁尚が奔って来た。幽州と冀州の吏人で烏桓に奔った者は十余万戸。袁尚は、その兵力でまた中国を図ろうとした。", "participants": [{"role": "迎えられた者", "name": "尚", "person": "yuan-shang", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["tdn-p04"]},
+  {"id": "tdn-e05", "person": "tadun", "kind": "死", "date_original": "建安十二年", "layer": "本文", "summary": "曹操がみずから烏桓を征し、栁城で大いに破られて斬られた。袁尚・樓班・烏延は遼東に走り、公孫康に斬られた。", "evidence": ["tdn-p05"], "links": [{"to": "tdn-e04", "kind": "応答"}], "participants": [{"role": "殺した者", "name": "曹操", "person": "cao-cao"}]}
+ ],
+ "surveys": [
+  {"person": "tadun", "topic": "孝廉", "status": "該当なし", "note": "烏桓鮮卑列傳の蹋頓の記事を読み終えた。烏桓の王で、漢の推薦の経路に乗らない。"}
+ ]
+}

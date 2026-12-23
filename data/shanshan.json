@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "ssh-p01", "layer": "本文", "quote": "遺鄯善王安書令絶通漢道安不納而殺其使賢大怒發兵攻鄯善安迎戰兵敗亡入山中賢殺略千餘人而去"},
+  {"id": "ssh-p02", "layer": "本文", "quote": "鄯善王上書願復遣子入侍更請都䕶都䕶不出誠迫於匈奴天子報曰今使者大兵未能得出如諸國力不從心東西南北自在也於是鄯善車師復附匈奴"},
+  {"id": "ssh-p03", "layer": "本文", "quote": "小宛精絶戎廬且末為鄯善所并"},
+  {"id": "ssh-p04", "layer": "本文", "quote": "鄯善王亦始强盛自是南道自葱嶺以東唯此二國為大"}
+ ],
+ "events": [
+  {"id": "ssh-e01", "person": "shanshan", "kind": "侵攻", "date_reading": {"era": "建武", "year": 22, "certainty": "文脈", "reason": "前の文に「二十二年」とある。"}, "layer": "本文", "summary": "王の安が、漢への道を絶てという莎車の賢の書を納れず、使いを殺した。攻められて山中に逃げ、千余人が殺された。", "participants": [{"role": "敵", "name": "賢", "person": "xian-suoju", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["ssh-p01"]},
+  {"id": "ssh-e02", "person": "shanshan", "kind": "交渉", "date_reading": {"era": "建武", "year": 22, "certainty": "文脈", "reason": "西域傳で、前の文の「二十二年」を受ける。"}, "layer": "本文", "summary": "都䕶を請い、出さなければ匈奴に迫られると上書した。光武帝は「諸国の力が心に従わないなら、東西南北、自在なり」と答え、また匈奴に付いた。", "participants": [{"role": "断った者", "name": "天子", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "建武二十二年の帝。"}], "evidence": ["ssh-p02"], "links": [{"to": "ssh-e01", "kind": "応答"}]},
+  {"id": "ssh-e03", "person": "shanshan", "kind": "侵攻", "layer": "本文", "summary": "小宛・精絶・戎廬・且末を併せ、于寘とともに南道の大国となった。", "evidence": ["ssh-p03", "ssh-p04"]}
+ ]
+}

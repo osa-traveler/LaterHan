@@ -1,0 +1,13 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "tzh-p01", "layer": "本文", "quote": "條支國城在山上周回四十餘里臨西海海水曲環其南及東北三面路絶唯西北隅通陸道土地暑溼出師子犀牛封牛孔雀大雀大雀其卵如甕"},
+  {"id": "tzh-p02", "layer": "本文", "quote": "後役屬條支為置大將監領諸小城焉"},
+  {"id": "tzh-p03", "layer": "本文", "quote": "九年班超遣掾甘英窮臨西海而還"}
+ ],
+ "events": [
+  {"id": "tzh-e01", "person": "tiaozhi", "kind": "風俗", "layer": "本文", "summary": "城は山の上にあって周り四十余里、西海に臨み、海水が三面をめぐって西北だけが陸に通じる。獅子や犀、卵が甕のような大雀を産する。のちに安息に属した。", "evidence": ["tzh-p01", "tzh-p02"]},
+  {"id": "tzh-e02", "person": "tiaozhi", "kind": "交渉", "date_original": "九年", "date_reading": {"era": "永元", "year": 9, "certainty": "文脈", "reason": "西域傳で、前の文の「和帝永元元年」を受ける。"}, "layer": "本文", "summary": "甘英が大秦に使いして至り、大海に臨んだ。前の世には至った者が無い。", "participants": [{"role": "相手", "name": "甘英"}, {"role": "遣わした者", "name": "班超", "person": "ban-chao"}], "evidence": ["tzh-p03"]}
+ ]
+}

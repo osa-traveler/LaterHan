@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "116", "juan_common": "86", "biography": "西南夷"},
+ "passages": [
+  {"id": "dia-p01", "layer": "本文", "quote": "此郡有池周回二百餘里水源深廣而末更淺狹有似倒流故謂之滇池河土平敞多出鸚鵡孔雀有鹽池田漁之饒金銀畜產之富人俗豪忲居官者皆富及累世"},
+  {"id": "dia-p02", "layer": "本文", "quote": "益州郡夷棟蠶若豆等起兵殺郡守越巂姑復夷人大牟亦皆叛殺畧吏人莽遣寧始將軍廉丹發巴蜀吏人及轉兵穀卒徒十餘萬擊之吏士飢疫連年不能剋而還"},
+  {"id": "dia-p03", "layer": "本文", "quote": "以廣漢文齊為太守造起陂池開通溉灌墾田二千餘頃率厲兵馬脩障塞降集羣夷甚得其和"},
+  {"id": "dia-p04", "layer": "本文", "quote": "及公孫述據益土齊固守拒險述拘其妻子許以封侯齊遂不降聞光武即位乃間道遣使自聞蜀平徵為鎭遠將軍封成義侯於道卒詔為起祠堂郡人立廟祀之"},
+  {"id": "dia-p05", "layer": "本文", "quote": "建武十八年夷渠帥棟蠶與姑復楪榆挵棟連然滇池建怜昆明諸種反叛殺長吏益州太守繁勝與戰而敗退保朱提"},
+  {"id": "dia-p06", "layer": "本文", "quote": "十九年遣武威將軍劉尚等發廣漢犍為蜀郡人及朱提夷合萬三千人擊之"},
+  {"id": "dia-p07", "layer": "本文", "quote": "明年正月追至不韋斬棟蠶帥凡首虜七千餘人得生口五千七百人馬三千匹牛羊三萬餘頭諸夷悉平"},
+  {"id": "dia-p08", "layer": "本文", "quote": "肅宗元和中蜀郡王追為太守政化尤異有神馬四匹出滇池河中甘露降白烏見始興起學校漸遷其俗"},
+  {"id": "dia-p09", "layer": "本文", "quote": "靈帝熹平五年諸夷反叛執太守雍陟遣御史中丞朱龜討之不能剋"},
+  {"id": "dia-p10", "layer": "本文", "quote": "大尉掾巴郡李顒建策討伐乃拜顒益州太守與刺史龐芝發板楯蠻擊破平之還得雍陟"},
+  {"id": "dia-p11", "layer": "本文", "quote": "顒卒後夷人復叛以廣漢景毅為太守討定之毅初到郡米斛萬錢漸以仁恩少年間米至數十云"}
+ ],
+ "events": [
+  {"id": "dia-e01", "person": "dian", "kind": "風俗", "layer": "本文", "summary": "周り二百余里の池は、源が広く末が狭く、逆に流れるようなので滇池と言う。塩・田・漁・金銀・家畜に富み、官に居る者は累代に及ぶ富を得た。", "evidence": ["dia-p01"]},
+  {"id": "dia-e02", "person": "dian", "kind": "侵攻", "layer": "本文", "summary": "王莽のとき、棟蠶や若豆らが郡守を殺した。廉丹の十余万人が、飢えと疫で連年勝てずに還った。", "participants": [{"role": "敵", "name": "廉丹"}], "evidence": ["dia-p02"]},
+  {"id": "dia-e03", "person": "dian", "kind": "治績", "layer": "本文", "summary": "広漢の文齊が太守となり、陂池を作り二千余頃を墾き、夷と和した。公孫述に妻子を捕えられ侯に誘われても降らず、間道から光武帝に使いを送った。鎭遠將軍、成義侯となり、道で死んだ。", "participants": [{"role": "相手", "name": "文齊"}, {"role": "敵", "name": "公孫述", "person": "gongsun-shu"}], "evidence": ["dia-p03", "dia-p04"]},
+  {"id": "dia-e04", "person": "dian", "kind": "侵攻", "date_original": "建武十八年", "layer": "本文", "summary": "渠帥の棟蠶が諸種と反いて長吏を殺し、太守の繁勝は敗れて朱提に退いた。", "participants": [{"role": "敵", "name": "繁勝"}], "evidence": ["dia-p05"]},
+  {"id": "dia-e05", "person": "dian", "kind": "征討", "date_reading": {"era": "建武", "year": 21, "certainty": "文脈", "reason": "「十九年」「二十年」に続く「明年」。"}, "layer": "本文", "summary": "劉尚が瀘水を渡って討ち、不韋まで追って棟蠶の帥を斬り、七千余人を得た。", "participants": [{"role": "討った者", "name": "劉尚", "person": "liu-shang-ww"}, {"role": "殺された者", "name": "棟蠶帥"}], "evidence": ["dia-p06", "dia-p07"], "links": [{"to": "dia-e04", "kind": "応答"}]},
+  {"id": "dia-e06", "person": "dian", "kind": "治績", "layer": "本文", "summary": "蜀郡の王追が太守となり、政化がもっともすぐれた。学校を興し、だんだん俗を遷した。", "note": "神馬が滇池から出、甘露と白い烏が現れたとも書く。", "participants": [{"role": "相手", "name": "王追"}], "evidence": ["dia-p08"]},
+  {"id": "dia-e07", "person": "dian", "kind": "征討", "date_original": "熹平五年", "date_reading": {"era": "熹平", "year": 5, "certainty": "文脈", "reason": "引用に「靈帝熹平五年」とある。"}, "layer": "本文", "summary": "諸夷が太守の雍陟を捕えた。朝議は棄てようとしたが、李顒が策を立てて太守となり、板楯蠻を発して破った。", "participants": [{"role": "討った者", "name": "李顒"}, {"role": "捕えられた者", "name": "雍陟"}, {"role": "討った者", "name": "板楯蠻", "person": "banshun-man"}], "evidence": ["dia-p09", "dia-p10"]},
+  {"id": "dia-e08", "person": "dian", "kind": "治績", "layer": "本文", "summary": "李顒が死ぬとまた叛き、広漢の景毅が太守となって定めた。着いたとき一斛が万錢だった米が、仁と恩で、数年のうちに数十になった。", "participants": [{"role": "相手", "name": "景毅", "person": "jing-yi"}], "evidence": ["dia-p11"]}
+ ]
+}

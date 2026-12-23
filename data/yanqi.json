@@ -1,0 +1,16 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "yanqi-p01", "layer": "本文", "quote": "其國四面有大山與龜兹相連道險阸易守有海水曲入四山之内周匝其城三十餘里"},
+  {"id": "yanqi-p02", "layer": "本文", "quote": "永平末焉耆與龜兹共攻沒都䕶陳睦副校尉郭恂殺吏士二千餘人"},
+  {"id": "yanqi-p03", "layer": "本文", "quote": "至永元六年都䕶班超發諸國兵討焉耆危須尉黎山國遂斬焉耆尉黎二王首傳送京師縣蠻夷邸超乃立焉耆左侯元孟為王"},
+  {"id": "yanqi-p04", "layer": "本文", "quote": "元孟與尉黎危須不降永建二年勇與敦煌太守張朗擊破之元孟乃遣子詣闕貢獻"}
+ ],
+ "events": [
+  {"id": "yanqi-e01", "person": "yanqi", "kind": "風俗", "layer": "本文", "summary": "四面に大山があり、龜兹と連なる道は険しい。海水が四山の内に入って城をめぐること三十余里。", "evidence": ["yanqi-p01"]},
+  {"id": "yanqi-e02", "person": "yanqi", "kind": "侵攻", "layer": "本文", "summary": "龜兹とともに都䕶の陳睦と副校尉の郭恂を攻め沒し、吏士二千余人を殺した。", "participants": [{"role": "共同者", "name": "龜兹", "person": "qiuci"}, {"role": "殺された者", "name": "陳睦"}, {"role": "殺された者", "name": "郭恂", "person": "guo-xun-ch"}], "evidence": ["yanqi-p02"]},
+  {"id": "yanqi-e03", "person": "yanqi", "kind": "征討", "date_original": "永元六年", "date_reading": {"era": "永元", "year": 6, "certainty": "文脈", "reason": "引用に「永元六年」とある。"}, "layer": "本文", "summary": "班超が諸国の兵で討ち、焉耆と尉黎の王を斬って首を京師に送った。左侯の元孟を王に立てた。", "participants": [{"role": "討った者", "name": "班超", "person": "ban-chao"}, {"role": "立てられた者", "name": "元孟"}], "evidence": ["yanqi-p03"], "links": [{"to": "yanqi-e02", "kind": "応答"}]},
+  {"id": "yanqi-e04", "person": "yanqi", "kind": "征討", "date_original": "永建二年", "date_reading": {"era": "永建", "year": 2, "certainty": "文脈", "reason": "引用に「永建二年」とある。"}, "layer": "本文", "summary": "元孟が降らず、班勇と張朗に破られて、子を送って貢を献じた。", "participants": [{"role": "討った者", "name": "勇", "person": "ban-yong", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}, {"role": "討った者", "name": "張朗", "person": "zhang-lang"}, {"role": "従った者", "name": "元孟"}], "evidence": ["yanqi-p04"], "links": [{"to": "yanqi-e03", "kind": "応答"}]}
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "115", "juan_common": "85", "biography": "東夷"},
+ "passages": [
+  {"id": "ggj-p01", "layer": "本文", "quote": "後句驪王宫生而開目能視國人懐之及長勇壯數犯邊境"},
+  {"id": "ggj-p02", "layer": "本文", "quote": "和帝元興元年春復入遼東宼略六縣太守耿夔擊破之斬其渠帥"},
+  {"id": "ggj-p03", "layer": "本文", "quote": "安帝永初五年宫遣使貢獻求屬𤣥菟"},
+  {"id": "ggj-p04", "layer": "本文", "quote": "元初五年復與濊貊寇𤣥菟攻華麗城"},
+  {"id": "ggj-p05", "layer": "本文", "quote": "建光元年春幽州刺史馮煥𤣥菟太守姚光遼東太守蔡諷等將兵出塞擊之捕斬濊貊渠帥獲兵馬財物宫乃遣嗣子遂成將二千餘人逆光等"},
+  {"id": "ggj-p06", "layer": "本文", "quote": "遣使詐降光等信之遂成因據險阸以⟦SKchar:3760⟧大軍而潛遣三千人攻𤣥菟遼東焚城郭殺傷二千餘人"},
+  {"id": "ggj-p07", "layer": "本文", "quote": "夏復與遼東鮮卑八千餘人攻遼隊殺掠吏人蔡諷等追擊於新昌戰殁功曹耿耗兵曹掾龍端兵馬掾公孫酺以身扞諷俱殁於陳死者百餘人"},
+  {"id": "ggj-p08", "layer": "本文", "quote": "秋宮遂率馬韓濊貊數千騎圍𤣥菟夫餘王遣子尉仇台將二萬餘人與州郡幷力討破之斬首五百餘級是歲宮死子遂成立"},
+  {"id": "ggj-p09", "layer": "本文", "quote": "是歲宮死子遂成立"}
+ ],
+ "events": [
+  {"id": "ggj-e01", "person": "gong-gjl", "kind": "逸話", "layer": "本文", "summary": "生まれたとき目を開いて視ることができ、国人が懐いた。成長して勇壮で、しばしば辺境を犯した。", "evidence": ["ggj-p01"]},
+  {"id": "ggj-e02", "person": "gong-gjl", "kind": "侵攻", "date_original": "元興元年春", "date_reading": {"era": "元興", "year": 1, "certainty": "文脈", "reason": "引用に「和帝元興元年」とある。"}, "layer": "本文", "summary": "遼東に入って六縣を寇略し、太守の耿夔に破られた。", "participants": [{"role": "敗った者", "name": "耿夔", "person": "geng-kui"}], "evidence": ["ggj-p02"]},
+  {"id": "ggj-e03", "person": "gong-gjl", "kind": "朝貢", "date_original": "永初五年", "date_reading": {"era": "永初", "year": 5, "certainty": "文脈", "reason": "引用に「安帝永初五年」とある。"}, "layer": "本文", "summary": "使いを送って貢献し、玄菟に属することを求めた。", "participants": [{"role": "会った帝", "name": "安帝", "person": "an-di"}], "evidence": ["ggj-p03"]},
+  {"id": "ggj-e04", "person": "gong-gjl", "kind": "侵攻", "date_original": "元初五年", "layer": "本文", "summary": "また濊貊とともに玄菟を侵し、華麗城を攻めた。", "participants": [{"role": "共同者", "name": "濊貊", "person": "hui"}], "evidence": ["ggj-p04"]},
+  {"id": "ggj-e05", "person": "gong-gjl", "kind": "戦功", "date_original": "建光元年春", "layer": "本文", "summary": "馮煥・姚光・蔡諷らが塞を出て討つと、子の遂成に降ると偽らせ、信じさせて険で大軍を遮り、ひそかに三千人で玄菟と遼東を攻めて二千余人を殺傷した。", "participants": [{"role": "敵", "name": "馮煥", "person": "feng-huan"}, {"role": "敵", "name": "姚光"}, {"role": "敵", "name": "蔡諷"}, {"role": "子", "name": "遂成"}], "evidence": ["ggj-p05", "ggj-p06"]},
+  {"id": "ggj-e06", "person": "gong-gjl", "kind": "戦功", "date_reading": {"era": "建光", "year": 1, "certainty": "文脈", "reason": "「建光元年春」の後の「夏」。"}, "layer": "本文", "summary": "遼東の鮮卑と遼隊を攻め、追った蔡諷らを新昌で討ち死にさせた。功曹の耿耗らが身をもって蔡諷をかばい、ともに死んだ。", "participants": [{"role": "殺された者", "name": "蔡諷"}, {"role": "殺された者", "name": "耿耗"}, {"role": "共同者", "name": "鮮卑", "person": "xianbei"}], "evidence": ["ggj-p07"]},
+  {"id": "ggj-e07", "person": "gong-gjl", "kind": "敗北", "date_reading": {"era": "建光", "year": 1, "certainty": "文脈", "reason": "「建光元年春」の後の「秋」。"}, "layer": "本文", "summary": "馬韓・濊貊の数千騎で玄菟を囲んだ。夫餘王の子の尉仇台が二万余人で州郡と力を合わせ、破った。この年に死んだ。", "note": "安帝紀は、これを建光元年十二月とし、死んだ年は書かない。", "participants": [{"role": "敗った者", "name": "尉仇台"}, {"role": "子", "name": "遂成"}, {"role": "敵", "name": "夫餘", "person": "fuyu"}], "evidence": ["ggj-p08"]}
+ ],
+ "notes": [
+  {"id": "ggj-q01", "kind": "未解決点", "person": "gong-gjl", "title": "三國史記の太祖大王との関係", "detail": "朝鮮の『三國史記』は、宮を太祖大王とし、在位と没年を大きく違えて伝えると言われる。底本に無い本なので、ここでは後漢書の「是歲宮死」だけを記す。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "『三國史記』の高句麗本紀に当たる。", "date": "2026-12-23", "evidence": ["ggj-p09"]}
+ ],
+ "surveys": [
+  {"person": "gong-gjl", "topic": "孝廉", "status": "該当なし", "note": "東夷列傳の高句驪の項を読み終えた。高句驪の王で、漢の推薦の経路に乗らない。"}
+ ]
+}

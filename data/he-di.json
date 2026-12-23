@@ -1,0 +1,56 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "4", "juan_common": "4", "biography": null},
+ "passages": [
+  {"id": "hed-p01", "layer": "本文", "quote": "孝和皇帝諱肈肅宗第四子也母梁貴人爲竇皇后所譖憂卒竇后養帝以爲已子"},
+  {"id": "hed-p02", "layer": "本文", "quote": "章和二年二月壬辰即皇帝位年十嵗尊皇后曰皇太后太后臨朝"},
+  {"id": "hed-p03", "layer": "本文", "quote": "庚戌皇太后詔曰先帝以明聖奉承"},
+  {"id": "hed-p04", "layer": "本文", "quote": "侍中憲朕之元兄行能兼備忠孝尤篤先帝所器親受遺詔當以舊典輔斯職焉"},
+  {"id": "hed-p05", "layer": "本文", "quote": "其以彪爲太傅賜爵關内侯錄尚書事百官總已以聴"},
+  {"id": "hed-p06", "layer": "本文", "quote": "戊寅詔曰昔孝武皇帝致誅胡越故"},
+  {"id": "hed-p07", "layer": "本文", "quote": "先帝恨之故遺戒郡國罷鹽鐵之禁縱民煮鑄入稅縣官如故事"},
+  {"id": "hed-p08", "layer": "本文", "quote": "夏六月車騎將軍竇憲出雞鹿塞度遼將軍鄧鴻出棝楊塞南單于出滿夷谷與北匈奴戰于稽落山大破之追至和渠北鞮海竇憲遂登燕然山刻石勒功而還"},
+  {"id": "hed-p09", "layer": "本文", "quote": "二月大將軍竇憲遣左校尉耿夔出居延塞圍北單于於金微山大破之獲其母閼氏"},
+  {"id": "hed-p10", "layer": "本文", "quote": "髙祖功臣蕭曹爲首有傳世不絶之義曹相國後容城侯無嗣朕望長陵東門見二臣之壠循其逺節每有感焉忠義獲寵古今所同可遣使者以中牢祠大鴻臚求近親宜爲嗣者須景風紹封以章厥功"},
+  {"id": "hed-p11", "layer": "本文", "quote": "竇憲濳圗弑逆庚申幸北宮詔收捕憲黨射聲校尉郭璜璜子侍中舉衞尉鄧疊疊弟歩兵校尉磊皆下獄死使謁者僕射收憲大將軍印綬遣憲及弟篤景就國到皆自殺"},
+  {"id": "hed-p12", "layer": "本文", "quote": "丁未詔曰去年秋麥入少恐民食不足其上尤貧不能自給者户口人數往者郡國上貧民以衣履釡鬵爲貲而豪右得其饒利詔書實覈欲有以益之而長吏不能躬親反更徵召㑹聚令失農作愁擾百姓若復有犯者二千石先坐"},
+  {"id": "hed-p13", "layer": "本文", "quote": "丁巳幸洛陽寺錄囚徒舉寃獄收洛陽令下獄抵罪司隸校尉河南尹皆左降未及還宫而澍雨"},
+  {"id": "hed-p14", "layer": "本文", "quote": "西域都䕶班超大破焉耆尉犁斬其王自是西域降服納質者五十餘國"},
+  {"id": "hed-p15", "layer": "本文", "quote": "八年春二月己丑立貴人隂氏為皇后"},
+  {"id": "hed-p16", "layer": "本文", "quote": "甲子追尊皇妣梁貴人為皇太后"},
+  {"id": "hed-p17", "layer": "本文", "quote": "改葬恭懷梁皇后于西陵"},
+  {"id": "hed-p18", "layer": "本文", "quote": "十三年春正月丁丑帝幸東觀覽書林閲篇籍博選術蓺之士以充其官"},
+  {"id": "hed-p19", "layer": "本文", "quote": "六月辛卯廢皇后隂氏后父特進綱自殺"},
+  {"id": "hed-p20", "layer": "本文", "quote": "辛卯立貴人鄧氏為皇后"},
+  {"id": "hed-p21", "layer": "本文", "quote": "舊南海獻龍眼荔支十里一置五里一𠋫奔騰阻險死者繼路時臨武長汝南唐羌縣接南海乃上書陳狀帝下詔曰遠國珍羞本以薦奉宗廟苟有傷害豈愛民之本其勅太官勿復受獻由是遂省焉"},
+  {"id": "hed-p22", "layer": "本文", "quote": "冬十二月辛未帝崩于章徳前殿年二十七立皇子隆為皇太子"},
+  {"id": "hed-p23", "layer": "本文", "quote": "自竇憲誅後帝躬親萬機每有災異輒延問公卿極言得失前後符瑞八十一所自稱德薄皆抑而不宣"},
+  {"id": "hed-p24", "layer": "本文", "quote": "偏師出塞則漠北地空都䕶西指則通譯四萬豈其道逺三代"}
+ ],
+ "events": [
+  {"id": "hed-e01", "person": "he-di", "kind": "出自", "layer": "本文", "summary": "諱は肈。章帝の第四子。母の梁貴人は竇皇后に譖られ、憂いて死んだ。竇后が自分の子として養った。", "participants": [{"role": "父", "name": "肅宗", "person": "zhang-di"}, {"role": "母", "name": "梁貴人", "person": "liang-guiren"}, {"role": "養った者", "name": "竇皇后", "person": "dou-taihou"}], "evidence": ["hed-p01"]},
+  {"id": "hed-e02", "person": "he-di", "kind": "即位", "date_original": "章和二年二月壬辰", "layer": "本文", "summary": "皇帝の位に即いた。十歳。皇太后が朝に臨んだ。", "participants": [{"role": "臨朝した者", "name": "太后", "person": "dou-taihou", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["hed-p02"]},
+  {"id": "hed-e03", "person": "he-di", "kind": "詔命", "date_original": "庚戌", "date_reading": {"era": "章和", "year": 2, "certainty": "文脈", "reason": "和帝紀の並びで「章和」の2年の下にある。"}, "layer": "本文", "summary": "竇太后が詔し、兄の竇憲に内を輔けさせ、鄧彪を太傅として尚書の事を録させた。", "participants": [{"role": "用いられた者", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}, {"role": "用いられた者", "name": "彪", "person": "deng-biao", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["hed-p03", "hed-p04", "hed-p05"]},
+  {"id": "hed-e04", "person": "he-di", "kind": "詔命", "date_original": "戊寅", "date_reading": {"era": "章和", "year": 2, "certainty": "文脈", "reason": "和帝紀の並びで「章和」の2年の下にある。"}, "layer": "本文", "summary": "塩鉄の禁を罷め、民に煮鑄させて税を縣官に入れさせた。先帝の遺戒によるという。", "evidence": ["hed-p06", "hed-p07"]},
+  {"id": "hed-e05", "person": "he-di", "kind": "戦功", "date_original": "夏六月", "date_reading": {"era": "永元", "year": 1, "certainty": "文脈", "reason": "和帝紀の並びで「永元」の元年の下にある。"}, "layer": "本文", "summary": "竇憲が鄧鴻・南單于とともに稽落山で北匈奴を破り、燕然山に登って石に功を刻んだ。", "participants": [{"role": "配下", "name": "竇憲", "person": "dou-xian"}, {"role": "配下", "name": "鄧鴻", "person": "deng-hong"}, {"role": "従った者", "name": "南單于", "person": "nan-xiongnu"}, {"role": "敵", "name": "北匈奴", "person": "xiongnu"}], "evidence": ["hed-p08"]},
+  {"id": "hed-e06", "person": "he-di", "kind": "戦功", "date_original": "二月", "date_reading": {"era": "永元", "year": 3, "certainty": "文脈", "reason": "和帝紀の並びで「永元」の3年の下にある。"}, "layer": "本文", "summary": "竇憲の遣った耿夔が、金微山で北單于を囲んで破り、母の閼氏を捕えた。", "participants": [{"role": "配下", "name": "竇憲", "person": "dou-xian"}, {"role": "配下", "name": "耿夔", "person": "geng-kui"}], "evidence": ["hed-p09"]},
+  {"id": "hed-e07", "person": "he-di", "kind": "行状", "date_reading": {"era": "永元", "year": 3, "certainty": "文脈", "reason": "和帝紀の並びで「永元」の3年の下にある。"}, "layer": "本文", "summary": "長安に行き、長陵の東門に蕭何・曹参の壠を望んで感じ、曹氏の後を求めて封じさせた。", "evidence": ["hed-p10"]},
+  {"id": "hed-e08", "person": "he-di", "kind": "誅", "date_original": "庚申", "date_reading": {"era": "永元", "year": 4, "certainty": "文脈", "reason": "和帝紀の並びで「永元」の4年の下にある。"}, "layer": "本文", "summary": "竇憲が弑逆を謀ったとして、北宮に幸し、詔して郭璜・郭舉・鄧疊・鄧磊を捕えて獄に下した。使者に大將軍の印綬を収めさせ、憲と弟の篤・景は國に就いて自殺した。", "note": "紀は、手を貸した者の名を書かない。宦者の鄭衆の伝が、鄭衆の謀を書く。", "participants": [{"role": "誅された者", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}, {"role": "誅された者", "name": "鄧疊", "person": "deng-die"}], "evidence": ["hed-p11"]},
+  {"id": "hed-e09", "person": "he-di", "kind": "詔命", "date_original": "丁未", "date_reading": {"era": "永元", "year": 5, "certainty": "文脈", "reason": "和帝紀の並びで「永元」の5年の下にある。"}, "layer": "本文", "summary": "貧民を調べるのに、衣や釜まで財産に数えて豪族が利を得ているとし、吏が民を呼び集めて農を妨げれば二千石を坐させるとした。", "evidence": ["hed-p12"]},
+  {"id": "hed-e10", "person": "he-di", "kind": "行状", "date_original": "丁巳", "date_reading": {"era": "永元", "year": 6, "certainty": "文脈", "reason": "和帝紀の並びで「永元」の6年の下にある。"}, "layer": "本文", "summary": "旱に、洛陽寺に幸して囚徒を調べ、冤獄を挙げた。洛陽令を獄に下し、司隸校尉と河南尹を左降した。宮に還らぬうちに雨が降った。", "note": "のちに鄧太后も、旱に洛陽寺で囚徒を調べる（安帝紀の永初二年・六年）。", "evidence": ["hed-p13"]},
+  {"id": "hed-e11", "person": "he-di", "kind": "戦功", "date_reading": {"era": "永元", "year": 6, "certainty": "文脈", "reason": "和帝紀の並びで「永元」の6年の下にある。"}, "layer": "本文", "summary": "西域都䕶の班超が焉耆を破って王を斬り、西域で質子を納れる国は五十余となった。", "participants": [{"role": "配下", "name": "班超", "person": "ban-chao"}, {"role": "敵", "name": "焉耆", "person": "yanqi"}], "evidence": ["hed-p14"]},
+  {"id": "hed-e12", "person": "he-di", "kind": "婚姻", "date_original": "八年春二月己丑", "date_reading": {"era": "永元", "year": 8, "certainty": "文脈", "reason": "和帝紀の並びで「永元」の8年の下にある。"}, "layer": "本文", "summary": "貴人の隂氏を皇后に立てた。", "participants": [{"role": "妻", "name": "隂氏", "person": "yin-huanghou-he"}], "evidence": ["hed-p15"]},
+  {"id": "hed-e13", "person": "he-di", "kind": "追贈", "date_original": "甲子", "date_reading": {"era": "永元", "year": 9, "certainty": "文脈", "reason": "和帝紀の並びで「永元」の9年の下にある。"}, "layer": "本文", "summary": "竇太后が崩じると、生みの母の梁貴人を皇太后と追尊し、西陵に改葬した。", "participants": [{"role": "母", "name": "梁貴人", "person": "liang-guiren"}], "evidence": ["hed-p16", "hed-p17"], "links": [{"to": "hed-e01", "kind": "応答"}]},
+  {"id": "hed-e14", "person": "he-di", "kind": "学業", "date_original": "十三年春正月丁丑", "date_reading": {"era": "永元", "year": 13, "certainty": "文脈", "reason": "和帝紀の並びで「永元」の13年の下にある。"}, "layer": "本文", "summary": "東觀に幸して書林を見、広く術藝の士を選んで官に充てた。", "evidence": ["hed-p18"]},
+  {"id": "hed-e15", "person": "he-di", "kind": "婚姻", "date_original": "六月辛卯", "date_reading": {"era": "永元", "year": 14, "certainty": "文脈", "reason": "和帝紀の並びで「永元」の14年の下にある。"}, "layer": "本文", "summary": "隂皇后を廃し、貴人の鄧氏を皇后に立てた。隂后の父の綱は自殺した。", "participants": [{"role": "廃された者", "name": "隂氏", "person": "yin-huanghou-he"}, {"role": "妻", "name": "鄧氏", "person": "deng-taihou"}], "evidence": ["hed-p19", "hed-p20"], "links": [{"to": "hed-e12", "kind": "応答"}]},
+  {"id": "hed-e16", "person": "he-di", "kind": "制度", "layer": "本文", "summary": "南海から龍眼と荔支を、十里に一置、五里に一候で走らせ、死ぬ者が路に続いた。臨武長の唐羌が上書すると、「遠国の珍しい物は宗廟に奉るため。人を傷つけては民を愛する本でない」と詔し、太官に献上を受けるなと命じた。", "participants": [{"role": "上書した者", "name": "唐羌"}], "evidence": ["hed-p21"]},
+  {"id": "hed-e17", "person": "he-di", "kind": "死", "date_original": "冬十二月辛未", "date_reading": {"era": "元興", "year": 1, "certainty": "文脈", "reason": "和帝紀の並びで「元興」の元年の下にある。"}, "layer": "本文", "summary": "章德前殿で崩じた。二十七歳。子の隆を皇太子に立てた。", "participants": [{"role": "子", "name": "隆", "person": "shang-di", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["hed-p22"]},
+  {"id": "hed-e18", "person": "he-di", "kind": "治績", "layer": "本文", "summary": "竇憲が誅されてからみずから万機を見、災異のたびに公卿に得失を問うた。瑞は八十一か所あったが、徳が薄いと言って、みな抑えて宣べなかった。", "participants": [{"role": "誅された者", "name": "竇憲", "person": "dou-xian"}], "evidence": ["hed-p23"], "links": [{"to": "hed-e08", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "hed-q01", "kind": "考察", "person": "he-di", "persons": ["dou-xian", "ban-chao", "xiongnu"], "title": "和帝のときが、外へのいちばん遠い広がり", "detail": "論は「偏師が塞を出れば漠北の地が空き、都護が西を指せば訳を通じる国は四万里」と書く。北匈奴の破れ（永元元〜三年）、西域五十余国（六年）、甘英の派遣（九年）は、みなこの帝の十七年に入る。一方で同じ紀には、水旱と流民への貸し出しがほぼ毎年ある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["hed-e05", "hed-e11"], "evidence": ["hed-p24"]}
+ ],
+ "surveys": [
+  {"person": "he-di", "topic": "孝廉", "status": "該当なし", "note": "和帝紀（巻4）を通して読んだ。帝で、推薦を受ける側の経路に乗らない。災異・賑貸・三公の任免は、帝の動きにかかわるものだけを入れた。"}
+ ]
+}

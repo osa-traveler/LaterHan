@@ -173,7 +173,7 @@ def build(path: Path) -> dict:
         for r in con.execute("SELECT * FROM person_names ORDER BY rowid"):
             names.setdefault(r["person_id"], []).append({"name": r["name"], "kind": r["kind"]})
         return {
-            "persons": [{"id": p["id"], "name": p["name"], "note": p["note"], "names": names.get(p["id"], []),
+            "persons": [{"id": p["id"], "name": p["name"], "sort": p["sort"], "note": p["note"], "names": names.get(p["id"], []),
                          "surveyed": p["id"] in surveyed, "span": spans.get(p["id"])}
                         for p in con.execute("SELECT * FROM persons ORDER BY id")],
             "events": events,

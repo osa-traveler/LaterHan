@@ -1,0 +1,40 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "xsj-p01", "layer": "本文", "quote": "九年康死諡宣成王弟賢代立攻破拘彌西夜國皆殺其王而立其兄康兩子為拘彌西夜王"},
+  {"id": "xsj-p02", "layer": "本文", "quote": "十四年賢與鄯善王安並遣使詣闕貢獻於是西域始通葱嶺以東諸國皆屬賢"},
+  {"id": "xsj-p03", "layer": "本文", "quote": "十七年賢復遣使奉獻請都䕶天子以問大司空竇融"},
+  {"id": "xsj-p04", "layer": "本文", "quote": "帝乃因其使賜賢西域都䕶印綬及車旗黄金錦繡"},
+  {"id": "xsj-p05", "layer": "本文", "quote": "裴遵上言夷狄不可假以大權又令諸國失望詔書收還都䕶印綬更賜賢以漢大將軍印綬其使不肯易遵迫奪之賢由是始恨而猶詐稱大都䕶移書諸國諸國悉服屬焉號賢為單于"},
+  {"id": "xsj-p06", "layer": "本文", "quote": "賢浸以驕横重求賦税數攻龜兹諸國諸國愁懼二十一年冬車師前王鄯善焉耆等十八國俱遣子入侍獻其珍寳及得見皆流涕稽首願得都䕶天子以中國初定北邊未服皆還其侍子厚賞賜之"},
+  {"id": "xsj-p07", "layer": "本文", "quote": "二十二年賢知都䕶不至遂遺鄯善王安書令絶通漢道安不納而殺其使賢大怒發兵攻鄯善安迎戰兵敗亡入山中賢殺略千餘人而去其冬賢復攻殺龜兹王遂兼其國"},
+  {"id": "xsj-p08", "layer": "本文", "quote": "於是鄯善車師復附匈奴"},
+  {"id": "xsj-p09", "layer": "本文", "quote": "嵗餘賢疑諸國欲畔召位侍及拘彌姑墨子合王盡殺之不復置正但遣將鎮守其國"},
+  {"id": "xsj-p10", "layer": "本文", "quote": "於是賢遣其太子國相將諸國兵二萬人擊休莫霸霸迎與戰莎車兵敗走殺萬餘人賢復發諸國數萬人自將擊休莫霸霸復破之斬殺過半賢脱身走歸國"},
+  {"id": "xsj-p11", "layer": "本文", "quote": "廣徳父拘在莎車數嵗於是賢歸其父而以女妻之結為昆弟"},
+  {"id": "xsj-p12", "layer": "本文", "quote": "明年莎車相且運等患賢驕暴密謀反城降于寘"},
+  {"id": "xsj-p13", "layer": "本文", "quote": "先是廣徳父拘在莎車數嵗於是賢歸其父而以女妻之結為昆弟"},
+  {"id": "xsj-p14", "layer": "本文", "quote": "賢城守使使謂廣徳曰我還汝父與汝婦汝來擊我何為廣徳曰王我婦父也久不相見願各從兩人㑹城外結盟"},
+  {"id": "xsj-p15", "layer": "本文", "quote": "賢乃輕出廣徳遂執賢而且運等因内于寘兵虜賢妻子而并其國鎻賢將歸嵗餘殺之"},
+  {"id": "xsj-p16", "layer": "本文", "quote": "賢由是始恨"},
+  {"id": "xsj-p17", "layer": "本文", "quote": "如諸國力不從心東西南北自在也"}
+ ],
+ "events": [
+  {"id": "xsj-e01", "person": "xian-suoju", "kind": "即位", "date_original": "九年", "date_reading": {"era": "建武", "year": 9, "certainty": "文脈", "reason": "西域傳で、前の文の「建武五年」を受ける。"}, "layer": "本文", "summary": "兄の康が死んで立った。拘彌と西夜の王を殺し、康の二人の子を王とした。", "participants": [{"role": "兄", "name": "康"}], "evidence": ["xsj-p01"]},
+  {"id": "xsj-e02", "person": "xian-suoju", "kind": "朝貢", "date_original": "十四年", "date_reading": {"era": "建武", "year": 14, "certainty": "文脈", "reason": "西域傳で、前の文の「建武五年」を受ける。"}, "layer": "本文", "summary": "鄯善王の安とともに闕に使いを送り、西域がはじめて通じた。葱嶺の東の諸国がみな属した。", "participants": [{"role": "共同者", "name": "鄯善王安", "person": "shanshan"}], "evidence": ["xsj-p02"]},
+  {"id": "xsj-e03", "person": "xian-suoju", "kind": "交渉", "date_original": "十七年", "date_reading": {"era": "建武", "year": 17, "certainty": "文脈", "reason": "西域傳で、前の文の「建武五年」を受ける。"}, "layer": "本文", "summary": "都䕶を求め、竇融の議で西域都䕶の印綬を賜った。敦煌太守の裴遵が「夷狄に大権を仮してはならない」と上言し、大將軍の印綬に替えられた。使いが拒むと奪い取った。賢はここから恨み、なお大都䕶と偽って諸国に書を移し、單于と号された。", "participants": [{"role": "勧めた者", "name": "竇融", "person": "dou-rong"}, {"role": "反対した者", "name": "裴遵"}, {"role": "賜った者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["xsj-p03", "xsj-p04", "xsj-p05"]},
+  {"id": "xsj-e04", "person": "xian-suoju", "kind": "侵攻", "date_original": "二十一年冬", "date_reading": {"era": "建武", "year": 21, "certainty": "文脈", "reason": "引用に「二十一年冬」とある。"}, "layer": "本文", "summary": "重い税を責め、龜兹などを攻めた。十八国が子を入侍させ、涙を流して都䕶を願ったが、光武帝は侍子を還した。", "participants": [{"role": "断った者", "name": "天子", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "建武二十一年の帝。"}, {"role": "求めた者", "name": "鄯善", "person": "shanshan"}, {"role": "求めた者", "name": "車師", "person": "cheshi"}], "evidence": ["xsj-p06"], "links": [{"to": "xsj-e03", "kind": "応答"}, {"to": "xsj-e05", "kind": "経路"}]},
+  {"id": "xsj-e05", "person": "xian-suoju", "kind": "侵攻", "date_original": "二十二年", "date_reading": {"era": "建武", "year": 22, "certainty": "文脈", "reason": "西域傳で、前の文の「二十一年冬」を受ける。"}, "layer": "本文", "summary": "漢への道を絶てという書を、鄯善王の安が納れず使いを殺すと、攻めて千余人を殺し、龜兹王も殺して国を兼ねた。都䕶が出ないと知ってのことだった。鄯善と車師は、また匈奴に付いた。", "participants": [{"role": "敵", "name": "安", "person": "shanshan", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}, {"role": "敵", "name": "龜兹", "person": "qiuci"}], "evidence": ["xsj-p07", "xsj-p08"]},
+  {"id": "xsj-e06", "person": "xian-suoju", "kind": "暴虐", "layer": "本文", "summary": "諸国の王を思うままに替え、于寘・拘彌・姑墨・子合の王を召してみな殺し、王を置かず将に守らせた。", "evidence": ["xsj-p09"]},
+  {"id": "xsj-e07", "person": "xian-suoju", "kind": "敗北", "layer": "本文", "summary": "休莫霸を二万人、ついで数万人で討って、二度とも破られ、身ひとつで帰った。", "participants": [{"role": "敗った者", "name": "休莫霸"}], "evidence": ["xsj-p10"]},
+  {"id": "xsj-e08", "person": "xian-suoju", "kind": "婚姻", "layer": "本文", "summary": "于寘の廣徳と和し、捕えていた父を帰して娘を嫁がせ、昆弟となった。翌年、国相の且運らがひそかに于寘に通じた。", "participants": [{"role": "相手", "name": "廣徳", "person": "guangde-yt"}, {"role": "離反者", "name": "且運"}], "evidence": ["xsj-p13", "xsj-p12"]},
+  {"id": "xsj-e09", "person": "xian-suoju", "kind": "死", "layer": "本文", "summary": "三万人で囲んだ廣徳に「おまえの父を還し、婦も与えたのに、なぜ撃つ」と言うと、「あなたは婦の父。久しく会わないので、二人ずつ連れて盟おう」と答えた。且運の勧めで軽く出て捕えられ、鎖で連れられ、一年余りで殺された。", "participants": [{"role": "殺した者", "name": "廣徳", "person": "guangde-yt"}, {"role": "勧めた者", "name": "且運"}], "evidence": ["xsj-p14", "xsj-p15"], "links": [{"to": "xsj-e08", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "xsj-q01", "kind": "考察", "person": "xian-suoju", "persons": ["guangwu-di", "shanshan"], "title": "都䕶の印綬の、遠い結果", "detail": "賢の恨みは、いちど与えた都䕶の印綬を奪い返したことに始まると伝は書く。光武帝が都䕶を出さないと決めたので、十八国は賢と匈奴の間に置かれた。帝の返事「東西南北、自在なり」は、西域を棄てる言葉として残る。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["xsj-e03", "xsj-e04"], "evidence": ["xsj-p16", "xsj-p17"]}
+ ],
+ "surveys": [
+  {"person": "xian-suoju", "topic": "孝廉", "status": "該当なし", "note": "西域傳の莎車の項を読み終えた。莎車の王で、漢の推薦の経路に乗らない。"}
+ ]
+}

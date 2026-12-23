@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "117", "juan_common": "87", "biography": "西羌"},
+ "passages": [
+  {"id": "hzy-p01", "layer": "本文", "quote": "其先大月氐之别也舊在張掖酒泉地月氐王為匈奴冒頓所殺餘種分散西踰蔥領其羸弱者南入山阻依諸羌居止遂與共婚姻"},
+  {"id": "hzy-p02", "layer": "本文", "quote": "驃騎將軍霍去病破匈奴取西河地開湟中於是月氐來降與漢人錯居雖依附縣官而首施兩端"},
+  {"id": "hzy-p03", "layer": "本文", "quote": "其大種有七勝兵合九千餘人分在湟中及令居又數百戸在張掖號曰義從胡"},
+  {"id": "hzy-p04", "layer": "本文", "quote": "中平元年與北宫伯玉等反殺䕶羌校尉冷徵金城太守陳懿遂寇亂隴右焉"}
+ ],
+ "events": [
+  {"id": "hzy-e01", "person": "huangzhong-yuezhi", "kind": "起源", "layer": "本文", "summary": "大月氏の別れ。月氏王が匈奴の冒頓に殺されたとき、弱い者が南の山に入って諸羌に依り、婚姻を通じた。", "evidence": ["hzy-p01"]},
+  {"id": "hzy-e02", "person": "huangzhong-yuezhi", "kind": "内属", "layer": "本文", "summary": "霍去病が湟中を開くと来て降り、漢人と交じって住んだ。漢兵に従って戦うが、勢いの強弱に随って向きを変えた。大種は七、勝兵は九千余人、張掖の数百戸は義從胡と号した。", "evidence": ["hzy-p02", "hzy-p03"]},
+  {"id": "hzy-e03", "person": "huangzhong-yuezhi", "kind": "侵攻", "date_original": "中平元年", "layer": "本文", "summary": "北宮伯玉らと反いて、䕶羌校尉の冷徵と金城太守の陳懿を殺し、隴右を寇し乱した。", "note": "董卓の伝・韓遂の記事につながる。冷徵の名は、董卓の伝では「泠徵」と書く。", "participants": [{"role": "共同者", "name": "北宫伯玉"}, {"role": "殺された者", "name": "冷徵"}, {"role": "殺された者", "name": "陳懿"}], "evidence": ["hzy-p04"]}
+ ]
+}

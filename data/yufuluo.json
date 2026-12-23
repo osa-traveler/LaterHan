@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "119", "juan_common": "89", "biography": null},
+ "passages": [
+  {"id": "yfl-p01", "layer": "本文", "quote": "子右賢王於扶羅立持至尸逐侯單于於扶羅中平五年立國人殺其父者遂畔共立須卜骨都侯為單于"},
+  {"id": "yfl-p02", "layer": "本文", "quote": "而於扶羅詣闕自訟㑹靈帝崩天下大亂"},
+  {"id": "yfl-p03", "layer": "本文", "quote": "單于將數千騎與白波賊合兵寇河内諸郡時民皆保聚鈔掠無利而兵遂挫傷復欲歸國國人不受乃止河東"},
+  {"id": "yfl-p04", "layer": "本文", "quote": "單于於扶羅立七年死弟呼厨泉立單于"},
+  {"id": "yfl-p05", "layer": "本文", "quote": "而於扶羅詣闕自訟"}
+ ],
+ "events": [
+  {"id": "yfl-e01", "person": "yufuluo", "kind": "即位", "date_original": "中平五年", "date_reading": {"era": "中平", "year": 5, "certainty": "文脈", "reason": "引用に「中平五年」とある。"}, "layer": "本文", "summary": "單于の羌渠の子で、右賢王。父が国人に攻め殺されて立ったが、殺した者たちは叛いて須卜骨都侯を單于に立てた。", "evidence": ["yfl-p01"]},
+  {"id": "yfl-e02", "person": "yufuluo", "kind": "境遇", "date_reading": {"era": "中平", "year": 6, "certainty": "文脈", "reason": "靈帝の崩じた年。"}, "layer": "本文", "summary": "闕に詣ってみずから訟えたが、靈帝が崩じて天下が乱れた。", "evidence": ["yfl-p02"], "links": [{"to": "yfl-e01", "kind": "応答"}]},
+  {"id": "yfl-e03", "person": "yufuluo", "kind": "敗北", "date_reading": {"era": "中平", "year": 6, "certainty": "推定", "reason": "靈帝の崩じたあとの記事。"}, "layer": "本文", "summary": "数千騎で白波の賊と兵を合わせ、河内の諸郡を寇した。民はみな集まって守り、鈔っても利が無く、兵は挫け傷ついた。国に帰ろうとしたが受け入れられず、河東に止まった。", "evidence": ["yfl-p03"], "links": [{"to": "yfl-e02", "kind": "応答"}]},
+  {"id": "yfl-e04", "person": "yufuluo", "kind": "死", "date_reading": {"era": "興平", "year": 2, "certainty": "文脈", "reason": "後の文に「呼厨泉興平二年立」とある。"}, "layer": "本文", "summary": "立って七年で死に、弟の呼厨泉が立った。", "participants": [{"role": "弟", "name": "呼厨泉"}], "evidence": ["yfl-p04"]}
+ ],
+ "notes": [
+  {"id": "yfl-q01", "kind": "考察", "person": "yufuluo", "persons": ["nan-xiongnu", "cao-cao"], "title": "国に帰れなかった單于", "detail": "訴えに来た都で帝が死に、訴えを聞く者がいなくなった。流れる軍となった於扶羅は、三國志の武帝紀では、袁紹・袁術の側で曹操と戦う人として現れる。後漢書の伝はそこまで書かない。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["yfl-e01", "yfl-e02"], "evidence": ["yfl-p05"]}
+ ],
+ "surveys": [
+  {"person": "yufuluo", "topic": "孝廉", "status": "該当なし", "note": "南匈奴列傳の於扶羅の記事を読み終えた。南單于で、漢の推薦の経路に乗らない。"}
+ ]
+}

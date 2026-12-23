@@ -747,6 +747,22 @@ class DatabaseTest(unittest.TestCase):
             if span and span["death"]:
                 self.assertEqual(span["last"], span["death"]["year"])
 
+    def test_peoples_are_not_persons(self):
+        # 国・部族は伝の主だが、人ではない。孝廉の調べ・本貫・肖像・死の記事を付けない
+        ids = {r["id"] for r in self.con.execute("SELECT id FROM persons WHERE sort = '国・部族'")}
+        self.assertIn("xiongnu", ids)
+        for table in ("surveys", "origins", "origin_gaps"):
+            used = {r[0] for r in self.con.execute("SELECT person_id FROM %s" % table)}
+            self.assertEqual(used & ids, set(), table)
+        self.assertEqual(ids & {p["person"] for p in export.build(self.path)["portraits"]}, set())
+        for pid in ids:
+            kinds = {r[0] for r in self.con.execute("SELECT kind FROM events WHERE person_id = ?", (pid,))}
+            self.assertTrue(kinds, pid)  # 名だけの国を置かない
+            self.assertNotIn("死", kinds, pid)
+        # 伝の人として立てた四夷の人は、人物の側に入る
+        self.assertEqual({r["sort"] for r in self.con.execute(
+            "SELECT sort FROM persons WHERE id IN ('beimihu', 'tanshihuai', 'wang-zhaojun')")}, {"人物"})
+
     def test_portraits(self):
         data = export.build(self.path)
         self.assertIn("yang-biao", {p["person"] for p in data["portraits"]})

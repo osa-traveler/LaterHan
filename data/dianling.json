@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "117", "juan_common": "87", "biography": "西羌"},
+ "passages": [
+  {"id": "dln-p01", "layer": "本文", "quote": "先零别種滇零與鍾羌諸種大為寇掠斷隴道"},
+  {"id": "dln-p02", "layer": "本文", "quote": "其冬騭使任尚及從事中郎司馬鈞率諸郡兵與滇零等數萬人戰於平襄尚軍大敗死者八千餘人"},
+  {"id": "dln-p03", "layer": "本文", "quote": "於是滇零等自稱天子於北地招集武都參狼上郡西河諸雜種衆遂大盛東犯趙魏南入益州殺漢中太守董炳遂寇鈔三輔斷隴道湟中諸縣粟石萬錢百姓死亡不可勝數"},
+  {"id": "dln-p04", "layer": "本文", "quote": "其秋漢陽人杜𤦺及弟季貢同郡王信等與羌通謀聚衆人上邽城𤦺自稱安漢將軍"},
+  {"id": "dln-p05", "layer": "本文", "quote": "遣刺客杜習刺殺𤦺封習"},
+  {"id": "dln-p06", "layer": "本文", "quote": "杜季貢亡從滇零"},
+  {"id": "dln-p07", "layer": "本文", "quote": "滇零死子零昌代立年尚幼少同種狼莫為其計策以杜季貢為將軍别居丁奚城"}
+ ],
+ "events": [
+  {"id": "dln-e01", "person": "dianling", "kind": "起兵", "date_reading": {"era": "永初", "year": 1, "certainty": "文脈", "reason": "前の文に「安帝永初元年」とある。"}, "layer": "本文", "summary": "先零の別の種。漢の西域への徴発に諸羌が潰えると、鍾羌らと寇し、隴道を断った。", "evidence": ["dln-p01"], "links": [{"to": "dln-e02", "kind": "経路"}]},
+  {"id": "dln-e02", "person": "dianling", "kind": "即位", "date_reading": {"era": "永初", "year": 2, "certainty": "文脈", "reason": "「永初元年」の「明年」。"}, "layer": "本文", "summary": "平襄で任尚らを大いに破って八千余人を殺し、北地で天子を自称した。武都の參狼、上郡・西河の雑種を集め、東は趙・魏、南は益州に入り、漢中太守の董炳を殺した。湟中では粟一石が万錢になった。", "participants": [{"role": "敵", "name": "任尚", "person": "ren-shang"}, {"role": "殺された者", "name": "董炳"}], "evidence": ["dln-p02", "dln-p03"], "links": [{"to": "dln-e04", "kind": "経路"}]},
+  {"id": "dln-e03", "person": "dianling", "kind": "帰属", "date_reading": {"era": "永初", "year": 5, "certainty": "文脈", "reason": "西羌傳で、前の文の「五年春」を受ける。"}, "layer": "本文", "summary": "漢陽の杜琦と弟の季貢、王信が羌と謀を通じて上邽に入った。杜琦は刺客に殺され、季貢は滇零に従った。", "note": "底本は「琦」を「𤦺」と「琦」の二とおりに書く。", "participants": [{"role": "従った者", "name": "杜季貢"}, {"role": "殺された者", "name": "𤦺"}], "evidence": ["dln-p04", "dln-p05", "dln-p06"]},
+  {"id": "dln-e04", "person": "dianling", "kind": "死", "date_reading": {"era": "永初", "year": 6, "certainty": "文脈", "reason": "西羌傳で、前の文の「六年」を受ける。"}, "layer": "本文", "summary": "死んで、子の零昌が立った。幼いので、同種の狼莫が計策を立て、杜季貢を將軍として丁奚城に居らせた。", "participants": [{"role": "子", "name": "零昌"}, {"role": "配下", "name": "狼莫"}, {"role": "配下", "name": "杜季貢"}], "evidence": ["dln-p07"]}
+ ],
+ "surveys": [
+  {"person": "dianling", "topic": "孝廉", "status": "該当なし", "note": "西羌傳の滇零の記事を読み終えた。先零羌の豪で、漢の推薦の経路に乗らない。"}
+ ]
+}

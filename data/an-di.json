@@ -1,0 +1,56 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "5", "juan_common": "5", "biography": null},
+ "passages": [
+  {"id": "adi-p01", "layer": "本文", "quote": "恭宗孝安皇帝諱祐肅宗孫也父清河孝王慶母左姬帝自在邸第數有神光照室又有赤蛇盤於牀第之間年十歲好學史書和帝常稱之數見禁中"},
+  {"id": "adi-p02", "layer": "本文", "quote": "八月殤帝崩太后與兄車騎將軍鄧騭定䇿禁中其夜使騭持節以王青蓋車迎帝齋于殿中"},
+  {"id": "adi-p03", "layer": "本文", "quote": "即皇帝位年十三太后猶臨朝"},
+  {"id": "adi-p04", "layer": "本文", "quote": "壬戌罷西域都護先零種羌叛斷隴道大為寇掠"},
+  {"id": "adi-p05", "layer": "本文", "quote": "十一月丁亥司空周章密謀廢立策免自殺"},
+  {"id": "adi-p06", "layer": "本文", "quote": "冬十月倭國遣使奉獻"},
+  {"id": "adi-p07", "layer": "本文", "quote": "先零羌滇零稱天子於北地遂寇三輔東犯趙魏南入益州殺漢中太守董炳"},
+  {"id": "adi-p08", "layer": "本文", "quote": "三月京師大饑民相食壬辰公卿詣闕謝詔曰朕以幼沖奉承鴻業不能宣流風化而感逆陰陽至令百姓饑荒更相噉食永懐悼歎若墜淵水咎在朕躬非羣司之責"},
+  {"id": "adi-p09", "layer": "本文", "quote": "三公以國用不足奏令吏人入錢榖得為闗内侯虎賁羽林郎五大夫官府吏緹騎營士各有差"},
+  {"id": "adi-p10", "layer": "本文", "quote": "乙亥詔自建初以來諸祅言它過坐徙邊者各歸本郡其沒入官為奴婢者免為庶人詔謁者劉珍及五經博士校定東觀五經諸子傳記百家蓺術整齊脱誤是正文字"},
+  {"id": "adi-p11", "layer": "本文", "quote": "先零羌寇河東遂至河内三月詔隴西徙襄武安定徙羙陽北地徙池陽上郡徙衙"},
+  {"id": "adi-p12", "layer": "本文", "quote": "夏四月丙午立貴人閻氏為皇后"},
+  {"id": "adi-p13", "layer": "本文", "quote": "丙戌初聽大臣二千石刺史行三年喪"},
+  {"id": "adi-p14", "layer": "本文", "quote": "庚子復斷大臣二千石以上服三年喪"},
+  {"id": "adi-p15", "layer": "本文", "quote": "夏四月丙寅立皇子保為皇太子"},
+  {"id": "adi-p16", "layer": "本文", "quote": "戊申追尊皇考清河孝王曰孝德皇皇妣左氏曰孝德皇后祖妣宋貴人曰敬隱皇后"},
+  {"id": "adi-p17", "layer": "本文", "quote": "五月庚申特進鄧騭及度遼將軍鄧遵竝以譖自殺"},
+  {"id": "adi-p18", "layer": "本文", "quote": "車駕還京師幸太學是日太尉楊震免"},
+  {"id": "adi-p19", "layer": "本文", "quote": "九月丁酉廢皇太子保為濟陰王"},
+  {"id": "adi-p20", "layer": "本文", "quote": "庚申幸宛帝不豫"},
+  {"id": "adi-p21", "layer": "本文", "quote": "丁夘幸葉帝崩于乘輿年三十二祕不敢宣所在上食問起居如故庚午還宮辛未夕乃發喪"},
+  {"id": "adi-p22", "layer": "本文", "quote": "太后臨朝以后兄太鴻臚閻顯為車騎將軍定策禁中立章帝孫濟北惠王壽子北鄉侯懿"},
+  {"id": "adi-p23", "layer": "本文", "quote": "孝安雖稱尊享御而權歸鄧氏至乃損徹膳服克念政道然令自房帷威不逮逺始失根統歸成陵敝遂復計金授官移民逃寇推咎台衡以答天眚"}
+ ],
+ "events": [
+  {"id": "adi-e01", "person": "an-di", "kind": "出自", "layer": "本文", "summary": "諱は祐。章帝の孫、清河孝王の慶の子。母は左姬。邸にいたとき、神光が室を照らし、赤い蛇が床にわだかまったという。十歳で史書を好み、和帝が称えた。", "participants": [{"role": "父", "name": "慶", "person": "liu-qing", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}, {"role": "評価者", "name": "和帝", "person": "he-di"}], "evidence": ["adi-p01"]},
+  {"id": "adi-e02", "person": "an-di", "kind": "即位", "date_original": "八月", "date_reading": {"era": "延平", "year": 1, "certainty": "文脈", "reason": "安帝紀の並びで「延平」の元年の下にある。"}, "layer": "本文", "summary": "殤帝が崩じ、鄧太后が兄の鄧騭と禁中で策を定め、夜に王の青蓋車で迎えた。長安侯とされ、その日に即位した。十三歳。太后がなお朝に臨んだ。", "participants": [{"role": "立てた者", "name": "鄧騭", "person": "deng-zhi"}, {"role": "臨朝した者", "name": "太后", "person": "deng-taihou", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["adi-p02", "adi-p03"]},
+  {"id": "adi-e03", "person": "an-di", "kind": "制度", "date_original": "壬戌", "date_reading": {"era": "永初", "year": 1, "certainty": "文脈", "reason": "安帝紀の並びで「永初」の元年の下にある。"}, "layer": "本文", "summary": "羌が叛き、西域都護を罷めた。", "participants": [{"role": "敵", "name": "先零種羌", "person": "xianling"}], "evidence": ["adi-p04"]},
+  {"id": "adi-e04", "person": "an-di", "kind": "事件", "date_original": "十一月丁亥", "date_reading": {"era": "永初", "year": 1, "certainty": "文脈", "reason": "安帝紀の並びで「永初」の元年の下にある。"}, "layer": "本文", "summary": "司空の周章が、ひそかに廃立を謀って策免され、自殺した。", "participants": [{"role": "罰せられた者", "name": "周章", "person": "zhou-zhang"}], "evidence": ["adi-p05"]},
+  {"id": "adi-e05", "person": "an-di", "kind": "朝貢", "date_original": "冬十月", "date_reading": {"era": "永初", "year": 1, "certainty": "文脈", "reason": "安帝紀の並びで「永初」の元年の下にある。"}, "layer": "本文", "summary": "倭國が使者を送って献じた。", "participants": [{"role": "贈った者", "name": "倭", "person": "wo", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["adi-p06"]},
+  {"id": "adi-e06", "person": "an-di", "kind": "敗北", "date_reading": {"era": "永初", "year": 2, "certainty": "文脈", "reason": "安帝紀の並びで「永初」の2年の下にある。"}, "layer": "本文", "summary": "先零羌の滇零が北地で天子を称し、三輔を侵し、東は趙・魏、南は益州に入って漢中太守の董炳を殺した。", "participants": [{"role": "敵", "name": "滇零", "person": "dianling"}], "evidence": ["adi-p07"]},
+  {"id": "adi-e07", "person": "an-di", "kind": "詔命", "date_original": "三月", "date_reading": {"era": "永初", "year": 3, "certainty": "文脈", "reason": "安帝紀の並びで「永初」の3年の下にある。"}, "layer": "本文", "summary": "京師が大いに飢え、民が食い合った。公卿が闕に詣って謝すると、「咎は朕の身にある。群司の責めではない」と詔した。", "evidence": ["adi-p08"]},
+  {"id": "adi-e08", "person": "an-di", "kind": "制度", "date_reading": {"era": "永初", "year": 3, "certainty": "文脈", "reason": "安帝紀の並びで「永初」の3年の下にある。"}, "layer": "本文", "summary": "用度が足りず、三公の奏で、吏人が銭と穀を入れて、關内侯・虎賁羽林の郎・五大夫などになることを許した。", "evidence": ["adi-p09"]},
+  {"id": "adi-e09", "person": "an-di", "kind": "事績", "date_original": "乙亥", "date_reading": {"era": "永初", "year": 4, "certainty": "文脈", "reason": "安帝紀の並びで「永初」の4年の下にある。"}, "layer": "本文", "summary": "謁者の劉珍と五經の博士に、東觀の五經・諸子・伝記・百家の書を校定させた。", "participants": [{"role": "配下", "name": "劉珍", "person": "liu-zhen"}], "evidence": ["adi-p10"]},
+  {"id": "adi-e10", "person": "an-di", "kind": "敗北", "date_reading": {"era": "永初", "year": 5, "certainty": "文脈", "reason": "安帝紀の並びで「永初」の5年の下にある。"}, "layer": "本文", "summary": "先零羌が河東から河内に至り、隴西・安定・北地・上郡の役所を内へ移した。", "participants": [{"role": "敵", "name": "先零羌", "person": "xianling"}], "evidence": ["adi-p11"]},
+  {"id": "adi-e11", "person": "an-di", "kind": "婚姻", "date_original": "夏四月丙午", "date_reading": {"era": "元初", "year": 2, "certainty": "文脈", "reason": "安帝紀の並びで「元初」の2年の下にある。"}, "layer": "本文", "summary": "貴人の閻氏を皇后に立てた。", "participants": [{"role": "妻", "name": "閻氏", "person": "yan-taihou"}], "evidence": ["adi-p12"]},
+  {"id": "adi-e12", "person": "an-di", "kind": "制度", "date_original": "丙戌", "date_reading": {"era": "元初", "year": 3, "certainty": "文脈", "reason": "安帝紀の並びで「元初」の3年の下にある。"}, "layer": "本文", "summary": "はじめて、大臣・二千石・刺史に三年の喪を行うことを許した。鄧太后が崩じた年にまた断った。", "evidence": ["adi-p13", "adi-p14"]},
+  {"id": "adi-e13", "person": "an-di", "kind": "事件", "date_original": "夏四月丙寅", "date_reading": {"era": "永寜", "year": 1, "certainty": "文脈", "reason": "安帝紀の並びで「永寜」の元年の下にある。"}, "layer": "本文", "summary": "子の保を皇太子に立てた。", "participants": [{"role": "子", "name": "保", "person": "shun-di", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["adi-p15"]},
+  {"id": "adi-e14", "person": "an-di", "kind": "顕彰", "date_original": "戊申", "date_reading": {"era": "建光", "year": 1, "certainty": "文脈", "reason": "安帝紀の並びで「建光」の元年の下にある。"}, "layer": "本文", "summary": "鄧太后が崩じると、父の清河孝王を孝德皇、母の左氏を孝德皇后と追尊した。", "participants": [{"role": "父", "name": "清河孝王", "person": "liu-qing"}], "evidence": ["adi-p16"]},
+  {"id": "adi-e15", "person": "an-di", "kind": "連坐", "date_original": "五月庚申", "date_reading": {"era": "建光", "year": 1, "certainty": "文脈", "reason": "安帝紀の並びで「建光」の元年の下にある。"}, "layer": "本文", "summary": "鄧騭と度遼將軍の鄧遵が譖られて自殺した。", "participants": [{"role": "罰せられた者", "name": "鄧騭", "person": "deng-zhi"}, {"role": "罰せられた者", "name": "鄧遵", "person": "deng-zun"}], "evidence": ["adi-p17"], "links": [{"to": "adi-e14", "kind": "応答"}]},
+  {"id": "adi-e16", "person": "an-di", "kind": "免職", "date_reading": {"era": "延光", "year": 3, "certainty": "文脈", "reason": "安帝紀の並びで「延光」の3年の下にある。"}, "layer": "本文", "summary": "太山に巡って還った日に、太尉の楊震を免じた。", "participants": [{"role": "免じられた者", "name": "楊震", "person": "yang-zhen"}], "evidence": ["adi-p18"]},
+  {"id": "adi-e17", "person": "an-di", "kind": "事件", "date_original": "九月丁酉", "date_reading": {"era": "延光", "year": 3, "certainty": "文脈", "reason": "安帝紀の並びで「延光」の3年の下にある。"}, "layer": "本文", "summary": "皇太子の保を廃して濟陰王とした。", "participants": [{"role": "廃された者", "name": "保", "person": "shun-di", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["adi-p19"], "links": [{"to": "adi-e13", "kind": "応答"}]},
+  {"id": "adi-e18", "person": "an-di", "kind": "死", "date_original": "丁夘", "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "安帝紀の並びで「延光」の4年の下にある。"}, "layer": "本文", "summary": "南に巡って宛で病み、葉で乗輿のうちに崩じた。三十二歳。喪を秘して食と起居を常のとおりにし、還ってから発した。閻皇后が太后として朝に臨み、北鄉侯の懿を立てた。", "participants": [{"role": "臨朝した者", "name": "太后", "person": "yan-taihou", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}, {"role": "立てられた者", "name": "北鄉侯懿", "person": "beixiang-hou"}], "evidence": ["adi-p20", "adi-p21", "adi-p22"]},
+  {"id": "adi-e19", "person": "an-di", "kind": "評価", "layer": "本文", "summary": "論は「尊を称えて御したが、権は鄧氏に帰した」とし、内の房から令が出て威は遠くに及ばず、金で官を授け、民を移して寇を避け、災いの咎を三公に負わせたと書く。", "participants": [{"role": "時の権臣", "name": "鄧氏"}], "evidence": ["adi-p23"]}
+ ],
+ "notes": [
+  {"id": "adi-q01", "kind": "考察", "person": "an-di", "persons": ["deng-taihou", "yang-zhen", "shun-di", "sun-cheng"], "title": "親政は四年", "detail": "十三歳で即位してから鄧太后が崩じる建光元年までの十五年は、太后が朝に臨んだ。みずから政を見た四年足らずの間に、鄧氏の一族を死なせ、楊震を免じ、皇太子を廃している。順帝を立てた宦官の決起は、この最後の廃太子から始まる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["adi-e15", "adi-e16", "adi-e17"], "evidence": ["adi-p18"]}
+ ],
+ "surveys": [
+  {"person": "an-di", "topic": "孝廉", "status": "該当なし", "note": "安帝紀（巻5）を通して読んだ。帝で、推薦を受ける側の経路に乗らない。羌・鮮卑などの寇と、災異・賑貸は、大きな節目だけを入れた。"}
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "4", "juan_common": "4", "biography": null},
+ "passages": [
+  {"id": "shd-p01", "layer": "本文", "quote": "孝殤皇帝諱隆和帝少子也"},
+  {"id": "shd-p02", "layer": "本文", "quote": "元興元年十二月辛未夜即皇帝位時誕育百餘日尊皇后曰皇太后太后臨朝"},
+  {"id": "shd-p03", "layer": "本文", "quote": "封皇兄勝為平原王"},
+  {"id": "shd-p04", "layer": "本文", "quote": "丙寅以虎賁中郎將鄧騭為車騎將軍"},
+  {"id": "shd-p05", "layer": "本文", "quote": "五月辛卯皇太后詔曰皇帝㓜冲承統鴻業朕且權禮佐助聽政兢兢寅畏不知所濟深惟至治之本道化在前刑罰在後將稽中和廣施慶恵與吏民更始其大赦天下自建武以來諸犯禁錮詔書雖解有司持重多不奉行其皆復為平民"},
+  {"id": "shd-p06", "layer": "本文", "quote": "今悉免遣及掖庭宮人皆為庶民以抒幽隔鬱滯之情"},
+  {"id": "shd-p07", "layer": "本文", "quote": "八月辛亥帝崩癸丑殯于崇德前殿年二歲"}
+ ],
+ "events": [
+  {"id": "shd-e01", "person": "shang-di", "kind": "出自", "layer": "本文", "summary": "諱は隆。和帝の少子。", "participants": [{"role": "父", "name": "和帝", "person": "he-di"}], "evidence": ["shd-p01"]},
+  {"id": "shd-e02", "person": "shang-di", "kind": "即位", "date_original": "元興元年十二月辛未夜", "layer": "本文", "summary": "生まれて百余日で、夜に皇帝の位に即いた。皇太后の鄧氏が朝に臨んだ。", "participants": [{"role": "臨朝した者", "name": "太后", "person": "deng-taihou", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["shd-p02"]},
+  {"id": "shd-e03", "person": "shang-di", "kind": "境遇", "date_reading": {"era": "延平", "year": 1, "certainty": "文脈", "reason": "殤帝紀の並びで「延平」の元年の下にある。"}, "layer": "本文", "summary": "兄の勝は平原王に封じられた。", "participants": [{"role": "兄", "name": "勝", "person": "liu-sheng-py", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["shd-p03"]},
+  {"id": "shd-e04", "person": "shang-di", "kind": "人選", "office": "車騎將軍", "date_original": "丙寅", "date_reading": {"era": "延平", "year": 1, "certainty": "文脈", "reason": "殤帝紀の並びで「延平」の元年の下にある。"}, "layer": "本文", "summary": "鄧太后の兄の鄧騭が車騎將軍となった。", "participants": [{"role": "用いられた者", "name": "鄧騭", "person": "deng-zhi"}], "evidence": ["shd-p04"]},
+  {"id": "shd-e05", "person": "shang-di", "kind": "詔命", "date_original": "五月辛卯", "date_reading": {"era": "延平", "year": 1, "certainty": "文脈", "reason": "殤帝紀の並びで「延平」の元年の下にある。"}, "layer": "本文", "summary": "皇太后が詔し、建武から禁錮された者を平民に復し、掖庭の宮人と没入された宗室の者を庶民とした。", "participants": [{"role": "詔した者", "name": "皇太后", "person": "deng-taihou", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["shd-p05", "shd-p06"]},
+  {"id": "shd-e06", "person": "shang-di", "kind": "死", "date_original": "八月辛亥", "date_reading": {"era": "延平", "year": 1, "certainty": "文脈", "reason": "殤帝紀の並びで「延平」の元年の下にある。"}, "layer": "本文", "summary": "崩じた。二歳。", "evidence": ["shd-p07"]}
+ ],
+ "surveys": [
+  {"person": "shang-di", "topic": "孝廉", "status": "該当なし", "note": "和帝紀に続く殤帝の紀（巻4）を読み終えた。帝で、推薦を受ける側の経路に乗らない。"}
+ ]
+}

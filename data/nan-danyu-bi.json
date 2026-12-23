@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "119", "juan_common": "89", "biography": null},
+ "passages": [
+  {"id": "ndb-p01", "layer": "本文", "quote": "比者呼韓邪單于之孫烏珠留若鞮單于之子也自呼韓邪後諸子以次立至比季父單于輿時以比為右薁鞬日逐王部領南邊及烏桓"},
+  {"id": "ndb-p02", "layer": "本文", "quote": "比見知牙師被誅出怨言曰以兄弟言之右谷蠡王次當立以子言之我前單于長子我當立遂内懐猜懼庭㑹稀闊單于疑之乃遣兩骨都侯監領比所部兵"},
+  {"id": "ndb-p03", "layer": "本文", "quote": "比不得立既懐憤恨"},
+  {"id": "ndb-p04", "layer": "本文", "quote": "而比密遣漢人郭衡奉匈奴地圖二十三年詣西河太守求内附"},
+  {"id": "ndb-p05", "layer": "本文", "quote": "時比弟斬將王在單于帳下聞之馳以報比比懼遂斂所主南邊八郡衆四五萬人待兩骨都侯還欲殺之骨都侯且到知其謀皆輕騎亡去以告單于單于遣萬騎擊之見比衆盛不敢進而還"},
+  {"id": "ndb-p06", "layer": "本文", "quote": "二十四年春八部大人共議立比為呼韓邪單于"},
+  {"id": "ndb-p07", "layer": "本文", "quote": "於是欵五原塞願永為藩蔽扞禦北虜帝用五官中郎將耿國議乃許之"},
+  {"id": "ndb-p08", "layer": "本文", "quote": "二十六年遣中郎將叚郴副校尉王郁使南單于立其庭去五原西部塞八十里單于乃延迎使者使者曰單于當伏拜受詔單于顧望有頃乃伏稱臣拜訖令譯曉使者曰單于新立誠慙於左右願使者衆中無相屈折也骨都侯等見皆泣下郴等反命詔乃聽南單于入居雲中"},
+  {"id": "ndb-p09", "layer": "本文", "quote": "於是復詔單于徙居西河美稷"},
+  {"id": "ndb-p10", "layer": "本文", "quote": "詔賜單于冠帶衣裳黄金璽盭緺綬安車羽蓋華藻駕駟寳劒弓箭黒節三駙馬二黄金錦繡繒布萬匹絮萬斤樂器鼓車棨㦸甲兵飲食什器又轉河東米糒二萬五千斛牛羊三萬六千頭以贍給之"},
+  {"id": "ndb-p11", "layer": "本文", "quote": "單于嵗盡輒遣奉奏送侍子入朝中郎將從事一人將領詣闕漢遣謁者送前侍子還單于庭"},
+  {"id": "ndb-p12", "layer": "本文", "quote": "單于比立九年薨中郎將叚郴將兵赴弔祭以酒米分兵衛䕶之弟左賢王莫立"}
+ ],
+ "events": [
+  {"id": "ndb-e01", "person": "nan-danyu-bi", "kind": "出自", "layer": "本文", "summary": "呼韓邪單于の孫で、烏珠留若鞮單于の子。叔父の輿のとき、右薁鞬日逐王として南の辺と烏桓を領した。", "evidence": ["ndb-p01"]},
+  {"id": "ndb-e02", "person": "nan-danyu-bi", "kind": "境遇", "layer": "本文", "summary": "輿が弟の知牙師を殺すと、「兄弟で言えば知牙師、子で言えばわたしが立つはず」と怨み、庭の会にも稀にしか出なかった。輿の子が続けて立ち、立てなかった。", "evidence": ["ndb-p02", "ndb-p03"]},
+  {"id": "ndb-e03", "person": "nan-danyu-bi", "kind": "帰属", "date_original": "二十三年", "date_reading": {"era": "建武", "year": 23, "certainty": "文脈", "reason": "南匈奴列傳で、前の文の「二十二年」を受ける。"}, "layer": "本文", "summary": "漢人の郭衡に匈奴の地図を持たせ、西河太守に内附を求めた。告げられて誅されかけたが、弟の斬將王が馳せて報せ、八郡の四五万人を集めた。", "participants": [{"role": "使い", "name": "郭衡"}, {"role": "弟", "name": "斬將王"}], "evidence": ["ndb-p04", "ndb-p05"], "links": [{"to": "ndb-e02", "kind": "応答"}, {"to": "ndb-e04", "kind": "経路"}]},
+  {"id": "ndb-e04", "person": "nan-danyu-bi", "kind": "即位", "date_original": "二十四年春", "date_reading": {"era": "建武", "year": 24, "certainty": "文脈", "reason": "南匈奴列傳で、前の文の「二十三年」を受ける。"}, "layer": "本文", "summary": "八部の大人が、祖父の号の呼韓邪單于に立てた。五原の塞で、永く藩となって北虜を防ぐことを願い、光武帝は耿國の議で許した。", "participants": [{"role": "勧めた者", "name": "耿國", "person": "geng-guo"}], "evidence": ["ndb-p06", "ndb-p07"], "links": [{"to": "ndb-e05", "kind": "経路"}]},
+  {"id": "ndb-e05", "person": "nan-danyu-bi", "kind": "帰属", "date_original": "二十六年", "date_reading": {"era": "建武", "year": 26, "certainty": "文脈", "reason": "南匈奴列傳で、前の文の「二十三年」を受ける。"}, "layer": "本文", "summary": "使者の段郴に「伏して詔を受けよ」と言われ、しばらく左右を見てから伏して臣と称した。訳に「立ったばかりで左右に恥ずかしい。衆の中で屈ませないでほしい」と言わせた。骨都侯らはみな泣いた。詔して雲中に入らせ、のちに西河の美稷に移した。", "participants": [{"role": "相手", "name": "叚郴"}], "evidence": ["ndb-p08", "ndb-p09"]},
+  {"id": "ndb-e06", "person": "nan-danyu-bi", "kind": "褒賞", "date_reading": {"era": "建武", "year": 26, "certainty": "文脈", "reason": "南匈奴列傳で、前の文の「二十六年」を受ける。"}, "layer": "本文", "summary": "冠帯、黄金の璽、車馬、錦繡、河東の米二万五千斛、牛羊三万六千頭を賜った。年の終わりに侍子を送り替えるのが常となった。", "evidence": ["ndb-p10", "ndb-p11"]},
+  {"id": "ndb-e07", "person": "nan-danyu-bi", "kind": "死", "date_reading": {"era": "中元", "year": 1, "certainty": "文脈", "reason": "後の文に「莫中元元年立」とある。"}, "layer": "本文", "summary": "立って九年で薨じた。段郴が兵を率いて弔い、弟の莫が立った。", "participants": [{"role": "弟", "name": "莫"}], "evidence": ["ndb-p12"]}
+ ],
+ "surveys": [
+  {"person": "nan-danyu-bi", "topic": "孝廉", "status": "該当なし", "note": "南匈奴列傳の比の記事を読み終えた。南單于で、漢の推薦の経路に乗らない。"}
+ ]
+}

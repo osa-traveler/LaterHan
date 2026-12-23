@@ -1,0 +1,39 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "117", "juan_common": "87", "biography": "西羌"},
+ "passages": [
+  {"id": "mit-p01", "layer": "本文", "quote": "迷吾子迷唐及其種人向塞號哭與燒何當煎當闐等相結以子女及金銀聘納諸種解仇交質將五千人寇隴西塞"},
+  {"id": "mit-p02", "layer": "本文", "quote": "以張掖太守鄧訓代為校尉稍以賞賂離間之由是諸種少解"},
+  {"id": "mit-p03", "layer": "本文", "quote": "鄧訓遣兵擊迷唐迷唐去大小榆谷徙居頗巖谷"},
+  {"id": "mit-p04", "layer": "本文", "quote": "尚見前人累征不克欲以文徳服之乃遣譯使招呼迷唐使還居大小榆谷"},
+  {"id": "mit-p05", "layer": "本文", "quote": "迷唐既還遣祖母卑缺詣尚尚自送至塞下為設祖道令譯田汜等五人䕶送至廬落迷唐因而反叛遂與諸種共生屠裂汜等以血盟詛復寇金城塞"},
+  {"id": "mit-p06", "layer": "本文", "quote": "友以迷唐難用徳懐終於叛亂乃遣譯使搆離諸種誘以財貨由是解散友乃遣兵出塞攻迷唐於大小榆谷獲首虜八百餘人收麥數萬斛遂夾逢留大河築城塢作大航造河橋欲度兵擊迷唐迷唐乃率部落逺依賜支河曲"},
+  {"id": "mit-p07", "layer": "本文", "quote": "友乃遣兵出塞攻迷唐於大小榆谷獲首虜八百餘人收麥數萬斛遂夾逢留大河築城塢作大航造河橋欲度兵擊迷唐迷唐乃率部落逺依賜支河曲"},
+  {"id": "mit-p08", "layer": "本文", "quote": "衆羌復悉與相應合歩騎三萬人擊破隴西兵殺大夏長"},
+  {"id": "mit-p09", "layer": "本文", "quote": "尚等追至髙山迷唐窮迫率其精强大戰盱斬虜千餘人得牛馬羊萬餘頭迷唐引去漢兵死傷亦多不能復追"},
+  {"id": "mit-p10", "layer": "本文", "quote": "譚乃設購賞諸種頗來内附迷唐恐乃請降信譚遂受降罷兵遣迷唐詣闕其餘種人不滿二千飢窘不立入居金城"},
+  {"id": "mit-p11", "layer": "本文", "quote": "和帝令迷唐將其種人還大小榆谷迷唐以為漢作河橋兵來無常故地不可復居辭以種人飢餓不肯遠出"},
+  {"id": "mit-p12", "layer": "本文", "quote": "促使出塞種人更懐猜驚十二年遂復背叛乃脇將湟中諸胡寇鈔而去"},
+  {"id": "mit-p13", "layer": "本文", "quote": "初累姐種附漢迷唐怨之遂擊殺其酋豪由是與諸種為讎黨援益疎"},
+  {"id": "mit-p14", "layer": "本文", "quote": "唯侯覇兵陷陳斬首四百餘級羌衆折傷種人瓦解降者六千餘口分徙漢陽安定隴西迷唐遂弱其種衆不滿千人逺踰賜支河首依發羌居"},
+  {"id": "mit-p15", "layer": "本文", "quote": "迷唐失衆病死有一子來降戸不滿數"},
+  {"id": "mit-p16", "layer": "本文", "quote": "迷吾子迷唐及其種人"}
+ ],
+ "events": [
+  {"id": "mit-e01", "person": "mitang", "kind": "起兵", "date_reading": {"era": "章和", "year": 1, "certainty": "文脈", "reason": "西羌傳で、前の文の「章和元年」を受ける。"}, "layer": "本文", "summary": "父の迷吾が毒酒で殺されると、種人と塞に向かって号泣し、子女と金銀で諸種と結び、仇を解いて質を交わし、五千人で隴西の塞を寇した。", "participants": [{"role": "父", "name": "迷吾", "person": "miwu"}], "evidence": ["mit-p01"], "links": [{"to": "miw-e06", "kind": "応答"}]},
+  {"id": "mit-e02", "person": "mitang", "kind": "敗北", "date_reading": {"era": "永元", "year": 1, "certainty": "文脈", "reason": "前の文に「永元元年」とある。"}, "layer": "本文", "summary": "校尉となった鄧訓が賞と賂で諸種を離し、兵を遣ったので、大小榆谷を去って頗巖谷に移った。", "participants": [{"role": "敵", "name": "鄧訓", "person": "deng-xun"}], "evidence": ["mit-p02", "mit-p03"]},
+  {"id": "mit-e03", "person": "mitang", "kind": "侮辱", "date_reading": {"era": "永元", "year": 4, "certainty": "文脈", "reason": "前の文に「和帝永元四年」とある。"}, "layer": "本文", "summary": "聶尚が文徳で服させようと招き還し、祖母の卑缺を塞下まで送らせた。迷唐は反き、送って来た訳の田汜らを諸種とともに裂いて、血で盟った。", "participants": [{"role": "招いた者", "name": "尚"}, {"role": "殺された者", "name": "田汜"}], "evidence": ["mit-p04", "mit-p05"], "links": [{"to": "mit-e02", "kind": "応答"}]},
+  {"id": "mit-e04", "person": "mitang", "kind": "敗北", "date_reading": {"era": "永元", "year": 5, "certainty": "文脈", "reason": "西羌傳で、前の文の「五年」を受ける。"}, "layer": "本文", "summary": "貫友が諸種を財貨で離し、大小榆谷を攻めて麦数万斛を収め、逢留大河に橋を造ったので、賜支河曲に遠く去った。", "participants": [{"role": "敵", "name": "友"}], "evidence": ["mit-p07"], "links": [{"to": "mit-e03", "kind": "応答"}]},
+  {"id": "mit-e05", "person": "mitang", "kind": "戦功", "date_reading": {"era": "永元", "year": 9, "certainty": "文脈", "reason": "「八年」の「明年」。"}, "layer": "本文", "summary": "三万人で隴西の兵を破り、大夏の長を殺した。劉尚と趙代の三万人と髙山で大いに戦い、引いた。漢兵の死傷も多く、追えなかった。", "participants": [{"role": "敵", "name": "尚"}], "evidence": ["mit-p08", "mit-p09"]},
+  {"id": "mit-e06", "person": "mitang", "kind": "帰属", "date_reading": {"era": "永元", "year": 10, "certainty": "文脈", "reason": "「明年」が二度続く。"}, "layer": "本文", "summary": "耿譚が諸種に賞を懸けると、恐れて降り、闕に詣った。余りの種人は二千に満たず、飢えて金城に入った。", "participants": [{"role": "相手", "name": "譚"}], "evidence": ["mit-p10"]},
+  {"id": "mit-e07", "person": "mitang", "kind": "起兵", "date_original": "十二年", "date_reading": {"era": "永元", "year": 12, "certainty": "文脈", "reason": "引用に「十二年」とあり、永元の並びにある。"}, "layer": "本文", "summary": "和帝が大小榆谷に還らせようとすると、「漢が河橋を作り、兵がいつでも来る。故地には居られない」と断った。急かされてまた背き、湟中の胡を脅かして去った。", "participants": [{"role": "相手", "name": "和帝", "person": "he-di"}], "evidence": ["mit-p11", "mit-p12"]},
+  {"id": "mit-e08", "person": "mitang", "kind": "敗北", "date_reading": {"era": "永元", "year": 13, "certainty": "文脈", "reason": "「十二年」の「明年」。"}, "layer": "本文", "summary": "怨んで累姐種の酋豪を殺し、諸種を敵に回した。允川で侯覇に敗れて六千余口が降り、千人に満たず、賜支河首を越えて發羌に依った。", "participants": [{"role": "敗った者", "name": "侯覇"}], "evidence": ["mit-p13", "mit-p14"], "links": [{"to": "mit-e07", "kind": "応答"}]},
+  {"id": "mit-e09", "person": "mitang", "kind": "死", "layer": "本文", "summary": "衆を失って病で死んだ。一人の子が来て降ったが、戸は数十に満たなかった。", "evidence": ["mit-p15"]}
+ ],
+ "notes": [
+  {"id": "mit-q01", "kind": "考察", "person": "mitang", "persons": ["miwu", "zhang-yu-qiang", "deng-xun"], "title": "毒酒が残したもの", "detail": "父の迷吾は降ろうとして毒酒で殺され、子の迷唐は十三年ほど戦い続けた。鄧訓の伝は、同じときに、羌の子を養って恩で信を得た校尉を書く。一つの騙し討ちが、降ることを信じられなくした例として読める。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["mit-e01", "mit-e03", "mit-e07", "miw-e06"], "evidence": ["mit-p16"]}
+ ],
+ "surveys": [
+  {"person": "mitang", "topic": "孝廉", "status": "該当なし", "note": "西羌傳の迷唐の記事を読み終えた。燒當羌の豪で、漢の推薦の経路に乗らない。"}
+ ]
+}

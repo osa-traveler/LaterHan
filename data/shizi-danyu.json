@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "119", "juan_common": "89", "biography": null},
+ "passages": [
+  {"id": "szd-p01", "layer": "本文", "quote": "單于適之子師子立亭獨尸逐侯鞮單于師子"},
+  {"id": "szd-p02", "layer": "本文", "quote": "左谷蠡王師子素勇𭶑多知前單于宣及屯屠何皆愛其氣決故數遣將兵出塞掩擊北庭還受賞賜天子亦加殊異是以國中盡敬師子而不附安國"},
+  {"id": "szd-p03", "layer": "本文", "quote": "於是遣左谷蠡王師子等將左右部八千騎出雞鹿塞"},
+  {"id": "szd-p04", "layer": "本文", "quote": "夜圍北單于大驚率精兵千餘人合戰單于被創墯馬復上將輕騎數十遁走僅而免脱得其玉璽獲閼氏及男女五人"},
+  {"id": "szd-p05", "layer": "本文", "quote": "安國因是委計降者與同謀議安國既立為單于師子以次轉為左賢王覺單于與新降者有謀乃别居五原界單于每龍㑹議事師子輒稱病不往"},
+  {"id": "szd-p06", "layer": "本文", "quote": "安國夜聞漢軍至大驚棄帳而去因舉兵及將新降者欲誅師子師子先知乃悉將盧落入曼柏城安國追到城下門閉不得入"},
+  {"id": "szd-p07", "layer": "本文", "quote": "師子立亭獨尸逐侯鞮單于師子永元六年立降胡五六百人夜襲師子安集掾王恬將衛䕶士與戰破之於是新降胡遂相驚動十五部二十餘萬人皆反畔脅立前單于屯屠何子右薁鞬日逐王逢侯為單于"},
+  {"id": "szd-p08", "layer": "本文", "quote": "時南單于及中郎將杜崇屯牧師城逢侯將萬餘騎攻圍之未下"},
+  {"id": "szd-p09", "layer": "本文", "quote": "單于師子立四年薨單于長之子檀立"}
+ ],
+ "events": [
+  {"id": "szd-e01", "person": "shizi-danyu", "kind": "出自", "layer": "本文", "summary": "單于の適の子。勇んで黠く、知が多かった。前の單于の宣と屯屠何が気決を愛して、しばしば塞を出て北庭を襲わせた。天子も特に扱い、国中がみな敬って、安國に付かなかった。", "participants": [{"role": "父", "name": "單于適"}], "evidence": ["szd-p01", "szd-p02"]},
+  {"id": "szd-e02", "person": "shizi-danyu", "kind": "戦功", "date_reading": {"era": "永元", "year": 2, "certainty": "文脈", "reason": "前の文に「二年春」とあり、永元の並びにある。"}, "layer": "本文", "summary": "二手に分かれて北單于を夜に囲み、北單于は傷ついて馬から墜ち、数十騎で逃げた。玉璽と閼氏を得た。", "participants": [{"role": "敵", "name": "北單于", "person": "xiongnu"}], "evidence": ["szd-p03", "szd-p04"]},
+  {"id": "szd-e03", "person": "shizi-danyu", "kind": "危難", "date_reading": {"era": "永元", "year": 6, "certainty": "文脈", "reason": "引用のあいだに「六年春」とあり、前の文に「永元五年」とある。"}, "layer": "本文", "summary": "單于の安國が、師子に掠められて怨む降人と謀った。師子は病と称して龍会に行かず、皇甫稜が守った。安國が兵を挙げると、廬落をあげて曼柏城に入り、門を閉じた。", "evidence": ["szd-p05", "szd-p06"], "participants": [{"role": "敵", "name": "安國"}], "links": [{"to": "szd-e04", "kind": "経路"}]},
+  {"id": "szd-e04", "person": "shizi-danyu", "kind": "即位", "date_original": "永元六年", "date_reading": {"era": "永元", "year": 6, "certainty": "文脈", "reason": "引用に「永元六年」とある。"}, "layer": "本文", "summary": "安國が殺されて立った。降胡の五六百人が夜に襲い、十五部二十余万人が反いて、逢侯を單于とした。逢侯は牧師城を囲んだが下せなかった。", "participants": [{"role": "敵", "name": "逢侯"}], "evidence": ["szd-p07", "szd-p08"]},
+  {"id": "szd-e05", "person": "shizi-danyu", "kind": "死", "date_reading": {"era": "永元", "year": 10, "certainty": "文脈", "reason": "後の文に「檀永元十年立」とある。"}, "layer": "本文", "summary": "立って四年で薨じ、單于長の子の檀が立った。", "evidence": ["szd-p09"]}
+ ],
+ "surveys": [
+  {"person": "shizi-danyu", "topic": "孝廉", "status": "該当なし", "note": "南匈奴列傳の師子の記事を読み終えた。南單于で、漢の推薦の経路に乗らない。"}
+ ]
+}

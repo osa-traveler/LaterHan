@@ -1,0 +1,14 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "116", "juan_common": "86", "biography": "西南夷"},
+ "passages": [
+  {"id": "bmd-p01", "layer": "本文", "quote": "氐人勇戇抵冒貪貨死利居於河池一名仇池方百頃四面斗絶數為邊寇郡縣討之則依固自守"},
+  {"id": "bmd-p02", "layer": "本文", "quote": "建武初氐人悉附隴蜀及隗囂滅其酋豪乃背公孫述降漢隴西太守馬援上復其王侯君長賜以印綬"},
+  {"id": "bmd-p03", "layer": "本文", "quote": "後囂族人隗茂反殺武都太守氐人大豪齊鍾留為種類所敬信威服諸豪與郡丞孔奮擊茂破斬之"}
+ ],
+ "events": [
+  {"id": "bmd-e01", "person": "baima-di", "kind": "風俗", "layer": "本文", "summary": "仇池と言う、方百頃で四面の切り立つ地に居り、勇ましく、財を貪り利に死ぬ。討たれれば険に拠って守った。", "evidence": ["bmd-p01"]},
+  {"id": "bmd-e02", "person": "baima-di", "kind": "内属", "layer": "本文", "summary": "隗囂が滅ぶと公孫述に背いて漢に降り、馬援が上言して王侯君長を復し、印綬を与えた。", "participants": [{"role": "救済者", "name": "馬援", "person": "ma-yuan"}], "evidence": ["bmd-p02"]},
+  {"id": "bmd-e03", "person": "baima-di", "kind": "征討", "layer": "本文", "summary": "隗囂の族人の隗茂が武都太守を殺した。種類の敬う大豪の齊鍾留が、郡丞の孔奮と撃って隗茂を斬った。", "note": "孔奮の伝では、妻子を捕えられた孔奮が、ひるまず攻めて子を失う。", "participants": [{"role": "殺された者", "name": "隗茂"}, {"role": "共同者", "name": "孔奮", "person": "kong-fen"}], "evidence": ["bmd-p03"]}
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "117", "juan_common": "87", "biography": "西羌"},
+ "passages": [
+  {"id": "miw-p01", "layer": "本文", "quote": "滇吾子東吾立以父降漢乃入居塞内謹愿自守而諸弟迷吾等數為寇盗"},
+  {"id": "miw-p02", "layer": "本文", "quote": "二年夏迷吾遂與諸衆聚兵欲叛出塞金城太守郝崇追之戰於荔谷崇兵大敗崇輕騎得脱死者二千餘人"},
+  {"id": "miw-p03", "layer": "本文", "quote": "迷吾又與封養種豪布橋等五萬餘人共寇隴西漢陽於是遣行車騎將軍馬防長水校尉耿恭副討破之於是臨洮索西迷吾等悉降"},
+  {"id": "miw-p04", "layer": "本文", "quote": "生得號吾將詣郡號吾曰獨殺我無損於羌誠得生歸必悉罷兵不復犯塞隴西太守張紆權宜放遣羌即為解散各歸故地"},
+  {"id": "miw-p05", "layer": "本文", "quote": "𫝊育不欲失信伐之乃募人鬬諸羌胡羌胡不肯遂復叛出塞更依迷吾"},
+  {"id": "miw-p06", "layer": "本文", "quote": "育軍獨進迷吾聞之徙廬落去育選精騎三千窮追之夜至建威南三兠谷去虜數里須旦擊之不設備迷吾乃伏兵三百人夜突育營營中驚壊散走育下馬手戰殺十餘人而死死者八百八十人"},
+  {"id": "miw-p07", "layer": "本文", "quote": "張紆遣從事司馬防將千餘騎及金城兵㑹戰於木乘谷"},
+  {"id": "miw-p08", "layer": "本文", "quote": "迷吾兵敗走因譯使欲降紆納之遂將衆人詣臨羌縣紆設兵大㑹施毒酒中羌飲醉紆因自擊伏兵起誅殺酋豪八百餘人斬迷吾等五人頭以祭育冢"}
+ ],
+ "events": [
+  {"id": "miw-e01", "person": "miwu", "kind": "出自", "layer": "本文", "summary": "燒當羌の滇吾の子。兄の東吾が漢に降って塞の内でつつしんで暮らす一方、弟たちとしばしば寇した。", "participants": [{"role": "父", "name": "滇吾"}, {"role": "兄", "name": "東吾"}], "evidence": ["miw-p01"]},
+  {"id": "miw-e02", "person": "miwu", "kind": "戦功", "date_original": "二年夏", "date_reading": {"era": "建初", "year": 2, "certainty": "文脈", "reason": "西羌傳で、前の文の「建初元年」を受ける。"}, "layer": "本文", "summary": "金城太守の郝崇を荔谷で破り、二千余人を殺した。", "participants": [{"role": "敵", "name": "郝崇"}], "evidence": ["miw-p02"]},
+  {"id": "miw-e03", "person": "miwu", "kind": "敗北", "date_reading": {"era": "建初", "year": 2, "certainty": "文脈", "reason": "西羌傳で、前の文の「二年夏」を受ける。"}, "layer": "本文", "summary": "封養種の布橋らと五万余人で隴西と漢陽を寇し、馬防と耿恭に破られて降った。", "participants": [{"role": "敗った者", "name": "馬防", "person": "ma-fang"}, {"role": "敗った者", "name": "耿恭", "person": "geng-gong"}, {"role": "共同者", "name": "布橋"}], "evidence": ["miw-p03"]},
+  {"id": "miw-e04", "person": "miwu", "kind": "事績", "date_reading": {"era": "元和", "year": 3, "certainty": "文脈", "reason": "前の文に「元和三年」とある。"}, "layer": "本文", "summary": "弟の號吾が捕えられ、「わたしを殺しても羌に損は無い。生きて帰れば、みな兵を罷める」と言った。張紆が放すと、約のとおり解散した。", "participants": [{"role": "弟", "name": "號吾"}, {"role": "逃がした者", "name": "張紆", "person": "zhang-yu-qiang"}], "evidence": ["miw-p04"]},
+  {"id": "miw-e05", "person": "miwu", "kind": "戦功", "date_reading": {"era": "章和", "year": 1, "certainty": "文脈", "reason": "引用のあいだの文に「章和元年」とある。"}, "layer": "本文", "summary": "校尉の傅育が、約を破って諸羌を闘わせようとしたので、また叛いた。追って来た傅育を三兠谷で夜襲し、殺した。", "participants": [{"role": "殺された者", "name": "育"}], "evidence": ["miw-p05", "miw-p06"], "links": [{"to": "miw-e04", "kind": "応答"}]},
+  {"id": "miw-e06", "person": "miwu", "kind": "死", "date_reading": {"era": "章和", "year": 1, "certainty": "文脈", "reason": "西羌傳で、前の文の「章和元年」を受ける。"}, "layer": "本文", "summary": "木乘谷で敗れ、降ることを願った。張紆は納れて会を設け、酒に毒を入れ、酔った酋豪八百余人を殺した。迷吾ら五人の頭で傅育の冢を祭った。", "participants": [{"role": "殺した者", "name": "張紆", "person": "zhang-yu-qiang"}], "evidence": ["miw-p07", "miw-p08"], "links": [{"to": "miw-e05", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "miwu", "topic": "孝廉", "status": "該当なし", "note": "西羌傳の迷吾の記事を読み終えた。燒當羌の豪で、漢の推薦の経路に乗らない。"}
+ ]
+}

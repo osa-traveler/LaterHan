@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "117", "juan_common": "87", "biography": "西羌"},
+ "passages": [
+  {"id": "xlq-p01", "layer": "本文", "quote": "十年先零豪與諸種相結復寇金城隴西遣中郎將來歙等擊之大破"},
+  {"id": "xlq-p02", "layer": "本文", "quote": "十一年夏先零種復寇臨洮隴西太守馬援破降之後悉歸服徙置天水隴西扶風三郡"},
+  {"id": "xlq-p03", "layer": "本文", "quote": "先零别種滇零與鍾羌諸種大為寇掠斷隴道"},
+  {"id": "xlq-p04", "layer": "本文", "quote": "鈞等獨進攻拔丁奚城大克獲杜季貢率衆偽逃鈞令光恢包等收羌禾稼光等違鈞節度散兵深入羌乃設伏要擊之鈞在城中怒而不救光並没死者三千餘人"},
+  {"id": "xlq-p05", "layer": "本文", "quote": "尚臨行懐令虞詡説尚"},
+  {"id": "xlq-p06", "layer": "本文", "quote": "莫如罷諸郡兵各令出錢數千二十人共市一馬如此可捨甲胄馳輕兵以萬騎之衆逐數千之虜追尾掩截其道自窮便人利事大功立矣尚大喜"},
+  {"id": "xlq-p07", "layer": "本文", "quote": "四年春尚遣當闐種羌榆鬼等五人刺殺杜季貢封榆鬼為破羌侯"},
+  {"id": "xlq-p08", "layer": "本文", "quote": "任尚復募効功種號封刺殺零昌封號封為羌王"},
+  {"id": "xlq-p09", "layer": "本文", "quote": "五年鄧遵募上部全無種羌雕何等刺殺狼莫賜雕何為羌侯"},
+  {"id": "xlq-p10", "layer": "本文", "quote": "中平元年北地降羌先零種因黄巾大亂乃與漢中羌義從胡北宫伯玉等反寇隴右事已具董卓傳"}
+ ],
+ "events": [
+  {"id": "xlq-e01", "person": "xianling", "kind": "侵攻", "date_original": "十年", "date_reading": {"era": "建武", "year": 10, "certainty": "文脈", "reason": "西羌傳で、前の文の「建武九年」を受ける。"}, "layer": "本文", "summary": "諸種と結んで金城と隴西を寇し、來歙に破られた。翌年、臨洮を寇して馬援に降り、天水・隴西・扶風に徙された。", "participants": [{"role": "敗った者", "name": "來歙", "person": "lai-xi"}, {"role": "敗った者", "name": "馬援", "person": "ma-yuan"}], "evidence": ["xlq-p01", "xlq-p02"]},
+  {"id": "xlq-e02", "person": "xianling", "kind": "侵攻", "date_reading": {"era": "永初", "year": 1, "certainty": "文脈", "reason": "前の文に「安帝永初元年」とある。"}, "layer": "本文", "summary": "別の種の滇零が鍾羌の諸種と大いに寇し、隴道を断った。滇零は天子を称した。くわしくは滇零の履歴。", "participants": [{"role": "従った相手", "name": "滇零", "person": "dianling"}], "evidence": ["xlq-p03"]},
+  {"id": "xlq-e03", "person": "xianling", "kind": "征討", "date_reading": {"era": "元初", "year": 2, "certainty": "文脈", "reason": "西羌傳で、前の文の「元初元年」を受ける。"}, "layer": "本文", "summary": "零昌の代に、杜季貢と狼莫が軍を率いて丁奚城で漢の三千余人を殺した。任尚は、虞詡に説かれて歩兵を馬に換え、軽騎で追った。", "participants": [{"role": "配下", "name": "杜季貢"}, {"role": "討った者", "name": "尚", "person": "ren-shang", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}, {"role": "勧めた者", "name": "虞詡", "person": "yu-xu"}], "evidence": ["xlq-p04", "xlq-p05", "xlq-p06"]},
+  {"id": "xlq-e04", "person": "xianling", "kind": "征討", "date_original": "五年", "date_reading": {"era": "元初", "year": 5, "certainty": "文脈", "reason": "西羌傳で、前の文の「元初元年」を受ける。"}, "layer": "本文", "summary": "任尚が當闐種の榆鬼に杜季貢を、效功種の號封に零昌を刺殺させた。鄧遵は全無種の雕何に狼莫を刺殺させた。", "participants": [{"role": "殺された者", "name": "杜季貢"}, {"role": "殺された者", "name": "零昌"}, {"role": "殺された者", "name": "狼莫"}, {"role": "殺した者", "name": "任尚", "person": "ren-shang"}, {"role": "殺した者", "name": "鄧遵", "person": "deng-zun"}], "evidence": ["xlq-p07", "xlq-p08", "xlq-p09"], "links": [{"to": "xlq-e03", "kind": "応答"}]},
+  {"id": "xlq-e05", "person": "xianling", "kind": "侵攻", "date_original": "中平元年", "layer": "本文", "summary": "黄巾の乱に因って、北宮伯玉らとともに反き、隴右を寇した。くわしくは董卓の伝にあると書く。", "participants": [{"role": "共同者", "name": "北宫伯玉"}], "evidence": ["xlq-p10"]}
+ ]
+}

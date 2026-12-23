@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "117", "juan_common": "87", "biography": "西羌"},
+ "passages": [
+  {"id": "sdg-p01", "layer": "本文", "quote": "從爰劒種五世至研研最豪健自後以研為種號"},
+  {"id": "sdg-p02", "layer": "本文", "quote": "自燒當至滇良世居河北大允谷種小人貧而先零卑湳並皆强富數侵犯之滇良父子積見陵易憤怒而素有恩信於種中於是集㑹附落及諸雜種乃從大榆入掩擊先零卑湳大破之殺三千人掠取財畜奪居其地大榆中由是始强"},
+  {"id": "sdg-p03", "layer": "本文", "quote": "二年秋燒當羌滇吾與弟滇岸率歩騎五千寇隴西塞劉盱遣兵於枹䍐擊之不能克又戰於允街爲羌所敗殺五百餘人於是守塞諸羌皆復相率為寇"},
+  {"id": "sdg-p04", "layer": "本文", "quote": "鴻及隴西長史田颯皆没"},
+  {"id": "sdg-p05", "layer": "本文", "quote": "永平元年復遣中郎將竇固捕虜將軍馬武等擊滇吾於西邯大破之事已具武等傳滇吾逺引去餘悉散降徙七千口置三輔"},
+  {"id": "sdg-p06", "layer": "本文", "quote": "滇岸遂詣林降林為下吏所欺謬奏上滇岸以為大豪承制封為歸義侯加號漢大都尉"},
+  {"id": "sdg-p07", "layer": "本文", "quote": "明年滇吾復降林復奏其第一豪與俱詣闕獻見帝怪一種兩豪疑其非實以事詰林林辭窘乃偽對曰滇岸即滇吾隴西語不正耳帝窮驗知之怒而免林官㑹凉州刺史又奏林臧罪遂下獄死"},
+  {"id": "sdg-p08", "layer": "本文", "quote": "肅宗建初元年安夷縣吏略妻卑湳種羌婦吏為其夫所殺安夷長宗延追之出塞種人恐見誅遂共殺延而與勒姐及吾良二種相結為寇"},
+  {"id": "sdg-p09", "layer": "本文", "quote": "迷吾遂與諸衆聚兵欲叛出塞金城太守郝崇追之戰於荔谷崇兵大敗崇輕騎得脱死者二千餘人於是諸種及屬國盧水胡悉與相應"},
+  {"id": "sdg-p10", "layer": "本文", "quote": "於是遣行車騎將軍馬防長水校尉耿恭副討破之於是臨洮索西迷吾等悉降防乃築索西城徙隴西南部都尉戍之"},
+  {"id": "sdg-p11", "layer": "本文", "quote": "諸種少解東吾子東號立"},
+  {"id": "sdg-p12", "layer": "本文", "quote": "東號子麻奴立初隨父降居安定"},
+  {"id": "sdg-p13", "layer": "本文", "quote": "忍良等以麻奴兄弟本燒當世嫡而賢撫恤不至常有怨心秋遂相結共脅將諸種歩騎三千人寇湟中攻金城諸縣"},
+  {"id": "sdg-p14", "layer": "本文", "quote": "詣漢陽太守耿种降"},
+  {"id": "sdg-p15", "layer": "本文", "quote": "明年冬燒當種那離等三千餘騎寇金城塞馬賢將兵赴擊斬首四百餘級"},
+  {"id": "sdg-p16", "layer": "本文", "quote": "四年馬賢將湟中義從兵及羌胡萬餘騎掩擊那離等斬之獲首虜千二百餘級"},
+  {"id": "sdg-p17", "layer": "本文", "quote": "靈帝建寧三年燒當羌奉使貢獻"}
+ ],
+ "events": [
+  {"id": "sdg-e01", "person": "shaodang", "kind": "起源", "layer": "本文", "summary": "爰劒から五世の研が豪健で研種と号し、十三世の燒當がまた豪健で、その子孫が燒當を種の号とした。", "evidence": ["sdg-p01"]},
+  {"id": "sdg-e02", "person": "shaodang", "kind": "侵攻", "layer": "本文", "summary": "滇良は、強く富んだ先零と卑湳に侵され続けたが、恩と信で附落を集め、大榆から入って襲い、三千人を殺して地を奪った。ここから強くなった。", "participants": [{"role": "敵", "name": "先零", "person": "xianling"}], "evidence": ["sdg-p02"]},
+  {"id": "sdg-e03", "person": "shaodang", "kind": "侵攻", "date_original": "二年秋", "date_reading": {"era": "中元", "year": 2, "certainty": "文脈", "reason": "西羌傳で、前の文の「中元元年」を受ける。"}, "layer": "本文", "summary": "滇吾が弟の滇岸と隴西の塞を寇し、守塞の諸羌がみな応じた。謁者の張鴻と田颯が死んだ。", "participants": [{"role": "殺された者", "name": "鴻"}, {"role": "殺された者", "name": "田颯"}], "evidence": ["sdg-p03", "sdg-p04"]},
+  {"id": "sdg-e04", "person": "shaodang", "kind": "征討", "date_original": "永平元年", "layer": "本文", "summary": "竇固と馬武が西邯で滇吾を大いに破り、散り降った七千口を三輔に徙した。", "participants": [{"role": "討った者", "name": "竇固", "person": "dou-gu"}, {"role": "討った者", "name": "馬武", "person": "ma-wu"}], "evidence": ["sdg-p05"], "links": [{"to": "sdg-e03", "kind": "応答"}]},
+  {"id": "sdg-e05", "person": "shaodang", "kind": "内属", "date_reading": {"era": "永平", "year": 2, "certainty": "文脈", "reason": "「永平元年」の「明年」。"}, "layer": "本文", "summary": "䕶羌校尉の竇林が、滇岸を大豪として降し、翌年に滇吾も第一の豪として連れて見えた。明帝が一種に二人の豪を怪しむと、「滇岸は滇吾のこと、隴西の訛り」と偽った。竇林は免じられ、獄で死んだ。", "participants": [{"role": "招いた者", "name": "林"}, {"role": "詰った者", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["sdg-p06", "sdg-p07"]},
+  {"id": "sdg-e06", "person": "shaodang", "kind": "侵攻", "date_reading": {"era": "建初", "year": 2, "certainty": "文脈", "reason": "引用のあいだの文に「二年夏」とある。"}, "layer": "本文", "summary": "安夷縣の吏が卑湳種の婦を奪って夫に殺され、追った縣の長も殺された。乱が広がり、迷吾が郝崇を荔谷で破って二千余人を殺すと、諸種と盧水胡がみな応じた。", "participants": [{"role": "配下", "name": "迷吾", "person": "miwu"}, {"role": "敵", "name": "郝崇"}], "evidence": ["sdg-p08", "sdg-p09"]},
+  {"id": "sdg-e07", "person": "shaodang", "kind": "征討", "date_reading": {"era": "建初", "year": 2, "certainty": "文脈", "reason": "西羌傳で、前の文の「二年夏」を受ける。"}, "layer": "本文", "summary": "馬防と耿恭が迷吾らを破って降し、索西城を築いた。", "note": "馬防の伝は、この討伐を建初二年に置く。", "participants": [{"role": "討った者", "name": "馬防", "person": "ma-fang"}, {"role": "討った者", "name": "耿恭", "person": "geng-gong"}], "evidence": ["sdg-p10"], "links": [{"to": "sdg-e06", "kind": "応答"}]},
+  {"id": "sdg-e08", "person": "shaodang", "kind": "内紛", "date_reading": {"era": "延光", "year": 1, "certainty": "文脈", "reason": "引用のあいだの文に「延光元年春」とある。"}, "layer": "本文", "summary": "東吾の子の東號が立ち、漢に降って安定に居た。その子の麻奴は、永初の乱で塞を出、のちに馬賢を怨んで湟中を寇し、敗れて漢陽太守の耿种に降った。", "evidence": ["sdg-p11", "sdg-p12", "sdg-p13", "sdg-p14"]},
+  {"id": "sdg-e09", "person": "shaodang", "kind": "侵攻", "date_original": "四年", "date_reading": {"era": "永和", "year": 4, "certainty": "文脈", "reason": "西羌傳で、前の文の「永和元年」を受ける。"}, "layer": "本文", "summary": "那離らが金城の塞を寇し、馬賢が掩撃して斬り、千二百余級を得た。", "participants": [{"role": "殺された者", "name": "那離"}, {"role": "討った者", "name": "馬賢", "person": "ma-xian"}], "evidence": ["sdg-p15", "sdg-p16"]},
+  {"id": "sdg-e10", "person": "shaodang", "kind": "朝貢", "date_original": "建寧三年", "date_reading": {"era": "建寜", "year": 3, "certainty": "文脈", "reason": "引用に「靈帝建寧三年」とある。"}, "layer": "本文", "summary": "使いを奉じて貢を献じた。", "evidence": ["sdg-p17"]}
+ ]
+}

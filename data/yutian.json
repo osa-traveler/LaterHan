@@ -1,0 +1,16 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "yutian-p01", "layer": "本文", "quote": "建武末莎車王賢强盛攻并于寘徙其王俞林為驪歸王"},
+  {"id": "yutian-p02", "layer": "本文", "quote": "明帝永平中于寘將休莫霸反莎車自立為于寘王休莫霸死兄子廣徳立後遂滅莎車其國轉盛從精絶西北至疏勒十三國皆服從而鄯善王亦始强盛自是南道自葱嶺以東唯此二國為大"},
+  {"id": "yutian-p03", "layer": "本文", "quote": "敬貪立功名且受成國之説前到于寘設供具請建而隂圖之或以敬謀告建建不信曰我無罪王長史何為欲殺我旦日建從官屬數十人詣敬坐定建起行酒"},
+  {"id": "yutian-p04", "layer": "本文", "quote": "前斬建于寘侯將輸僰等遂㑹兵攻敬敬持建頭上樓宣告曰天子使我誅建耳于寘侯將遂焚營舍燒殺吏士上樓斬敬懸首於市"},
+  {"id": "yutian-p05", "layer": "本文", "quote": "馬逹聞之欲將諸郡兵出塞擊于寘桓帝不聽徵逹還而以宋亮代為敦煌太守亮到開募于寘令自斬輸僰時輸僰死已經月乃斷死人頭送敦煌而不言其狀亮後知其詐而竟不能出兵于寘恃此遂驕"}
+ ],
+ "events": [
+  {"id": "yutian-e01", "person": "yutian", "kind": "侵攻", "layer": "本文", "summary": "莎車に併されていたが、将の休莫霸が反いて王となり、兄の子の廣徳が莎車を滅ぼした。精絶から疏勒まで十三国が服し、鄯善とともに南道の大国となった。", "participants": [{"role": "敵", "name": "莎車", "person": "suoju"}, {"role": "立てられた者", "name": "廣徳", "person": "guangde-yt"}], "evidence": ["yutian-p01", "yutian-p02"]},
+  {"id": "yutian-e02", "person": "yutian", "kind": "内紛", "date_reading": {"era": "元嘉", "year": 2, "certainty": "文脈", "reason": "「元嘉元年」の「明年」。"}, "layer": "本文", "summary": "拘彌王の成國に「王の建の罪で殺せば服する」と説かれた長史の王敬が、酒席で建を斬った。于寘の侯将の輸僰らが攻め、王敬を斬って市に懸けた。", "note": "西域傳の始めは「元嘉二年、長史王敬が于寘に沒した」と書く。", "participants": [{"role": "殺された者", "name": "建"}, {"role": "殺した者", "name": "敬"}, {"role": "勧めた者", "name": "成國"}], "evidence": ["yutian-p03", "yutian-p04"]},
+  {"id": "yutian-e03", "person": "yutian", "kind": "交渉", "date_reading": {"era": "元嘉", "year": 2, "certainty": "文脈", "reason": "西域傳で、前の文の「明年」を受ける。"}, "layer": "本文", "summary": "敦煌太守の馬達が討とうとしたが、桓帝は許さなかった。代わった宋亮が輸僰を斬るよう募ると、于寘は、もう死んでいた輸僰の頭を切って送り、黙っていた。于寘はこれから驕った。", "participants": [{"role": "断った者", "name": "桓帝", "person": "huan-di"}, {"role": "相手", "name": "宋亮"}], "evidence": ["yutian-p05"], "links": [{"to": "yutian-e02", "kind": "応答"}]}
+ ]
+}

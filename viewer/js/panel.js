@@ -96,8 +96,9 @@ export function createPanel(el, { data, store, yearMode }) {
       p.names.length > 0 && h("p", { class: "names" }, p.names.map((n) => `${n.name}（${n.kind}）`).join("、")),
       p.note && h("p", null, p.note),
       h("p", { class: "meta" }, "年の分かる記録　", h("b", null, p.span ? (p.span.first === p.span.last ? `${p.span.first}年` : `${p.span.first}〜${p.span.last}年`) : "無い")),
-      h("p", { class: "meta" }, "没年　", p.span?.death ? [h("b", null, `${p.span.death.year}年`), `（${p.span.death.event}）`] : "年の分かる記事が無い"),
-      !p.surveyed && h("p", { class: "meta" }, "この人の伝は、まだ調べていない。")));
+      p.sort !== "人物" && h("p", null, h("span", { class: "tag" }, p.sort)),
+      p.sort === "人物" && h("p", { class: "meta" }, "没年　", p.span?.death ? [h("b", null, `${p.span.death.year}年`), `（${p.span.death.event}）`] : "年の分かる記事が無い"),
+      p.sort === "人物" && !p.surveyed && h("p", { class: "meta" }, "この人の伝は、まだ調べていない。")));
 
   // 本貫。生まれた場所とは限らない。父祖の記事によるときは、たどった人を出す
   const originBox = (id) => {
@@ -128,7 +129,7 @@ export function createPanel(el, { data, store, yearMode }) {
     const tabs = [["events", "記録"], ["ties", `つながり ${partners(state).length}`], ["year", "この年"]];
     const content = { events: eventsTab, ties: tiesTab, year: yearTab }[state.tab](state);
     el.replaceChildren(...[
-      pairing ? h("h2", null, p.name) : [profile(p), originBox(p.id)],   // 二人の間を見るときは、根拠に場所をゆずる
+      pairing ? h("h2", null, p.name) : [profile(p), p.sort === "人物" && originBox(p.id)],   // 二人の間を見るときは、根拠に場所をゆずる
       h("div", { class: "segment", role: "tablist" }, tabs.map(([id, title]) =>
         h("button", { type: "button", role: "tab", "aria-selected": String(state.tab === id), onclick: () => store.set({ tab: id }) }, title))),
       content,

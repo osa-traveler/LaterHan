@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "dqin-p01", "layer": "本文", "quote": "有四百餘城小國役屬者數十以石為城郭列置郵亭皆堊塈之"},
+  {"id": "dqin-p02", "layer": "本文", "quote": "其王日游一宫聽事五日而後徧常使一人持囊隨王車人有言事者即以書投囊中王至宫發省理其枉直"},
+  {"id": "dqin-p03", "layer": "本文", "quote": "其王無有常人皆簡立賢者國中災異及風雨不時輙廢而更立受放者甘黜不怨"},
+  {"id": "dqin-p04", "layer": "本文", "quote": "其人民皆長大平正有類中國故謂之大秦"},
+  {"id": "dqin-p05", "layer": "本文", "quote": "刺金縷繡織成金縷𦋺雜色綾作黄金塗火浣布"},
+  {"id": "dqin-p06", "layer": "本文", "quote": "合㑹諸香煎其汁以為蘇合凡外國諸珍異皆出焉以金銀為錢銀錢十當金錢一"},
+  {"id": "dqin-p07", "layer": "本文", "quote": "與安息天竺交市於海中利有十倍其人質直市無二價"},
+  {"id": "dqin-p08", "layer": "本文", "quote": "其王常欲通使於漢而安息欲以漢繒綵與之交市故遮閡不得自逹"},
+  {"id": "dqin-p09", "layer": "本文", "quote": "至桓帝延熹九年大秦王安敦遣使自日南徼外獻象牙犀角瑇瑁始乃一通焉其所表貢並無珍異疑傳者過焉"},
+  {"id": "dqin-p10", "layer": "本文", "quote": "大秦王安敦遣使"}
+ ],
+ "events": [
+  {"id": "dqin-e01", "person": "daqin", "kind": "風俗", "layer": "本文", "summary": "四百余の石の城と、白く塗った郵亭がある。王は日に一宮ずつ五宮をめぐり、人に袋を持たせ、訴えの書を投げ入れさせて裁く。", "evidence": ["dqin-p01", "dqin-p02"]},
+  {"id": "dqin-e02", "person": "daqin", "kind": "風俗", "layer": "本文", "summary": "王は定まった人でなく賢者を立て、災異や風雨の不順があれば廃して替える。放たれた者も怨まない。", "evidence": ["dqin-p03"]},
+  {"id": "dqin-e03", "person": "daqin", "kind": "風俗", "layer": "本文", "summary": "人は長大で平正、中国に似るので大秦と言う。金縷の繡、火浣布、蘇合などの珍しい物が多く、銀錢十が金錢一に当たる。", "evidence": ["dqin-p04", "dqin-p05", "dqin-p06"]},
+  {"id": "dqin-e04", "person": "daqin", "kind": "交渉", "layer": "本文", "summary": "安息・天竺と海で交易して利は十倍。漢に使いを通じたかったが、安息が漢の繒綵の商いのために遮った。", "participants": [{"role": "妨害者", "name": "安息", "person": "anxi"}, {"role": "相手", "name": "天竺", "person": "tianzhu"}], "evidence": ["dqin-p07", "dqin-p08"]},
+  {"id": "dqin-e05", "person": "daqin", "kind": "朝貢", "date_original": "延熹九年", "date_reading": {"era": "延熹", "year": 9, "certainty": "文脈", "reason": "引用に「桓帝延熹九年」とある。"}, "layer": "本文", "summary": "王の安敦が使いを送り、日南の徼外から象牙・犀角・瑇瑁を献じた。はじめて一度通じた。珍しい物が無いので、伝えた者の過ちかと疑う。", "participants": [{"role": "贈った者", "name": "安敦"}, {"role": "会った帝", "name": "桓帝", "person": "huan-di"}], "evidence": ["dqin-p09"], "links": [{"to": "dqin-e04", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "dqin-q01", "kind": "考察", "person": "daqin", "title": "「安敦」はだれか", "detail": "延熹九年は西暦166年。ローマではマルクス・アウレリウス・アントニヌスの代に当たり、「安敦」をアントニヌスの音とみる説が広く知られる。献じた物が南の海の産であることから、正式の使いでなく商人とみる説もある。どちらも伝の中には無い。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "説の出典を、研究書で確かめる。", "date": "2026-12-23", "events": ["dqin-e05", "ail-e08"], "evidence": ["dqin-p10"]}
+ ]
+}

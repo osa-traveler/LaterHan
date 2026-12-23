@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "6", "juan_common": "6", "biography": null},
+ "passages": [
+  {"id": "zhd-p01", "layer": "本文", "quote": "孝質皇帝諱纘肅宗𤣥孫曽祖父千乘貞王伉祖父樂安夷王寵父勃海孝王鴻母陳夫人"},
+  {"id": "zhd-p02", "layer": "本文", "quote": "冲帝不豫大將軍梁冀徴帝到洛陽都亭及冲帝崩皇太后與冀定策禁中丙辰使冀持節以王青葢車迎帝入南宮丁巳封為建平侯其日即皇帝位年八歳"},
+  {"id": "zhd-p03", "layer": "本文", "quote": "丙辰詔曰孝殤皇帝雖不永休祚而即位踰年君臣禮成孝安皇帝承襲統業而前世遂令恭陵在康陵之上先後相踰失其次序非所以奉宗廟之重垂無窮之制昔定公追正順祀春秋善之其令恭陵次康陵憲陵次恭陵以序親秩為萬世法"},
+  {"id": "zhd-p04", "layer": "本文", "quote": "九江都尉滕撫討馬勉范容周生大破斬之"},
+  {"id": "zhd-p05", "layer": "本文", "quote": "滕撫率諸將擊孟等大破斬之"},
+  {"id": "zhd-p06", "layer": "本文", "quote": "二月庚辰詔曰九江廣陵二郡數離寇害殘夷最甚生者失其資業死者委尸原野昔之為政一物不得其所若已為之况我元元嬰此困毒方春戒節賑濟之戹掩骼埋胔之時其調比郡見榖出稟窮弱收𦵏枯骸務加埋卹以稱朕意"},
+  {"id": "zhd-p07", "layer": "本文", "quote": "閏月甲申大將軍梁冀潛行鴆弑帝崩於玉堂前殿年九歳"},
+  {"id": "zhd-p08", "layer": "本文", "quote": "丁亥太尉李固免戊子司徒胡廣為太尉司空趙戒為司徒與梁冀參錄尚書事"}
+ ],
+ "events": [
+  {"id": "zhd-e01", "person": "zhi-di", "kind": "出自", "layer": "本文", "summary": "諱は纘。章帝の玄孫。曾祖父は千乘貞王の伉、祖父は樂安夷王の寵、父は勃海孝王の鴻、母は陳夫人。", "participants": [{"role": "母", "name": "陳夫人"}], "evidence": ["zhd-p01"]},
+  {"id": "zhd-e02", "person": "zhi-di", "kind": "即位", "date_original": "丁巳", "date_reading": {"era": "永嘉", "year": 1, "certainty": "文脈", "reason": "質帝紀の並びで「永嘉」の元年の下にある。"}, "layer": "本文", "summary": "冲帝が病むと、梁冀が洛陽の都亭に徴した。冲帝が崩じ、皇太后と冀が禁中で策を定め、迎えて建平侯に封じ、その日に即位させた。八歳。", "participants": [{"role": "立てた者", "name": "梁冀", "person": "liang-ji"}, {"role": "立てた者", "name": "皇太后", "person": "liang-taihou", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["zhd-p02"]},
+  {"id": "zhd-e03", "person": "zhi-di", "kind": "詔命", "date_original": "丙辰", "date_reading": {"era": "永嘉", "year": 1, "certainty": "文脈", "reason": "質帝紀の並びで「永嘉」の元年の下にある。"}, "layer": "本文", "summary": "殤帝の陵が安帝の陵の下に置かれていたのを、君臣の順を失うとして、上に改めた。", "evidence": ["zhd-p03"]},
+  {"id": "zhd-e04", "person": "zhi-di", "kind": "戦功", "date_reading": {"era": "永嘉", "year": 1, "certainty": "文脈", "reason": "質帝紀の並びで「永嘉」の元年の下にある。"}, "layer": "本文", "summary": "滕撫が馬勉・范容・周生を斬り、張嬰と華孟を破った。", "participants": [{"role": "配下", "name": "滕撫", "person": "teng-fu"}], "evidence": ["zhd-p04", "zhd-p05"]},
+  {"id": "zhd-e05", "person": "zhi-di", "kind": "詔命", "date_original": "二月庚辰", "date_reading": {"era": "本初", "year": 1, "certainty": "文脈", "reason": "質帝紀の並びで「本初」の元年の下にある。"}, "layer": "本文", "summary": "九江と廣陵で死者が野に捨てられているとして、「昔の政は、一つの物が所を得なければ自分のせいのようにした」と言い、骸を収めて埋めさせた。", "evidence": ["zhd-p06"]},
+  {"id": "zhd-e06", "person": "zhi-di", "kind": "死", "date_original": "閏月甲申", "date_reading": {"era": "本初", "year": 1, "certainty": "文脈", "reason": "質帝紀の並びで「本初」の元年の下にある。"}, "layer": "本文", "summary": "大將軍の梁冀がひそかに鴆を進め、玉堂前殿で崩じた。九歳。", "participants": [{"role": "殺した者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["zhd-p07"], "links": [{"to": "zhd-e02", "kind": "応答"}]},
+  {"id": "zhd-e07", "person": "zhi-di", "kind": "事件", "date_original": "丁亥", "date_reading": {"era": "本初", "year": 1, "certainty": "文脈", "reason": "質帝紀の並びで「本初」の元年の下にある。"}, "layer": "本文", "summary": "三日後に、太尉の李固が免じられ、胡廣が太尉となって、梁冀と尚書の事を録した。", "participants": [{"role": "免じられた者", "name": "李固", "person": "li-gu"}, {"role": "用いられた者", "name": "胡廣", "person": "hu-guang"}, {"role": "用いられた者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["zhd-p08"]}
+ ],
+ "surveys": [
+  {"person": "zhi-di", "topic": "孝廉", "status": "該当なし", "note": "質帝紀（巻6）を読み終えた。帝で、推薦を受ける側の経路に乗らない。詔は、幼い帝の名で出たもので、本人の考えとは読めない。"}
+ ]
+}

@@ -161,7 +161,7 @@ def load_records(con, records: dict, volumes: Dict[str, Volume], default_review:
     for p in records.get("persons", []):
         if _protected(con, "persons", p["id"], review_of(p), report):
             continue
-        _upsert(con, "persons", {"id": p["id"], "name": p["name"], "note": p.get("note"), "review": review_of(p)})
+        _upsert(con, "persons", {"id": p["id"], "name": p["name"], "sort": p.get("sort", "人物"), "note": p.get("note"), "review": review_of(p)})
         con.execute("DELETE FROM person_names WHERE person_id = ?", (p["id"],))
         for n in p.get("names", []):
             _upsert(con, "person_names", {"person_id": p["id"], "name": n["name"], "kind": n["kind"]})

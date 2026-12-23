@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "dyz-p01", "layer": "本文", "quote": "初月氐為匈奴所滅遂遷於大夏分其國為休密䨇靡貴霜肹頓都密凡五部翖侯後百餘嵗貴霜翖侯丘就郤攻滅四翖侯自立為王國號貴霜王侵安息取髙附地又滅濮逹𦋺賔悉有其國"},
+  {"id": "dyz-p02", "layer": "本文", "quote": "子閻膏珍代為王復滅天竺置將一人監領之月氐自此之後⟦SKchar:2683⟧為富盛諸國稱之皆曰貴霜王漢本其故號言大月氐云"},
+  {"id": "dyz-a01", "layer": "本文", "juan": "77", "juan_common": "47", "biography": "班超傳（子勇）", "quote": "月氐遣其副王謝將兵七萬攻超"},
+  {"id": "dyz-a02", "layer": "本文", "juan": "77", "juan_common": "47", "biography": "班超傳（子勇）", "quote": "遣使請罪願得生歸"}
+ ],
+ "events": [
+  {"id": "dyz-e01", "person": "dayuezhi", "kind": "起源", "layer": "本文", "summary": "匈奴に滅ぼされて大夏に遷り、五部の翕侯に分けた。百余年のち、貴霜翕侯の丘就郤が四翕侯を滅ぼして王となり、安息を侵し、高附と濮達・罽賓を取った。", "evidence": ["dyz-p01"]},
+  {"id": "dyz-e02", "person": "dayuezhi", "kind": "侵攻", "layer": "本文", "summary": "子の閻膏珍が天竺を滅ぼし、将を置いて治めさせた。もっとも富み盛んで、諸国は貴霜王と呼ぶが、漢はもとの号で大月氐と言う。", "participants": [{"role": "敵", "name": "天竺", "person": "tianzhu"}], "evidence": ["dyz-p02"]},
+  {"id": "dyz-e03", "person": "dayuezhi", "kind": "征討", "layer": "本文", "summary": "七万の兵で班超を攻めて、糧が尽きて罪を謝し、還った。", "note": "班超の伝による。公主を求めて拒まれたことを怨んだと書く。", "participants": [{"role": "敵", "name": "超", "person": "ban-chao", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["dyz-a01", "dyz-a02"]}
+ ]
+}

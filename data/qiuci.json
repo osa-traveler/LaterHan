@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "qci-p01", "layer": "本文", "quote": "其冬賢復攻殺龜兹王遂兼其國"},
+  {"id": "qci-p02", "layer": "本文", "quote": "數嵗龜兹國人共殺則羅駟鞬而遣使匈奴更請立王匈奴立龜兹貴人身毒為龜兹王龜兹由是屬匈奴"},
+  {"id": "qci-p03", "layer": "本文", "quote": "明帝永平十六年龜兹王建攻殺疏勒王"},
+  {"id": "qci-p04", "layer": "本文", "quote": "焉耆龜兹攻没都䕶陳睦悉覆其衆"},
+  {"id": "qci-p05", "layer": "本文", "quote": "三年班超遂定西域因以超為都䕶居龜兹"},
+  {"id": "qci-p06", "layer": "本文", "quote": "於是龜兹疏勒于寘莎車等十七國皆來服從"}
+ ],
+ "events": [
+  {"id": "qci-e01", "person": "qiuci", "kind": "征討", "layer": "本文", "summary": "莎車の賢に王を殺され、賢の子の則羅が立てられた。国人は則羅を殺し、匈奴に王を請い、貴人の身毒が立って匈奴に属した。", "participants": [{"role": "敵", "name": "賢", "person": "xian-suoju", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}, {"role": "殺された者", "name": "則羅"}, {"role": "従った相手", "name": "匈奴", "person": "xiongnu"}], "evidence": ["qci-p01", "qci-p02"], "links": [{"to": "qci-e02", "kind": "経路"}]},
+  {"id": "qci-e02", "person": "qiuci", "kind": "侵攻", "date_original": "永平十六年", "date_reading": {"era": "永平", "year": 16, "certainty": "文脈", "reason": "引用に「明帝永平十六年」とある。"}, "layer": "本文", "summary": "匈奴をたのんで疏勒王を殺し、焉耆とともに都䕶の陳睦を攻め沒した。", "participants": [{"role": "敵", "name": "疏勒", "person": "shule"}, {"role": "殺された者", "name": "陳睦"}, {"role": "共同者", "name": "焉耆", "person": "yanqi"}], "evidence": ["qci-p03", "qci-p04"]},
+  {"id": "qci-e03", "person": "qiuci", "kind": "内属", "date_original": "三年", "date_reading": {"era": "永元", "year": 3, "certainty": "文脈", "reason": "西域傳で、前の文の「和帝永元元年」を受ける。"}, "layer": "本文", "summary": "班超が西域を定め、都䕶の居所となった。安帝のとき絶え、班勇が焉耆を降すと、また服した。", "participants": [{"role": "相手", "name": "班超", "person": "ban-chao"}], "evidence": ["qci-p05", "qci-p06"]}
+ ]
+}

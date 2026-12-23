@@ -27,6 +27,7 @@ CREATE TABLE IF NOT EXISTS source_pages (
 CREATE TABLE IF NOT EXISTS persons (
     id     TEXT PRIMARY KEY,     -- 王朝をまたいで変えない番号
     name   TEXT NOT NULL,        -- 底本の表記
+    sort   TEXT NOT NULL DEFAULT '人物' CHECK (sort IN ('人物', '国・部族')), -- 国・部族は、伝の主になるので同じ表に置く。人の数には入れない
     note   TEXT,
     review TEXT NOT NULL
 );

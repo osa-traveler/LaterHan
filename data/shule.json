@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "sle-p01", "layer": "本文", "quote": "明帝永平十六年龜兹王建攻殺疏勒王成自以龜兹左侯兠題為疏勒王冬漢遣軍司馬班超刼縳兠題而立成之兄子忠為疏勒王忠後反畔超擊斬之"},
+  {"id": "sle-p02", "layer": "本文", "quote": "安帝元初中疏勒王安國以舅臣磐有罪徙於月氏月氏王親愛之"},
+  {"id": "sle-p03", "layer": "本文", "quote": "月氏乃遣兵送還疏勒國人素敬愛臣磐又畏憚月氏即共奪遺腹印綬迎臣磐立為王更以遺腹為磐槀城侯"},
+  {"id": "sle-p04", "layer": "本文", "quote": "順帝永建二年臣磐遣使奉獻帝拜臣磐為漢大都尉兄子臣勲為守國司馬"},
+  {"id": "sle-p05", "layer": "本文", "quote": "五年臣磐遣侍子與大宛莎車使俱詣闕貢獻陽嘉二年臣磐復獻師子封牛"},
+  {"id": "sle-p06", "layer": "本文", "quote": "至靈帝建寧元年疏勒王與漢大都尉於獵中為其季父和得所射殺和得自立為王"},
+  {"id": "sle-p07", "layer": "本文", "quote": "三年凉州刺史孟佗遣從事任渉將敦煌兵五百人與戊己司馬曹寛西域長史張晏將焉耆龜兹車師前後部合三萬餘人討疏勒攻楨中城四十餘日不能下引去其後疏勒王連相殺害朝廷亦不能禁"}
+ ],
+ "events": [
+  {"id": "sle-e01", "person": "shule", "kind": "征討", "date_original": "永平十六年", "date_reading": {"era": "永平", "year": 16, "certainty": "文脈", "reason": "引用に「明帝永平十六年」とある。"}, "layer": "本文", "summary": "龜兹王の建が疏勒王の成を殺し、兠題を王とした。班超が兠題を縛り、成の兄の子の忠を立てた。忠ものちに反いて、班超に斬られた。", "participants": [{"role": "敵", "name": "龜兹", "person": "qiuci"}, {"role": "相手", "name": "班超", "person": "ban-chao"}, {"role": "殺された者", "name": "成"}], "evidence": ["sle-p01"]},
+  {"id": "sle-e02", "person": "shule", "kind": "内紛", "layer": "本文", "summary": "月氏に徙された臣磐が、王の安國の死を聞くと、月氏王に請うて兵に送られて還った。国人は臣磐を敬い月氏を恐れ、立てたばかりの遺腹の印綬を奪って臣磐を王とした。", "participants": [{"role": "立てられた者", "name": "臣磐"}, {"role": "共同者", "name": "月氏", "person": "dayuezhi"}], "evidence": ["sle-p02", "sle-p03"], "links": [{"to": "sle-e03", "kind": "経路"}]},
+  {"id": "sle-e03", "person": "shule", "kind": "朝貢", "date_original": "永建二年", "date_reading": {"era": "永建", "year": 2, "certainty": "文脈", "reason": "引用に「順帝永建二年」とある。"}, "layer": "本文", "summary": "臣磐が使いを奉じ、順帝が漢大都尉とした。のち侍子を送り、獅子と封牛を献じた。", "participants": [{"role": "贈った者", "name": "臣磐"}, {"role": "会った帝", "name": "順帝", "person": "shun-di"}], "evidence": ["sle-p04", "sle-p05"]},
+  {"id": "sle-e04", "person": "shule", "kind": "征討", "date_original": "三年", "date_reading": {"era": "建寜", "year": 3, "certainty": "文脈", "reason": "西域傳で、前の文の「靈帝建寧元年」を受ける。"}, "layer": "本文", "summary": "王が猟の中で季父の和得に射殺された。孟佗の遣った三万余人が楨中城を四十余日攻めたが下せなかった。それから王が続けて殺し合い、朝廷も禁じられなかった。", "note": "曹全碑などに別の伝え方があるとされる。底本に無いので確かめていない。", "participants": [{"role": "殺した者", "name": "和得"}, {"role": "命じた者", "name": "孟佗", "person": "meng-tuo"}], "evidence": ["sle-p06", "sle-p07"]}
+ ]
+}

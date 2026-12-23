@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "cshi-p01", "layer": "本文", "quote": "車師前王居交河城河水分流繞城故號交河"},
+  {"id": "cshi-p02", "layer": "本文", "quote": "後王居務塗谷"},
+  {"id": "cshi-p03", "layer": "本文", "quote": "前後部及東且彌卑陸蒲類移支是為車師六國北與匈奴接"},
+  {"id": "cshi-p04", "layer": "本文", "quote": "建武二十一年與鄯善焉耆遣子入侍光武遣還之乃附屬匈奴明帝永平十六年漢取伊吾盧通西域車師始復内屬匈奴遣兵擊之復降北虜"},
+  {"id": "cshi-p05", "layer": "本文", "quote": "八年戊己校尉索頵欲廢後部王涿鞮立破虜侯細致涿鞮忿前王尉卑大賣已因反擊尉卑大獲其妻子"},
+  {"id": "cshi-p06", "layer": "本文", "quote": "明年漢遣將兵長史王林發凉州六郡兵及羌虜胡二萬餘人以討涿鞮獲首虜千餘人涿鞮入北匈奴漢軍追擊斬之立涿鞮弟農竒為王"},
+  {"id": "cshi-p07", "layer": "本文", "quote": "至永寧元年後王軍就及母沙麻反畔殺後部司馬及敦煌行事至安帝延光四年長史班勇擊軍就大破斬之"},
+  {"id": "cshi-p08", "layer": "本文", "quote": "勇於是上立加特奴為後王"},
+  {"id": "cshi-p09", "layer": "本文", "quote": "陽嘉三年夏車師後部司馬率加特奴等千五百人掩擊北匈奴於閶吾陸谷壊其廬落斬數百級獲單于母季母及婦女數百人"},
+  {"id": "cshi-p10", "layer": "本文", "quote": "四年春北匈奴呼衍王率兵侵後部帝以車師六國接近北虜為西域蔽扞乃令敦煌太守發諸國兵及玉門關候伊吾司馬合六千三百騎救之掩擊北虜於勒山漢軍不利"},
+  {"id": "cshi-p11", "layer": "本文", "quote": "永興元年車師後部王阿羅多與戊部候嚴皓不相得遂忿戾反畔攻圍漢屯田且固城"},
+  {"id": "cshi-p12", "layer": "本文", "quote": "後阿羅多復從匈奴中還與卑君爭國頗收其國人戊校尉閻詳慮其招引北虜將亂西域乃開信告示許復為王阿羅多乃詣詳降於是收奪所賜卑君印綬更立阿羅多為王仍將卑君還敦煌以後部人三百帳别屬役之食其税"}
+ ],
+ "events": [
+  {"id": "cshi-e01", "person": "cheshi", "kind": "風俗", "layer": "本文", "summary": "前王の居る交河城は、河が分かれて城をめぐる。後王は務塗谷に居る。車師六国と呼ばれ、北は匈奴に接する。", "evidence": ["cshi-p01", "cshi-p02", "cshi-p03"]},
+  {"id": "cshi-e02", "person": "cheshi", "kind": "交渉", "layer": "本文", "summary": "子を入侍させたが光武帝が還したので、匈奴に付いた。明帝が伊吾盧を取るとまた内属し、匈奴に撃たれてまた北に降った。", "participants": [{"role": "断った者", "name": "光武", "person": "guangwu-di"}, {"role": "敵", "name": "匈奴", "person": "xiongnu"}], "evidence": ["cshi-p04"]},
+  {"id": "cshi-e03", "person": "cheshi", "kind": "内紛", "date_reading": {"era": "永元", "year": 9, "certainty": "文脈", "reason": "「永元二年」「八年」の「明年」。"}, "layer": "本文", "summary": "戊己校尉の索頵が後王の涿鞮を廃そうとした。涿鞮は前王の尉卑大に売られたと怒って攻めた。漢は王林の二万余人で討ち、涿鞮を斬って弟の農奇を立てた。", "participants": [{"role": "殺された者", "name": "涿鞮"}, {"role": "討った者", "name": "王林"}], "evidence": ["cshi-p05", "cshi-p06"]},
+  {"id": "cshi-e04", "person": "cheshi", "kind": "侵攻", "date_original": "延光四年", "date_reading": {"era": "延光", "year": 4, "certainty": "文脈", "reason": "引用に「安帝延光四年」とある。"}, "layer": "本文", "summary": "後王の軍就が反いて後部司馬らを殺し、班勇に斬られた。班勇は加特奴を後王に立てた。", "participants": [{"role": "殺された者", "name": "軍就"}, {"role": "討った者", "name": "班勇", "person": "ban-yong"}, {"role": "立てられた者", "name": "加特奴"}], "evidence": ["cshi-p07", "cshi-p08"]},
+  {"id": "cshi-e05", "person": "cheshi", "kind": "征討", "date_original": "陽嘉三年夏", "date_reading": {"era": "陽嘉", "year": 3, "certainty": "文脈", "reason": "引用に「陽嘉三年」とある。"}, "layer": "本文", "summary": "後部司馬と加特奴が閶吾陸谷で北匈奴を襲い、単于の母を捕えた。呼衍王が後部を攻め、漢の六千余騎が救ったが利が無かった。", "participants": [{"role": "敵", "name": "北匈奴", "person": "xiongnu"}, {"role": "配下", "name": "加特奴"}], "evidence": ["cshi-p09", "cshi-p10"]},
+  {"id": "cshi-e06", "person": "cheshi", "kind": "内紛", "date_original": "永興元年", "layer": "本文", "summary": "後部王の阿羅多が、戊部候の嚴皓と合わず背いて匈奴に逃げた。卑君が立てられたが、戻って国を争った。閻詳は匈奴を招くのを恐れて阿羅多を王に戻し、卑君には三百帳の税を与えた。", "participants": [{"role": "従った者", "name": "阿羅多"}, {"role": "相手", "name": "閻詳"}], "evidence": ["cshi-p11", "cshi-p12"]}
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "gdy-p01", "layer": "本文", "quote": "休莫霸進圍莎車中流矢死兵乃退于寘國相蘇榆勒等共立休莫霸兄子廣徳為王"},
+  {"id": "gdy-p02", "layer": "本文", "quote": "于寘王廣徳乃將諸國兵三萬人攻莎車"},
+  {"id": "gdy-p03", "layer": "本文", "quote": "廣徳遂執賢而且運等因内于寘兵虜賢妻子而并其國"},
+  {"id": "gdy-p04", "layer": "本文", "quote": "匈奴聞廣徳滅莎車遣五將發焉耆尉黎龜兹十五國兵三萬餘人圍于寘廣徳乞降以其太子為質約嵗給𦋺絮"},
+  {"id": "gdy-a01", "layer": "本文", "juan": "77", "juan_common": "47", "biography": "班超傳（子勇）", "quote": "廣徳素聞超在鄯善誅滅虜使大惶恐即攻殺匈奴使者而降超"}
+ ],
+ "events": [
+  {"id": "gdy-e01", "person": "guangde-yt", "kind": "即位", "layer": "本文", "summary": "叔父の休莫霸が莎車を囲んで流れ矢で死ぬと、国相の蘇榆勒らに立てられた。", "participants": [{"role": "立てた者", "name": "蘇榆勒"}], "evidence": ["gdy-p01"]},
+  {"id": "gdy-e02", "person": "guangde-yt", "kind": "戦功", "layer": "本文", "summary": "弱った莎車を攻めて和し、翌年また三万人で攻めて王の賢を捕え、その国を併せた。", "participants": [{"role": "敵", "name": "賢", "person": "xian-suoju", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["gdy-p02", "gdy-p03"], "links": [{"to": "xsj-e09", "kind": "経路"}]},
+  {"id": "gdy-e03", "person": "guangde-yt", "kind": "敗北", "layer": "本文", "summary": "匈奴の五将が十五国の三万余人で于寘を囲み、降って太子を質とし、年ごとに毛織と絮を納める約をした。", "participants": [{"role": "敵", "name": "匈奴", "person": "xiongnu"}], "evidence": ["gdy-p04"], "links": [{"to": "gdy-e02", "kind": "応答"}]},
+  {"id": "gdy-e04", "person": "guangde-yt", "kind": "帰属", "layer": "本文", "summary": "使者の班超が来たとき、匈奴の使者を攻め殺して漢に降った。", "note": "班超の伝による。", "participants": [{"role": "相手", "name": "超", "person": "ban-chao", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["gdy-a01"]}
+ ],
+ "surveys": [
+  {"person": "guangde-yt", "topic": "孝廉", "status": "該当なし", "note": "西域傳の莎車・于寘の項と班超の伝の記事を読み終えた。于寘の王で、漢の推薦の経路に乗らない。"}
+ ]
+}

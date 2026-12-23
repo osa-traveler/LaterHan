@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "sju-p01", "layer": "本文", "quote": "唯莎車王延⟦SKchar:2683⟧强不肯附屬元帝時嘗為侍子長於京師慕樂中國亦復參其典法常勑諸子當世奉漢家不可負也"},
+  {"id": "sju-p02", "layer": "本文", "quote": "子康代立光武初康率傍國拒匈奴擁衛故都䕶吏士妻子千餘口檄書河西問中國動静自陳思慕漢家建武五年河西大將軍竇融乃承制立康為漢莎車建功懐徳王西域大都尉五十五國皆屬焉"},
+  {"id": "sju-p03", "layer": "本文", "quote": "九年康死諡宣成王弟賢代立攻破拘彌西夜國皆殺其王而立其兄康兩子為拘彌西夜王"},
+  {"id": "sju-p04", "layer": "本文", "quote": "冬匈奴復遣兵將賢質子不居徵立為莎車王"},
+  {"id": "sju-p05", "layer": "本文", "quote": "匈奴聞廣徳滅莎車"},
+  {"id": "sju-p06", "layer": "本文", "quote": "章帝元和三年時長史班超發諸國兵擊莎車大破之由是遂降漢"}
+ ],
+ "events": [
+  {"id": "sju-e01", "person": "suoju", "kind": "交渉", "layer": "本文", "summary": "王の延は、元帝のとき侍子として長安で育ち、中国を慕った。匈奴に付かず、諸子に「代々漢家に背くな」と戒めた。", "evidence": ["sju-p01"]},
+  {"id": "sju-e02", "person": "suoju", "kind": "交渉", "date_original": "建武五年", "date_reading": {"era": "建武", "year": 5, "certainty": "文脈", "reason": "引用のあいだに「建武五年」とある。"}, "layer": "本文", "summary": "子の康は傍らの国を率いて匈奴を拒み、もとの都䕶の吏士と妻子千余口を守った。竇融が制を承けて、漢の莎車建功懐徳王・西域大都尉に立てた。", "participants": [{"role": "封じた者", "name": "竇融", "person": "dou-rong"}], "evidence": ["sju-p02"]},
+  {"id": "sju-e03", "person": "suoju", "kind": "侵攻", "date_original": "九年", "date_reading": {"era": "建武", "year": 9, "certainty": "文脈", "reason": "西域傳で、前の文の「建武五年」を受ける。"}, "layer": "本文", "summary": "康の弟の賢が立ち、西域の諸国を従えた。くわしくは賢の履歴。", "participants": [{"role": "従った相手", "name": "賢", "person": "xian-suoju", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["sju-p03"]},
+  {"id": "sju-e04", "person": "suoju", "kind": "征討", "layer": "本文", "summary": "于寘の廣徳に滅ぼされた。匈奴の立てた不居徵を廣徳がまた殺し、弟の齊黎を王とした。", "participants": [{"role": "敵", "name": "廣徳", "person": "guangde-yt"}], "evidence": ["sju-p04", "sju-p05"], "links": [{"to": "sju-e05", "kind": "経路"}]},
+  {"id": "sju-e05", "person": "suoju", "kind": "征討", "date_original": "元和三年", "date_reading": {"era": "元和", "year": 3, "certainty": "文脈", "reason": "引用に「章帝元和三年」とある。"}, "layer": "本文", "summary": "長史の班超が諸国の兵で大いに破り、漢に降った。", "note": "章帝紀は、この戦いを章和元年に置く。", "participants": [{"role": "討った者", "name": "班超", "person": "ban-chao"}], "evidence": ["sju-p06"]}
+ ]
+}

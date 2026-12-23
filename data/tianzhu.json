@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "tzu-p01", "layer": "本文", "quote": "俗與月氐同而卑溼暑熱其國臨大水乘象而戰其人弱於月氐脩浮圖道不殺伐遂以成俗"},
+  {"id": "tzu-p02", "layer": "本文", "quote": "和帝時數遣使貢獻後西域反畔乃絶至桓帝延熹二年四年頻從日南徼外來獻"},
+  {"id": "tzu-p03", "layer": "本文", "quote": "世傳明帝夢見金人長大頂有光明以問羣臣或曰西方有神名曰佛其形長丈六尺而黄金色帝於是遣使天竺問佛道法遂於中國圖畫形像焉"},
+  {"id": "tzu-p04", "layer": "本文", "quote": "楚王英始信其術中國因此頗有奉其道者後桓帝好神數祀浮圖老子百姓稍有奉者後遂轉盛"},
+  {"id": "tzu-p05", "layer": "本文", "quote": "世傳明帝夢見金人"}
+ ],
+ "events": [
+  {"id": "tzu-e01", "person": "tianzhu", "kind": "風俗", "layer": "本文", "summary": "土地は低く湿って暑く、大水に臨み、象に乗って戦う。浮圖の道を修めて殺伐せず、それが俗となった。", "evidence": ["tzu-p01"]},
+  {"id": "tzu-e02", "person": "tianzhu", "kind": "朝貢", "date_original": "延熹二年", "date_reading": {"era": "延熹", "year": 2, "certainty": "文脈", "reason": "引用に「桓帝延熹二年」とある。"}, "layer": "本文", "summary": "和帝のときしばしば貢を献じ、西域が反くと絶えた。桓帝の延熹二年と四年に、日南の徼外から来て献じた。", "participants": [{"role": "会った帝", "name": "桓帝", "person": "huan-di"}], "evidence": ["tzu-p02"]},
+  {"id": "tzu-e03", "person": "tianzhu", "kind": "逸話", "layer": "本文", "summary": "明帝が、頭の上に光のある長大な金人を夢に見て羣臣に問うと、西方に佛という神があると答えた。使いを天竺に送って佛の道法を問い、中国に形像を画いたと、世は伝える。", "participants": [{"role": "相手", "name": "明帝", "person": "ming-di"}], "evidence": ["tzu-p03"], "links": [{"to": "tzu-e04", "kind": "経路"}]},
+  {"id": "tzu-e04", "person": "tianzhu", "kind": "風俗", "layer": "本文", "summary": "楚王の英がはじめてその術を信じ、桓帝が神を好んで浮圖と老子をしばしば祀ると、百姓にも奉じる者が出て、のちに盛んになった。", "participants": [{"role": "相手", "name": "楚王英", "person": "liu-ying-chu"}, {"role": "相手", "name": "桓帝", "person": "huan-di"}], "evidence": ["tzu-p04"]}
+ ],
+ "notes": [
+  {"id": "tzu-q01", "kind": "未解決点", "person": "tianzhu", "persons": ["ming-di", "liu-ying-chu"], "title": "金人の夢は「世に伝える」話", "detail": "伝は「世傳」と断って書き、明帝紀にはこの夢も使いも無い。楚王英の伝には、永平八年の詔に浮屠の語が見え、夢の話とは別に、そのころ信じる者がいたことを示す。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["tzu-e03"], "evidence": ["tzu-p05"]}
+ ]
+}

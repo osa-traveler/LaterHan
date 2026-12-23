@@ -1,0 +1,13 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "118", "juan_common": "88", "biography": "西域"},
+ "passages": [
+  {"id": "jmi-p01", "layer": "本文", "quote": "順帝永建四年于寘王放前殺拘彌王"},
+  {"id": "jmi-p02", "layer": "本文", "quote": "陽嘉元年徐由遣疏勒王臣槃發二萬人擊于寘破之斬首數百級放兵大掠更立興宗人成國為拘彌王而還"},
+  {"id": "jmi-p03", "layer": "本文", "quote": "至靈帝熹平四年于寘王安國攻拘彌大破之殺其王死者甚衆戊己校尉西域長史各發兵輔立拘彌侍子定興為王時人衆裁有千口"}
+ ],
+ "events": [
+  {"id": "jmi-e01", "person": "jumi", "kind": "内紛", "date_original": "陽嘉元年", "date_reading": {"era": "陽嘉", "year": 1, "certainty": "文脈", "reason": "引用に「陽嘉元年」とある。"}, "layer": "本文", "summary": "于寘王の放前が拘彌王の興を殺し、子を王とした。敦煌太守の徐由が疏勒王の臣槃に二万人で于寘を破らせ、宗人の成國を王に立てた。", "participants": [{"role": "敵", "name": "于寘", "person": "yutian"}, {"role": "殺された者", "name": "興"}, {"role": "共同者", "name": "疏勒", "person": "shule"}, {"role": "命じた者", "name": "徐由"}], "evidence": ["jmi-p01", "jmi-p02"]},
+  {"id": "jmi-e02", "person": "jumi", "kind": "征討", "date_original": "熹平四年", "date_reading": {"era": "熹平", "year": 4, "certainty": "文脈", "reason": "引用に「靈帝熹平四年」とある。"}, "layer": "本文", "summary": "于寘王の安國に大いに破られ、王を殺された。戊己校尉と西域長史が、侍子の定興を王に立てた。人は千口だけだった。", "participants": [{"role": "敵", "name": "于寘", "person": "yutian"}, {"role": "立てられた者", "name": "定興"}], "evidence": ["jmi-p03"], "links": [{"to": "jmi-e01", "kind": "応答"}]}
+ ]
+}

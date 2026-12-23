@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "6", "juan_common": "6", "biography": null},
+ "passages": [
+  {"id": "chd-p01", "layer": "本文", "quote": "孝冲皇帝諱炳順帝之子也母曰虞貴人"},
+  {"id": "chd-p02", "layer": "本文", "quote": "建康元年立為皇太子其年八月庚午即皇帝位年二歳尊皇后曰皇太后太后臨朝"},
+  {"id": "chd-p03", "layer": "本文", "quote": "丁丑以太尉趙峻為太傳大司農李固為太尉參錄尚書事"},
+  {"id": "chd-p04", "layer": "本文", "quote": "十一月九江盜賊徐鳳馬勉等稱無上將軍攻燒城邑"},
+  {"id": "chd-p05", "layer": "本文", "quote": "是歳羣盜發憲陵"},
+  {"id": "chd-p06", "layer": "本文", "quote": "永嘉元年春正月戊戌帝崩於玉堂前殿年三歳清河王蒜徵至京師"}
+ ],
+ "events": [
+  {"id": "chd-e01", "person": "chong-di", "kind": "出自", "layer": "本文", "summary": "諱は炳。順帝の子。母は虞貴人。", "participants": [{"role": "父", "name": "順帝", "person": "shun-di"}, {"role": "母", "name": "虞貴人"}], "evidence": ["chd-p01"]},
+  {"id": "chd-e02", "person": "chong-di", "kind": "即位", "date_original": "建康元年", "layer": "本文", "summary": "皇太子に立てられた年の八月に即位した。二歳。皇太后の梁氏が朝に臨んだ。", "participants": [{"role": "臨朝した者", "name": "太后", "person": "liang-taihou", "id_certainty": "文脈", "id_reason": "前後の文の名を受ける。"}], "evidence": ["chd-p02"]},
+  {"id": "chd-e03", "person": "chong-di", "kind": "人選", "date_original": "丁丑", "date_reading": {"era": "建康", "year": 1, "certainty": "文脈", "reason": "冲帝紀の並びで「建康」の元年の下にある。"}, "layer": "本文", "summary": "趙峻を太傅（底本は「太傳」）、李固を太尉とし、ともに尚書の事を録させた。", "participants": [{"role": "用いられた者", "name": "李固", "person": "li-gu"}], "evidence": ["chd-p03"]},
+  {"id": "chd-e04", "person": "chong-di", "kind": "危難", "date_original": "十一月", "date_reading": {"era": "建康", "year": 1, "certainty": "文脈", "reason": "冲帝紀の並びで「建康」の元年の下にある。"}, "layer": "本文", "summary": "九江の徐鳳・馬勉が無上將軍を称して城邑を焼き、羣盗が父の順帝の憲陵を発いた。", "evidence": ["chd-p04", "chd-p05"]},
+  {"id": "chd-e05", "person": "chong-di", "kind": "死", "date_original": "永嘉元年春正月戊戌", "layer": "本文", "summary": "玉堂前殿で崩じた。三歳。清河王の蒜が徴されて京師に至った。", "participants": [{"role": "迎えられた者", "name": "清河王蒜", "person": "liu-suan"}], "evidence": ["chd-p06"]}
+ ],
+ "surveys": [
+  {"person": "chong-di", "topic": "孝廉", "status": "該当なし", "note": "冲帝紀（巻6）を読み終えた。帝で、推薦を受ける側の経路に乗らない。"}
+ ]
+}

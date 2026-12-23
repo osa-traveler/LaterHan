@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "115", "juan_common": "85", "biography": "東夷"},
+ "passages": [
+  {"id": "bmh-p01", "layer": "本文", "quote": "歷年無主有一女子名曰卑彌呼年長不嫁事鬼神道能以妖惑衆於是共立為王"},
+  {"id": "bmh-p02", "layer": "本文", "quote": "侍婢千人少有見者唯有男子一人給飲食傳辭語居處宮室樓觀城柵皆持兵守衞法俗嚴峻"}
+ ],
+ "events": [
+  {"id": "bmh-e01", "person": "beimihu", "kind": "即位", "layer": "本文", "summary": "倭國の大乱のあと、共に立てられて王となった。年は長じても嫁がず、鬼神の道に事え、妖をもって衆を惑わすことができたという。", "evidence": ["bmh-p01"]},
+  {"id": "bmh-e02", "person": "beimihu", "kind": "行状", "layer": "本文", "summary": "侍婢は千人。見えた者は少なく、男子一人だけが飲食を給し言葉を伝えた。宮室や楼観、城柵はみな兵が守り、法は厳しかった。", "evidence": ["bmh-p02"]}
+ ],
+ "surveys": [
+  {"person": "beimihu", "topic": "孝廉", "status": "該当なし", "note": "東夷列傳の倭の項を読み終えた。倭の女王で、漢の推薦の経路に乗らない。"}
+ ]
+}
