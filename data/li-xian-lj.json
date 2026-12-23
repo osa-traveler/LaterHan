@@ -1,0 +1,18 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 42, "juan_common": "12", "biography": "李憲傳"},
+ "passages": [
+  {"id": "lixianlj-p01", "layer": "本文", "quote": "李憲者潁川許昌人也王莽時為廬江屬令"},
+  {"id": "lixianlj-p02", "layer": "本文", "quote": "莽以憲為偏將軍廬江連率擊破州公莽敗憲據郡自守更始元年自稱淮南王"},
+  {"id": "lixianlj-p03", "layer": "本文", "quote": "建武三年遂自立為天子置公卿百官擁九城衆十餘萬"},
+  {"id": "lixianlj-p04", "layer": "本文", "quote": "遣揚武將軍馬成等擊憲圍舒至六年正月抜之憲亡走其軍士帛意追斬憲而降"}
+ ],
+ "events": [
+  {"id": "lixianlj-e01", "person": "li-xian-lj", "kind": "起兵", "office": "廬江屬令・廬江連率", "date_original": "更始元年", "layer": "本文", "summary": "潁川許昌の人。王莽の廬江屬令で、偏將軍・廬江連率として王州公を破り、莽が敗れると郡に拠って淮南王と称した。", "participants": [{"role": "敗れた者", "name": "州公"}], "evidence": ["lixianlj-p01", "lixianlj-p02"], "links": [{"to": "lixianlj-e02", "kind": "経路"}]},
+  {"id": "lixianlj-e02", "person": "li-xian-lj", "kind": "即位", "date_original": "建武三年", "layer": "本文", "summary": "建武三年、天子となり、公卿百官を置いて九城・十余万を擁した。", "evidence": ["lixianlj-p03"], "links": [{"to": "lixianlj-e03", "kind": "作用"}]},
+  {"id": "lixianlj-e03", "person": "li-xian-lj", "kind": "死", "date_original": "六年正月", "date_reading": {"era": "建武", "year": 6, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "馬成に舒を囲まれ、六年正月に陥ちて、逃げる途中に軍士の帛意に斬られた。", "participants": [{"role": "敗った者", "name": "馬成", "person": "ma-cheng"}, {"role": "殺した者", "name": "帛意"}], "evidence": ["lixianlj-p04"]}
+ ],
+ "surveys": [
+  {"person": "li-xian-lj", "topic": "孝廉", "status": "該当なし", "note": "李憲傳を、附の陳衆まで読んだ。自ら帝を称した人。"}
+ ]
+}

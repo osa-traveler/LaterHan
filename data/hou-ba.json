@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 56, "juan_common": "26", "biography": "侯霸傳"},
+ "passages": [
+  {"id": "houba-p01", "layer": "本文", "quote": "侯霸字君房河南密人也"},
+  {"id": "houba-p02", "layer": "本文", "quote": "家累千金不事産業篤志好學師事九江太守房元治榖梁春秋為元都講"},
+  {"id": "houba-p03", "layer": "本文", "quote": "五威司命陳崇舉霸徳行遷随宰"},
+  {"id": "houba-p04", "layer": "本文", "quote": "霸到即案誅豪猾分捕山賊縣中清静"},
+  {"id": "houba-p05", "layer": "本文", "quote": "及王莽之敗霸保固自守卒全一郡"},
+  {"id": "houba-p06", "layer": "本文", "quote": "百姓老弱相携號哭遮使者車或當道而卧皆曰願乞侯君復留朞年"},
+  {"id": "houba-p07", "layer": "本文", "quote": "時無故典朝廷又少舊臣霸明習故事收録遺文條奏前世善政法度有益於時者皆施行之"},
+  {"id": "houba-p08", "layer": "本文", "quote": "明年代伏湛為大司徒封關内侯在位明察守正奉公不回"},
+  {"id": "houba-p09", "layer": "本文", "quote": "十三年霸薨帝深傷惜之親自臨弔"},
+  {"id": "houba-p10", "layer": "本文", "quote": "未及爵命奄然而終嗚呼哀哉於是追封諡霸則鄉哀侯"},
+  {"id": "houba-p11", "layer": "本文", "quote": "臨淮吏人共為立祠四時祭焉"},
+  {"id": "houba-p12", "layer": "本文", "quote": "歆素有重名死非其罪衆多不厭"},
+  {"id": "houba-p13", "layer": "本文", "quote": "自是大臣難居相任"}
+ ],
+ "events": [
+  {"id": "houba-e01", "person": "hou-ba", "kind": "学業", "layer": "本文", "summary": "字は君房。家は千金を累ねたが産業を事とせず、九江太守の房元に穀梁春秋を学び、都講となった。", "participants": [{"role": "師", "name": "房元"}], "evidence": ["houba-p01", "houba-p02"], "links": [{"to": "houba-e02", "kind": "経路"}]},
+  {"id": "houba-e02", "person": "hou-ba", "kind": "推薦", "category": "徳行", "office": "隨宰", "layer": "本文", "count_status": "1件", "summary": "王莽の時に徳行で挙げられて隨宰。亡命者の多い山沢の盗を捕えて県は静かになった。", "participants": [{"role": "推薦者", "name": "陳崇"}], "evidence": ["houba-p03", "houba-p04"], "links": [{"to": "houba-e03", "kind": "経路"}]},
+  {"id": "houba-e03", "person": "hou-ba", "kind": "治績", "office": "淮平大尹", "date_original": "更始元年", "layer": "本文", "summary": "淮平大尹として王莽の敗のあとも一郡を全うした。更始に徴されると、民は車を遮り道に臥して「あと一年」と願った。", "evidence": ["houba-p05", "houba-p06"], "links": [{"to": "houba-e04", "kind": "経路"}]},
+  {"id": "houba-e04", "person": "hou-ba", "kind": "任命", "office": "尚書令・大司徒", "date_original": "建武四年", "date_reading": {"era": "建武", "year": 4, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "建武四年に尚書令。故典も旧臣も乏しいなか、前世の良い法度を条奏して施行した。翌年、伏湛に代わって大司徒。", "participants": [{"role": "前任", "name": "伏湛", "person": "fu-zhan"}], "evidence": ["houba-p07", "houba-p08"]},
+  {"id": "houba-e05", "person": "hou-ba", "kind": "死", "date_original": "十三年", "date_reading": {"era": "建武", "year": 13, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "十三年に死んだ。帝は親しく弔い、功臣の封が済まぬうちは越えられず爵を命じなかったと悔いて、則鄉哀侯と追封した。臨淮は祠を立てた。", "participants": [{"role": "相手", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["houba-p09", "houba-p10", "houba-p11"], "links": [{"to": "houba-e04", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "houba-q01", "kind": "考察", "person": "hou-ba", "persons": ["ouyang-xi", "guangwu-di"], "title": "あとを継いだ大司徒たち", "detail": "後任の韓歆は直言で帝を怒らせて自殺し、歐陽歙・戴渉も獄死した。「大臣は任に居り難くなった」と、霸の伝の終わりに書かれる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["houba-e04", "houba-e05"], "evidence": ["houba-p12", "houba-p13"]}
+ ],
+ "surveys": [
+  {"person": "hou-ba", "topic": "孝廉", "status": "記載なし", "note": "侯霸傳を終わりまで読んだ。太子舍人。王莽の時に徳行で挙げられた。孝廉の記事は無い。"}
+ ]
+}

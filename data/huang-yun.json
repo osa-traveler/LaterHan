@@ -1,0 +1,16 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 98, "juan_common": "68", "biography": "郭太𫝊"},
+ "passages": [
+  {"id": "huangyun-p01", "layer": "本文", "quote": "黄允字子艾濟隂人也以儁才知名林宗見而謂曰卿有絶人之才足成偉噐然恐守道不篤將失之矣"},
+  {"id": "huangyun-p02", "layer": "本文", "quote": "隗欲為從女求姻見允而歎曰得壻如是足矣允聞而黜遣其妻夏后氏"},
+  {"id": "huangyun-p03", "layer": "本文", "quote": "於是大集賔客三百餘人婦中坐攘袂數允隐匿穢惡十五事言畢登車而去允以此廢於世"}
+ ],
+ "events": [
+  {"id": "huangyun-e01", "person": "huang-yun", "kind": "評価", "layer": "本文", "summary": "字は子艾。儁才で名を知られ、林宗に「絶人の才。だが道を守ること篤からず、失うだろう」と言われた。", "participants": [{"role": "評価者", "name": "林宗", "person": "guo-linzong"}], "evidence": ["huangyun-p01"], "links": [{"to": "huangyun-e02", "kind": "経路"}]},
+  {"id": "huangyun-e02", "person": "huang-yun", "kind": "婚姻", "layer": "本文", "summary": "袁隗が「婿がこうなら足る」と嘆じたのを聞いて妻の夏侯氏を出した。妻は賓客三百余人を集め、允の隠した穢悪十五事を数えて車に登って去り、允は世に廃された。", "note": "妻の姓は底本では「夏后」。", "participants": [{"role": "求めた者", "name": "隗", "person": "yuan-wei", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "妻", "name": "夏后氏"}], "evidence": ["huangyun-p02", "huangyun-p03"]}
+ ],
+ "surveys": [
+  {"person": "huang-yun", "topic": "孝廉", "status": "記載なし", "note": "郭太傳の附の黃允の記事を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

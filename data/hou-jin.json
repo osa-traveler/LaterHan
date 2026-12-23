@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110下", "juan_common": "80下", "biography": "侯瑾傳"},
+ "passages": [
+  {"id": "houjin-p01", "layer": "本文", "quote": "侯瑾字子瑜敦煌人也少孤貧依宗人居性篤學恒傭作為資暮還輒㸐柴以讀書常以禮自牧獨處一房如對嚴賔焉"},
+  {"id": "houjin-p02", "layer": "本文", "quote": "州郡累召公車有道徵並稱疾不到"},
+  {"id": "houjin-p03", "layer": "本文", "quote": "作矯世論以譏刺當時而徙入山中覃思著述以莫知於世故作應賔難以自寄又案漢記撰中興以後行事為皇徳傳三十篇行於世"},
+  {"id": "houjin-p04", "layer": "本文", "quote": "西河人敬其才而不敢名之皆稱為侯君云"}
+ ],
+ "events": [
+  {"id": "houjin-e01", "person": "hou-jin", "kind": "境遇", "layer": "本文", "summary": "字は子瑜、敦煌の人。孤で貧しく、雇われて働き、夜は柴を燃やして書を読んだ。一人で居ても厳しい客に対するようだった。", "evidence": ["houjin-p01"]},
+  {"id": "houjin-e02", "person": "hou-jin", "kind": "推薦", "category": "有道", "layer": "本文", "count_status": "1件", "summary": "州郡に召され、公車で有道に徴された。", "evidence": ["houjin-p02"]},
+  {"id": "houjin-e03", "person": "hou-jin", "kind": "辞退", "layer": "本文", "summary": "みな病と称して行かなかった。", "evidence": ["houjin-p02"], "links": [{"to": "houjin-e02", "kind": "応答"}, {"to": "houjin-e04", "kind": "作用"}]},
+  {"id": "houjin-e04", "person": "hou-jin", "kind": "著作", "layer": "本文", "summary": "矯世論で時を刺り、山に入って思いを著述に注いだ。應賔難と、中興以後の皇徳傳三十篇を作った。", "evidence": ["houjin-p03"]},
+  {"id": "houjin-e05", "person": "hou-jin", "kind": "人物評", "layer": "本文", "summary": "西河の人は才を敬い、名を呼ばず「侯君」と称した。", "evidence": ["houjin-p04"]}
+ ],
+ "surveys": [
+  {"person": "hou-jin", "topic": "孝廉", "status": "記載なし", "note": "侯瑾傳を終わりまで読んだ。有道の徴に行かない。孝廉の記事は無い。"}
+ ]
+}

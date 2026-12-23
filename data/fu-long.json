@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 56, "juan_common": "26", "biography": "伏湛傳（子隆）"},
+ "passages": [
+  {"id": "fulong-p01", "layer": "本文", "quote": "隆字伯文少以節操立名仕郡督郵建武二年詣懐宫光武甚親接之"},
+  {"id": "fulong-p02", "layer": "本文", "quote": "拜隆為太中大夫持節使青徐二州招降郡國"},
+  {"id": "fulong-p03", "layer": "本文", "quote": "青徐羣盗得此惶怖獲索賊右師郎等六校即時皆降張歩遣使隨隆詣闕上書獻鰒魚"},
+  {"id": "fulong-p04", "layer": "本文", "quote": "隆招懐綏緝多来降附帝嘉其功比之酈生"},
+  {"id": "fulong-p05", "layer": "本文", "quote": "歩欲留隆與共守二州隆不聽求得反命歩遂執隆而受永封"},
+  {"id": "fulong-p06", "layer": "本文", "quote": "願以時進兵無以臣隆為念"},
+  {"id": "fulong-p07", "layer": "本文", "quote": "召父湛流涕以示之曰隆可謂有蘇武之節恨不且許而遽求還也其後歩遂殺之時人莫不憐哀焉"},
+  {"id": "fulong-p08", "layer": "本文", "quote": "五年張歩平車駕幸北海詔隆中弟咸收隆䘮賜給棺斂"},
+  {"id": "fulong-p09", "layer": "本文", "quote": "詔告琅邪作冢以子瑗為郎中"}
+ ],
+ "events": [
+  {"id": "fulong-e01", "person": "fu-long", "kind": "任命", "office": "督郵・太中大夫", "date_original": "建武二年", "date_reading": {"era": "建武", "year": 2, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "字は伯文。節操で名が立ち、郡の督郵。建武二年に光武に会い、太中大夫として青徐二州を招いた。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["fulong-p01", "fulong-p02"], "links": [{"to": "fulong-e02", "kind": "経路"}]},
+  {"id": "fulong-e02", "person": "fu-long", "kind": "使者", "office": "光禄大夫", "layer": "本文", "summary": "檄を移すと群盗は驚いて降り、張步も使いを付けて鰒魚を献じた。再び遣られて青州の守令を任じ、多くを帰服させ、帝は酈食其に比べた。", "participants": [{"role": "相手", "name": "張歩", "person": "zhang-bu"}, {"role": "評価者", "name": "帝"}], "evidence": ["fulong-p03", "fulong-p04"], "links": [{"to": "fulong-e03", "kind": "作用"}]},
+  {"id": "fulong-e03", "person": "fu-long", "kind": "危難", "layer": "本文", "summary": "劉永も步を齊王に立てた。二州を共に守ろうと留められ、隆は聴かず、執えられた。「臣が困阨にあることを顧みず、時に兵を進めよ」と密かに上書した。", "participants": [{"role": "相手", "name": "歩", "person": "zhang-bu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "永", "person": "liu-yong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fulong-p05", "fulong-p06"]},
+  {"id": "fulong-e04", "person": "fu-long", "kind": "死", "layer": "本文", "summary": "帝は父の湛に奏を示して涙し「蘇武の節がある。しばらく許して還るのを求めなかったのが恨めしい」と言った。のちに步に殺された。", "participants": [{"role": "殺した者", "name": "歩", "person": "zhang-bu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "父", "name": "湛", "person": "fu-zhan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fulong-p07"], "links": [{"to": "fulong-e03", "kind": "応答"}]},
+  {"id": "fulong-e05", "person": "fu-long", "kind": "顕彰", "date_original": "五年", "date_reading": {"era": "建武", "year": 5, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "五年、步が平らぐと、帝は弟の咸に喪を収めさせ、琅邪に冢を作らせ、子の瑗を郎中とした。", "evidence": ["fulong-p08", "fulong-p09"], "links": [{"to": "fulong-e04", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "fu-long", "topic": "孝廉", "status": "記載なし", "note": "伏湛傳の附の伏隆の記事を終わりまで読んだ。郡の督郵。孝廉の記事は無い。"}
+ ]
+}

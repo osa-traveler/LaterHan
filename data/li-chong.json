@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 111, "juan_common": "81", "biography": "李充傳"},
+ "passages": [
+  {"id": "lichong-p01", "layer": "本文", "quote": "李充字大遜陳留人也家貧兄弟六人同食遞衣妻竊謂充曰今貧居如此難以久安妾有私財願思分異"},
+  {"id": "lichong-p02", "layer": "本文", "quote": "此婦人無狀而教充離間母兄罪合遣斥便呵叱其婦逐令出門"},
+  {"id": "lichong-p03", "layer": "本文", "quote": "充後遭母䘮行服墓次有人盜其墓樹者充手自殺之"},
+  {"id": "lichong-p04", "layer": "本文", "quote": "太守魯平請署功曹不就平怒乃援充以捐溝中因讁署縣都亭長不得已起親職役"},
+  {"id": "lichong-p05", "layer": "本文", "quote": "後和帝公車徵不行"},
+  {"id": "lichong-p06", "layer": "本文", "quote": "延平中詔公卿中二千石各舉隱士大儒務取髙行以勸後進特徴充為博士時魯平亦為博士每與集會常歎服焉"},
+  {"id": "lichong-p07", "layer": "本文", "quote": "嘗置酒請充賔客滿堂"},
+  {"id": "lichong-p08", "layer": "本文", "quote": "充乃為陳海内隱居懐道之士頗有不合騭欲絶其說以肉啖之充抵肉於地曰說士猶甘於肉遂出徑去"},
+  {"id": "lichong-p09", "layer": "本文", "quote": "張孟舉往讓充曰一日聞足下與鄧將軍說士未究激刺面折不由中和出言之責非所以光祚子孫者也充曰大丈夫居世貴行其意何能逺為子孫計哉由是見非於貴戚"},
+  {"id": "lichong-p10", "layer": "本文", "quote": "遷左中郎將年八十以為國三老安帝常特進見賜以几杖卒於家"}
+ ],
+ "events": [
+  {"id": "lichong-e01", "person": "li-chong", "kind": "逸話", "layer": "本文", "summary": "字は大遜、陳留の人。兄弟六人が食を同じくし衣を替わりに着た。私財で分かれたいと言う妻に、宴を開いて郷里を集めさせ、その席で母に跪き、母兄を離間する罪があると告げて追い出した。", "participants": [{"role": "退けられた者", "name": "妻"}], "evidence": ["lichong-p01", "lichong-p02"]},
+  {"id": "lichong-e02", "person": "li-chong", "kind": "事件", "layer": "本文", "summary": "母の喪で墓に服したとき、墓の木を盗む者がいたので自ら殺した。", "evidence": ["lichong-p03"]},
+  {"id": "lichong-e03", "person": "li-chong", "kind": "辞退", "layer": "本文", "summary": "太守の魯平が功曹に請うたが就かず、怒った平に溝に投げ込まれ、縣都亭長に謫された。やむなく起って職に就いた。", "participants": [{"role": "迫った者", "name": "魯平"}], "evidence": ["lichong-p04"], "links": [{"to": "lichong-e04", "kind": "経路"}]},
+  {"id": "lichong-e04", "person": "li-chong", "kind": "辞退", "layer": "本文", "summary": "和帝の公車の徴に行かなかった。", "participants": [{"role": "徴した者", "name": "和帝", "person": "he-di"}], "evidence": ["lichong-p05"]},
+  {"id": "lichong-e05", "person": "li-chong", "kind": "徴召", "office": "博士", "date_original": "延平中", "layer": "本文", "summary": "延平中、隠士大儒を挙げる詔で特に博士に徴された。同じ博士の魯平も、会うたび歎服した。", "participants": [{"role": "同僚", "name": "魯平"}], "evidence": ["lichong-p06"], "links": [{"to": "lichong-e04", "kind": "応答"}, {"to": "lichong-e06", "kind": "経路"}]},
+  {"id": "lichong-e06", "person": "li-chong", "kind": "逸話", "office": "侍中", "layer": "本文", "summary": "侍中のとき、大將軍の鄧騭が満座の客に奇偉の士を薦めよと言い、充が隠士を挙げると、合わないので肉を食わせて話を絶とうとした。充は肉を地に投げ「士を説くのは肉より甘い」と出て行った。", "participants": [{"role": "怒った者", "name": "騭", "person": "deng-zhi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lichong-p07", "lichong-p08"]},
+  {"id": "lichong-e07", "person": "li-chong", "kind": "問答", "layer": "本文", "summary": "張孟舉に、子孫の光栄にならないと責められ「大丈夫は世に居て意を行うのを貴ぶ。どうして遠く子孫の計をしようか」と答え、貴戚に非とされた。", "participants": [{"role": "詰問者", "name": "張孟舉"}], "evidence": ["lichong-p09"], "links": [{"to": "lichong-e06", "kind": "応答"}, {"to": "lichong-e08", "kind": "経路"}]},
+  {"id": "lichong-e08", "person": "li-chong", "kind": "任命", "office": "左中郎將・國三老", "layer": "本文", "summary": "左中郎將となり、八十八で國三老。安帝が几杖を賜り、家で死んだ。", "participants": [{"role": "賜った者", "name": "安帝", "person": "an-di"}], "evidence": ["lichong-p10"]}
+ ],
+ "surveys": [
+  {"person": "li-chong", "topic": "孝廉", "status": "記載なし", "note": "李充傳を終わりまで読んだ。隠士大儒の詔。孝廉の記事は無い。"}
+ ]
+}

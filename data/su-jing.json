@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "60上", "juan_common": "30上", "biography": "蘇竟傳"},
+ "passages": [
+  {"id": "sujing-p01", "layer": "本文", "quote": "蘇竟字伯况扶風平陵人也平帝世竟以明易為博士講書祭酒"},
+  {"id": "sujing-p02", "layer": "本文", "quote": "拜代郡中尉時匈奴擾亂北邊多罹其禍竟終完輯一郡光武即位就拜代郡太守"},
+  {"id": "sujing-p03", "layer": "本文", "quote": "竟病篤以兵屬弟詣京師謝罪拜侍中數月以病免"},
+  {"id": "sujing-p04", "layer": "本文", "quote": "與龔書曉之"},
+  {"id": "sujing-p05", "layer": "本文", "quote": "孔丘祕經為漢赤制"},
+  {"id": "sujing-p06", "layer": "本文", "quote": "天之所壊人不得支宜密與太守劉君共謀降議"},
+  {"id": "sujing-p07", "layer": "本文", "quote": "仲況與龔遂降"},
+  {"id": "sujing-p08", "layer": "本文", "quote": "竟終不伐其功潛樂道術作記誨篇及文章傳於世年七十卒于家"}
+ ],
+ "events": [
+  {"id": "sujing-e01", "person": "su-jing", "kind": "任命", "office": "博士講書祭酒・代郡中尉・代郡太守", "layer": "本文", "summary": "字は伯况。平帝の時に易で博士・講書祭酒。王莽の代郡中尉として匈奴の乱から一郡を完くし、光武にそのまま太守とされた。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["sujing-p01", "sujing-p02"], "links": [{"to": "sujing-e02", "kind": "経路"}]},
+  {"id": "sujing-e02", "person": "su-jing", "kind": "任命", "office": "侍中", "date_original": "建武五年冬", "date_reading": {"era": "建武", "year": 5, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "建武五年、病が篤く、兵を随弟に属けて謝罪し、侍中となって数月で免じられた。", "participants": [{"role": "相手", "name": "弟"}], "evidence": ["sujing-p03"], "links": [{"to": "sujing-e03", "kind": "経路"}]},
+  {"id": "sujing-e03", "person": "su-jing", "kind": "書", "layer": "本文", "summary": "鄧仲况の謀主となった劉龔に、「天の壊すものは人が支えられない」と図䜟と星の応を引いて諭した。二人はついに降った。", "participants": [{"role": "相手", "name": "龔", "person": "liu-gong-mz", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["sujing-p04", "sujing-p05", "sujing-p06", "sujing-p07"]},
+  {"id": "sujing-e04", "person": "su-jing", "kind": "行状", "layer": "本文", "summary": "功を誇らず道術を楽しみ、記誨篇を作った。七十で死んだ。", "evidence": ["sujing-p08"], "links": [{"to": "sujing-e03", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "su-jing", "topic": "孝廉", "status": "記載なし", "note": "蘇竟傳を終わりまで読んだ。易で博士。孝廉の記事は無い。"}
+ ]
+}

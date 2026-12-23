@@ -1,0 +1,18 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 72, "juan_common": "42", "biography": "沛獻王輔傳"},
+ "passages": [
+  {"id": "liufupei-p01", "layer": "本文", "quote": "諸王皆在京師競修名譽争禮四方賔客"},
+  {"id": "liufupei-p02", "layer": "本文", "quote": "劉鯉更始子也得幸於輔鯉怨劉盆子害其父因輔結客報殺盆子兄故式侯恭輔坐繋詔獄三日乃得出"},
+  {"id": "liufupei-p03", "layer": "本文", "quote": "輔矜嚴有法度好經書善說京氏易孝經論語傳及圖讖作五經論時號之曰沛王通論在國謹節終始如一稱為賢王顯宗敬重"},
+  {"id": "liufupei-p04", "layer": "本文", "quote": "立四十六年薨子釐王定嗣"}
+ ],
+ "events": [
+  {"id": "liufupei-e01", "person": "liu-fu-pei", "kind": "下獄", "date_original": "二十年", "date_reading": {"era": "建武", "year": 20, "certainty": "文脈", "reason": "沛王に封じられた年。"}, "layer": "本文", "summary": "右翊公、中山王を経て沛王。諸王が賓客を争うとき、更始の子の劉鯉が輔の客を結んで劉盆子の兄の恭を殺し、輔は詔獄に三日繋がれた。諸王の賓客が多く罰された。", "participants": [{"role": "殺された者", "name": "恭", "person": "liu-gong-sh", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "劉鯉"}], "evidence": ["liufupei-p01", "liufupei-p02"], "links": [{"to": "liufupei-e02", "kind": "経路"}]},
+  {"id": "liufupei-e02", "person": "liu-fu-pei", "kind": "著作", "layer": "本文", "summary": "矜厳で法度があり、五經論を作って「沛王通論」と呼ばれた。終始一つのごとく節を守り、賢王と称された。", "participants": [{"role": "相手", "name": "顯宗", "person": "ming-di"}], "evidence": ["liufupei-p03"], "links": [{"to": "liufupei-e03", "kind": "経路"}]},
+  {"id": "liufupei-e03", "person": "liu-fu-pei", "kind": "死", "layer": "本文", "summary": "四十六年立って死んだ。", "evidence": ["liufupei-p04"]}
+ ],
+ "surveys": [
+  {"person": "liu-fu-pei", "topic": "孝廉", "status": "該当なし", "note": "沛獻王輔傳を、子孫まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 51, "juan_common": "21", "biography": "劉植傳"},
+ "passages": [
+  {"id": "liuzhijl-p01", "layer": "本文", "quote": "劉植字伯先鉅鹿昌城人也王郎起植與弟喜從兄歆率宗族賓客聚兵數千人據昌城聞世祖從薊還廼開門迎世祖以植為驍騎將軍"},
+  {"id": "liuzhijl-p02", "layer": "本文", "quote": "世祖遣植說揚揚乃降世祖因留眞定納郭后后即揚之甥也故以此結之廼與揚及諸將置酒郭氏漆里舍揚擊筑為歡"},
+  {"id": "liuzhijl-p03", "layer": "本文", "quote": "建武二年更封植為昌城侯討密縣賊戰殁"}
+ ],
+ "events": [
+  {"id": "liuzhijl-e01", "person": "liu-zhi-jl", "kind": "帰属", "office": "驍騎將軍", "layer": "本文", "summary": "字は伯先、鉅鹿昌城の人。宗族と賓客数千で昌城に拠り、門を開いて光武を迎えた。", "participants": [{"role": "弟", "name": "喜"}, {"role": "用いた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["liuzhijl-p01"], "links": [{"to": "liuzhijl-e02", "kind": "作用"}]},
+  {"id": "liuzhijl-e02", "person": "liu-zhi-jl", "kind": "使者", "layer": "本文", "summary": "十余万で王郎に附いた真定王の劉揚を説いて降した。光武はその甥の郭后を納れて結び、揚は筑を撃って歓んだ。", "participants": [{"role": "説かれた者", "name": "揚"}, {"role": "相手", "name": "郭后", "person": "guo-huanghou"}], "evidence": ["liuzhijl-p02"], "links": [{"to": "liuzhijl-e03", "kind": "経路"}]},
+  {"id": "liuzhijl-e03", "person": "liu-zhi-jl", "kind": "死", "date_original": "建武二年", "layer": "本文", "summary": "密縣の賊を討って戦死した。", "evidence": ["liuzhijl-p03"]}
+ ],
+ "surveys": [
+  {"person": "liu-zhi-jl", "topic": "孝廉", "status": "記載なし", "note": "劉植傳を終わりまで読んだ。起兵から。孝廉の記事は無い。"}
+ ]
+}

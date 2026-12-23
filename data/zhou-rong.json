@@ -13,8 +13,8 @@
  ],
  "events": [
   {"id": "zrg-e01", "person": "zhou-rong", "kind": "推薦", "category": "明經", "layer": "本文", "count_status": "1件", "summary": "字は平孫、廬江舒の人。肅宗の時、明經に挙げられた。", "evidence": ["zrg-p01"]},
-  {"id": "zrg-e02", "person": "zhou-rong", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司徒の袁安の府に辟され、重んじられた。竇景・竇憲を論じる奏は、みな榮が草した。", "participants": [{"role": "辟した者", "name": "袁安", "person": "yuan-an"}], "evidence": ["zrg-p02"]},
-  {"id": "zrg-e03", "person": "zhou-rong", "kind": "危難", "layer": "本文", "summary": "竇氏の客の徐齮に、刺客が満ちていると脅されたが「害されても甘んじる」と言い、妻子に、死んでも葬るな、屍で朝廷を悟らせると命じた。", "evidence": ["zrg-p03", "zrg-p04"], "links": [{"to": "zrg-e02", "kind": "作用"}]},
+  {"id": "zrg-e02", "person": "zhou-rong", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司徒の袁安の府に辟され、重んじられた。竇景・竇憲を論じる奏は、みな榮が草した。", "participants": [{"role": "辟した者", "name": "袁安", "person": "yuan-an"}], "evidence": ["zrg-p02"], "links": [{"to": "zrg-e03", "kind": "作用"}]},
+  {"id": "zrg-e03", "person": "zhou-rong", "kind": "危難", "layer": "本文", "summary": "竇氏の客の徐齮に、刺客が満ちていると脅されたが「害されても甘んじる」と言い、妻子に、死んでも葬るな、屍で朝廷を悟らせると命じた。", "evidence": ["zrg-p03", "zrg-p04"]},
   {"id": "zrg-e04", "person": "zhou-rong", "kind": "昇進", "office": "尚書令", "layer": "本文", "summary": "竇氏が敗れて名を知られ、郾令から尚書令に擢でられた。", "evidence": ["zrg-p05"], "links": [{"to": "zrg-e03", "kind": "応答"}]},
   {"id": "zrg-e05", "person": "zhou-rong", "kind": "任命", "office": "潁川太守・共令・山陽太守", "layer": "本文", "summary": "潁川太守のとき法に触れたが、和帝が忠節を思って共令に左轉とした。山陽太守となり、家で死んだ。", "participants": [{"role": "救済者", "name": "和帝", "person": "he-di"}], "evidence": ["zrg-p06"]}
  ],

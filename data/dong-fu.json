@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "董扶傳"},
+ "passages": [
+  {"id": "dongfu-p01", "layer": "本文", "quote": "董扶字茂安廣漢綿竹人也少遊太學與鄉人任安齊名俱事同郡楊厚學圖讖"},
+  {"id": "dongfu-p02", "layer": "本文", "quote": "前後宰府十辟公車三徵再舉賢良方正博士有道皆稱疾不就"},
+  {"id": "dongfu-p03", "layer": "本文", "quote": "靈帝時大將軍何進薦扶徵拜侍中甚見器重"},
+  {"id": "dongfu-p04", "layer": "本文", "quote": "扶私謂太常劉焉曰京師將亂益州分野有天子氣焉信之遂求為益州牧扶亦為蜀郡屬國都尉相與入蜀"},
+  {"id": "dongfu-p05", "layer": "本文", "quote": "去後一歲帝崩天下大亂乃去官還家年八十二卒後劉備稱天子於蜀皆如扶言"},
+  {"id": "dongfu-p06", "layer": "本文", "quote": "蜀丞相諸葛亮問廣漢秦宓董扶及任安所長宓曰董扶襃秋毫之善貶纖芥之惡"},
+  {"id": "dongfu-p07", "layer": "本文", "quote": "益州分野有天子氣焉信之遂求為益州牧"}
+ ],
+ "events": [
+  {"id": "dongfu-e01", "person": "dong-fu", "kind": "学業", "layer": "本文", "summary": "字は茂安、廣漢綿竹の人。任安と名を斉しくし、ともに楊厚に圖讖を学んだ。", "participants": [{"role": "同学", "name": "任安", "person": "ren-an"}, {"role": "師", "name": "楊厚", "person": "yang-hou"}], "evidence": ["dongfu-p01"], "links": [{"to": "dongfu-e02", "kind": "作用"}]},
+  {"id": "dongfu-e02", "person": "dong-fu", "kind": "辞退", "category": "賢良方正・有道", "layer": "本文", "summary": "宰府の十度の辟、公車の三度の徴、賢良方正・博士・有道の二度の挙に、みな病と称した。", "evidence": ["dongfu-p02"]},
+  {"id": "dongfu-e03", "person": "dong-fu", "kind": "推薦", "category": "薦", "office": "侍中", "layer": "本文", "count_status": "1件", "summary": "靈帝の時、大將軍の何進に薦められて侍中となり、重んじられた。", "participants": [{"role": "推薦者", "name": "何進", "person": "he-jin"}], "evidence": ["dongfu-p03"], "links": [{"to": "dongfu-e02", "kind": "応答"}, {"to": "dongfu-e04", "kind": "経路"}]},
+  {"id": "dongfu-e04", "person": "dong-fu", "kind": "進言", "office": "蜀郡屬國都尉", "layer": "本文", "summary": "太常の劉焉に「京師は乱れる。益州の分野に天子の気がある」と告げ、信じた焉は益州牧を求めた。扶も蜀郡屬國都尉となって、ともに蜀へ入った。", "participants": [{"role": "説かれた者", "name": "劉焉", "person": "liu-yan"}], "evidence": ["dongfu-p04"], "links": [{"to": "dongfu-e05", "kind": "作用"}]},
+  {"id": "dongfu-e05", "person": "dong-fu", "kind": "死", "layer": "本文", "summary": "一年後に帝が崩じて天下が乱れ、官を去って帰り、八十二で死んだ。のち劉備が蜀で天子を称した。", "evidence": ["dongfu-p05"]},
+  {"id": "dongfu-e06", "person": "dong-fu", "kind": "評価", "layer": "本文", "summary": "諸葛亮に長所を問われた秦宓は「董扶は毫ほどの善も褒め、芥ほどの悪も貶した」と答えた。", "participants": [{"role": "問うた者", "name": "諸葛亮", "person": "zhuge-kongming"}, {"role": "評価者", "name": "秦宓"}], "evidence": ["dongfu-p06"]}
+ ],
+ "notes": [
+  {"id": "dongfu-q01", "kind": "考察", "person": "dong-fu", "persons": ["liu-yan", "liu-zhang", "liu-bei", "he-jin"], "title": "蜀漢への入口", "detail": "益州の天子の気という一言が、劉焉を蜀へ動かし、劉璋を経て劉備の蜀漢へつながる。何進の推薦が無ければ、この二人は朝廷で会わなかった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["dongfu-e04", "dongfu-e03"], "evidence": ["dongfu-p07"]}
+ ],
+ "surveys": [
+  {"person": "dong-fu", "topic": "孝廉", "status": "記載なし", "note": "董扶傳を終わりまで読んだ。賢良方正・有道の挙に就かず、何進の薦め。孝廉の記事は無い。"}
+ ]
+}

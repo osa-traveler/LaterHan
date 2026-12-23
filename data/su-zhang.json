@@ -11,12 +11,6 @@
   {"id": "szh-p07", "layer": "本文", "quote": "換為幷州刺史以摧折權豪忤㫖坐免"},
   {"id": "szh-p08", "layer": "本文", "quote": "後徵為河南尹不就"},
   {"id": "szh-p09", "layer": "本文", "quote": "時暠為司𨽻校尉收謙詰掠死獄中暠又因刑其屍以報昔怨"},
-  {"id": "szh-p10", "layer": "本文", "quote": "夜則鑿地晝則逃伏如此經月遂得傍逹暠之寢室"},
-  {"id": "szh-p11", "layer": "本文", "quote": "斷取阜頭以祭父墳又標之於市曰李君遷父頭"},
-  {"id": "szh-p12", "layer": "本文", "quote": "憤恚感傷發病毆血死"},
-  {"id": "szh-p13", "layer": "本文", "quote": "唯任城何休方之伍員太原郭林宗聞而論之曰"},
-  {"id": "szh-p14", "layer": "本文", "quote": "力唯匹夫功隆千乗比之於員不以優乎議者於是貴之"},
-  {"id": "szh-p15", "layer": "本文", "quote": "收執并其一門六十餘人盡誅滅之諸蘇以是衰破及叚熲為陽球所誅天下以為蘇氏之報焉"},
   {"id": "szh-p16", "layer": "本文", "quote": "不韋字公先父謙初為郡督郵"},
   {"id": "szh-p17", "layer": "本文", "quote": "士大夫多譏其發掘冢墓歸罪枯骨不合古義"},
   {"id": "szh-p18", "layer": "本文", "quote": "郭林宗聞而論之曰"}
@@ -28,16 +22,13 @@
   {"id": "szh-e04", "person": "su-zhang", "kind": "治績", "office": "武原令", "layer": "本文", "summary": "武原令として倉を開き、三千余戸を生かした。", "evidence": ["szh-p05"]},
   {"id": "szh-e05", "person": "su-zhang", "kind": "逸話", "office": "冀州刺史", "layer": "本文", "summary": "冀州刺史として、旧友の清河太守の贓罪を調べた。酒宴で太守が「人には天が一つ、私には二つある」と喜ぶと、「今夜飲むのは私恩、明日調べるのは公法」と言い、罪を正した。", "evidence": ["szh-p06"]},
   {"id": "szh-e06", "person": "su-zhang", "kind": "免職", "office": "幷州刺史", "layer": "本文", "summary": "幷州刺史として豪族を挫いて旨に逆らい、免じられた。河南尹に徴されたが就かなかった。", "evidence": ["szh-p07", "szh-p08"]},
-  {"id": "szh-e07", "person": "su-zhang", "kind": "家族の被害", "layer": "本文", "summary": "兄の曾孫の不韋の父の謙は、李暠の贓罪を裁いた怨みで、司隸校尉となった暠に獄で打ち殺され、屍まで刑された。", "participants": [{"role": "殺した者", "name": "暠", "person": "li-hao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺された者", "name": "謙", "person": "su-qian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["szh-p09"]},
-  {"id": "szh-e08", "person": "su-buwei", "kind": "事件", "layer": "本文", "summary": "不韋は十八で名を変え、一月あまり地を掘って暠の寝所に出、妾と子を殺した。暠の父の墓を掘って首を市にさらし、暠は怒りで血を吐いて死んだ。", "evidence": ["szh-p10", "szh-p11", "szh-p12"], "links": [{"to": "szh-e07", "kind": "応答"}]},
-  {"id": "szh-e09", "person": "su-buwei", "kind": "評価", "layer": "本文", "summary": "士大夫の多くは墓を暴いたことを譏ったが、何休は伍員になぞらえ、郭林宗は伍子胥よりまさると論じた。", "participants": [{"role": "評価者", "name": "何休", "person": "he-xiu"}, {"role": "評価者", "name": "郭林宗", "person": "guo-linzong"}], "evidence": ["szh-p13", "szh-p14"], "links": [{"to": "szh-e08", "kind": "作用"}]},
-  {"id": "szh-e10", "person": "su-buwei", "kind": "死", "layer": "本文", "summary": "張奐と親しい蘇氏を憎む司隸校尉の段熲に、六十余人とともに殺された。のち熲が陽球に誅されると、天下は報いとした。", "participants": [{"role": "殺した者", "name": "叚熲", "person": "duan-jiong"}, {"role": "合わせて書かれる者", "name": "陽球", "person": "yang-qiu"}], "evidence": ["szh-p15"]}
+  {"id": "szh-e07", "person": "su-zhang", "kind": "家族の被害", "layer": "本文", "summary": "兄の曾孫の不韋の父の謙は、李暠の贓罪を裁いた怨みで、司隸校尉となった暠に獄で打ち殺され、屍まで刑された。", "participants": [{"role": "殺した者", "name": "暠", "person": "li-hao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺された者", "name": "謙", "person": "su-qian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["szh-p09"]}
  ],
  "relations": [
   {"id": "szh-r01", "person": "su-qian", "kind": "子", "other": "su-buwei", "layer": "本文", "note": "不韋が子、謙が父。", "evidence": ["szh-p16"]}
  ],
  "notes": [
-  {"id": "szh-q01", "kind": "考察", "person": "su-zhang", "persons": ["he-xiu", "guo-linzong", "zhang-min", "duan-jiong"], "title": "復讐をめぐる、党人たちの評価", "detail": "墓を暴く復讐を、何休と郭林宗が肯んじた。同じ時代に張敏は、父を辱めた者を殺した子を許す法に反対している。親のための仇討ちは、孝の名で人を推す世の、もう一つの面である。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["szh-e08"], "evidence": ["szh-p17", "szh-p18"]}
+  {"id": "szh-q01", "kind": "考察", "person": "su-zhang", "persons": ["he-xiu", "guo-linzong", "zhang-min", "duan-jiong"], "title": "復讐をめぐる、党人たちの評価", "detail": "墓を暴く復讐を、何休と郭林宗が肯んじた。同じ時代に張敏は、父を辱めた者を殺した子を許す法に反対している。親のための仇討ちは、孝の名で人を推す世の、もう一つの面である。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["subuwei-e03"], "evidence": ["szh-p17", "szh-p18"]}
  ],
  "surveys": [
   {"person": "su-zhang", "topic": "孝廉", "status": "記載なし", "note": "蘇章傳を、族孫の不韋まで読んだ。賢良方正に挙げられた。孝廉の記事は無い。"}

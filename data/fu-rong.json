@@ -20,8 +20,8 @@
  ],
  "events": [
   {"id": "fro-e01", "person": "fu-rong", "kind": "出自", "layer": "本文", "summary": "字は偉明、陳留浚儀の人。都官の吏となったのを恥じて去った。", "evidence": ["fro-p01"]},
-  {"id": "fro-e02", "person": "fu-rong", "kind": "学業", "layer": "本文", "summary": "太學で李膺に師事した。膺は融に会うたび、ほかの客を絶って論を聴き、手を捧げて嘆息した。", "participants": [{"role": "師", "name": "李膺", "person": "li-ying"}], "evidence": ["fro-p02"]},
-  {"id": "fro-e03", "person": "fu-rong", "kind": "人物の推薦", "layer": "本文", "summary": "知られていなかった郭林宗に嗟服し、李膺に引き合わせて、名を知らせた。", "participants": [{"role": "被推薦者", "name": "郭林宗", "person": "guo-linzong"}, {"role": "推薦先", "name": "李膺", "person": "li-ying"}], "evidence": ["fro-p03"], "links": [{"to": "fro-e02", "kind": "作用"}]},
+  {"id": "fro-e02", "person": "fu-rong", "kind": "学業", "layer": "本文", "summary": "太學で李膺に師事した。膺は融に会うたび、ほかの客を絶って論を聴き、手を捧げて嘆息した。", "participants": [{"role": "師", "name": "李膺", "person": "li-ying"}], "evidence": ["fro-p02"], "links": [{"to": "fro-e03", "kind": "作用"}]},
+  {"id": "fro-e03", "person": "fu-rong", "kind": "人物の推薦", "layer": "本文", "summary": "知られていなかった郭林宗に嗟服し、李膺に引き合わせて、名を知らせた。", "participants": [{"role": "被推薦者", "name": "郭林宗", "person": "guo-linzong"}, {"role": "推薦先", "name": "李膺", "person": "li-ying"}], "evidence": ["fro-p03"]},
   {"id": "fro-e04", "person": "fu-rong", "kind": "批判", "layer": "本文", "summary": "病と称して士大夫に門を訪わせ、三公の辟召まで左右していた晋文經と黄子艾を、実が無いと膺に告げ、二人は旬日で逃げ去った。", "participants": [{"role": "評された者", "name": "晋文經", "person": "jin-wenjing"}, {"role": "評された者", "name": "黄子艾", "person": "huang-ziai"}], "evidence": ["fro-p04", "fro-p05"]},
   {"id": "fro-e05", "person": "fu-rong", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "名が上がり、州郡は礼を尽くして請い、孝廉に挙げた。", "evidence": ["fro-p06"]},
   {"id": "fro-e06", "person": "fu-rong", "kind": "辞退", "layer": "本文", "summary": "公府が続けて辟したが、みな応じなかった。", "evidence": ["fro-p06"], "links": [{"to": "fro-e05", "kind": "応答"}]},

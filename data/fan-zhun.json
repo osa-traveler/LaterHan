@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 62, "juan_common": "32", "biography": "樊宏傳　（子儵族曾孫凖）"},
+ "passages": [
+  {"id": "fanzhun-p01", "layer": "本文", "quote": "凖字幼陵宏之族曾孫也"},
+  {"id": "fanzhun-p02", "layer": "本文", "quote": "以先父産業數百萬讓孤兄子永元十五年和帝幸南陽凖為郡功曹召見帝器之拜郎中"},
+  {"id": "fanzhun-p03", "layer": "本文", "quote": "期門羽林介胄之士悉通孝經"},
+  {"id": "fanzhun-p04", "layer": "本文", "quote": "今學者盖少逺方尤甚博士倚席不講儒者競論浮麗"},
+  {"id": "fanzhun-p05", "layer": "本文", "quote": "公卿各舉明經及舊儒子孫進其爵位使纘其業"},
+  {"id": "fanzhun-p06", "layer": "本文", "quote": "太后深納其言是後屢舉方正敦樸仁賢之士"},
+  {"id": "fanzhun-p07", "layer": "本文", "quote": "徙置荆揚熟郡"},
+  {"id": "fanzhun-p08", "layer": "本文", "quote": "吕倉並守光禄大夫凖使冀州倉使兗州凖到部開倉廩食慰安生業流人咸得蘇息"},
+  {"id": "fanzhun-p09", "layer": "本文", "quote": "凖課督農桑廣施方略朞年間穀粟豐賤數十倍"},
+  {"id": "fanzhun-p10", "layer": "本文", "quote": "時羌復屢入郡界凖輒將兵討逐修理塢壁威名大行"},
+  {"id": "fanzhun-p11", "layer": "本文", "quote": "三轉為尚書令明習故事遂見任用元初三年代周暢為光禄勲五年卒於官"}
+ ],
+ "events": [
+  {"id": "fanzhun-e01", "person": "fan-zhun", "kind": "任命", "office": "功曹・郎中・尚書郎", "date_original": "永元十五年", "date_reading": {"era": "永元", "year": 15, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "字は幼陵。儒術を修め、数百万の産を孤の兄の子に譲った。郡の功曹として和帝に召見され郎中、尚書郎。", "participants": [{"role": "相手", "name": "和帝", "person": "he-di"}], "evidence": ["fanzhun-p01", "fanzhun-p02"], "links": [{"to": "fanzhun-e02", "kind": "経路"}]},
+  {"id": "fanzhun-e02", "person": "fan-zhun", "kind": "上疏", "category": "方正・敦樸・仁賢", "layer": "本文", "summary": "儒学の衰えに、永平の盛んな頃は羽林の士まで孝経に通じ匈奴も留学したと述べ、儒の子孫を挙げよと上疏した。太后は納れ、方正・敦樸・仁賢の士を挙げさせた。", "participants": [{"role": "納れた者", "name": "太后", "person": "deng-taihou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fanzhun-p03", "fanzhun-p04", "fanzhun-p05", "fanzhun-p06"], "links": [{"to": "fanzhun-e03", "kind": "経路"}]},
+  {"id": "fanzhun-e03", "person": "fan-zhun", "kind": "使者", "office": "御史中丞・守光祿大夫", "layer": "本文", "summary": "御史中丞。水旱の飢えに、流民を荊揚に移し公田を賦せと上疏し、呂倉と守光祿大夫として冀州で倉を開き、流人を蘇らせた。", "participants": [{"role": "共同者", "name": "吕倉"}], "evidence": ["fanzhun-p07", "fanzhun-p08"], "links": [{"to": "fanzhun-e04", "kind": "経路"}]},
+  {"id": "fanzhun-e04", "person": "fan-zhun", "kind": "治績", "office": "鉅鹿太守・河内太守", "layer": "本文", "summary": "鉅鹿太守として農桑を課し、一年で穀を豊かにし、羌の鈔暴を防いだ。河内太守でも羌を討った。", "evidence": ["fanzhun-p09", "fanzhun-p10"], "links": [{"to": "fanzhun-e05", "kind": "経路"}]},
+  {"id": "fanzhun-e05", "person": "fan-zhun", "kind": "任命", "office": "尚書令・光祿勲", "date_original": "元初三年", "date_reading": {"era": "元初", "year": 3, "certainty": "文脈", "reason": "前に出る「元初」の年の数えに続く。"}, "layer": "本文", "summary": "尚書令として故事に明るく任用され、元初三年、周暢に代わって光祿勲。五年に在官で死んだ。", "participants": [{"role": "前任", "name": "周暢", "person": "zhou-chang-an"}], "evidence": ["fanzhun-p11"]}
+ ],
+ "surveys": [
+  {"person": "fan-zhun", "topic": "孝廉", "status": "記載なし", "note": "樊宏傳の附の樊凖の記事を終わりまで読んだ。郡の功曹から召見で郎中。孝廉の記事は無い。"}
+ ]
+}

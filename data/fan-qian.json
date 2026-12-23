@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 57, "juan_common": "27", "biography": "郭丹傳"},
+ "passages": [
+  {"id": "fanqian-p01", "layer": "本文", "quote": "以河南尹范遷有清行代為司徒遷字子廬沛國人初為漁陽太守以智略安邊匃奴不敢入界"},
+  {"id": "fanqian-p02", "layer": "本文", "quote": "妻嘗謂曰君有四子而無立錐之地可餘奉祿以為後世業遷曰吾備位大臣而蓄財求利何以示後世在位四年薨家無擔石焉"}
+ ],
+ "events": [
+  {"id": "fanqian-e01", "person": "fan-qian", "kind": "任命", "office": "漁陽太守・河南尹・司徒", "layer": "本文", "summary": "字は子廬。漁陽太守として智略で辺を安んじ、匈奴は界に入らなかった。清い行いで郭丹に代わって司徒。", "evidence": ["fanqian-p01"], "links": [{"to": "fanqian-e02", "kind": "経路"}]},
+  {"id": "fanqian-e02", "person": "fan-qian", "kind": "問答", "layer": "本文", "summary": "四人の子に錐を立てる地も無いと言う妻に「大臣の位にあって財を蓄え利を求めては、後世に何を示すか」と答えた。死んだ時、家に一石の蓄えも無かった。", "participants": [{"role": "問うた者", "name": "妻"}], "evidence": ["fanqian-p02"]}
+ ],
+ "surveys": [
+  {"person": "fan-qian", "topic": "孝廉", "status": "記載なし", "note": "郭丹傳の附の范遷の記事を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

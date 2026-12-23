@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 45, "juan_common": "15", "biography": "鄧晨傳"},
+ "passages": [
+  {"id": "dengchen-p01", "layer": "本文", "quote": "鄧晨字偉卿南陽新野人也世吏二千石父宏豫章都尉晨初娶光武姊元"},
+  {"id": "dengchen-p02", "layer": "本文", "quote": "少公頗學圖讖言劉秀當為天子或曰是國師公劉秀乎光武戲曰何用知非僕邪坐者皆大笑晨心獨喜"},
+  {"id": "dengchen-p03", "layer": "本文", "quote": "晨因謂光武曰王莽悖暴盛夏斬人此天亡之時也往時㑹宛獨當應邪光武笑不荅"},
+  {"id": "dengchen-p04", "layer": "本文", "quote": "光武單馬遁走遇女弟伯姬與共騎而奔前行復見元趣令上馬元以手撝曰行矣不能相救無為兩沒也㑹追兵至元及三女皆遇害"},
+  {"id": "dengchen-p05", "layer": "本文", "quote": "新野宰乃汚晨宅焚其冢墓宗族皆恚怒曰家自富足何故隨婦家人入湯鑊中晨終無恨色"},
+  {"id": "dengchen-p06", "layer": "本文", "quote": "更始立以晨為偏將軍與光武略地潁川俱夜出昆陽城擊破王尋王邑"},
+  {"id": "dengchen-p07", "layer": "本文", "quote": "更始北都洛陽以晨為常山太守"},
+  {"id": "dengchen-p08", "layer": "本文", "quote": "偉卿以一身従我不如以一郡為我北道主人乃遣晨歸郡"},
+  {"id": "dengchen-p09", "layer": "本文", "quote": "晨發積射士千人又遣委輸給軍不絶"},
+  {"id": "dengchen-p10", "layer": "本文", "quote": "光武即位封晨房子侯帝又感悼姊沒於亂兵追封諡元為新野節義長公主立廟扵縣西"},
+  {"id": "dengchen-p11", "layer": "本文", "quote": "建武三年徵晨還京師數讌見説故舊平生為歡晨従容謂帝曰僕竟辯之帝大笑"},
+  {"id": "dengchen-p12", "layer": "本文", "quote": "晨好樂郡職由是復拜為中山太守吏民稱之常為冀州髙第十三年更封南䜌侯入奉朝請復為汝南太守"},
+  {"id": "dengchen-p13", "layer": "本文", "quote": "晨興鴻郤陂數千頃田汝土以殷魚稻之饒流衍它郡眀年定封西華侯"},
+  {"id": "dengchen-p14", "layer": "本文", "quote": "二十五年卒詔遣中謁者備公主官屬禮儀招迎新野主魂與晨合𦵏扵北芒乘輿與中宫親臨喪送葬謚曰恵侯"},
+  {"id": "dengchen-p15", "layer": "本文", "quote": "晨初娶光武姊元"},
+  {"id": "dengchen-p16", "layer": "本文", "quote": "何用知非僕邪"},
+  {"id": "dengchen-p17", "layer": "本文", "quote": "僕竟辯之帝大笑"}
+ ],
+ "events": [
+  {"id": "dengchen-e01", "person": "deng-chen", "kind": "出自", "layer": "本文", "summary": "字は偉卿、南陽新野の人。代々二千石で、父の宏は豫章都尉。光武の姉の元を娶った。", "participants": [{"role": "妻", "name": "元", "person": "xinye-zhang-gongzhu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dengchen-p01"]},
+  {"id": "dengchen-e02", "person": "deng-chen", "kind": "逸話", "layer": "本文", "summary": "宛の宴で、蔡少公が讖に「劉秀が天子となる」とあると言い、國師公の劉秀かと言う者がいると、光武が「なぜ私でないと分かる」と戯れた。皆は大笑いし、晨だけが心に喜んだ。", "evidence": ["dengchen-p02"], "links": [{"to": "dengchen-e03", "kind": "経路"}]},
+  {"id": "dengchen-e03", "person": "deng-chen", "kind": "進言", "layer": "本文", "summary": "光武が新野の晨の家に避けたとき「王莽は盛夏に人を斬る。天の滅ぼす時だ。宛での話が当たるのではないか」と言うと、光武は笑って答えなかった。", "participants": [{"role": "説かれた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["dengchen-p03"], "links": [{"to": "dengchen-e05", "kind": "作用"}]},
+  {"id": "dengchen-e04", "person": "deng-chen", "kind": "家族の被害", "layer": "本文", "summary": "小長安の敗れで、光武は妹の伯姬を馬に乗せて逃げ、元に会って乗るよう促した。元は手を振って「行きなさい。救えない。ともに死ぬことはない」と言い、三人の女と殺された。", "participants": [{"role": "殺された者", "name": "元", "person": "xinye-zhang-gongzhu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dengchen-p04"]},
+  {"id": "dengchen-e05", "person": "deng-chen", "kind": "家族の被害", "layer": "本文", "summary": "新野の宰が晨の宅を汚し、墓を焼いた。宗族は「富んでいたのに、なぜ妻の家の人について湯鑊に入る」と怒ったが、晨は恨む色も無かった。", "evidence": ["dengchen-p05"], "links": [{"to": "dengchen-e06", "kind": "経路"}]},
+  {"id": "dengchen-e06", "person": "deng-chen", "kind": "戦功", "office": "偏將軍", "layer": "本文", "summary": "更始の偏將軍として光武と潁川を略し、夜に昆陽を出て王尋・王邑を破った。", "participants": [{"role": "共同者", "name": "光武", "person": "guangwu-di"}, {"role": "敗れた者", "name": "王邑", "person": "wang-yi-mang"}], "evidence": ["dengchen-p06"], "links": [{"to": "dengchen-e07", "kind": "経路"}]},
+  {"id": "dengchen-e07", "person": "deng-chen", "kind": "治績", "office": "常山太守", "layer": "本文", "summary": "常山太守のとき、光武は「一身で従うより、一郡をもって北道の主人となれ」と郡に帰した。積射の士千人と軍糧を送り続けた。", "evidence": ["dengchen-p07", "dengchen-p08", "dengchen-p09"]},
+  {"id": "dengchen-e08", "person": "deng-chen", "kind": "追贈", "layer": "本文", "summary": "即位した光武は、姉が乱兵に死んだことを悼み、新野節義長公主と諡して廟を立てた。晨は房子侯。", "participants": [{"role": "封じた者", "name": "光武", "person": "guangwu-di"}, {"role": "対象", "name": "元", "person": "xinye-zhang-gongzhu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dengchen-p10"], "links": [{"to": "dengchen-e04", "kind": "応答"}, {"to": "dengchen-e07", "kind": "応答"}, {"to": "dengchen-e10", "kind": "経路"}]},
+  {"id": "dengchen-e09", "person": "deng-chen", "kind": "問答", "date_original": "建武三年", "layer": "本文", "summary": "建武三年、昔話の折に晨が「僕はとうとう辨じた」と言うと、帝は大笑いした。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["dengchen-p11"], "links": [{"to": "dengchen-e02", "kind": "応答"}]},
+  {"id": "dengchen-e10", "person": "deng-chen", "kind": "任命", "office": "中山太守・汝南太守", "layer": "本文", "summary": "郡の職を楽しみ、中山太守で冀州の高第となった。のち汝南太守。", "evidence": ["dengchen-p12"], "links": [{"to": "dengchen-e11", "kind": "作用"}]},
+  {"id": "dengchen-e11", "person": "deng-chen", "kind": "治績", "layer": "本文", "summary": "鴻郤陂の田数千頃を興し、汝南は魚と稲に富み、ほかの郡にも及んだ。西華侯に封じられた。", "evidence": ["dengchen-p13"]},
+  {"id": "dengchen-e12", "person": "deng-chen", "kind": "死", "date_original": "二十五年", "date_reading": {"era": "建武", "year": 25, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "二十五年に死に、新野主の魂を迎えて北芒に合葬し、帝と皇后が送った。惠侯。", "evidence": ["dengchen-p14"]}
+ ],
+ "relations": [
+  {"id": "dengchen-r01", "person": "deng-chen", "kind": "妻", "other": "xinye-zhang-gongzhu", "layer": "本文", "note": "光武帝の姉の元が妻。", "evidence": ["dengchen-p15"]}
+ ],
+ "notes": [
+  {"id": "dengchen-q01", "kind": "考察", "person": "deng-chen", "persons": ["guangwu-di", "xinye-zhang-gongzhu"], "title": "「何を用て僕に非ずと知るや」", "detail": "讖の劉秀が自分だという冗談と、二十年近くあとの「僕竟に之を辨ず」が、伝の中で呼び合っている。その間に、妻と三人の女、先祖の墓が失われた。鄧晨が鴻郤陂を興したことは、許楊の伝（方術列傳）にも出る。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["dengchen-e02", "dengchen-e04"], "evidence": ["dengchen-p16", "dengchen-p17"]}
+ ],
+ "surveys": [
+  {"person": "deng-chen", "topic": "孝廉", "status": "記載なし", "note": "鄧晨傳を終わりまで読んだ。起兵から太守。孝廉の記事は無い。"}
+ ]
+}

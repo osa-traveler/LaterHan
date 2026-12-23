@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "60下", "juan_common": "30下", "biography": "襄楷傳"},
+ "passages": [
+  {"id": "xiangkai-p01", "layer": "本文", "quote": "襄楷字公矩平原隰陰人也好學博古善天文陰陽之術桓帝"},
+  {"id": "xiangkai-p02", "layer": "本文", "quote": "延熹九年楷自家詣闕上疏"},
+  {"id": "xiangkai-p03", "layer": "本文", "quote": "雲上書明主所不當諱杜衆乞死諒以感悟聖朝曾無赦宥而并被殘戮天下之人咸知其寃漢興以來未有拒諫誅賢用刑太深如今者也"},
+  {"id": "xiangkai-p04", "layer": "本文", "quote": "今宫女數千未聞慶育"},
+  {"id": "xiangkai-p05", "layer": "本文", "quote": "天官宦者星不在紫宫而在天市"},
+  {"id": "xiangkai-p06", "layer": "本文", "quote": "宫中立黄老浮屠之祠此道清虛貴尚無為好生惡殺省慾去奢今陛下嗜慾不去殺罰過理"},
+  {"id": "xiangkai-p07", "layer": "本文", "quote": "假借星宿偽託神靈造合私意誣上㒺事"},
+  {"id": "xiangkai-p08", "layer": "本文", "quote": "帝以楷言雖激切然皆天文恒象之數故不誅猶司宼論刑"},
+  {"id": "xiangkai-p09", "layer": "本文", "quote": "及靈帝即位以楷書為然大傅陳蕃舉方正不就"},
+  {"id": "xiangkai-p10", "layer": "本文", "quote": "中平中與荀爽鄭𤣥俱以博士徵不至"},
+  {"id": "xiangkai-p11", "layer": "本文", "quote": "號太平清領書其言以陰陽五行為家而多巫覡雜語"},
+  {"id": "xiangkai-p12", "layer": "本文", "quote": "後張角頗有其書焉"}
+ ],
+ "events": [
+  {"id": "xiangkai-e01", "person": "xiang-kai", "kind": "上疏", "date_original": "延熹九年", "date_reading": {"era": "延熹", "year": 9, "certainty": "文脈", "reason": "前に出る「延熹」の年の数えに続く。"}, "layer": "本文", "summary": "字は公矩。延熹九年、自ら闕に詣り、星の異と竹柏の枯れを引いて「酷い誅罰」を諫めた。劉瓆と成瑨の赦し、李雲と杜衆の冤、宮女数千を言った。", "participants": [{"role": "諫められた者", "name": "桓帝", "person": "huan-di"}, {"role": "相手", "name": "雲", "person": "li-yun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "杜衆", "person": "du-zhong"}], "evidence": ["xiangkai-p01", "xiangkai-p02", "xiangkai-p03", "xiangkai-p04"], "links": [{"to": "xiangkai-e02", "kind": "経路"}]},
+  {"id": "xiangkai-e02", "person": "xiang-kai", "kind": "上書", "layer": "本文", "summary": "十余日して再び上書。宦者を常伯の位に置くのは天意でない、宮中に黄老・浮屠の祠を立てながら欲を去らないと責めた。", "evidence": ["xiangkai-p05", "xiangkai-p06"]},
+  {"id": "xiangkai-e03", "person": "xiang-kai", "kind": "処罰", "layer": "本文", "summary": "尚書は「言を析き律を破り、星宿に仮託した」と奏し、洛陽の獄に送られた。帝は天文の常の数だとして誅さず、司寇の刑とした。", "participants": [{"role": "救済者", "name": "帝"}], "evidence": ["xiangkai-p07", "xiangkai-p08"], "links": [{"to": "xiangkai-e02", "kind": "応答"}]},
+  {"id": "xiangkai-e04", "person": "xiang-kai", "kind": "辞退", "category": "方正・博士", "date_original": "中平中", "layer": "本文", "summary": "靈帝が即位すると書が正しいとされた。陳蕃の方正の挙に就かず、中平中、荀爽・鄭玄とともに博士に徴されても至らなかった。", "participants": [{"role": "推薦者", "name": "陳蕃", "person": "chen-fan"}, {"role": "ともに徴された者", "name": "荀爽", "person": "xun-shuang"}, {"role": "ともに徴された者", "name": "鄭𤣥", "person": "zheng-xuan"}], "evidence": ["xiangkai-p09", "xiangkai-p10"], "links": [{"to": "xiangkai-e03", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "xiangkai-q01", "kind": "考察", "person": "xiang-kai", "persons": ["zhang-jue", "huan-di"], "title": "太平の書の行方", "detail": "順帝の時に宮崇が献じた于吉の神書百七十巻は妖妄として蔵され、「後に張角がよくその書を有した」と書かれる。黄巾の前史が、この伝に残っている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["xiangkai-e01", "xiangkai-e02"], "evidence": ["xiangkai-p11", "xiangkai-p12"]}
+ ],
+ "surveys": [
+  {"person": "xiang-kai", "topic": "孝廉", "status": "記載なし", "note": "襄楷傳を終わりまで読んだ。挙げられた科目は方正（就かず）。孝廉の記事は無い。"}
+ ]
+}

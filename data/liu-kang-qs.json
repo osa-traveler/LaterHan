@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 85, "juan_common": "55", "biography": "千乘貞王伉傳"},
+ "passages": [
+  {"id": "liukangqs-p01", "layer": "本文", "quote": "千乘貞王伉建初四年封和帝即位以伉長兄甚見尊禮立十五年薨子寵嗣"},
+  {"id": "liukangqs-a01", "layer": "本文", "juan": 85, "juan_common": "55", "biography": "清河孝王慶傳", "quote": "帝將誅竇氏欲得外戚傳懼左右不敢使乃令慶私從千乘王求夜獨内之"},
+  {"id": "liukangqs-p02", "layer": "本文", "quote": "子鴻嗣安帝崩始就國鴻生質帝質帝立梁太后下詔以樂安國土卑溼租委鮮薄改鴻封勃海王"}
+ ],
+ "events": [
+  {"id": "liukangqs-e01", "person": "liu-kang-qs", "kind": "境遇", "date_original": "建初四年", "date_reading": {"era": "建初", "year": 4, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "建初四年に封じられた。和帝は長兄として甚だ尊礼した。十五年で死んだ。", "participants": [{"role": "相手", "name": "和帝", "person": "he-di"}], "evidence": ["liukangqs-p01"], "links": [{"to": "liukangqs-e02", "kind": "経路"}]},
+  {"id": "liukangqs-e02", "person": "liu-kang-qs", "kind": "事件", "date_original": "永元四年", "date_reading": {"era": "永元", "year": 4, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "和帝が竇氏を誅するとき、左右を憚り、慶に千乘王から外戚傳を密かに求めさせた。", "participants": [{"role": "求めた帝", "name": "帝", "person": "he-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "使い", "name": "慶", "person": "liu-qing", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liukangqs-a01"], "links": [{"to": "liukangqs-e03", "kind": "経路"}]},
+  {"id": "liukangqs-e03", "person": "liu-kang-qs", "kind": "出自", "layer": "本文", "summary": "孫の鴻の子が質帝となり、鴻は勃海王に改封された。", "participants": [{"role": "相手", "name": "質帝", "person": "zhi-di"}], "evidence": ["liukangqs-p02"]}
+ ],
+ "surveys": [
+  {"person": "liu-kang-qs", "topic": "孝廉", "status": "該当なし", "note": "千乘貞王伉傳を、勃海王悝まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

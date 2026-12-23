@@ -1,0 +1,37 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "楊倫傳"},
+ "passages": [
+  {"id": "yanglun-p01", "layer": "本文", "quote": "楊倫字仲理陳留東昏人也少為諸生師事司徒丁鴻習古文尚書"},
+  {"id": "yanglun-p02", "layer": "本文", "quote": "為郡文學掾更歴數將志乖於時以不能人間事遂去職不復應州郡命講授於大澤中弟子至千餘人"},
+  {"id": "yanglun-p03", "layer": "本文", "quote": "元初中郡禮請三府並辟公車徴皆辭疾不就"},
+  {"id": "yanglun-p04", "layer": "本文", "quote": "後特徴博士為清河王傅"},
+  {"id": "yanglun-p05", "layer": "本文", "quote": "是嵗安帝崩倫輒棄官奔䘮號泣闕下不絶聲閻太后以其専擅去職坐抵罪順帝即位詔免倫刑遂留行䘮于恭陵"},
+  {"id": "yanglun-p06", "layer": "本文", "quote": "今任嘉所坐狼籍未受辜戮猥以垢臭改典大郡自非案坐舉者無以禁絶姦萌"},
+  {"id": "yanglun-p07", "layer": "本文", "quote": "豈非本舉之主不加之罪乎"},
+  {"id": "yanglun-p08", "layer": "本文", "quote": "尚書奏倫探知密事徼以求直坐不敬結鬼薪詔書以倫數進忠言特原之免歸田里"},
+  {"id": "yanglun-p09", "layer": "本文", "quote": "陽嘉二年徴拜太中大夫将軍梁商以為長史諫諍不合出補常山王傅"},
+  {"id": "yanglun-p10", "layer": "本文", "quote": "有留死一尺無北行一寸刎頸不易九裂不恨匹夫所執彊於三軍固敢有辭"},
+  {"id": "yanglun-p11", "layer": "本文", "quote": "遂徴詣廷尉有詔原罪"},
+  {"id": "yanglun-p12", "layer": "本文", "quote": "倫前後三徴皆以直諫不合既歸閉門講授自絶人事公車復徴遜遁不行卒於家中"},
+  {"id": "yanglun-p13", "layer": "本文", "quote": "豺狼之吏至今不絶者豈非本舉之主不加之罪乎"}
+ ],
+ "events": [
+  {"id": "yanglun-e01", "person": "yang-lun", "kind": "学業", "layer": "本文", "summary": "字は仲理、陳留東昏の人。司徒の丁鴻に師事し、古文尚書を習った。", "participants": [{"role": "師", "name": "丁鴻", "person": "ding-hong"}], "evidence": ["yanglun-p01"]},
+  {"id": "yanglun-e02", "person": "yang-lun", "kind": "辞任", "office": "文學掾", "layer": "本文", "summary": "郡の文學掾となったが、時と合わないとして去り、大沢で教え、弟子は千余人に至った。", "evidence": ["yanglun-p02"], "links": [{"to": "yanglun-e03", "kind": "経路"}]},
+  {"id": "yanglun-e03", "person": "yang-lun", "kind": "辞退", "date_original": "元初中", "layer": "本文", "summary": "元初中、郡の礼請、三府の辟、公車の徴を、みな病と辞した。", "evidence": ["yanglun-p03"]},
+  {"id": "yanglun-e04", "person": "yang-lun", "kind": "徴召", "office": "博士・清河王傅", "layer": "本文", "summary": "のち特に博士に徴され、清河王の傅となった。", "evidence": ["yanglun-p04"], "links": [{"to": "yanglun-e03", "kind": "応答"}, {"to": "yanglun-e05", "kind": "経路"}]},
+  {"id": "yanglun-e05", "person": "yang-lun", "kind": "処罰", "layer": "本文", "summary": "安帝が崩じると官を棄てて喪に奔り、闕下で泣き続けた。閻太后は勝手に職を去ったとして罪に当てた。順帝が即位して刑を免じ、恭陵で喪を行わせた。", "participants": [{"role": "下した者", "name": "閻太后", "person": "yan-taihou"}, {"role": "救済者", "name": "順帝", "person": "shun-di"}], "evidence": ["yanglun-p05"], "links": [{"to": "yanglun-e06", "kind": "経路"}]},
+  {"id": "yanglun-e06", "person": "yang-lun", "kind": "上書", "office": "侍中", "layer": "本文", "summary": "侍中のとき、貪った邵陵令の任嘉が武威太守に遷り、臧罪千万が発覚した。倫は推挙した者も罰しなければ姦は絶えないと説いた。", "participants": [{"role": "罰せられた者", "name": "任嘉"}], "evidence": ["yanglun-p06", "yanglun-p07"]},
+  {"id": "yanglun-e07", "person": "yang-lun", "kind": "処罰", "layer": "本文", "summary": "尚書は、密事を探って直を求め不敬だとして、鬼薪の刑を奏した。詔は、しばしば忠言を進めたとして許し、田里に帰した。", "evidence": ["yanglun-p08"], "links": [{"to": "yanglun-e06", "kind": "応答"}, {"to": "yanglun-e08", "kind": "経路"}]},
+  {"id": "yanglun-e08", "person": "yang-lun", "kind": "任命", "office": "太中大夫・大將軍長史・常山王傅", "date_original": "陽嘉二年", "layer": "本文", "summary": "陽嘉二年、太中大夫に徴され、梁商の長史となったが、諫めて合わず常山王の傅に出された。", "participants": [{"role": "用いた者", "name": "梁商", "person": "liang-shang"}], "evidence": ["yanglun-p09"]},
+  {"id": "yanglun-e09", "person": "yang-lun", "kind": "辞退", "layer": "本文", "summary": "病として官に行かず、発つよう促されると「留まって一尺で死ぬとも、北へ一寸も行かない。頸を刎ねても易えず、九つに裂いても恨まない」と上言した。廷尉に徴され、罪は許された。", "evidence": ["yanglun-p10", "yanglun-p11"], "links": [{"to": "yanglun-e08", "kind": "応答"}, {"to": "yanglun-e10", "kind": "経路"}]},
+  {"id": "yanglun-e10", "person": "yang-lun", "kind": "辞退", "layer": "本文", "summary": "前後三度の徴にみな直諫で合わず、帰って門を閉じて教え、公車の復た徴すのにも行かず、家で死んだ。", "evidence": ["yanglun-p12"]}
+ ],
+ "notes": [
+  {"id": "yanglun-q01", "kind": "考察", "person": "yang-lun", "persons": ["shun-di", "liang-shang", "ding-hong"], "title": "推した者の罪を問え", "detail": "任嘉のことで、推挙した主も坐すべきだと言う。永平から後の詔にも、挙げた者を坐させる決まりがたびたび出る。推挙の責任を実際に問わないことへの批判として、孝廉の制度の裏側の記事になる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["yanglun-e06"], "evidence": ["yanglun-p13"]}
+ ],
+ "surveys": [
+  {"person": "yang-lun", "topic": "孝廉", "status": "記載なし", "note": "楊倫傳を終わりまで読んだ。文學掾から、博士の特徴。孝廉の記事は無い。"}
+ ]
+}

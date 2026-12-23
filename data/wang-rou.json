@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 98, "juan_common": "68", "biography": "郭太𫝊"},
+ "passages": [
+  {"id": "wangrou-p01", "layer": "本文", "quote": "王柔字叔優弟澤字季道林宗同郡晋陽縣人也兄弟總角共𠉀林宗以訪才行所宜"},
+  {"id": "wangrou-p02", "layer": "本文", "quote": "叔優當以仕進顯季道當以經術通"},
+  {"id": "wangrou-p03", "layer": "本文", "quote": "後果如所言柔為䕶匈奴中郎將澤為代郡太守"}
+ ],
+ "events": [
+  {"id": "wangrou-e01", "person": "wang-rou", "kind": "評価", "office": "䕶匈奴中郎將", "layer": "本文", "summary": "字は叔優。弟の澤（字は季道）と総角で林宗を訪ねた。「叔優は仕進で顕れ、季道は経術で通じる。道を違えば至れない」。言のとおり柔は護匈奴中郎將、澤は代郡太守となった。", "participants": [{"role": "評価者", "name": "林宗", "person": "guo-linzong"}, {"role": "弟", "name": "澤"}], "evidence": ["wangrou-p01", "wangrou-p02", "wangrou-p03"]}
+ ],
+ "surveys": [
+  {"person": "wang-rou", "topic": "孝廉", "status": "記載なし", "note": "郭太傳の附の王柔の記事を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

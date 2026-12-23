@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 63, "juan_common": "33", "biography": "鄭𢎞傳"},
+ "passages": [
+  {"id": "zhenghong-p01", "layer": "本文", "quote": "鄭𢎞字巨君㑹稽山陰人也"},
+  {"id": "zhenghong-p02", "layer": "本文", "quote": "𢎞少為鄉嗇夫太守第五倫行春見而深奇之召署督郵舉孝亷"},
+  {"id": "zhenghong-p03", "layer": "本文", "quote": "英謀反發覺以疏引貺貺被収捕疾病於道亡沒妻子閉繫詔獄掠考連年諸生故人懼相連及皆改變名姓以逃其禍𢎞獨髠頭負鈇鑕詣闕上章為貺訟罪顯宗覺悟即赦其家屬𢎞躬送貺喪"},
+  {"id": "zhenghong-p04", "layer": "本文", "quote": "請使郎補千石令史為長帝從其議𢎞前後所陳有補益王政者皆著之南宫以為故事"},
+  {"id": "zhenghong-p05", "layer": "本文", "quote": "衆為大司農舊交阯七郡貢獻運轉皆從東冶汎海而至風波艱阻沉溺相係𢎞奏開零陵桂陽嶠道於是夷通至今遂為常路在職二年所息省三億萬計"},
+  {"id": "zhenghong-p06", "layer": "本文", "quote": "代鄧彪為太尉時舉將第五倫為司空班次在下每正朔朝見𢎞曲躬而自卑帝問知其故遂聽置雲母屏風分隔其間由此以為故事"},
+  {"id": "zhenghong-p07", "layer": "本文", "quote": "奏尚書張林阿附侍中竇憲"},
+  {"id": "zhenghong-p08", "layer": "本文", "quote": "憲奏𢎞大臣漏泄宻事帝詰讓𢎞収上印綬"},
+  {"id": "zhenghong-p09", "layer": "本文", "quote": "病篤上書陳謝并言竇憲之短"},
+  {"id": "zhenghong-p10", "layer": "本文", "quote": "臨歿悉還賜物勑妻子褐巾布衣素棺殯殮以還鄉里"},
+  {"id": "zhenghong-p11", "layer": "本文", "quote": "𢎞曲躬而自卑帝問知其故遂聽置雲母屏風分隔其間"}
+ ],
+ "events": [
+  {"id": "zhenghong-e01", "person": "zheng-hong", "kind": "推薦", "category": "孝廉", "office": "鄉嗇夫・督郵", "layer": "本文", "count_status": "1件", "summary": "字は巨君。鄉嗇夫のとき、春に巡る太守の第五倫に奇とされて督郵となり、孝廉に挙げられた。", "participants": [{"role": "推薦者", "name": "第五倫", "person": "diwu-lun"}], "evidence": ["zhenghong-p01", "zhenghong-p02"], "links": [{"to": "zhenghong-e02", "kind": "経路"}, {"to": "zhenghong-e05", "kind": "作用"}]},
+  {"id": "zhenghong-e02", "person": "zheng-hong", "kind": "救済", "layer": "本文", "summary": "楚王英の獄に師の焦貺が引かれ道で死に、妻子が連年拷問された。諸生が姓名を変えて逃げるなか、独り髪を落とし鉄鎖を負って闕に上章し、顯宗は家属を赦した。", "participants": [{"role": "師", "name": "貺", "person": "jiao-kuang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "顯宗", "person": "ming-di"}, {"role": "相手", "name": "英", "person": "liu-ying-chu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhenghong-p03"], "links": [{"to": "zhenghong-e03", "kind": "経路"}]},
+  {"id": "zhenghong-e03", "person": "zheng-hong", "kind": "制度", "office": "騶令・淮陰太守・尚書令", "date_original": "建初", "layer": "本文", "summary": "尚書令として、報いの薄い尚書郎を千石の令に、令史を長に補すよう奏し、從われた。述べたことは南宮に著されて故事となった。", "participants": [{"role": "納れた者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhenghong-p04"], "links": [{"to": "zhenghong-e04", "kind": "経路"}]},
+  {"id": "zhenghong-e04", "person": "zheng-hong", "kind": "治績", "office": "平原相・侍中・大司農", "date_original": "建初八年", "date_reading": {"era": "建初", "year": 8, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "大司農として、交阯の貢献が海で沈むのを、零陵・桂陽の嶠道を開いて通じさせ、のちの常の路とした。二年で三億万を省いた。", "participants": [{"role": "前任", "name": "衆", "person": "zheng-zhong-zn", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhenghong-p05"]},
+  {"id": "zhenghong-e05", "person": "zheng-hong", "kind": "任命", "office": "太尉", "date_original": "元和元年", "date_reading": {"era": "元和", "year": 1, "certainty": "文脈", "reason": "前に出る「元和」の年の数えに続く。"}, "layer": "本文", "summary": "鄧彪に代わって太尉。挙主の第五倫が司空で下の席にあり、朝見のたび身を曲げてへりくだった。帝は雲母の屏風で隔てさせ、これが故事となった。", "participants": [{"role": "相手", "name": "第五倫", "person": "diwu-lun"}, {"role": "前任", "name": "鄧彪", "person": "deng-biao"}], "evidence": ["zhenghong-p06"], "links": [{"to": "zhenghong-e06", "kind": "経路"}]},
+  {"id": "zhenghong-e06", "person": "zheng-hong", "kind": "弾劾", "layer": "本文", "summary": "竇憲に阿る尚書の張林と、憲の客の洛陽令の楊光の貪りを奏した。吏が光に漏らし、憲は「密事を漏らした」と逆に奏して印綬を収めさせた。", "participants": [{"role": "弾劾された者", "name": "張林", "person": "zhang-lin"}, {"role": "誣告者", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "詰問者", "name": "帝"}], "evidence": ["zhenghong-p07", "zhenghong-p08"], "links": [{"to": "zhenghong-e07", "kind": "経路"}]},
+  {"id": "zhenghong-e07", "person": "zheng-hong", "kind": "死", "layer": "本文", "summary": "病が篤いなか、なお憲の短を上書した。帝が医を遣った時には死んでいた。賜り物を還し、布衣素棺で帰れと命じた。", "participants": [{"role": "訴えられた者", "name": "竇憲", "person": "dou-xian"}], "evidence": ["zhenghong-p09", "zhenghong-p10"]}
+ ],
+ "notes": [
+  {"id": "zhenghong-q01", "kind": "考察", "person": "zheng-hong", "persons": ["diwu-lun"], "title": "挙主への礼", "detail": "孝廉に挙げた人と挙げられた人が三公に並び、官の序列と恩の序列が逆になった。屏風で隔てるしかなかったことに、挙主・故吏の関わりの重さが見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zhenghong-e01", "zhenghong-e05"], "evidence": ["zhenghong-p11"]}
+ ],
+ "surveys": [
+  {"person": "zheng-hong", "topic": "孝廉", "status": "記載あり", "note": "鄭𢎞傳を終わりまで読んだ。「太守第五倫行春見而深奇之召署督郵舉孝亷」。"}
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 42, "juan_common": "12", "biography": "王昌傳"},
+ "passages": [
+  {"id": "wangchanglang-p01", "layer": "本文", "quote": "王昌一名郎趙國邯鄲人也素為卜相工明星歴常以為河北有天子氣時趙繆王子林好竒數任俠於趙魏間多通豪猾而郎與之親善"},
+  {"id": "wangchanglang-p02", "layer": "本文", "quote": "郎緣是詐稱真子輿云"},
+  {"id": "wangchanglang-p03", "layer": "本文", "quote": "林等遂率車騎數百晨入邯鄲城止於王宫立郎為天子林為丞相李育為大司馬張參為大將軍"},
+  {"id": "wangchanglang-p04", "layer": "本文", "quote": "郎以百姓思漢既多言翟義不死故詐稱之以從人望於是趙國以北遼東以西皆從風而靡"},
+  {"id": "wangchanglang-p05", "layer": "本文", "quote": "光武曰設使成帝復生天下不可得況詐子輿者乎"},
+  {"id": "wangchanglang-p06", "layer": "本文", "quote": "郎少傅李立為反間開門内漢兵遂拔邯鄲郎夜亡走道死追斬之"}
+ ],
+ "events": [
+  {"id": "wangchanglang-e01", "person": "wang-chang-lang", "kind": "出自", "layer": "本文", "summary": "一名は郎、趙國邯鄲の人。卜相をなし、河北に天子の気があるとした。趙繆王の子の林と親しかった。", "participants": [{"role": "親しかった者", "name": "林"}], "evidence": ["wangchanglang-p01"], "links": [{"to": "wangchanglang-e02", "kind": "経路"}]},
+  {"id": "wangchanglang-e02", "person": "wang-chang-lang", "kind": "即位", "date_original": "更始元年十二月", "layer": "本文", "summary": "成帝の子の子輿だと詐称し、更始元年十二月、林や大豪の李育・張參に邯鄲で立てられた。", "participants": [{"role": "立てた者", "name": "林"}], "evidence": ["wangchanglang-p02", "wangchanglang-p03"], "links": [{"to": "wangchanglang-e03", "kind": "作用"}]},
+  {"id": "wangchanglang-e03", "person": "wang-chang-lang", "kind": "詔命", "layer": "本文", "summary": "翟義がなお生きるとも偽って人望に従い、趙國以北・遼東以西がみな靡いた。", "evidence": ["wangchanglang-p04"], "links": [{"to": "wangchanglang-e04", "kind": "作用"}]},
+  {"id": "wangchanglang-e04", "person": "wang-chang-lang", "kind": "敗北", "layer": "本文", "summary": "光武に邯鄲を囲まれ、杜威が「實に成帝の遺体」と降を請うたが「成帝が生き返っても天下は得られない。まして偽の子輿が」と退けられた。李立が門を開き、夜に逃げて斬られた。", "participants": [{"role": "敗った者", "name": "光武", "person": "guangwu-di"}, {"role": "内応した者", "name": "李立"}], "evidence": ["wangchanglang-p05", "wangchanglang-p06"]}
+ ],
+ "surveys": [
+  {"person": "wang-chang-lang", "topic": "孝廉", "status": "該当なし", "note": "王昌傳を終わりまで読んだ。自ら帝を称した人。"}
+ ]
+}

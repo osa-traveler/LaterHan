@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 108, "juan_common": "78", "biography": "單超傳"},
+ "passages": [
+  {"id": "zuoguan-p01", "layer": "本文", "quote": "單超左悺前詣河南尹不疑禮敬小簡不疑收其兄弟送洛陽獄"},
+  {"id": "zuoguan-p02", "layer": "本文", "quote": "悺衡遷中常侍"},
+  {"id": "zuoguan-p03", "layer": "本文", "quote": "悺上蔡侯"},
+  {"id": "zuoguan-p04", "layer": "本文", "quote": "司隸校尉韓演因奏悺罪惡及其兄太僕南鄉侯稱請託州郡聚歛為姦賔客放縱侵犯吏民悺稱皆自殺"}
+ ],
+ "events": [
+  {"id": "zuoguan-e01", "person": "zuo-guan", "kind": "事件", "office": "小黃門史・中常侍", "date_original": "延熹二年", "date_reading": {"era": "延熹", "year": 2, "certainty": "文脈", "reason": "前に出る「延熹」の年の数えに続く。"}, "layer": "本文", "summary": "小黃門史。單超と河南尹の梁不疑を訪ねて礼が小慢だとして兄弟を獄に送られ、恨んだ。帝と梁冀の誅を定め、中常侍、上蔡侯。", "participants": [{"role": "相手", "name": "不疑", "person": "liang-buyi"}, {"role": "共同者", "name": "單超", "person": "shan-chao"}], "evidence": ["zuoguan-p01", "zuoguan-p02", "zuoguan-p03"], "links": [{"to": "zuoguan-e02", "kind": "経路"}]},
+  {"id": "zuoguan-e02", "person": "zuo-guan", "kind": "死", "date_original": "明年", "date_reading": {"era": "延熹", "year": 8, "certainty": "文脈", "reason": "七年の「明年」。"}, "layer": "本文", "summary": "韓演に、兄の太僕の稱とともに、州郡に請託し賓客が吏民を侵したと奏され、ともに自殺した。", "participants": [{"role": "弾劾した者", "name": "韓演", "person": "han-yan-yc"}, {"role": "相手", "name": "稱"}], "evidence": ["zuoguan-p04"]}
+ ],
+ "surveys": [
+  {"person": "zuo-guan", "topic": "孝廉", "status": "該当なし", "note": "單超傳の附の左悺の記事を終わりまで読んだ。宦官で、推薦の入口を通らない。"}
+ ]
+}

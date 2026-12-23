@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 42, "juan_common": "12", "biography": "張步傳"},
+ "passages": [
+  {"id": "zhangbu-p01", "layer": "本文", "quote": "張步字文公琅邪不其人也漢兵之起步亦聚衆數千轉攻傍縣下數城自為五威將軍遂據本郡"},
+  {"id": "zhangbu-p02", "layer": "本文", "quote": "梁王劉永自以更始所立貪步兵彊承制拜步輔漢大將軍忠節侯督青徐二州"},
+  {"id": "zhangbu-p03", "layer": "本文", "quote": "建武三年光武遣光祿大夫伏隆持節使齊拜步為東萊太守劉永聞隆至劇乃馳遣立步為齊王步即殺隆而受永命"},
+  {"id": "zhangbu-p04", "layer": "本文", "quote": "五年步聞帝將攻之"},
+  {"id": "zhangbu-p05", "layer": "本文", "quote": "耿弇破斬費邑進拔臨淄"},
+  {"id": "zhangbu-p06", "layer": "本文", "quote": "步曰負負無可言者"},
+  {"id": "zhangbu-p07", "layer": "本文", "quote": "步遂斬茂使使奉其首降"},
+  {"id": "zhangbu-p08", "layer": "本文", "quote": "封步為安丘侯後與家屬居洛陽"},
+  {"id": "zhangbu-p09", "layer": "本文", "quote": "八年夏步將妻子逃奔臨淮與弟𢎞藍欲招其故衆乗船入海琅邪太守陳俊追擊斬之"}
+ ],
+ "events": [
+  {"id": "zhangbu-e01", "person": "zhang-bu", "kind": "起兵", "layer": "本文", "summary": "字は文公、琅邪不其の人。漢兵が起こると数千を集め、本郡に拠って五威將軍と称した。", "evidence": ["zhangbu-p01"], "links": [{"to": "zhangbu-e02", "kind": "作用"}]},
+  {"id": "zhangbu-e02", "person": "zhang-bu", "kind": "任命", "office": "輔漢大將軍", "layer": "本文", "summary": "劉永から輔漢大將軍・忠節侯を授かり、弟の弘・藍・壽と齊地に広がった。", "participants": [{"role": "命じた者", "name": "劉永", "person": "liu-yong"}], "evidence": ["zhangbu-p02"], "links": [{"to": "zhangbu-e03", "kind": "経路"}]},
+  {"id": "zhangbu-e03", "person": "zhang-bu", "kind": "事件", "date_original": "建武三年", "layer": "本文", "summary": "三年、光武が伏隆を遣って東萊太守としたが、永が齊王に立てると、隆を殺して永の命を受けた。", "participants": [{"role": "殺された者", "name": "隆", "person": "fu-long", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "立てた者", "name": "劉永", "person": "liu-yong"}], "evidence": ["zhangbu-p03"], "links": [{"to": "zhangbu-e04", "kind": "作用"}]},
+  {"id": "zhangbu-e04", "person": "zhang-bu", "kind": "敗北", "date_original": "五年", "date_reading": {"era": "建武", "year": 5, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "五年、耿弇に費邑を斬られ、臨淄で大敗した。救いに来た蘇茂に責められ「負負、言うべき言葉が無い」と言った。", "participants": [{"role": "敗った者", "name": "耿弇", "person": "geng-yan"}], "evidence": ["zhangbu-p04", "zhangbu-p05", "zhangbu-p06"]},
+  {"id": "zhangbu-e05", "person": "zhang-bu", "kind": "帰属", "layer": "本文", "summary": "相斬って降る者は列侯との使いに、茂を斬って首を奉じ、安丘侯に封じられて洛陽に住んだ。", "participants": [{"role": "殺された者", "name": "茂"}], "evidence": ["zhangbu-p07", "zhangbu-p08"], "links": [{"to": "zhangbu-e04", "kind": "応答"}, {"to": "zhangbu-e06", "kind": "経路"}]},
+  {"id": "zhangbu-e06", "person": "zhang-bu", "kind": "死", "date_original": "八年夏", "date_reading": {"era": "建武", "year": 8, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "八年、妻子と臨淮に逃れ、旧衆を招いて海に入ろうとし、琅邪太守の陳俊に斬られた。", "participants": [{"role": "殺した者", "name": "陳俊", "person": "chen-jun"}], "evidence": ["zhangbu-p09"]}
+ ],
+ "surveys": [
+  {"person": "zhang-bu", "topic": "孝廉", "status": "記載なし", "note": "張步傳を、王閎の附まで読んだ。自ら起兵した人。孝廉の記事は無い。"}
+ ]
+}

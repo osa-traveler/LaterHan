@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 75, "juan_common": "45", "biography": "袁安傳（子敞𤣥孫閎）"},
+ "passages": [
+  {"id": "yuanchang-p01", "layer": "本文", "quote": "敞字叔平少傳易經教授以父任為太子舍人"},
+  {"id": "yuanchang-p02", "layer": "本文", "quote": "和帝時歴位將軍大夫侍中出為東郡太守徵拜太僕光禄勲元初三年代劉愷為司空"},
+  {"id": "yuanchang-p03", "layer": "本文", "quote": "明年坐子與尚書郎張俊交通漏洩省中語策免敞亷勁不阿權貴失鄧氏㫖遂自殺"},
+  {"id": "yuanchang-p04", "layer": "本文", "quote": "俊自獄中占獄吏上書自訟書奏而俊獄已報廷尉將出榖門臨行刑鄧太后詔馳騎以減死論"},
+  {"id": "yuanchang-p05", "layer": "本文", "quote": "廷尉鞠遣歐刀在前棺絮在後魂魄飛揚形容已枯"},
+  {"id": "yuanchang-p06", "layer": "本文", "quote": "當時皆哀其文"},
+  {"id": "yuanchang-p07", "layer": "本文", "quote": "朝廷由此薄敞罪而隠其死以三公禮葬之復其官"}
+ ],
+ "events": [
+  {"id": "yuanchang-e01", "person": "yuan-chang", "kind": "恩蔭", "office": "太子舍人", "layer": "本文", "summary": "字は叔平。易經を伝えて教え、父の任で太子舍人となった。", "evidence": ["yuanchang-p01"], "links": [{"to": "yuanchang-e02", "kind": "経路"}]},
+  {"id": "yuanchang-e02", "person": "yuan-chang", "kind": "任命", "office": "侍中・東郡太守・太僕・光禄勲・司空", "date_original": "元初三年", "layer": "本文", "summary": "和帝の時に将軍・大夫・侍中を歴、東郡太守、太僕、光禄勲。元初三年、劉愷に代わって司空。", "participants": [{"role": "前任", "name": "劉愷", "person": "liu-kai"}], "evidence": ["yuanchang-p02"], "links": [{"to": "yuanchang-e03", "kind": "経路"}]},
+  {"id": "yuanchang-e03", "person": "yuan-chang", "kind": "免職", "date_original": "明年", "date_reading": {"era": "元初", "year": 4, "certainty": "文脈", "reason": "前の「元初三年」の翌年。"}, "layer": "本文", "summary": "翌年、子が尚書郎の張俊と省中の語を漏らした罪で策免された。廉勁で権貴に阿らず鄧氏の旨を失い、自殺した。", "participants": [{"role": "連坐のもと", "name": "張俊", "person": "zhang-jun-sj"}], "evidence": ["yuanchang-p03"]},
+  {"id": "yuanchang-e04", "person": "zhang-jun-sj", "kind": "逸話", "layer": "本文", "summary": "張俊は、不行跡の同僚を奏そうとして私書を盗まれ、死刑が決まった。獄中から上書して自ら訟え、穀門を出て刑の行われる寸前に、鄧太后の詔で死を減じられた。謝の書は人々を哀しませた。", "participants": [{"role": "救済者", "name": "鄧太后", "person": "deng-taihou"}], "evidence": ["yuanchang-p04", "yuanchang-p05", "yuanchang-p06"], "links": [{"to": "yuanchang-e05", "kind": "作用"}]},
+  {"id": "yuanchang-e05", "person": "yuan-chang", "kind": "顕彰", "layer": "本文", "summary": "朝廷はこれで敞の罪を薄いとし、その死を隠して三公の礼で葬り、官を復した。", "evidence": ["yuanchang-p07"], "links": [{"to": "yuanchang-e03", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "yuanchang-r01", "person": "yuan-chang", "kind": "父", "other": "yuan-an", "layer": "本文", "note": "安が父（伝の見出しに「子敞」）。", "evidence": ["yuanchang-p01"]}
+ ],
+ "surveys": [
+  {"person": "yuan-chang", "topic": "孝廉", "status": "記載なし", "note": "袁安傳の子の敞の附を読んだ。父の任で太子舍人。孝廉の記事は無い。"}
+ ]
+}

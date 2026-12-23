@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 48, "juan_common": "18", "biography": "臧宫傳"},
+ "passages": [
+  {"id": "zanggong-p01", "layer": "本文", "quote": "臧宫字君翁潁川郟人也少為縣亭長游徼後率賔客入下江兵中為校尉"},
+  {"id": "zanggong-p02", "layer": "本文", "quote": "光武察宫勤力少言甚親納之"},
+  {"id": "zanggong-p03", "layer": "本文", "quote": "越人謀畔從蜀宫兵少力不能制"},
+  {"id": "zanggong-p04", "layer": "本文", "quote": "宫夜使鋸斷城門限令車聲回轉出入至旦"},
+  {"id": "zanggong-p05", "layer": "本文", "quote": "相告以漢兵大至其渠帥乃奉牛酒以勞軍營"},
+  {"id": "zanggong-p06", "layer": "本文", "quote": "宫矯制取以自益晨夜進兵多張旗幟登山鼓噪"},
+  {"id": "zanggong-p07", "layer": "本文", "quote": "因從擊大破之"},
+  {"id": "zanggong-p08", "layer": "本文", "quote": "延岑奔成都"},
+  {"id": "zanggong-p09", "layer": "本文", "quote": "降者以十萬數"},
+  {"id": "zanggong-p10", "layer": "本文", "quote": "歴成都城下至呉漢營飲酒高㑹"},
+  {"id": "zanggong-p11", "layer": "本文", "quote": "窮冦難量還營願従它道矣宫不従復路而歸賊亦不敢近之"},
+  {"id": "zanggong-p12", "layer": "本文", "quote": "與呉漢並滅公孫述"},
+  {"id": "zanggong-p13", "layer": "本文", "quote": "拜宫為廣漢太守"},
+  {"id": "zanggong-p14", "layer": "本文", "quote": "宫還遷城門校尉復轉左中郎將"},
+  {"id": "zanggong-p15", "layer": "本文", "quote": "帝笑曰常勝之家難與慮敵吾方自思之二十七年宫乃與楊虚侯馬武上書曰"},
+  {"id": "zanggong-p16", "layer": "本文", "quote": "柔能制剛弱能制彊"},
+  {"id": "zanggong-p17", "layer": "本文", "quote": "自是諸將莫敢復言兵事者"}
+ ],
+ "events": [
+  {"id": "zanggong-e01", "person": "zang-gong", "kind": "地方属吏", "office": "亭長・游徼", "layer": "本文", "summary": "字は君翁、潁川郟の人。縣の亭長・游徼から下江兵に入り、光武に従った。勤力で言葉少なく、親しまれた。", "participants": [{"role": "用いた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["zanggong-p01", "zanggong-p02"], "links": [{"to": "zanggong-e02", "kind": "経路"}]},
+  {"id": "zanggong-e02", "person": "zang-gong", "kind": "戦功", "office": "輔威將軍", "layer": "本文", "summary": "中盧で、越人が蜀に畔こうとすると、夜に城門の閾を鋸で断ち、車を朝まで出入りさせて音を聞かせた。大軍が来たと思った越人は牛酒を奉じた。", "evidence": ["zanggong-p03", "zanggong-p04", "zanggong-p05"], "links": [{"to": "zanggong-e03", "kind": "経路"}]},
+  {"id": "zanggong-e03", "person": "zang-gong", "kind": "戦功", "layer": "本文", "summary": "糧が尽きて兵が散りかけたとき、岑彭へ送られる馬七百匹を矯制して取り、旗を多く張り山に登って鼓噪し、延岑を大いに破った。降る者は十万を数えた。", "participants": [{"role": "敗れた者", "name": "延岑"}], "evidence": ["zanggong-p06", "zanggong-p07", "zanggong-p08", "zanggong-p09"], "links": [{"to": "zanggong-e04", "kind": "経路"}]},
+  {"id": "zanggong-e04", "person": "zang-gong", "kind": "逸話", "layer": "本文", "summary": "成都の城下を過ぎて吳漢の営で酒を飲み、別の道を還れと言われたが、来た道を戻った。賊も近づかなかった。ともに公孫述を滅ぼした。", "participants": [{"role": "共同者", "name": "呉漢", "person": "wu-han"}, {"role": "敗れた者", "name": "公孫述", "person": "gongsun-shu"}], "evidence": ["zanggong-p10", "zanggong-p11", "zanggong-p12"], "links": [{"to": "zanggong-e05", "kind": "経路"}]},
+  {"id": "zanggong-e05", "person": "zang-gong", "kind": "任命", "office": "廣漢太守・城門校尉・左中郎將", "layer": "本文", "summary": "廣漢太守、のち城門校尉、左中郎將。", "evidence": ["zanggong-p13", "zanggong-p14"], "links": [{"to": "zanggong-e06", "kind": "経路"}]},
+  {"id": "zanggong-e06", "person": "zang-gong", "kind": "上書", "date_original": "二十七年", "date_reading": {"era": "建武", "year": 27, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "匈奴の飢疫に、馬武とともに五千騎で滅ぼすことを願った。帝は黄石公記の「柔よく剛を制す」を引いて退け、以後、兵を言う諸将は無かった。", "participants": [{"role": "共同者", "name": "馬武", "person": "ma-wu"}, {"role": "退けた者", "name": "帝"}], "evidence": ["zanggong-p15", "zanggong-p16", "zanggong-p17"]}
+ ],
+ "surveys": [
+  {"person": "zang-gong", "topic": "孝廉", "status": "記載なし", "note": "臧宮傳を終わりまで読んだ。縣の亭長から。孝廉の記事は無い。"}
+ ]
+}

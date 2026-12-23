@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "孔僖傳"},
+ "passages": [
+  {"id": "kongxi-p01", "layer": "本文", "quote": "孔僖字仲和魯國魯人也自安國以下世傳古文尚書毛詩"},
+  {"id": "kongxi-p02", "layer": "本文", "quote": "曽祖父子建少遊長安與崔篆友善"},
+  {"id": "kongxi-p03", "layer": "本文", "quote": "吾有布衣之心子有衮冕之志"},
+  {"id": "kongxi-p04", "layer": "本文", "quote": "僖與崔篆孫駰復相友善同遊太學習春秋"},
+  {"id": "kongxi-p05", "layer": "本文", "quote": "僖曰書傳若此多矣鄰房生梁郁儳和之曰如此武帝亦是狗邪僖駰黙然不對郁怒恨之陰上書告駰僖誹謗先帝刺譏當世"},
+  {"id": "kongxi-p06", "layer": "本文", "quote": "僖以吏捕方至恐誅乃上書肅宗自訟曰臣之愚意以為凡言誹謗者謂實無此事而虚加誣之也至如孝武皇帝政之美惡顯在漢史坦如日月"},
+  {"id": "kongxi-p07", "layer": "本文", "quote": "帝始亦無罪僖等意及書奏立詔勿問拜僖蘭臺令史"},
+  {"id": "kongxi-p08", "layer": "本文", "quote": "元和二年春帝東廵狩還過魯幸闕里以太牢祠孔子"},
+  {"id": "kongxi-p09", "layer": "本文", "quote": "今日之㑹寜於卿宗有光榮乎"},
+  {"id": "kongxi-p10", "layer": "本文", "quote": "此乃崇禮先師増煇聖徳至於光榮非所敢承帝大笑曰非聖者子孫焉有斯言乎"},
+  {"id": "kongxi-p11", "layer": "本文", "quote": "遂拜僖郎中"},
+  {"id": "kongxi-p12", "layer": "本文", "quote": "詔僖從還京師使校書東觀冬拜臨晉令崔駰以家林筮之謂為不吉止僖曰子盍辭乎僖曰學不為人仕不擇官吉凶由已而由卜乎在縣三年卒官"},
+  {"id": "kongxi-p13", "layer": "本文", "quote": "遺令即葬二子長彦季彦並十餘嵗蒲坂令許君然勸令反魯對曰今載柩而歸則違父令舍墓而去心所不忍遂留華陰"},
+  {"id": "kongxi-p14", "layer": "本文", "quote": "延光元年河西大雨雹大者如斗安帝詔有道術之士極陳變𤯝乃召季彦見於徳陽殿帝親問其故對曰此皆陰乗陽之徴也今貴臣擅權母后黨盛陛下宜修聖徳慮此二者帝黙然左右皆惡之"},
+  {"id": "kongxi-p15", "layer": "本文", "quote": "舉孝㢘不就三年年四十七終於家"},
+  {"id": "kongxi-p16", "layer": "本文", "quote": "二子長彦季彦並十餘嵗"},
+  {"id": "kongxi-p17", "layer": "本文", "quote": "凡言誹謗者謂實無此事而虚加誣之也"}
+ ],
+ "events": [
+  {"id": "kongxi-e01", "person": "kong-xi", "kind": "出自", "layer": "本文", "summary": "字は仲和、魯國魯の人。安國から代々、古文尚書と毛詩を伝えた。", "evidence": ["kongxi-p01"]},
+  {"id": "kongxi-e02", "person": "kong-xi", "kind": "交友", "layer": "本文", "summary": "曽祖父の子建は崔篆の友で、新への仕官の勧めを「私は布衣の心、あなたは衮冕の志」と断った。僖は篆の孫の駰と太学で友となった。", "participants": [{"role": "友", "name": "駰", "person": "cui-yin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "祖父", "name": "崔篆", "person": "cui-zhuan"}], "evidence": ["kongxi-p02", "kongxi-p03", "kongxi-p04"], "links": [{"to": "kongxi-e03", "kind": "作用"}]},
+  {"id": "kongxi-e03", "person": "kong-xi", "kind": "事件", "layer": "本文", "summary": "吳王夫差を論じ、駰が、武帝もはじめ聖道を信じ、のち前の善を忘れたと言うと、僖は「書伝にはこういうことが多い」と言った。隣の梁郁が「武帝も狗か」と口を挟み、黙っているのを怒って、先帝を謗ると告げた。", "participants": [{"role": "訴えた者", "name": "梁郁"}, {"role": "同坐", "name": "駰", "person": "cui-yin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["kongxi-p05"]},
+  {"id": "kongxi-e04", "person": "kong-xi", "kind": "上書", "layer": "本文", "summary": "捕えられる前に肅宗に上書した。「誹謗とは、無い事を加えること。武帝の善悪は漢史に日月のように明らかだ」。言うことが正しければ改め、違っても容れるべきで、誅せば天下は口を閉ざすと説いた。", "participants": [{"role": "諫められた者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["kongxi-p06"], "links": [{"to": "kongxi-e03", "kind": "応答"}]},
+  {"id": "kongxi-e05", "person": "kong-xi", "kind": "赦免", "office": "蘭臺令史", "layer": "本文", "summary": "帝はもともと罪する気がなく、書が奏されると問うなと詔し、僖を蘭臺令史とした。", "participants": [{"role": "救済者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["kongxi-p07"], "links": [{"to": "kongxi-e04", "kind": "応答"}, {"to": "kongxi-e06", "kind": "経路"}]},
+  {"id": "kongxi-e06", "person": "kong-xi", "kind": "問答", "date_original": "元和二年", "layer": "本文", "summary": "元和二年、帝が闕里で孔子を祠り、孔氏の男子六十三人を集めて「今日の会は卿の宗に光栄か」と問うた。僖は「先師を崇び聖徳を増すもので、光栄などとは敢えて承けません」と答え、帝は大笑いした。", "participants": [{"role": "問うた者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["kongxi-p08", "kongxi-p09", "kongxi-p10"], "links": [{"to": "kongxi-e07", "kind": "経路"}]},
+  {"id": "kongxi-e07", "person": "kong-xi", "kind": "任命", "office": "郎中・臨晉令", "layer": "本文", "summary": "郎中となり、京師で東觀に校書した。冬に臨晉令。駰が筮で不吉と出て止めたが「学は人のためでなく、仕えるに官を選ばない。吉凶は己による」と赴き、三年で死んだ。", "participants": [{"role": "止めた者", "name": "崔駰", "person": "cui-yin"}], "evidence": ["kongxi-p11", "kongxi-p12"], "links": [{"to": "kongxi-e08", "kind": "作用"}]},
+  {"id": "kongxi-e08", "person": "kong-xi", "kind": "遺命", "layer": "本文", "summary": "その地に葬れと遺し、子の長彦と季彦は十余歳で、魯へ帰れとの勧めに「柩を載せて帰れば父の令に違い、墓を捨てるに忍びない」と華陰に留まった。", "participants": [{"role": "子", "name": "長彦"}, {"role": "子", "name": "季彦", "person": "kong-jiyan"}], "evidence": ["kongxi-p13"]},
+  {"id": "kongxi-e09", "person": "kong-jiyan", "kind": "進言", "date_original": "延光元年", "layer": "本文", "summary": "季彦は延光元年、河西の大雹のわけを安帝に問われ「貴臣が権をほしいままにし、母后の党が盛んだからだ」と答え、左右に悪まれた。", "participants": [{"role": "問うた者", "name": "安帝", "person": "an-di"}], "evidence": ["kongxi-p14"]},
+  {"id": "kongxi-e10", "person": "kong-jiyan", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "季彦は孝廉に挙げられた。", "evidence": ["kongxi-p15"]},
+  {"id": "kongxi-e12", "person": "kong-jiyan", "kind": "辞退", "layer": "本文", "summary": "就かず、三年、四十七で家に終わった。", "evidence": ["kongxi-p15"], "links": [{"to": "kongxi-e10", "kind": "応答"}]},
+  {"id": "kongxi-e11", "person": "kong-jiyan", "kind": "辞退", "layer": "本文", "summary": "季彦は孝廉に就かず、四十七で家で死んだ。", "evidence": ["kongxi-p15"], "links": [{"to": "kongxi-e10", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "kongxi-r01", "person": "kong-xi", "kind": "子", "other": "kong-jiyan", "layer": "本文", "note": "長彦と季彦が子。", "evidence": ["kongxi-p16"]}
+ ],
+ "notes": [
+  {"id": "kongxi-q01", "kind": "考察", "person": "kong-xi", "persons": ["zhang-di", "cui-yin", "cai-yong", "wang-yun"], "title": "漢史に書いてあることは、誹謗か", "detail": "孔僖の弁明は、記録された事実を語ることは謗りではない、という筋で立っている。崔駰の伝にも、章帝が駰の文を愛した記事がある。章帝は二人を咎めず、僖を史の役所（蘭臺）に入れた。のちに蔡邕が、王允に「謗史」を恐れられて許されなかった話と並べると、違いがよく見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["kongxi-e04", "kongxi-e05"], "evidence": ["kongxi-p17"]}
+ ],
+ "surveys": [
+  {"person": "kong-xi", "topic": "孝廉", "status": "記載なし", "note": "孔僖傳を、二子と褒成侯の系まで読んだ。僖は上書のあと蘭臺令史。孝廉に挙げられたのは子の季彦。"}
+ ]
+}

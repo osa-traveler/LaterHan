@@ -577,6 +577,14 @@ def _is_biography_of(con, biography: Optional[str], person_id: str) -> bool:
     return any(head.startswith(n) for n in names)
 
 
+def _names_emperor(con, passage, person_id: str) -> bool:
+    """本紀には伝の見出しが無い。引用がその帝の諱（「諱秀」）を書いていれば、その人のものと見る。"""
+    if passage["biography"]:
+        return False
+    names = con.execute("SELECT name FROM person_names WHERE person_id = ? AND kind = '諱'", (person_id,))
+    return any("諱" + r["name"] in passage["quote"] for r in names)
+
+
 def load_origins(con, records: dict) -> List[str]:
     """本貫を入れる。人物・場所・引用が全部入ってから呼ぶ。"""
     report: List[str] = []
@@ -608,7 +616,7 @@ def load_origins(con, records: dict) -> List[str]:
         for v, l in zip(via, links):
             need("persons", v, person, "たどった人")
             need("passages", l, person, "つながりの根拠")
-        if via and not _is_biography_of(con, passage["biography"], via[-1]):
+        if via and not (_is_biography_of(con, passage["biography"], via[-1]) or _names_emperor(con, passage, via[-1])):
             raise DataError("本貫（%s）の引用 %s は、たどった先の人（%s）の伝のものでない" % (person, o["passage"], via[-1]))
         _upsert(con, "origins", {
             "person_id": person, "place_id": o["place"], "passage_id": o["passage"],

@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "李育傳"},
+ "passages": [
+  {"id": "liyuru-p01", "layer": "本文", "quote": "李育字元春扶風漆人也少習公羊春秋沈思專精博覽書傳知名太學"},
+  {"id": "liyuru-p02", "layer": "本文", "quote": "深為同郡班固所重固奏記薦育於驃騎將軍東平王蒼由是京師貴戚爭徃交之"},
+  {"id": "liyuru-p03", "layer": "本文", "quote": "州郡請召育到輒辭病去常避地敎授門徒數百"},
+  {"id": "liyuru-p04", "layer": "本文", "quote": "嘗讀左氏傳雖樂文采然謂不得聖人深意以為前世陳元范升之徒更相非折而多引圖讖不據理體於是作難左氏義四十一事"},
+  {"id": "liyuru-p05", "layer": "本文", "quote": "建初元年衛尉馬廖舉育方正為議郎後拜博士"},
+  {"id": "liyuru-p06", "layer": "本文", "quote": "四年詔與諸儒論五經於白虎觀育以公羊義難賈逵徃返皆有理證最為通儒"},
+  {"id": "liyuru-p07", "layer": "本文", "quote": "再遷尚書令及馬氏廢育坐為所舉免歸"},
+  {"id": "liyuru-p08", "layer": "本文", "quote": "嵗餘復徴再遷侍中卒於官"},
+  {"id": "liyuru-p09", "layer": "本文", "quote": "建初元年衛尉馬廖舉育方正"},
+  {"id": "liyuru-p10", "layer": "本文", "quote": "及馬氏廢育坐為所舉免歸"}
+ ],
+ "events": [
+  {"id": "liyuru-e01", "person": "li-yu-ru", "kind": "学業", "layer": "本文", "summary": "字は元春、扶風漆の人。公羊春秋を習って沈思し、太学に名を知られた。", "evidence": ["liyuru-p01"]},
+  {"id": "liyuru-e02", "person": "li-yu-ru", "kind": "推薦", "category": "薦", "layer": "本文", "count_status": "1件", "summary": "同じ郡の班固が重んじ、驃騎將軍の東平王蒼に薦めた。貴戚が争って交わりを求めた。", "participants": [{"role": "推薦者", "name": "班固", "person": "ban-gu"}, {"role": "推薦先", "name": "東平王蒼", "person": "liu-cang"}], "evidence": ["liyuru-p02"], "links": [{"to": "liyuru-e03", "kind": "作用"}]},
+  {"id": "liyuru-e03", "person": "li-yu-ru", "kind": "辞任", "layer": "本文", "summary": "州郡の召しには着くとすぐ病と辞し、地を避けて数百人に教えた。", "evidence": ["liyuru-p03"]},
+  {"id": "liyuru-e04", "person": "li-yu-ru", "kind": "著作", "layer": "本文", "summary": "左氏伝の文采を楽しみつつ聖人の深意を得ないとし、陳元・范升らの論は圖讖に頼って理によらないとして、難左氏義四十一事を作った。", "participants": [{"role": "批判者", "name": "陳元", "person": "chen-yuan-cw"}, {"role": "批判者", "name": "范升", "person": "fan-sheng"}], "evidence": ["liyuru-p04"], "links": [{"to": "liyuru-e06", "kind": "経路"}]},
+  {"id": "liyuru-e05", "person": "li-yu-ru", "kind": "推薦", "category": "方正", "office": "議郎・博士", "date_original": "建初元年", "layer": "本文", "count_status": "1件", "summary": "建初元年、衛尉の馬廖が方正に挙げ、議郎、のち博士となった。", "participants": [{"role": "推薦者", "name": "馬廖", "person": "ma-liao"}], "evidence": ["liyuru-p05"], "links": [{"to": "liyuru-e06", "kind": "作用"}, {"to": "liyuru-e07", "kind": "作用"}]},
+  {"id": "liyuru-e06", "person": "li-yu-ru", "kind": "議", "date_original": "四年", "date_reading": {"era": "建初", "year": 4, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "四年、白虎觀で公羊の義により賈逵を難じ、往復に理と証拠があって、最も通儒とされた。", "participants": [{"role": "ともに議した者", "name": "賈逵", "person": "jia-kui"}], "evidence": ["liyuru-p06"]},
+  {"id": "liyuru-e07", "person": "li-yu-ru", "kind": "免職", "office": "尚書令", "layer": "本文", "summary": "尚書令となったが、馬氏が廃されると、その推挙の人として免じられた。", "evidence": ["liyuru-p07"], "links": [{"to": "liyuru-e08", "kind": "経路"}]},
+  {"id": "liyuru-e08", "person": "li-yu-ru", "kind": "任命", "office": "侍中", "layer": "本文", "summary": "一年余りで復た徴され、侍中となって死んだ。", "evidence": ["liyuru-p08"]}
+ ],
+ "notes": [
+  {"id": "liyuru-q01", "kind": "考察", "person": "li-yu-ru", "persons": ["ma-liao", "jia-kui", "ban-gu"], "title": "推した人が倒れると、推された人も去る", "detail": "方正に挙げた馬廖の家が退けられ、学問で立った人が免じられた。推挙が人のつながりとして重く扱われた例。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["liyuru-e05", "liyuru-e07"], "evidence": ["liyuru-p09", "liyuru-p10"]}
+ ],
+ "surveys": [
+  {"person": "li-yu-ru", "topic": "孝廉", "status": "記載なし", "note": "李育傳を終わりまで読んだ。方正に挙げられた。孝廉の記事は無い。"}
+ ]
+}

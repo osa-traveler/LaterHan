@@ -1,0 +1,14 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "甘始傳"},
+ "passages": [
+  {"id": "ganshi-p01", "layer": "本文", "quote": "甘始東郭延年封君達三人者皆方士也"},
+  {"id": "ganshi-p02", "layer": "本文", "quote": "愛嗇精氣不極視大言甘始元放延年皆為操所録問其術而行之"}
+ ],
+ "events": [
+  {"id": "ganshi-e01", "person": "gan-shi", "kind": "逸話", "layer": "本文", "summary": "東郭延年・封君達とともに方士で、精気を惜しみ、大言をしなかった。左慈（元放）・延年とともに曹操に録され、術を問われた。", "participants": [{"role": "ともに書かれた者", "name": "元放", "person": "zuo-ci"}, {"role": "ともに書かれた者", "name": "延年"}, {"role": "相手", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ganshi-p01", "ganshi-p02"]}
+ ],
+ "surveys": [
+  {"person": "gan-shi", "topic": "孝廉", "status": "記載なし", "note": "甘始傳を、東郭延年・封君達まで読んだ。官も孝廉の記事も無い。"}
+ ]
+}

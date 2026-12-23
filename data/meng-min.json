@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 98, "juan_common": "68", "biography": "郭太𫝊"},
+ "passages": [
+  {"id": "mengmin-p01", "layer": "本文", "quote": "孟敏字叔逹鉅鹿楊氏人也客居太原荷甑堕地不顧而去林宗見而問其意對曰甑已破矣視之何益林宗以此異之因勸令遊學"},
+  {"id": "mengmin-p02", "layer": "本文", "quote": "十年知名三公俱辟並不屈云"}
+ ],
+ "events": [
+  {"id": "mengmin-e01", "person": "meng-min", "kind": "発見", "layer": "本文", "summary": "字は叔達。太原で荷った甑が地に落ちても顧みずに去った。林宗が問うと「もう破れた。視て何の益がある」と答え、学を勧められた。", "participants": [{"role": "発見者", "name": "林宗", "person": "guo-linzong"}], "evidence": ["mengmin-p01"], "links": [{"to": "mengmin-e02", "kind": "経路"}]},
+  {"id": "mengmin-e02", "person": "meng-min", "kind": "辞退", "layer": "本文", "summary": "十年で名を知られ、三公がともに辟したが、屈しなかった。", "evidence": ["mengmin-p02"]}
+ ],
+ "surveys": [
+  {"person": "meng-min", "topic": "孝廉", "status": "記載なし", "note": "郭太傳の附の孟敏の記事を終わりまで読んだ。三公の辟に応じず。孝廉の記事は無い。"}
+ ]
+}

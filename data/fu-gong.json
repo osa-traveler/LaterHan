@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "伏恭傳"},
+ "passages": [
+  {"id": "fugong-p01", "layer": "本文", "quote": "伏恭字叔齊琅邪東武人司徒湛之兄子也"},
+  {"id": "fugong-p02", "layer": "本文", "quote": "無子以恭為後恭性孝事所繼母甚謹少傳黯學"},
+  {"id": "fugong-p03", "layer": "本文", "quote": "以任為郎建武四年除劇令視事十三年以惠政公亷聞"},
+  {"id": "fugong-p04", "layer": "本文", "quote": "青州舉為尤異太常試經第一拜博士"},
+  {"id": "fugong-p05", "layer": "本文", "quote": "遷常山太守敦修學校敎授不輟由是北州多為伏氏學"},
+  {"id": "fugong-p06", "layer": "本文", "quote": "永平二年代梁松為太僕四年帝臨辟雍於行禮中拜恭為司空儒者以為榮"},
+  {"id": "fugong-p07", "layer": "本文", "quote": "初父黯章句繁多恭乃省減浮辭定為二十萬言"},
+  {"id": "fugong-p08", "layer": "本文", "quote": "在位九年以病乞骸骨罷詔賜千石奉以終其身十五年行幸琅邪引遇如三公儀"},
+  {"id": "fugong-p09", "layer": "本文", "quote": "建初二年冬肅宗行饗禮以恭為三老"},
+  {"id": "fugong-p10", "layer": "本文", "quote": "年九十元和元年卒賜𦵏顯節陵下"},
+  {"id": "fugong-p11", "layer": "本文", "quote": "無子以恭為後"}
+ ],
+ "events": [
+  {"id": "fugong-e01", "person": "fu-gong", "kind": "出自", "layer": "本文", "summary": "字は叔齊、琅邪東武の人。司徒の湛の兄の子で、湛の弟の黯に子が無く後を継いだ。継母に謹んで仕え、黯の齊詩の学を伝えた。", "participants": [{"role": "父", "name": "黯", "person": "fu-an", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fugong-p01", "fugong-p02"]},
+  {"id": "fugong-e02", "person": "fu-gong", "kind": "恩蔭", "office": "郎・劇令", "date_original": "建武四年", "layer": "本文", "summary": "任で郎となり、建武四年に劇令。十三年つとめ、恵み深い政と公廉で聞こえた。", "evidence": ["fugong-p03"], "links": [{"to": "fugong-e03", "kind": "経路"}]},
+  {"id": "fugong-e03", "person": "fu-gong", "kind": "推薦", "category": "尤異", "office": "博士", "layer": "本文", "count_status": "1件", "summary": "青州が尤異に挙げ、太常の試で経が第一となり博士となった。", "evidence": ["fugong-p04"], "links": [{"to": "fugong-e04", "kind": "経路"}]},
+  {"id": "fugong-e04", "person": "fu-gong", "kind": "治績", "office": "常山太守", "layer": "本文", "summary": "常山太守となり学校を修め教授を絶やさなかった。北州に伏氏の学が多くなった。", "evidence": ["fugong-p05"]},
+  {"id": "fugong-e05", "person": "fu-gong", "kind": "任命", "office": "太僕・司空", "date_original": "永平二年", "layer": "本文", "summary": "永平二年、梁松に代わって太僕。四年、帝が辟雍に臨んだ礼のなかで司空に拝され、儒者は誉れとした。", "participants": [{"role": "前任", "name": "梁松", "person": "liang-song"}, {"role": "命じた者", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fugong-p06"], "links": [{"to": "fugong-e07", "kind": "作用"}]},
+  {"id": "fugong-e06", "person": "fu-gong", "kind": "著作", "layer": "本文", "summary": "父の黯の章句が繁多なので、浮いた辞を省いて二十万言に定めた。", "participants": [{"role": "父", "name": "黯", "person": "fu-an", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fugong-p07"]},
+  {"id": "fugong-e07", "person": "fu-gong", "kind": "致仕", "layer": "本文", "summary": "在位九年、病で骸骨を乞い、千石の奉を終身賜った。十五年、帝が琅邪に行幸し、三公の礼で迎えた。", "evidence": ["fugong-p08"], "links": [{"to": "fugong-e08", "kind": "経路"}]},
+  {"id": "fugong-e08", "person": "fu-gong", "kind": "任命", "office": "三老", "date_original": "建初二年", "layer": "本文", "summary": "建初二年の冬、肅宗が饗禮を行い、恭を三老とした。", "participants": [{"role": "命じた者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["fugong-p09"]},
+  {"id": "fugong-e09", "person": "fu-gong", "kind": "死", "date_original": "元和元年", "layer": "本文", "summary": "元和元年、九十で死に、顯節陵の下に葬られた。", "evidence": ["fugong-p10"]}
+ ],
+ "relations": [
+  {"id": "fugong-r01", "person": "fu-gong", "kind": "養子", "other": "fu-an", "layer": "本文", "note": "黯の後を継いだ。", "evidence": ["fugong-p11"]}
+ ],
+ "surveys": [
+  {"person": "fu-gong", "topic": "孝廉", "status": "記載なし", "note": "伏恭傳を終わりまで読んだ。父の任で郎。青州が尤異に挙げた。孝廉の記事は無い。"}
+ ]
+}

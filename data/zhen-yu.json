@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "甄宇傳"},
+ "passages": [
+  {"id": "zhenyu-p01", "layer": "本文", "quote": "甄宇字長文北海安丘人也清静少欲習嚴氏春秋敎授常數百人"},
+  {"id": "zhenyu-p02", "layer": "本文", "quote": "建武中為州從事徴拜博士稍遷太子少傅卒於官"},
+  {"id": "zhenyu-p03", "layer": "本文", "quote": "傳業子普普傳子承承尤篤學未常視家事講授嘗數百人諸儒以承三世傳業莫不歸服之"},
+  {"id": "zhenyu-p04", "layer": "本文", "quote": "建初中舉孝亷卒於梁相子孫傳學不絶"},
+  {"id": "zhenyu-p05", "layer": "本文", "quote": "傳業子普普傳子承"}
+ ],
+ "events": [
+  {"id": "zhenyu-e01", "person": "zhen-yu", "kind": "学業", "layer": "本文", "summary": "字は長文、北海安丘の人。清静で欲が少なく、嚴氏春秋を習って数百人に教えた。", "evidence": ["zhenyu-p01"]},
+  {"id": "zhenyu-e02", "person": "zhen-yu", "kind": "任命", "office": "州從事・博士・太子少傅", "date_original": "建武中", "layer": "本文", "summary": "建武中、州從事となり、博士に徴され、太子少傅に遷って在官で死んだ。", "evidence": ["zhenyu-p02"]},
+  {"id": "zhenyu-e03", "person": "zhen-yu", "kind": "門徒", "layer": "本文", "summary": "業は子の普、孫の承へ伝わった。承は家事を見ないほど学に篤く、三世の伝業に諸儒が服した。", "participants": [{"role": "子", "name": "普", "person": "zhen-pu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhenyu-p03"]},
+  {"id": "zhenyu-e04", "person": "zhen-cheng", "kind": "推薦", "category": "孝廉", "date_original": "建初中", "layer": "本文", "count_status": "1件", "summary": "孫の承は、建初中に孝廉に挙げられ、梁相で死んだ。", "evidence": ["zhenyu-p04"]}
+ ],
+ "relations": [
+  {"id": "zhenyu-r01", "person": "zhen-yu", "kind": "子", "other": "zhen-pu", "layer": "本文", "note": "普が子。承は普の子。", "evidence": ["zhenyu-p05"]}
+ ],
+ "surveys": [
+  {"person": "zhen-yu", "topic": "孝廉", "status": "記載なし", "note": "甄宇傳を終わりまで読んだ。宇は州從事から博士。孝廉に挙げられたのは孫の承。"}
+ ]
+}

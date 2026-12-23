@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112上", "juan_common": "82上", "biography": "叚翳傳"},
+ "passages": [
+  {"id": "duanyi-p01", "layer": "本文", "quote": "叚翳字元章廣漢新都人也習易經明風角時有就其學者雖未至必豫知其姓名"},
+  {"id": "duanyi-p02", "layer": "本文", "quote": "生開筒得書言到葭萌與吏鬬頭破者以此膏裹之生用其言創者即愈生歎服乃還卒業翳遂隱居竄跡終于家"}
+ ],
+ "events": [
+  {"id": "duanyi-e01", "person": "duan-yi", "kind": "逸話", "layer": "本文", "summary": "字は元章、廣漢新都の人。学びに来る者の姓名を先に知り、渡し場の吏に告げて待たせたと伝わる。", "evidence": ["duanyi-p01"]},
+  {"id": "duanyi-e02", "person": "duan-yi", "kind": "逸話", "layer": "本文", "summary": "術を究めたと思って帰る弟子に、急なら開けと膏薬の筒を持たせた。葭萌の渡しで従者が頭を割られ、開くと「頭を割られた者にこの膏を」とあった。弟子は歎服して戻り、学を終えた。", "participants": [{"role": "弟子", "name": "生"}], "evidence": ["duanyi-p02"]}
+ ],
+ "surveys": [
+  {"person": "duan-yi", "topic": "孝廉", "status": "記載なし", "note": "段翳傳を終わりまで読んだ。隠居して仕えない。孝廉の記事は無い。"}
+ ]
+}

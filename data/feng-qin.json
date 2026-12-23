@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 56, "juan_common": "26", "biography": "馮勤傳"},
+ "passages": [
+  {"id": "fengqin-p01", "layer": "本文", "quote": "馮勤字偉伯魏郡繁陽人也"},
+  {"id": "fengqin-p02", "layer": "本文", "quote": "常自恥短陋恐子孫之似也乃為子伉娶長妻伉生勤長八尺三寸八歲善計"},
+  {"id": "fengqin-p03", "layer": "本文", "quote": "初為太守銚期功曹有髙能稱期常從光武征伐政事一以委勤"},
+  {"id": "fengqin-p04", "layer": "本文", "quote": "勤乃率將老母兄弟及宗親歸期期悉以為腹心薦於光武"},
+  {"id": "fengqin-p05", "layer": "本文", "quote": "帝輙顧謂左右曰佳乎吏也由是使典諸侯封事勤差量功次輕重國土逺近地埶豐薄不相踰越莫不厭服焉自是封爵之制非勤不定"},
+  {"id": "fengqin-p06", "layer": "本文", "quote": "欲以身試法邪将殺身以成仁邪使勤奉䇿至司徒府勤還陳霸本意申釋事理帝意稍解"},
+  {"id": "fengqin-p07", "layer": "本文", "quote": "帝賢勤欲令以善自終乃因讌見從容戒之曰朱浮上不忠於君下陵轢同列竟以中傷至今"},
+  {"id": "fengqin-p08", "layer": "本文", "quote": "勤愈恭約盡忠號稱任職"},
+  {"id": "fengqin-p09", "layer": "本文", "quote": "使勤貴寵者此母也其見親重如此中元元年薨帝悼惜之"}
+ ],
+ "events": [
+  {"id": "fengqin-e01", "person": "feng-qin", "kind": "出自", "layer": "本文", "summary": "字は偉伯。背の低い祖父が子に長身の妻を娶らせ、勤は八尺三寸。八歳で計算に長じた。", "evidence": ["fengqin-p01", "fengqin-p02"], "links": [{"to": "fengqin-e02", "kind": "経路"}]},
+  {"id": "fengqin-e02", "person": "feng-qin", "kind": "帰属", "category": "薦", "office": "功曹", "layer": "本文", "summary": "太守の銚期の功曹として政を任された。兵乱のなか母・兄弟・宗親を率いて期に帰し、光武に薦められた。", "participants": [{"role": "推薦者", "name": "期", "person": "yao-qi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "光武", "person": "guangwu-di"}], "evidence": ["fengqin-p03", "fengqin-p04"], "links": [{"to": "fengqin-e03", "kind": "経路"}]},
+  {"id": "fengqin-e03", "person": "feng-qin", "kind": "任命", "office": "郎中給事尚書", "layer": "本文", "summary": "郎中・給事尚書。諸侯の封事を典り、功の軽重と土地の遠近豊薄を量って、みな服した。「佳いかな吏は」。", "participants": [{"role": "評価者", "name": "帝"}], "evidence": ["fengqin-p05"], "links": [{"to": "fengqin-e04", "kind": "経路"}]},
+  {"id": "fengqin-e04", "person": "feng-qin", "kind": "使者", "layer": "本文", "summary": "侯霸の推薦に帝が「身で法を試すのか」と怒ると、策を奉じて司徒府に行き、霸の本意を申し開いて帝の怒りを解いた。", "participants": [{"role": "救われた者", "name": "霸", "person": "hou-ba", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "怒った帝", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fengqin-p06"], "links": [{"to": "fengqin-e05", "kind": "経路"}]},
+  {"id": "fengqin-e05", "person": "feng-qin", "kind": "任命", "office": "尚書僕射・尚書令・大司農・司徒", "layer": "本文", "summary": "尚書令、大司農を経て司徒。帝は朱浮の失敗を引いて、忠を尽くせば功名は朽ちないと戒め、勤はますます恭約だった。", "participants": [{"role": "相手", "name": "帝"}, {"role": "相手", "name": "朱浮", "person": "zhu-fu-pg"}], "evidence": ["fengqin-p07", "fengqin-p08"], "links": [{"to": "fengqin-e06", "kind": "経路"}]},
+  {"id": "fengqin-e06", "person": "feng-qin", "kind": "死", "date_original": "中元元年", "date_reading": {"era": "中元", "year": 1, "certainty": "文脈", "reason": "前に出る「中元」の年の数えに続く。"}, "layer": "本文", "summary": "八十の母を帝は拝させず「勤を貴寵にしたのはこの母だ」と諸王に言った。中元元年に死んだ。", "evidence": ["fengqin-p09"]}
+ ],
+ "surveys": [
+  {"person": "feng-qin", "topic": "孝廉", "status": "記載なし", "note": "馮勤傳を終わりまで読んだ。郡の功曹から銚期の薦め。孝廉の記事は無い。"}
+ ]
+}

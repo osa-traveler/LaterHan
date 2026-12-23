@@ -1,0 +1,45 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 45, "juan_common": "15", "biography": "來歙傳"},
+ "passages": [
+  {"id": "laixi-p01", "layer": "本文", "quote": "來歙字君叔南陽新野人也"},
+  {"id": "laixi-p02", "layer": "本文", "quote": "仲哀帝時為諌大夫娶光武祖姑生歙光武甚親敬之數共往来長安"},
+  {"id": "laixi-p03", "layer": "本文", "quote": "歙女弟為漢中王劉嘉妻"},
+  {"id": "laixi-p04", "layer": "本文", "quote": "歙勸嘉歸光武遂與嘉俱東詣洛陽帝見歙大歡即解衣以衣之拜為太中大夫"},
+  {"id": "laixi-p05", "layer": "本文", "quote": "臣嘗與隗囂相遇長安"},
+  {"id": "laixi-p06", "layer": "本文", "quote": "開以丹青之信囂必束手自歸"},
+  {"id": "laixi-p07", "layer": "本文", "quote": "囂遂遣子恂隨歙入質拜歙為中郎將"},
+  {"id": "laixi-p08", "layer": "本文", "quote": "欲前刺囂囂起入部勒兵将殺歙歙徐杖節就車而去囂愈怒王元勸囂殺歙使牛邯将兵圍守之囂将王遵"},
+  {"id": "laixi-p09", "layer": "本文", "quote": "歙為人有信義言行不違"},
+  {"id": "laixi-p10", "layer": "本文", "quote": "西州士大夫皆信重之多為其言故得免而東歸"},
+  {"id": "laixi-p11", "layer": "本文", "quote": "八年春"},
+  {"id": "laixi-p12", "layer": "本文", "quote": "伐山開道従番須回中徑至略陽斬囂守將金梁因保其城"},
+  {"id": "laixi-p13", "layer": "本文", "quote": "歙與将士固死堅守矢盡乃發屋斷木以為兵"},
+  {"id": "laixi-p14", "layer": "本文", "quote": "賜歙班坐絶席在諸將之右"},
+  {"id": "laixi-p15", "layer": "本文", "quote": "歙乃傾倉廩轉運諸縣以賑贍之於是隴右遂安而凉州流通焉"},
+  {"id": "laixi-p16", "layer": "本文", "quote": "蜀人大懼使刺客刺歙未殊馳召蓋延"},
+  {"id": "laixi-p17", "layer": "本文", "quote": "反效兒女子涕泣乎刃雖在身不能勒兵斬公邪"},
+  {"id": "laixi-p18", "layer": "本文", "quote": "太中大夫叚襄骨鯁可任"},
+  {"id": "laixi-p19", "layer": "本文", "quote": "投筆抽刃而絶"},
+  {"id": "laixi-p20", "layer": "本文", "quote": "帝聞大驚省書覽涕"},
+  {"id": "laixi-p21", "layer": "本文", "quote": "贈歙中郎將征羌侯印綬謚曰節侯"},
+  {"id": "laixi-p22", "layer": "本文", "quote": "乗輿縞素臨弔送𦵏"},
+  {"id": "laixi-p23", "layer": "本文", "quote": "天下信士夫専使乎二國之間豈厭詐謀哉而能獨以信稱者良其誠心在乎使兩義俱安而已不私其功也"}
+ ],
+ "events": [
+  {"id": "laixi-e01", "person": "lai-xi", "kind": "出自", "layer": "本文", "summary": "字は君叔、南陽新野の人。父の仲が光武の祖姑を娶って生んだ。光武と親しく、しばしばともに長安へ往来した。", "participants": [{"role": "姻戚", "name": "光武", "person": "guangwu-di"}, {"role": "父", "name": "仲"}], "evidence": ["laixi-p01", "laixi-p02"], "links": [{"to": "laixi-e02", "kind": "経路"}]},
+  {"id": "laixi-e02", "person": "lai-xi", "kind": "帰属", "office": "太中大夫", "layer": "本文", "summary": "妹の嫁いだ漢中王の劉嘉に光武に帰すよう勧め、ともに洛陽へ詣でた。帝は衣を解いて着せ、太中大夫とした。", "participants": [{"role": "説かれた者", "name": "嘉", "person": "liu-jia-sy", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "命じた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["laixi-p03", "laixi-p04"], "links": [{"to": "laixi-e03", "kind": "経路"}]},
+  {"id": "laixi-e03", "person": "lai-xi", "kind": "使者", "office": "中郎將", "layer": "本文", "summary": "西州への方略を問われ「隗囂とは長安で会った。丹青の信を示せば必ず手を束ねて帰る」と使いを請うた。囂は子の恂を質に入れ、歙は中郎將となった。", "participants": [{"role": "説かれた者", "name": "隗囂", "person": "wei-xiao"}], "evidence": ["laixi-p05", "laixi-p06", "laixi-p07"], "links": [{"to": "laixi-e04", "kind": "経路"}]},
+  {"id": "laixi-e04", "person": "lai-xi", "kind": "危難", "layer": "本文", "summary": "なお疑う囂を面責して刺そうとし、囂は兵で囲んだ。歙は節を杖いてゆっくり車に就いた。王遵の諫めと、西州の士大夫が信義を重んじて言をなしたので、免れて帰った。", "participants": [{"role": "殺そうとした者", "name": "囂", "person": "wei-xiao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "救済者", "name": "王遵"}], "evidence": ["laixi-p08", "laixi-p09", "laixi-p10"], "links": [{"to": "laixi-e05", "kind": "経路"}]},
+  {"id": "laixi-e05", "person": "lai-xi", "kind": "戦功", "date_original": "八年春", "date_reading": {"era": "建武", "year": 8, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "八年春、二千余人で山を伐って略陽を襲い取り、囂の数万に春から秋まで囲まれ、矢が尽きると屋を壊して兵器とした。帝の親征で囲みが解け、諸将の右に坐を設けられた。", "participants": [{"role": "敗れた者", "name": "囂", "person": "wei-xiao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺された者", "name": "金梁"}], "evidence": ["laixi-p11", "laixi-p12", "laixi-p13", "laixi-p14"], "links": [{"to": "laixi-e06", "kind": "経路"}]},
+  {"id": "laixi-e06", "person": "lai-xi", "kind": "治績", "layer": "本文", "summary": "諸将を監護して隴西を平らげ、羌を金城に破り、倉を傾けて饑えた流民を賑わせた。隴右が安らぎ、涼州が通じた。", "evidence": ["laixi-p15"], "links": [{"to": "laixi-e07", "kind": "作用"}]},
+  {"id": "laixi-e07", "person": "lai-xi", "kind": "死", "date_original": "十一年", "date_reading": {"era": "建武", "year": 11, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "十一年、公孫述の刺客に刺された。悲しむ蓋延を「児女子の涕泣を効うか。刃が身にあっても公を斬れないと思うか」と叱り、自ら表を書いて段襄を薦め、筆を投げ刃を抜いて絶えた。", "participants": [{"role": "言いつけられた者", "name": "蓋延", "person": "ge-yan"}, {"role": "薦められた者", "name": "叚襄"}], "evidence": ["laixi-p16", "laixi-p17", "laixi-p18", "laixi-p19"]},
+  {"id": "laixi-e08", "person": "lai-xi", "kind": "葬送", "layer": "本文", "summary": "帝は書を省みて涙し、中郎將征羌侯・節侯を贈り、縞素で臨んで弔った。", "participants": [{"role": "詔した者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["laixi-p20", "laixi-p21", "laixi-p22"], "links": [{"to": "laixi-e07", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "laixi-q01", "kind": "考察", "person": "lai-xi", "persons": ["wei-xiao"], "title": "信で使いする人", "detail": "論は「二国の間に専使して詐謀を厭わないはずがないのに、独り信をもって称された」のは、両方の義をともに安んじようとし、功を私しなかったからだという。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["laixi-e03", "laixi-e04"], "evidence": ["laixi-p23"]}
+ ],
+ "surveys": [
+  {"person": "lai-xi", "topic": "孝廉", "status": "記載なし", "note": "來歙傳を、曾孫の歴まで読んだ（歴は別に入れてある）。外戚で太中大夫。孝廉の記事は無い。"}
+ ]
+}

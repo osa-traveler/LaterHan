@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 80, "juan_common": "50", "biography": "下邳恵王衍傳"},
+ "passages": [
+  {"id": "liuyanxp-p01", "layer": "本文", "quote": "衍有容貎肅宗即位常在左右建初初冠詔賜衍師傅已下官屬金帛各有差"},
+  {"id": "liuyanxp-p02", "layer": "本文", "quote": "衍後病荒忽而太子卭有罪廢諸姬争欲立子為嗣連上書相告言和帝憐之使彭城靖王恭至下邳正其嫡庶立子成為太子"},
+  {"id": "liuyanxp-p03", "layer": "本文", "quote": "衍立五十四年薨子貞王成嗣"}
+ ],
+ "events": [
+  {"id": "liuyanxp-e01", "person": "liu-yan-xp", "kind": "容貌", "layer": "本文", "summary": "容貌があり、肅宗が立つと常に左右にいた。冠の日に師傅と官屬にまで金帛が下った。", "participants": [{"role": "相手", "name": "肅宗", "person": "zhang-di"}], "evidence": ["liuyanxp-p01"], "links": [{"to": "liuyanxp-e02", "kind": "経路"}]},
+  {"id": "liuyanxp-e02", "person": "liu-yan-xp", "kind": "事件", "layer": "本文", "summary": "のち病で心が荒れ、太子の卭が罪で廃されると、姬らが子を嗣にしようと告げ合った。彭城王恭が来て成を太子とした。", "participants": [{"role": "相手", "name": "恭", "person": "liu-gong-pc", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "遣わした者", "name": "和帝", "person": "he-di"}], "evidence": ["liuyanxp-p02"], "links": [{"to": "liuyanxp-e03", "kind": "経路"}]},
+  {"id": "liuyanxp-e03", "person": "liu-yan-xp", "kind": "死", "layer": "本文", "summary": "五十四年立って死んだ。", "evidence": ["liuyanxp-p03"]}
+ ],
+ "surveys": [
+  {"person": "liu-yan-xp", "topic": "孝廉", "status": "該当なし", "note": "下邳恵王衍傳を、子孫まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

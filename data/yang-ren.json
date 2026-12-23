@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "楊仁傳"},
+ "passages": [
+  {"id": "yangren-p01", "layer": "本文", "quote": "楊仁字文義巴郡閬中人也建武中詣師學習韓詩數年歸静居敎授"},
+  {"id": "yangren-p02", "layer": "本文", "quote": "仕郡為功曹舉孝亷除郎"},
+  {"id": "yangren-p03", "layer": "本文", "quote": "太常上仁經中博士仁自以年未五十不應舊科上府譲選"},
+  {"id": "yangren-p04", "layer": "本文", "quote": "顯宗特詔補北宫衛士令引見問當世政迹仁對以寛和任賢抑黜驕戚為先又上便宜十二事皆當世急務"},
+  {"id": "yangren-p05", "layer": "本文", "quote": "及帝崩時諸馬貴盛各争欲入宫仁被甲持㦸嚴勒門衛莫敢輕進者"},
+  {"id": "yangren-p06", "layer": "本文", "quote": "肅宗既立諸馬共譖仁刻峻帝知其忠愈善之拜什邡令"},
+  {"id": "yangren-p07", "layer": "本文", "quote": "寛惠為政勸課掾史弟子悉令就學其有通明經術者顯之右署或貢之朝由是義學大興墾田千餘頃"},
+  {"id": "yangren-p08", "layer": "本文", "quote": "行兄喪去官後辟司徒桓虞府掾有宋章者貪奢不法仁終不與交言同席時人畏其節"},
+  {"id": "yangren-p09", "layer": "本文", "quote": "後為閬中令卒於官"},
+  {"id": "yangren-p10", "layer": "本文", "quote": "抑黜驕戚為先"},
+  {"id": "yangren-p11", "layer": "本文", "quote": "諸馬貴盛各争欲入宫"}
+ ],
+ "events": [
+  {"id": "yangren-e01", "person": "yang-ren", "kind": "学業", "layer": "本文", "summary": "字は文義、巴郡閬中の人。建武中に師について韓詩を習い、数年で帰って静かに教えた。", "evidence": ["yangren-p01"]},
+  {"id": "yangren-e02", "person": "yang-ren", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "郡の功曹となり、孝廉に挙げられた。", "evidence": ["yangren-p02"], "links": [{"to": "yangren-e10", "kind": "経路"}]},
+  {"id": "yangren-e10", "person": "yang-ren", "kind": "任命", "office": "郎", "layer": "本文", "summary": "郎に除された。", "evidence": ["yangren-p02"], "links": [{"to": "yangren-e03", "kind": "経路"}]},
+  {"id": "yangren-e03", "person": "yang-ren", "kind": "謝絶", "layer": "本文", "summary": "太常が経の博士にふさわしいと上げたが、自分は五十に満たず旧科に合わないとして、選を譲った。", "evidence": ["yangren-p03"], "links": [{"to": "yangren-e04", "kind": "作用"}]},
+  {"id": "yangren-e04", "person": "yang-ren", "kind": "任命", "office": "北宫衛士令", "layer": "本文", "summary": "顯宗は特に北宫衛士令に補し、今の世の政を問うた。仁は寛和で賢に任せ、外戚を抑えるのが先だと答え、便宜十二事を上った。", "participants": [{"role": "命じた者", "name": "顯宗", "person": "ming-di"}], "evidence": ["yangren-p04"], "links": [{"to": "yangren-e05", "kind": "作用"}]},
+  {"id": "yangren-e05", "person": "yang-ren", "kind": "事績", "layer": "本文", "summary": "帝が崩じ、馬氏の一族が争って宮に入ろうとしたとき、甲を着け戟を持って門を守り、軽々しく進む者は無かった。", "evidence": ["yangren-p05"]},
+  {"id": "yangren-e06", "person": "yang-ren", "kind": "誣告", "office": "什邡令", "layer": "本文", "summary": "馬氏たちは仁を刻峻だと譖ったが、肅宗は忠を知ってますます善しとし、什邡令とした。", "participants": [{"role": "命じた者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["yangren-p06"], "links": [{"to": "yangren-e05", "kind": "応答"}, {"to": "yangren-e07", "kind": "作用"}]},
+  {"id": "yangren-e07", "person": "yang-ren", "kind": "治績", "layer": "本文", "summary": "掾史の弟子をみな学に就かせ、経に通じた者を高い席に置き、あるいは朝廷に貢した。義学が興り、田千余頃を墾いた。", "evidence": ["yangren-p07"]},
+  {"id": "yangren-e08", "person": "yang-ren", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "兄の喪で去り、のち司徒の桓虞の府に辟された。奢って法を守らない掾の宋章と、言葉も席も交えなかった。", "participants": [{"role": "辟した者", "name": "桓虞", "person": "huan-yu-st"}, {"role": "相手", "name": "宋章"}], "evidence": ["yangren-p08"]},
+  {"id": "yangren-e09", "person": "yang-ren", "kind": "任命", "office": "閬中令", "layer": "本文", "summary": "のち閬中令となり、在官で死んだ。", "evidence": ["yangren-p09"]}
+ ],
+ "notes": [
+  {"id": "yangren-q01", "kind": "考察", "person": "yang-ren", "persons": ["ma-huanghou", "zhang-di"], "title": "外戚を抑えよと言った人が、外戚を門で止める", "detail": "北宫衛士令に補されたときの対えが「抑黜驕戚」で、その官のまま明帝の崩御を迎え、馬氏を止めた。馬皇后の伝が書く、外戚を抑えた皇后の姿とは別の面が見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["yangren-e04", "yangren-e05"], "evidence": ["yangren-p10", "yangren-p11"]}
+ ],
+ "surveys": [
+  {"person": "yang-ren", "topic": "孝廉", "status": "記載あり", "note": "楊仁傳を終わりまで読んだ。「仕郡為功曹舉孝亷除郎」。"}
+ ]
+}

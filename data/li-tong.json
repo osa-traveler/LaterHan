@@ -1,0 +1,55 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 45, "juan_common": "15", "biography": "李通傳"},
+ "passages": [
+  {"id": "litong-p01", "layer": "本文", "quote": "李通字次元南陽宛人也世以貨殖著姓父守身長九尺容貎絶異為人嚴毅居家如官廷初事劉歆好星歴讖記為王莽宗卿師"},
+  {"id": "litong-p02", "layer": "本文", "quote": "通亦為五威將軍従事出補巫丞有能名莽末百姓愁怨通素聞守說讖云劉氏復興李氏為輔私常懐之"},
+  {"id": "litong-p03", "layer": "本文", "quote": "南陽宗室獨劉伯升兄弟汎愛容衆可與謀大事通笑曰吾意也㑹光武避事在宛通聞之即遣軼往迎光武"},
+  {"id": "litong-p04", "layer": "本文", "quote": "及相見共語移日握手極歡通因具言讖文事"},
+  {"id": "litong-p05", "layer": "本文", "quote": "時守在長安光武乃微觀通曰即如此當如宗卿師何通曰已自有度矣"},
+  {"id": "litong-p06", "layer": "本文", "quote": "期以材官都試騎士日欲劫前隊大夫及屬正因以號令大衆"},
+  {"id": "litong-p07", "layer": "本文", "quote": "莽怒欲殺守顯争之遂并被誅及守家在長安者盡殺之南陽亦誅通兄弟門宗六十四人皆焚屍宛市"},
+  {"id": "litong-p08", "layer": "本文", "quote": "通與光武李軼相遇棘陽遂共破前隊殺甄阜梁丘賜"},
+  {"id": "litong-p09", "layer": "本文", "quote": "更始立以通為柱國大将軍輔漢侯従至長安更拜為大将軍封西平王"},
+  {"id": "litong-p10", "layer": "本文", "quote": "更始使通持節還鎮荆州通因娶光武女弟伯姬是為寜平公主"},
+  {"id": "litong-p11", "layer": "本文", "quote": "光武即位徴通為衞尉建武二年封固始侯拜大司農帝每征討四方常令通居守京師鎮撫百姓修宫室起學官"},
+  {"id": "litong-p12", "layer": "本文", "quote": "六年夏領破姦將軍侯進捕虜将軍王霸等十營擊漢中賊公孫述遣兵赴救通等與戰於西城破之"},
+  {"id": "litong-p13", "layer": "本文", "quote": "時天下略定通思欲避榮寵以病上書乞身"},
+  {"id": "litong-p14", "layer": "本文", "quote": "大司徒侯霸等曰"},
+  {"id": "litong-p15", "layer": "本文", "quote": "夫安不忘危宜令通居職療疾"},
+  {"id": "litong-p16", "layer": "本文", "quote": "其夏引拜為大司空"},
+  {"id": "litong-p17", "layer": "本文", "quote": "素有消疾自為宰相謝病不視事連年乞骸骨"},
+  {"id": "litong-p18", "layer": "本文", "quote": "積二嵗乃聼上大司空印綬以特進奉朝請"},
+  {"id": "litong-p19", "layer": "本文", "quote": "帝感通首創大謀即日封通少子雄為召陵侯每幸南陽常遣使者以太牢祠通父冢"},
+  {"id": "litong-p20", "layer": "本文", "quote": "十八年卒謚曰恭侯帝及皇后親臨弔送塟"},
+  {"id": "litong-p21", "layer": "本文", "quote": "父守身長九尺"},
+  {"id": "litong-p22", "layer": "本文", "quote": "通因娶光武女弟伯姬是為寜平公主"},
+  {"id": "litong-p23", "layer": "本文", "quote": "汙滅親宗以觖一切之功哉"},
+  {"id": "litong-p24", "layer": "本文", "quote": "當如宗卿師何"}
+ ],
+ "events": [
+  {"id": "litong-e01", "person": "li-tong", "kind": "出自", "layer": "本文", "summary": "字は次元、南陽宛の人。貨殖で著れた家。父の守は長九尺、家でも官廷のように厳しく、劉歆に学んで星と讖を好み、王莽の宗卿師となった。", "participants": [{"role": "父", "name": "守", "person": "li-shou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["litong-p01"]},
+  {"id": "litong-e02", "person": "li-tong", "kind": "辞任", "office": "五威將軍從事・巫丞", "layer": "本文", "summary": "五威將軍從事、巫丞となって有能の名があったが、守の説く讖「劉氏復興、李氏為輔」を抱き、家も富んでいたので、免じて帰った。", "evidence": ["litong-p02"], "links": [{"to": "litong-e03", "kind": "作用"}]},
+  {"id": "litong-e03", "person": "li-tong", "kind": "起兵", "layer": "本文", "summary": "従弟の軼と「天下が乱れ漢が再び興る。劉伯升兄弟なら大事を謀れる」と語り、宛に避けていた光武を迎えて手を握り、讖を説いた。", "participants": [{"role": "誘った者", "name": "軼", "person": "li-yi-wy", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "謀った者", "name": "光武", "person": "guangwu-di"}], "evidence": ["litong-p03", "litong-p04"], "links": [{"to": "litong-e04", "kind": "経路"}]},
+  {"id": "litong-e04", "person": "li-tong", "kind": "問答", "layer": "本文", "summary": "光武が、長安にいる父の宗卿師はどうするのかと問うと「もう考えがある」と答え、立秋の材官の試の日に前隊大夫を劫かす計を定めた。", "participants": [{"role": "問うた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["litong-p05", "litong-p06"], "links": [{"to": "litong-e05", "kind": "作用"}]},
+  {"id": "litong-e05", "person": "li-tong", "kind": "家族の被害", "layer": "本文", "summary": "事が漏れて通は逃げ、守は自首しようとしたが、中郎将の黄顯が弁護して莽の怒りを買い、ともに誅された。長安の家は皆殺し、南陽でも兄弟門宗六十四人が殺されて宛の市で屍を焼かれた。", "participants": [{"role": "殺された者", "name": "守", "person": "li-shou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "救おうとした相手", "name": "守", "person": "li-shou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺された者", "name": "顯"}], "evidence": ["litong-p07"], "links": [{"to": "litong-e06", "kind": "作用"}]},
+  {"id": "litong-e06", "person": "li-tong", "kind": "戦功", "layer": "本文", "summary": "棘陽で光武・李軼と会い、前隊を破って甄阜と梁丘賜を殺した。", "participants": [{"role": "共同者", "name": "光武", "person": "guangwu-di"}, {"role": "共同者", "name": "李軼", "person": "li-yi-wy"}, {"role": "殺された者", "name": "甄阜"}, {"role": "殺された者", "name": "梁丘賜"}], "evidence": ["litong-p08"]},
+  {"id": "litong-e07", "person": "li-tong", "kind": "封爵", "office": "柱國大将軍・大将軍", "layer": "本文", "summary": "更始の立つと柱國大将軍・輔漢侯、長安で西平王。節を持って荆州を鎮め、光武の妹の伯姬を娶った。", "participants": [{"role": "封じた者", "name": "更始", "person": "gengshi-di"}, {"role": "妻", "name": "伯姬", "person": "ningping-gongzhu"}], "evidence": ["litong-p09", "litong-p10"], "links": [{"to": "litong-e06", "kind": "応答"}, {"to": "litong-e08", "kind": "経路"}]},
+  {"id": "litong-e08", "person": "li-tong", "kind": "任命", "office": "衞尉・大司農", "layer": "本文", "summary": "光武の即位で衛尉、建武二年に固始侯、大司農。帝の征討のたび京師に留まって鎮め、宮室と学官を起こした。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["litong-p11"], "links": [{"to": "litong-e09", "kind": "経路"}]},
+  {"id": "litong-e09", "person": "li-tong", "kind": "戦功", "date_original": "六年", "date_reading": {"era": "建武", "year": 6, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "建武六年、十營を率いて漢中の賊を撃ち、公孫述の援兵を西城で破った。", "participants": [{"role": "部将", "name": "王霸", "person": "wang-ba-yy"}, {"role": "敗れた者", "name": "公孫述", "person": "gongsun-shu"}], "evidence": ["litong-p12"], "links": [{"to": "litong-e10", "kind": "経路"}]},
+  {"id": "litong-e10", "person": "li-tong", "kind": "上書", "office": "大司空", "layer": "本文", "summary": "天下がほぼ定まると、栄寵を避けようと病を理由に身を乞うた。侯霸らは「安きに危うきを忘れず」と職に留めるよう議し、大司空とされた。", "participants": [{"role": "留めた者", "name": "侯霸", "person": "hou-ba"}], "evidence": ["litong-p13", "litong-p14", "litong-p15", "litong-p16"]},
+  {"id": "litong-e11", "person": "li-tong", "kind": "致仕", "layer": "本文", "summary": "消渇の病があり、宰相となっても事を見ず、連年骸骨を乞い、二年でようやく大司空の印を返した。", "evidence": ["litong-p17", "litong-p18"], "links": [{"to": "litong-e10", "kind": "応答"}]},
+  {"id": "litong-e12", "person": "li-tong", "kind": "褒賞", "layer": "本文", "summary": "皇子を封じるとき、帝は初めに大謀を唱えたことを思い、少子の雄を召陵侯に封じた。南陽に行くたび、父の冢を太牢で祠らせた。", "participants": [{"role": "賜った者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "子", "name": "雄"}], "evidence": ["litong-p19"], "links": [{"to": "litong-e03", "kind": "応答"}]},
+  {"id": "litong-e13", "person": "li-tong", "kind": "死", "date_original": "十八年", "date_reading": {"era": "建武", "year": 18, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "建武十八年に死に、恭侯と諡され、帝と皇后が葬を送った。", "evidence": ["litong-p20"]}
+ ],
+ "relations": [
+  {"id": "litong-r01", "person": "li-tong", "kind": "父", "other": "li-shou", "layer": "本文", "note": "守が父。", "evidence": ["litong-p21"]},
+  {"id": "litong-r02", "person": "li-tong", "kind": "妻", "other": "ningping-gongzhu", "layer": "本文", "note": "光武帝の妹の伯姬が妻。", "evidence": ["litong-p22"]}
+ ],
+ "notes": [
+  {"id": "litong-q01", "kind": "考察", "person": "li-tong", "persons": ["guangwu-di", "li-shou", "li-yi-wy"], "title": "讖のために一族を失う", "detail": "論は、讖の当て推量に賭けて親と宗族を滅ぼしたことを責める。光武も「宗卿師はどうするのか」と問うていて、危うさは初めから二人に見えていた。富貴を得てからの李通が、たえず退こうとしたことと並べて読める。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["litong-e04", "litong-e05", "litong-e10"], "evidence": ["litong-p23", "litong-p24"]}
+ ],
+ "surveys": [
+  {"person": "li-tong", "topic": "孝廉", "status": "記載なし", "note": "李通傳を終わりまで読んだ。王莽の時の官から起兵。孝廉の記事は無い。"}
+ ]
+}

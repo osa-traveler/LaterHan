@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 63, "juan_common": "33", "biography": "虞延傳"},
+ "passages": [
+  {"id": "yufang-p01", "layer": "本文", "quote": "放字子仲少為太尉楊震門徒及震被䜛自殺順帝初放詣闕追訟震罪由是知名"},
+  {"id": "yufang-p02", "layer": "本文", "quote": "桓帝時為尚書以議誅大將軍梁冀功封都亭侯後為司空坐水災免"},
+  {"id": "yufang-p03", "layer": "本文", "quote": "性疾惡宦官遂為所陷靈帝初與長樂少府李膺等俱以黨事誅"}
+ ],
+ "events": [
+  {"id": "yufang-e01", "person": "yu-fang", "kind": "救済", "layer": "本文", "summary": "字は子仲。楊震が讒で自殺すると、順帝のはじめ闕に詣って冤を訴え、名を知られた。", "participants": [{"role": "師", "name": "楊震", "person": "yang-zhen"}, {"role": "時の帝", "name": "順帝", "person": "shun-di"}], "evidence": ["yufang-p01"], "links": [{"to": "yufang-e02", "kind": "経路"}]},
+  {"id": "yufang-e02", "person": "yu-fang", "kind": "封爵", "office": "尚書・司空", "layer": "本文", "summary": "桓帝の尚書として梁冀の誅を議した功で都亭侯。司空となり、水災で免じられた。", "participants": [{"role": "誅された者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["yufang-p02"], "links": [{"to": "yufang-e03", "kind": "経路"}]},
+  {"id": "yufang-e03", "person": "yu-fang", "kind": "死", "layer": "本文", "summary": "宦官を憎んで陥れられ、靈帝のはじめ李膺らとともに党事で誅された。", "participants": [{"role": "相手", "name": "李膺", "person": "li-ying"}], "evidence": ["yufang-p03"]}
+ ],
+ "surveys": [
+  {"person": "yu-fang", "topic": "孝廉", "status": "記載なし", "note": "虞延傳の附の虞放の記事を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

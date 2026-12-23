@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 86, "juan_common": "56", "biography": "种暠傳"},
+ "passages": [
+  {"id": "chongshao-p01", "layer": "本文", "quote": "進意更狐疑遣邵宣詔止之卓不受"},
+  {"id": "chongshao-p02", "layer": "本文", "quote": "邵怒稱詔大呼叱之軍士皆披遂前質責卓卓辭屈乃還軍夕陽亭"},
+  {"id": "chongshao-p03", "layer": "本文", "quote": "卓既擅權而惡邵彊力遂左轉議郎出為益涼二州刺史"},
+  {"id": "chongshao-p04", "layer": "本文", "quote": "吾為臣子不能除殘復怨何面目朝覲明主哉遂與馬騰韓遂及左中郎劉範諫議大夫馬宇共攻李傕郭汜以報其讎與汜戰於長平觀下軍敗邵等皆死"},
+  {"id": "chongshao-p05", "layer": "本文", "quote": "戰而死子邵"}
+ ],
+ "events": [
+  {"id": "chongshao-e01", "person": "chong-shao", "kind": "使者", "office": "諫議大夫", "date_original": "中平末", "date_reading": {"era": "中平", "year": 6, "certainty": "文脈", "reason": "「中平末」。"}, "layer": "本文", "summary": "字は申甫。何進が董卓を召しながら疑うと、詔を宣して止める使いとなった。卓が兵で脅すと「詔」と大呼して叱り、兵は散り、卓は辞に屈して夕陽亭に軍を返した。", "note": "底本の名は「邵」。", "participants": [{"role": "遣わした者", "name": "進", "person": "he-jin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["chongshao-p01", "chongshao-p02"]},
+  {"id": "chongshao-e02", "person": "chong-shao", "kind": "転任", "office": "侍中・議郎・益涼二州刺史", "layer": "本文", "summary": "獻帝の侍中となったが、権を擅にした卓に彊力を憎まれて議郎に左遷され、益涼二州の刺史に出された。", "participants": [{"role": "相手", "name": "卓", "person": "dong-zhuo", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["chongshao-p03"], "links": [{"to": "chongshao-e01", "kind": "応答"}, {"to": "chongshao-e03", "kind": "経路"}]},
+  {"id": "chongshao-e03", "person": "chong-shao", "kind": "死", "layer": "本文", "summary": "父が戦死し、少府・大鴻臚の徴を「残を除き怨みに復せず、何の面目で明主に朝するか」と断った。馬騰・韓遂らと李傕・郭汜を攻め、長平觀の下で敗れて死んだ。", "participants": [{"role": "共同者", "name": "馬騰", "person": "ma-teng"}, {"role": "共同者", "name": "韓遂", "person": "han-sui"}, {"role": "戦った者", "name": "汜", "person": "guo-si", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "戦った者", "name": "李傕", "person": "li-jue"}], "evidence": ["chongshao-p04"]}
+ ],
+ "relations": [
+  {"id": "chongshao-r01", "person": "chong-shao", "kind": "父", "other": "chong-fu", "layer": "本文", "note": "父の拂。", "evidence": ["chongshao-p05"]}
+ ],
+ "surveys": [
+  {"person": "chong-shao", "topic": "孝廉", "status": "記載なし", "note": "种暠傳の附の种卲の記事を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

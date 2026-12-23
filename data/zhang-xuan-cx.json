@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 66, "juan_common": "36", "biography": "張霸傳　（子楷楷子陵陵弟𤣥）"},
+ "passages": [
+  {"id": "zhangxuancx-p01", "layer": "本文", "quote": "陵弟𤣥𤣥字處虚沉深有才畧以時亂不仕司空張温數以禮辟不能致"},
+  {"id": "zhangxuancx-p02", "layer": "本文", "quote": "章等將行𤣥自田廬被褐帶索要說温"},
+  {"id": "zhangxuancx-p03", "layer": "本文", "quote": "若於中坐酒酣鳴金鼓整行陣召軍正執有罪者誅之引兵還屯都亭以次翦除中官"},
+  {"id": "zhangxuancx-p04", "layer": "本文", "quote": "温聞大震不能對"},
+  {"id": "zhangxuancx-p05", "layer": "本文", "quote": "事行則為福不行則為賊今與公長辭矣即仰藥欲飲之温前執其手"},
+  {"id": "zhangxuancx-p06", "layer": "本文", "quote": "𤣥遂去隐居魯陽山中"},
+  {"id": "zhangxuancx-p07", "layer": "本文", "quote": "及董卓秉政聞之辟以為掾舉侍御史不就卓臨之以兵不得已彊起至輪氏道病終"},
+  {"id": "zhangxuancx-p08", "layer": "本文", "quote": "顧吾不能行如何"}
+ ],
+ "events": [
+  {"id": "zhangxuancx-e01", "person": "zhang-xuan-cx", "kind": "辞退", "layer": "本文", "summary": "字は處虚。才略があったが、時の乱れに仕えなかった。張溫がたびたび辟しても致せなかった。", "participants": [{"role": "辟した者", "name": "張温", "person": "zhang-wen"}], "evidence": ["zhangxuancx-p01"]},
+  {"id": "zhangxuancx-e02", "person": "zhang-xuan-cx", "kind": "進言", "date_original": "中平二年", "date_reading": {"era": "中平", "year": 2, "certainty": "文脈", "reason": "前に出る「中平」の年の数えに続く。"}, "layer": "本文", "summary": "中平二年、褐を被り索を帯に田廬から出て、溫に「平樂觀の餞の席で軍正を召し、宦官を誅し、忠正の士を用いれば、邊章らは掌の上」と説いた。溫は震え、行えないと言った。", "participants": [{"role": "説かれた者", "name": "温", "person": "zhang-wen", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "対象", "name": "章", "person": "bian-zhang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhangxuancx-p02", "zhangxuancx-p03", "zhangxuancx-p04"], "links": [{"to": "zhangxuancx-e01", "kind": "応答"}, {"to": "zhangxuancx-e03", "kind": "経路"}]},
+  {"id": "zhangxuancx-e03", "person": "zhang-xuan-cx", "kind": "亡命", "layer": "本文", "summary": "「行えば福、行わねば賊となる」と薬を仰ごうとして止められ、魯陽の山に隠れた。", "participants": [{"role": "止めた者", "name": "温", "person": "zhang-wen", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhangxuancx-p05", "zhangxuancx-p06"], "links": [{"to": "zhangxuancx-e04", "kind": "経路"}]},
+  {"id": "zhangxuancx-e04", "person": "zhang-xuan-cx", "kind": "死", "office": "侍御史", "layer": "本文", "summary": "董卓が辟して掾とし侍御史に挙げたが就かず、兵で迫られて起ち、輪氏の道で病死した。", "participants": [{"role": "辟した者", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["zhangxuancx-p07"]}
+ ],
+ "notes": [
+  {"id": "zhangxuancx-q01", "kind": "考察", "person": "zhang-xuan-cx", "persons": ["zhang-wen", "he-jin", "dong-zhuo"], "title": "もう一つの、行われなかった宦官誅滅", "detail": "何進の四年前に、兵を握る大臣が都の餞の席で宦官を除く案が出ていた。同じ中平二年の西征の軍には董卓も孫堅もいる。溫が動かなかったのは、ここでは震え恐れたとだけ書かれる。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "張溫と董卓の、美陽の戦いの記事（董卓傳）", "date": "2026-12-23", "events": ["zhangxuancx-e02"], "evidence": ["zhangxuancx-p08"]}
+ ],
+ "surveys": [
+  {"person": "zhang-xuan-cx", "topic": "孝廉", "status": "記載なし", "note": "張霸傳の附の張玄の記事を終わりまで読んだ。辟に就かず。孝廉の記事は無い。"}
+ ]
+}

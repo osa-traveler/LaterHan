@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 72, "juan_common": "42", "biography": "中山簡王焉傳"},
+ "passages": [
+  {"id": "liuyanzs-p01", "layer": "本文", "quote": "焉以郭太后少子故獨留京師"},
+  {"id": "liuyanzs-p02", "layer": "本文", "quote": "詔焉與俱就國從以虎賁官騎焉上書辭讓"},
+  {"id": "liuyanzs-p03", "layer": "本文", "quote": "夫有文事必有武備所以重蕃職也王其勿辭帝"},
+  {"id": "liuyanzs-p04", "layer": "本文", "quote": "焉姬韓序有過焉縊殺之國相舉奏坐削安險縣"},
+  {"id": "liuyanzs-p05", "layer": "本文", "quote": "永元二年薨"},
+  {"id": "liuyanzs-p06", "layer": "本文", "quote": "竇太后臨朝竇憲兄弟擅權太后及憲等東海出也故睦於焉而重於禮加賻錢一億"},
+  {"id": "liuyanzs-p07", "layer": "本文", "quote": "平夷吏人冢墓以千數作者萬餘人"},
+  {"id": "liuyanzs-p08", "layer": "本文", "quote": "凡徵發搖動六州十八郡制度餘國莫及"}
+ ],
+ "events": [
+  {"id": "liuyanzs-e01", "person": "liu-yan-zs", "kind": "謝絶", "date_original": "永平二年冬", "date_reading": {"era": "永平", "year": 2, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "母の少子として独り京師に留まった。國に就くとき虎賁の官騎を辞すると、顯宗は「文事ある者は必ず武備あり」と聴さなかった。", "participants": [{"role": "相手", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "母", "name": "郭太后", "person": "guo-huanghou"}], "evidence": ["liuyanzs-p01", "liuyanzs-p02", "liuyanzs-p03"], "links": [{"to": "liuyanzs-e02", "kind": "経路"}]},
+  {"id": "liuyanzs-e02", "person": "liu-yan-zs", "kind": "処罰", "date_original": "十五年", "date_reading": {"era": "永平", "year": 15, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "過ちのあった姬の韓序を縊り殺し、安險縣を削られた。", "participants": [{"role": "殺された者", "name": "韓序"}], "evidence": ["liuyanzs-p04"], "links": [{"to": "liuyanzs-e03", "kind": "経路"}]},
+  {"id": "liuyanzs-e03", "person": "liu-yan-zs", "kind": "葬送", "date_original": "永元二年", "date_reading": {"era": "永元", "year": 2, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "永元二年に死んだ。竇太后と憲は東海の出で焉に睦まじく、銭一億を加え、吏人の墓を千も平らげ、柏の材を三郡から徴し、六州十八郡を動かした。", "participants": [{"role": "相手", "name": "竇太后", "person": "dou-taihou"}, {"role": "相手", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liuyanzs-p05", "liuyanzs-p06", "liuyanzs-p07", "liuyanzs-p08"]}
+ ],
+ "surveys": [
+  {"person": "liu-yan-zs", "topic": "孝廉", "status": "該当なし", "note": "中山簡王焉傳を、子孫まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

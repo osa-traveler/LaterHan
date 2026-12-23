@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110上", "juan_common": "80上", "biography": "杜篤傳"},
+ "passages": [
+  {"id": "dudu-p01", "layer": "本文", "quote": "杜篤字季雅京兆杜陵人也髙祖延年宣帝時為御史大夫篤少博學不修小節不為鄉人所禮"},
+  {"id": "dudu-p02", "layer": "本文", "quote": "居美陽與美陽令遊數從請託不諧頗相恨令怨收篤送京師"},
+  {"id": "dudu-p03", "layer": "本文", "quote": "會大司馬吳漢薨光武詔諸儒誄之篤於獄中為誄辭最髙帝美之賜帛免刑"},
+  {"id": "dudu-p04", "layer": "本文", "quote": "篤以闗中表裏山河先帝舊京不宜改營洛邑乃上奏論都賦"},
+  {"id": "dudu-p05", "layer": "本文", "quote": "篤後仕郡文學掾以目疾二十餘年不闚京師"},
+  {"id": "dudu-p06", "layer": "本文", "quote": "篤常嘆曰杜氏文明善政而篤不任為吏辛氏秉義經武而篤又怯於事外内五世至篤衰矣"},
+  {"id": "dudu-p07", "layer": "本文", "quote": "女弟適扶風馬氏建初三年車騎將軍馬防擊西羌請篤為從事中郎戰沒於射姑山"},
+  {"id": "dudu-p08", "layer": "本文", "quote": "所著賦誄弔書讃七言女誡及雜文凡十八篇又著明世論十五篇"},
+  {"id": "dudu-p09", "layer": "本文", "quote": "篤又怯於事"},
+  {"id": "dudu-p10", "layer": "本文", "quote": "戰沒於射姑山"}
+ ],
+ "events": [
+  {"id": "dudu-e01", "person": "du-du", "kind": "出自", "layer": "本文", "summary": "字は季雅、京兆杜陵の人。前漢の杜延年の後裔。博学だが小節を修めず、郷人に礼されなかった。", "evidence": ["dudu-p01"]},
+  {"id": "dudu-e02", "person": "du-du", "kind": "下獄", "layer": "本文", "summary": "美陽令と遊び、請託がかなわず恨み合い、令に収められて京師へ送られた。", "participants": [{"role": "捕えた者", "name": "美陽令"}], "evidence": ["dudu-p02"]},
+  {"id": "dudu-e03", "person": "du-du", "kind": "著作", "layer": "本文", "summary": "大司馬の吳漢が死に、光武が諸儒に誄を作らせると、獄中の篤の辞が最も高く、帛を賜り刑を免れた。", "participants": [{"role": "救済者", "name": "光武", "person": "guangwu-di"}, {"role": "対象", "name": "吳漢"}], "evidence": ["dudu-p03"], "links": [{"to": "dudu-e02", "kind": "応答"}, {"to": "dudu-e05", "kind": "経路"}]},
+  {"id": "dudu-e04", "person": "du-du", "kind": "著作", "layer": "本文", "summary": "関中は山河に守られた先帝の旧京で、洛邑に改めるべきでないとして、論都賦を奏した。", "evidence": ["dudu-p04"]},
+  {"id": "dudu-e05", "person": "du-du", "kind": "任命", "office": "文學掾", "layer": "本文", "summary": "郡の文學掾となったが、目の病で二十余年、京師を見なかった。", "evidence": ["dudu-p05"]},
+  {"id": "dudu-e06", "person": "du-du", "kind": "問答", "layer": "本文", "summary": "外の髙祖父は武略で知られた辛武賢。「杜氏は文で善政したが私は吏に任じられず、辛氏は武で治めたが私は怯えだ。内外五世で篤に至って衰えた」と歎いた。", "evidence": ["dudu-p06"], "links": [{"to": "dudu-e07", "kind": "作用"}]},
+  {"id": "dudu-e07", "person": "du-du", "kind": "死", "office": "從事中郎", "date_original": "建初三年", "layer": "本文", "summary": "妹の嫁いだ馬氏の縁で、建初三年、車騎將軍の馬防の從事中郎として西羌を撃ち、射姑山で戦死した。", "participants": [{"role": "用いた者", "name": "馬防", "person": "ma-fang"}], "evidence": ["dudu-p07"]},
+  {"id": "dudu-e08", "person": "du-du", "kind": "著作", "layer": "本文", "summary": "賦・誄・書など十八篇と、明世論十五篇を著した。", "evidence": ["dudu-p08"]}
+ ],
+ "notes": [
+  {"id": "dudu-q01", "kind": "考察", "person": "du-du", "persons": ["ma-fang"], "title": "怯えだと言った人の最期", "detail": "武の家の血を引きながら怯えだと自ら歎いた人が、文書の役として軍に従い、戦で死んでいる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["dudu-e06"], "evidence": ["dudu-p09", "dudu-p10"]}
+ ],
+ "surveys": [
+  {"person": "du-du", "topic": "孝廉", "status": "記載なし", "note": "杜篤傳を、論都賦と子の碩まで読んだ。郡の文學掾。孝廉の記事は無い。"}
+ ]
+}

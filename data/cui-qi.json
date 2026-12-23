@@ -16,9 +16,9 @@
  "events": [
   {"id": "ciq-e01", "person": "cui-qi", "kind": "出自", "layer": "本文", "summary": "字は子瑋、涿郡安平の人。崔瑗の同族。文章で称された。", "evidence": ["ciq-p01"]},
   {"id": "ciq-e02", "person": "cui-qi", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられて郎となった。", "evidence": ["ciq-p02"], "links": [{"to": "ciq-e03", "kind": "経路"}]},
-  {"id": "ciq-e03", "person": "cui-qi", "kind": "任命", "office": "郎", "layer": "本文", "summary": "郎となった。", "evidence": ["ciq-p02"]},
-  {"id": "ciq-e04", "person": "cui-qi", "kind": "交友", "layer": "本文", "summary": "河南尹の梁冀に請われて交わり、たびたび古今の成敗を引いて戒めた。", "participants": [{"role": "交わった者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["ciq-p03"], "links": [{"to": "ciq-e03", "kind": "作用"}]},
-  {"id": "ciq-e05", "person": "cui-qi", "kind": "著作", "layer": "本文", "summary": "外戚箴を作り「我が貴しと謂うな、天がお前を摧く」と戒め、白鵠の賦で諷した。", "evidence": ["ciq-p04", "ciq-p05", "ciq-p06"], "links": [{"to": "ciq-e04", "kind": "作用"}]},
+  {"id": "ciq-e03", "person": "cui-qi", "kind": "任命", "office": "郎", "layer": "本文", "summary": "郎となった。", "evidence": ["ciq-p02"], "links": [{"to": "ciq-e04", "kind": "作用"}]},
+  {"id": "ciq-e04", "person": "cui-qi", "kind": "交友", "layer": "本文", "summary": "河南尹の梁冀に請われて交わり、たびたび古今の成敗を引いて戒めた。", "participants": [{"role": "交わった者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["ciq-p03"], "links": [{"to": "ciq-e05", "kind": "作用"}]},
+  {"id": "ciq-e05", "person": "cui-qi", "kind": "著作", "layer": "本文", "summary": "外戚箴を作り「我が貴しと謂うな、天がお前を摧く」と戒め、白鵠の賦で諷した。", "evidence": ["ciq-p04", "ciq-p05", "ciq-p06"]},
   {"id": "ciq-e06", "person": "cui-qi", "kind": "問答", "layer": "本文", "summary": "冀に責められ「士の口を塞ぎ、𤣥と黄の色を改め、鹿を馬とさせるつもりか」と答えた。冀は返せず、帰した。", "evidence": ["ciq-p07"], "links": [{"to": "ciq-e05", "kind": "応答"}]},
   {"id": "ciq-e07", "person": "cui-qi", "kind": "死", "layer": "本文", "summary": "刺客は、陌で耕しつつ書を懐から出して読む琦を見て、忍びず逃がした。冀はのちに捕えて殺した。", "evidence": ["ciq-p08", "ciq-p09"], "links": [{"to": "ciq-e06", "kind": "応答"}]}
  ],

@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110上", "juan_common": "80上", "biography": "傅毅傳"},
+ "passages": [
+  {"id": "fuyi-p01", "layer": "本文", "quote": "傅毅字武仲扶風茂陵人也少博學永平中於平陵習章句因作廸志詩"},
+  {"id": "fuyi-p02", "layer": "本文", "quote": "徂年如流鮮兹暇日"},
+  {"id": "fuyi-p03", "layer": "本文", "quote": "毅以顯宗求賢不篤士多隐處故作七激以為諷"},
+  {"id": "fuyi-p04", "layer": "本文", "quote": "建初中肅宗博召文學之士以毅為蘭臺令史拜郎中與班固賈逵共典校書"},
+  {"id": "fuyi-p05", "layer": "本文", "quote": "毅追美孝明皇帝功徳最盛而廟頌未立乃依清廟作顯宗頌十篇奏之由是文雅顯於朝廷"},
+  {"id": "fuyi-p06", "layer": "本文", "quote": "車騎將軍馬防外戚尊重請毅為軍司馬待以師友之禮及馬氏敗免官歸"},
+  {"id": "fuyi-p07", "layer": "本文", "quote": "永元元年車騎將軍竇憲復請毅為主記室崔駰為主簿及憲遷大將軍復以毅為司馬班固為中䕶軍憲府文章之盛冠於當世"},
+  {"id": "fuyi-p08", "layer": "本文", "quote": "毅早卒著詩賦誄頌祝文七激連珠凡二十八篇"},
+  {"id": "fuyi-p09", "layer": "本文", "quote": "及馬氏敗免官歸"},
+  {"id": "fuyi-p10", "layer": "本文", "quote": "憲府文章之盛冠於當世"}
+ ],
+ "events": [
+  {"id": "fuyi-e01", "person": "fu-yi", "kind": "学業", "layer": "本文", "summary": "字は武仲、扶風茂陵の人。永平中に平陵で章句を習い、廸志詩を作って、若さの過ぎやすさと怠りを戒めた。", "evidence": ["fuyi-p01", "fuyi-p02"]},
+  {"id": "fuyi-e02", "person": "fu-yi", "kind": "著作", "layer": "本文", "summary": "顯宗の求賢が篤くなく、士が多く隠れていると見て、七激を作って諷した。", "participants": [{"role": "批判者", "name": "顯宗"}], "evidence": ["fuyi-p03"]},
+  {"id": "fuyi-e03", "person": "fu-yi", "kind": "任命", "office": "蘭臺令史・郎中", "date_original": "建初中", "layer": "本文", "summary": "建初中、肅宗が文学の士を召し、蘭臺令史・郎中として、班固・賈逵と書を校した。", "participants": [{"role": "命じた者", "name": "肅宗", "person": "zhang-di"}, {"role": "同僚", "name": "班固", "person": "ban-gu"}, {"role": "同僚", "name": "賈逵", "person": "jia-kui"}], "evidence": ["fuyi-p04"], "links": [{"to": "fuyi-e04", "kind": "作用"}, {"to": "fuyi-e05", "kind": "経路"}]},
+  {"id": "fuyi-e04", "person": "fu-yi", "kind": "著作", "layer": "本文", "summary": "明帝の廟の頌が無いので、清廟によって顯宗頌十篇を作り、文雅が朝廷に顕れた。", "evidence": ["fuyi-p05"]},
+  {"id": "fuyi-e05", "person": "fu-yi", "kind": "任用", "office": "軍司馬", "layer": "本文", "summary": "外戚の馬防が軍司馬に請い、師友の礼で遇した。馬氏が敗れて免じた。", "participants": [{"role": "用いた者", "name": "馬防", "person": "ma-fang"}], "evidence": ["fuyi-p06"], "links": [{"to": "fuyi-e06", "kind": "経路"}]},
+  {"id": "fuyi-e06", "person": "fu-yi", "kind": "任用", "office": "主記室・大將軍司馬", "date_original": "永元元年", "layer": "本文", "summary": "永元元年、竇憲が主記室とし、大將軍となると司馬とした。崔駰・班固もいて、府の文章は当世に冠たるものだった。", "participants": [{"role": "用いた者", "name": "竇憲", "person": "dou-xian"}, {"role": "同僚", "name": "崔駰", "person": "cui-yin"}, {"role": "同僚", "name": "班固", "person": "ban-gu"}], "evidence": ["fuyi-p07"]},
+  {"id": "fuyi-e07", "person": "fu-yi", "kind": "死", "layer": "本文", "summary": "早く死んだ。詩賦など二十八篇。", "evidence": ["fuyi-p08"]}
+ ],
+ "notes": [
+  {"id": "fuyi-q01", "kind": "考察", "person": "fu-yi", "persons": ["ma-fang", "dou-xian", "ban-gu", "cui-yin"], "title": "文士と外戚の府", "detail": "傅毅は馬氏の府に入って敗れ、次の竇氏の府にまた入った。杜篤も馬防に従って死に、班固は竇憲とともに獄死する。文章で立つ人の働き口が、外戚の将軍府にあったことが見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["fuyi-e05"], "evidence": ["fuyi-p09", "fuyi-p10"]}
+ ],
+ "surveys": [
+  {"person": "fu-yi", "topic": "孝廉", "status": "記載なし", "note": "傅毅傳を終わりまで読んだ。文学の士として召された。孝廉の記事は無い。"}
+ ]
+}

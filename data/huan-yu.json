@@ -1,0 +1,33 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 67, "juan_common": "37", "biography": "桓榮傳（子郁孫焉曾孫鸞𤣥孫典𤣥孫彬）"},
+ "passages": [
+  {"id": "huanyu-p01", "layer": "本文", "quote": "郁字仲恩少以父任為郎敦厚篤學傳父業以尚書敎授門徒常數百人"},
+  {"id": "huanyu-p02", "layer": "本文", "quote": "榮卒郁當襲爵上書讓於兄子汎顯宗不許不得已受封悉以租入與之"},
+  {"id": "huanyu-p03", "layer": "本文", "quote": "帝以郁先師子有禮讓甚見親厚常居中論經書問以政事稍遷侍中帝自製五家要說章句令郁校定於宣明殿"},
+  {"id": "huanyu-p04", "layer": "本文", "quote": "永平十五年入授皇太子經遷越騎校尉"},
+  {"id": "huanyu-p05", "layer": "本文", "quote": "建初二年遷屯騎校尉"},
+  {"id": "huanyu-p06", "layer": "本文", "quote": "和帝即位富於春秋侍中竇憲自以外戚之重欲令少主頗渉經學上疏皇太后曰"},
+  {"id": "huanyu-p07", "layer": "本文", "quote": "宜令郁方並入敎授以崇本朝光示大化由是遷長樂少府復入侍講"},
+  {"id": "huanyu-p08", "layer": "本文", "quote": "永元四年代丁鴻為太常明年病卒"},
+  {"id": "huanyu-p09", "layer": "本文", "quote": "郁教授二帝恩寵甚篤賞賜前後數百千萬顯於當世門人楊震朱寵皆至三公"},
+  {"id": "huanyu-p10", "layer": "本文", "quote": "初榮受朱普學章句四十萬言浮辭繁長多過其實及榮入授顯宗減為二十三萬言郁復刪省定成十二萬言由是有桓君大小太常章句"},
+  {"id": "huanyu-p11", "layer": "本文", "quote": "榮卒郁當襲爵"}
+ ],
+ "events": [
+  {"id": "huanyu-e01", "person": "huan-yu", "kind": "恩蔭", "office": "郎", "layer": "本文", "summary": "字は仲恩。父の任で郎となり、尚書を教えて門徒は常に数百人。", "evidence": ["huanyu-p01"], "links": [{"to": "huanyu-e02", "kind": "経路"}]},
+  {"id": "huanyu-e02", "person": "huan-yu", "kind": "封爵", "layer": "本文", "summary": "榮が死んで爵を継ぐとき、兄の子の汎に譲る書を上ったが、顯宗が許さず、受けた租はみな汎に与えた。", "note": "底本は「兄子汎」。汎は郁の兄の子。", "participants": [{"role": "父", "name": "榮", "person": "huan-rong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "許さなかった者", "name": "顯宗", "person": "ming-di"}, {"role": "弟の子", "name": "汎"}], "evidence": ["huanyu-p02"], "links": [{"to": "huanyu-e03", "kind": "経路"}]},
+  {"id": "huanyu-e03", "person": "huan-yu", "kind": "任用", "office": "侍中", "layer": "本文", "summary": "帝は先師の子で礼讓があると親しみ、侍中として、自ら作った五家要説章句を宣明殿で校定させた。", "participants": [{"role": "諮った相手", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["huanyu-p03"], "links": [{"to": "huanyu-e04", "kind": "経路"}]},
+  {"id": "huanyu-e04", "person": "huan-yu", "kind": "任用", "office": "越騎校尉・屯騎校尉", "date_original": "永平十五年", "layer": "本文", "summary": "永平十五年、皇太子に授け、越騎校尉。肅宗の世に屯騎校尉。", "participants": [{"role": "弟子", "name": "皇太子", "person": "zhang-di"}], "evidence": ["huanyu-p04", "huanyu-p05"], "links": [{"to": "huanyu-e05", "kind": "経路"}]},
+  {"id": "huanyu-e05", "person": "huan-yu", "kind": "推薦", "category": "侍講", "office": "長樂少府", "layer": "本文", "count_status": "1件", "summary": "和帝が幼く、侍中の竇憲が太后に、父子で帝に授けた家として劉方とともに教授とするよう上疏し、長樂少府として再び侍講した。", "participants": [{"role": "推薦者", "name": "竇憲", "person": "dou-xian"}, {"role": "弟子", "name": "和帝", "person": "he-di"}], "evidence": ["huanyu-p06", "huanyu-p07"], "links": [{"to": "huanyu-e06", "kind": "経路"}]},
+  {"id": "huanyu-e06", "person": "huan-yu", "kind": "任命", "office": "太常", "date_original": "永元四年", "layer": "本文", "summary": "永元四年、丁鴻に代わって太常となり、翌年に病で死んだ。", "participants": [{"role": "前任", "name": "丁鴻", "person": "ding-hong"}], "evidence": ["huanyu-p08"]},
+  {"id": "huanyu-e07", "person": "huan-yu", "kind": "門徒", "layer": "本文", "summary": "二帝に授けて恩寵が篤く、門人の楊震と朱寵は三公に至った。", "participants": [{"role": "弟子", "name": "楊震", "person": "yang-zhen"}, {"role": "弟子", "name": "朱寵", "person": "zhu-chong"}], "evidence": ["huanyu-p09"]},
+  {"id": "huanyu-e08", "person": "huan-yu", "kind": "著作", "layer": "本文", "summary": "朱普の章句四十万言を、榮が二十三万言に、郁がさらに十二万言に削り「桓君大小太常章句」と呼ばれた。", "participants": [{"role": "父", "name": "榮", "person": "huan-rong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "師", "name": "朱普", "person": "zhu-pu"}], "evidence": ["huanyu-p10"]}
+ ],
+ "relations": [
+  {"id": "huanyu-r01", "person": "huan-yu", "kind": "父", "other": "huan-rong", "layer": "本文", "note": "榮が父。", "evidence": ["huanyu-p11"]}
+ ],
+ "surveys": [
+  {"person": "huan-yu", "topic": "孝廉", "status": "記載なし", "note": "桓榮傳の子の郁の附を読んだ。父の任で郎。孝廉の記事は無い。"}
+ ]
+}

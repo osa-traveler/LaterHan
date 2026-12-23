@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 57, "juan_common": "27", "biography": "趙典傳"},
+ "passages": [
+  {"id": "zhaowen-p01", "layer": "本文", "quote": "温字子柔初為京兆郡丞歎曰大丈夫當雄飛安能雌伏遂棄官去遭歳大飢散家糧以賑窮餓所活萬餘人"},
+  {"id": "zhaowen-p02", "layer": "本文", "quote": "獻帝西遷都為侍中同輿輦至長安封江南亭侯代楊彪為司空免頃之復為司徒錄尚書事"},
+  {"id": "zhaowen-p03", "layer": "本文", "quote": "於易一為過再為渉三而弗改滅其頂凶不如早共和解"},
+  {"id": "zhaowen-p04", "layer": "本文", "quote": "傕大怒欲遣人殺溫"},
+  {"id": "zhaowen-p05", "layer": "本文", "quote": "諌之數日乃獲免"},
+  {"id": "zhaowen-p06", "layer": "本文", "quote": "建安十三年以辟司空曹操子丕為掾操怒奏溫辟忠臣子弟選舉不實免官是歳卒年七十二"},
+  {"id": "zhaowen-p07", "layer": "本文", "quote": "典兄子謙謙弟温相繼為三公"}
+ ],
+ "events": [
+  {"id": "zhaowen-e01", "person": "zhao-wen", "kind": "辞任", "office": "郡丞", "layer": "本文", "summary": "字は子柔。京兆の郡丞で「大丈夫は雄飛すべきだ。どうして雌伏できよう」と嘆じて官を棄てた。大飢に家糧で一万余人を活かした。", "evidence": ["zhaowen-p01"], "links": [{"to": "zhaowen-e02", "kind": "経路"}]},
+  {"id": "zhaowen-e02", "person": "zhao-wen", "kind": "任命", "office": "侍中・司空・司徒錄尚書事", "layer": "本文", "summary": "侍中として遷都に従い、楊彪に代わって司空、のち司徒・錄尚書事。", "participants": [{"role": "前任", "name": "楊彪", "person": "yang-biao"}, {"role": "時の帝", "name": "獻帝", "person": "xian-di"}], "evidence": ["zhaowen-p02"], "links": [{"to": "zhaowen-e03", "kind": "経路"}]},
+  {"id": "zhaowen-e03", "person": "zhao-wen", "kind": "書", "layer": "本文", "summary": "帝を黄白城へ移そうとする李傕に「一たびは過、再びは渉、三たび改めねば頂を滅す。早く和解せよ」と書を送った。傕は殺そうとし、旧掾の應の諫めで免れた。", "note": "底本は「董卓從弟應」。李傕の從弟の李應のことかは、ほかの版で確かめていない。", "participants": [{"role": "怒った者", "name": "傕", "person": "li-jue", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhaowen-p03", "zhaowen-p04", "zhaowen-p05"], "links": [{"to": "zhaowen-e04", "kind": "経路"}]},
+  {"id": "zhaowen-e04", "person": "zhao-wen", "kind": "免職", "date_original": "建安十三年", "date_reading": {"era": "建安", "year": 13, "certainty": "文脈", "reason": "前に出る「建安」の年の数えに続く。"}, "layer": "本文", "summary": "許に従い、建安十三年、曹操の子の丕を掾に辟した。操は「臣の子弟を辟し、選挙が実でない」と奏して免じた。その年、七十二で死んだ。", "participants": [{"role": "辟された者", "name": "丕", "person": "cao-pi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "奏した者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhaowen-p06"]}
+ ],
+ "relations": [
+  {"id": "zhaowen-r01", "person": "zhao-wen", "kind": "叔父", "other": "zhao-dian", "layer": "本文", "note": "典の兄の子。", "evidence": ["zhaowen-p07"]}
+ ],
+ "surveys": [
+  {"person": "zhao-wen", "topic": "孝廉", "status": "記載なし", "note": "趙典傳の附の趙溫の記事を終わりまで読んだ。郡丞。孝廉の記事は無い。"}
+ ]
+}

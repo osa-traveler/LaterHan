@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 111, "juan_common": "81", "biography": "周嘉傳"},
+ "passages": [
+  {"id": "zhoujia-p01", "layer": "本文", "quote": "周嘉字惠文汝南安城人也髙祖父燕宣帝時為郡決曹掾"},
+  {"id": "zhoujia-p02", "layer": "本文", "quote": "我平王之後正公𤣥孫豈可以刀鋸之餘下見先君遂不食而死"},
+  {"id": "zhoujia-p03", "layer": "本文", "quote": "嘉從太守何敞討賊敞為流矢所中郡兵奔北賊圍繞數十重白刃交集嘉乃擁敞以身扞之"},
+  {"id": "zhoujia-p04", "layer": "本文", "quote": "嘉請以死贖君命因仰天號泣羣賊於是兩兩相視曰此義士也給其車馬遣送之"},
+  {"id": "zhoujia-p05", "layer": "本文", "quote": "後太守寇恂舉為孝廉拜尚書侍郎"},
+  {"id": "zhoujia-p06", "layer": "本文", "quote": "光武引見問以遭難之事嘉對曰太守被傷命懸寇手臣實駑怯不能死難帝曰此長者也詔嘉尚公主嘉稱病篤不肻當"},
+  {"id": "zhoujia-p07", "layer": "本文", "quote": "稍遷零陵太守視事七年卒零陵頌其遺愛吏民為立祠焉"},
+  {"id": "zhoujia-p08", "layer": "本文", "quote": "嘉從弟暢字伯持性仁慈為河南尹永初二年夏旱久禱無應暢因收葬洛城傍客死骸骨凡萬餘人應時澍雨"}
+ ],
+ "events": [
+  {"id": "zhoujia-e01", "person": "zhou-jia", "kind": "出自", "layer": "本文", "summary": "字は惠文、汝南安城の人。髙祖父の燕は、太守の殺しの罪を一身に引き受け、蠶室の刑に「刀鋸の余で先君に見えられようか」と食を断って死んだ。", "participants": [{"role": "祖父", "name": "燕"}], "evidence": ["zhoujia-p01", "zhoujia-p02"]},
+  {"id": "zhoujia-e02", "person": "zhou-jia", "kind": "救済", "office": "主簿", "date_original": "王莽末", "layer": "本文", "summary": "郡の主簿として、王莽の末、賊を討つ太守の何敞が矢に当たって囲まれると、抱いて身で防ぎ「害するなら我が死で贖う」と天に号泣した。賊は義士だとして車馬を与えて送った。", "note": "この何敞は、和帝の時の何敞（底本の巻73）とは別人。", "participants": [{"role": "救われた者", "name": "何敞"}], "evidence": ["zhoujia-p03", "zhoujia-p04"], "links": [{"to": "zhoujia-e03", "kind": "作用"}]},
+  {"id": "zhoujia-e03", "person": "zhou-jia", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "太守の寇恂が孝廉に挙げた。", "participants": [{"role": "推薦者", "name": "寇恂", "person": "kou-xun"}], "evidence": ["zhoujia-p05"], "links": [{"to": "zhoujia-e07", "kind": "経路"}]},
+  {"id": "zhoujia-e07", "person": "zhou-jia", "kind": "任命", "office": "尚書侍郎", "layer": "本文", "summary": "尚書侍郎に拝された。", "evidence": ["zhoujia-p05"], "links": [{"to": "zhoujia-e04", "kind": "経路"}]},
+  {"id": "zhoujia-e04", "person": "zhou-jia", "kind": "問答", "layer": "本文", "summary": "光武に難に遭った事を問われ「太守が傷つき命が寇の手にあったのに、臣は臆病で死ねませんでした」と答え、帝は「長者だ」と言った。公主を娶れとの詔は、病と称して受けなかった。", "participants": [{"role": "問うた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["zhoujia-p06"], "links": [{"to": "zhoujia-e05", "kind": "経路"}]},
+  {"id": "zhoujia-e05", "person": "zhou-jia", "kind": "任命", "office": "零陵太守", "layer": "本文", "summary": "零陵太守となり、七年で死んだ。吏民は祠を立てた。", "evidence": ["zhoujia-p07"]},
+  {"id": "zhoujia-e06", "person": "zhou-chang-an", "kind": "治績", "office": "河南尹", "date_original": "永初二年", "layer": "本文", "summary": "從弟の暢は河南尹のとき、永初二年の旱に、洛陽の城の傍の客死の骸骨一万余を葬り、雨が降ったとされる。", "evidence": ["zhoujia-p08"]}
+ ],
+ "surveys": [
+  {"person": "zhou-jia", "topic": "孝廉", "status": "記載あり", "note": "周嘉傳を、從弟の暢まで読んだ。「後太守寇恂舉為孝廉」。"}
+ ]
+}

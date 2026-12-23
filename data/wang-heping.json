@@ -1,0 +1,13 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "王和平傳"},
+ "passages": [
+  {"id": "wangheping-p01", "layer": "本文", "quote": "北海王和平性好道術自以當仙濟南孫邕少事之從至京師會和平病殁邕因葬之東陶有書百餘卷藥數囊悉以送之後弟子夏榮言其尸解邕乃恨不取其寶書仙藥焉"}
+ ],
+ "events": [
+  {"id": "wangheping-e01", "person": "wang-heping", "kind": "死", "layer": "本文", "summary": "北海の人。仙になると自ら任じた。濟南の孫邕が仕えて京師に至り、病死した和平を東陶に葬って、百余巻の書と薬も共に送った。のちに尸解したと聞き、書と薬を取らなかったのを悔やんだ。", "participants": [{"role": "弟子", "name": "孫邕"}], "evidence": ["wangheping-p01"]}
+ ],
+ "surveys": [
+  {"person": "wang-heping", "topic": "孝廉", "status": "記載なし", "note": "王和平傳を終わりまで読んだ。官も孝廉の記事も無い。"}
+ ]
+}

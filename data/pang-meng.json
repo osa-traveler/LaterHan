@@ -1,0 +1,24 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 42, "juan_common": "12", "biography": "龎萌傳"},
+ "passages": [
+  {"id": "pangmeng-p01", "layer": "本文", "quote": "龎萌山陽人初亡命在下江兵中更始立以為冀州牧將兵屬尚書令謝躬共破王郎及躬敗萌乃歸降光武即位以為侍中"},
+  {"id": "pangmeng-p02", "layer": "本文", "quote": "帝嘗稱曰可以託六尺之孤寄百里之命者龎萌是也"},
+  {"id": "pangmeng-p03", "layer": "本文", "quote": "時詔書獨下延而不及萌萌以為延譖已自疑遂反帝聞之大怒乃自將討萌與諸將書曰吾常以龎萌社稷之臣將軍得無笑其言乎"},
+  {"id": "pangmeng-p04", "layer": "本文", "quote": "大破之萌茂彊夜棄輜重逃奔董憲"},
+  {"id": "pangmeng-p05", "layer": "本文", "quote": "方與人黔陵亦斬萌皆傳首洛陽"},
+  {"id": "pangmeng-p06", "layer": "本文", "quote": "將軍得無笑其言乎老賊當族其各厲兵馬㑹睢陽"}
+ ],
+ "events": [
+  {"id": "pangmeng-e01", "person": "pang-meng", "kind": "帰属", "office": "冀州牧・侍中", "layer": "本文", "summary": "山陽の人。下江兵から更始の冀州牧となり、謝躬が敗れると光武に降って侍中となった。", "participants": [{"role": "上官", "name": "謝躬"}], "evidence": ["pangmeng-p01"], "links": [{"to": "pangmeng-e02", "kind": "経路"}]},
+  {"id": "pangmeng-e02", "person": "pang-meng", "kind": "評価", "layer": "本文", "summary": "遜順で信愛され、帝は「六尺の孤を託し、百里の命を寄せられるのは龐萌だ」と称した。", "evidence": ["pangmeng-p02"], "links": [{"to": "pangmeng-e03", "kind": "作用"}]},
+  {"id": "pangmeng-e03", "person": "pang-meng", "kind": "事件", "office": "平狄將軍", "layer": "本文", "summary": "平狄將軍として蓋延と董憲を撃つとき、詔書が延だけに下ったのを譖られたと疑って背いた。帝は「社稷の臣と言った私を、将軍たちは笑わないか」と自ら討った。", "participants": [{"role": "同僚", "name": "延", "person": "ge-yan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["pangmeng-p03"], "links": [{"to": "pangmeng-e04", "kind": "経路"}]},
+  {"id": "pangmeng-e04", "person": "pang-meng", "kind": "死", "layer": "本文", "summary": "桃城を攻めて破られ、董憲と朐に走り、方與の黔陵に斬られた。", "participants": [{"role": "殺した者", "name": "黔陵"}], "evidence": ["pangmeng-p04", "pangmeng-p05"]}
+ ],
+ "notes": [
+  {"id": "pangmeng-q01", "kind": "考察", "person": "pang-meng", "persons": ["guangwu-di", "ge-yan"], "title": "人を見る目の失敗", "detail": "光武が最も高く評した人が、一通の詔の宛名から背いた。帝が自分の言葉を笑いものにして諸将に書いたところまで、伝は残している。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["pangmeng-e02", "pangmeng-e03"], "evidence": ["pangmeng-p06"]}
+ ],
+ "surveys": [
+  {"person": "pang-meng", "topic": "孝廉", "status": "記載なし", "note": "龐萌傳を終わりまで読んだ。軍から降って侍中。孝廉の記事は無い。"}
+ ]
+}

@@ -16,8 +16,8 @@
  "events": [
   {"id": "zzg-e01", "person": "zhang-zong", "kind": "出自", "layer": "本文", "summary": "字は諸君、南陽魯陽の人。王莽の時、縣の陽泉鄉佐。", "evidence": ["zzg-p01"]},
   {"id": "zzg-e02", "person": "zhang-zong", "kind": "起兵", "office": "偏將軍", "layer": "本文", "summary": "王莽が敗れると、三、四百人を率いて兵を起こし、更始の偏將軍となった。", "participants": [{"role": "命じた者", "name": "更始", "person": "gengshi-di"}], "evidence": ["zzg-p02"]},
-  {"id": "zzg-e03", "person": "zhang-zong", "kind": "帰属", "layer": "本文", "summary": "更始の政が乱れたのを見て去り、河東の鄧禹に帰した。", "participants": [{"role": "従った相手", "name": "鄧禹", "person": "deng-yu"}], "evidence": ["zzg-p03"]},
-  {"id": "zzg-e04", "person": "zhang-zong", "kind": "戦功", "layer": "本文", "summary": "赤眉が迫り、だれも後詰めを望まず、禹は竹簡の籤で決めようとしたが、宗は引かず「死生は命だ、楽を選ばない」と自ら残った。", "participants": [{"role": "上官", "name": "禹", "person": "deng-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zzg-p04", "zzg-p05"], "links": [{"to": "zzg-e03", "kind": "作用"}]},
+  {"id": "zzg-e03", "person": "zhang-zong", "kind": "帰属", "layer": "本文", "summary": "更始の政が乱れたのを見て去り、河東の鄧禹に帰した。", "participants": [{"role": "従った相手", "name": "鄧禹", "person": "deng-yu"}], "evidence": ["zzg-p03"], "links": [{"to": "zzg-e04", "kind": "作用"}]},
+  {"id": "zzg-e04", "person": "zhang-zong", "kind": "戦功", "layer": "本文", "summary": "赤眉が迫り、だれも後詰めを望まず、禹は竹簡の籤で決めようとしたが、宗は引かず「死生は命だ、楽を選ばない」と自ら残った。", "participants": [{"role": "上官", "name": "禹", "person": "deng-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zzg-p04", "zzg-p05"]},
   {"id": "zzg-e05", "person": "zhang-zong", "kind": "戦功", "layer": "本文", "summary": "百万の軍に当たって生きて還り、諸将はその勇に服した。長安の夜襲では矛が肩を貫いた。", "evidence": ["zzg-p06", "zzg-p07"], "links": [{"to": "zzg-e04", "kind": "応答"}]},
   {"id": "zzg-e06", "person": "zhang-zong", "kind": "治績", "layer": "本文", "summary": "太中大夫、謁者として潁川・青州・冀州・琅邪・北海の盗賊を平らげ、青徐は震えた。", "evidence": ["zzg-p08", "zzg-p09"]},
   {"id": "zzg-e07", "person": "zhang-zong", "kind": "死", "office": "琅邪相", "date_original": "永平二年", "layer": "本文", "summary": "琅邪相として厳しく、人を殺すことをためらわなかった。永平二年、官で死んだ。", "evidence": ["zzg-p10"]}

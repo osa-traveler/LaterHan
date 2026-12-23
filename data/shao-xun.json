@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "召馴傳"},
+ "passages": [
+  {"id": "shaoxun-p01", "layer": "本文", "quote": "召馴字伯春九江壽春人也曽祖信臣元帝時為少府父建武中為卷令俶儻不拘小節"},
+  {"id": "shaoxun-p02", "layer": "本文", "quote": "馴少習韓詩博通書傳以志義聞鄉里號之曰德行恂恂召伯春"},
+  {"id": "shaoxun-p03", "layer": "本文", "quote": "累仕州郡辟司徒府"},
+  {"id": "shaoxun-p04", "layer": "本文", "quote": "建初元年稍遷騎都尉侍講肅宗拜左中郎將入授諸王帝嘉其義學恩寵甚崇"},
+  {"id": "shaoxun-p05", "layer": "本文", "quote": "出拜陳留太守賜刀劒錢物元和二年入為河南尹章和二年代任隗為光禄勲"},
+  {"id": "shaoxun-p06", "layer": "本文", "quote": "卒於官賜冢塋陪園陵"}
+ ],
+ "events": [
+  {"id": "shaoxun-e01", "person": "shao-xun", "kind": "出自", "layer": "本文", "summary": "字は伯春、九江壽春の人。曽祖の信臣は元帝の時の少府、父は建武中の卷令で小節に拘らなかった。", "evidence": ["shaoxun-p01"]},
+  {"id": "shaoxun-e02", "person": "shao-xun", "kind": "学業", "layer": "本文", "summary": "韓詩を習い書伝に通じ、志義で聞こえ、郷里は「德行恂恂召伯春」と呼んだ。", "evidence": ["shaoxun-p02"]},
+  {"id": "shaoxun-e03", "person": "shao-xun", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "州郡に仕え、司徒府に辟された。", "evidence": ["shaoxun-p03"], "links": [{"to": "shaoxun-e04", "kind": "経路"}]},
+  {"id": "shaoxun-e04", "person": "shao-xun", "kind": "任用", "office": "騎都尉・左中郎將", "date_original": "建初元年", "layer": "本文", "summary": "建初元年、騎都尉に遷り、肅宗に侍講した。左中郎將として諸王に授け、恩寵が厚かった。", "participants": [{"role": "弟子", "name": "肅宗", "person": "zhang-di"}], "evidence": ["shaoxun-p04"], "links": [{"to": "shaoxun-e05", "kind": "経路"}]},
+  {"id": "shaoxun-e05", "person": "shao-xun", "kind": "任命", "office": "陳留太守・河南尹・光禄勲", "layer": "本文", "summary": "陳留太守に出て、刀剣と銭物を賜った。元和二年に河南尹、章和二年に任隗に代わって光禄勲。", "participants": [{"role": "前任", "name": "任隗", "person": "ren-wei"}], "evidence": ["shaoxun-p05"]},
+  {"id": "shaoxun-e06", "person": "shao-xun", "kind": "死", "layer": "本文", "summary": "在官で死に、陵園のそばに冢の地を賜った。", "evidence": ["shaoxun-p06"]}
+ ],
+ "surveys": [
+  {"person": "shao-xun", "topic": "孝廉", "status": "記載なし", "note": "召馴傳を終わりまで読んだ。州郡の吏から司徒府の辟。孝廉の記事は無い。"}
+ ]
+}

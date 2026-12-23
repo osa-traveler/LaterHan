@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 54, "juan_common": "24", "biography": "馬援傳（子廖子防兄子嚴族孫棱）"},
+ "passages": [
+  {"id": "maleng-p01", "layer": "本文", "quote": "棱字伯威援之族孫也少孤依從兄毅共居業恩猶同產毅卒無子棱心喪三年建初中仕郡功曹舉孝廉及馬氏廢肅宗以棱行義徵拜謁者"},
+  {"id": "maleng-p02", "layer": "本文", "quote": "章和元年遷廣陵太守時穀貴民饑奏罷鹽官以利百姓賑貧羸薄賦稅興復陂湖溉田二萬餘頃吏民刻石頌之"},
+  {"id": "maleng-p03", "layer": "本文", "quote": "大將軍竇憲西屯武威棱多奉軍費侵賦百姓憲誅坐抵罪"},
+  {"id": "maleng-p04", "layer": "本文", "quote": "以稜為丹陽太守棱發兵掩擊皆禽滅之轉㑹稽太守治亦有聲轉河内太守永初中坐事抵罪"}
+ ],
+ "events": [
+  {"id": "maleng-e01", "person": "ma-leng", "kind": "推薦", "category": "孝廉", "office": "功曹・謁者", "date_original": "建初中", "layer": "本文", "count_status": "1件", "summary": "字は伯威。孤で從兄の毅に育てられ、毅が死ぬと三年心喪した。建初中、郡の功曹から孝廉に挙げられ、馬氏が廃されると行いをもって謁者に徴された。", "participants": [{"role": "兄", "name": "毅"}, {"role": "徴した者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["maleng-p01"], "links": [{"to": "maleng-e02", "kind": "経路"}]},
+  {"id": "maleng-e02", "person": "ma-leng", "kind": "治績", "office": "廣陵太守", "date_original": "章和元年", "layer": "本文", "summary": "廣陵太守として飢えに鹽官を罷め、賦税を薄くし、陂湖を修めて二万余頃を溉いだ。吏民は石に刻んで頌えた。", "evidence": ["maleng-p02"], "links": [{"to": "maleng-e03", "kind": "経路"}]},
+  {"id": "maleng-e03", "person": "ma-leng", "kind": "処罰", "office": "漢陽太守", "date_original": "永元二年", "layer": "本文", "summary": "漢陽太守のとき、武威に屯する竇憲に軍費を多く奉じて百姓に賦し、憲が誅されて罪に抵たった。", "participants": [{"role": "連坐のもと", "name": "竇憲", "person": "dou-xian"}], "evidence": ["maleng-p03"], "links": [{"to": "maleng-e04", "kind": "経路"}]},
+  {"id": "maleng-e04", "person": "ma-leng", "kind": "治績", "office": "丹陽太守・會稽太守・河内太守", "layer": "本文", "summary": "のち丹陽太守として劇賊を捕え、會稽、河内の太守に転じた。永初中、事に坐した。", "evidence": ["maleng-p04"]}
+ ],
+ "surveys": [
+  {"person": "ma-leng", "topic": "孝廉", "status": "記載あり", "note": "馬援傳の附の馬棱の記事を終わりまで読んだ。「建初中仕郡功曹舉孝廉」。"}
+ ]
+}

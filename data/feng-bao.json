@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "58下", "juan_common": "28下", "biography": "馮衍傳"},
+ "passages": [
+  {"id": "fengbao-p01", "layer": "本文", "quote": "豹字仲文年十二母為父所出後母惡之嘗因豹夜寐欲行毒害豹逃走得免敬事愈謹而母疾之益深時人稱其孝"},
+  {"id": "fengbao-p02", "layer": "本文", "quote": "長好儒學以詩春秋敎麗山下鄉里為之語曰道徳彬彬馮仲文舉孝㢘拜尚書郎"},
+  {"id": "fengbao-p03", "layer": "本文", "quote": "每奏事未報常俯伏省閤或從昬至明肅宗聞而嘉之使黃門持被覆豹勑令勿驚"},
+  {"id": "fengbao-p04", "layer": "本文", "quote": "拜為河西副校尉和帝初數言邊事奏置戊巳校尉城郭諸國復率舊職遷武威太守視事二年河西稱之復徴入為尚書永元十四年卒於官"}
+ ],
+ "events": [
+  {"id": "fengbao-e01", "person": "feng-bao", "kind": "行状", "layer": "本文", "summary": "字は仲文。十二で母が父に出され、継母は寝ているところを毒しようとした。逃れてますます敬い、孝と称された。", "evidence": ["fengbao-p01"], "links": [{"to": "fengbao-e02", "kind": "作用"}]},
+  {"id": "fengbao-e02", "person": "feng-bao", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "麗山の下で詩・春秋を教え「道徳彬彬たり馮仲文」と語られた。孝廉に挙げられた。", "evidence": ["fengbao-p02"], "links": [{"to": "fengbao-e05", "kind": "経路"}]},
+  {"id": "fengbao-e05", "person": "feng-bao", "kind": "任命", "office": "尚書郎", "layer": "本文", "summary": "尚書郎に拝された。", "evidence": ["fengbao-p02"], "links": [{"to": "fengbao-e03", "kind": "経路"}]},
+  {"id": "fengbao-e03", "person": "feng-bao", "kind": "行状", "layer": "本文", "summary": "奏の返事を待ち、省閤に夕から明け方まで伏した。肅宗は黄門に衾を掛けさせ、驚かすなと命じた。", "participants": [{"role": "相手", "name": "肅宗", "person": "zhang-di"}], "evidence": ["fengbao-p03"], "links": [{"to": "fengbao-e04", "kind": "経路"}]},
+  {"id": "fengbao-e04", "person": "feng-bao", "kind": "任命", "office": "河西副校尉・武威太守・尚書", "date_original": "永元十四年", "date_reading": {"era": "永元", "year": 14, "certainty": "文脈", "reason": "死んだ年。"}, "layer": "本文", "summary": "河西副校尉、武威太守。戊己校尉を置くよう奏し、西域は旧の職に復した。河西に称され、尚書となって永元十四年に死んだ。", "participants": [{"role": "時の帝", "name": "和帝", "person": "he-di"}], "evidence": ["fengbao-p04"]}
+ ],
+ "surveys": [
+  {"person": "feng-bao", "topic": "孝廉", "status": "記載あり", "note": "馮衍傳の附の馮豹の記事を終わりまで読んだ。「舉孝㢘拜尚書郎」。"}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "鍾興傳"},
+ "passages": [
+  {"id": "zhongxing-p01", "layer": "本文", "quote": "鍾興字次文汝南汝陽人也少從少府丁恭受嚴氏春秋恭薦興學行高明"},
+  {"id": "zhongxing-p02", "layer": "本文", "quote": "光武召見問以經義應對甚明帝善之拜郎中稍遷左中郎将"},
+  {"id": "zhongxing-p03", "layer": "本文", "quote": "詔令定春秋章句去其復重以授皇太子又使宗室諸侯從興受章句"},
+  {"id": "zhongxing-p04", "layer": "本文", "quote": "封關内侯興自以無功不敢受爵帝曰生敎訓太子及諸王侯非大功邪興曰臣師丁恭於是復封恭而興遂固辭不受爵"}
+ ],
+ "events": [
+  {"id": "zhongxing-e01", "person": "zhong-xing", "kind": "推薦", "category": "薦", "layer": "本文", "count_status": "1件", "summary": "字は次文、汝南汝陽の人。少府の丁恭に嚴氏春秋を受け、恭が学行の高さを薦めた。", "participants": [{"role": "推薦者", "name": "丁恭", "person": "ding-gong"}, {"role": "師", "name": "丁恭", "person": "ding-gong"}], "evidence": ["zhongxing-p01"]},
+  {"id": "zhongxing-e02", "person": "zhong-xing", "kind": "任命", "office": "郎中・左中郎将", "layer": "本文", "summary": "光武が召見して経義を問うと答えが明らかで、郎中となり、左中郎将に遷った。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["zhongxing-p02"], "links": [{"to": "zhongxing-e01", "kind": "応答"}, {"to": "zhongxing-e03", "kind": "作用"}]},
+  {"id": "zhongxing-e03", "person": "zhong-xing", "kind": "事績", "layer": "本文", "summary": "詔で春秋の章句の重複を去って定め、皇太子に授け、宗室の諸侯にも授けた。", "participants": [{"role": "弟子", "name": "皇太子", "person": "ming-di"}], "evidence": ["zhongxing-p03"]},
+  {"id": "zhongxing-e04", "person": "zhong-xing", "kind": "謝絶", "layer": "本文", "summary": "關内侯の封を功が無いと辞した。「太子や王侯を教えたのは大功ではないか」と言われ「臣の師は丁恭です」と答え、帝は恭を封じ、興は受けなかった。", "participants": [{"role": "封じようとした者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "師", "name": "丁恭", "person": "ding-gong"}], "evidence": ["zhongxing-p04"], "links": [{"to": "zhongxing-e03", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "zhong-xing", "topic": "孝廉", "status": "記載なし", "note": "鍾興傳を終わりまで読んだ。師の薦め。孝廉の記事は無い。"}
+ ]
+}

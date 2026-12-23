@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 51, "juan_common": "21", "biography": "萬脩傳"},
+ "passages": [
+  {"id": "wanxiu-p01", "layer": "本文", "quote": "萬脩字君游扶風茂陵人也更始時為信都令與太守任光都尉李忠共城守迎世祖拜為偏將軍封造義侯"},
+  {"id": "wanxiu-p02", "layer": "本文", "quote": "及破邯鄲拜右將軍從平河北建武二年更封槐里侯與揚化將軍堅鐔俱擊南陽未尅而病卒于軍"}
+ ],
+ "events": [
+  {"id": "wanxiu-e01", "person": "wan-xiu", "kind": "帰属", "office": "信都令・偏將軍", "layer": "本文", "summary": "字は君游、扶風茂陵の人。更始の信都令として任光・李忠と城を守り、光武を迎えて偏將軍。", "participants": [{"role": "共同者", "name": "任光", "person": "ren-guang"}, {"role": "共同者", "name": "李忠", "person": "li-zhong"}, {"role": "用いた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["wanxiu-p01"], "links": [{"to": "wanxiu-e02", "kind": "経路"}]},
+  {"id": "wanxiu-e02", "person": "wan-xiu", "kind": "死", "office": "右將軍", "date_original": "建武二年", "layer": "本文", "summary": "右將軍。建武二年、槐里侯。堅鐔と南陽を撃ち、勝たないうちに軍中で病死した。", "participants": [{"role": "共同者", "name": "堅鐔", "person": "jian-tan"}], "evidence": ["wanxiu-p02"]}
+ ],
+ "surveys": [
+  {"person": "wan-xiu", "topic": "孝廉", "status": "記載なし", "note": "萬脩傳を終わりまで読んだ。信都令から。孝廉の記事は無い。"}
+ ]
+}

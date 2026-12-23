@@ -16,8 +16,8 @@
   {"id": "yzh-e02", "person": "yang-zhi", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["yzh-p02"], "links": [{"to": "yzh-e03", "kind": "経路"}]},
   {"id": "yzh-e03", "person": "yang-zhi", "kind": "辟召", "office": "侍御史", "layer": "本文", "count_status": "1件", "summary": "太尉の李固の府に辟され、髙第で侍御史となった。", "participants": [{"role": "辟した者", "name": "李固", "person": "li-gu"}], "evidence": ["yzh-p03"]},
   {"id": "yzh-e04", "person": "yang-zhi", "kind": "連坐", "layer": "本文", "summary": "李固が誅されると、故吏として何年も禁錮された。", "participants": [{"role": "連坐のもと", "name": "固", "person": "li-gu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yzh-p04"], "links": [{"to": "yzh-e03", "kind": "応答"}]},
-  {"id": "yzh-e05", "person": "yang-zhi", "kind": "弾劾", "layer": "本文", "summary": "尚書令として、宦官と縁を結び賂を行う太尉の張顥、司徒の樊陵らを罷めるよう奏したが、納れられなかった。", "participants": [{"role": "弾劾された者", "name": "樊陵", "person": "fan-ling"}], "evidence": ["yzh-p05"]},
-  {"id": "yzh-e06", "person": "yang-zhi", "kind": "人物の推薦", "layer": "本文", "summary": "前の太尉の劉寵、許永、龎艾らを、清く公に尽くすとして薦めた。", "participants": [{"role": "被推薦者", "name": "劉寵", "person": "liu-chong"}], "evidence": ["yzh-p06"], "links": [{"to": "yzh-e05", "kind": "作用"}]},
+  {"id": "yzh-e05", "person": "yang-zhi", "kind": "弾劾", "layer": "本文", "summary": "尚書令として、宦官と縁を結び賂を行う太尉の張顥、司徒の樊陵らを罷めるよう奏したが、納れられなかった。", "participants": [{"role": "弾劾された者", "name": "樊陵", "person": "fan-ling"}], "evidence": ["yzh-p05"], "links": [{"to": "yzh-e06", "kind": "作用"}]},
+  {"id": "yzh-e06", "person": "yang-zhi", "kind": "人物の推薦", "layer": "本文", "summary": "前の太尉の劉寵、許永、龎艾らを、清く公に尽くすとして薦めた。", "participants": [{"role": "被推薦者", "name": "劉寵", "person": "liu-chong"}], "evidence": ["yzh-p06"]},
   {"id": "yzh-e07", "person": "yang-zhi", "kind": "任命", "office": "河南尹", "layer": "本文", "summary": "帝は嘉して河南尹とした。日割りで俸を受け、乾した飯と菜を食べ、豪族を抑えた。", "evidence": ["yzh-p07"], "links": [{"to": "yzh-e06", "kind": "応答"}]},
   {"id": "yzh-e08", "person": "yang-zhi", "kind": "免職", "layer": "本文", "summary": "黨事で免官され、禁錮のまま家で死んだ。", "evidence": ["yzh-p08"]}
  ],

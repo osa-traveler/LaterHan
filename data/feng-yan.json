@@ -1,0 +1,52 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "58上", "juan_common": "28上", "biography": "馮衍傳"},
+ "passages": [
+  {"id": "fengyan-p01", "layer": "本文", "quote": "馮衍字敬通京兆杜陵人也"},
+  {"id": "fengyan-p02", "layer": "本文", "quote": "衍幼有竒才年九歳能誦詩至二十而博通羣書王莽時諸公多薦舉之者衍辭不肯仕"},
+  {"id": "fengyan-p03", "layer": "本文", "quote": "莫若屯據大郡鎭撫吏士砥礪其節"},
+  {"id": "fengyan-p04", "layer": "本文", "quote": "丹不能從"},
+  {"id": "fengyan-p05", "layer": "本文", "quote": "與赤眉戰死衍乃亡命河東"},
+  {"id": "fengyan-p06", "layer": "本文", "quote": "遣尚書僕射鮑永行大將軍事安集北方衍因以計說永"},
+  {"id": "fengyan-p07", "layer": "本文", "quote": "乃以衍為立漢將軍領狼孟長屯太原與上黨太守田邑等繕甲養士扞衛幷土"},
+  {"id": "fengyan-p08", "layer": "本文", "quote": "衍乃遺邑書"},
+  {"id": "fengyan-p09", "layer": "本文", "quote": "委質為臣無有二心"},
+  {"id": "fengyan-p10", "layer": "本文", "quote": "今故主已亡義其誰為老母拘執恩所當留"},
+  {"id": "fengyan-p11", "layer": "本文", "quote": "乃共罷兵幅巾降於河内帝怨衍等不時至永以立功得贖罪遂任用之而衍獨見黜"},
+  {"id": "fengyan-p12", "layer": "本文", "quote": "在人欲其報我在我欲其罵人也"},
+  {"id": "fengyan-p13", "layer": "本文", "quote": "守道之臣何患死亡"},
+  {"id": "fengyan-p14", "layer": "本文", "quote": "斬劇賊郭勝等降五千餘人論功當封以䜛毁故賞不行"},
+  {"id": "fengyan-p15", "layer": "本文", "quote": "帝將召見初衍為狼孟長以罪摧陷大姓令狐略"},
+  {"id": "fengyan-p16", "layer": "本文", "quote": "卽共排間衍遂不得入"},
+  {"id": "fengyan-p17", "layer": "本文", "quote": "衞尉隂興新陽侯隂就以外戚貴顯深敬重衍衍遂與之交結"},
+  {"id": "fengyan-p18", "layer": "本文", "quote": "衍由此得罪嘗自詣獄有詔赦不問西歸故郡閉門自保"},
+  {"id": "fengyan-a01", "layer": "本文", "juan": "58下", "juan_common": "28下", "biography": "馮衍傳", "quote": "衍不得志退而作賦"},
+  {"id": "fengyan-a02", "layer": "本文", "juan": "58下", "juan_common": "28下", "biography": "馮衍傳", "quote": "慮時務者不能興其徳為身求者不能成其功"},
+  {"id": "fengyan-a03", "layer": "本文", "juan": "58下", "juan_common": "28下", "biography": "馮衍傳", "quote": "乃作賦自厲命其篇曰顯志"},
+  {"id": "fengyan-a04", "layer": "本文", "juan": "58下", "juan_common": "28下", "biography": "馮衍傳", "quote": "顯宗卽位又多短衍以文過其實遂廢於家"},
+  {"id": "fengyan-a05", "layer": "本文", "juan": "58下", "juan_common": "28下", "biography": "馮衍傳", "quote": "貧而不衰賤而不恨"},
+  {"id": "fengyan-a06", "layer": "本文", "juan": "58下", "juan_common": "28下", "biography": "馮衍傳", "quote": "居貧年老卒於家"},
+  {"id": "fengyan-a07", "layer": "本文", "juan": "58下", "juan_common": "28下", "biography": "馮衍傳", "quote": "光武雖得之於鮑永猶失之於馮衍"},
+  {"id": "fengyan-a08", "layer": "本文", "juan": "58下", "juan_common": "28下", "biography": "馮衍傳", "quote": "子豹豹字仲文"}
+ ],
+ "events": [
+  {"id": "fengyan-e01", "person": "feng-yan", "kind": "出自", "layer": "本文", "summary": "字は敬通。九歳で詩を誦し、二十で群書に通じた。王莽の時の薦めは断った。", "evidence": ["fengyan-p01", "fengyan-p02"], "links": [{"to": "fengyan-e02", "kind": "作用"}]},
+  {"id": "fengyan-e02", "person": "feng-yan", "kind": "進言", "layer": "本文", "summary": "將軍の廉丹に辟され、莽のために死なず大郡に拠って変を待てと二度説いたが聴かれず、丹は赤眉と戦って死に、衍は河東へ逃れた。", "participants": [{"role": "説かれた者", "name": "丹"}], "evidence": ["fengyan-p03", "fengyan-p04", "fengyan-p05"], "links": [{"to": "fengyan-e03", "kind": "経路"}]},
+  {"id": "fengyan-e03", "person": "feng-yan", "kind": "任命", "office": "立漢將軍・狼孟長", "date_original": "更始二年", "layer": "本文", "summary": "更始の鮑永に并州の安集と屯田を説き、立漢將軍・狼孟長として太原に屯し、田邑と并州を守った。", "participants": [{"role": "命じた者", "name": "鮑永", "person": "bao-yong"}], "evidence": ["fengyan-p06", "fengyan-p07"], "links": [{"to": "fengyan-e04", "kind": "作用"}]},
+  {"id": "fengyan-e04", "person": "feng-yan", "kind": "書", "layer": "本文", "summary": "先に光武に降った田邑に、二心の無い臣の義を書いて責めた。邑は「旧主は亡く、義は誰のためか」と返した。", "participants": [{"role": "相手", "name": "邑", "person": "tian-yi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fengyan-p08", "fengyan-p09", "fengyan-p10"], "links": [{"to": "fengyan-e05", "kind": "経路"}]},
+  {"id": "fengyan-e05", "person": "feng-yan", "kind": "帰属", "layer": "本文", "summary": "更始の死を知って兵を罷め、幅巾で河内に降った。帝は遅いのを怨み、永は功で用いられたが、衍だけ退けられた。「人の妻に挑む者」の譬えで、守道の臣は死を患えないと答えた。", "participants": [{"role": "退けた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "共同者", "name": "永", "person": "bao-yong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fengyan-p11", "fengyan-p12", "fengyan-p13"], "links": [{"to": "fengyan-e06", "kind": "経路"}]},
+  {"id": "fengyan-e06", "person": "feng-yan", "kind": "妨害", "office": "曲陽令", "date_original": "建武六年", "date_reading": {"era": "建武", "year": 6, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "曲陽令として賊を降したが讒で賞されず、日食に八事を上書して会われかけたが、怨みのある令狐略が王護らに讒して入れなかった。", "participants": [{"role": "妨害者", "name": "令狐略"}], "evidence": ["fengyan-p14", "fengyan-p15", "fengyan-p16"], "links": [{"to": "fengyan-e07", "kind": "経路"}]},
+  {"id": "fengyan-e07", "person": "feng-yan", "kind": "免職", "office": "司𨽻從事", "layer": "本文", "summary": "陰興・陰就と交わり司隷從事となったが、外戚の賓客を罰する時に罪を得て、郷里で門を閉じた。上疏して自ら陳べても用いられなかった。", "participants": [{"role": "交わった者", "name": "隂興", "person": "yin-xing"}, {"role": "交わった者", "name": "隂就", "person": "yin-jiu"}], "evidence": ["fengyan-p17", "fengyan-p18"]},
+  {"id": "fengyan-e08", "person": "feng-yan", "kind": "著作", "layer": "本文", "summary": "志を得ず退いて「顯志」の賦を作った。「時務を慮る者は徳を興せず、身のために求める者は功を成せない」。", "evidence": ["fengyan-a01", "fengyan-a02", "fengyan-a03"], "links": [{"to": "fengyan-e07", "kind": "応答"}]},
+  {"id": "fengyan-e09", "person": "feng-yan", "kind": "死", "layer": "本文", "summary": "顯宗の時も「文がその実を過ぐ」と短られて家に廃された。貧しくとも凌雲の志があり、老いて死んだ。", "participants": [{"role": "時の帝", "name": "顯宗", "person": "ming-di"}], "evidence": ["fengyan-a04", "fengyan-a05", "fengyan-a06"], "links": [{"to": "fengyan-e07", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "fengyan-r01", "person": "feng-yan", "kind": "子", "other": "feng-bao", "layer": "本文", "note": "子の豹。", "evidence": ["fengyan-a08"]}
+ ],
+ "notes": [
+  {"id": "fengyan-q01", "kind": "考察", "person": "feng-yan", "persons": ["bao-yong", "guangwu-di", "guo-dan"], "title": "遅れて降った者の扱い", "detail": "鮑永も衍も更始の死を確かめてから降ったが、立功の有無で道が分かれた。論は、義直は既往のために屈げられ、守節も来情に阻まれると、光武の扱いを惜しんでいる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["fengyan-e05", "fengyan-e06"], "evidence": ["fengyan-a07"]}
+ ],
+ "surveys": [
+  {"person": "feng-yan", "topic": "孝廉", "status": "記載なし", "note": "馮衍傳を、上下とも終わりまで読んだ。廉丹の辟。孝廉の記事は無い（子の豹にある）。"}
+ ]
+}

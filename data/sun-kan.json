@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "周澤傳"},
+ "passages": [
+  {"id": "sunkan-p01", "layer": "本文", "quote": "堪字子穉河南維氏人也明經學有志操清白貞正愛士大夫然一毫未嘗取於人以節介氣勇自行"},
+  {"id": "sunkan-p02", "layer": "本文", "quote": "王莽末兵革並起宗族老弱在營保間堪常力戰陷敵無所回避數被創刃宗族頼之郡中咸服其義勇"},
+  {"id": "sunkan-p03", "layer": "本文", "quote": "建武中仕郡縣公正亷絜奉禄不及妻子皆以供賔客"},
+  {"id": "sunkan-p04", "layer": "本文", "quote": "嘗為縣令謁府趨歩遲緩門亭長譴堪御吏堪便解印綬去不之官"},
+  {"id": "sunkan-p05", "layer": "本文", "quote": "後復仕為左馮翊坐御下促急司隸校尉舉奏免官"},
+  {"id": "sunkan-p06", "layer": "本文", "quote": "數月徴為侍御史再遷尚書令永平十一年拜光禄勲堪清亷果於從政數有直言多見納用"},
+  {"id": "sunkan-p07", "layer": "本文", "quote": "十八年以病乞身為侍中騎都尉卒於官"}
+ ],
+ "events": [
+  {"id": "sunkan-e01", "person": "sun-kan", "kind": "行状", "layer": "本文", "summary": "字は子穉、河南維氏の人。經学に明るく清白で、一毫も人から取らず、節介と気勇で行った。", "evidence": ["sunkan-p01"]},
+  {"id": "sunkan-e02", "person": "sun-kan", "kind": "戦功", "date_original": "王莽末", "layer": "本文", "summary": "王莽の末の乱で、營保にいる宗族の老弱のために、傷を受けながら力戦して守った。郡中が義勇に服した。", "evidence": ["sunkan-p02"], "links": [{"to": "sunkan-e03", "kind": "経路"}]},
+  {"id": "sunkan-e03", "person": "sun-kan", "kind": "治績", "date_original": "建武中", "layer": "本文", "summary": "建武中、郡縣に仕え、奉禄は妻子に及ぼさず賓客に供した。", "evidence": ["sunkan-p03"]},
+  {"id": "sunkan-e04", "person": "sun-kan", "kind": "辞任", "office": "縣令", "layer": "本文", "summary": "縣令のとき、府に謁する歩みが遅いと門の亭長が御吏を責めたので、印綬を解いて去った。", "evidence": ["sunkan-p04"], "links": [{"to": "sunkan-e05", "kind": "経路"}]},
+  {"id": "sunkan-e05", "person": "sun-kan", "kind": "免職", "office": "左馮翊", "layer": "本文", "summary": "左馮翊となり、下の者に厳しすぎるとして司隸校尉に奏されて免じた。", "evidence": ["sunkan-p05"]},
+  {"id": "sunkan-e06", "person": "sun-kan", "kind": "任命", "office": "侍御史・尚書令・光禄勲", "date_original": "永平十一年", "layer": "本文", "summary": "数か月で侍御史に徴され、尚書令、永平十一年に光禄勲。直言が多く納れられた。", "evidence": ["sunkan-p06"], "links": [{"to": "sunkan-e05", "kind": "応答"}]},
+  {"id": "sunkan-e07", "person": "sun-kan", "kind": "死", "date_original": "十八年", "date_reading": {"era": "永平", "year": 18, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "十八年、病で身を乞い、侍中・騎都尉となって在官で死んだ。", "evidence": ["sunkan-p07"]}
+ ],
+ "surveys": [
+  {"person": "sun-kan", "topic": "孝廉", "status": "記載なし", "note": "周澤傳の附を終わりまで読んだ。郡縣の吏から。孝廉の記事は無い。"}
+ ]
+}

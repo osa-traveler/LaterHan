@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 69, "juan_common": "39", "biography": null},
+ "passages": [
+  {"id": "maoyi-p01", "layer": "本文", "quote": "廬江毛義少節家貧以孝行稱"},
+  {"id": "maoyi-p02", "layer": "本文", "quote": "張奉慕其名往𠉀之坐定而府檄適至以義守令義奉檄而入喜動顔色奉者志尚士也心賤之自恨来固辭而去"},
+  {"id": "maoyi-p03", "layer": "本文", "quote": "及義母死去官行服數辟公府為縣令進退必以禮後舉賢良公車徵遂不至"},
+  {"id": "maoyi-p04", "layer": "本文", "quote": "張奉歎曰賢者固不可測往日之喜乃為親屈也"},
+  {"id": "maoyi-p05", "layer": "本文", "quote": "建初中章帝下詔襃寵義賜穀千斛常以八月長吏問起居加賜羊酒壽終于家"},
+  {"id": "maoyi-p06", "layer": "本文", "quote": "斯蓋所謂家貧親老不擇官而仕者也"}
+ ],
+ "events": [
+  {"id": "maoyi-e01", "person": "mao-yi", "kind": "行状", "office": "守令", "layer": "本文", "summary": "字は少節。家は貧しく孝行で称された。訪ねた張奉は、安陽の令を守らせる檄に喜ぶのを見て賤しみ、去った。", "participants": [{"role": "相手", "name": "張奉"}], "evidence": ["maoyi-p01", "maoyi-p02"]},
+  {"id": "maoyi-e02", "person": "mao-yi", "kind": "辞退", "category": "賢良", "office": "縣令", "layer": "本文", "summary": "母が死ぬと官を去って服し、のち賢良に挙げられ公車に徴されても至らなかった。奉は「往日の喜びは親のために屈したのだ」と嘆じた。", "participants": [{"role": "評価者", "name": "張奉"}], "evidence": ["maoyi-p03", "maoyi-p04"], "links": [{"to": "maoyi-e01", "kind": "応答"}]},
+  {"id": "maoyi-e03", "person": "mao-yi", "kind": "褒賞", "date_original": "建初中", "layer": "本文", "summary": "建初中、章帝が義を襃めて穀千斛を賜り、八月に長吏が起居を問うた。", "participants": [{"role": "賜った者", "name": "章帝", "person": "zhang-di"}], "evidence": ["maoyi-p05"], "links": [{"to": "maoyi-e02", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "maoyi-q01", "kind": "考察", "person": "mao-yi", "persons": ["zheng-jun"], "title": "喜んで見せること", "detail": "親のために仕えるのを喜び、親が死ねば仕えない。孝で官に就く道が整った世で、禄を得る動機が親にあるか自分にあるかを、周りがどう見分けようとしたかが分かる話。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["maoyi-e01", "maoyi-e02"], "evidence": ["maoyi-p06"]}
+ ],
+ "surveys": [
+  {"person": "mao-yi", "topic": "孝廉", "status": "記載なし", "note": "底本の巻69の序の、毛義の記事を終わりまで読んだ。科目は賢良（至らず）。孝廉の記事は無い。"}
+ ]
+}

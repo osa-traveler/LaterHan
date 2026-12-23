@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 80, "juan_common": "50", "biography": "陳敬王羡傳"},
+ "passages": [
+  {"id": "liuchongchen-p01", "layer": "本文", "quote": "國相師遷追奏前相魏愔與寵共祭天神希幸非冀罪至不道"},
+  {"id": "liuchongchen-p02", "layer": "本文", "quote": "是時新誅勃海王悝靈帝不忍復加法"},
+  {"id": "liuchongchen-p03", "layer": "本文", "quote": "皆誅死有詔赦寵不案"},
+  {"id": "liuchongchen-p04", "layer": "本文", "quote": "寵善弩射十發十中中皆同處"},
+  {"id": "liuchongchen-p05", "layer": "本文", "quote": "寵有彊弩數千張出軍都亭國人素聞王善射不敢反叛故陳獨得完百姓歸之者衆十餘萬人"},
+  {"id": "liuchongchen-p06", "layer": "本文", "quote": "義兵起寵率衆屯陽夏自稱輔漢大將軍國相會稽駱俊素有威恩時天下饑荒鄰郡人多歸就之俊傾資賑贍並得全活"},
+  {"id": "liuchongchen-p07", "layer": "本文", "quote": "袁術求糧於陳而俊拒絶之術忿恚遣客詐殺俊及寵陳由是破敗"},
+  {"id": "liuchongchen-p08", "layer": "本文", "quote": "夫人姬妾多為丹陵兵烏桓所略"}
+ ],
+ "events": [
+  {"id": "liuchongchen-e01", "person": "liu-chong-chen", "kind": "赦免", "date_original": "熹平二年", "date_reading": {"era": "熹平", "year": 2, "certainty": "文脈", "reason": "前に出る「熹平」の年の数えに続く。"}, "layer": "本文", "summary": "國相の師遷に、前の相の魏愔と天神を祭ったと奏された。勃海王悝を誅したばかりの靈帝は法を加えるに忍びず、愔と、誣告した遷を誅して寵を赦した。", "participants": [{"role": "相手", "name": "靈帝", "person": "ling-di"}, {"role": "誣告者", "name": "遷"}, {"role": "相手", "name": "勃海王悝", "person": "liu-kui-bohai"}], "evidence": ["liuchongchen-p01", "liuchongchen-p02", "liuchongchen-p03"], "links": [{"to": "liuchongchen-e02", "kind": "経路"}]},
+  {"id": "liuchongchen-e02", "person": "liu-chong-chen", "kind": "事績", "date_original": "中平中", "layer": "本文", "summary": "弩を善く射て十発十中、皆同じ処に中った。黄巾に郡県が城を棄てるなか、彊弩数千張で都亭に出て、陳だけが完うし、十余万人が帰した。", "evidence": ["liuchongchen-p04", "liuchongchen-p05"], "links": [{"to": "liuchongchen-e03", "kind": "経路"}]},
+  {"id": "liuchongchen-e03", "person": "liu-chong-chen", "kind": "起兵", "office": "輔漢大將軍（自称）", "layer": "本文", "summary": "獻帝の初め義兵が起こると陽夏に屯し、輔漢大將軍と自称した。國相の駱俊が隣郡の飢えた人を救った。", "participants": [{"role": "配下", "name": "駱俊", "person": "luo-jun"}], "evidence": ["liuchongchen-p06"], "links": [{"to": "liuchongchen-e04", "kind": "経路"}]},
+  {"id": "liuchongchen-e04", "person": "liu-chong-chen", "kind": "死", "layer": "本文", "summary": "袁術の求める糧を俊が拒み、術は客に俊と寵を詐り殺させた。陳は破れ、王の姬妾は丹陵の兵と烏桓に略された。", "participants": [{"role": "殺した者", "name": "袁術", "person": "yuan-shu"}, {"role": "相手", "name": "俊", "person": "luo-jun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liuchongchen-p07", "liuchongchen-p08"]}
+ ],
+ "surveys": [
+  {"person": "liu-chong-chen", "topic": "孝廉", "status": "該当なし", "note": "陳敬王羡傳の附の愍王寵の記事を終わりまで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

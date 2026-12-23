@@ -15,10 +15,10 @@
  ],
  "events": [
   {"id": "qpg-e01", "person": "qin-peng", "kind": "出自", "layer": "本文", "summary": "字は伯平、扶風茂陵の人。六世の祖の時、二千石が五人出て「萬石秦氏」と号した。", "evidence": ["qpg-p01", "qpg-p02"]},
-  {"id": "qpg-e02", "person": "qin-peng", "kind": "任命", "office": "開陽城門候", "date_original": "永平七年", "layer": "本文", "summary": "妹が顯宗の貴人となり、永平七年に開陽城門候に擢でられた。", "participants": [{"role": "時の帝", "name": "顯宗", "person": "ming-di"}], "evidence": ["qpg-p03"]},
-  {"id": "qpg-e03", "person": "qin-peng", "kind": "戦功", "office": "騎都尉", "date_original": "十五年", "date_reading": {"era": "永平", "year": 15, "certainty": "文脈", "reason": "前の「永平七年」に続く年の数え。"}, "layer": "本文", "summary": "騎都尉として耿秉を助けて匈奴を征した。", "evidence": ["qpg-p04"], "links": [{"to": "qpg-e02", "kind": "作用"}]},
-  {"id": "qpg-e04", "person": "qin-peng", "kind": "治績", "office": "山陽太守", "date_original": "建初元年", "layer": "本文", "summary": "山陽太守として刑罰に任せず、饗射の礼を行い、四誡を設け、教えに従う者を鄉三老にした。", "evidence": ["qpg-p05", "qpg-p06"]},
-  {"id": "qpg-e05", "person": "qin-peng", "kind": "制度", "layer": "本文", "summary": "田の肥え具合を三等に分けて帳面にし、縣と鄉に置いて吏の詐りを防いだ。天下で同じにするよう上言し、三府と州郡に下された。", "evidence": ["qpg-p07", "qpg-p08"], "links": [{"to": "qpg-e04", "kind": "作用"}]},
+  {"id": "qpg-e02", "person": "qin-peng", "kind": "任命", "office": "開陽城門候", "date_original": "永平七年", "layer": "本文", "summary": "妹が顯宗の貴人となり、永平七年に開陽城門候に擢でられた。", "participants": [{"role": "時の帝", "name": "顯宗", "person": "ming-di"}], "evidence": ["qpg-p03"], "links": [{"to": "qpg-e03", "kind": "作用"}]},
+  {"id": "qpg-e03", "person": "qin-peng", "kind": "戦功", "office": "騎都尉", "date_original": "十五年", "date_reading": {"era": "永平", "year": 15, "certainty": "文脈", "reason": "前の「永平七年」に続く年の数え。"}, "layer": "本文", "summary": "騎都尉として耿秉を助けて匈奴を征した。", "evidence": ["qpg-p04"]},
+  {"id": "qpg-e04", "person": "qin-peng", "kind": "治績", "office": "山陽太守", "date_original": "建初元年", "layer": "本文", "summary": "山陽太守として刑罰に任せず、饗射の礼を行い、四誡を設け、教えに従う者を鄉三老にした。", "evidence": ["qpg-p05", "qpg-p06"], "links": [{"to": "qpg-e05", "kind": "作用"}]},
+  {"id": "qpg-e05", "person": "qin-peng", "kind": "制度", "layer": "本文", "summary": "田の肥え具合を三等に分けて帳面にし、縣と鄉に置いて吏の詐りを防いだ。天下で同じにするよう上言し、三府と州郡に下された。", "evidence": ["qpg-p07", "qpg-p08"]},
   {"id": "qpg-e06", "person": "qin-peng", "kind": "死", "office": "潁川太守", "date_original": "章和二年", "layer": "本文", "summary": "潁川太守となり、鳯凰などの瑞が現れて肅宗に賞された。章和二年に死んだ。", "evidence": ["qpg-p09", "qpg-p10"]}
  ],
  "surveys": [

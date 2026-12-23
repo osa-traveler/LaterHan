@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "唐檀傳"},
+ "passages": [
+  {"id": "tangtan-p01", "layer": "本文", "quote": "唐檀字子產豫章南昌人也"},
+  {"id": "tangtan-p02", "layer": "本文", "quote": "元初七年郡界有芝草生太守劉祗欲上言之以問檀檀對曰方今外戚豪盛陽道微弱斯豈嘉瑞乎祗乃止"},
+  {"id": "tangtan-p03", "layer": "本文", "quote": "永寧元年南昌有婦人生四子祗復問檀變異之應檀以為京師當有兵氣其禍發於蕭牆至延光四年中黄門孫程"},
+  {"id": "tangtan-p04", "layer": "本文", "quote": "永建五年舉孝㢘除郎中"},
+  {"id": "tangtan-p05", "layer": "本文", "quote": "檀因上便宜三事陳其咎徵書奏棄官去著書二十八篇名為唐子卒於家"}
+ ],
+ "events": [
+  {"id": "tangtan-e01", "person": "tang-tan", "kind": "問答", "date_original": "元初七年", "layer": "本文", "summary": "字は子產、豫章南昌の人。元初七年、太守の劉祗が芝草を上奏しようとすると「外戚が豪盛で陽道が弱い。何の嘉瑞か」と言って止めた。", "participants": [{"role": "問うた者", "name": "劉祗"}], "evidence": ["tangtan-p01", "tangtan-p02"], "links": [{"to": "tangtan-e02", "kind": "経路"}]},
+  {"id": "tangtan-e02", "person": "tang-tan", "kind": "問答", "date_original": "永寧元年", "layer": "本文", "summary": "永寧元年、四つ子の異変を「京師に兵気があり、禍は蕭牆に発する」と説いた。延光四年に孫程らが閻顯を誅し、占いのとおりだったとされる。", "participants": [{"role": "相手", "name": "孫程", "person": "sun-cheng"}], "evidence": ["tangtan-p03"], "links": [{"to": "tangtan-e03", "kind": "作用"}]},
+  {"id": "tangtan-e03", "person": "tang-tan", "kind": "推薦", "category": "孝廉", "date_original": "永建五年", "layer": "本文", "count_status": "1件", "summary": "永建五年、孝廉に挙げられた。", "evidence": ["tangtan-p04"], "links": [{"to": "tangtan-e05", "kind": "経路"}]},
+  {"id": "tangtan-e05", "person": "tang-tan", "kind": "任命", "office": "郎中", "layer": "本文", "summary": "郎中に除された。", "evidence": ["tangtan-p04"], "links": [{"to": "tangtan-e04", "kind": "経路"}]},
+  {"id": "tangtan-e04", "person": "tang-tan", "kind": "上書", "layer": "本文", "summary": "白虹が日を貫くと便宜三事を上って咎を述べ、書が奏されると官を棄てた。唐子二十八篇を著した。", "evidence": ["tangtan-p05"]}
+ ],
+ "surveys": [
+  {"person": "tang-tan", "topic": "孝廉", "status": "記載あり", "note": "唐檀傳を終わりまで読んだ。「永建五年舉孝㢘除郎中」。"}
+ ]
+}

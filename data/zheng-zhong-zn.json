@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 66, "juan_common": "36", "biography": "鄭興傳（子衆）"},
+ "passages": [
+  {"id": "zhengzhongzn-p01", "layer": "本文", "quote": "衆字仲師年十二從父受左氏春秋精力於學明三統歴作春秋難記條例兼通易詩知名於世"},
+  {"id": "zhengzhongzn-p02", "layer": "本文", "quote": "皇太子及山陽王荆因虎賁中郎將梁松以縑帛聘請衆欲為通義引籍出入殿中衆謂松曰太子儲君無外交之義"},
+  {"id": "zhengzhongzn-p03", "layer": "本文", "quote": "犯禁觸罪不如守正而死"},
+  {"id": "zhengzhongzn-p04", "layer": "本文", "quote": "梁氏事敗賔客多坐之唯衆不染於辭"},
+  {"id": "zhengzhongzn-p05", "layer": "本文", "quote": "八年顯宗遣衆持節使匈奴衆至北庭虜欲令拜衆不為屈單于大怒圍守閉之不與水火欲脅服衆衆拔刀自誓單于恐而止"},
+  {"id": "zhengzhongzn-p06", "layer": "本文", "quote": "臣誠不忍持大漢節對氊裘獨拜"},
+  {"id": "zhengzhongzn-p07", "layer": "本文", "quote": "帝不聽衆不得已既行在路連上書固争之詔切責衆追還繫廷尉㑹赦歸家"},
+  {"id": "zhengzhongzn-p08", "layer": "本文", "quote": "雖蘇武不過乃復召衆為軍司馬"},
+  {"id": "zhengzhongzn-p09", "layer": "本文", "quote": "使與虎賁中郎將馬廖擊車師"},
+  {"id": "zhengzhongzn-p10", "layer": "本文", "quote": "拜為中郎將使䕶西域㑹匈奴脅車師圍戊巳校尉衆發兵救之遷武威太守"},
+  {"id": "zhengzhongzn-p11", "layer": "本文", "quote": "建初六年代鄧彪為大司農是時肅宗議復鹽鐵官衆諫以為不可詔數切責至被奏劾衆執之不移帝不從"},
+  {"id": "zhengzhongzn-p12", "layer": "本文", "quote": "其後受詔作春秋刪十九篇八年卒官"}
+ ],
+ "events": [
+  {"id": "zhengzhongzn-e01", "person": "zheng-zhong-zn", "kind": "学業", "layer": "本文", "summary": "字は仲師。十二で父に左氏を受け、三統暦に明るく、易・詩にも通じた。", "evidence": ["zhengzhongzn-p01"], "links": [{"to": "zhengzhongzn-e02", "kind": "作用"}]},
+  {"id": "zhengzhongzn-e02", "person": "zheng-zhong-zn", "kind": "謝絶", "layer": "本文", "summary": "皇太子と山陽王荊が梁松を通じて縑帛で招いたのを、「太子に外交の義は無い。禁を犯すより正を守って死ぬ」と断った。梁氏が敗れても染まらなかった。", "participants": [{"role": "使い", "name": "松", "person": "liang-song", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "招いた者", "name": "皇太子", "person": "ming-di"}, {"role": "招いた者", "name": "山陽王荆", "person": "liu-jing-gl"}], "evidence": ["zhengzhongzn-p02", "zhengzhongzn-p03", "zhengzhongzn-p04"], "links": [{"to": "zhengzhongzn-e03", "kind": "経路"}]},
+  {"id": "zhengzhongzn-e03", "person": "zheng-zhong-zn", "kind": "使者", "office": "給事中・越騎司馬", "date_original": "八年", "date_reading": {"era": "永平", "year": 8, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "永平八年、北匈奴へ節を持った。拝させようとする単于に水も火も絶たれ、刀を抜いて自ら誓い、屈しなかった。", "participants": [{"role": "遣わした者", "name": "顯宗", "person": "ming-di"}], "evidence": ["zhengzhongzn-p05"], "links": [{"to": "zhengzhongzn-e04", "kind": "経路"}]},
+  {"id": "zhengzhongzn-e04", "person": "zheng-zhong-zn", "kind": "上言", "office": "軍司馬", "layer": "本文", "summary": "再び遣ろうとする帝に「大漢の節を持って氈裘に独り拝するに忍びない」と道でも上書して争い、廷尉に繋がれて赦で帰った。のち匈奴の者が「蘇武も及ばぬ」と伝え、召された。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["zhengzhongzn-p06", "zhengzhongzn-p07", "zhengzhongzn-p08"], "links": [{"to": "zhengzhongzn-e05", "kind": "経路"}]},
+  {"id": "zhengzhongzn-e05", "person": "zheng-zhong-zn", "kind": "戦功", "office": "中郎將・武威太守・左馮翊", "layer": "本文", "summary": "馬廖と車師を撃ち、中郎將として西域を護り、戊己校尉の囲みに兵を出した。武威太守、左馮翊。", "participants": [{"role": "共同者", "name": "馬廖", "person": "ma-liao"}], "evidence": ["zhengzhongzn-p09", "zhengzhongzn-p10"], "links": [{"to": "zhengzhongzn-e06", "kind": "経路"}]},
+  {"id": "zhengzhongzn-e06", "person": "zheng-zhong-zn", "kind": "進言", "office": "大司農", "date_original": "建初六年", "date_reading": {"era": "建初", "year": 6, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "鄧彪に代わって大司農。鹽鐵官の復活に反対し、切責されても執って移らなかった。", "participants": [{"role": "退けた者", "name": "肅宗", "person": "zhang-di"}, {"role": "前任", "name": "鄧彪", "person": "deng-biao"}], "evidence": ["zhengzhongzn-p11"], "links": [{"to": "zhengzhongzn-e07", "kind": "経路"}]},
+  {"id": "zhengzhongzn-e07", "person": "zheng-zhong-zn", "kind": "死", "date_original": "八年", "date_reading": {"era": "建初", "year": 8, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "春秋刪十九篇を作り、八年に在官で死んだ。", "evidence": ["zhengzhongzn-p12"]}
+ ],
+ "surveys": [
+  {"person": "zheng-zhong-zn", "topic": "孝廉", "status": "記載なし", "note": "鄭興傳の附の鄭衆の記事を終わりまで読んだ。明経で司空府の辟。孝廉の記事は無い。"}
+ ]
+}

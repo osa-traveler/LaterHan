@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 69, "juan_common": "39", "biography": "江革傳"},
+ "passages": [
+  {"id": "jiangge-p01", "layer": "本文", "quote": "江革字次翁齊國臨淄人也少失父獨與母居"},
+  {"id": "jiangge-p02", "layer": "本文", "quote": "革負母逃難"},
+  {"id": "jiangge-p03", "layer": "本文", "quote": "窮貧裸跣行傭以供母便身之物莫不必給"},
+  {"id": "jiangge-p04", "layer": "本文", "quote": "革以母老不欲揺動自在轅中輓車不用牛馬由是鄉里稱之曰江巨孝"},
+  {"id": "jiangge-p05", "layer": "本文", "quote": "永平初舉孝廉為郎補楚太僕月餘自劾去楚王英馳遣官屬追之遂不肯還"},
+  {"id": "jiangge-p06", "layer": "本文", "quote": "太尉牟融舉賢良方正再遷司空長史"},
+  {"id": "jiangge-p07", "layer": "本文", "quote": "帝常使虎賁扶侍及進拜恒目禮焉"},
+  {"id": "jiangge-p08", "layer": "本文", "quote": "馬廖侍中竇憲慕其行各奉書致禮革無所報受"},
+  {"id": "jiangge-p09", "layer": "本文", "quote": "天子思革至行制詔齊相曰諌議大夫江革前以病歸今起居何如夫孝百行之冠衆善之始也"},
+  {"id": "jiangge-p10", "layer": "本文", "quote": "縣以見穀千斛賜巨孝常以八月長吏存問致羊酒以終厥身"}
+ ],
+ "events": [
+  {"id": "jiangge-e01", "person": "jiang-ge", "kind": "行状", "layer": "本文", "summary": "字は次翁。母を負って難を逃れ、賊に会えば「老母がいる」と泣いて免れた。裸足で傭われて母に供した。", "evidence": ["jiangge-p01", "jiangge-p02", "jiangge-p03"], "links": [{"to": "jiangge-e02", "kind": "経路"}]},
+  {"id": "jiangge-e02", "person": "jiang-ge", "kind": "行状", "date_original": "建武末年", "layer": "本文", "summary": "県の案比に母を揺らさぬよう、牛馬を使わず自ら轅の中で車を輓いた。「江巨孝」と称された。", "evidence": ["jiangge-p04"], "links": [{"to": "jiangge-e03", "kind": "作用"}]},
+  {"id": "jiangge-e03", "person": "jiang-ge", "kind": "推薦", "category": "孝廉", "date_original": "永平初", "layer": "本文", "count_status": "1件", "summary": "永平の初めに孝廉に挙げられた。", "evidence": ["jiangge-p05"], "links": [{"to": "jiangge-e06", "kind": "経路"}]},
+  {"id": "jiangge-e06", "person": "jiang-ge", "kind": "任命", "office": "郎・楚太僕", "layer": "本文", "summary": "郎となり、楚の太僕に補された。月余で自ら劾して去り、英が追わせても還らなかった。", "participants": [{"role": "相手", "name": "楚王英", "person": "liu-ying-chu"}], "evidence": ["jiangge-p05"], "links": [{"to": "jiangge-e04", "kind": "経路"}]},
+  {"id": "jiangge-e04", "person": "jiang-ge", "kind": "推薦", "category": "賢良方正", "office": "司空長史・五官中郎將", "date_original": "建初初", "layer": "本文", "count_status": "1件", "summary": "牟融が賢良方正に挙げ、司空長史、五官中郎將。朝会で帝は虎賁に扶けさせ、目礼した。馬廖・竇憲の書と礼に答えなかった。", "participants": [{"role": "推薦者", "name": "牟融", "person": "mou-rong"}, {"role": "相手", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "馬廖", "person": "ma-liao"}, {"role": "相手", "name": "竇憲", "person": "dou-xian"}], "evidence": ["jiangge-p06", "jiangge-p07", "jiangge-p08"]},
+  {"id": "jiangge-e05", "person": "jiang-ge", "kind": "褒賞", "office": "諫議大夫", "date_original": "元和中", "layer": "本文", "summary": "諫議大夫で帰った。元和中「孝は百行の冠、衆善の始め」と詔し、穀千斛を賜り、毎年八月に長吏が問うた。", "participants": [{"role": "詔した者", "name": "天子", "person": "zhang-di"}], "evidence": ["jiangge-p09", "jiangge-p10"], "links": [{"to": "jiangge-e04", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "jiang-ge", "topic": "孝廉", "status": "記載あり", "note": "江革傳を終わりまで読んだ。「永平初舉孝廉為郎」。"}
+ ]
+}

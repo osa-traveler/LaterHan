@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 50, "juan_common": "20", "biography": "祭遵傳（従弟彤）"},
+ "passages": [
+  {"id": "zhairong-p01", "layer": "本文", "quote": "從弟彤彤字次孫早孤以至孝見稱遇天下亂野無烟火而獨在冢側"},
+  {"id": "zhairong-p02", "layer": "本文", "quote": "光武初以遵故拜彤為黃門侍郎"},
+  {"id": "zhairong-p03", "layer": "本文", "quote": "以彤為偃師長令近遵墳墓四時奉祠之彤有權略視事五歲縣無盜賊課為第一遷襄賁令"},
+  {"id": "zhairong-p04", "layer": "本文", "quote": "建武十七年拜遼東太守"},
+  {"id": "zhairong-p05", "layer": "本文", "quote": "彤有勇力能貫三百斤弓"},
+  {"id": "zhairong-p06", "layer": "本文", "quote": "偏何邑落諸豪並歸義願自効彤曰審欲立功當歸擊匈奴斬送頭首乃信耳"},
+  {"id": "zhairong-p07", "layer": "本文", "quote": "野無風塵乃悉罷縁邊屯兵"},
+  {"id": "zhairong-p08", "layer": "本文", "quote": "十二年徵為太僕彤在遼東幾三十年衣無兼副顯宗"},
+  {"id": "zhairong-p09", "layer": "本文", "quote": "此太僕之室太僕吾之禦侮也"},
+  {"id": "zhairong-p10", "layer": "本文", "quote": "信初有嫌於彤行出高闕塞九百餘里得小山乃妄言以為涿邪山彤到不見虜而還坐逗遛畏懦下獄免"},
+  {"id": "zhairong-p11", "layer": "本文", "quote": "出獄數日歐血死"},
+  {"id": "zhairong-p12", "layer": "本文", "quote": "若悉簿上所得賜物身自詣兵屯效死前行以副吾心"},
+  {"id": "zhairong-p13", "layer": "本文", "quote": "烏桓鮮卑追思彤無已每朝賀京師常過冢拜謁仰天號泣乃去"}
+ ],
+ "events": [
+  {"id": "zhairong-e01", "person": "zhai-rong", "kind": "行状", "office": "黄門侍郎", "layer": "本文", "summary": "字は次孫。孤で、乱の中を一人塚の側にいた。賊も幼くして志節があると哀れんだ。遵の縁で黄門侍郎。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}, {"role": "兄", "name": "遵", "person": "zhai-zun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhairong-p01", "zhairong-p02"], "links": [{"to": "zhairong-e02", "kind": "経路"}]},
+  {"id": "zhairong-e02", "person": "zhai-rong", "kind": "任命", "office": "偃師長・襄賁令", "layer": "本文", "summary": "子の無い遵の墓を祀れるよう偃師長とされた。五年で盗が無く、課は第一。襄賁令でも数年で治まった。", "evidence": ["zhairong-p03"], "links": [{"to": "zhairong-e03", "kind": "経路"}]},
+  {"id": "zhairong-e03", "person": "zhai-rong", "kind": "治績", "office": "遼東太守", "date_original": "建武十七年", "layer": "本文", "summary": "建武十七年、遼東太守。三百斤の弓を引き、自ら陣を陥れて鮮卑を破った。恩信で偏何を懐け「功を立てたいなら匈奴の頭を持って来い」と攻めさせ、匈奴は弱り、屯兵を罷めた。", "participants": [{"role": "相手", "name": "偏何"}], "evidence": ["zhairong-p04", "zhairong-p05", "zhairong-p06", "zhairong-p07"], "links": [{"to": "zhairong-e04", "kind": "作用"}]},
+  {"id": "zhairong-e04", "person": "zhai-rong", "kind": "任命", "office": "太僕", "date_original": "十二年", "date_reading": {"era": "永平", "year": 12, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "十二年に太僕。三十年近く遼東にいて、衣の替えも無かった。顯宗は孔子の講堂で「太僕は我が禦侮だ」と子路の室になぞらえた。", "participants": [{"role": "評価者", "name": "顯宗", "person": "ming-di"}], "evidence": ["zhairong-p08", "zhairong-p09"], "links": [{"to": "zhairong-e05", "kind": "経路"}]},
+  {"id": "zhairong-e05", "person": "zhai-rong", "kind": "下獄", "date_original": "十六年", "date_reading": {"era": "永平", "year": 16, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "十六年、北伐で左賢王の信に小山を涿邪山と偽られ、虜に会わず帰って獄に下った。", "participants": [{"role": "陥れた者", "name": "信"}], "evidence": ["zhairong-p10"], "links": [{"to": "zhairong-e06", "kind": "作用"}]},
+  {"id": "zhairong-e06", "person": "zhai-rong", "kind": "死", "layer": "本文", "summary": "獄を出て数日で血を吐いて死んだ。賜り物をみな簿に載せて返し、子は兵屯で死を効せと遺した。烏桓・鮮卑は朝賀のたび冢を過ぎて天を仰いで号泣した。", "evidence": ["zhairong-p11", "zhairong-p12", "zhairong-p13"]}
+ ],
+ "surveys": [
+  {"person": "zhai-rong", "topic": "孝廉", "status": "記載なし", "note": "祭遵傳の附の祭肜の記事を終わりまで読んだ。從兄の縁で黄門侍郎。孝廉の記事は無い。"}
+ ]
+}

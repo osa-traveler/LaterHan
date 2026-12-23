@@ -1,0 +1,18 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 83, "juan_common": "53", "biography": null},
+ "passages": [
+  {"id": "minzhongshu-p01", "layer": "本文", "quote": "太原閔仲叔者世稱節士雖周黨之潔清自以弗及也黨見其含菽飲水遺以生蒜受而不食"},
+  {"id": "minzhongshu-p02", "layer": "本文", "quote": "霸不及政事徒勞苦而已仲叔恨曰始䝉嘉命且喜且懼今見明公喜懼皆去以仲叔為不足問邪不當辟也辟而不問是失人也遂辭出投劾而去復以博士徴不至"},
+  {"id": "minzhongshu-p03", "layer": "本文", "quote": "日買猪肝一片"},
+  {"id": "minzhongshu-p04", "layer": "本文", "quote": "閔仲叔豈以口腹累安邑邪遂去客沛以夀終"}
+ ],
+ "events": [
+  {"id": "minzhongshu-e01", "person": "min-zhongshu", "kind": "謝絶", "layer": "本文", "summary": "節士と称された。周黨が、豆と水だけの食を見て生蒜を遺ったが、受けて食わなかった。", "participants": [{"role": "贈った者", "name": "周黨", "person": "zhou-dang"}], "evidence": ["minzhongshu-p01"], "links": [{"to": "minzhongshu-e02", "kind": "経路"}]},
+  {"id": "minzhongshu-e02", "person": "min-zhongshu", "kind": "辞退", "category": "博士", "date_original": "建武中", "layer": "本文", "summary": "建武中、侯霸の辟に応じると、霸は政事を問わず労うだけだった。「仲叔を問うに足りぬなら辟すべきでない。辟して問わぬのは人を失う」と投劾して去った。博士の徴にも至らなかった。", "participants": [{"role": "辟した者", "name": "霸", "person": "hou-ba", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["minzhongshu-p02"], "links": [{"to": "minzhongshu-e03", "kind": "経路"}]},
+  {"id": "minzhongshu-e03", "person": "min-zhongshu", "kind": "逸話", "layer": "本文", "summary": "安邑で老いて病み、毎日豚の肝を一片買った。令が吏に給させていると知ると「口腹で安邑を累わせようか」と沛へ去り、そこで終わった。", "evidence": ["minzhongshu-p03", "minzhongshu-p04"]}
+ ],
+ "surveys": [
+  {"person": "min-zhongshu", "topic": "孝廉", "status": "記載なし", "note": "底本の巻83の序の、閔仲叔の記事を終わりまで読んだ。侯霸の辟。孝廉の記事は無い。"}
+ ]
+}

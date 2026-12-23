@@ -1,0 +1,42 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "70上", "juan_common": "40上", "biography": "班彪傳（子固）"},
+ "passages": [
+  {"id": "bangu-p01", "layer": "本文", "quote": "固字孟堅年九嵗能屬文誦詩書"},
+  {"id": "bangu-p02", "layer": "本文", "quote": "所學無常師不為章句舉大義而已性寛和容衆不以才能高人諸儒以此慕之"},
+  {"id": "bangu-p03", "layer": "本文", "quote": "固始弱冠奏記說蒼"},
+  {"id": "bangu-p04", "layer": "本文", "quote": "此六子者皆有殊行絶才徳隆當世"},
+  {"id": "bangu-p05", "layer": "本文", "quote": "蒼納之"},
+  {"id": "bangu-p06", "layer": "本文", "quote": "有人上書顯宗告固私改作國史者"},
+  {"id": "bangu-p07", "layer": "本文", "quote": "弟超恐固為郡所覈考不能自眀乃馳詣闕上書得召見具言固所著述意而郡亦上其書顯宗甚竒之召詣校書部除蘭臺令史"},
+  {"id": "bangu-p08", "layer": "本文", "quote": "起元髙祖終于孝平王莽之誅十有二世二百三十年"},
+  {"id": "bangu-p09", "layer": "本文", "quote": "固自永平中始受詔潜精積思二十餘年至建初中乃成當世甚重其書學者莫不諷誦焉"},
+  {"id": "bangu-p10", "layer": "本文", "quote": "乃上兩都賦盛稱洛邑制度之羙以折西賔淫侈之論"},
+  {"id": "bangu-a01", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "固自以二世才術位不過郎"},
+  {"id": "bangu-a02", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "天子㑹諸儒講論五經作白虎通徳論令固撰集其事"},
+  {"id": "bangu-a03", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "未有拒絶棄放不與交接者也"},
+  {"id": "bangu-a04", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "絶之未知其利通之不聞其害"},
+  {"id": "bangu-a05", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "大將軍竇憲出征匈奴以固為中䕶軍與叅議"},
+  {"id": "bangu-a06", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "固至私渠海聞虜中亂引還"},
+  {"id": "bangu-a07", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "及竇憲敗固先坐免官"},
+  {"id": "bangu-a08", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "固奴干其車騎吏推呼之奴醉罵兢大怒畏憲不敢發心衘之"},
+  {"id": "bangu-a09", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "兢因此捕繋固遂死獄中時年六十一"},
+  {"id": "bangu-a10", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "固傷遷博物洽聞不能以智免極刑然亦身陷大戮智及之而不能守之"}
+ ],
+ "events": [
+  {"id": "bangu-e01", "person": "ban-gu", "kind": "学業", "layer": "本文", "summary": "字は孟堅。九歳で文を綴り、九流百家を窮め、章句をせず大義をとった。才で人に高ぶらず、慕われた。", "evidence": ["bangu-p01", "bangu-p02"], "links": [{"to": "bangu-e02", "kind": "経路"}, {"to": "bangu-e03", "kind": "経路"}]},
+  {"id": "bangu-e02", "person": "ban-gu", "kind": "人物の推薦", "layer": "本文", "summary": "弱冠で、輔政する東平王蒼に奏記して、桓梁・晉馮・李育・郭基・王雍・殷肅の六人を薦め、納れられた。", "participants": [{"role": "相手", "name": "蒼", "person": "liu-cang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["bangu-p03", "bangu-p04", "bangu-p05"]},
+  {"id": "bangu-e03", "person": "ban-gu", "kind": "下獄", "office": "蘭臺令史", "date_original": "永平中", "layer": "本文", "summary": "父の史を継ごうとして「私に国史を改める」と告げられ、京兆の獄に繋がれた。弟の超が馳せて上書し、顯宗は書を奇として校書部に召した。", "participants": [{"role": "救済者", "name": "超", "person": "ban-chao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "顯宗", "person": "ming-di"}], "evidence": ["bangu-p06", "bangu-p07"], "links": [{"to": "bangu-e04", "kind": "経路"}]},
+  {"id": "bangu-e04", "person": "ban-gu", "kind": "著作", "office": "郎", "date_original": "建初中", "layer": "本文", "summary": "世祖本紀などを作り、漢書を高祖から王莽の誅まで十二世二百三十年、百篇とした。永平中に詔を受け、建初中に成り、学ぶ者は諷誦した。", "evidence": ["bangu-p08", "bangu-p09"], "links": [{"to": "bangu-e05", "kind": "経路"}]},
+  {"id": "bangu-e05", "person": "ban-gu", "kind": "著作", "office": "𤣥武司馬", "layer": "本文", "summary": "長安を望む関中の老人に対し、兩都賦で洛邑の制度を称えた。白虎通を撰集し、典引で漢の徳を述べた。位は郎を過ぎず、賓戲で自ら慰めた。", "evidence": ["bangu-p10", "bangu-a01", "bangu-a02"], "links": [{"to": "bangu-e06", "kind": "経路"}]},
+  {"id": "bangu-e06", "person": "ban-gu", "kind": "議", "layer": "本文", "summary": "北匈奴の和親を疑う議に、「拒んで交わらなかった世は無い。害を聞かず、利を知らぬ」と使いを遣るよう述べた。", "evidence": ["bangu-a03", "bangu-a04"], "links": [{"to": "bangu-e07", "kind": "経路"}]},
+  {"id": "bangu-e07", "person": "ban-gu", "kind": "任用", "office": "中䕶軍・行中郎將事", "date_original": "永元初", "date_reading": {"era": "永元", "year": 1, "certainty": "文脈", "reason": "「永元初」。"}, "layer": "本文", "summary": "母の喪で官を去ったのち、竇憲の中護軍として匈奴を討つ議に参じ、行中郎將事として北單于を迎えに居延塞を出た。", "participants": [{"role": "用いた者", "name": "竇憲", "person": "dou-xian"}], "evidence": ["bangu-a05", "bangu-a06"]},
+  {"id": "bangu-e08", "person": "ban-gu", "kind": "死", "layer": "本文", "summary": "憲が敗れて免じられた。子や奴が法を守らず、かつて奴に罵られた洛陽令の种兢が捕えて、六十一で獄死した。詔は兢を責めた。", "participants": [{"role": "連坐のもと", "name": "竇憲", "person": "dou-xian"}, {"role": "相手", "name": "兢", "person": "chong-jing", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["bangu-a07", "bangu-a08", "bangu-a09"], "links": [{"to": "bangu-e07", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "bangu-q01", "kind": "考察", "person": "ban-gu", "persons": ["dou-xian", "ban-chao"], "title": "智は及んでも守れない", "detail": "論は、固は司馬遷が極刑を免れなかったのを傷んだが、自分も大戮に陥ったと書く。書くことで繋がれ、書くことで救われ、文才で竇憲に用いられて死ぬ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["bangu-e03", "bangu-e07"], "evidence": ["bangu-a10"]}
+ ],
+ "surveys": [
+  {"person": "ban-gu", "topic": "孝廉", "status": "記載なし", "note": "班彪傳の附の班固の記事と、班固傳を終わりまで読んだ。詔で校書部に召された。孝廉の記事は無い。"}
+ ]
+}

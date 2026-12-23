@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 44, "juan_common": "14", "biography": "順陽懷侯嘉傳"},
+ "passages": [
+  {"id": "liujiasy-p01", "layer": "本文", "quote": "順陽懷侯嘉字孝孫光武族兄也"},
+  {"id": "liujiasy-p02", "layer": "本文", "quote": "南頓君養視如子後與伯升俱學長安習尚書春秋"},
+  {"id": "liujiasy-p03", "layer": "本文", "quote": "小長安也嘉妻子遇害"},
+  {"id": "liujiasy-p04", "layer": "本文", "quote": "遷大將軍擊延岑於冠軍降之更始既都長安以嘉為漢中王扶威大將軍持節就國都於南鄭衆數十萬"},
+  {"id": "liujiasy-p05", "layer": "本文", "quote": "延岑復反攻漢中圍南鄭嘉兵敗走"},
+  {"id": "liujiasy-p06", "layer": "本文", "quote": "公孫述遣將侯丹取南鄭"},
+  {"id": "liujiasy-p07", "layer": "本文", "quote": "嘉與戰於谷口大破之嘉手殺湛"},
+  {"id": "liujiasy-p08", "layer": "本文", "quote": "勸嘉且觀成敗光武聞之告禹曰孝孫素謹善少且親愛當是長安輕薄兒誤之耳禹即宣帝㫖嘉乃因來歙詣禹於雲陽"},
+  {"id": "liujiasy-p09", "layer": "本文", "quote": "三年到洛陽從征伐拜為千乗太守六年病上書乞骸骨徴詣京師十三年封為順陽侯"},
+  {"id": "liujiasy-p10", "layer": "本文", "quote": "十五年嘉卒"}
+ ],
+ "events": [
+  {"id": "liujiasy-e01", "person": "liu-jia-sy", "kind": "境遇", "layer": "本文", "summary": "字は孝孫、光武の族兄。孤で、光武の父の南頓君に子のように養われ、伯升とともに長安で尚書・春秋を学んだ。", "participants": [{"role": "同学", "name": "伯升", "person": "liu-bosheng"}], "evidence": ["liujiasy-p01", "liujiasy-p02"], "links": [{"to": "liujiasy-e02", "kind": "経路"}]},
+  {"id": "liujiasy-e02", "person": "liu-jia-sy", "kind": "封爵", "office": "大將軍・扶威大將軍", "layer": "本文", "summary": "小長安で妻子を失い、宛を破って興徳侯、大將軍となり、延岑を降した。漢中王として南鄭に都し、衆は数十万。", "participants": [{"role": "命じた者", "name": "更始", "person": "gengshi-di"}, {"role": "敗れた者", "name": "延岑"}], "evidence": ["liujiasy-p03", "liujiasy-p04"], "links": [{"to": "liujiasy-e03", "kind": "作用"}]},
+  {"id": "liujiasy-e03", "person": "liu-jia-sy", "kind": "戦功", "layer": "本文", "summary": "延岑に漢中を追われ、公孫述の将の侯丹に南鄭を取られた。谷口で赤眉を率いる廖湛を大いに破り、手ずから殺した。", "participants": [{"role": "殺された者", "name": "湛"}], "evidence": ["liujiasy-p05", "liujiasy-p06", "liujiasy-p07"], "links": [{"to": "liujiasy-e04", "kind": "経路"}]},
+  {"id": "liujiasy-e04", "person": "liu-jia-sy", "kind": "帰属", "layer": "本文", "summary": "李寶らに成敗を観よと勧められて動かずにいると、光武は「孝孫は素より謹善。長安の軽薄児が誤らせたのだ」と言い、来歙を介して鄧禹に詣でた。", "participants": [{"role": "評価者", "name": "光武", "person": "guangwu-di"}, {"role": "取り次いだ者", "name": "來歙", "person": "lai-xi"}, {"role": "迎えた者", "name": "禹", "person": "deng-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liujiasy-p08"], "links": [{"to": "liujiasy-e05", "kind": "経路"}]},
+  {"id": "liujiasy-e05", "person": "liu-jia-sy", "kind": "任命", "office": "千乗太守", "date_original": "三年", "date_reading": {"era": "建武", "year": 3, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "三年に洛陽へ至り、千乗太守。十三年に順陽侯、十五年に死んだ。", "evidence": ["liujiasy-p09", "liujiasy-p10"]}
+ ],
+ "surveys": [
+  {"person": "liu-jia-sy", "topic": "孝廉", "status": "該当なし", "note": "順陽懷侯嘉傳を終わりまで読んだ。宗室の侯。推薦の記事は無い。"}
+ ]
+}

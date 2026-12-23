@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 111, "juan_common": "81", "biography": "繆肜傳"},
+ "passages": [
+  {"id": "miaorong-p01", "layer": "本文", "quote": "繆肜字豫公汝南召陵人也少孤兄弟四人皆同財産及各娶妻諸婦遂求分異又數有鬬争之言肜深懐憤歎乃掩戸自撾曰繆肜汝脩身謹行學聖人之法將以齊整風俗奈何不能正其家乎"},
+  {"id": "miaorong-p02", "layer": "本文", "quote": "時縣令被章見考吏皆畏懼自誣而肜獨證據其事掠考苦毒至乃體生蟲蛆因復傳換五獄踰渉四年令卒以自免"},
+  {"id": "miaorong-p03", "layer": "本文", "quote": "太守隴西梁湛召為決曹史安帝初湛病卒官肜送䘮還隴西始葬㑹西羌反叛湛妻子悉避亂它郡肜獨留不去為起墳冢乃潛穿井傍以為窟室晝則隱竄夜則負土及賊平而墳已立"},
+  {"id": "miaorong-p04", "layer": "本文", "quote": "辟公府舉尤異遷中牟令縣近京師多權豪肜到誅諸姦吏及託名貴戚賔客者百有餘人威名遂行卒於官"}
+ ],
+ "events": [
+  {"id": "miaorong-e01", "person": "miao-rong", "kind": "逸話", "layer": "本文", "summary": "字は豫公、汝南召陵の人。兄弟四人が財を同じくしたが、妻たちが分異を求めて争うので、戸を閉じて「身を修めて聖人の法を学びながら、なぜ家を正せない」と自らを打ち、弟と妻たちは叩頭して謝った。", "evidence": ["miaorong-p01"]},
+  {"id": "miaorong-e02", "person": "miao-rong", "kind": "救済", "office": "主簿", "layer": "本文", "summary": "縣の主簿のとき、令が取り調べられて吏がみな誣いたが、一人だけ証言し、体に蛆が湧くまで打たれ、五つの獄を移され四年、令はついに免れた。", "participants": [{"role": "救われた者", "name": "縣令"}], "evidence": ["miaorong-p02"], "links": [{"to": "miaorong-e03", "kind": "経路"}]},
+  {"id": "miaorong-e03", "person": "miao-rong", "kind": "葬送", "office": "決曹史", "layer": "本文", "summary": "決曹史に召した太守の梁湛が死ぬと、喪を隴西へ送った。西羌が背いて妻子も避けたが、一人残り、井戸の傍の穴に昼は隠れ、夜は土を負って墳を立てた。", "participants": [{"role": "葬られた者", "name": "梁湛"}], "evidence": ["miaorong-p03"], "links": [{"to": "miaorong-e04", "kind": "経路"}]},
+  {"id": "miaorong-e04", "person": "miao-rong", "kind": "推薦", "category": "尤異", "office": "中牟令", "layer": "本文", "count_status": "1件", "summary": "公府に辟され、尤異に挙げられて中牟令。姦吏と貴戚の賓客を名のる者百余人を誅し、威名が行われた。", "evidence": ["miaorong-p04"]}
+ ],
+ "surveys": [
+  {"person": "miao-rong", "topic": "孝廉", "status": "記載なし", "note": "繆肜傳を終わりまで読んだ。公府の辟と尤異。孝廉の記事は無い。"}
+ ]
+}

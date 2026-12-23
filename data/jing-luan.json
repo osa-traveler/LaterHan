@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "景鸞傳"},
+ "passages": [
+  {"id": "jingluan-p01", "layer": "本文", "quote": "景鸞字漢伯廣漢梓潼人也少隨師學經渉七州之地能理齊詩施氏易兼受河洛圖緯"},
+  {"id": "jingluan-p02", "layer": "本文", "quote": "作易説及詩解文句兼取河洛以類相從名為交集"},
+  {"id": "jingluan-p03", "layer": "本文", "quote": "作興道一篇及作月令章句凡所著述五十餘萬言"},
+  {"id": "jingluan-p04", "layer": "本文", "quote": "數上書陳救災變之術"},
+  {"id": "jingluan-p05", "layer": "本文", "quote": "州郡辟命不就以壽終"}
+ ],
+ "events": [
+  {"id": "jingluan-e01", "person": "jing-luan", "kind": "学業", "layer": "本文", "summary": "字は漢伯、廣漢梓潼の人。師に随って七州の地を渉り、齊詩と施氏易を修め、河洛の圖緯も受けた。", "evidence": ["jingluan-p01"]},
+  {"id": "jingluan-e02", "person": "jing-luan", "kind": "著作", "layer": "本文", "summary": "易説、詩解の交集、禮略、風角の占いの興道一篇、月令章句など、五十余万言を著した。", "evidence": ["jingluan-p02", "jingluan-p03"]},
+  {"id": "jingluan-e03", "person": "jing-luan", "kind": "上書", "layer": "本文", "summary": "たびたび上書し、災変を救う術を述べた。", "evidence": ["jingluan-p04"]},
+  {"id": "jingluan-e04", "person": "jing-luan", "kind": "辞退", "layer": "本文", "summary": "州郡の辟命に就かず、寿を全うした。", "evidence": ["jingluan-p05"]}
+ ],
+ "surveys": [
+  {"person": "jing-luan", "topic": "孝廉", "status": "記載なし", "note": "景鸞傳を終わりまで読んだ。州郡の辟命に就かない。孝廉の記事は無い。"}
+ ]
+}

@@ -23,15 +23,15 @@
  ],
  "events": [
   {"id": "zly-e01", "person": "zhongli-yi", "kind": "地方属吏", "office": "督郵", "layer": "本文", "summary": "字は子阿、㑹稽山陰の人。郡の督郵のとき、まず府の内を清くせよと太守に言い、縣の事を任された。", "evidence": ["zly-p01", "zly-p02"]},
-  {"id": "zly-e02", "person": "zhongli-yi", "kind": "治績", "date_original": "建武十四年", "layer": "本文", "summary": "建武十四年の大疫に、一人で身をもって見舞い、醫薬を届けた。", "evidence": ["zly-p03"]},
-  {"id": "zly-e03", "person": "zhongli-yi", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["zly-p04"], "links": [{"to": "zly-e04", "kind": "経路"}, {"to": "zly-e02", "kind": "作用"}]},
+  {"id": "zly-e02", "person": "zhongli-yi", "kind": "治績", "date_original": "建武十四年", "layer": "本文", "summary": "建武十四年の大疫に、一人で身をもって見舞い、醫薬を届けた。", "evidence": ["zly-p03"], "links": [{"to": "zly-e03", "kind": "作用"}]},
+  {"id": "zly-e03", "person": "zhongli-yi", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["zly-p04"], "links": [{"to": "zly-e04", "kind": "経路"}]},
   {"id": "zly-e04", "person": "zhongli-yi", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "大司徒の侯霸の府に辟された。", "participants": [{"role": "辟した者", "name": "侯霸", "person": "hou-ba"}], "evidence": ["zly-p04"]},
   {"id": "zly-e05", "person": "zhongli-yi", "kind": "治績", "layer": "本文", "summary": "凍える徒刑者に縣で衣を作らせ、枷を解いて期日を約すと、みな着いた。光武は霸に「良吏だ」と言った。", "participants": [{"role": "評価者", "name": "光武", "person": "guangwu-di"}], "evidence": ["zly-p05", "zly-p06"]},
   {"id": "zly-e06", "person": "zhongli-yi", "kind": "治績", "office": "堂邑令", "layer": "本文", "summary": "堂邑令のとき、父の仇を討って獄にいる防廣を、母の葬りのために帰した。廣は戻り、死を減じられた。", "evidence": ["zly-p07"]},
   {"id": "zly-e07", "person": "zhongli-yi", "kind": "謝絶", "office": "尚書", "layer": "本文", "summary": "尚書のとき、贓で誅された張恢の珠を分け与えられると、地に置いて拝さなかった。「臧穢の宝は拝せない」と言い、帝は歎じた。", "evidence": ["zly-p08", "zly-p09"]},
-  {"id": "zly-e08", "person": "zhongli-yi", "kind": "上疏", "office": "尚書僕射", "date_original": "永平三年", "layer": "本文", "summary": "旱のさなかの北宮の造営を、湯の六つの自責を引いて諫め、帝は工事をやめた。", "evidence": ["zly-p10", "zly-p11"]},
+  {"id": "zly-e08", "person": "zhongli-yi", "kind": "上疏", "office": "尚書僕射", "date_original": "永平三年", "layer": "本文", "summary": "旱のさなかの北宮の造営を、湯の六つの自責を引いて諫め、帝は工事をやめた。", "evidence": ["zly-p10", "zly-p11"], "links": [{"to": "zly-e10", "kind": "作用"}]},
   {"id": "zly-e09", "person": "zhongli-yi", "kind": "救済", "layer": "本文", "summary": "縑の数を誤った郎を帝が笞打とうとすると、「罪は臣にある」と衣を脱いで格に就いた。帝は解けて郎を許した。", "evidence": ["zly-p12", "zly-p13"]},
-  {"id": "zly-e10", "person": "zhongli-yi", "kind": "転任", "office": "魯相", "layer": "本文", "summary": "苛察を緩めるよう重ねて上疏し、帝は至誠を知りながら用いず、魯相に出した。徳陽殿が成ると「鍾離尚書がいたら、この殿は建たなかった」と言った。", "evidence": ["zly-p14", "zly-p15"], "links": [{"to": "zly-e08", "kind": "作用"}]},
+  {"id": "zly-e10", "person": "zhongli-yi", "kind": "転任", "office": "魯相", "layer": "本文", "summary": "苛察を緩めるよう重ねて上疏し、帝は至誠を知りながら用いず、魯相に出した。徳陽殿が成ると「鍾離尚書がいたら、この殿は建たなかった」と言った。", "evidence": ["zly-p14", "zly-p15"]},
   {"id": "zly-e11", "person": "zhongli-yi", "kind": "死", "layer": "本文", "summary": "魯相を五年務めて病死し、急な治めを寛くせよと遺言して上書した。", "evidence": ["zly-p16"]}
  ],
  "notes": [

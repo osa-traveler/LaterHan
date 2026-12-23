@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 54, "juan_common": "24", "biography": "馬援傳（子廖子防兄子嚴族孫棱）"},
+ "passages": [
+  {"id": "maliao-p01", "layer": "本文", "quote": "廖字敬平少以父任為郎明德皇后旣立拜廖為羽林左監虎賁中郎將顯宗崩受遺詔典掌門禁遂代趙熹為衞尉"},
+  {"id": "maliao-p02", "layer": "本文", "quote": "百姓從行不從言也"},
+  {"id": "maliao-p03", "layer": "本文", "quote": "城中好高髻四方高一尺"},
+  {"id": "maliao-p04", "layer": "本文", "quote": "太后深納之朝廷大議輒以詢訪"},
+  {"id": "maliao-p05", "layer": "本文", "quote": "廖等累讓不得已建初四年遂受封為順陽侯以特進就第每有賞賜輒辭讓不敢當"},
+  {"id": "maliao-p06", "layer": "本文", "quote": "性質誠畏愼不愛權埶聲名"},
+  {"id": "maliao-p07", "layer": "本文", "quote": "廖性寛緩不能教勒子孫豫遂投書怨誹"},
+  {"id": "maliao-p08", "layer": "本文", "quote": "豫隨廖歸國考擊物故後詔還廖京師永元四年卒"}
+ ],
+ "events": [
+  {"id": "maliao-e01", "person": "ma-liao", "kind": "恩蔭", "office": "郎・羽林左監・虎賁中郎將・衞尉", "layer": "本文", "summary": "字は敬平。父の任で郎、明徳皇后が立って羽林左監・虎賁中郎將。顯宗の遺詔で門禁を典り、趙熹に代わって衞尉。", "participants": [{"role": "前任", "name": "趙熹", "person": "zhao-xi"}, {"role": "相手", "name": "明德皇后", "person": "ma-huanghou"}], "evidence": ["maliao-p01"], "links": [{"to": "maliao-e02", "kind": "経路"}]},
+  {"id": "maliao-e02", "person": "ma-liao", "kind": "上疏", "layer": "本文", "summary": "「百姓は行いに従い言に従わない。城中が高髻を好めば四方は一尺」と、節倹を終わりまで通すよう太后に勧め、納れられた。", "participants": [{"role": "納れた者", "name": "太后", "person": "ma-huanghou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["maliao-p02", "maliao-p03", "maliao-p04"], "links": [{"to": "maliao-e03", "kind": "作用"}]},
+  {"id": "maliao-e03", "person": "ma-liao", "kind": "封爵", "date_original": "建初四年", "layer": "本文", "summary": "累ねて譲ったがやむなく順陽侯となり、賞賜も辞した。権勢を愛さず忠を納れた。", "evidence": ["maliao-p05", "maliao-p06"], "links": [{"to": "maliao-e04", "kind": "作用"}]},
+  {"id": "maliao-e04", "person": "ma-liao", "kind": "免職", "layer": "本文", "summary": "太后の死後、子孫を教え勒えられず、子の豫が怨みの書を投じて就國させられた。のち京師に還された。", "participants": [{"role": "殺された子", "name": "豫"}], "evidence": ["maliao-p07", "maliao-p08"]}
+ ],
+ "surveys": [
+  {"person": "ma-liao", "topic": "孝廉", "status": "記載なし", "note": "馬援傳の附の馬廖の記事を終わりまで読んだ。父の任。孝廉の記事は無い。"}
+ ]
+}

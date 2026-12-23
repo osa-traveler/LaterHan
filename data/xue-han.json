@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "薛漢傳"},
+ "passages": [
+  {"id": "xuehan-p01", "layer": "本文", "quote": "薛漢字公子淮陽人也世習韓詩父子以章句著名漢少傳父業尤善説災異讖緯敎授常數百人"},
+  {"id": "xuehan-p02", "layer": "本文", "quote": "建武初為博士受詔校定圖讖當世言詩者推漢為長"},
+  {"id": "xuehan-p03", "layer": "本文", "quote": "永平中為千乗太守政有異迹"},
+  {"id": "xuehan-p04", "layer": "本文", "quote": "後坐楚事辭相連下獄死"},
+  {"id": "xuehan-p05", "layer": "本文", "quote": "弟子犍為杜撫會稽澹臺敬伯鉅鹿韓伯高最知名"}
+ ],
+ "events": [
+  {"id": "xuehan-e01", "person": "xue-han", "kind": "学業", "layer": "本文", "summary": "字は公子、淮陽の人。代々韓詩を習い、父子で章句により知られた。災異と讖緯の説にすぐれ、常に数百人に教えた。", "evidence": ["xuehan-p01"]},
+  {"id": "xuehan-e02", "person": "xue-han", "kind": "任命", "office": "博士", "date_original": "建武初", "layer": "本文", "summary": "建武の初めに博士となり、詔で圖讖を校定した。詩を言う者は漢を長と推した。", "evidence": ["xuehan-p02"], "links": [{"to": "xuehan-e03", "kind": "経路"}]},
+  {"id": "xuehan-e03", "person": "xue-han", "kind": "任命", "office": "千乗太守", "date_original": "永平中", "layer": "本文", "summary": "永平中、千乗太守となり、異なる治績があった。", "evidence": ["xuehan-p03"], "links": [{"to": "xuehan-e04", "kind": "経路"}]},
+  {"id": "xuehan-e04", "person": "xue-han", "kind": "下獄", "layer": "本文", "summary": "のち楚の事件に坐し、供述に連なって獄で死んだ。", "evidence": ["xuehan-p04"]},
+  {"id": "xuehan-e05", "person": "xue-han", "kind": "門徒", "layer": "本文", "summary": "弟子では犍為の杜撫、會稽の澹臺敬伯、鉅鹿の韓伯高が最も名を知られた。", "participants": [{"role": "弟子", "name": "杜撫", "person": "du-fu"}, {"role": "弟子", "name": "澹臺敬伯"}, {"role": "弟子", "name": "韓伯高"}], "evidence": ["xuehan-p05"]}
+ ],
+ "surveys": [
+  {"person": "xue-han", "topic": "孝廉", "status": "記載なし", "note": "薛漢傳を終わりまで読んだ。博士から太守。孝廉の記事は無い。"}
+ ]
+}

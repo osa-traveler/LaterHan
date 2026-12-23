@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 52, "juan_common": "22", "biography": "馬武傳"},
+ "passages": [
+  {"id": "mawu-p01", "layer": "本文", "quote": "馬武字子張南陽湖陽人也少時避讎客居江夏"},
+  {"id": "mawu-p02", "layer": "本文", "quote": "後入綠林中遂與漢軍合更始立以武為侍郎與世祖破王尋等拜為振威將軍"},
+  {"id": "mawu-p03", "layer": "本文", "quote": "獨與武登叢臺從容謂武曰吾得漁陽上谷突騎欲令將軍將之何如"},
+  {"id": "mawu-p04", "layer": "本文", "quote": "世祖曰將軍久將習兵豈與我掾史同哉武由是歸心及謝躬誅死武馳至射犬降"},
+  {"id": "mawu-p05", "layer": "本文", "quote": "武獨殿還䧟陣故賊不得迫"},
+  {"id": "mawu-p06", "layer": "本文", "quote": "武選精騎還為後拒身被甲持㦸奔擊殺數千人囂兵乃退諸軍得還長安"},
+  {"id": "mawu-p07", "layer": "本文", "quote": "臣以武勇可守尉督盜賊帝笑曰且勿為盜賊自致亭長斯可矣武為人嗜酒闊達敢言時醉在御前面折同列言其短長無所避忌帝故縱之以為笑樂"},
+  {"id": "mawu-p08", "layer": "本文", "quote": "復拜武捕虜將軍"},
+  {"id": "mawu-p09", "layer": "本文", "quote": "為羌所敗死者千餘人羌乃率衆引出塞武復追擊到東西邯大破之斬首四千六百級"},
+  {"id": "mawu-p10", "layer": "本文", "quote": "永平四年卒"},
+  {"id": "mawu-p11", "layer": "本文", "quote": "直繩則虧䘮恩舊撓情則違廢禁典"},
+  {"id": "mawu-p12", "layer": "本文", "quote": "故高秩厚禮允答元功峻文深憲責成吏職"}
+ ],
+ "events": [
+  {"id": "mawu-e01", "person": "ma-wu", "kind": "境遇", "office": "侍郎・振威將軍", "layer": "本文", "summary": "字は子張、南陽湖陽の人。仇を避けて江夏に寄り、緑林に入って漢軍と合した。更始の侍郎、振威將軍。", "evidence": ["mawu-p01", "mawu-p02"], "links": [{"to": "mawu-e02", "kind": "経路"}]},
+  {"id": "mawu-e02", "person": "ma-wu", "kind": "帰属", "layer": "本文", "summary": "光武に叢臺で「漁陽と上谷の突騎を将いてほしい」と誘われて心を寄せ、謝躬が死ぬと射犬に馳せて降った。", "participants": [{"role": "誘った者", "name": "世祖", "person": "guangwu-di"}, {"role": "上官", "name": "謝躬"}], "evidence": ["mawu-p03", "mawu-p04"], "links": [{"to": "mawu-e03", "kind": "経路"}]},
+  {"id": "mawu-e03", "person": "ma-wu", "kind": "戦功", "office": "捕虜將軍", "layer": "本文", "summary": "慎水の敗れに独り殿し、還って陣を陥れた。隴でも後拒となって数千人を殺し、諸軍を帰らせた。", "participants": [{"role": "敵", "name": "囂", "person": "wei-xiao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mawu-p05", "mawu-p06"], "links": [{"to": "mawu-e04", "kind": "作用"}]},
+  {"id": "mawu-e04", "person": "ma-wu", "kind": "問答", "layer": "本文", "summary": "遭遇しなければ何の爵禄に至ったかと功臣に問うた席で、鄧禹は郡の文學博士と答え、武は「守尉で盗賊を督します」と答えて「自分が盗賊にならず亭長になれればよい」と笑われた。酔って同列の短長を面と向かって言い、帝は許して笑い楽しんだ。", "participants": [{"role": "問うた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mawu-p07"], "links": [{"to": "mawu-e05", "kind": "経路"}]},
+  {"id": "mawu-e05", "person": "ma-wu", "kind": "戦功", "date_original": "顯宗初", "layer": "本文", "summary": "顯宗の初め、捕虜將軍として四万人で西羌を撃ち、一度敗れたが東西邯で大破した。永平四年に死んだ。", "evidence": ["mawu-p08", "mawu-p09", "mawu-p10"]}
+ ],
+ "notes": [
+  {"id": "mawu-q01", "kind": "考察", "person": "ma-wu", "persons": ["guangwu-di", "jia-fu", "deng-yu"], "title": "功臣を吏に使わない", "detail": "論は、光武が功臣を任じなかった訳を説く。直に縄で正せば恩を損ない、情で曲げれば法を廃する。だから高い秩と厚い礼で功に報い、吏の職は峻しい法で責めた。二十八将の名簿もここにある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["mawu-p11", "mawu-p12"]}
+ ],
+ "surveys": [
+  {"person": "ma-wu", "topic": "孝廉", "status": "記載なし", "note": "馬武傳を、論と二十八将の名簿まで読んだ。緑林から。孝廉の記事は無い。"}
+ ]
+}

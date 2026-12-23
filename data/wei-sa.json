@@ -16,8 +16,8 @@
   {"id": "wsa-e01", "person": "wei-sa", "kind": "学業", "layer": "本文", "summary": "字は子産、河内修武の人。貧しく、糧なしで師に随い、雇われて暮らした。", "evidence": ["wsa-p01"]},
   {"id": "wsa-e02", "person": "wei-sa", "kind": "辟召", "date_original": "建武二年", "layer": "本文", "count_status": "1件", "summary": "建武二年、大司徒の鄧禹の府に辟された。", "participants": [{"role": "辟した者", "name": "鄧禹", "person": "deng-yu"}], "evidence": ["wsa-p02"]},
   {"id": "wsa-e03", "person": "wei-sa", "kind": "推薦", "category": "能案劇", "office": "侍御史・襄城令", "layer": "本文", "count_status": "1件", "summary": "能案劇に挙げられ、侍御史、襄城令となった。", "evidence": ["wsa-p03"], "links": [{"to": "wsa-e02", "kind": "応答"}]},
-  {"id": "wsa-e04", "person": "wei-sa", "kind": "任命", "office": "桂陽太守", "layer": "本文", "summary": "桂陽太守。庠序と婚姻の礼を設けた。", "evidence": ["wsa-p04", "wsa-p05"]},
-  {"id": "wsa-e05", "person": "wei-sa", "kind": "治績", "layer": "本文", "summary": "吏が往き来するたび民の船を徴した「傳役」を、五百余里の山道と郵驛を開いてやめた。", "evidence": ["wsa-p06"], "links": [{"to": "wsa-e04", "kind": "作用"}]},
+  {"id": "wsa-e04", "person": "wei-sa", "kind": "任命", "office": "桂陽太守", "layer": "本文", "summary": "桂陽太守。庠序と婚姻の礼を設けた。", "evidence": ["wsa-p04", "wsa-p05"], "links": [{"to": "wsa-e05", "kind": "作用"}]},
+  {"id": "wsa-e05", "person": "wei-sa", "kind": "治績", "layer": "本文", "summary": "吏が往き来するたび民の船を徴した「傳役」を、五百余里の山道と郵驛を開いてやめた。", "evidence": ["wsa-p06"]},
   {"id": "wsa-e06", "person": "wei-sa", "kind": "治績", "layer": "本文", "summary": "耒陽の私の鋳鉄に亡命者が集まるので、鐡官を置き、年に五百余万を増した。", "evidence": ["wsa-p07"]},
   {"id": "wsa-e07", "person": "wei-sa", "kind": "徴召", "date_original": "二十五年", "date_reading": {"era": "建武", "year": 25, "certainty": "文脈", "reason": "前の「建武二年」に続く年の数え。"}, "layer": "本文", "count_status": "1件", "summary": "建武二十五年に徴され、光武は少府にしようとしたが、病で拝起できず、桂陽太守のまま家に帰った。", "participants": [{"role": "徴した者", "name": "光武", "person": "guangwu-di"}], "evidence": ["wsa-p08"]},
   {"id": "wsa-e08", "person": "wei-sa", "kind": "後任", "layer": "本文", "summary": "茨充が代わり、桑と麻を植え、養蚕と織りと履き物づくりを教えた。", "participants": [{"role": "後任者", "name": "茨充", "person": "ci-chong"}], "evidence": ["wsa-p09"]}

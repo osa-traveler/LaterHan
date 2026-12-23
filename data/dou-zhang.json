@@ -1,0 +1,24 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 53, "juan_common": "23", "biography": "竇融傳　（弟子固曾孫憲𤣥孫章）"},
+ "passages": [
+  {"id": "douzhang-p01", "layer": "本文", "quote": "章字伯向少好學有文章與馬融崔瑗同好更相推薦"},
+  {"id": "douzhang-p02", "layer": "本文", "quote": "居貧蓬户蔬食躬勤孝養然講讀不輟"},
+  {"id": "douzhang-p03", "layer": "本文", "quote": "太僕鄧康聞其名請欲與交章不肯往康以此益重焉"},
+  {"id": "douzhang-p04", "layer": "本文", "quote": "康遂薦章入東觀為校書郎"},
+  {"id": "douzhang-p05", "layer": "本文", "quote": "帝初章女年十二能屬文以才貌選入掖庭有寵"},
+  {"id": "douzhang-p06", "layer": "本文", "quote": "擢章為羽林郎將遷屯騎都尉"},
+  {"id": "douzhang-p07", "layer": "本文", "quote": "章推心待之故得免於患"},
+  {"id": "douzhang-p08", "layer": "本文", "quote": "詔史官樹碑頌德章自為之辭"},
+  {"id": "douzhang-p09", "layer": "本文", "quote": "永和五年遷少府漢安二年轉大鴻臚建康元年梁后稱制章自免"}
+ ],
+ "events": [
+  {"id": "douzhang-e01", "person": "dou-zhang", "kind": "交友", "layer": "本文", "summary": "字は伯向。馬融・崔瑗と好みを同じくして推薦し合った。羌の寇で外黄に避け、蓬戸に蔬食して孝養し、講読をやめなかった。", "participants": [{"role": "友", "name": "馬融", "person": "ma-rong"}, {"role": "友", "name": "崔瑗", "person": "cui-yuan"}], "evidence": ["douzhang-p01", "douzhang-p02"], "links": [{"to": "douzhang-e02", "kind": "作用"}]},
+  {"id": "douzhang-e02", "person": "dou-zhang", "kind": "推薦", "category": "薦", "office": "校書郎", "layer": "本文", "count_status": "1件", "summary": "鄧康が交わりを求めても往かず、ますます重んじられた。「道家の蓬萊山」とされた東觀に薦められ、校書郎となった。", "participants": [{"role": "推薦者", "name": "康", "person": "deng-kang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["douzhang-p03", "douzhang-p04"], "links": [{"to": "douzhang-e03", "kind": "経路"}]},
+  {"id": "douzhang-e03", "person": "dou-zhang", "kind": "任命", "office": "羽林郎將・屯騎都尉", "layer": "本文", "summary": "十二の女が掖庭に入って貴人となり、羽林郎將、屯騎都尉。梁氏と並ぶ貴さのなかで虚心に待して患いを免れた。", "participants": [{"role": "相手", "name": "帝", "person": "shun-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["douzhang-p05", "douzhang-p06", "douzhang-p07"], "links": [{"to": "douzhang-e04", "kind": "経路"}]},
+  {"id": "douzhang-e04", "person": "dou-zhang", "kind": "任命", "office": "少府・大鴻臚", "date_original": "永和五年", "layer": "本文", "summary": "女が早く死ぬと帝は碑を立て、章が自ら辞を作った。少府、大鴻臚。梁后の称制で自ら免じた。", "evidence": ["douzhang-p08", "douzhang-p09"]}
+ ],
+ "surveys": [
+  {"person": "dou-zhang", "topic": "孝廉", "status": "記載なし", "note": "竇融傳の附の竇章の記事を終わりまで読んだ。鄧康の薦め。孝廉の記事は無い。"}
+ ]
+}

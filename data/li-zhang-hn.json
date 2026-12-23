@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 107, "juan_common": "77", "biography": "李章傳"},
+ "passages": [
+  {"id": "lizhanghn-p01", "layer": "本文", "quote": "李章字第公河内懐人也五世二千石章習嚴氏春秋經明教授歴州郡吏"},
+  {"id": "lizhanghn-p02", "layer": "本文", "quote": "光武為大司馬平定河北召章置東曹屬數從征伐"},
+  {"id": "lizhanghn-p03", "layer": "本文", "quote": "拜陽平令時趙魏豪右徃徃屯聚清河大姓趙綱遂於縣界起塢壁繕甲兵"},
+  {"id": "lizhanghn-p04", "layer": "本文", "quote": "綱帯文劒被羽衣從士百餘人來到章與對讌飲有頃手劎斬綱伏兵亦悉殺其從者因馳詣塢壁掩撃破之"},
+  {"id": "lizhanghn-p05", "layer": "本文", "quote": "遷千乗太守坐誅斬盜賊過濫徴下獄免"},
+  {"id": "lizhanghn-p06", "layer": "本文", "quote": "二千石行不得出界兵不得擅發章按劒怒曰逆虜無狀囚劫郡守此何可忍若坐討賊而死吾不恨也遂引兵安丘城下募勇敢燒城門與長思戰斬之"},
+  {"id": "lizhanghn-p07", "layer": "本文", "quote": "興歸郡"},
+  {"id": "lizhanghn-p08", "layer": "本文", "quote": "以狀上帝悉以所得班勞吏士後坐度人田不實徴以章有功但司寇論月餘免刑歸復徴㑹病卒"}
+ ],
+ "events": [
+  {"id": "lizhanghn-e01", "person": "li-zhang-hn", "kind": "出自", "layer": "本文", "summary": "字は第公、河内懐の人。五代続く二千石。嚴氏春秋を習って教え、州郡の吏を歴た。", "evidence": ["lizhanghn-p01"]},
+  {"id": "lizhanghn-e02", "person": "li-zhang-hn", "kind": "任用", "office": "東曹屬", "layer": "本文", "summary": "光武が大司馬として河北を平定するとき、東曹屬に置かれ、征伐に従った。", "participants": [{"role": "用いた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["lizhanghn-p02"], "links": [{"to": "lizhanghn-e03", "kind": "経路"}]},
+  {"id": "lizhanghn-e03", "person": "li-zhang-hn", "kind": "事件", "office": "陽平令", "layer": "本文", "summary": "陽平令のとき、縣界に塢壁を起こして武装した清河の大姓の趙綱を宴に招いた。綱は文剣を帯び羽衣を着て百余人と来たが、酒の中で自ら斬り、伏兵で従者を殺し、塢壁を破った。", "participants": [{"role": "殺された者", "name": "趙綱"}], "evidence": ["lizhanghn-p03", "lizhanghn-p04"], "links": [{"to": "lizhanghn-e04", "kind": "経路"}]},
+  {"id": "lizhanghn-e04", "person": "li-zhang-hn", "kind": "処罰", "office": "千乗太守", "layer": "本文", "summary": "千乗太守となり、盗賊を斬るのが行きすぎたとして獄に下り、免じた。", "evidence": ["lizhanghn-p05"], "links": [{"to": "lizhanghn-e05", "kind": "経路"}]},
+  {"id": "lizhanghn-e05", "person": "li-zhang-hn", "kind": "戦功", "office": "琅邪太守", "layer": "本文", "summary": "琅邪太守のとき、北海の夏長思らが太守の處興を囚えた。界を出て兵を動かせないと止める掾に「逆虜が郡守を劫かした。賊を討って死ぬなら恨まない」と剣を握って怒り、安丘で長思を斬り、興を帰した。", "participants": [{"role": "殺された者", "name": "長思"}, {"role": "救われた者", "name": "興"}], "evidence": ["lizhanghn-p06", "lizhanghn-p07"]},
+  {"id": "lizhanghn-e06", "person": "li-zhang-hn", "kind": "処罰", "layer": "本文", "summary": "帝に報告して得た物を吏士に分けた。のち度田の不実に坐したが、功があるとして司冦の刑だけで、月余で免じた。復た徴されたが病で死んだ。", "evidence": ["lizhanghn-p08"], "links": [{"to": "lizhanghn-e05", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "li-zhang-hn", "topic": "孝廉", "status": "記載なし", "note": "李章傳を終わりまで読んだ。州郡の吏から大司馬の屬。孝廉の記事は無い。"}
+ ]
+}

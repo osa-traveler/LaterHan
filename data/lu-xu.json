@@ -17,8 +17,8 @@
  ],
  "events": [
   {"id": "lxu-e01", "person": "lu-xu", "kind": "出自", "layer": "本文", "summary": "字は智初、㑹稽吳の人。祖父の閎は越布の單衣を好み、光武が見て好んでから、㑹稽は越布を獻じ続けることになった。", "evidence": ["lxu-p01"]},
-  {"id": "lxu-e02", "person": "lu-xu", "kind": "地方属吏", "office": "戸曹史", "layer": "本文", "summary": "戸曹史として飢えた民に粥を配り、六百余人の名を口で言い分けて、太守の尹興に異とされた。", "participants": [{"role": "評価者", "name": "尹興", "person": "yin-xing-hj"}], "evidence": ["lxu-p02", "lxu-p03"]},
-  {"id": "lxu-e03", "person": "lu-xu", "kind": "辟召", "office": "别駕從事・門下掾", "layer": "本文", "count_status": "1件", "summary": "行部の刺史に別駕從事に辟され、病で去って郡の門下掾となった。", "evidence": ["lxu-p04"], "links": [{"to": "lxu-e02", "kind": "作用"}]},
+  {"id": "lxu-e02", "person": "lu-xu", "kind": "地方属吏", "office": "戸曹史", "layer": "本文", "summary": "戸曹史として飢えた民に粥を配り、六百余人の名を口で言い分けて、太守の尹興に異とされた。", "participants": [{"role": "評価者", "name": "尹興", "person": "yin-xing-hj"}], "evidence": ["lxu-p02", "lxu-p03"], "links": [{"to": "lxu-e03", "kind": "作用"}]},
+  {"id": "lxu-e03", "person": "lu-xu", "kind": "辟召", "office": "别駕從事・門下掾", "layer": "本文", "count_status": "1件", "summary": "行部の刺史に別駕從事に辟され、病で去って郡の門下掾となった。", "evidence": ["lxu-p04"]},
   {"id": "lxu-e04", "person": "lu-xu", "kind": "下獄", "layer": "本文", "summary": "楚王英の録に尹興の名があり、掾史五百余人が洛陽の獄に送られた。半ばが死ぬなか、續・梁宏・駟勲だけは肉が爛れても異なる言葉を出さなかった。", "participants": [{"role": "坐した者", "name": "楚王英", "person": "liu-ying-chu"}], "evidence": ["lxu-p05", "lxu-p06", "lxu-p07"]},
   {"id": "lxu-e05", "person": "lu-xu", "kind": "逸話", "layer": "本文", "summary": "差し入れの羮を見て泣いた。肉は必ず四角に、葱は一寸に切るので、母が来ていると知ったと言う。使者が上書し、帝は興らを赦して終身禁錮とした。", "evidence": ["lxu-p08", "lxu-p09", "lxu-p10"], "links": [{"to": "lxu-e04", "kind": "応答"}]}
  ],

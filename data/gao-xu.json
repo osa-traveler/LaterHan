@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "高詡傳"},
+ "passages": [
+  {"id": "gaoxu-p01", "layer": "本文", "quote": "高詡字季回平原般人也曽祖父嘉以魯詩授元帝仕至上合太守父容少傳嘉學哀平間為光祿大夫"},
+  {"id": "gaoxu-p02", "layer": "本文", "quote": "詡以父任為郎中世傳魯詩以信行清操知名"},
+  {"id": "gaoxu-p03", "layer": "本文", "quote": "王莽簒位父子稱盲逃不仕莽世"},
+  {"id": "gaoxu-p04", "layer": "本文", "quote": "光武即位大司空宋𢎞薦詡徴為郎除符離長去官"},
+  {"id": "gaoxu-p05", "layer": "本文", "quote": "後徴為博士建武十一年拜大司農在朝以方正稱"},
+  {"id": "gaoxu-p06", "layer": "本文", "quote": "十三年卒官賜錢及冢田"}
+ ],
+ "events": [
+  {"id": "gaoxu-e01", "person": "gao-xu", "kind": "出自", "layer": "本文", "summary": "字は季回、平原般の人。曽祖父の嘉は魯詩を元帝に授け、父の容も嘉の学を伝えて哀帝・平帝の間に光祿大夫となった。", "evidence": ["gaoxu-p01"]},
+  {"id": "gaoxu-e02", "person": "gao-xu", "kind": "恩蔭", "layer": "本文", "summary": "父の任で郎中となり、代々の魯詩を伝えた。信と清い操で知られた。", "evidence": ["gaoxu-p02"]},
+  {"id": "gaoxu-e03", "person": "gao-xu", "kind": "行状", "layer": "本文", "summary": "王莽が位を奪うと、父子で目が見えないと称して逃れ、仕えなかった。", "evidence": ["gaoxu-p03"]},
+  {"id": "gaoxu-e04", "person": "gao-xu", "kind": "推薦", "category": "薦", "office": "郎・符離長", "layer": "本文", "count_status": "1件", "summary": "光武の即位後、大司空の宋弘が薦め、郎に徴されて符離の長となった。", "participants": [{"role": "推薦者", "name": "宋𢎞", "person": "song-hong"}], "evidence": ["gaoxu-p04"], "links": [{"to": "gaoxu-e05", "kind": "経路"}]},
+  {"id": "gaoxu-e05", "person": "gao-xu", "kind": "任命", "office": "博士・大司農", "date_original": "建武十一年", "layer": "本文", "summary": "のち博士に徴され、建武十一年に大司農。朝廷で方正と称された。", "evidence": ["gaoxu-p05"]},
+  {"id": "gaoxu-e06", "person": "gao-xu", "kind": "死", "date_original": "十三年", "date_reading": {"era": "建武", "year": 13, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "建武十三年、在官で死に、銭と冢の田を賜った。", "evidence": ["gaoxu-p06"]}
+ ],
+ "surveys": [
+  {"person": "gao-xu", "topic": "孝廉", "status": "記載なし", "note": "高詡傳を終わりまで読んだ。父の任で郎、宋弘の薦めで郎。孝廉の記事は無い。"}
+ ]
+}

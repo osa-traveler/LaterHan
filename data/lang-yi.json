@@ -1,0 +1,39 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "60下", "juan_common": "30下", "biography": "郎顗傳"},
+ "passages": [
+  {"id": "langyi-p01", "layer": "本文", "quote": "郎顗字雅光北海安丘人也父宗字仲綏學京氏易"},
+  {"id": "langyi-p02", "layer": "本文", "quote": "常賣卜自奉"},
+  {"id": "langyi-p03", "layer": "本文", "quote": "宗恥以占騐見知聞徵書到夜縣印綬於縣廷而遁去遂終身不仕"},
+  {"id": "langyi-p04", "layer": "本文", "quote": "隱居海畔延致學徒常數百人晝研精義夜占象度"},
+  {"id": "langyi-p05", "layer": "本文", "quote": "州郡辟召舉有道方正不就"},
+  {"id": "langyi-p06", "layer": "本文", "quote": "帝時灾異屢見陽嘉二年正月公車徵顗乃詣闕拜章"},
+  {"id": "langyi-p07", "layer": "本文", "quote": "棲遲偃仰寢疾自逸被䇿文得賜錢即復起矣何疾之易而愈之速"},
+  {"id": "langyi-p08", "layer": "本文", "quote": "大網踈小網數"},
+  {"id": "langyi-p09", "layer": "本文", "quote": "今宫人侍御動以千計"},
+  {"id": "langyi-p10", "layer": "本文", "quote": "宜黜司徒以應天意"},
+  {"id": "langyi-p11", "layer": "本文", "quote": "每有選用輒參之掾屬公府門巷賔客填集送去迎來財貨無已"},
+  {"id": "langyi-p12", "layer": "本文", "quote": "選舉之任不如還在機密"},
+  {"id": "langyi-p13", "layer": "本文", "quote": "顗又上書薦黃瓊李固"},
+  {"id": "langyi-p14", "layer": "本文", "quote": "宜蒙特徵以示四方夫有出倫之才不應限以官次"},
+  {"id": "langyi-p15", "layer": "本文", "quote": "書奏特詔拜郎中辭病不就即去歸家至四月京師地震遂䧟其夏大旱秋鮮卑入馬邑城破代郡兵明年西羌㓂隴右皆略如顗言"},
+  {"id": "langyi-p16", "layer": "本文", "quote": "同郡孫禮者積惡凶暴好游俠"},
+  {"id": "langyi-p17", "layer": "本文", "quote": "顗不顧以此結怨遂為禮所殺"},
+  {"id": "langyi-p18", "layer": "本文", "quote": "若還瓊徵固任以時政伊尹傅說不足為比"}
+ ],
+ "events": [
+  {"id": "langyi-e01", "person": "lang-yi", "kind": "出自", "layer": "本文", "summary": "字は雅光。父の宗は占候に通じて卜を売って暮らし、占いで名を知られるのを恥じて博士の徴から逃げた。", "participants": [{"role": "父", "name": "宗"}], "evidence": ["langyi-p01", "langyi-p02", "langyi-p03"], "links": [{"to": "langyi-e02", "kind": "経路"}]},
+  {"id": "langyi-e02", "person": "lang-yi", "kind": "教授", "category": "有道・方正", "layer": "本文", "summary": "父の業を継ぎ、海畔に隠れて数百人に教え、昼は経義、夜は星を占った。州郡の辟、有道・方正に就かなかった。", "evidence": ["langyi-p04", "langyi-p05"], "links": [{"to": "langyi-e03", "kind": "経路"}]},
+  {"id": "langyi-e03", "person": "lang-yi", "kind": "上疏", "date_original": "陽嘉二年正月", "date_reading": {"era": "陽嘉", "year": 2, "certainty": "文脈", "reason": "前に出る「陽嘉」の年の数えに続く。"}, "layer": "本文", "summary": "陽嘉二年、公車の徴で闕に詣り拝章した。災異は奢りと宮殿の修繕から、三公は疾を称して賞を得れば起き、「大網は疎、小網は数」と責めた。", "participants": [{"role": "会った帝", "name": "帝", "person": "shun-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["langyi-p06", "langyi-p07", "langyi-p08"], "links": [{"to": "langyi-e04", "kind": "経路"}]},
+  {"id": "langyi-e04", "person": "lang-yi", "kind": "上言", "layer": "本文", "summary": "七事を対えた。陵園の火、賢の抜擢、節約、宮女数千を出して嗣を広げること、司徒を黜けること。選挙は三公の府から尚書に還すべきとも言った。", "evidence": ["langyi-p09", "langyi-p10", "langyi-p11", "langyi-p12"], "links": [{"to": "langyi-e05", "kind": "経路"}]},
+  {"id": "langyi-e05", "person": "lang-yi", "kind": "人物の推薦", "layer": "本文", "summary": "黃瓊を呼び戻し、四十歳の李固を特に徴するよう上書した。「出倫の才は官次で限るべきでない」。", "participants": [{"role": "相手", "name": "黃瓊", "person": "huang-qiong"}, {"role": "相手", "name": "李固", "person": "li-gu"}], "evidence": ["langyi-p13", "langyi-p14"]},
+  {"id": "langyi-e06", "person": "lang-yi", "kind": "辞退", "office": "郎中", "layer": "本文", "summary": "郎中に拝されたが病と辞して帰った。四月に地震、夏に旱、秋に鮮卑、翌年に羌と、ほぼ言のとおりになった。", "evidence": ["langyi-p15"], "links": [{"to": "langyi-e05", "kind": "応答"}, {"to": "langyi-e07", "kind": "経路"}]},
+  {"id": "langyi-e07", "person": "lang-yi", "kind": "死", "layer": "本文", "summary": "慕って親しもうとする凶暴な同郷の孫禮を顧みず、怨まれて殺された。", "participants": [{"role": "殺した者", "name": "孫禮"}], "evidence": ["langyi-p16", "langyi-p17"]}
+ ],
+ "notes": [
+  {"id": "langyi-q01", "kind": "考察", "person": "lang-yi", "persons": ["li-gu", "huang-qiong"], "title": "李固を世に出した上書か", "detail": "李固は陽嘉二年に対策で用いられる。顗の薦めが届いた年と同じだが、薦めが徴に効いたとは、この伝には書かれていない。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "李固傳の「陽嘉二年」の対策の記事と引き比べる", "date": "2026-12-23", "events": ["langyi-e05"], "evidence": ["langyi-p18"]}
+ ],
+ "surveys": [
+  {"person": "lang-yi", "topic": "孝廉", "status": "記載なし", "note": "郎顗傳を終わりまで読んだ。挙げられた科目は有道・方正（就かず）。孝廉の記事は無い。"}
+ ]
+}

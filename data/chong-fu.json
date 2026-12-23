@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 86, "juan_common": "56", "biography": "种暠傳"},
+ "passages": [
+  {"id": "chongfu-p01", "layer": "本文", "quote": "拂字頴伯初為司𨽻從事拜宛令時南陽郡吏好因休沐游戲市里為百姓所患拂出逢之必下車公謁以愧其心自是莫敢出者"},
+  {"id": "chongfu-p02", "layer": "本文", "quote": "累遷光祿大夫初平元年代荀爽為司空明年以地震䇿免復為太常"},
+  {"id": "chongfu-p03", "layer": "本文", "quote": "李傕郭汜之亂長安城潰百官多避兵衝拂揮劔而出曰為國大臣不能止戈除暴致使凶賊兵刃向宫去欲何之遂戰而死"}
+ ],
+ "events": [
+  {"id": "chongfu-e01", "person": "chong-fu", "kind": "治績", "office": "司隷從事・宛令", "layer": "本文", "summary": "字は頴伯。宛令のとき、市里で遊び騒ぐ郡吏に会うたび、車を下りて公の礼で謁し、恥じさせて出なくさせた。", "evidence": ["chongfu-p01"], "links": [{"to": "chongfu-e02", "kind": "経路"}]},
+  {"id": "chongfu-e02", "person": "chong-fu", "kind": "任命", "office": "光祿大夫・司空・太常", "date_original": "初平元年", "date_reading": {"era": "初平", "year": 1, "certainty": "文脈", "reason": "前に出る「初平」の年の数えに続く。"}, "layer": "本文", "summary": "光祿大夫。初平元年、荀爽に代わって司空。翌年、地震で免じられ太常に復した。", "participants": [{"role": "前任", "name": "荀爽", "person": "xun-shuang"}], "evidence": ["chongfu-p02"], "links": [{"to": "chongfu-e03", "kind": "経路"}]},
+  {"id": "chongfu-e03", "person": "chong-fu", "kind": "死", "layer": "本文", "summary": "李傕・郭汜の乱で百官が兵を避けるなか「国の大臣として戈を止められず、兵刃を宮に向かわせて、去ってどこへ行く」と剣を揮って戦い死んだ。", "participants": [{"role": "戦った者", "name": "李傕", "person": "li-jue"}, {"role": "戦った者", "name": "郭汜", "person": "guo-si"}], "evidence": ["chongfu-p03"]}
+ ],
+ "surveys": [
+  {"person": "chong-fu", "topic": "孝廉", "status": "記載なし", "note": "种暠傳の附の种拂の記事を終わりまで読んだ。司隷從事。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "張馴傳"},
+ "passages": [
+  {"id": "zhangxun-p01", "layer": "本文", "quote": "張馴字子儁濟陰定陶人也少遊太學能誦春秋左氏傳以大夏侯尚書教授"},
+  {"id": "zhangxun-p02", "layer": "本文", "quote": "辟公府舉高第拜議郎"},
+  {"id": "zhangxun-p03", "layer": "本文", "quote": "與蔡邕共奏定六經文字擢拜侍中典領祕書近署甚見納異多因便宜陳政得失"},
+  {"id": "zhangxun-p04", "layer": "本文", "quote": "遷丹陽太守化有𠅤政光和七年徴拜尚書遷大司農初平中卒於官"}
+ ],
+ "events": [
+  {"id": "zhangxun-e01", "person": "zhang-xun", "kind": "学業", "layer": "本文", "summary": "字は子儁、濟陰定陶の人。太学に遊び、左氏春秋を誦し、大夏侯尚書を教えた。", "evidence": ["zhangxun-p01"]},
+  {"id": "zhangxun-e02", "person": "zhang-xun", "kind": "推薦", "category": "髙第", "office": "議郎", "layer": "本文", "count_status": "1件", "summary": "公府に辟され、髙第に挙げられて議郎となった。", "evidence": ["zhangxun-p02"], "links": [{"to": "zhangxun-e03", "kind": "経路"}]},
+  {"id": "zhangxun-e03", "person": "zhang-xun", "kind": "事績", "office": "侍中", "layer": "本文", "summary": "蔡邕とともに、六経の文字を定めるよう奏した。侍中として秘書をつかさどり、政の得失を陳べた。", "participants": [{"role": "共同者", "name": "蔡邕", "person": "cai-yong"}], "evidence": ["zhangxun-p03"], "links": [{"to": "zhangxun-e04", "kind": "経路"}]},
+  {"id": "zhangxun-e04", "person": "zhang-xun", "kind": "任命", "office": "丹陽太守・尚書・大司農", "layer": "本文", "summary": "丹陽太守となって恵みの教えがあり、光和七年に尚書、大司農に遷った。初平中に在官で死んだ。", "evidence": ["zhangxun-p04"]}
+ ],
+ "surveys": [
+  {"person": "zhang-xun", "topic": "孝廉", "status": "記載なし", "note": "張馴傳を終わりまで読んだ。公府の辟と高第。孝廉の記事は無い。"}
+ ]
+}

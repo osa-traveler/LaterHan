@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "張興傳"},
+ "passages": [
+  {"id": "zhangxing-p01", "layer": "本文", "quote": "張興字君上潁川鄢陵人也習梁丘易以教授"},
+  {"id": "zhangxing-p02", "layer": "本文", "quote": "建武中舉孝㢘為郎謝病去復歸聚徒"},
+  {"id": "zhangxing-p03", "layer": "本文", "quote": "後辟司徒馮勤府"},
+  {"id": "zhangxing-p04", "layer": "本文", "quote": "勤舉為孝㢘稍遷博士"},
+  {"id": "zhangxing-p05", "layer": "本文", "quote": "永平初遷侍中祭酒十年拜太子少傅顯宗數訪問經術"},
+  {"id": "zhangxing-p06", "layer": "本文", "quote": "弟子自逺至者著録且萬人為梁丘家宗"},
+  {"id": "zhangxing-p07", "layer": "本文", "quote": "十四年卒於官子魴傳興業位至張掖屬國都尉"},
+  {"id": "zhangxing-p08", "layer": "本文", "quote": "後辟司徒馮勤府勤舉為孝㢘"}
+ ],
+ "events": [
+  {"id": "zhangxing-e01", "person": "zhang-xing", "kind": "学業", "layer": "本文", "summary": "字は君上、潁川鄢陵の人。梁丘易を習って教えた。", "evidence": ["zhangxing-p01"]},
+  {"id": "zhangxing-e02", "person": "zhang-xing", "kind": "推薦", "category": "孝廉", "date_original": "建武中", "layer": "本文", "count_status": "1件", "summary": "建武中、孝廉に挙げられた。", "evidence": ["zhangxing-p02"], "links": [{"to": "zhangxing-e08", "kind": "経路"}]},
+  {"id": "zhangxing-e08", "person": "zhang-xing", "kind": "任命", "office": "郎", "layer": "本文", "summary": "郎となったが、病と辞して帰り、また人を集めて教えた。", "evidence": ["zhangxing-p02"], "links": [{"to": "zhangxing-e03", "kind": "経路"}]},
+  {"id": "zhangxing-e03", "person": "zhang-xing", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司徒の馮勤の府に辟された。", "participants": [{"role": "辟した者", "name": "馮勤", "person": "feng-qin"}], "evidence": ["zhangxing-p03"], "links": [{"to": "zhangxing-e04", "kind": "経路"}]},
+  {"id": "zhangxing-e04", "person": "zhang-xing", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "馮勤が再び孝廉に挙げた。", "participants": [{"role": "推薦者", "name": "勤", "person": "feng-qin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhangxing-p04"], "links": [{"to": "zhangxing-e09", "kind": "経路"}]},
+  {"id": "zhangxing-e09", "person": "zhang-xing", "kind": "任命", "office": "博士", "layer": "本文", "summary": "しだいに遷って博士。", "evidence": ["zhangxing-p04"], "links": [{"to": "zhangxing-e05", "kind": "経路"}]},
+  {"id": "zhangxing-e05", "person": "zhang-xing", "kind": "任命", "office": "侍中祭酒・太子少傅", "date_original": "永平初", "layer": "本文", "summary": "永平の初めに侍中祭酒、十年に太子少傅。顯宗がたびたび経術を問うた。", "participants": [{"role": "諮った相手", "name": "顯宗", "person": "ming-di"}], "evidence": ["zhangxing-p05"]},
+  {"id": "zhangxing-e06", "person": "zhang-xing", "kind": "門徒", "layer": "本文", "summary": "遠くから来た弟子の著録は一万人に近く、梁丘の宗家となった。", "evidence": ["zhangxing-p06"]},
+  {"id": "zhangxing-e07", "person": "zhang-xing", "kind": "死", "date_original": "十四年", "date_reading": {"era": "永平", "year": 14, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "十四年、在官で死んだ。子の魴が業を伝え、張掖屬國都尉に至った。", "participants": [{"role": "子", "name": "魴"}], "evidence": ["zhangxing-p07"]}
+ ],
+ "notes": [
+  {"id": "zhangxing-q01", "kind": "考察", "person": "zhang-xing", "persons": ["feng-qin"], "title": "司徒府からの孝廉", "detail": "郡の孝廉で郎となったあと、司徒の馮勤が府の掾をまた孝廉に挙げている。孝廉を挙げるのは郡國だけでなく、公府からの例として見られる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zhangxing-e02", "zhangxing-e04"], "evidence": ["zhangxing-p08"]}
+ ],
+ "surveys": [
+  {"person": "zhang-xing", "topic": "孝廉", "status": "記載あり", "note": "張興傳を終わりまで読んだ。「建武中舉孝㢘為郎」と「勤舉為孝㢘」。二度。"}
+ ]
+}

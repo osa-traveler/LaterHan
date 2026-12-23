@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110下", "juan_common": "80下", "biography": "張升傳"},
+ "passages": [
+  {"id": "zhangshengcl-p01", "layer": "本文", "quote": "張升字彦眞陳留尉氏人富平侯放之孫也"},
+  {"id": "zhangshengcl-p02", "layer": "本文", "quote": "其意相合者則傾身交結不問窮賤如乖其志好者雖王公大人終不屈從常歎曰死生有命富貴在天其有知我雖胡越可親茍不相識從物何益"},
+  {"id": "zhangshengcl-p03", "layer": "本文", "quote": "仕郡為綱紀以能出守外黄命吏有受賕者即論殺之"},
+  {"id": "zhangshengcl-p04", "layer": "本文", "quote": "或譏升守領一時何足趨明威戮乎對曰昔仲尼暫相誅齊之侏儒"},
+  {"id": "zhangshengcl-p05", "layer": "本文", "quote": "君子仕不為已職思其憂豈以久近而異其度哉"},
+  {"id": "zhangshengcl-p06", "layer": "本文", "quote": "遇黨錮去官後竟見誅年四十九著賦誅頌碑書凡六十篇"}
+ ],
+ "events": [
+  {"id": "zhangshengcl-e01", "person": "zhang-sheng-cl", "kind": "行状", "layer": "本文", "summary": "字は彦眞、陳留尉氏の人。意が合えば貧賤を問わず交わり、背けば王公大人にも屈せず「我を知る者があれば胡越とも親しめる」と歎じた。", "evidence": ["zhangshengcl-p01", "zhangshengcl-p02"]},
+  {"id": "zhangshengcl-e02", "person": "zhang-sheng-cl", "kind": "任用", "office": "綱紀・守外黄令", "layer": "本文", "summary": "郡の綱紀となり、外黄令を守って、賄を受けた吏をすぐ論じ殺した。", "note": "底本は「外黄命」。「令」の誤りと読んだ。", "evidence": ["zhangshengcl-p03"], "links": [{"to": "zhangshengcl-e04", "kind": "経路"}]},
+  {"id": "zhangshengcl-e03", "person": "zhang-sheng-cl", "kind": "問答", "layer": "本文", "summary": "仮の守りになぜ急いで威を示すのかと譏られ「仲尼は暫く相となって齊の侏儒を誅した。君子の仕えは己のためでなく、職にその憂いを思う。久しいか近いかで度は異ならない」と答えた。", "evidence": ["zhangshengcl-p04", "zhangshengcl-p05"], "links": [{"to": "zhangshengcl-e02", "kind": "応答"}]},
+  {"id": "zhangshengcl-e04", "person": "zhang-sheng-cl", "kind": "誅", "layer": "本文", "summary": "党錮に遇って官を去り、のちついに誅された。四十九。著作六十篇。", "evidence": ["zhangshengcl-p06"]}
+ ],
+ "surveys": [
+  {"person": "zhang-sheng-cl", "topic": "孝廉", "status": "記載なし", "note": "張升傳を終わりまで読んだ。郡の綱紀。孝廉の記事は無い。"}
+ ]
+}

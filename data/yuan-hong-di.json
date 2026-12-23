@@ -1,0 +1,13 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 75, "juan_common": "45", "biography": "袁安傳（子敞𤣥孫閎）"},
+ "passages": [
+  {"id": "yuanhongdi-p01", "layer": "本文", "quote": "𢎞字邵甫耻其門族貴埶乃變姓名徒歩師門不應徵辟終於家"}
+ ],
+ "events": [
+  {"id": "yuanhongdi-e01", "person": "yuan-hong-di", "kind": "行状", "layer": "本文", "summary": "字は邵甫。門族の貴い勢いを恥じ、姓名を変えて徒歩で師の門に行き、徴にも辟にも応じず、家で終わった。", "evidence": ["yuanhongdi-p01"]}
+ ],
+ "surveys": [
+  {"person": "yuan-hong-di", "topic": "孝廉", "status": "記載なし", "note": "袁安傳の附の袁弘の記事を終わりまで読んだ。徴辟に応じず。孝廉の記事は無い。"}
+ ]
+}

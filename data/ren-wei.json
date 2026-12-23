@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 51, "juan_common": "21", "biography": "任光傳（子隗）"},
+ "passages": [
+  {"id": "renwei-p01", "layer": "本文", "quote": "隗字仲和少好黃老清靜寡欲所得奉秩常以賑䘏宗族收養孤寡顯宗聞之擢奉朝請"},
+  {"id": "renwei-p02", "layer": "本文", "quote": "將作大匠自建武以來常謁者兼之至隗廼置眞焉"},
+  {"id": "renwei-p03", "layer": "本文", "quote": "八年代竇固為光祿勲所歴皆有稱章和元年拜司空隗義行内修不求名譽而以沈正見重於世"},
+  {"id": "renwei-p04", "layer": "本文", "quote": "隗奏議徵憲還前後十上獨與司徒袁安同心畢力持重處正鯁言直議無所回隱"},
+  {"id": "renwei-p05", "layer": "本文", "quote": "永元四年薨子屯嗣帝追思隗忠擢屯為歩兵校尉"}
+ ],
+ "events": [
+  {"id": "renwei-e01", "person": "ren-wei", "kind": "行状", "office": "羽林左監・虎賁中郎將・長水校尉・將作大匠", "layer": "本文", "summary": "字は仲和、任光の子。黄老を好み、秩で宗族と孤寡を養った。顯宗が擢て、肅宗は將作大匠を謁者の兼ねでない真の官とした。", "participants": [{"role": "相手", "name": "顯宗", "person": "ming-di"}], "evidence": ["renwei-p01", "renwei-p02"], "links": [{"to": "renwei-e02", "kind": "経路"}]},
+  {"id": "renwei-e02", "person": "ren-wei", "kind": "任命", "office": "太僕・光祿勲・司空", "date_original": "章和元年", "layer": "本文", "summary": "竇固に代わって光祿勲、章和元年に司空。名誉を求めず、沈正で重んじられた。", "participants": [{"role": "前任", "name": "竇固", "person": "dou-gu"}], "evidence": ["renwei-p03"], "links": [{"to": "renwei-e03", "kind": "経路"}]},
+  {"id": "renwei-e03", "person": "ren-wei", "kind": "上言", "layer": "本文", "summary": "竇憲が権を握り朝臣がみな震えるなか、憲を徴し還すよう十度上奏し、独り袁安と心を同じくした。", "participants": [{"role": "共同者", "name": "袁安", "person": "yuan-an"}, {"role": "弾劾された者", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["renwei-p04"], "links": [{"to": "renwei-e04", "kind": "作用"}]},
+  {"id": "renwei-e04", "person": "ren-wei", "kind": "死", "date_original": "永元四年", "layer": "本文", "summary": "永元四年に薨じ、帝は忠を追思して子の屯を擢てた。", "participants": [{"role": "継いだ子", "name": "屯"}], "evidence": ["renwei-p05"]}
+ ],
+ "surveys": [
+  {"person": "ren-wei", "topic": "孝廉", "status": "記載なし", "note": "任光傳の附の任隗の記事を終わりまで読んだ。父の爵。孝廉の記事は無い。"}
+ ]
+}

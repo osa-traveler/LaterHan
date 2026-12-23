@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 44, "juan_common": "14", "biography": "成武孝侯順傳"},
+ "passages": [
+  {"id": "liushuncw-p01", "layer": "本文", "quote": "成武孝侯順字平仲光武族兄也"},
+  {"id": "liushuncw-p02", "layer": "本文", "quote": "順與光武同里閈少相厚更始即位以慶為燕王順為虎牙將軍"},
+  {"id": "liushuncw-p03", "layer": "本文", "quote": "順乃間行詣光武拜為南陽太守"},
+  {"id": "liushuncw-p04", "layer": "本文", "quote": "建武二年封成武侯邑户最大租入倍宗室諸家"},
+  {"id": "liushuncw-p05", "layer": "本文", "quote": "八年使擊破六安賊因拜為六安太守數年帝欲徴之吏人上書請留十一年卒帝使使者迎䘮親自臨弔"}
+ ],
+ "events": [
+  {"id": "liushuncw-e01", "person": "liu-shun-cw", "kind": "任命", "office": "虎牙將軍・南陽太守", "layer": "本文", "summary": "字は平仲、光武の族兄で同じ里の幼なじみ。更始の虎牙將軍から、間道を光武に詣で、南陽太守となった。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}, {"role": "父", "name": "慶"}], "evidence": ["liushuncw-p01", "liushuncw-p02", "liushuncw-p03"], "links": [{"to": "liushuncw-e02", "kind": "経路"}]},
+  {"id": "liushuncw-e02", "person": "liu-shun-cw", "kind": "封爵", "date_original": "建武二年", "layer": "本文", "summary": "建武二年に成武侯、邑戸は最も大きく宗室の諸家に倍した。", "evidence": ["liushuncw-p04"], "links": [{"to": "liushuncw-e03", "kind": "経路"}]},
+  {"id": "liushuncw-e03", "person": "liu-shun-cw", "kind": "治績", "office": "六安太守", "date_original": "八年", "date_reading": {"era": "建武", "year": 8, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "八年、六安の賊を破って太守となり、数年で徴そうとすると吏人が留めるよう請うた。十一年に死に、帝が自ら弔った。", "evidence": ["liushuncw-p05"]}
+ ],
+ "surveys": [
+  {"person": "liu-shun-cw", "topic": "孝廉", "status": "該当なし", "note": "成武孝侯順傳を、弘・敏・國・梁まで読んだ。宗室の侯。推薦の記事は無い。"}
+ ]
+}

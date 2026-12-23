@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "孫期傳"},
+ "passages": [
+  {"id": "sunqi-p01", "layer": "本文", "quote": "孫期字仲彧濟陰成武人也少為諸生習京氏易古文尚書"},
+  {"id": "sunqi-p02", "layer": "本文", "quote": "家貧事母至孝牧豕於大澤中以奉養焉逺人從其學者皆執經壟畔以追之里落化其仁讓"},
+  {"id": "sunqi-p03", "layer": "本文", "quote": "黄巾賊起過期里陌相約不犯孫先生舍"},
+  {"id": "sunqi-p04", "layer": "本文", "quote": "郡舉方正遣吏齎羊酒請期"},
+  {"id": "sunqi-p05", "layer": "本文", "quote": "郡舉方正遣吏齎羊酒請期期驅豕入草不顧"},
+  {"id": "sunqi-p06", "layer": "本文", "quote": "司徒黄琬特辟不行終於家"},
+  {"id": "sunqi-p07", "layer": "本文", "quote": "司徒黄琬特辟不行"}
+ ],
+ "events": [
+  {"id": "sunqi-e01", "person": "sun-qi", "kind": "学業", "layer": "本文", "summary": "字は仲彧、濟陰成武の人。京氏易と古文尚書を習った。", "evidence": ["sunqi-p01"]},
+  {"id": "sunqi-e02", "person": "sun-qi", "kind": "行状", "layer": "本文", "summary": "家が貧しく、大沢で豚を飼って母を養った。学ぶ者は経を持って畦のほとりまで追って来た。里は仁讓に化した。", "evidence": ["sunqi-p02"], "links": [{"to": "sunqi-e03", "kind": "作用"}, {"to": "sunqi-e04", "kind": "作用"}]},
+  {"id": "sunqi-e03", "person": "sun-qi", "kind": "逸話", "layer": "本文", "summary": "黄巾の賊が里を過ぎるとき「孫先生の家を犯すな」と約束し合った。", "evidence": ["sunqi-p03"]},
+  {"id": "sunqi-e04", "person": "sun-qi", "kind": "推薦", "category": "方正", "layer": "本文", "count_status": "1件", "summary": "郡が方正に挙げ、吏に羊と酒を持たせて請うた。", "evidence": ["sunqi-p04"]},
+  {"id": "sunqi-e05", "person": "sun-qi", "kind": "辞退", "layer": "本文", "summary": "豚を追って草むらに入り、顧みなかった。", "evidence": ["sunqi-p05"], "links": [{"to": "sunqi-e04", "kind": "応答"}]},
+  {"id": "sunqi-e06", "person": "sun-qi", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司徒の黄琬が特に辟したが行かず、家で死んだ。", "participants": [{"role": "辟した者", "name": "黄琬", "person": "huang-wan"}], "evidence": ["sunqi-p06"]},
+  {"id": "sunqi-e07", "person": "sun-qi", "kind": "辞退", "layer": "本文", "summary": "黄琬の辟に行かなかった。", "evidence": ["sunqi-p07"], "links": [{"to": "sunqi-e06", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "sun-qi", "topic": "孝廉", "status": "記載なし", "note": "孫期傳を終わりまで読んだ。方正と司徒の辟に行かない。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 57, "juan_common": "27", "biography": "王良傳"},
+ "passages": [
+  {"id": "wangliangdonghai-p01", "layer": "本文", "quote": "王良字仲子東海蘭陵人也少好學習小夏侯尚書王莽時稱病不仕教授諸生千餘人"},
+  {"id": "wangliangdonghai-p02", "layer": "本文", "quote": "三年徴拜諌議大夫數有忠言以禮進止朝廷敬之遷沛郡太守至蘄縣稱病不之府"},
+  {"id": "wangliangdonghai-p03", "layer": "本文", "quote": "六年代宣秉為大司徒司直"},
+  {"id": "wangliangdonghai-p04", "layer": "本文", "quote": "良妻布裙曵柴自田中歸恢告曰我司徒史也故来受書欲見夫人妻曰妾是也苦掾無書恢乃下拜歎息而還聞者莫不嘉之"},
+  {"id": "wangliangdonghai-p05", "layer": "本文", "quote": "不有忠言竒謀而取大位何其往来屑屑不憚煩也遂拒之良慙自後連徴輙稱病"},
+  {"id": "wangliangdonghai-p06", "layer": "本文", "quote": "光武幸蘭陵遣使者問良所疾苦不能言對"}
+ ],
+ "events": [
+  {"id": "wangliangdonghai-e01", "person": "wang-liang-donghai", "kind": "学業", "layer": "本文", "summary": "字は仲子。小夏侯尚書を習い、王莽の時は仕えず千余人に教えた。", "evidence": ["wangliangdonghai-p01"], "links": [{"to": "wangliangdonghai-e02", "kind": "経路"}]},
+  {"id": "wangliangdonghai-e02", "person": "wang-liang-donghai", "kind": "任命", "office": "諌議大夫・沛郡太守・太中大夫・大司徒司直", "date_original": "三年", "date_reading": {"era": "建武", "year": 3, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "諫議大夫として忠言し、沛郡太守には病と言って府に入らず、太中大夫、宣秉に代わって大司徒司直。", "participants": [{"role": "前任", "name": "宣秉", "person": "xuan-bing"}], "evidence": ["wangliangdonghai-p02", "wangliangdonghai-p03"], "links": [{"to": "wangliangdonghai-e03", "kind": "経路"}, {"to": "wangliangdonghai-e04", "kind": "作用"}]},
+  {"id": "wangliangdonghai-e03", "person": "wang-liang-donghai", "kind": "逸話", "layer": "本文", "summary": "司徒史の鮑恢が家を訪ねると、布の裙で柴を曳いて田から帰る人が「私が妻です。書はありません」と言い、恢は拝して嘆息した。", "participants": [{"role": "相手", "name": "恢", "person": "bao-hui", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wangliangdonghai-p04"]},
+  {"id": "wangliangdonghai-e04", "person": "wang-liang-donghai", "kind": "辞退", "layer": "本文", "summary": "病で帰り、再び徴されて滎陽で病み友を訪ねると「忠言奇謀も無く大位を取り、何と忙しく往来するのか」と会われなかった。慙じて以後の徴に応じず、帝が蘭陵に幸して問わせても答えられなかった。", "participants": [{"role": "相手", "name": "光武", "person": "guangwu-di"}], "evidence": ["wangliangdonghai-p05", "wangliangdonghai-p06"]}
+ ],
+ "surveys": [
+  {"person": "wang-liang-donghai", "topic": "孝廉", "status": "記載なし", "note": "王良傳を、論まで読んだ。徴で諫議大夫。孝廉の記事は無い。"}
+ ]
+}

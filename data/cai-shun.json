@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 69, "juan_common": "39", "biography": "周磐傳（蔡順附）"},
+ "passages": [
+  {"id": "caishun-p01", "layer": "本文", "quote": "磐同郡蔡順字君仲亦以至孝稱順少孤養母嘗出求薪有客卒至母望順不還乃噬其指順即心動棄薪馳歸"},
+  {"id": "caishun-p02", "layer": "本文", "quote": "里中災火將逼其舍順抱伏棺柩號哭呌天火遂越燒它室順獨得免"},
+  {"id": "caishun-p03", "layer": "本文", "quote": "每有雷震順輙圜⟦SKchar:2684⟧泣曰順在此"},
+  {"id": "caishun-p04", "layer": "本文", "quote": "太守鮑衆舉孝廉順不能逺離墳墓遂不就年八十終于家"}
+ ],
+ "events": [
+  {"id": "caishun-e01", "person": "cai-shun", "kind": "行状", "layer": "本文", "summary": "字は君仲。薪を採りに出ているとき、母が指を噛むと心が動いて駆け帰った。「急な客が来たので指を噛んで悟らせた」。", "evidence": ["caishun-p01"], "links": [{"to": "caishun-e02", "kind": "経路"}]},
+  {"id": "caishun-e02", "person": "cai-shun", "kind": "行状", "layer": "本文", "summary": "葬る前の母の柩に火が迫ると、伏して叫び、火は他の家へ越えた。", "evidence": ["caishun-p02"], "links": [{"to": "caishun-e03", "kind": "経路"}]},
+  {"id": "caishun-e03", "person": "cai-shun", "kind": "行状", "office": "東閣祭酒", "layer": "本文", "summary": "太守の韓崇の東閣祭酒。雷を畏れた母のために、鳴るたび墓を巡って「順はここにいます」と泣いた。", "evidence": ["caishun-p03"], "links": [{"to": "caishun-e04", "kind": "経路"}]},
+  {"id": "caishun-e04", "person": "cai-shun", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "太守の鮑衆が孝廉に挙げた。", "participants": [{"role": "推薦者", "name": "鮑衆"}], "evidence": ["caishun-p04"]},
+  {"id": "caishun-e05", "person": "cai-shun", "kind": "辞退", "layer": "本文", "summary": "母の墓を離れられず、就かなかった。八十で家に終わった。", "evidence": ["caishun-p04"], "links": [{"to": "caishun-e04", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "cai-shun", "topic": "孝廉", "status": "記載あり", "note": "周磐傳の附の蔡順の記事を終わりまで読んだ。「太守鮑衆舉孝廉順不能逺離墳墓遂不就」。"}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112上", "juan_common": "82上", "biography": "楊由傳"},
+ "passages": [
+  {"id": "yangyou-p01", "layer": "本文", "quote": "楊由字哀侯蜀郡成都人也少習易并七政元氣風雲占候為郡文學掾"},
+  {"id": "yangyou-p02", "layer": "本文", "quote": "太守廉范以問由由對曰此占郡内當有小兵然不為害後二十餘日廣柔縣蠻夷反殺傷長吏"},
+  {"id": "yangyou-p03", "layer": "本文", "quote": "酒若三行便宜嚴駕既而趣去後主人舎有鬬相殺者"},
+  {"id": "yangyou-p04", "layer": "本文", "quote": "向社中木上有鳩鬬此兵賊之象也"},
+  {"id": "yangyou-p05", "layer": "本文", "quote": "著書十餘篇名曰其平終于家"}
+ ],
+ "events": [
+  {"id": "yangyou-e01", "person": "yang-you", "kind": "学業", "office": "文學掾", "layer": "本文", "summary": "字は哀侯、蜀郡成都の人。易と七政・元気・風雲占候を習い、郡の文學掾となった。", "evidence": ["yangyou-p01"], "links": [{"to": "yangyou-e02", "kind": "経路"}]},
+  {"id": "yangyou-e02", "person": "yang-you", "kind": "問答", "layer": "本文", "summary": "太守の廉范が、庫の楼に集まる大雀を問うと「小さな兵があるが害はない」と答えた。二十余日後に廣柔縣の蠻夷が背いたと伝わる。", "participants": [{"role": "問うた者", "name": "廉范", "person": "lian-fan"}], "evidence": ["yangyou-p02"]},
+  {"id": "yangyou-e03", "person": "yang-you", "kind": "逸話", "layer": "本文", "summary": "宴に招かれ「酒が三巡したら車を出せ」と御者に命じて去ると、その家で殺し合いがあった。社の木で鳩が闘っていたのが兵の象だという。著書十余篇。", "evidence": ["yangyou-p03", "yangyou-p04", "yangyou-p05"]}
+ ],
+ "surveys": [
+  {"person": "yang-you", "topic": "孝廉", "status": "記載なし", "note": "楊由傳を終わりまで読んだ。郡の文學掾。孝廉の記事は無い。"}
+ ]
+}

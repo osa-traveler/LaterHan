@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 48, "juan_common": "18", "biography": "蓋延傳"},
+ "passages": [
+  {"id": "geyan-p01", "layer": "本文", "quote": "蓋延字巨卿漁陽要陽人也身長八尺彎弓三百斤邊俗尚勇力而延以氣聞歴郡列掾州従事所在職辦"},
+  {"id": "geyan-p02", "layer": "本文", "quote": "彭寵為太守召延署營尉行護軍及王郎起延與呉漢同謀歸光武"},
+  {"id": "geyan-p03", "layer": "本文", "quote": "南伐劉永"},
+  {"id": "geyan-p04", "layer": "本文", "quote": "夜梯其城入永驚懼引兵走出東門延追擊大破之"},
+  {"id": "geyan-p05", "layer": "本文", "quote": "延遂定沛楚臨淮脩髙祖廟"},
+  {"id": "geyan-p06", "layer": "本文", "quote": "永為其將所殺"},
+  {"id": "geyan-p07", "layer": "本文", "quote": "可直往𢷬郯則蘭陵必自解延等以賁休城危遂先赴之"},
+  {"id": "geyan-p08", "layer": "本文", "quote": "董憲遂拔蘭陵殺賁休"},
+  {"id": "geyan-p09", "layer": "本文", "quote": "帝以延輕敵深入數以書誡之"},
+  {"id": "geyan-p10", "layer": "本文", "quote": "及龐萌反攻殺楚郡太守引軍襲敗延延走北度泗水破舟檝壊津梁僅而得免"},
+  {"id": "geyan-p11", "layer": "本文", "quote": "與中郎將來歙攻河池未剋以病引還拜為左馮翊將軍如故"},
+  {"id": "geyan-p12", "layer": "本文", "quote": "十五年薨於位"}
+ ],
+ "events": [
+  {"id": "geyan-e01", "person": "ge-yan", "kind": "容貌", "office": "郡列掾・州從事", "layer": "本文", "summary": "字は巨卿、漁陽要陽の人。身長八尺、三百斤の弓を引き、気をもって聞こえた。郡の列掾、州從事。", "evidence": ["geyan-p01"], "links": [{"to": "geyan-e02", "kind": "経路"}]},
+  {"id": "geyan-e02", "person": "ge-yan", "kind": "帰属", "office": "行護軍・偏將軍", "layer": "本文", "summary": "彭寵の護軍を行い、吳漢と謀を同じくして光武に帰した。", "participants": [{"role": "上官", "name": "彭寵", "person": "peng-chong"}, {"role": "謀った者", "name": "呉漢", "person": "wu-han"}], "evidence": ["geyan-p02"], "links": [{"to": "geyan-e03", "kind": "経路"}]},
+  {"id": "geyan-e03", "person": "ge-yan", "kind": "戦功", "office": "虎牙將軍", "date_original": "建武二年", "layer": "本文", "summary": "虎牙將軍として劉永を睢陽に囲み、夜に梯子で入って破った。沛・楚・臨淮を定め、髙祖の廟を修めた。永は将に殺された。", "participants": [{"role": "敗れた者", "name": "劉永", "person": "liu-yong"}], "evidence": ["geyan-p03", "geyan-p04", "geyan-p05", "geyan-p06"], "links": [{"to": "geyan-e04", "kind": "作用"}]},
+  {"id": "geyan-e04", "person": "ge-yan", "kind": "敗北", "layer": "本文", "summary": "帝の「直ちに郯を擣け」に従わず蘭陵へ先に行き、董憲に破られた。輕敵深入をしばしば書で誡められた。", "participants": [{"role": "責めた帝", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "敗った者", "name": "董憲"}], "evidence": ["geyan-p07", "geyan-p08", "geyan-p09"], "links": [{"to": "geyan-e05", "kind": "経路"}]},
+  {"id": "geyan-e05", "person": "ge-yan", "kind": "敗北", "layer": "本文", "summary": "背いた龐萌に襲われ、泗水を北へ渡り、舟と橋を壊してようやく免れた。", "participants": [{"role": "敗った者", "name": "龐萌", "person": "pang-meng"}], "evidence": ["geyan-p10"], "links": [{"to": "geyan-e06", "kind": "経路"}]},
+  {"id": "geyan-e06", "person": "ge-yan", "kind": "任命", "office": "左馮翊", "layer": "本文", "summary": "来歙と河池を攻めて病で還り、左馮翊となった。十五年に在官で死んだ。", "participants": [{"role": "共同者", "name": "來歙", "person": "lai-xi"}], "evidence": ["geyan-p11", "geyan-p12"]}
+ ],
+ "surveys": [
+  {"person": "ge-yan", "topic": "孝廉", "status": "記載なし", "note": "蓋延傳を終わりまで読んだ。郡の列掾。孝廉の記事は無い。"}
+ ]
+}

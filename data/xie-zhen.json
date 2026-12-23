@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 98, "juan_common": "68", "biography": "郭太𫝊"},
+ "passages": [
+  {"id": "xiezhen-p01", "layer": "本文", "quote": "謝甄字子㣲汝南召陵人也與陳留邊譲並善談論俱有盛名毎共𠉀林宗未嘗不連日逹夜林宗謂門人曰二子英才有餘而並不入道惜乎"},
+  {"id": "xiezhen-p02", "layer": "本文", "quote": "甄後不拘細行為時所毁譲以輕侮曹操操殺之"}
+ ],
+ "events": [
+  {"id": "xiezhen-e01", "person": "xie-zhen", "kind": "評価", "layer": "本文", "summary": "字は子㣲。邊讓と林宗を訪ねれば夜まで連日語った。林宗は「英才余りあるが、ともに道に入らない。惜しい」と言った。", "participants": [{"role": "評価者", "name": "林宗", "person": "guo-linzong"}, {"role": "相手", "name": "邊譲", "person": "bian-rang"}], "evidence": ["xiezhen-p01"], "links": [{"to": "xiezhen-e02", "kind": "経路"}]},
+  {"id": "xiezhen-e02", "person": "xie-zhen", "kind": "評価", "layer": "本文", "summary": "のち細行に拘らず、時に毀られた。讓は曹操を軽侮して殺された。", "participants": [{"role": "殺した者", "name": "曹操", "person": "cao-cao"}, {"role": "殺された者", "name": "譲", "person": "bian-rang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xiezhen-p02"]}
+ ],
+ "surveys": [
+  {"person": "xie-zhen", "topic": "孝廉", "status": "記載なし", "note": "郭太傳の附の謝甄の記事を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

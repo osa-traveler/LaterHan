@@ -1,0 +1,52 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 47, "juan_common": "17", "biography": "岑彭傳"},
+ "passages": [
+  {"id": "cenpeng-p01", "layer": "本文", "quote": "岑彭字君然南陽棘陽人也王莽時守本縣長"},
+  {"id": "cenpeng-p02", "layer": "本文", "quote": "與前隊貳嚴説共城守"},
+  {"id": "cenpeng-p03", "layer": "本文", "quote": "伯升曰彭郡之大吏執心堅守是其節也"},
+  {"id": "cenpeng-p04", "layer": "本文", "quote": "不如封之以勸其後"},
+  {"id": "cenpeng-p05", "layer": "本文", "quote": "及伯升遇害彭復為大司馬朱鮪校尉"},
+  {"id": "cenpeng-p06", "layer": "本文", "quote": "鮪薦彭為淮陽都尉"},
+  {"id": "cenpeng-p07", "layer": "本文", "quote": "遷潁川大守"},
+  {"id": "cenpeng-p08", "layer": "本文", "quote": "彭幸蒙司徒公所見全濟未有報徳"},
+  {"id": "cenpeng-p09", "layer": "本文", "quote": "光武深接納之彭因言韓歆南陽大人可以為用乃貰歆以為鄧禹軍師"},
+  {"id": "cenpeng-p10", "layer": "本文", "quote": "帝以彭嘗為鮪校尉令往説之"},
+  {"id": "cenpeng-p11", "layer": "本文", "quote": "大司徒被害時鮪與其謀"},
+  {"id": "cenpeng-p12", "layer": "本文", "quote": "夫建大事者不忌小怨"},
+  {"id": "cenpeng-p13", "layer": "本文", "quote": "河水在此吾不食言"},
+  {"id": "cenpeng-p14", "layer": "本文", "quote": "鮪従城上下索曰必信可乗此上彭趣索欲上鮪見其誠即許降"},
+  {"id": "cenpeng-p15", "layer": "本文", "quote": "帝遣吴漢伐之漢軍所過多侵暴時破虜將軍鄧奉謁歸新野怒吴漢掠其郷里遂返撃破漢軍𫉬其輜重屯據淯陽與諸賊合従秋彭破杏降許邯遷征南大將軍"},
+  {"id": "cenpeng-p16", "layer": "本文", "quote": "若不誅奉無以懲惡於是斬之"},
+  {"id": "cenpeng-p17", "layer": "本文", "quote": "奉者西華侯鄧晨之兄子也"},
+  {"id": "cenpeng-p18", "layer": "本文", "quote": "彭攻秦豐三嵗斬首九萬餘級"},
+  {"id": "cenpeng-p19", "layer": "本文", "quote": "遂㧞夷陵追至秭歸戎與數十騎亡入蜀"},
+  {"id": "cenpeng-p20", "layer": "本文", "quote": "彭與交趾牧鄧讓厚善與讓書陳國家威徳"},
+  {"id": "cenpeng-p21", "layer": "本文", "quote": "帝留蓋延耿弇圍之而車駕東歸勑彭書曰兩城若下便可將兵南撃蜀虜人苦不知足既平隴復望蜀每一發兵頭鬚為白"},
+  {"id": "cenpeng-p22", "layer": "本文", "quote": "十一年春"},
+  {"id": "cenpeng-p23", "layer": "本文", "quote": "魯竒應募而前時天風狂急彭竒船逆流而上直衝浮橋"},
+  {"id": "cenpeng-p24", "layer": "本文", "quote": "因飛炬焚之風怒火盛橋樓崩燒彭復悉軍順風並進所向無前蜀兵大亂溺死者數千人斬任滿"},
+  {"id": "cenpeng-p25", "layer": "本文", "quote": "讓不受其牛酒百姓皆大喜悦爭開門降"},
+  {"id": "cenpeng-p26", "layer": "本文", "quote": "晨夜倍道兼行二千餘里徑拔武陽"},
+  {"id": "cenpeng-p27", "layer": "本文", "quote": "述大驚以杖擊地曰是何神也彭所營地名彭亡聞而惡之欲徙㑹日暮蜀刺客詐為亡奴降夜刺殺彭"},
+  {"id": "cenpeng-p28", "layer": "本文", "quote": "謚曰壯侯蜀人憐之為立廟武陽"},
+  {"id": "cenpeng-p29", "layer": "本文", "quote": "人苦不知足既平隴復望蜀每一發兵頭鬚為白"}
+ ],
+ "events": [
+  {"id": "cenpeng-e01", "person": "cen-peng", "kind": "帰属", "office": "守棘陽長", "layer": "本文", "summary": "字は君然、南陽棘陽の人。王莽の棘陽長で、宛に拠って数月守り、人が相食むに至って降った。諸将は誅そうとしたが、伯升が「堅く守ったのは節だ」と封じさせた。", "participants": [{"role": "救済者", "name": "伯升", "person": "liu-bosheng"}], "evidence": ["cenpeng-p01", "cenpeng-p02", "cenpeng-p03", "cenpeng-p04"], "links": [{"to": "cenpeng-e02", "kind": "経路"}]},
+  {"id": "cenpeng-e02", "person": "cen-peng", "kind": "任命", "office": "淮陽都尉・潁川太守", "layer": "本文", "summary": "伯升が害されると朱鮪の校尉となり、淮陽都尉、潁川太守に薦められた。", "participants": [{"role": "推薦者", "name": "朱鮪", "person": "zhu-wei"}], "evidence": ["cenpeng-p05", "cenpeng-p06", "cenpeng-p07"], "links": [{"to": "cenpeng-e03", "kind": "経路"}]},
+  {"id": "cenpeng-e03", "person": "cen-peng", "kind": "救済", "layer": "本文", "summary": "河内で光武に会い「司徒公に全うされながら報いる前に禍に遭った。身を出して効したい」と言い、斬られかけた韓歆を請うて許させ、鄧禹の軍師とさせた。", "participants": [{"role": "救われた者", "name": "韓歆"}, {"role": "会った帝", "name": "光武"}], "evidence": ["cenpeng-p08", "cenpeng-p09"], "links": [{"to": "cenpeng-e04", "kind": "経路"}]},
+  {"id": "cenpeng-e04", "person": "cen-peng", "kind": "使者", "office": "廷尉", "layer": "本文", "summary": "廷尉として洛陽を囲み、もとの上官の朱鮪を城下から説いた。伯升を害した罪を懼れる鮪に「大事を建てる者は小怨を忌まない」との帝の誓いを伝え、下ろされた縄を登ろうとして信を得、鮪は降った。", "participants": [{"role": "説かれた者", "name": "鮪", "person": "zhu-wei", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cenpeng-p10", "cenpeng-p11", "cenpeng-p12", "cenpeng-p13", "cenpeng-p14"], "links": [{"to": "cenpeng-e05", "kind": "経路"}]},
+  {"id": "cenpeng-e05", "person": "cen-peng", "kind": "戦功", "office": "征南大將軍", "layer": "本文", "summary": "征南大將軍として鄧奉を小長安に破り、功臣だからと赦そうとする帝を諫めて斬らせた。", "participants": [{"role": "殺された者", "name": "奉", "person": "deng-feng-xy", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "諫められた者", "name": "帝"}], "evidence": ["cenpeng-p15", "cenpeng-p16", "cenpeng-p17"], "links": [{"to": "cenpeng-e06", "kind": "経路"}]},
+  {"id": "cenpeng-e06", "person": "cen-peng", "kind": "戦功", "layer": "本文", "summary": "秦豐を黎丘に囲んで三年、斬首九万余。田戎を夷陵から蜀へ逐い、江南諸郡に書を送って貢献させた。", "participants": [{"role": "敗れた者", "name": "秦豐"}], "evidence": ["cenpeng-p18", "cenpeng-p19", "cenpeng-p20"], "links": [{"to": "cenpeng-e07", "kind": "作用"}]},
+  {"id": "cenpeng-e07", "person": "cen-peng", "kind": "書", "date_original": "八年", "date_reading": {"era": "建武", "year": 8, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "八年、光武から「両城が下ればすぐ蜀を撃て。人は足るを知らないのに苦しむ。隴を平らげてまた蜀を望む。兵を発するたび頭も鬚も白くなる」との書を受けた。", "participants": [{"role": "書の送り手", "name": "帝"}], "evidence": ["cenpeng-p21"], "links": [{"to": "cenpeng-e08", "kind": "経路"}]},
+  {"id": "cenpeng-e08", "person": "cen-peng", "kind": "戦功", "date_original": "十一年春", "date_reading": {"era": "建武", "year": 11, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "十一年春、荊門の浮橋を、逆流を直上する船で焼いて破り、江關に入った。牛酒を受けず、百姓は争って門を開いた。", "participants": [{"role": "部将", "name": "魯竒"}, {"role": "敗れた者", "name": "任滿"}], "evidence": ["cenpeng-p22", "cenpeng-p23", "cenpeng-p24", "cenpeng-p25"], "links": [{"to": "cenpeng-e09", "kind": "経路"}]},
+  {"id": "cenpeng-e09", "person": "cen-peng", "kind": "死", "layer": "本文", "summary": "江を遡って夜昼二千余里を行き、武陽を抜き成都に迫った。述は杖で地を撃ち「何という神だ」と言った。営の地名の彭亡を悪んだが日が暮れ、偽って降った刺客に夜殺された。蜀人は廟を立てた。", "participants": [{"role": "殺した者", "name": "述", "person": "gongsun-shu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cenpeng-p26", "cenpeng-p27", "cenpeng-p28"]}
+ ],
+ "notes": [
+  {"id": "cenpeng-q01", "kind": "考察", "person": "cen-peng", "persons": ["guangwu-di"], "title": "「得隴望蜀」の元の形", "detail": "四字の成語は貪りを言うが、もとは光武が自らを笑い、発兵のたび髪が白くなると将に漏らした書だった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["cenpeng-e07"], "evidence": ["cenpeng-p29"]}
+ ],
+ "surveys": [
+  {"person": "cen-peng", "topic": "孝廉", "status": "記載なし", "note": "岑彭傳を、玄孫の熙まで読んだ。王莽の本縣長。孝廉の記事は無い。"}
+ ]
+}

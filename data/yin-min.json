@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "尹敏傳"},
+ "passages": [
+  {"id": "yinmin-p01", "layer": "本文", "quote": "尹敏字㓜季南陽堵陽人也少為諸生初習歐陽尚書後受古文兼善毛詩榖梁左氏春秋"},
+  {"id": "yinmin-p02", "layer": "本文", "quote": "建武二年上疏陳洪範消災之術時世祖方草創天下未遑其事命敏待詔公車拜郎中辟大司空府"},
+  {"id": "yinmin-p03", "layer": "本文", "quote": "帝以敏博通經記令校圖讖使蠲去崔發所為王莽著録次比敏對曰讖書非聖人所作其中多近鄙别字頗類世俗之辭恐疑誤後生帝不納"},
+  {"id": "yinmin-p04", "layer": "本文", "quote": "敏因其闕文增之曰君無口為漢輔帝見而怪之召敏問其故敏對曰臣見前人增損圖書敢不自量竊幸萬一帝深非之雖竟不罪而亦以此沈滯"},
+  {"id": "yinmin-p05", "layer": "本文", "quote": "與班彪親善每相遇輒日旰忘食夜分不寢自以為鍾期伯牙莊周𠅤施之相得也"},
+  {"id": "yinmin-p06", "layer": "本文", "quote": "後三遷長陵令永平五年詔書捕男子周慮慮素有名稱而善於敏敏坐繫免官及出歎曰瘖聾之徒真世之有道者也"},
+  {"id": "yinmin-p07", "layer": "本文", "quote": "十一年除郎中遷諫議大夫卒於家"},
+  {"id": "yinmin-p08", "layer": "本文", "quote": "讖書非聖人所作"},
+  {"id": "yinmin-p09", "layer": "本文", "quote": "君無口為漢輔"}
+ ],
+ "events": [
+  {"id": "yinmin-e01", "person": "yin-min", "kind": "学業", "layer": "本文", "summary": "字は幼季、南陽堵陽の人。歐陽尚書から古文に移り、毛詩・穀梁・左氏をよくした。", "evidence": ["yinmin-p01"]},
+  {"id": "yinmin-e02", "person": "yin-min", "kind": "上疏", "office": "郎中", "date_original": "建武二年", "layer": "本文", "summary": "建武二年、洪範の災を消す術を上疏したが、草創のさなかで顧みられず、公車に待詔して郎中となり、大司空府に辟された。", "evidence": ["yinmin-p02"], "links": [{"to": "yinmin-e03", "kind": "経路"}]},
+  {"id": "yinmin-e03", "person": "yin-min", "kind": "進言", "layer": "本文", "summary": "圖讖を校定し、王莽のために著した部分を除けと命じられ「讖書は聖人の作ではない。卑俗な字も多く、後生を誤らせる」と答えたが、納れられなかった。", "participants": [{"role": "納れなかった者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yinmin-p03"], "links": [{"to": "yinmin-e04", "kind": "作用"}]},
+  {"id": "yinmin-e04", "person": "yin-min", "kind": "逸話", "layer": "本文", "summary": "そこで欠けたところに「君無口為漢輔」（君に口を無くせば尹、漢の輔けとなる）と書き足した。怪しんだ帝に「前の人が図書を増減するのを見て、力を量らず万一を願いました」と答えた。罪はないが、沈滞した。", "participants": [{"role": "問うた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yinmin-p04"], "links": [{"to": "yinmin-e06", "kind": "経路"}]},
+  {"id": "yinmin-e05", "person": "yin-min", "kind": "交友", "layer": "本文", "summary": "班彪と親しく、会うたび日が傾いても食を忘れ、夜半まで寝なかった。", "participants": [{"role": "友", "name": "班彪", "person": "ban-biao"}], "evidence": ["yinmin-p05"]},
+  {"id": "yinmin-e06", "person": "yin-min", "kind": "免職", "office": "長陵令", "date_original": "永平五年", "layer": "本文", "summary": "長陵令のとき、永平五年、詔で捕えられた周慮と親しかったため繋がれて免じた。「口がきけず耳の聞こえない者こそ道ある者だ」と歎いた。", "participants": [{"role": "連坐のもと", "name": "周慮"}], "evidence": ["yinmin-p06"], "links": [{"to": "yinmin-e07", "kind": "経路"}]},
+  {"id": "yinmin-e07", "person": "yin-min", "kind": "任命", "office": "郎中・諫議大夫", "date_original": "十一年", "date_reading": {"era": "永平", "year": 11, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "十一年に郎中、諫議大夫となり、家で死んだ。", "evidence": ["yinmin-p07"]}
+ ],
+ "notes": [
+  {"id": "yinmin-q01", "kind": "考察", "person": "yin-min", "persons": ["guangwu-di", "huan-tan", "zheng-xing"], "title": "冗談の形をした諫め", "detail": "讖の文が作り物だと、自分で一行足して示した。桓譚や鄭興も圖讖を退けて光武帝に疎まれる。尹敏は罰は免れたが出世は止まった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["yinmin-e03", "yinmin-e04"], "evidence": ["yinmin-p08", "yinmin-p09"]}
+ ],
+ "surveys": [
+  {"person": "yin-min", "topic": "孝廉", "status": "記載なし", "note": "尹敏傳を終わりまで読んだ。待詔から郎中、大司空府の辟。孝廉の記事は無い。"}
+ ]
+}

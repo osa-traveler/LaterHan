@@ -1,0 +1,47 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 49, "juan_common": "19", "biography": "耿弇傳　（弟國國子秉秉弟夔國弟子恭）"},
+ "passages": [
+  {"id": "gengyan-p01", "layer": "本文", "quote": "耿弇字伯昭扶風茂陵人也"},
+  {"id": "gengyan-p02", "layer": "本文", "quote": "弇少好學習父業常見郡尉試騎士建旗鼓𨽻馳射由是好將帥之事及王莽敗更始立諸將略地者前後多擅威權輙改易守令況"},
+  {"id": "gengyan-p03", "layer": "本文", "quote": "時弇年二十一"},
+  {"id": "gengyan-p04", "layer": "本文", "quote": "弇按劒曰子輿弊賊卒為降虜耳"},
+  {"id": "gengyan-p05", "layer": "本文", "quote": "弇道聞光武在盧奴乃馳北上謁光武留署門下吏"},
+  {"id": "gengyan-p06", "layer": "本文", "quote": "發此兩郡控"},
+  {"id": "gengyan-p07", "layer": "本文", "quote": "官屬腹心皆不肯曰死尚南首奈何北行入囊中光武指弇曰是我北道主人也"},
+  {"id": "gengyan-p08", "layer": "本文", "quote": "凡二十二縣遂及光武於廣阿"},
+  {"id": "gengyan-p09", "layer": "本文", "quote": "弇入造牀下請間因説曰"},
+  {"id": "gengyan-p10", "layer": "本文", "quote": "天下至重不可令它姓得之"},
+  {"id": "gengyan-p11", "layer": "本文", "quote": "光武大説乃拜弇為大將軍與呉漢北發幽州十郡兵"},
+  {"id": "gengyan-p12", "layer": "本文", "quote": "自請北收上谷兵未發者定彭寵扵漁陽取張豐扵涿郡還收富平獲索東攻張歩以平齊地帝壮其意乃許之"},
+  {"id": "gengyan-p13", "layer": "本文", "quote": "故開圍一角令其衆得奔歸鍾城"},
+  {"id": "gengyan-p14", "layer": "本文", "quote": "吾所以修攻具者欲誘致邑耳"},
+  {"id": "gengyan-p15", "layer": "本文", "quote": "攻臨淄半日拔之"},
+  {"id": "gengyan-p16", "layer": "本文", "quote": "歩陳於東城下大破之飛矢中弇股以佩刀截之左右無知者"},
+  {"id": "gengyan-p17", "layer": "本文", "quote": "乗輿且到臣子當擊牛釃酒以待百官反欲以賊虜遺君父邪乃出兵大戰自旦及昏復大破之"},
+  {"id": "gengyan-p18", "layer": "本文", "quote": "帝謂弇曰昔韓信破歴下以開基今將軍攻祝阿以發迹"},
+  {"id": "gengyan-p19", "layer": "本文", "quote": "常以為落落難合有志者事竟成也"},
+  {"id": "gengyan-p20", "layer": "本文", "quote": "弇凡所平郡四十六屠城三百未嘗挫折"},
+  {"id": "gengyan-p21", "layer": "本文", "quote": "上大將軍印綬罷以列侯奉朝請"},
+  {"id": "gengyan-p22", "layer": "本文", "quote": "年五十六永平元年卒謚曰愍侯"},
+  {"id": "gengyan-p23", "layer": "本文", "quote": "三世為將道家所忌而耿氏累葉以功名自終"},
+  {"id": "gengyan-p24", "layer": "本文", "quote": "曹操誅耿氏唯援孫𢎪存焉"}
+ ],
+ "events": [
+  {"id": "gengyan-e01", "person": "geng-yan", "kind": "学業", "layer": "本文", "summary": "字は伯昭、扶風茂陵の人。父の況は老子を学んだ。郡尉が騎士を試し、旗と鼓で馳射させるのを見て将帥の事を好んだ。", "participants": [{"role": "父", "name": "況", "person": "geng-kuang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gengyan-p01", "gengyan-p02"], "links": [{"to": "gengyan-e02", "kind": "経路"}]},
+  {"id": "gengyan-e02", "person": "geng-yan", "kind": "帰属", "office": "門下吏", "layer": "本文", "summary": "二十一で更始への使いに出、王郎に附こうという従吏に剣を按じて反対し、北へ馳せて光武に謁した。", "participants": [{"role": "用いた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["gengyan-p03", "gengyan-p04", "gengyan-p05"], "links": [{"to": "gengyan-e03", "kind": "作用"}]},
+  {"id": "gengyan-e03", "person": "geng-yan", "kind": "進言", "layer": "本文", "summary": "薊で皆が南へ帰ろうとすると、漁陽と上谷の万騎を発せば邯鄲は慮るに足りないと説いた。腹心がみな拒むなか、光武は「これが我が北道の主人だ」と指した。二郡の兵で二十二縣を定めて合した。", "participants": [{"role": "評価者", "name": "光武", "person": "guangwu-di"}], "evidence": ["gengyan-p06", "gengyan-p07", "gengyan-p08"], "links": [{"to": "gengyan-e04", "kind": "経路"}]},
+  {"id": "gengyan-e04", "person": "geng-yan", "kind": "進言", "office": "大將軍", "layer": "本文", "summary": "兵を罷めよとの更始の使いに、臥している光武の牀の下で「天下は至って重い。他姓に得させてはならない」と説き、大將軍となって幽州の兵を発した。", "participants": [{"role": "説かれた者", "name": "光武", "person": "guangwu-di"}, {"role": "共同者", "name": "呉漢", "person": "wu-han"}], "evidence": ["gengyan-p09", "gengyan-p10", "gengyan-p11"], "links": [{"to": "gengyan-e05", "kind": "経路"}]},
+  {"id": "gengyan-e05", "person": "geng-yan", "kind": "進言", "office": "建威大將軍", "layer": "本文", "summary": "建威大將軍として春陵で、上谷の兵を収め、彭寵を定め、張步を攻めて齊を平らげたいと請い、壮とされた。", "participants": [{"role": "救済者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gengyan-p12"], "links": [{"to": "gengyan-e06", "kind": "経路"}]},
+  {"id": "gengyan-e06", "person": "geng-yan", "kind": "戦功", "date_original": "五年", "date_reading": {"era": "建武", "year": 5, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "張步の齊を攻めた。祝阿の囲みの一角を開けて逃がし、巨里を攻めると見せて費邑を誘い斬り、西安を攻めると告げて臨淄を半日で抜いた。", "participants": [{"role": "敗れた者", "name": "邑"}], "evidence": ["gengyan-p13", "gengyan-p14", "gengyan-p15"], "links": [{"to": "gengyan-e07", "kind": "経路"}]},
+  {"id": "gengyan-e07", "person": "geng-yan", "kind": "戦功", "layer": "本文", "summary": "股に矢が当たると佩刀で断ち、知る者は無かった。帝の援けを待てと言われ「牛を撃ち酒を醸して百官を待つべきで、賊を君父に遺せようか」と出て大破した。", "participants": [{"role": "敗れた者", "name": "歩", "person": "zhang-bu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gengyan-p16", "gengyan-p17"], "links": [{"to": "gengyan-e08", "kind": "作用"}]},
+  {"id": "gengyan-e08", "person": "geng-yan", "kind": "評価", "layer": "本文", "summary": "帝は臨淄で「韓信は歴下を破って基を開いた。将軍は祝阿で跡を発した。前に南陽でこの大策を建てたとき、落落として合い難いと思ったが、志ある者は事ついに成る」と言った。", "participants": [{"role": "評価者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gengyan-p18", "gengyan-p19"], "links": [{"to": "gengyan-e09", "kind": "経路"}]},
+  {"id": "gengyan-e09", "person": "geng-yan", "kind": "辞任", "date_original": "十三年", "date_reading": {"era": "建武", "year": 13, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "平らげた郡は四十六、屠った城は三百、一度も挫けなかった。十三年に大將軍の印綬を上った。永平元年、五十六で死んだ。", "evidence": ["gengyan-p20", "gengyan-p21", "gengyan-p22"]}
+ ],
+ "notes": [
+  {"id": "gengyan-q01", "kind": "考察", "person": "geng-yan", "persons": ["geng-bao", "cao-cao", "liang-ji"], "title": "三世の将の家", "detail": "論は「三世将たるは道家の忌むところ」なのに耿氏は累葉功名で終えたと書く。だが伝の末には、寶が閻氏に、紀が曹操に、一族が梁冀に殺されたことも並ぶ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["gengyan-e08"], "evidence": ["gengyan-p23", "gengyan-p24"]}
+ ],
+ "surveys": [
+  {"person": "geng-yan", "topic": "孝廉", "status": "記載なし", "note": "耿弇傳を終わりまで読んだ。上谷から光武のもとへ。孝廉の記事は無い。"}
+ ]
+}

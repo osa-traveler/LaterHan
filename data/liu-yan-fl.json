@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 72, "juan_common": "42", "biography": "阜陵質王延傳"},
+ "passages": [
+  {"id": "liuyanfl-p01", "layer": "本文", "quote": "延性驕奢而遇下嚴烈"},
+  {"id": "liuyanfl-p02", "layer": "本文", "quote": "光弇被殺辭所連及死徙者甚衆有司奏請誅延𩔰宗以延罪薄於楚王英故特加㤙徙為阜陵王食二縣"},
+  {"id": "liuyanfl-p03", "layer": "本文", "quote": "建初中復有告延與子男魴造逆謀者有司奏請檻車徵詣廷尉詔獄肅宗"},
+  {"id": "liuyanfl-p04", "layer": "本文", "quote": "今貶爵為阜陵侯食一縣"},
+  {"id": "liuyanfl-p05", "layer": "本文", "quote": "朕惻然傷心不忍致王于理"},
+  {"id": "liuyanfl-p06", "layer": "本文", "quote": "侯志意衰落形體非故瞻省懐感以喜以悲今復侯為阜陵王"},
+  {"id": "liuyanfl-p07", "layer": "本文", "quote": "立五十一年薨子殤王冲嗣永元二年下詔盡削除前班下延事冲立二年薨無嗣和帝"}
+ ],
+ "events": [
+  {"id": "liuyanfl-e01", "person": "liu-yan-fl", "kind": "事件", "date_original": "永平中", "layer": "本文", "summary": "驕奢で下に厳しかった。永平中、姬の兄の謝弇と駙馬都尉の韓光を招いて図讖を作り祝詛したと告げられ、二人は殺され、延は楚王英より罪が軽いとして阜陵王に徙された。", "participants": [{"role": "相手", "name": "𩔰宗", "person": "ming-di"}, {"role": "相手", "name": "楚王英", "person": "liu-ying-chu"}, {"role": "殺された者", "name": "弇"}], "evidence": ["liuyanfl-p01", "liuyanfl-p02"], "links": [{"to": "liuyanfl-e02", "kind": "経路"}]},
+  {"id": "liuyanfl-e02", "person": "liu-yan-fl", "kind": "処罰", "date_original": "建初中", "layer": "本文", "summary": "建初中、子の魴と逆謀を造したと再び告げられ、肅宗は「朕は惻然として傷心する」と阜陵侯に貶し、監を置いた。", "participants": [{"role": "相手", "name": "肅宗", "person": "zhang-di"}], "evidence": ["liuyanfl-p03", "liuyanfl-p04", "liuyanfl-p05"]},
+  {"id": "liuyanfl-e03", "person": "liu-yan-fl", "kind": "赦免", "date_original": "章和元年", "date_reading": {"era": "章和", "year": 1, "certainty": "文脈", "reason": "前に出る「章和」の年の数えに続く。"}, "layer": "本文", "summary": "章和元年、壽春で会った帝は「志意は衰え、形体は昔でない」と憐れみ、王に復して五県とした。五十一年立って死んだ。", "participants": [{"role": "相手", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liuyanfl-p06", "liuyanfl-p07"], "links": [{"to": "liuyanfl-e02", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "liu-yan-fl", "topic": "孝廉", "status": "該当なし", "note": "阜陵質王延傳を、子孫まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

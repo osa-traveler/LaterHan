@@ -19,9 +19,9 @@
  ],
  "events": [
   {"id": "whn-e01", "person": "wang-huan", "kind": "行状", "layer": "本文", "summary": "字は稚子、廣漢郪の人。若いころは俠を好み荒い少年と交わったが、のち尚書と律令を学んだ。", "evidence": ["whn-p01"]},
-  {"id": "whn-e02", "person": "wang-huan", "kind": "地方属吏", "office": "功曹", "layer": "本文", "summary": "太守の陳寵の功曹となり、豪右を避けずに断じた。寵は和帝に、治めは王渙と鐔顯に任せたおかげだと答えた。", "participants": [{"role": "上官", "name": "陳寵", "person": "chen-chong"}, {"role": "同僚", "name": "鐔顯", "person": "tan-xian-lyl"}], "evidence": ["whn-p02", "whn-p03"]},
+  {"id": "whn-e02", "person": "wang-huan", "kind": "地方属吏", "office": "功曹", "layer": "本文", "summary": "太守の陳寵の功曹となり、豪右を避けずに断じた。寵は和帝に、治めは王渙と鐔顯に任せたおかげだと答えた。", "participants": [{"role": "上官", "name": "陳寵", "person": "chen-chong"}, {"role": "同僚", "name": "鐔顯", "person": "tan-xian-lyl"}], "evidence": ["whn-p02", "whn-p03"], "links": [{"to": "whn-e04", "kind": "作用"}]},
   {"id": "whn-e03", "person": "wang-huan", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "州が茂才に挙げた。", "evidence": ["whn-p04"], "links": [{"to": "whn-e04", "kind": "経路"}]},
-  {"id": "whn-e04", "person": "wang-huan", "kind": "任命", "office": "温令", "layer": "本文", "summary": "温令。姦猾を討ち、商人が道に露宿できた。牛を放す者は「稚子に預けた」と言った。", "evidence": ["whn-p05", "whn-p06"], "links": [{"to": "whn-e02", "kind": "作用"}]},
+  {"id": "whn-e04", "person": "wang-huan", "kind": "任命", "office": "温令", "layer": "本文", "summary": "温令。姦猾を討ち、商人が道に露宿できた。牛を放す者は「稚子に預けた」と言った。", "evidence": ["whn-p05", "whn-p06"]},
   {"id": "whn-e05", "person": "wang-huan", "kind": "免職", "office": "兗州刺史", "layer": "本文", "summary": "兗州刺史のとき、妖言を調べて實でなかったために罪を論じられた。", "evidence": ["whn-p07"]},
   {"id": "whn-e06", "person": "wang-huan", "kind": "任命", "office": "洛陽令", "date_original": "永元十五年", "layer": "本文", "summary": "永元十五年、洛陽令となった。長年決まらない訴えを裁き、神のような算と称された。", "evidence": ["whn-p08", "whn-p09"]},
   {"id": "whn-e07", "person": "wang-huan", "kind": "死", "date_original": "元興元年", "layer": "本文", "summary": "元興元年に病死した。柩が弘農を通ると、民が膳を並べた。「洛陽へ米を運ぶと卒に半ば掠められたが、王君が来てからそれが無い」と答えた。", "evidence": ["whn-p10", "whn-p11"], "links": [{"to": "whn-e06", "kind": "応答"}]},

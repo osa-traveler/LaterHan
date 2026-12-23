@@ -21,11 +21,11 @@
   {"id": "qln-p17", "layer": "本文", "quote": "考城令河内王渙政尚嚴猛"}
  ],
  "events": [
-  {"id": "qln-e01", "person": "qiu-lan", "kind": "地方属吏", "office": "蒲亭長", "layer": "本文", "summary": "字は季智、一名は香、陳留考城の人。鄉里に知られず、四十で縣に召されて蒲亭長となった。", "evidence": ["qln-p01"]},
-  {"id": "qln-e02", "person": "qiu-lan", "kind": "治績", "layer": "本文", "summary": "果樹・野菜・鶏・豚に決まりを設け、農が終わると子弟を学ばせ、喪を助けた。一年で大いに化した。", "evidence": ["qln-p02", "qln-p03"], "links": [{"to": "qln-e01", "kind": "作用"}]},
-  {"id": "qln-e03", "person": "qiu-lan", "kind": "逸話", "layer": "本文", "summary": "母が不孝を訴えた陳元を罰せず、母を諭して帰し、家に行って共に飲んで説いた。元は孝子となり、諺が生まれた。", "participants": [{"role": "対象", "name": "陳元", "person": "chen-yuan-kc"}], "evidence": ["qln-p04", "qln-p05", "qln-p06"]},
-  {"id": "qln-e04", "person": "qiu-lan", "kind": "問答", "office": "主簿", "layer": "本文", "summary": "考城令の王渙に主簿とされ、罰しないのは「鷹鸇の志」を欠くかと問われて「鷹鸇は鸞鳯に及ばない」と答えた。渙は一月の奉を与えて太學に送った。", "participants": [{"role": "問うた者", "name": "王渙", "person": "wang-huan-kc"}], "evidence": ["qln-p07", "qln-p08", "qln-p09", "qln-p10"], "links": [{"to": "qln-e03", "kind": "作用"}]},
-  {"id": "qln-e05", "person": "qiu-lan", "kind": "交友", "layer": "本文", "summary": "太學で隣の部屋の符融に、英雄が集う時になぜ引きこもるかと言われ「天子が太學を設けたのは、人に遊談させるためか」と去った。融は郭林宗と訪ね、林宗は牀を下りて拝した。", "evidence": ["qln-p11", "qln-p12", "qln-p13", "qln-p14"], "links": [{"to": "qln-e04", "kind": "作用"}]},
+  {"id": "qln-e01", "person": "qiu-lan", "kind": "地方属吏", "office": "蒲亭長", "layer": "本文", "summary": "字は季智、一名は香、陳留考城の人。鄉里に知られず、四十で縣に召されて蒲亭長となった。", "evidence": ["qln-p01"], "links": [{"to": "qln-e02", "kind": "作用"}]},
+  {"id": "qln-e02", "person": "qiu-lan", "kind": "治績", "layer": "本文", "summary": "果樹・野菜・鶏・豚に決まりを設け、農が終わると子弟を学ばせ、喪を助けた。一年で大いに化した。", "evidence": ["qln-p02", "qln-p03"]},
+  {"id": "qln-e03", "person": "qiu-lan", "kind": "逸話", "layer": "本文", "summary": "母が不孝を訴えた陳元を罰せず、母を諭して帰し、家に行って共に飲んで説いた。元は孝子となり、諺が生まれた。", "participants": [{"role": "対象", "name": "陳元", "person": "chen-yuan-kc"}], "evidence": ["qln-p04", "qln-p05", "qln-p06"], "links": [{"to": "qln-e04", "kind": "作用"}]},
+  {"id": "qln-e04", "person": "qiu-lan", "kind": "問答", "office": "主簿", "layer": "本文", "summary": "考城令の王渙に主簿とされ、罰しないのは「鷹鸇の志」を欠くかと問われて「鷹鸇は鸞鳯に及ばない」と答えた。渙は一月の奉を与えて太學に送った。", "participants": [{"role": "問うた者", "name": "王渙", "person": "wang-huan-kc"}], "evidence": ["qln-p07", "qln-p08", "qln-p09", "qln-p10"], "links": [{"to": "qln-e05", "kind": "作用"}]},
+  {"id": "qln-e05", "person": "qiu-lan", "kind": "交友", "layer": "本文", "summary": "太學で隣の部屋の符融に、英雄が集う時になぜ引きこもるかと言われ「天子が太學を設けたのは、人に遊談させるためか」と去った。融は郭林宗と訪ね、林宗は牀を下りて拝した。", "evidence": ["qln-p11", "qln-p12", "qln-p13", "qln-p14"]},
   {"id": "qln-e06", "person": "qiu-lan", "kind": "辞退", "layer": "本文", "summary": "帰ると州郡の請いに病と言って応じなかった。", "evidence": ["qln-p15"]},
   {"id": "qln-e07", "person": "qiu-lan", "kind": "徴召", "category": "方正", "layer": "本文", "count_status": "1件", "summary": "方正に徴されたが、病で死んだ。", "evidence": ["qln-p16"]}
  ],

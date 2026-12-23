@@ -14,8 +14,8 @@
  ],
  "events": [
   {"id": "wji-e01", "person": "wang-ji", "kind": "出自", "layer": "本文", "summary": "陳留浚儀の人。中常侍の王甫の養子。読書と名声を好んだが、性は残忍だった。", "evidence": ["wji-p01", "wji-p02"]},
-  {"id": "wji-e02", "person": "wang-ji", "kind": "任命", "office": "沛相", "layer": "本文", "summary": "父の権で、二十余で沛相となった。", "evidence": ["wji-p03"]},
-  {"id": "wji-e03", "person": "wang-ji", "kind": "暴虐", "layer": "本文", "summary": "子を産んで育てない者は父母を斬り、棘と土で埋めた。殺した者は車に磔にし、腐れば骨を繩でつないで郡を一巡させた。五年で万余人を殺した。", "evidence": ["wji-p04", "wji-p05", "wji-p06"], "links": [{"to": "wji-e02", "kind": "作用"}]},
+  {"id": "wji-e02", "person": "wang-ji", "kind": "任命", "office": "沛相", "layer": "本文", "summary": "父の権で、二十余で沛相となった。", "evidence": ["wji-p03"], "links": [{"to": "wji-e03", "kind": "作用"}]},
+  {"id": "wji-e03", "person": "wang-ji", "kind": "暴虐", "layer": "本文", "summary": "子を産んで育てない者は父母を斬り、棘と土で埋めた。殺した者は車に磔にし、腐れば骨を繩でつないで郡を一巡させた。五年で万余人を殺した。", "evidence": ["wji-p04", "wji-p05", "wji-p06"]},
   {"id": "wji-e04", "person": "wang-ji", "kind": "死", "layer": "本文", "summary": "陽球が王甫を奏すると、捕えられて洛陽の獄で死んだ。", "participants": [{"role": "弾劾した者", "name": "陽球", "person": "yang-qiu"}], "evidence": ["wji-p07"], "links": [{"to": "wji-e03", "kind": "応答"}]}
  ],
  "relations": [

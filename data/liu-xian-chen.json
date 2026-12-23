@@ -1,0 +1,16 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 80, "juan_common": "50", "biography": "陳敬王羡傳"},
+ "passages": [
+  {"id": "liuxianchen-p01", "layer": "本文", "quote": "有司奏遣羡與鉅鹿王恭樂成王黨俱就國肅宗性篤愛不忍與諸王乖離遂皆留京師"},
+  {"id": "liuxianchen-p02", "layer": "本文", "quote": "羡博渉經書有威嚴與諸儒講論於白虎殿七年帝以廣平在北多有邊費乃徙羡為西平王"},
+  {"id": "liuxianchen-p03", "layer": "本文", "quote": "遺詔徙封為陳王食淮陽郡其年就國立三十七年薨"}
+ ],
+ "events": [
+  {"id": "liuxianchen-e01", "person": "liu-xian-chen", "kind": "境遇", "date_original": "建初三年", "date_reading": {"era": "建初", "year": 3, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "建初三年、諸王を國に就かせる奏があったが、肅宗は離れるに忍びず京師に留めた。", "participants": [{"role": "相手", "name": "肅宗", "person": "zhang-di"}, {"role": "相手", "name": "黨", "person": "liu-dang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "恭", "person": "liu-gong-pc", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liuxianchen-p01"], "links": [{"to": "liuxianchen-e02", "kind": "経路"}]},
+  {"id": "liuxianchen-e02", "person": "liu-xian-chen", "kind": "学業", "date_original": "七年", "date_reading": {"era": "建初", "year": 7, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "経書に博く、威厳があり、白虎殿で諸儒と講論した。西平王を経て、遺詔で陳王となった。三十七年で死んだ。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["liuxianchen-p02", "liuxianchen-p03"]}
+ ],
+ "surveys": [
+  {"person": "liu-xian-chen", "topic": "孝廉", "status": "該当なし", "note": "陳敬王羡傳を、子孫まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

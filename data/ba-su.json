@@ -18,8 +18,8 @@
   {"id": "bsu-e02", "person": "ba-su", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に察せられた。", "evidence": ["bsu-p02"], "links": [{"to": "bsu-e03", "kind": "経路"}]},
   {"id": "bsu-e03", "person": "ba-su", "kind": "任命", "office": "慎令・貝丘長", "layer": "本文", "summary": "慎の令と貝丘の長を歴た。どちらも郡守がその人でないとして、病と称して去った。", "evidence": ["bsu-p02"]},
   {"id": "bsu-e04", "person": "ba-su", "kind": "辟召", "office": "議郎", "layer": "本文", "count_status": "1件", "summary": "公府に辟され、議郎に拝された。", "evidence": ["bsu-p03"]},
-  {"id": "bsu-e05", "person": "ba-su", "kind": "事件", "layer": "本文", "summary": "竇武・陳蕃らと宦官を誅そうと謀り、武らが害されて、肅は禁錮された。", "participants": [{"role": "共同者", "name": "竇武", "person": "dou-wu"}, {"role": "共同者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["bsu-p04"]},
-  {"id": "bsu-e06", "person": "ba-su", "kind": "処罰", "layer": "本文", "summary": "曹節が後に謀を知り、捕えさせた。", "participants": [{"role": "捕えさせた者", "name": "曹節", "person": "cao-jie"}], "evidence": ["bsu-p05"], "links": [{"to": "bsu-e05", "kind": "作用"}]},
+  {"id": "bsu-e05", "person": "ba-su", "kind": "事件", "layer": "本文", "summary": "竇武・陳蕃らと宦官を誅そうと謀り、武らが害されて、肅は禁錮された。", "participants": [{"role": "共同者", "name": "竇武", "person": "dou-wu"}, {"role": "共同者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["bsu-p04"], "links": [{"to": "bsu-e06", "kind": "作用"}]},
+  {"id": "bsu-e06", "person": "ba-su", "kind": "処罰", "layer": "本文", "summary": "曹節が後に謀を知り、捕えさせた。", "participants": [{"role": "捕えさせた者", "name": "曹節", "person": "cao-jie"}], "evidence": ["bsu-p05"]},
   {"id": "bsu-e07", "person": "ba-su", "kind": "謝絶", "layer": "本文", "summary": "自ら縣に行くと、令は印綬を解いて共に去ろうとした。肅は「臣たる者、謀あれば隠さず、罪あれば刑を逃れず」と断り、害された。", "evidence": ["bsu-p06"], "links": [{"to": "bsu-e06", "kind": "応答"}]},
   {"id": "bsu-e08", "person": "ba-su", "kind": "顕彰", "layer": "本文", "summary": "刺史の賈琮が石を刊し、銘を立てた。", "participants": [{"role": "評価者", "name": "賈琮", "person": "jia-cong"}], "evidence": ["bsu-p07"], "links": [{"to": "bsu-e07", "kind": "応答"}]}
  ],

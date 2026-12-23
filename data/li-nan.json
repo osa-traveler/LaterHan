@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112上", "juan_common": "82上", "biography": "李南傳"},
+ "passages": [
+  {"id": "linan-p01", "layer": "本文", "quote": "李南字孝山丹陽句容人也少篤學明於風角和帝永元中太守馬棱坐盜賊事被徴"},
+  {"id": "linan-p02", "layer": "本文", "quote": "明日中時應有吉問故來稱慶"},
+  {"id": "linan-p03", "layer": "本文", "quote": "乃有驛使齎詔書原停棱事"},
+  {"id": "linan-p04", "layer": "本文", "quote": "後舉有道辟公府病不行終於家"},
+  {"id": "linan-p05", "layer": "本文", "quote": "南女亦曉家術為由拳縣人妻"},
+  {"id": "linan-p06", "layer": "本文", "quote": "此禍為婦女主爨者妾將亡之應因著其亡日乃聼還家如期病卒"}
+ ],
+ "events": [
+  {"id": "linan-e01", "person": "li-nan", "kind": "逸話", "date_original": "永元中", "layer": "本文", "summary": "字は孝山、丹陽句容の人。永元中、罪に問われた太守の馬棱を祝い「明日の日中に吉報がある」と言った。使いは馬が足を挫いて遅れたが、停止の詔を持って来たと伝わる。", "participants": [{"role": "相手", "name": "馬棱", "person": "ma-leng"}], "evidence": ["linan-p01", "linan-p02", "linan-p03"], "links": [{"to": "linan-e02", "kind": "作用"}]},
+  {"id": "linan-e02", "person": "li-nan", "kind": "推薦", "category": "有道", "layer": "本文", "count_status": "1件", "summary": "有道に挙げられ、公府に辟されたが、病で行かなかった。", "evidence": ["linan-p04"]},
+  {"id": "linan-e03", "person": "li-nan", "kind": "逸話", "layer": "本文", "summary": "女も術に明るく、嫁ぎ先で竈と井を吹く暴風に遭うと、自分が死ぬ験だと姑に暇を乞い、言った日に病で死んだと伝わる。", "evidence": ["linan-p05", "linan-p06"]}
+ ],
+ "surveys": [
+  {"person": "li-nan", "topic": "孝廉", "status": "記載なし", "note": "李南傳を終わりまで読んだ。有道の挙。孝廉の記事は無い。"}
+ ]
+}

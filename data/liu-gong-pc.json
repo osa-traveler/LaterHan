@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 80, "juan_common": "50", "biography": "彭城靖王恭傳"},
+ "passages": [
+  {"id": "liugongpc-p01", "layer": "本文", "quote": "肅宗崩遺詔徙封彭城王食楚郡其年就國恭敦厚威重舉動有節度吏人敬愛之"},
+  {"id": "liugongpc-a01", "layer": "本文", "juan": 80, "juan_common": "50", "biography": "下邳恵王衍傳", "quote": "和帝憐之使彭城靖王恭至下邳正其嫡庶立子成為太子"},
+  {"id": "liugongpc-p02", "layer": "本文", "quote": "恭以事怒子酺酺自殺國相趙牧以状上因誣奏恭祠祀惡言大逆不道"},
+  {"id": "liugongpc-p03", "layer": "本文", "quote": "朝廷以其素著行義令考實無徵牧坐下獄"},
+  {"id": "liugongpc-p04", "layer": "本文", "quote": "恭立四十六年薨子考王道嗣"}
+ ],
+ "events": [
+  {"id": "liugongpc-e01", "person": "liu-gong-pc", "kind": "行状", "layer": "本文", "summary": "靈壽王、鉅鹿王、江陵王、六安王を経て彭城王。敦厚威重で挙動に節度があり、吏人に敬愛された。", "evidence": ["liugongpc-p01"], "links": [{"to": "liugongpc-e02", "kind": "作用"}]},
+  {"id": "liugongpc-e02", "person": "liu-gong-pc", "kind": "使者", "layer": "本文", "summary": "下邳王衍の跡を姬らの子が争って告げ合うと、和帝は恭を遣り、嫡庶を正して子の成を太子に立てさせた。", "participants": [{"role": "遣わした者", "name": "和帝", "person": "he-di"}, {"role": "対象", "name": "下邳", "person": "liu-yan-xp"}], "evidence": ["liugongpc-a01"], "links": [{"to": "liugongpc-e03", "kind": "経路"}]},
+  {"id": "liugongpc-e03", "person": "liu-gong-pc", "kind": "誣告", "date_original": "元初三年", "date_reading": {"era": "元初", "year": 3, "certainty": "文脈", "reason": "前に出る「元初」の年の数えに続く。"}, "layer": "本文", "summary": "事で子の酺を怒り、酺が自殺した。國相の趙牧が大逆と誣奏し、恭は上書して訴え、朝廷は義行を知って考させ、証が無く牧が獄に下った。", "participants": [{"role": "誣告者", "name": "趙牧"}, {"role": "相手", "name": "酺"}], "evidence": ["liugongpc-p02", "liugongpc-p03"], "links": [{"to": "liugongpc-e04", "kind": "経路"}]},
+  {"id": "liugongpc-e04", "person": "liu-gong-pc", "kind": "死", "layer": "本文", "summary": "四十六年立って死んだ。", "evidence": ["liugongpc-p04"]}
+ ],
+ "surveys": [
+  {"person": "liu-gong-pc", "topic": "孝廉", "status": "該当なし", "note": "彭城靖王恭傳を、子孫まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

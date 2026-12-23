@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 69, "juan_common": "39", "biography": "劉平傳（王望王扶附）"},
+ "passages": [
+  {"id": "wangfuziyuan-p01", "layer": "本文", "quote": "王扶字子元掖人也少修節行客居琅邪不其縣所止聚落化其徳國相張宗謁請不應欲强致之遂杖策歸鄉里"},
+  {"id": "wangfuziyuan-p02", "layer": "本文", "quote": "太傅鄧禹辟不至後拜議郎㑹見恂恂似不能言然性沈正不可干以非義當世髙之永平中臨邑侯劉復著漢徳頌盛稱扶為名臣"}
+ ],
+ "events": [
+  {"id": "wangfuziyuan-e01", "person": "wang-fu-ziyuan", "kind": "謝絶", "layer": "本文", "summary": "字は子元。不其縣に客居し、住む所は徳に化した。國相の張宗の請いにも応じず、強いられると杖を策いて帰郷した。", "participants": [{"role": "相手", "name": "張宗", "person": "zhang-zong"}], "evidence": ["wangfuziyuan-p01"], "links": [{"to": "wangfuziyuan-e02", "kind": "経路"}]},
+  {"id": "wangfuziyuan-e02", "person": "wang-fu-ziyuan", "kind": "推薦", "office": "議郎", "date_original": "永平中", "layer": "本文", "count_status": "1件", "summary": "鄧禹の辟に至らず、のち議郎。恂恂として言えないようで、性は沈正だった。劉復の頌に名臣と称された。", "participants": [{"role": "辟した者", "name": "鄧禹", "person": "deng-yu"}, {"role": "評価者", "name": "劉復", "person": "liu-fu-lyh"}], "evidence": ["wangfuziyuan-p02"]}
+ ],
+ "surveys": [
+  {"person": "wang-fu-ziyuan", "topic": "孝廉", "status": "記載なし", "note": "劉平傳の附の王扶の記事を終わりまで読んだ。鄧禹の辟、鍾離意の薦め。孝廉の記事は無い。"}
+ ]
+}

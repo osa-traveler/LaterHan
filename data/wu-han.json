@@ -1,0 +1,55 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 48, "juan_common": "18", "biography": "呉漢傳"},
+ "passages": [
+  {"id": "wuhan-p01", "layer": "本文", "quote": "呉漢字子顔南陽宛人也家貧給事縣為亭長王莽末以賔客犯法乃亡命至漁陽資用乏以販馬自業往来燕薊間所至皆交結豪傑"},
+  {"id": "wuhan-p02", "layer": "本文", "quote": "或謂鴻曰呉子顔竒士也可與計事鴻召見漢甚恱之遂承制拜爲安樂令"},
+  {"id": "wuhan-p03", "layer": "本文", "quote": "詐為光武書移檄漁陽使生齎以詣寵"},
+  {"id": "wuhan-p04", "layer": "本文", "quote": "遣漢將兵與上谷諸將幷軍而南"},
+  {"id": "wuhan-p05", "layer": "本文", "quote": "及光武於廣阿拜漢為偏將軍"},
+  {"id": "wuhan-p06", "layer": "本文", "quote": "漢為人質厚少文造次不䏻以辭自達"},
+  {"id": "wuhan-p07", "layer": "本文", "quote": "禹曰間數與呉漢言其人勇鷙有智謀諸將鮮能及者即拜漢大將軍"},
+  {"id": "wuhan-p08", "layer": "本文", "quote": "漢乃將二十騎先馳至無終"},
+  {"id": "wuhan-p09", "layer": "本文", "quote": "漢即撝兵騎收曾斬之而奪其軍"},
+  {"id": "wuhan-p10", "layer": "本文", "quote": "光武因躬在外乃使漢與岑彭襲其城"},
+  {"id": "wuhan-p11", "layer": "本文", "quote": "漢伏兵收之手擊殺躬其衆悉降"},
+  {"id": "wuhan-p12", "layer": "本文", "quote": "光武即位拜為大司馬"},
+  {"id": "wuhan-p13", "layer": "本文", "quote": "定封漢為廣平侯"},
+  {"id": "wuhan-p14", "layer": "本文", "quote": "墮馬傷膝還營"},
+  {"id": "wuhan-p15", "layer": "本文", "quote": "漢乃勃然裹創而起椎牛饗士"},
+  {"id": "wuhan-p16", "layer": "本文", "quote": "今日封侯之秋諸君勉之"},
+  {"id": "wuhan-p17", "layer": "本文", "quote": "建軍大潰"},
+  {"id": "wuhan-p18", "layer": "本文", "quote": "鬲縣五姓共逐守長據城而反"},
+  {"id": "wuhan-p19", "layer": "本文", "quote": "使鬲反者皆守長罪也敢輕冐進兵者斬"},
+  {"id": "wuhan-p20", "layer": "本文", "quote": "不戰而下城非衆所及也"},
+  {"id": "wuhan-p21", "layer": "本文", "quote": "帝聞大驚讓漢曰比勑公千條萬端何意臨事勃亂既輕敵深入又與尚别營"},
+  {"id": "wuhan-p22", "layer": "本文", "quote": "夜銜枚引兵與劉尚合軍"},
+  {"id": "wuhan-p23", "layer": "本文", "quote": "八戰八剋遂軍扵其郭中"},
+  {"id": "wuhan-p24", "layer": "本文", "quote": "髙午奔陳刺述殺之"},
+  {"id": "wuhan-p25", "layer": "本文", "quote": "帝時遣人觀大司馬何為還言方脩戰攻之具乃嘆曰呉公差彊人意隠若一敵國矣"},
+  {"id": "wuhan-p26", "layer": "本文", "quote": "軍師在外吏士不足何多買田宅乎遂盡以分與昆弟外家"},
+  {"id": "wuhan-p27", "layer": "本文", "quote": "車駕親臨問所欲言對曰臣愚無所知識唯願陛下慎無赦而已"},
+  {"id": "wuhan-p28", "layer": "本文", "quote": "謚曰忠侯"},
+  {"id": "wuhan-p29", "layer": "本文", "quote": "如大將軍霍光故事"},
+  {"id": "wuhan-p30", "layer": "本文", "quote": "使鬲反者皆守長罪也"}
+ ],
+ "events": [
+  {"id": "wuhan-e01", "person": "wu-han", "kind": "境遇", "office": "亭長", "layer": "本文", "summary": "字は子顔、南陽宛の人。貧しく縣の亭長となり、賓客の罪で漁陽に亡命し、馬を売って燕薊の豪傑と交わった。", "evidence": ["wuhan-p01"], "links": [{"to": "wuhan-e02", "kind": "経路"}]},
+  {"id": "wuhan-e02", "person": "wu-han", "kind": "任命", "office": "安樂令", "layer": "本文", "summary": "更始の使者の韓鴻に奇士と推され、安樂令となった。", "participants": [{"role": "任じた者", "name": "鴻"}], "evidence": ["wuhan-p02"], "links": [{"to": "wuhan-e03", "kind": "経路"}]},
+  {"id": "wuhan-e03", "person": "wu-han", "kind": "事績", "office": "偏將軍", "layer": "本文", "summary": "彭寵の官属が王郎に附こうとすると、光武の書を偽作し、道で見た儒生に持たせて寵を説かせた。突騎を率いて南下し、廣阿で光武に会った。", "participants": [{"role": "説かれた者", "name": "寵", "person": "peng-chong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "用いた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["wuhan-p03", "wuhan-p04", "wuhan-p05"], "links": [{"to": "wuhan-e04", "kind": "経路"}]},
+  {"id": "wuhan-e04", "person": "wu-han", "kind": "推薦", "category": "薦", "office": "大將軍", "layer": "本文", "count_status": "1件", "summary": "質朴で辞に出せない人だった。鄧禹に「勇鷙で智謀がある」と薦められて大將軍となり、二十騎で無終へ馳せ、兵を渡さない幽州牧の苗曾を斬って北州の兵を奪った。", "participants": [{"role": "推薦者", "name": "禹", "person": "deng-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺された者", "name": "曾"}], "evidence": ["wuhan-p06", "wuhan-p07", "wuhan-p08", "wuhan-p09"], "links": [{"to": "wuhan-e05", "kind": "経路"}]},
+  {"id": "wuhan-e05", "person": "wu-han", "kind": "事件", "layer": "本文", "summary": "光武の命で鄴を襲い、辯士に陳康を説かせて門を開かせ、帰って来た謝躬を手ずから殺した。", "participants": [{"role": "殺された者", "name": "躬"}, {"role": "共同者", "name": "岑彭", "person": "cen-peng"}, {"role": "命じた者", "name": "光武"}], "evidence": ["wuhan-p10", "wuhan-p11"], "links": [{"to": "wuhan-e06", "kind": "経路"}]},
+  {"id": "wuhan-e06", "person": "wu-han", "kind": "任命", "office": "大司馬", "layer": "本文", "summary": "即位すると大司馬、廣平侯。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["wuhan-p12", "wuhan-p13"], "links": [{"to": "wuhan-e07", "kind": "経路"}]},
+  {"id": "wuhan-e07", "person": "wu-han", "kind": "戦功", "layer": "本文", "summary": "廣樂で馬から落ちて膝を傷めたが、創を裹んで起ち、牛を椎って士を饗し「今日は封侯の秋だ」と励まして大破した。", "participants": [{"role": "敗れた者", "name": "建"}], "evidence": ["wuhan-p14", "wuhan-p15", "wuhan-p16", "wuhan-p17"], "links": [{"to": "wuhan-e08", "kind": "経路"}]},
+  {"id": "wuhan-e08", "person": "wu-han", "kind": "治績", "layer": "本文", "summary": "鬲縣の五姓が守長を逐うと「背かせたのは守長の罪だ」と攻めさせず、守長を捕えて謝らせ、戦わずに降した。", "evidence": ["wuhan-p18", "wuhan-p19", "wuhan-p20"], "links": [{"to": "wuhan-e09", "kind": "経路"}]},
+  {"id": "wuhan-e09", "person": "wu-han", "kind": "戦功", "layer": "本文", "summary": "成都へ深入りして劉尚と二つに分かれ、帝に責められたとおり囲まれた。夜に枚を銜んで尚と合し、八戦八勝して述を刺し、蜀を滅ぼした。", "participants": [{"role": "敗れた者", "name": "述", "person": "gongsun-shu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "共同者", "name": "劉尚", "person": "liu-shang-ww"}, {"role": "責めた帝", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wuhan-p21", "wuhan-p22", "wuhan-p23", "wuhan-p24"], "links": [{"to": "wuhan-e10", "kind": "作用"}]},
+  {"id": "wuhan-e10", "person": "wu-han", "kind": "評価", "layer": "本文", "summary": "戦に利がなくても意気は変わらず器械を整えていた。帝は「吳公は人の意を強くする。隠として一敵国のようだ」と歎じた。", "participants": [{"role": "評価者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wuhan-p25"]},
+  {"id": "wuhan-e11", "person": "wu-han", "kind": "遺命", "date_original": "二十年", "date_reading": {"era": "建武", "year": 20, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "妻子が田宅を買うと「軍が外にあり吏士が足りないのに」と責めてみな分け与えた。二十年、死ぬとき言いたいことを問われ「無闇に赦すことのないよう願うだけです」と答えた。霍光の故事のように送られた。", "participants": [{"role": "問うた者", "name": "車駕", "person": "guangwu-di"}], "evidence": ["wuhan-p26", "wuhan-p27", "wuhan-p28", "wuhan-p29"], "links": [{"to": "wuhan-e10", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "wuhan-q01", "kind": "考察", "person": "wu-han", "persons": ["deng-feng-xy", "gongsun-shu"], "title": "二つの顔", "detail": "戦わずに鬲縣を降した人が、鄧奉の郷里の新野を掠めて背かせ、降った成都で一族を皆殺しにして焼いた。帝は後の二つを責めている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["wuhan-e08", "wuhan-e09"], "evidence": ["wuhan-p30"]}
+ ],
+ "surveys": [
+  {"person": "wu-han", "topic": "孝廉", "status": "記載なし", "note": "吳漢傳を終わりまで読んだ。縣の亭長から。孝廉の記事は無い。"}
+ ]
+}

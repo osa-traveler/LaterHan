@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 59, "juan_common": "29", "biography": "郅惲傳　（子夀）"},
+ "passages": [
+  {"id": "zhiyun-p01", "layer": "本文", "quote": "郅惲字君章汝南西平人也年十二失母居喪過禮及長理韓詩嚴氏春秋明天文厯數"},
+  {"id": "zhiyun-p02", "layer": "本文", "quote": "漢必再受命福歸有德"},
+  {"id": "zhiyun-p03", "layer": "本文", "quote": "令就臣位轉禍為福"},
+  {"id": "zhiyun-p04", "layer": "本文", "quote": "取之以天還之以天可謂知命矣"},
+  {"id": "zhiyun-p05", "layer": "本文", "quote": "莽大怒卽收繫詔獄劾以大逆猶以惲據經䜟難卽害之使黄門近臣脅惲令自告狂病恍惚不覺所言惲乃瞋目詈曰所陳皆天文聖意非狂人所能造遂繫須冬㑹赦得出"},
+  {"id": "zhiyun-p06", "layer": "本文", "quote": "願將軍親率士卒收傷葬死哭所殘𭧂以明非將軍本意也從之"},
+  {"id": "zhiyun-p07", "layer": "本文", "quote": "俊還京師而上論之惲耻以軍功取位遂辭歸鄉里"},
+  {"id": "zhiyun-p08", "layer": "本文", "quote": "惲即起將客遮仇人取其頭以示子張子張見而氣絶"},
+  {"id": "zhiyun-p09", "layer": "本文", "quote": "令跣而追惲不及遂自至獄令㧞刀自向以要惲"},
+  {"id": "zhiyun-p10", "layer": "本文", "quote": "司正舉觥以君之罪告謝於天按延資性貪邪外方内員朋黨搆姦"},
+  {"id": "zhiyun-p11", "layer": "本文", "quote": "明府以惡為善股肱以直從曲此旣無君又復無臣惲敢再拜奉觥歙色慙動不知所言門下掾鄭敬"},
+  {"id": "zhiyun-p12", "layer": "本文", "quote": "子從我為伊吕乎將為巢許乎而父老堯舜也敬"},
+  {"id": "zhiyun-p13", "layer": "本文", "quote": "惲於是告别而去"},
+  {"id": "zhiyun-p14", "layer": "本文", "quote": "郡舉孝㢘為上東城門𠉀帝嘗出獵車駕夜還惲拒關不開"},
+  {"id": "zhiyun-p15", "layer": "本文", "quote": "其如社禝宗廟何"},
+  {"id": "zhiyun-p16", "layer": "本文", "quote": "賜布百匹貶東中門𠉀"},
+  {"id": "zhiyun-p17", "layer": "本文", "quote": "授皇太子韓詩侍講殿中及郭皇后"},
+  {"id": "zhiyun-p18", "layer": "本文", "quote": "無令天下有議社稷而已"},
+  {"id": "zhiyun-p19", "layer": "本文", "quote": "太子宜因左右及諸皇子引愆退身奉養母氏"},
+  {"id": "zhiyun-p20", "layer": "本文", "quote": "太子從之帝竟聽許"},
+  {"id": "zhiyun-p21", "layer": "本文", "quote": "古初遭父喪未葬鄰人失火初匍匐柩上以身扞火火為之滅惲甄異之以為首舉後坐事左轉芒長又免歸避地教授著書八篇以病卒"},
+  {"id": "zhiyun-p22", "layer": "本文", "quote": "以為首舉"}
+ ],
+ "events": [
+  {"id": "zhiyun-e01", "person": "zhi-yun", "kind": "学業", "layer": "本文", "summary": "字は君章。十二で母を失う。韓詩と嚴氏春秋、天文暦数に明るく、星を見て漢の再興を言った。", "evidence": ["zhiyun-p01", "zhiyun-p02"], "links": [{"to": "zhiyun-e02", "kind": "作用"}]},
+  {"id": "zhiyun-e02", "person": "zhi-yun", "kind": "上書", "layer": "本文", "summary": "長安で王莽に「臣位に就き、天に取ったものは天に還せ」と上書し、大逆で繋がれた。狂病と言えと脅されても「狂人の造れることではない」と罵り、赦されて出た。", "participants": [{"role": "怒った者", "name": "莽", "person": "wang-mang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhiyun-p03", "zhiyun-p04", "zhiyun-p05"], "links": [{"to": "zhiyun-e03", "kind": "経路"}]},
+  {"id": "zhiyun-e03", "person": "zhi-yun", "kind": "進言", "office": "將兵長史", "date_original": "建武三年", "date_reading": {"era": "建武", "year": 3, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "積弩將軍の傅俊の長史として、尸を暴く掠奪を諫め、傷者を収め死者を葬らせて、向かう所みな下した。軍功で位を取るのを恥じて帰った。", "participants": [{"role": "説かれた者", "name": "俊", "person": "fu-jun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhiyun-p06", "zhiyun-p07"]},
+  {"id": "zhiyun-e04", "person": "zhi-yun", "kind": "行状", "layer": "本文", "summary": "病の友の董子張が仇を討てぬのを嘆くと、客を率いて仇の首を取って見せ、自ら獄に行った。令は刀を自分に向けて出させた。", "participants": [{"role": "友", "name": "子張"}], "evidence": ["zhiyun-p08", "zhiyun-p09"], "links": [{"to": "zhiyun-e05", "kind": "経路"}]},
+  {"id": "zhiyun-e05", "person": "zhi-yun", "kind": "進言", "office": "功曹", "layer": "本文", "summary": "太守の歐陽歙が十月の饗で督郵の繇延を顕彰すると、「延は貪邪。明府は悪を善とする」と罰杯を奉じて色を失わせた。鄭敬がとりなした。", "participants": [{"role": "諫められた者", "name": "歙", "person": "ouyang-xi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "鄭敬"}], "evidence": ["zhiyun-p10", "zhiyun-p11"], "links": [{"to": "zhiyun-e06", "kind": "経路"}]},
+  {"id": "zhiyun-e06", "person": "zhi-yun", "kind": "辞任", "layer": "本文", "summary": "鄭敬と弋陽の山に隠れて漁釣したが、「伊吕となるか巢許となるか」と問い、政に従う志で山を出た。", "participants": [{"role": "友", "name": "敬"}], "evidence": ["zhiyun-p12", "zhiyun-p13"], "links": [{"to": "zhiyun-e07", "kind": "経路"}]},
+  {"id": "zhiyun-e07", "person": "zhi-yun", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "江夏で教え、郡から孝廉に挙げられた。", "evidence": ["zhiyun-p14"], "links": [{"to": "zhiyun-e10", "kind": "経路"}]},
+  {"id": "zhiyun-e10", "person": "zhi-yun", "kind": "任命", "office": "上東城門候", "layer": "本文", "summary": "上東城門候。夜に狩から還る帝を「火の明りは遠い」と入れず、翌日「社稷宗廟をいかんせん」と上書して布百匹を賜り、入れた門の候が貶された。", "participants": [{"role": "諫められた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhiyun-p14", "zhiyun-p15", "zhiyun-p16"], "links": [{"to": "zhiyun-e08", "kind": "経路"}]},
+  {"id": "zhiyun-e08", "person": "zhi-yun", "kind": "進言", "layer": "本文", "summary": "皇太子に韓詩を授けた。郭后が廃されると帝に「天下に社稷を議させないでください」と言い、太子には退いて母を養えと説いた。太子は從い、帝は許した。", "participants": [{"role": "説かれた者", "name": "太子", "person": "liu-qiang"}, {"role": "相手", "name": "郭皇后", "person": "guo-huanghou"}, {"role": "説かれた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhiyun-p17", "zhiyun-p18", "zhiyun-p19", "zhiyun-p20"], "links": [{"to": "zhiyun-e09", "kind": "経路"}]},
+  {"id": "zhiyun-e09", "person": "zhi-yun", "kind": "治績", "office": "長沙太守・芒長", "layer": "本文", "summary": "長沙太守として、父の柩に伏して火を防いだ孝子の古初を首に挙げた。のち左転され、教授して書八篇を著した。", "participants": [{"role": "相手", "name": "古初"}], "evidence": ["zhiyun-p21"]}
+ ],
+ "notes": [
+  {"id": "zhiyun-q01", "kind": "考察", "person": "zhi-yun", "persons": ["ouyang-xi"], "title": "推薦する側と断る側", "detail": "太守に逆らって去ったのち、別の郡から孝廉に挙げられた。挙げる側に回ると、孝を身をもって示した古初を首に置いている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zhiyun-e07", "zhiyun-e05"], "evidence": ["zhiyun-p22"]}
+ ],
+ "surveys": [
+  {"person": "zhi-yun", "topic": "孝廉", "status": "記載あり", "note": "郅惲傳を、壽まで読んだ。「郡舉孝㢘為上東城門𠉀」。"}
+ ]
+}

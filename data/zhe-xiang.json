@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112上", "juan_common": "82上", "biography": "折像傳"},
+ "passages": [
+  {"id": "zhexiang-p01", "layer": "本文", "quote": "折像字伯式廣漢雒人也其先張江者封折侯曾孫國為鬰林太守徙廣漢因封氏焉國生像國有貲財二億家僮八百人"},
+  {"id": "zhexiang-p02", "layer": "本文", "quote": "像㓜有仁心不殺昆蟲不折萌芽能通京氏易好黄老言"},
+  {"id": "zhexiang-p03", "layer": "本文", "quote": "及國卒感多藏厚亡之義乃散金帛資産周施親疎"},
+  {"id": "zhexiang-p04", "layer": "本文", "quote": "我乃逃禍非避富也"},
+  {"id": "zhexiang-p05", "layer": "本文", "quote": "子又不才不仁而富謂之不幸牆隙而髙其崩必疾也"},
+  {"id": "zhexiang-p06", "layer": "本文", "quote": "自知亡日召賔客九族飲食辭訣忽然而終時年八十四家無餘資諸子衰劣如其言云"}
+ ],
+ "events": [
+  {"id": "zhexiang-e01", "person": "zhe-xiang", "kind": "出自", "layer": "本文", "summary": "字は伯式、廣漢雒の人。先祖の張江が折侯に封じられ、氏とした。父の國は資産二億、家僮八百人。", "participants": [{"role": "父", "name": "國"}], "evidence": ["zhexiang-p01"]},
+  {"id": "zhexiang-e02", "person": "zhe-xiang", "kind": "行状", "layer": "本文", "summary": "幼いときから虫も殺さず、芽も折らなかった。京氏易と黄老を好んだ。", "evidence": ["zhexiang-p02"]},
+  {"id": "zhexiang-e03", "person": "zhe-xiang", "kind": "逸話", "layer": "本文", "summary": "父が死ぬと資産を散じて施した。「私は禍を逃れるので、富を避けるのではない。子も不才。不仁で富むのは不幸だ。隙のある高い塀は速く崩れる」。", "evidence": ["zhexiang-p03", "zhexiang-p04", "zhexiang-p05"], "links": [{"to": "zhexiang-e01", "kind": "応答"}]},
+  {"id": "zhexiang-e04", "person": "zhe-xiang", "kind": "死", "layer": "本文", "summary": "死ぬ日を知って客と九族を集め、飲食して別れ、忽然と終わった。八十四。家に余りは無く、諸子は言葉どおり衰えた。", "evidence": ["zhexiang-p06"]}
+ ],
+ "surveys": [
+  {"person": "zhe-xiang", "topic": "孝廉", "status": "記載なし", "note": "折像傳を終わりまで読んだ。仕えた記事も孝廉の記事も無い。"}
+ ]
+}

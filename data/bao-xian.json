@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "包咸傳"},
+ "passages": [
+  {"id": "baoxian-p01", "layer": "本文", "quote": "包咸字子良㑹稽曲阿人也少為諸生受業長安師事博士右師細君習魯詩論語"},
+  {"id": "baoxian-p02", "layer": "本文", "quote": "王莽末去歸鄉里於東海界為赤眉賊所得遂見拘執十餘日咸晨夜誦經自若賊異而遣之"},
+  {"id": "baoxian-p03", "layer": "本文", "quote": "因住東海立精舍講授"},
+  {"id": "baoxian-p04", "layer": "本文", "quote": "太守黄讜署戸曹史欲召咸入授其子咸曰禮有來學而無徃敎讜遂遣子師之"},
+  {"id": "baoxian-p05", "layer": "本文", "quote": "舉孝亷除郎中"},
+  {"id": "baoxian-p06", "layer": "本文", "quote": "建武中入授皇太子論語又為其章句拜諫議大夫侍中右中郎將"},
+  {"id": "baoxian-p07", "layer": "本文", "quote": "永平五年遷大鴻臚每進見錫以几杖入屏不趨贊事不名經傳有疑輒遣小黄門就舍即問"},
+  {"id": "baoxian-p08", "layer": "本文", "quote": "顯宗以咸有師傅恩而素清苦常特賞賜珍玩束帛奉禄増於諸卿咸皆散與諸生之貧者"},
+  {"id": "baoxian-p09", "layer": "本文", "quote": "病篤帝親輦駕臨視八年年七十一卒於官"},
+  {"id": "baoxian-p10", "layer": "本文", "quote": "禮有來學而無徃敎"},
+  {"id": "baoxian-p11", "layer": "本文", "quote": "建武中入授皇太子論語"}
+ ],
+ "events": [
+  {"id": "baoxian-e01", "person": "bao-xian", "kind": "学業", "layer": "本文", "summary": "字は子良、㑹稽曲阿の人。長安で博士の右師細君に師事し、魯詩と論語を習った。", "evidence": ["baoxian-p01"]},
+  {"id": "baoxian-e02", "person": "bao-xian", "kind": "危難", "layer": "本文", "summary": "王莽の末に帰る途中、東海の界で赤眉に捕えられた。十余日、朝夕に経を誦して平然としていたので、賊が異として放した。", "evidence": ["baoxian-p02"], "links": [{"to": "baoxian-e03", "kind": "作用"}]},
+  {"id": "baoxian-e03", "person": "bao-xian", "kind": "教授", "layer": "本文", "summary": "そのまま東海に住み、精舍を立てて講じた。", "evidence": ["baoxian-p03"]},
+  {"id": "baoxian-e04", "person": "bao-xian", "kind": "謝絶", "office": "戸曹史", "layer": "本文", "summary": "太守の黄讜が、召し入れて子に授けさせようとすると「礼には来て学ぶことはあっても、往って教えることは無い」と断った。讜は子を遣わして師とした。", "participants": [{"role": "招いた者", "name": "黄讜"}], "evidence": ["baoxian-p04"], "links": [{"to": "baoxian-e05", "kind": "経路"}]},
+  {"id": "baoxian-e05", "person": "bao-xian", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["baoxian-p05"], "links": [{"to": "baoxian-e10", "kind": "経路"}]},
+  {"id": "baoxian-e10", "person": "bao-xian", "kind": "任命", "office": "郎中", "layer": "本文", "summary": "郎中に除された。", "evidence": ["baoxian-p05"], "links": [{"to": "baoxian-e06", "kind": "経路"}]},
+  {"id": "baoxian-e06", "person": "bao-xian", "kind": "任用", "office": "諫議大夫・侍中・右中郎將", "date_original": "建武中", "layer": "本文", "summary": "建武中、皇太子に論語を授け、章句を作った。", "participants": [{"role": "弟子", "name": "皇太子", "person": "ming-di"}], "evidence": ["baoxian-p06"], "links": [{"to": "baoxian-e07", "kind": "経路"}]},
+  {"id": "baoxian-e07", "person": "bao-xian", "kind": "任命", "office": "大鴻臚", "date_original": "永平五年", "layer": "本文", "summary": "永平五年、大鴻臚。進見には几と杖を賜り、名を呼ばれず、経の疑いは小黄門が家まで問いに来た。", "evidence": ["baoxian-p07"], "links": [{"to": "baoxian-e08", "kind": "作用"}]},
+  {"id": "baoxian-e08", "person": "bao-xian", "kind": "褒賞", "layer": "本文", "summary": "顯宗は師の恩と清貧を思って賞賜と奉禄を増したが、咸は貧しい諸生にみな分けた。", "participants": [{"role": "賜った者", "name": "顯宗", "person": "ming-di"}], "evidence": ["baoxian-p08"]},
+  {"id": "baoxian-e09", "person": "bao-xian", "kind": "死", "date_original": "八年", "date_reading": {"era": "永平", "year": 8, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "病が重いと、帝が自ら輦で見舞った。永平八年、七十一で在官のまま死んだ。", "evidence": ["baoxian-p09"]}
+ ],
+ "notes": [
+  {"id": "baoxian-q01", "kind": "考察", "person": "bao-xian", "persons": ["ming-di", "huan-rong"], "title": "「往きて教うることなし」", "detail": "太守に呼ばれて断った学者が、のちに宮中へ「入りて」皇太子に授けている。礼の筋を曲げたのか、皇太子は別とされたのか、伝は書かない。桓榮が太子の師として厚く遇されたのと並ぶ、明帝の師の扱いの例。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["baoxian-e04", "baoxian-e06"], "evidence": ["baoxian-p10", "baoxian-p11"]}
+ ],
+ "surveys": [
+  {"person": "bao-xian", "topic": "孝廉", "status": "記載あり", "note": "包咸傳を終わりまで読んだ。「舉孝亷除郎中」。"}
+ ]
+}

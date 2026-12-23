@@ -1,0 +1,16 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 114, "juan_common": "84", "biography": "盛道妻"},
+ "passages": [
+  {"id": "shengdaoqi-p01", "layer": "本文", "quote": "建安五年益部亂道聚衆起兵事敗夫妻執繫當死媛姜夜中告道曰法有常刑必無生望君可速濳逃建立門戸妾自留獄代君塞咎"},
+  {"id": "shengdaoqi-p02", "layer": "本文", "quote": "媛姜便解道桎梏為齎糧貨子翔時年五歲使道携持而走"},
+  {"id": "shengdaoqi-p03", "layer": "本文", "quote": "代道持夜應對不失度道已遠乃以實告吏應時見殺道父子會赦得歸道感其義終身不娶焉"}
+ ],
+ "events": [
+  {"id": "shengdaoqi-e01", "person": "sheng-dao-qi", "kind": "事件", "date_original": "建安五年", "layer": "本文", "summary": "建安五年、夫の道は起兵に敗れ、夫妻で死罪に繋がれた。夜「二人とも生きる望みは無い。速く逃れて門戸を立てて」と告げ、迷う夫の桎梏を解き、五歳の翔を連れさせた。", "participants": [{"role": "夫", "name": "道"}, {"role": "子", "name": "翔"}], "evidence": ["shengdaoqi-p01", "shengdaoqi-p02"], "links": [{"to": "shengdaoqi-e02", "kind": "作用"}]},
+  {"id": "shengdaoqi-e02", "person": "sheng-dao-qi", "kind": "死", "layer": "本文", "summary": "夫の代わりに夜の見回りに応え、遠く逃げたと量ってから実を吏に告げて殺された。父子は赦で帰り、道は身を終えるまで娶らなかった。", "evidence": ["shengdaoqi-p03"]}
+ ],
+ "surveys": [
+  {"person": "sheng-dao-qi", "topic": "孝廉", "status": "該当なし", "note": "盛道妻の伝を終わりまで読んだ。官の推薦の外にいる人。"}
+ ]
+}

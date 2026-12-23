@@ -1,0 +1,33 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 62, "juan_common": "32", "biography": "陰識傳　（弟興）"},
+ "passages": [
+  {"id": "yinxing-p01", "layer": "本文", "quote": "興字君陵光烈皇后母弟也為人有膂力建武二年為黄門侍郎守期門僕射典將武騎"},
+  {"id": "yinxing-p02", "layer": "本文", "quote": "常操持小盖障翳風雨躬履塗泥率先期門光武"},
+  {"id": "yinxing-p03", "layer": "本文", "quote": "與同郡張宗上谷鮮于裒不相好知其有用猶稱所長而逹之"},
+  {"id": "yinxing-p04", "layer": "本文", "quote": "以為華而少實但私之以財終不為言是以世稱其忠平"},
+  {"id": "yinxing-p05", "layer": "本文", "quote": "帝後召興欲封之置印綬於前興固讓"},
+  {"id": "yinxing-p06", "layer": "本文", "quote": "貴人不讀書記邪亢龍有悔夫外戚家苦不知謙退嫁女欲配侯王取婦眄睨公主愚心實不安也"},
+  {"id": "yinxing-p07", "layer": "本文", "quote": "帝風⟦SKchar:3392⟧疾甚後以興領侍中受顧命於雲臺廣室"},
+  {"id": "yinxing-p08", "layer": "本文", "quote": "欲以代呉漢為大司馬興叩頭流涕固讓"},
+  {"id": "yinxing-p09", "layer": "本文", "quote": "議郎席廣謁者陰嵩並經行明深踰於公卿"},
+  {"id": "yinxing-p10", "layer": "本文", "quote": "遂擢廣為光禄勲嵩為中郎將"},
+  {"id": "yinxing-p11", "layer": "本文", "quote": "輔導朕躬有周昌之直在家仁孝有曾閔之行"},
+  {"id": "yinxing-p12", "layer": "本文", "quote": "帝以慶義讓擢為黄門侍郎慶卒子琴嗣建初五年興夫人卒肅宗使五官中郎將持節即墓賜䇿追諡興曰翼侯"},
+  {"id": "yinxing-p13", "layer": "本文", "quote": "豐亦狷急永平二年遂殺主被誅父母當坐皆自殺"}
+ ],
+ "events": [
+  {"id": "yinxing-e01", "person": "yin-xing", "kind": "任命", "office": "黄門侍郎守期門僕射", "date_original": "建武二年", "date_reading": {"era": "建武", "year": 2, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "字は君陵。膂力があり、黄門侍郎・守期門僕射として武騎を率い、帝に小蓋を差しかけ、泥を踏んで先に進んだ。", "participants": [{"role": "仕えた相手", "name": "光武", "person": "guangwu-di"}, {"role": "相手", "name": "光烈皇后", "person": "yin-lihua"}], "evidence": ["yinxing-p01", "yinxing-p02"], "links": [{"to": "yinxing-e02", "kind": "作用"}, {"to": "yinxing-e03", "kind": "経路"}]},
+  {"id": "yinxing-e02", "person": "yin-xing", "kind": "人物評", "layer": "本文", "summary": "仲の悪い張宗らも長所を称えて推し、親しい友でも華に過ぎれば財を与えるだけで薦めなかった。忠平と称された。", "participants": [{"role": "相手", "name": "張宗", "person": "zhang-zong"}], "evidence": ["yinxing-p03", "yinxing-p04"]},
+  {"id": "yinxing-e03", "person": "yin-xing", "kind": "辞退", "office": "侍中", "layer": "本文", "summary": "侯の印綬を前に置かれて固辞し、貴人に「亢龍悔あり。外戚は謙退を知らないのに苦しむ」と言った。", "participants": [{"role": "相手", "name": "帝"}, {"role": "相手", "name": "貴人", "person": "yin-lihua"}], "evidence": ["yinxing-p05", "yinxing-p06"], "links": [{"to": "yinxing-e04", "kind": "経路"}]},
+  {"id": "yinxing-e04", "person": "yin-xing", "kind": "辞退", "office": "衛尉・領侍中", "date_original": "十九年", "date_reading": {"era": "建武", "year": 19, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "衞尉として太子を輔導し、帝の病に雲臺で顧命を受けた。呉漢に代わる大司馬も涙して固辞した。", "participants": [{"role": "前任", "name": "呉漢", "person": "wu-han"}, {"role": "相手", "name": "帝"}], "evidence": ["yinxing-p07", "yinxing-p08"], "links": [{"to": "yinxing-e05", "kind": "経路"}]},
+  {"id": "yinxing-e05", "person": "yin-xing", "kind": "人物の推薦", "date_original": "二十三年", "date_reading": {"era": "建武", "year": 23, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "三十九で死ぬとき、問われて席廣と陰嵩を公卿に越えると推した。仲の悪い從兄の嵩も含む。二人は光祿勲、中郎將に擢でられた。", "participants": [{"role": "相手", "name": "席廣"}, {"role": "相手", "name": "嵩"}], "evidence": ["yinxing-p09", "yinxing-p10"]},
+  {"id": "yinxing-e06", "person": "yin-xing", "kind": "顕彰", "layer": "本文", "summary": "顯宗は「周昌の直、曾閔の行い」と称えて子の慶を鮦陽侯に封じた。肅宗が翼侯と追諡した。", "participants": [{"role": "相手", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "肅宗", "person": "zhang-di"}], "evidence": ["yinxing-p11", "yinxing-p12"], "links": [{"to": "yinxing-e05", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "yinxing-q01", "kind": "考察", "person": "yin-xing", "persons": ["yin-jiu", "yin-shi", "yin-lihua"], "title": "陰氏の謙退", "detail": "識は増封を、興は侯と大司馬を断ち、陰氏は后が立っても権を握らなかった。いっぽう弟の就の子の豐は公主を殺し、就は自殺した。のちの和帝の陰后も巫蠱で廃される。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["yinxing-e03", "yinxing-e04"], "evidence": ["yinxing-p13"]}
+ ],
+ "surveys": [
+  {"person": "yin-xing", "topic": "孝廉", "status": "記載なし", "note": "陰識傳の附の陰興の記事を、陰子方の竈神の話まで読んだ。外戚。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 66, "juan_common": "36", "biography": "張霸傳　（子楷楷子陵陵弟𤣥）"},
+ "passages": [
+  {"id": "zhangba-p01", "layer": "本文", "quote": "張霸字伯饒蜀郡成都人也年數嵗而知孝讓"},
+  {"id": "zhangba-p02", "layer": "本文", "quote": "鄊人號為張曾子"},
+  {"id": "zhangba-p03", "layer": "本文", "quote": "我饒為之故字曰饒焉"},
+  {"id": "zhangba-p04", "layer": "本文", "quote": "就長水校尉樊儵受嚴氏公羊春秋"},
+  {"id": "zhangba-p05", "layer": "本文", "quote": "各市宅其傍以就學焉舉孝廉光禄主事"},
+  {"id": "zhangba-p06", "layer": "本文", "quote": "表用郡人處士顧奉公孫松等"},
+  {"id": "zhangba-p07", "layer": "本文", "quote": "習經者以千數道路但聞誦聲"},
+  {"id": "zhangba-p08", "layer": "本文", "quote": "棄我㦸捐我矛盗賊盡吏皆休"},
+  {"id": "zhangba-p09", "layer": "本文", "quote": "初霸以樊儵刪嚴氏春秋猶多繁辭乃減定為二十萬言更名張氏學"},
+  {"id": "zhangba-p10", "layer": "本文", "quote": "日中則移月滿則虧"},
+  {"id": "zhangba-p11", "layer": "本文", "quote": "鄧隲當朝貴盛聞霸名行欲與為交霸逡廵不答衆人笑其不識時務"},
+  {"id": "zhangba-p12", "layer": "本文", "quote": "今蜀道阻逺不宜歸塋可止此塟足蔵髪齒而已"},
+  {"id": "zhangba-p13", "layer": "本文", "quote": "人生一世但當畏敬於人若不善加已直為受之"},
+  {"id": "zhangba-p14", "layer": "本文", "quote": "中子楷楷字公超"}
+ ],
+ "events": [
+  {"id": "zhangba-e01", "person": "zhang-ba", "kind": "行状", "layer": "本文", "summary": "字は伯饒。数歳で孝譲を知り「張曾子」と号された。七歳で春秋に通じ、他の経も「我は饒かに為す」と言って字となった。", "evidence": ["zhangba-p01", "zhangba-p02", "zhangba-p03"], "links": [{"to": "zhangba-e02", "kind": "経路"}]},
+  {"id": "zhangba-e02", "person": "zhang-ba", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "樊儵に嚴氏公羊を受け、慕う諸生は隣に宅を買った。孝廉に挙げられた。", "participants": [{"role": "師", "name": "樊儵", "person": "fan-shu"}], "evidence": ["zhangba-p04", "zhangba-p05"], "links": [{"to": "zhangba-e07", "kind": "経路"}]},
+  {"id": "zhangba-e07", "person": "zhang-ba", "kind": "任命", "office": "光禄主事", "layer": "本文", "summary": "光祿主事となった。", "evidence": ["zhangba-p05"], "links": [{"to": "zhangba-e03", "kind": "経路"}, {"to": "zhangba-e04", "kind": "作用"}]},
+  {"id": "zhangba-e03", "person": "zhang-ba", "kind": "治績", "office": "㑹稽太守", "date_original": "永元中", "layer": "本文", "summary": "會稽太守として處士の顧奉・公孫松らを用い、誦声が道に満ちた。賊は信賞の書で帰し「戟を棄て矛を捐て、盗賊尽きて吏は皆休む」と謡われた。", "participants": [{"role": "相手", "name": "顧奉"}, {"role": "相手", "name": "公孫松"}], "evidence": ["zhangba-p06", "zhangba-p07", "zhangba-p08"], "links": [{"to": "zhangba-e05", "kind": "経路"}]},
+  {"id": "zhangba-e04", "person": "zhang-ba", "kind": "著作", "layer": "本文", "summary": "樊儵の刪った嚴氏春秋をさらに減らして二十万言とし、「張氏学」と名づけた。", "participants": [{"role": "師", "name": "樊儵", "person": "fan-shu"}], "evidence": ["zhangba-p09"]},
+  {"id": "zhangba-e05", "person": "zhang-ba", "kind": "辞任", "office": "侍中", "layer": "本文", "summary": "「日は中すれば移り、月は満つれば虧ける」と三年で去った。侍中のとき鄧隲の求める交わりに答えず、時務を識らないと笑われた。", "participants": [{"role": "相手", "name": "鄧隲", "person": "deng-zhi"}], "evidence": ["zhangba-p10", "zhangba-p11"], "links": [{"to": "zhangba-e06", "kind": "経路"}]},
+  {"id": "zhangba-e06", "person": "zhang-ba", "kind": "遺命", "layer": "本文", "summary": "七十で死に「人は畏れ敬うべきだ。善くない仕打ちは直ちに受けよ」と戒め、蜀へ帰さず河南の梁縣に葬らせた。", "evidence": ["zhangba-p12", "zhangba-p13"]}
+ ],
+ "relations": [
+  {"id": "zhangba-r01", "person": "zhang-ba", "kind": "子", "other": "zhang-kai", "layer": "本文", "note": "中子の楷。", "evidence": ["zhangba-p14"]}
+ ],
+ "surveys": [
+  {"person": "zhang-ba", "topic": "孝廉", "status": "記載あり", "note": "張霸傳を、張玄まで読んだ。「舉孝廉光禄主事」。"}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 85, "juan_common": "55", "biography": "平原懷王勝傳"},
+ "passages": [
+  {"id": "liushengpy-p01", "layer": "本文", "quote": "平原懷王勝和帝長子也不載母氏少有痼疾延平元年封立八年薨葬於京師無子鄧太后立樂安夷王寵子得為平原王奉勝後"},
+  {"id": "liushengpy-a01", "layer": "本文", "juan": 63, "juan_common": "33", "biography": "周章傳", "quote": "羣臣以勝疾非痼意咸歸之太后以前既不立恐後為怨乃立和帝兄清河孝王子祐是為安帝"}
+ ],
+ "events": [
+  {"id": "liushengpy-e01", "person": "liu-sheng-py", "kind": "封爵", "date_original": "延平元年", "date_reading": {"era": "延平", "year": 1, "certainty": "文脈", "reason": "前に出る「延平」の年の数えに続く。"}, "layer": "本文", "summary": "和帝の長子。幼くから痼疾があり、延平元年に平原王とされた。八年で死に、子が無く、鄧太后は得、翼に継がせた。", "participants": [{"role": "相手", "name": "鄧太后", "person": "deng-taihou"}], "evidence": ["liushengpy-p01"], "links": [{"to": "liushengpy-e02", "kind": "経路"}]},
+  {"id": "liushengpy-e02", "person": "liu-sheng-py", "kind": "事件", "layer": "本文", "summary": "殤帝が崩じ、群臣は痼疾でないとして勝に心を帰した。太后は後に怨まれるのを恐れて安帝を立て、周章は勝を立てようとして敗れた。", "participants": [{"role": "相手", "name": "安帝", "person": "an-di"}, {"role": "退けた者", "name": "太后", "person": "deng-taihou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liushengpy-a01"]}
+ ],
+ "surveys": [
+  {"person": "liu-sheng-py", "topic": "孝廉", "status": "該当なし", "note": "平原懷王勝傳を、論まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

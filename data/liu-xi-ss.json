@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 44, "juan_common": "14", "biography": "泗水王歙傳"},
+ "passages": [
+  {"id": "liuxiss-p01", "layer": "本文", "quote": "泗水王歙字經孫光武族兄也"},
+  {"id": "liuxiss-p02", "layer": "本文", "quote": "更始立歙從入關封為元氏王"},
+  {"id": "liuxiss-p03", "layer": "本文", "quote": "建武二年立歙為泗水王終為淄川王"},
+  {"id": "liuxiss-p04", "layer": "本文", "quote": "十年歙薨封小子燀為堂谿侯奉歙後終居䘮思慕哭泣二十餘日亦薨"},
+  {"id": "liuxiss-p05", "layer": "本文", "quote": "歙子終與光武少相親愛"}
+ ],
+ "events": [
+  {"id": "liuxiss-e01", "person": "liu-xi-ss", "kind": "封爵", "date_original": "建武二年", "layer": "本文", "summary": "字は經孫、光武の族兄。更始に元氏王、建武二年に泗水王とされた。", "participants": [{"role": "封じた者", "name": "光武", "person": "guangwu-di"}, {"role": "子", "name": "終", "person": "liu-zhong-zc", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liuxiss-p01", "liuxiss-p02", "liuxiss-p03"], "links": [{"to": "liuxiss-e02", "kind": "経路"}]},
+  {"id": "liuxiss-e02", "person": "liu-xi-ss", "kind": "死", "date_original": "十年", "date_reading": {"era": "建武", "year": 10, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "十年に薨じ、子の終は喪に居て思慕し、二十余日の哭泣で死んだ。", "participants": [{"role": "子", "name": "終", "person": "liu-zhong-zc", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liuxiss-p04"]}
+ ],
+ "relations": [
+  {"id": "liuxiss-r01", "person": "liu-xi-ss", "kind": "子", "other": "liu-zhong-zc", "layer": "本文", "note": "終が子。淄川王。", "evidence": ["liuxiss-p05"]}
+ ],
+ "surveys": [
+  {"person": "liu-xi-ss", "topic": "孝廉", "status": "該当なし", "note": "泗水王歙傳を、附の茂・匡・護まで読んだ。諸侯王。推薦の記事は無い。"}
+ ]
+}

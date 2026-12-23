@@ -26,8 +26,8 @@
   {"id": "xye-e05", "person": "xun-yue", "kind": "辟召", "office": "黄門侍郎", "layer": "本文", "count_status": "1件", "summary": "鎮東將軍の曹操の府に辟され、黄門侍郎に遷った。", "participants": [{"role": "辟した者", "name": "曹操", "person": "cao-cao"}], "evidence": ["xye-p05"]},
   {"id": "xye-e06", "person": "xun-yue", "kind": "教授", "office": "祕書監・侍中", "layer": "本文", "summary": "彧・孔融と禁中で侍講し、朝夕に論じた。秘書監、侍中。", "participants": [{"role": "ともに侍講した者", "name": "彧", "person": "xun-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "ともに侍講した者", "name": "孔融", "person": "kong-rong"}, {"role": "時の帝", "name": "獻帝", "person": "xian-di"}], "evidence": ["xye-p06"]},
   {"id": "xye-e07", "person": "xun-yue", "kind": "著作", "layer": "本文", "summary": "政が曹氏に移り、謀を用いるところが無く、『申鑒』五篇を作って奏した。偽・私・放・奢の四患を除き、五政を崇べと説く。", "evidence": ["xye-p07", "xye-p08"]},
-  {"id": "xye-e08", "person": "xun-yue", "kind": "進言", "layer": "本文", "summary": "史官を置いて、善も悪も士庶まで記すよう説いた。「得失は一朝、榮辱は千載」。", "evidence": ["xye-p09"]},
-  {"id": "xye-e09", "person": "xun-yue", "kind": "著作", "layer": "本文", "summary": "漢書の繁を厭う帝の命で、左氏の体によって『漢紀』三十篇を作った。辞は約で事は詳しい。", "evidence": ["xye-p10"], "links": [{"to": "xye-e08", "kind": "作用"}]},
+  {"id": "xye-e08", "person": "xun-yue", "kind": "進言", "layer": "本文", "summary": "史官を置いて、善も悪も士庶まで記すよう説いた。「得失は一朝、榮辱は千載」。", "evidence": ["xye-p09"], "links": [{"to": "xye-e09", "kind": "作用"}]},
+  {"id": "xye-e09", "person": "xun-yue", "kind": "著作", "layer": "本文", "summary": "漢書の繁を厭う帝の命で、左氏の体によって『漢紀』三十篇を作った。辞は約で事は詳しい。", "evidence": ["xye-p10"]},
   {"id": "xye-e10", "person": "xun-yue", "kind": "死", "date_original": "建安十四年", "layer": "本文", "summary": "六十二歳、建安十四年に死んだ。", "evidence": ["xye-p11"]}
  ],
  "relations": [

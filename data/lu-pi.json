@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 55, "juan_common": "25", "biography": "魯恭傳　（弟丕）"},
+ "passages": [
+  {"id": "lupi-p01", "layer": "本文", "quote": "丕字叔陵性沉深好學孳孳不倦遂杜絶交游不答𠉀問之禮士友常以此短之而丕欣然自得遂兼通五經以魯詩尚書教授為當世名儒"},
+  {"id": "lupi-p02", "layer": "本文", "quote": "建初元年肅宗詔舉賢良方正大司農劉寛舉丕時對䇿者百有餘人唯丕在高第除為議𭅺"},
+  {"id": "lupi-p03", "layer": "本文", "quote": "遷新野令視事朞年州課第一擢拜青州刺史務在表賢明慎刑罰"},
+  {"id": "lupi-p04", "layer": "本文", "quote": "七年坐事下獄司冦論"},
+  {"id": "lupi-p05", "layer": "本文", "quote": "元和元年徴再遷拜趙相門生就學者常百餘人關東號之曰五經復興魯叔陵"},
+  {"id": "lupi-p06", "layer": "本文", "quote": "趙王商嘗欲避疾便時移住學官丕止不聽"},
+  {"id": "lupi-p07", "layer": "本文", "quote": "學官傳五帝之道脩先王禮樂教化之處王欲廢塞以廣游讌事不可聽詔從丕言王以此憚之"},
+  {"id": "lupi-p08", "layer": "本文", "quote": "永元二年遷東郡太守丕在二郡為人脩通溉灌百姓殷富數薦逹幽隠名士明年拜陳留太守"},
+  {"id": "lupi-p09", "layer": "本文", "quote": "視事三朞後坐稟貧人不實徴司冦論"},
+  {"id": "lupi-p10", "layer": "本文", "quote": "十一年復徴再遷中散大夫時侍中賈逵薦丕道蓺深明宜見任用和帝因朝㑹召見諸儒丕與侍中賈逵尚書令黄香等相難數事帝善丕說罷朝特賜冠幘履韤衣一襲"},
+  {"id": "lupi-p11", "layer": "本文", "quote": "臣聞說經者傳先師之言非從己出不得相讓相讓則道不眀若規矩權衡之不可枉也難者必明其據說者務立其義浮華無用之言不陳於前"},
+  {"id": "lupi-p12", "layer": "本文", "quote": "永初二年詔公卿舉儒術篤學者大將軍鄧隲舉丕再遷復為侍中左中郎將再為三老五年年七十五卒於官"}
+ ],
+ "events": [
+  {"id": "lupi-e01", "person": "lu-pi", "kind": "学業", "layer": "本文", "summary": "字は叔陵。学を好んで倦まず、交わりを絶って見舞いの礼にも答えず、士友に短所とされても楽しんだ。五経を兼ね、魯詩と尚書を教えた。", "evidence": ["lupi-p01"]},
+  {"id": "lupi-e02", "person": "lu-pi", "kind": "推薦", "category": "賢良方正", "office": "議郎", "date_original": "建初元年", "layer": "本文", "count_status": "1件", "summary": "建初元年、賢良方正に挙げられた。対策した百余人のうち、丕だけが高第で議郎となった。", "note": "この劉寛は大司農で、靈帝の時の太尉の劉寛とは時代が違う。", "participants": [{"role": "推薦者", "name": "劉寛"}], "evidence": ["lupi-p02"], "links": [{"to": "lupi-e03", "kind": "経路"}]},
+  {"id": "lupi-e03", "person": "lu-pi", "kind": "任命", "office": "新野令・青州刺史", "layer": "本文", "summary": "新野令で一年、州の課が第一。青州刺史となり、賢者を表し刑罰を慎んだ。", "evidence": ["lupi-p03"], "links": [{"to": "lupi-e04", "kind": "経路"}]},
+  {"id": "lupi-e04", "person": "lu-pi", "kind": "処罰", "date_original": "七年", "date_reading": {"era": "建初", "year": 7, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "建初七年、事に坐して獄に下り、司冦の刑に論じられた。", "evidence": ["lupi-p04"], "links": [{"to": "lupi-e05", "kind": "経路"}]},
+  {"id": "lupi-e05", "person": "lu-pi", "kind": "任命", "office": "趙相", "date_original": "元和元年", "layer": "本文", "summary": "元和元年に徴され、趙相。門生は常に百余人、関東は「五經復興魯叔陵」と号した。", "evidence": ["lupi-p05"], "links": [{"to": "lupi-e06", "kind": "作用"}, {"to": "lupi-e07", "kind": "経路"}]},
+  {"id": "lupi-e06", "person": "lu-pi", "kind": "上言", "layer": "本文", "summary": "趙王の商が、病を避けて学官に移り住もうとすると、学官は五帝の道を伝え先王の礼楽を修める所だとして止め、詔も丕に従った。王は憚った。", "participants": [{"role": "相手", "name": "趙王商"}], "evidence": ["lupi-p06", "lupi-p07"]},
+  {"id": "lupi-e07", "person": "lu-pi", "kind": "任命", "office": "東郡太守・陳留太守", "date_original": "永元二年", "layer": "本文", "summary": "永元二年に東郡太守、翌年に陳留太守。灌漑を通じて百姓を富ませ、隠れた名士を薦めた。", "evidence": ["lupi-p08"], "links": [{"to": "lupi-e08", "kind": "経路"}]},
+  {"id": "lupi-e08", "person": "lu-pi", "kind": "処罰", "layer": "本文", "summary": "三年つとめ、貧しい人への給与が不実だったとして、司冦の刑に論じられた。", "evidence": ["lupi-p09"]},
+  {"id": "lupi-e09", "person": "lu-pi", "kind": "議", "office": "中散大夫", "date_original": "十一年", "date_reading": {"era": "永元", "year": 11, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "永元十一年に徴され、中散大夫となった。賈逵の薦めで用いられ、朝会で賈逵・黄香らと難じ合い、帝は丕の説を善しとして冠と衣を賜った。", "participants": [{"role": "推薦者", "name": "賈逵", "person": "jia-kui"}, {"role": "ともに議した者", "name": "黄香", "person": "huang-xiang-jx"}, {"role": "評価者", "name": "和帝", "person": "he-di"}], "evidence": ["lupi-p10"], "links": [{"to": "lupi-e08", "kind": "応答"}, {"to": "lupi-e11", "kind": "経路"}]},
+  {"id": "lupi-e10", "person": "lu-pi", "kind": "上疏", "layer": "本文", "summary": "「経を説く者は先師の言を伝えるので、譲ってはならない。難じる者は根拠を明らかにし、説く者は義を立てよ」と述べた。", "evidence": ["lupi-p11"], "links": [{"to": "lupi-e09", "kind": "応答"}]},
+  {"id": "lupi-e11", "person": "lu-pi", "kind": "推薦", "category": "儒術篤學", "office": "侍中・左中郎將", "date_original": "永初二年", "layer": "本文", "count_status": "1件", "summary": "永初二年、儒術篤学の詔に、大將軍の鄧隲が挙げ、侍中・左中郎將、再び三老となった。五年、七十五で在官で死んだ。", "participants": [{"role": "推薦者", "name": "鄧隲", "person": "deng-zhi"}], "evidence": ["lupi-p12"]}
+ ],
+ "surveys": [
+  {"person": "lu-pi", "topic": "孝廉", "status": "記載なし", "note": "魯恭傳の弟丕の附を終わりまで読んだ。賢良方正と儒術篤学。孝廉の記事は無い。"}
+ ]
+}

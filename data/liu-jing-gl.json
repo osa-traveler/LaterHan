@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 72, "juan_common": "42", "biography": "廣陵思王荆傳"},
+ "passages": [
+  {"id": "liujinggl-p01", "layer": "本文", "quote": "作飛書封以方底令蒼頭詐稱東海王彊舅大鴻臚郭況書與彊"},
+  {"id": "liujinggl-p02", "layer": "本文", "quote": "當為秋霜無為檻羊"},
+  {"id": "liujinggl-p03", "layer": "本文", "quote": "彊得書惶怖即執其使封書上之"},
+  {"id": "liujinggl-p04", "layer": "本文", "quote": "顯宗以荆母弟祕其事遣荆出止河南宫時西羌反荆不得志冀天下因羌驚動有變私迎能為星者與謀議帝聞之乃徙封荆廣陵王"},
+  {"id": "liujinggl-p05", "layer": "本文", "quote": "我貌類先帝先帝三十得天下我今亦三十可起兵未"},
+  {"id": "liujinggl-p06", "layer": "本文", "quote": "使巫祭祀祝詛有司舉奏請誅之荆自殺立二十九年死帝憐傷之賜諡曰思王"}
+ ],
+ "events": [
+  {"id": "liujinggl-e01", "person": "liu-jing-gl", "kind": "書", "layer": "本文", "summary": "光武の喪に、郭況の名を騙る飛書で東海王彊に「高祖は亭長、陛下は白水から興った。まして陛下の長子の王をや」と起兵を勧めた。彊は惶怖して封じて上した。", "participants": [{"role": "相手", "name": "彊", "person": "liu-qiang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "郭況", "person": "guo-kuang"}], "evidence": ["liujinggl-p01", "liujinggl-p02", "liujinggl-p03"], "links": [{"to": "liujinggl-e02", "kind": "経路"}]},
+  {"id": "liujinggl-e02", "person": "liu-jing-gl", "kind": "転任", "layer": "本文", "summary": "顯宗は同母弟なので伏せ、河南宮に出した。羌が反くと変を望んで星を占わせ、廣陵王に徙された。", "participants": [{"role": "相手", "name": "顯宗", "person": "ming-di"}], "evidence": ["liujinggl-p04"], "links": [{"to": "liujinggl-e03", "kind": "経路"}]},
+  {"id": "liujinggl-e03", "person": "liu-jing-gl", "kind": "死", "layer": "本文", "summary": "相工に「先帝は三十で天下を得た。我も三十、起兵できるか」と問うて告げられ、また祝詛して誅を請われ、自殺した。二十九年立った。帝は憐れんで思王と諡した。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["liujinggl-p05", "liujinggl-p06"]}
+ ],
+ "surveys": [
+  {"person": "liu-jing-gl", "topic": "孝廉", "status": "該当なし", "note": "廣陵思王荆傳を、子孫まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

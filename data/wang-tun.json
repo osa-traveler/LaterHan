@@ -1,0 +1,28 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 111, "juan_common": "81", "biography": "王忳傳"},
+ "passages": [
+  {"id": "wangtun-p01", "layer": "本文", "quote": "王忳字少林廣漢新都人也忳嘗詣京師於空舎中見一書生疾困愍而視之"},
+  {"id": "wangtun-p02", "layer": "本文", "quote": "腰下有金十斤願以相贈死後乞藏骸骨未及問姓名而命絶忳即鬻一斤營其殯葬餘金悉置棺下人無知者"},
+  {"id": "wangtun-p03", "layer": "本文", "quote": "縣署忳大度亭長初到之日有馬馳入亭中而止其日大風飄一繡被復墮忳前"},
+  {"id": "wangtun-p04", "layer": "本文", "quote": "是我子也姓金名彦"},
+  {"id": "wangtun-p05", "layer": "本文", "quote": "餘金具存忳由是顯名"},
+  {"id": "wangtun-p06", "layer": "本文", "quote": "仕郡功曹州治中從事舉茂才除郿令"},
+  {"id": "wangtun-p07", "layer": "本文", "quote": "夜中聞有女子稱寃之聲"},
+  {"id": "wangtun-p08", "layer": "本文", "quote": "亭長無狀枉殺妾家十餘口埋在樓下悉盜取財貨"},
+  {"id": "wangtun-p09", "layer": "本文", "quote": "明旦召游徼詰問具服罪即収繫及同謀十餘人悉伏辜遣吏送其䘮歸鄉里於是亭遂清安"},
+  {"id": "wangtun-p10", "layer": "本文", "quote": "即今門下游徼者也"}
+ ],
+ "events": [
+  {"id": "wangtun-e01", "person": "wang-tun", "kind": "逸話", "layer": "本文", "summary": "字は少林、廣漢新都の人。空き家で病む書生に、金十斤を贈るから骸骨を葬ってくれと頼まれ、名を問う前に死なれた。金一斤で葬り、残りは棺の下に置いた。", "evidence": ["wangtun-p01", "wangtun-p02"], "links": [{"to": "wangtun-e02", "kind": "作用"}]},
+  {"id": "wangtun-e02", "person": "wang-tun", "kind": "逸話", "office": "大度亭長", "layer": "本文", "summary": "大度亭長となった初日、馬が駆け込み、繡の被が風に落ちて来た。馬の走り込んだ家の主は、死んだ書生（金彦）の父だった。喪を迎えに行くと金はそのままあり、名が顕れた。", "evidence": ["wangtun-p03", "wangtun-p04", "wangtun-p05"], "links": [{"to": "wangtun-e03", "kind": "経路"}]},
+  {"id": "wangtun-e03", "person": "wang-tun", "kind": "推薦", "category": "茂才", "office": "郿令", "layer": "本文", "count_status": "1件", "summary": "郡の功曹、州の治中從事から、茂才に挙げられて郿令となった。", "evidence": ["wangtun-p06"], "links": [{"to": "wangtun-e04", "kind": "作用"}]},
+  {"id": "wangtun-e04", "person": "wang-tun", "kind": "治績", "layer": "本文", "summary": "斄亭で夜、亭長に一家十余人を殺されて埋められた女の霊の訴えを聞き、翌朝その游徼を問い詰めて服させ、一味を罪した。亭は清く安らいだとされる。", "participants": [{"role": "罰せられた者", "name": "游徼"}], "evidence": ["wangtun-p07", "wangtun-p08", "wangtun-p09"]}
+ ],
+ "notes": [
+  {"id": "wangtun-q01", "kind": "考察", "person": "wang-tun", "title": "怪異の話の中の役所", "detail": "幽霊の訴えの形をとるが、書かれるのは、旅の官の家族が亭で亭長に殺され、その犯人が門下游徼として勤め続けていたこと。史実としてではなく、伝の書く話として記録する。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["wangtun-p10"]}
+ ],
+ "surveys": [
+  {"person": "wang-tun", "topic": "孝廉", "status": "記載なし", "note": "王忳傳を終わりまで読んだ。茂才に挙げられた。孝廉の記事は無い。"}
+ ]
+}

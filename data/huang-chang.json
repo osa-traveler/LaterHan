@@ -15,10 +15,10 @@
  ],
  "events": [
   {"id": "hch-e01", "person": "huang-chang", "kind": "学業", "layer": "本文", "summary": "字は聖真、㑹稽餘姚の人。孤で微しく、学宮の近くに住んで諸生の礼を見て好きになり、經学と文法を習った。", "evidence": ["hch-p01"]},
-  {"id": "hch-e02", "person": "huang-chang", "kind": "辟召", "office": "決曹・從事", "layer": "本文", "count_status": "1件", "summary": "郡の決曹のとき、行部の刺史に竒とされて從事に辟された。", "evidence": ["hch-p02"]},
-  {"id": "hch-e03", "person": "huang-chang", "kind": "処罰", "office": "宛令", "layer": "本文", "summary": "宛令のとき、車の蓋を盗まれた。黙って門下賊曹の家を探らせて見つけ、その家を皆殺しにした。", "evidence": ["hch-p03"], "links": [{"to": "hch-e02", "kind": "作用"}]},
-  {"id": "hch-e04", "person": "huang-chang", "kind": "治績", "office": "蜀郡太守", "layer": "本文", "summary": "蜀郡太守となり、前の太守の悪政の訴え七百余人を裁き、盗の頭一人に仲間を書き出させて捕えた。", "evidence": ["hch-p04", "hch-p05", "hch-p06"]},
-  {"id": "hch-e05", "person": "huang-chang", "kind": "逸話", "layer": "本文", "summary": "昔、里帰りの途中で賊にさらわれた妻が、蜀で人の妻となっていた。子の罪を訴えに来て、訛りから出自を問われ「夫は左足の裏に黒子があり、二千石になると言っていた」と答えた。昌は足を見せ、泣いて夫婦に戻った。", "evidence": ["hch-p07", "hch-p08"], "links": [{"to": "hch-e04", "kind": "作用"}]},
+  {"id": "hch-e02", "person": "huang-chang", "kind": "辟召", "office": "決曹・從事", "layer": "本文", "count_status": "1件", "summary": "郡の決曹のとき、行部の刺史に竒とされて從事に辟された。", "evidence": ["hch-p02"], "links": [{"to": "hch-e03", "kind": "作用"}]},
+  {"id": "hch-e03", "person": "huang-chang", "kind": "処罰", "office": "宛令", "layer": "本文", "summary": "宛令のとき、車の蓋を盗まれた。黙って門下賊曹の家を探らせて見つけ、その家を皆殺しにした。", "evidence": ["hch-p03"]},
+  {"id": "hch-e04", "person": "huang-chang", "kind": "治績", "office": "蜀郡太守", "layer": "本文", "summary": "蜀郡太守となり、前の太守の悪政の訴え七百余人を裁き、盗の頭一人に仲間を書き出させて捕えた。", "evidence": ["hch-p04", "hch-p05", "hch-p06"], "links": [{"to": "hch-e05", "kind": "作用"}]},
+  {"id": "hch-e05", "person": "huang-chang", "kind": "逸話", "layer": "本文", "summary": "昔、里帰りの途中で賊にさらわれた妻が、蜀で人の妻となっていた。子の罪を訴えに来て、訛りから出自を問われ「夫は左足の裏に黒子があり、二千石になると言っていた」と答えた。昌は足を見せ、泣いて夫婦に戻った。", "evidence": ["hch-p07", "hch-p08"]},
   {"id": "hch-e06", "person": "huang-chang", "kind": "処罰", "office": "陳相", "layer": "本文", "summary": "陳相のとき、高楼から行列を見る豪族の彭氏の婦人を、喜ばずに殺した。", "evidence": ["hch-p09"]},
   {"id": "hch-e07", "person": "huang-chang", "kind": "任命", "office": "將作大匠・大司農", "date_original": "永和五年", "layer": "本文", "summary": "河内・潁川太守、將作大匠、漢安元年に大司農。大中大夫で死んだ。", "evidence": ["hch-p10"]}
  ],

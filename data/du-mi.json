@@ -24,9 +24,9 @@
   {"id": "dmi-e05", "person": "du-mi", "kind": "行状", "layer": "本文", "summary": "家に還っても、守令に会うたび多くを述べて頼んだ。", "evidence": ["dmi-p05"]},
   {"id": "dmi-e06", "person": "du-mi", "kind": "問答", "layer": "本文", "summary": "太守の王昱が、門を閉じる劉勝を「清髙」と褒めて当てこすると、「善を知って薦めず、悪を聞いて言わず、寒蟬のように黙る。これは罪人だ」と答え、昱は慙じて服した。", "participants": [{"role": "相手", "name": "劉勝", "person": "liu-sheng"}], "evidence": ["dmi-p06", "dmi-p07"], "links": [{"to": "dmi-e05", "kind": "応答"}]},
   {"id": "dmi-e07", "person": "du-mi", "kind": "任命", "office": "尚書令・河南尹・太僕", "layer": "本文", "summary": "尚書令、河南尹、太僕。", "participants": [{"role": "時の帝", "name": "桓帝", "person": "huan-di"}], "evidence": ["dmi-p08"]},
-  {"id": "dmi-e08", "person": "du-mi", "kind": "連坐", "layer": "本文", "summary": "党事で免ぜられて郡に帰った。李膺と並ぶ名で、「李杜」と称された。", "participants": [{"role": "同坐", "name": "李膺", "person": "li-ying"}], "evidence": ["dmi-p09"]},
+  {"id": "dmi-e08", "person": "du-mi", "kind": "連坐", "layer": "本文", "summary": "党事で免ぜられて郡に帰った。李膺と並ぶ名で、「李杜」と称された。", "participants": [{"role": "同坐", "name": "李膺", "person": "li-ying"}], "evidence": ["dmi-p09"], "links": [{"to": "dmi-e10", "kind": "作用"}]},
   {"id": "dmi-e09", "person": "du-mi", "kind": "任命", "office": "太僕", "layer": "本文", "summary": "陳蕃が輔政し、また太僕となった。", "participants": [{"role": "用いた者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["dmi-p10"]},
-  {"id": "dmi-e10", "person": "du-mi", "kind": "死", "layer": "本文", "summary": "翌年、党事で徴され、自殺した。", "evidence": ["dmi-p11"], "links": [{"to": "dmi-e08", "kind": "作用"}]}
+  {"id": "dmi-e10", "person": "du-mi", "kind": "死", "layer": "本文", "summary": "翌年、党事で徴され、自殺した。", "evidence": ["dmi-p11"]}
  ],
  "relations": [
   {"id": "dmi-r01", "person": "du-mi", "kind": "同志", "other": "li-ying", "layer": "本文", "note": "並んで李杜と称された。", "evidence": ["dmi-p12"]}

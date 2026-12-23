@@ -21,8 +21,8 @@
   {"id": "hlg-e02", "person": "han-lang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "尚書を教え、孝廉に挙げられた。", "evidence": ["hlg-p02"], "links": [{"to": "hlg-e03", "kind": "経路"}]},
   {"id": "hlg-e03", "person": "han-lang", "kind": "任命", "office": "謁者・守侍御史", "layer": "本文", "summary": "永平中、謁者として侍御史を守り、楚の獄を調べた。", "evidence": ["hlg-p03"]},
   {"id": "hlg-e04", "person": "han-lang", "kind": "上言", "layer": "本文", "summary": "顔忠と王平が引いた四人の侯に会わせると、二人は答えられなかった。朗は偽りと知り、天下の無辜はみなこの類だと上言した。", "evidence": ["hlg-p04", "hlg-p05"], "links": [{"to": "hlg-e03", "kind": "応答"}]},
-  {"id": "hlg-e05", "person": "han-lang", "kind": "問答", "layer": "本文", "summary": "怒って打たせようとする帝に「一を考えれば十を連ね、十を考えれば百を連ねる。公卿は帰って屋を仰いで歎くが、だれも逆らって言わない」と述べた。帝は二日後に獄に行き、千余人を出した。", "evidence": ["hlg-p06", "hlg-p07", "hlg-p08"], "links": [{"to": "hlg-e04", "kind": "応答"}]},
-  {"id": "hlg-e06", "person": "han-lang", "kind": "免職", "layer": "本文", "summary": "顔忠らが獄で死ぬと、自ら繋がれ、赦で免官となった。", "evidence": ["hlg-p09"], "links": [{"to": "hlg-e05", "kind": "作用"}]},
+  {"id": "hlg-e05", "person": "han-lang", "kind": "問答", "layer": "本文", "summary": "怒って打たせようとする帝に「一を考えれば十を連ね、十を考えれば百を連ねる。公卿は帰って屋を仰いで歎くが、だれも逆らって言わない」と述べた。帝は二日後に獄に行き、千余人を出した。", "evidence": ["hlg-p06", "hlg-p07", "hlg-p08"], "links": [{"to": "hlg-e04", "kind": "応答"}, {"to": "hlg-e06", "kind": "作用"}]},
+  {"id": "hlg-e06", "person": "han-lang", "kind": "免職", "layer": "本文", "summary": "顔忠らが獄で死ぬと、自ら繋がれ、赦で免官となった。", "evidence": ["hlg-p09"]},
   {"id": "hlg-e07", "person": "han-lang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "再び孝廉に挙げられた。", "evidence": ["hlg-p10"], "links": [{"to": "hlg-e08", "kind": "経路"}]},
   {"id": "hlg-e08", "person": "han-lang", "kind": "任命", "office": "易長・濟陽令", "layer": "本文", "summary": "肅宗は先帝に忠を納れたとして易長とし、濟陽令に遷した。", "evidence": ["hlg-p11"]},
   {"id": "hlg-e09", "person": "han-lang", "kind": "死", "date_original": "永初三年", "layer": "本文", "summary": "淸河太守を免じられ、永初三年に張禹に博士に薦められて、着いて死んだ。八十四歳。", "participants": [{"role": "推薦者", "name": "張禹", "person": "zhang-yu"}], "evidence": ["hlg-p12"]}

@@ -21,9 +21,9 @@
   {"id": "xxu-e03", "person": "xiang-xu", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉、賢良方正、有道に挙げられた。", "evidence": ["xxu-p04"]},
   {"id": "xxu-e04", "person": "xiang-xu", "kind": "辞退", "layer": "本文", "summary": "どれにも行かなかった。", "evidence": ["xxu-p04"], "links": [{"to": "xxu-e03", "kind": "応答"}]},
   {"id": "xxu-e05", "person": "xiang-xu", "kind": "徴召", "layer": "本文", "count_status": "1件", "summary": "姜肱・韋著とともに徴されて応じなかった。", "participants": [{"role": "ともに徴された者", "name": "姜肱", "person": "jiang-gong"}, {"role": "ともに徴された者", "name": "韋著", "person": "wei-zhu"}], "evidence": ["xxu-p05"]},
-  {"id": "xxu-e06", "person": "xiang-xu", "kind": "任命", "office": "趙相", "layer": "本文", "summary": "のち特に徴されて趙相となった。質素だろうと思われたが、新しい車と良馬で赴き、偽りを疑われた。文書を見ず、舎に草が生えた。", "evidence": ["xxu-p06", "xxu-p07"]},
-  {"id": "xxu-e07", "person": "xiang-xu", "kind": "任命", "office": "侍中", "layer": "本文", "summary": "侍中となり、朝廷で正色して百官に憚られた。", "evidence": ["xxu-p08"], "links": [{"to": "xxu-e06", "kind": "作用"}]},
-  {"id": "xxu-e08", "person": "xiang-xu", "kind": "上書", "layer": "本文", "summary": "張角の乱に、兵を起こさず、河のほとりで北に向かって孝經を読めば賊は自ら消えると上した。左右（宦官）も譏った。", "participants": [{"role": "敵", "name": "張角", "person": "zhang-jue"}], "evidence": ["xxu-p09"], "links": [{"to": "xxu-e07", "kind": "作用"}]},
+  {"id": "xxu-e06", "person": "xiang-xu", "kind": "任命", "office": "趙相", "layer": "本文", "summary": "のち特に徴されて趙相となった。質素だろうと思われたが、新しい車と良馬で赴き、偽りを疑われた。文書を見ず、舎に草が生えた。", "evidence": ["xxu-p06", "xxu-p07"], "links": [{"to": "xxu-e07", "kind": "作用"}]},
+  {"id": "xxu-e07", "person": "xiang-xu", "kind": "任命", "office": "侍中", "layer": "本文", "summary": "侍中となり、朝廷で正色して百官に憚られた。", "evidence": ["xxu-p08"], "links": [{"to": "xxu-e08", "kind": "作用"}]},
+  {"id": "xxu-e08", "person": "xiang-xu", "kind": "上書", "layer": "本文", "summary": "張角の乱に、兵を起こさず、河のほとりで北に向かって孝經を読めば賊は自ら消えると上した。左右（宦官）も譏った。", "participants": [{"role": "敵", "name": "張角", "person": "zhang-jue"}], "evidence": ["xxu-p09"]},
   {"id": "xxu-e09", "person": "xiang-xu", "kind": "死", "layer": "本文", "summary": "張讓に、張角と内応すると讒られ、黄門北寺獄で殺された。", "participants": [{"role": "譖った者", "name": "張讓", "person": "zhang-rang"}], "evidence": ["xxu-p10"], "links": [{"to": "xxu-e08", "kind": "応答"}]}
  ],
  "notes": [

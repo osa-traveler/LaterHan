@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "薊子訓傳"},
+ "passages": [
+  {"id": "jizixun-p01", "layer": "本文", "quote": "薊子訓者不知所由來也建安中客在濟隂宛句有神異之道甞抱鄰家嬰兒故失手墮地而死"},
+  {"id": "jizixun-p02", "layer": "本文", "quote": "乃竊發視死兒但見衣被"},
+  {"id": "jizixun-p03", "layer": "本文", "quote": "驢忽然卒僵蛆蟲流出"},
+  {"id": "jizixun-p04", "layer": "本文", "quote": "徐出以杖扣之驢應聲奮起行歩如初"},
+  {"id": "jizixun-p05", "layer": "本文", "quote": "旣到京師公卿以下候之者坐上恒數百人"},
+  {"id": "jizixun-p06", "layer": "本文", "quote": "與一老翁共摩挲銅人相謂曰適見鑄此而已近五百歲矣"}
+ ],
+ "events": [
+  {"id": "jizixun-e01", "person": "ji-zixun", "kind": "逸話", "date_original": "建安中", "layer": "本文", "summary": "建安中、濟陰の宛句で、抱いた赤子を落として死なせ、月余りのち抱いて帰した。埋めた所には衣だけがあったと伝わる。", "evidence": ["jizixun-p01", "jizixun-p02"]},
+  {"id": "jizixun-e02", "person": "ji-zixun", "kind": "逸話", "layer": "本文", "summary": "許へ行く道で驢が倒れて蛆が出たが、食事を終えて杖で叩くと起きて歩いた。公卿以下、坐には常に数百人がいたという。", "evidence": ["jizixun-p03", "jizixun-p04", "jizixun-p05"]},
+  {"id": "jizixun-e03", "person": "ji-zixun", "kind": "逸話", "layer": "本文", "summary": "長安の霸城で、老翁と銅人を撫でて「鋳るのを見てから五百年に近い」と語っていたのを見た者がいたという。", "evidence": ["jizixun-p06"]}
+ ],
+ "surveys": [
+  {"person": "ji-zixun", "topic": "孝廉", "status": "記載なし", "note": "薊子訓傳を終わりまで読んだ。官も孝廉の記事も無い。"}
+ ]
+}

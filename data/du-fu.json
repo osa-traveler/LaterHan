@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "杜撫傳"},
+ "passages": [
+  {"id": "dufu-p01", "layer": "本文", "quote": "杜撫字叔和犍為武陽人也少有高才受業於薛漢定韓詩章句"},
+  {"id": "dufu-p02", "layer": "本文", "quote": "後歸鄉里敎授沈靜樂道舉動必以禮弟子千餘人"},
+  {"id": "dufu-p03", "layer": "本文", "quote": "後為驃騎將軍東平王蒼所辟"},
+  {"id": "dufu-p04", "layer": "本文", "quote": "及蒼就國掾史悉補王官屬未滿嵗皆自劾歸時撫為大夫不忍去蒼聞賜車馬財物遣之"},
+  {"id": "dufu-p05", "layer": "本文", "quote": "辟太尉府建初中為公車令數月卒官"},
+  {"id": "dufu-p06", "layer": "本文", "quote": "其所作詩題約義通學者傳之曰杜君注云"}
+ ],
+ "events": [
+  {"id": "dufu-e01", "person": "du-fu", "kind": "学業", "layer": "本文", "summary": "字は叔和、犍為武陽の人。薛漢に学び、韓詩章句を定めた。", "participants": [{"role": "師", "name": "薛漢", "person": "xue-han"}], "evidence": ["dufu-p01"]},
+  {"id": "dufu-e02", "person": "du-fu", "kind": "教授", "layer": "本文", "summary": "郷里に帰って教え、静かに道を楽しみ、動作は必ず礼により、弟子は千余人。", "evidence": ["dufu-p02"]},
+  {"id": "dufu-e03", "person": "du-fu", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "驃騎將軍の東平王蒼に辟された。", "participants": [{"role": "辟した者", "name": "東平王蒼", "person": "liu-cang"}], "evidence": ["dufu-p03"], "links": [{"to": "dufu-e04", "kind": "作用"}]},
+  {"id": "dufu-e04", "person": "du-fu", "kind": "逸話", "layer": "本文", "summary": "蒼が国に就くと、王の官属に補された掾史は一年たたずみな去ったが、撫は去るに忍びなかった。蒼は聞いて車馬と財物を賜り、送り出した。", "participants": [{"role": "賜った者", "name": "蒼", "person": "liu-cang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dufu-p04"]},
+  {"id": "dufu-e05", "person": "du-fu", "kind": "辟召", "office": "公車令", "layer": "本文", "count_status": "1件", "summary": "太尉府に辟され、建初中に公車令となり、数か月で死んだ。", "evidence": ["dufu-p05"]},
+  {"id": "dufu-e06", "person": "du-fu", "kind": "著作", "layer": "本文", "summary": "詩題約義通を作り、学者は「杜君注」と呼んで伝えた。", "evidence": ["dufu-p06"]}
+ ],
+ "surveys": [
+  {"person": "du-fu", "topic": "孝廉", "status": "記載なし", "note": "杜撫傳を終わりまで読んだ。東平王と太尉府の辟。孝廉の記事は無い。"}
+ ]
+}

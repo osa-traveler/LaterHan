@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112上", "juan_common": "82上", "biography": "許楊傳"},
+ "passages": [
+  {"id": "xuyang-p01", "layer": "本文", "quote": "許楊字偉君汝南平輿人也少好術數王莽輔政召為郎稍遷酒泉都尉及莽簒位楊乃變姓名為巫醫逃匿它界"},
+  {"id": "xuyang-p02", "layer": "本文", "quote": "建武中太守鄧晨欲脩復其功聞楊曉水脉召與議之"},
+  {"id": "xuyang-p03", "layer": "本文", "quote": "晨大悅因署楊為都水掾使典其事"},
+  {"id": "xuyang-p04", "layer": "本文", "quote": "楊因髙下形勢起塘四百餘里數年乃立百姓得其便累嵗大稔"},
+  {"id": "xuyang-p05", "layer": "本文", "quote": "豪右大姓因緣陂役競欲辜較在所楊一無聼遂共譖楊受取賕賂晨遂収楊下獄而械輒自解獄吏恐遽白晨晨驚曰果濫矣"},
+  {"id": "xuyang-p06", "layer": "本文", "quote": "後以病卒晨於都宫為楊起廟圗畫形像百姓思其功績皆祭祀之"}
+ ],
+ "events": [
+  {"id": "xuyang-e01", "person": "xu-yang", "kind": "出仕", "office": "郎・酒泉都尉", "layer": "本文", "summary": "字は偉君、汝南平輿の人。王莽の輔政に召されて郎、酒泉都尉。簒奪のあと姓名を変え、巫医となって隠れた。", "participants": [{"role": "命じた者", "name": "王莽", "person": "wang-mang"}], "evidence": ["xuyang-p01"], "links": [{"to": "xuyang-e02", "kind": "作用"}]},
+  {"id": "xuyang-e02", "person": "xu-yang", "kind": "任用", "office": "都水掾", "date_original": "建武中", "layer": "本文", "summary": "建武中、太守の鄧晨が、翟方進の壊した鴻郤陂の修復を議り、都水掾とした。", "participants": [{"role": "用いた者", "name": "鄧晨", "person": "deng-chen"}], "evidence": ["xuyang-p02", "xuyang-p03"], "links": [{"to": "xuyang-e03", "kind": "経路"}]},
+  {"id": "xuyang-e03", "person": "xu-yang", "kind": "治績", "layer": "本文", "summary": "地形の高下により塘を四百余里起こし、数年で成って百姓は便を得た。", "evidence": ["xuyang-p04"], "links": [{"to": "xuyang-e04", "kind": "作用"}]},
+  {"id": "xuyang-e04", "person": "xu-yang", "kind": "誣告", "layer": "本文", "summary": "分け前を狙った豪右の頼みを一つも聴かず、賄を受けたと譖られて獄に下された。械がひとりでに解けたと伝わり、晨は「濫罪だった」と夜に出した。", "participants": [{"role": "捕えた者", "name": "晨", "person": "deng-chen", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xuyang-p05"]},
+  {"id": "xuyang-e05", "person": "xu-yang", "kind": "死", "layer": "本文", "summary": "病で死に、晨は都宫に廟を建てて姿を描き、百姓はみな祭った。", "participants": [{"role": "相手", "name": "晨", "person": "deng-chen", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xuyang-p06"]}
+ ],
+ "surveys": [
+  {"person": "xu-yang", "topic": "孝廉", "status": "記載なし", "note": "許楊傳を終わりまで読んだ。太守の署。孝廉の記事は無い。"}
+ ]
+}

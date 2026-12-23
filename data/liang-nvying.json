@@ -13,8 +13,8 @@
  "events": [
   {"id": "lny-e01", "person": "liang-nvying", "kind": "出自", "layer": "本文", "summary": "諱は女瑩。順烈梁皇后の妹、大將軍の梁冀の妹。", "participants": [{"role": "兄", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lny-p01", "lny-p02"]},
   {"id": "lny-e02", "person": "liang-nvying", "kind": "任命", "office": "皇后", "date_original": "建和元年", "layer": "本文", "summary": "建和元年六月に宮に入り、八月に皇后に立てられた。聘は黄金二万斤、惠帝の故事によった。", "evidence": ["lny-p03"]},
-  {"id": "lny-e03", "person": "liang-nvying", "kind": "行状", "layer": "本文", "summary": "姊と兄の権勢を頼んで奢りを極め、宮の飾りは前の世に倍した。", "evidence": ["lny-p04"]},
-  {"id": "lny-e04", "person": "liang-nvying", "kind": "暴虐", "layer": "本文", "summary": "子が無く、宮人が身ごもるたび、無事に済む者は少なかった。帝は梁冀を畏れて責めず、訪れなくなった。", "evidence": ["lny-p05"], "links": [{"to": "lny-e03", "kind": "作用"}]},
+  {"id": "lny-e03", "person": "liang-nvying", "kind": "行状", "layer": "本文", "summary": "姊と兄の権勢を頼んで奢りを極め、宮の飾りは前の世に倍した。", "evidence": ["lny-p04"], "links": [{"to": "lny-e04", "kind": "作用"}]},
+  {"id": "lny-e04", "person": "liang-nvying", "kind": "暴虐", "layer": "本文", "summary": "子が無く、宮人が身ごもるたび、無事に済む者は少なかった。帝は梁冀を畏れて責めず、訪れなくなった。", "evidence": ["lny-p05"]},
   {"id": "lny-e05", "person": "liang-nvying", "kind": "死", "date_original": "延熹二年", "layer": "本文", "summary": "延熹二年、憂えと怒りで崩じた。その年に梁冀が誅され、懿陵は貴人の冢に下げられた。", "participants": [{"role": "誅された者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["lny-p06"], "links": [{"to": "lny-e04", "kind": "応答"}]}
  ],
  "relations": [

@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 42, "juan_common": "12", "biography": "盧芳傳"},
+ "passages": [
+  {"id": "lufang-p01", "layer": "本文", "quote": "盧芳字君期安定三水人也居左谷中王莽時天下咸思漢徳芳由是詐自稱武帝曽孫劉文伯"},
+  {"id": "lufang-p02", "layer": "本文", "quote": "更始至長安徴芳為騎都尉使鎮撫安定以西更始敗三水豪傑共計議以芳劉氏子孫宜承宗廟乃共立芳為上將軍西平王"},
+  {"id": "lufang-p03", "layer": "本文", "quote": "今漢亦中絶劉氏來歸我亦當立之令尊事我"},
+  {"id": "lufang-p04", "layer": "本文", "quote": "單于遂立芳為漢帝"},
+  {"id": "lufang-p05", "layer": "本文", "quote": "都九原縣掠有五原朔方雲中定襄鴈門五郡"},
+  {"id": "lufang-p06", "layer": "本文", "quote": "芳後以事誅其五原太守李興兄弟而其朔方太守田颯雲中太守橋扈恐懼叛芳舉郡降"},
+  {"id": "lufang-p07", "layer": "本文", "quote": "芳知羽翼外附心膂内離遂棄輜重與十餘騎亡入匈奴"},
+  {"id": "lufang-p08", "layer": "本文", "quote": "十六年芳復入居髙栁與閔堪兄林使使請降乃立芳為代王堪為代相林為代太傅賜繒二萬匹因使和集匈奴"},
+  {"id": "lufang-p09", "layer": "本文", "quote": "南及昌平有詔止令更朝明嵗芳自道還憂恐乃復背叛"},
+  {"id": "lufang-p10", "layer": "本文", "quote": "芳留匈奴中十餘年病死"}
+ ],
+ "events": [
+  {"id": "lufang-e01", "person": "lu-fang", "kind": "出自", "layer": "本文", "summary": "字は君期、安定三水の人。天下が漢を思うのに乗じ、武帝と匈奴の王の姊の曾孫の劉文伯だと詐った。", "evidence": ["lufang-p01"], "links": [{"to": "lufang-e02", "kind": "作用"}]},
+  {"id": "lufang-e02", "person": "lu-fang", "kind": "任命", "office": "騎都尉", "layer": "本文", "summary": "更始に騎都尉とされ、安定以西を鎮撫した。更始が敗れると三水の豪傑に上將軍・西平王に立てられた。", "evidence": ["lufang-p02"], "links": [{"to": "lufang-e03", "kind": "経路"}]},
+  {"id": "lufang-e03", "person": "lu-fang", "kind": "即位", "layer": "本文", "summary": "単于は「漢も中ごろ絶え、劉氏が我に帰した。立てて我に事えさせよう」と漢帝に立てた。五原の李興らに迎えられ、九原に都し、五郡を有した。", "participants": [{"role": "立てた者", "name": "單于"}], "evidence": ["lufang-p03", "lufang-p04", "lufang-p05"], "links": [{"to": "lufang-e04", "kind": "作用"}]},
+  {"id": "lufang-e04", "person": "lu-fang", "kind": "亡命", "layer": "本文", "summary": "李興を誅すと朔方・雲中の太守が離れ、隨昱が降そうと脅したので、十余騎で匈奴に入った。", "participants": [{"role": "離反者", "name": "田颯"}, {"role": "離反者", "name": "橋扈"}], "evidence": ["lufang-p06", "lufang-p07"], "links": [{"to": "lufang-e05", "kind": "経路"}]},
+  {"id": "lufang-e05", "person": "lu-fang", "kind": "封爵", "date_original": "十六年", "date_reading": {"era": "建武", "year": 16, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "十六年に降って代王に立てられ、匈奴を和集させられた。", "evidence": ["lufang-p08"]},
+  {"id": "lufang-e06", "person": "lu-fang", "kind": "死", "layer": "本文", "summary": "朝見の途中で止められ、憂え恐れて再び背き、匈奴に十余年いて病死した。", "evidence": ["lufang-p09", "lufang-p10"], "links": [{"to": "lufang-e05", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "lu-fang", "topic": "孝廉", "status": "該当なし", "note": "盧芳傳を終わりまで読んだ。詐称して立てられた人。"}
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 51, "juan_common": "21", "biography": "李忠傳"},
+ "passages": [
+  {"id": "lizhong-p01", "layer": "本文", "quote": "李忠字仲都東萊黃人也父為高密都尉忠元始中以父任為郎署中數十人而忠獨以好禮脩整稱王莾時為新博屬長"},
+  {"id": "lizhong-p02", "layer": "本文", "quote": "忠遂與任光同奉世祖以為右大將軍封武固侯時世祖自解所佩綬以帶忠"},
+  {"id": "lizhong-p03", "layer": "本文", "quote": "唯忠獨無所掠"},
+  {"id": "lizhong-p04", "layer": "本文", "quote": "即以所乘大驪馬及繡被衣物賜之"},
+  {"id": "lizhong-p05", "layer": "本文", "quote": "信都大姓馬寵等開城内之收太守宗廣及忠母妻"},
+  {"id": "lizhong-p06", "layer": "本文", "quote": "若縱賊不誅則二心也"},
+  {"id": "lizhong-p07", "layer": "本文", "quote": "誠不敢内顧宗親"},
+  {"id": "lizhong-p08", "layer": "本文", "quote": "六年遷丹陽太守"},
+  {"id": "lizhong-p09", "layer": "本文", "quote": "忠以丹陽越俗不好學嫁娶禮儀衰於中國乃為起學校習禮容春秋鄉飲選用明經郡中向慕之墾田增多三歲間流民占著者五萬餘口十四年三公奏課為天下第一"}
+ ],
+ "events": [
+  {"id": "lizhong-e01", "person": "li-zhong", "kind": "恩蔭", "office": "郎・新博屬長", "date_original": "元始中", "layer": "本文", "summary": "字は仲都、東萊黄の人。父の任で郎、礼を好んで独り称され、王莽の時に信都の都尉に当たる屬長。", "evidence": ["lizhong-p01"], "links": [{"to": "lizhong-e02", "kind": "経路"}]},
+  {"id": "lizhong-e02", "person": "li-zhong", "kind": "帰属", "office": "右大將軍", "layer": "本文", "summary": "任光と光武を奉じ、右大將軍。一人だけ何も掠めず、大驪馬と繡被を賜った。", "participants": [{"role": "共同者", "name": "任光", "person": "ren-guang"}, {"role": "賜った者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["lizhong-p02", "lizhong-p03", "lizhong-p04"], "links": [{"to": "lizhong-e03", "kind": "作用"}]},
+  {"id": "lizhong-e03", "person": "li-zhong", "kind": "事件", "layer": "本文", "summary": "信都の馬寵が背いて母と妻を捕え忠を呼ばせると、寵の弟を責めて格殺した。「縦せば二心になる」。戻って家族を救えとの光武に「宗親を内に顧みられない」と辞した。", "participants": [{"role": "害された者", "name": "馬寵"}], "evidence": ["lizhong-p05", "lizhong-p06", "lizhong-p07"], "links": [{"to": "lizhong-e04", "kind": "経路"}]},
+  {"id": "lizhong-e04", "person": "li-zhong", "kind": "治績", "office": "五官中郎將・丹陽太守・豫章太守", "date_original": "六年", "date_reading": {"era": "建武", "year": 6, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "六年、丹陽太守。学校を起こし、婚姻の礼と郷飲の礼を習わせ、明経を選び用いた。三年で流民五万余口が籍に着き、課は天下第一。", "evidence": ["lizhong-p08", "lizhong-p09"]}
+ ],
+ "surveys": [
+  {"person": "li-zhong", "topic": "孝廉", "status": "記載なし", "note": "李忠傳を終わりまで読んだ。父の任。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 98, "juan_common": "68", "biography": "郭太𫝊"},
+ "passages": [
+  {"id": "jiashu-p01", "layer": "本文", "quote": "賈淑字子原林宗鄉人也雖世有冠冕而性險害邑里患之"},
+  {"id": "jiashu-p02", "layer": "本文", "quote": "洗心向善仲尼不逆互鄉故吾許其進也"},
+  {"id": "jiashu-p03", "layer": "本文", "quote": "淑聞之改過自厲終成善士鄉里有憂患者淑輙傾身營救為州閭所稱"}
+ ],
+ "events": [
+  {"id": "jiashu-e01", "person": "jia-shu", "kind": "行状", "layer": "本文", "summary": "字は子原。冠冕の家だが険しく害があった。林宗の母の弔いに来ると、孫威直は悪人の弔いを受けるのを怪しんで去った。林宗は「洗心して善に向かっている。その進むのを許したのだ」と追って謝した。", "participants": [{"role": "相手", "name": "林宗", "person": "guo-linzong"}], "evidence": ["jiashu-p01", "jiashu-p02"], "links": [{"to": "jiashu-e02", "kind": "作用"}]},
+  {"id": "jiashu-e02", "person": "jia-shu", "kind": "行状", "layer": "本文", "summary": "これを聞いて過ちを改め、終に善士となった。郷里に憂いがあれば傾けて救った。", "evidence": ["jiashu-p03"]}
+ ],
+ "surveys": [
+  {"person": "jia-shu", "topic": "孝廉", "status": "記載なし", "note": "郭太傳の附の賈淑の記事を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

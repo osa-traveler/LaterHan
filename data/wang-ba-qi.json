@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 114, "juan_common": "84", "biography": "王霸妻"},
+ "passages": [
+  {"id": "wangbaqi-p01", "layer": "本文", "quote": "令狐子伯為友後子伯為楚相而其子為郡功曹子伯乃令子奉書於霸車馬服從雍容如也霸子時方耕於野聞賓至投耒而歸見令狐子沮怍不能仰視霸目之有愧容客去而久臥不起"},
+  {"id": "wangbaqi-p02", "layer": "本文", "quote": "妻曰君少脩清節不顧榮祿今子伯之貴孰與君之高奈何忘宿志而慚兒女子乎霸屈起而笑曰有是哉遂共終身隱遁"},
+  {"id": "wangbaqi-p03", "layer": "本文", "quote": "太原王霸妻者不知何氏之女也"}
+ ],
+ "events": [
+  {"id": "wangbaqi-e01", "person": "wang-ba-qi", "kind": "問答", "layer": "本文", "summary": "友の令狐子伯は楚相となり、その子が車馬を整えて書を届けに来た。畑から戻った霸の子は恥じて仰ぎ見られず、霸は客が去ると長く臥して起きなかった。", "participants": [{"role": "夫", "name": "霸", "person": "wang-ba-yimin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "友", "name": "令狐子伯", "person": "linghu-zibo"}], "evidence": ["wangbaqi-p01"]},
+  {"id": "wangbaqi-e02", "person": "wang-ba-qi", "kind": "問答", "layer": "本文", "summary": "「君は清い節を修めて栄禄を顧みなかった。子伯の貴さと君の高さと、どちらが上か。どうして宿志を忘れて子に慙じるのか」と言うと、霸は起き上がって笑い、ともに身を終えるまで隠れた。", "participants": [{"role": "夫", "name": "霸", "person": "wang-ba-yimin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wangbaqi-p02"], "links": [{"to": "wangbaqi-e01", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "wangbaqi-r01", "person": "wang-ba-qi", "kind": "夫", "other": "wang-ba-yimin", "layer": "本文", "note": "逸民の王霸が夫。", "evidence": ["wangbaqi-p03"]}
+ ],
+ "surveys": [
+  {"person": "wang-ba-qi", "topic": "孝廉", "status": "該当なし", "note": "王霸妻の伝を終わりまで読んだ。官の推薦の外にいる人。"}
+ ]
+}

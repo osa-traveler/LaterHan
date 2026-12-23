@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "70上", "juan_common": "40上", "biography": "班彪傳（子固）"},
+ "passages": [
+  {"id": "banbiao-p01", "layer": "本文", "quote": "班彪字叔皮扶風安陵人也"},
+  {"id": "banbiao-p02", "layer": "本文", "quote": "百姓謳吟思仰漢徳已可知矣"},
+  {"id": "banbiao-p03", "layer": "本文", "quote": "劉季逐而羈之時人復知漢乎"},
+  {"id": "banbiao-p04", "layer": "本文", "quote": "囂言又傷時方艱乃著王命論"},
+  {"id": "banbiao-p05", "layer": "本文", "quote": "河西大將軍竇融以為従事深敬待之接以師友之道"},
+  {"id": "banbiao-p06", "layer": "本文", "quote": "光武問曰所上章奏誰與叅之融對曰皆従事班彪所為"},
+  {"id": "banbiao-p07", "layer": "本文", "quote": "舉司𨽻茂才拜徐令以病免"},
+  {"id": "banbiao-p08", "layer": "本文", "quote": "司馬遷著史記自太初以後闕而不錄後好事者頗㦯綴集時事然多鄙俗不足以踵繼其書彪乃繼採前史遺事傍貫異聞作後傳數十篇"},
+  {"id": "banbiao-p09", "layer": "本文", "quote": "然善述序事理辯而不華質而不俚文質相稱蓋良史之才也"},
+  {"id": "banbiao-p10", "layer": "本文", "quote": "序貨殖則輕仁義而羞貧窮"},
+  {"id": "banbiao-p11", "layer": "本文", "quote": "宜博選名儒有威重明通政事者以為太子太傅東宮及諸王國備置官屬"},
+  {"id": "banbiao-p12", "layer": "本文", "quote": "書奏帝納之"},
+  {"id": "banbiao-p13", "layer": "本文", "quote": "後察司徒㢘為望都長吏民愛之建武三十年年五十二卒官"},
+  {"id": "banbiao-p14", "layer": "本文", "quote": "二子固超"}
+ ],
+ "events": [
+  {"id": "banbiao-e01", "person": "ban-biao", "kind": "進言", "layer": "本文", "summary": "字は叔皮。二十余で隗囂に避け、「昔の戰國か」と問われて「百姓は漢の徳を謳吟思仰している」と答えた。「秦の鹿を劉季が羈いだ時、人は漢を知っていたか」と退けられ、王命論を著した。", "participants": [{"role": "説かれた者", "name": "囂", "person": "wei-xiao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["banbiao-p01", "banbiao-p02", "banbiao-p03", "banbiao-p04"], "links": [{"to": "banbiao-e02", "kind": "経路"}]},
+  {"id": "banbiao-e02", "person": "ban-biao", "kind": "任用", "category": "茂才", "office": "従事・徐令", "layer": "本文", "summary": "河西へ避け、竇融に師友として接され、漢に事える策を画した。光武は「融の章奏は誰が与ったか」と問い、彪を知って召し、司隷の茂才に挙げ徐令とした。", "participants": [{"role": "用いた者", "name": "竇融", "person": "dou-rong"}, {"role": "相手", "name": "光武", "person": "guangwu-di"}], "evidence": ["banbiao-p05", "banbiao-p06", "banbiao-p07"], "links": [{"to": "banbiao-e03", "kind": "作用"}, {"to": "banbiao-e04", "kind": "経路"}]},
+  {"id": "banbiao-e03", "person": "ban-biao", "kind": "著作", "layer": "本文", "summary": "太初以後を闕く史記の後に、遺事を採って後傳数十篇を作った。司馬遷の「善く事理を序べ、辯にして華ならず」を認めつつ、五経を薄んじ貨殖で貧を羞じると正した。", "participants": [{"role": "評された者", "name": "司馬遷"}], "evidence": ["banbiao-p08", "banbiao-p09", "banbiao-p10"]},
+  {"id": "banbiao-e04", "person": "ban-biao", "kind": "上言", "layer": "本文", "summary": "司徒の玉況の府から、太子と諸王の傅に名儒を選べと上言し、納れられた。", "participants": [{"role": "納れた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["banbiao-p11", "banbiao-p12"], "links": [{"to": "banbiao-e05", "kind": "経路"}]},
+  {"id": "banbiao-e05", "person": "ban-biao", "kind": "死", "category": "廉", "office": "望都長", "date_original": "建武三十年", "date_reading": {"era": "建武", "year": 30, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "廉に察されて望都長となり、吏民に愛された。建武三十年、五十二で在官で死んだ。", "evidence": ["banbiao-p13"]}
+ ],
+ "relations": [
+  {"id": "banbiao-r01", "person": "ban-biao", "kind": "子", "other": "ban-gu", "layer": "本文", "note": "子の固。", "evidence": ["banbiao-p14"]},
+  {"id": "banbiao-r02", "person": "ban-biao", "kind": "子", "other": "ban-chao", "layer": "本文", "note": "子の超。", "evidence": ["banbiao-p14"]}
+ ],
+ "surveys": [
+  {"person": "ban-biao", "topic": "孝廉", "status": "記載なし", "note": "班彪傳を、論まで読んだ。挙げられた科目は茂才と、司徒の廉。孝廉の記事は無い。"}
+ ]
+}

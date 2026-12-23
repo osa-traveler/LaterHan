@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 57, "juan_common": "27", "biography": "張湛傳"},
+ "passages": [
+  {"id": "zhangzhan-p01", "layer": "本文", "quote": "張湛字子孝扶風平陵人也"},
+  {"id": "zhangzhan-p02", "layer": "本文", "quote": "雖遇妻子若嚴君焉"},
+  {"id": "zhangzhan-p03", "layer": "本文", "quote": "我誠詐也人皆詐惡我獨詐善不亦可乎"},
+  {"id": "zhangzhan-p04", "layer": "本文", "quote": "建武初為左馮翊在郡修典禮設條教政化大行後告歸平陵望寺門而歩"},
+  {"id": "zhangzhan-p05", "layer": "本文", "quote": "父母之國所宜盡禮何謂輕哉"},
+  {"id": "zhangzhan-p06", "layer": "本文", "quote": "光武臨朝或有惰容湛輙陳諫其失常乗白馬帝每見湛輙言白馬生且復諌矣"},
+  {"id": "zhangzhan-p07", "layer": "本文", "quote": "代王丹為太子太傅及郭后廢因稱疾不朝拜太中大夫居中東門𠉀舍故時人號曰中東門君"},
+  {"id": "zhangzhan-p08", "layer": "本文", "quote": "湛至朝堂遺失溲便因自陳疾篤不能復任朝事遂罷之"}
+ ],
+ "events": [
+  {"id": "zhangzhan-e01", "person": "zhang-zhan", "kind": "行状", "layer": "本文", "summary": "字は子孝。暗い部屋でも身を修め、妻子にも厳君のようだった。偽りだと言われ「まことに詐りだ。人は皆悪を詐るが、私だけ善を詐る。よいではないか」と笑った。", "evidence": ["zhangzhan-p01", "zhangzhan-p02", "zhangzhan-p03"], "links": [{"to": "zhangzhan-e02", "kind": "経路"}]},
+  {"id": "zhangzhan-e02", "person": "zhang-zhan", "kind": "治績", "office": "左馮翊", "layer": "本文", "summary": "左馮翊として礼を修めて教化を行った。帰郷して官寺の門を望むと車を下りて歩き、「父母の国には礼を尽くすべき」と言った。", "evidence": ["zhangzhan-p04", "zhangzhan-p05"], "links": [{"to": "zhangzhan-e03", "kind": "経路"}]},
+  {"id": "zhangzhan-e03", "person": "zhang-zhan", "kind": "進言", "office": "光祿勲", "date_original": "五年", "date_reading": {"era": "建武", "year": 5, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "光祿勲として帝の惰容を諫めた。白馬に乗ったので、帝は見るたび「白馬生がまた諫めるぞ」と言った。", "participants": [{"role": "諫められた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["zhangzhan-p06"], "links": [{"to": "zhangzhan-e04", "kind": "経路"}]},
+  {"id": "zhangzhan-e04", "person": "zhang-zhan", "kind": "辞退", "office": "太子太傅・太中大夫", "layer": "本文", "summary": "太子太傅だったが、郭后が廃されると病と言って朝せず「中東門君」と呼ばれた。大司徒に起こされると朝堂で失禁し、任に堪えないとして罷められた。", "participants": [{"role": "前任", "name": "王丹", "person": "wang-dan"}, {"role": "相手", "name": "郭后", "person": "guo-huanghou"}], "evidence": ["zhangzhan-p07", "zhangzhan-p08"]}
+ ],
+ "surveys": [
+  {"person": "zhang-zhan", "topic": "孝廉", "status": "記載なし", "note": "張湛傳を終わりまで読んだ。成哀の間に二千石。孝廉の記事は無い。"}
+ ]
+}

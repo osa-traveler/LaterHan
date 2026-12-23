@@ -1,0 +1,18 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 114, "juan_common": "84", "biography": "許升妻"},
+ "passages": [
+  {"id": "xushengqi-p01", "layer": "本文", "quote": "吳許升妻者呂氏之女也字榮升少為博徒不理操行"},
+  {"id": "xushengqi-p02", "layer": "本文", "quote": "榮父積忿疾升乃呼榮欲改嫁之榮嘆曰命之所遭義無離貳終不肯歸升感激自厲乃尋師逺學遂以成名"},
+  {"id": "xushengqi-p03", "layer": "本文", "quote": "尋被本州辟命行至壽春道為盜所害刺史尹耀捕盜得之榮迎喪於路聞而詣州請甘心讐人耀聽之榮乃手斷其頭以祭升靈"},
+  {"id": "xushengqi-p04", "layer": "本文", "quote": "賊曰從我則生不從我則死榮曰義不以身受辱宼虜也遂殺之是日疾風暴雨靁電晦㝠賊惶懼叩頭謝罪乃殯葬之"}
+ ],
+ "events": [
+  {"id": "xushengqi-e01", "person": "xu-sheng-qi", "kind": "行状", "layer": "本文", "summary": "吕氏の女、字は榮。博徒の夫を泣いて諫め、改嫁させようとする父に「命の遭うところ、義に離貳は無い」と帰らなかった。升は感激して学に出、名を成した。", "participants": [{"role": "夫", "name": "升"}], "evidence": ["xushengqi-p01", "xushengqi-p02"], "links": [{"to": "xushengqi-e02", "kind": "経路"}]},
+  {"id": "xushengqi-e02", "person": "xu-sheng-qi", "kind": "事件", "layer": "本文", "summary": "本州の辟で行く道で升は盗に殺された。刺史の尹耀が盗を捕えると、榮は州に請い、自ら頭を断って霊に祭った。", "participants": [{"role": "救済者", "name": "尹耀"}], "evidence": ["xushengqi-p03"], "links": [{"to": "xushengqi-e03", "kind": "経路"}]},
+  {"id": "xushengqi-e03", "person": "xu-sheng-qi", "kind": "死", "layer": "本文", "summary": "郡が寇に遭い、賊に「従えば生き、従わなければ死ぬ」と迫られ「義は身をもって辱を受けない」と言って殺された。その日雷雨があり、賊は懼れて葬ったと伝わる。", "evidence": ["xushengqi-p04"]}
+ ],
+ "surveys": [
+  {"person": "xu-sheng-qi", "topic": "孝廉", "status": "該当なし", "note": "許升妻の伝を終わりまで読んだ。官の推薦の外にいる人。"}
+ ]
+}

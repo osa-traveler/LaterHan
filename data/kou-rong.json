@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 46, "juan_common": "16", "biography": "寇恂傳（曾孫榮）"},
+ "passages": [
+  {"id": "kourong-p01", "layer": "本文", "quote": "恂曾孫榮論曰傳稱喜怒以類者鮮矣夫喜而不比怒而思難者其惟君子乎子曰伯夷叔齊不念舊惡怨是用希於寇公而見之矣榮少知名桓帝時為侍中性矜絜自貴扵人少所與以此見害於權寵"},
+  {"id": "kourong-p02", "layer": "本文", "quote": "而從兄子尚帝妹益陽長公主帝又聘其從孫女於後宫左右益惡之"},
+  {"id": "kourong-p03", "layer": "本文", "quote": "延熹中遂陷以罪辟與宗族免歸故郡"},
+  {"id": "kourong-p04", "layer": "本文", "quote": "榮恐不免奔闕自訟未至刺史張敬追劾榮以擅去邊有詔捕之榮逃竄數年"},
+  {"id": "kourong-p05", "layer": "本文", "quote": "積窮困乃自亡命中上書曰"},
+  {"id": "kourong-p06", "layer": "本文", "quote": "天廣而無以自覆地厚而無以自載蹈陸土而有沉淪之憂"},
+  {"id": "kourong-p07", "layer": "本文", "quote": "願陛下匄兄弟死命使臣一門頗有遺類"},
+  {"id": "kourong-p08", "layer": "本文", "quote": "帝省章愈怒遂誅榮寇氏由是衰廢"}
+ ],
+ "events": [
+  {"id": "kourong-e01", "person": "kou-rong", "kind": "行状", "office": "侍中", "layer": "本文", "summary": "若くして名を知られ、桓帝の侍中。潔さを矜って人に与しなかったので権寵に害された。従兄の子は帝の妹を娶り、従孫女は後宫に入った。", "participants": [{"role": "時の帝", "name": "桓帝", "person": "huan-di"}, {"role": "相手", "name": "恂", "person": "kou-xun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["kourong-p01", "kourong-p02"], "links": [{"to": "kourong-e02", "kind": "作用"}]},
+  {"id": "kourong-e02", "person": "kou-rong", "kind": "亡命", "date_original": "延熹中", "layer": "本文", "summary": "延熹中、罪に陥れられて故郡に帰され、自ら訟えに闕へ走ると、辺を擅に去ったと劾されて捕縛の詔が出、数年逃げ隠れた。", "participants": [{"role": "弾劾した者", "name": "張敬"}], "evidence": ["kourong-p03", "kourong-p04"]},
+  {"id": "kourong-e03", "person": "kou-rong", "kind": "上書", "layer": "本文", "summary": "亡命の中から「天は広くて自らを覆うに無く、地は厚くて自らを載せるに無い。陸を踏んで沈む憂えがある」と書き、一身で責めを塞ぎ、兄弟の死命を乞うた。", "evidence": ["kourong-p05", "kourong-p06", "kourong-p07"], "links": [{"to": "kourong-e02", "kind": "応答"}, {"to": "kourong-e04", "kind": "作用"}]},
+  {"id": "kourong-e04", "person": "kou-rong", "kind": "誅", "layer": "本文", "summary": "帝は章を省みてますます怒り、榮を誅した。寇氏は衰えた。", "participants": [{"role": "誅した者", "name": "帝", "person": "huan-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["kourong-p08"]}
+ ],
+ "surveys": [
+  {"person": "kou-rong", "topic": "孝廉", "status": "記載なし", "note": "寇恂傳の附の榮の記事を終わりまで読んだ。侍中から。孝廉の記事は無い。"}
+ ]
+}

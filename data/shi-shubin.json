@@ -1,0 +1,13 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 98, "juan_common": "68", "biography": "郭太𫝊"},
+ "passages": [
+  {"id": "shishubin-p01", "layer": "本文", "quote": "史叔賔者陳留人也少有盛名林宗見而告人曰牆髙基下雖得必失後果以論議阿枉敗名云"}
+ ],
+ "events": [
+  {"id": "shishubin-e01", "person": "shi-shubin", "kind": "評価", "layer": "本文", "summary": "若くして盛名があったが、林宗は「牆高く基下し。得ても必ず失う」と言った。のち論議が阿り枉がって名を敗った。", "participants": [{"role": "評価者", "name": "林宗", "person": "guo-linzong"}], "evidence": ["shishubin-p01"]}
+ ],
+ "surveys": [
+  {"person": "shi-shubin", "topic": "孝廉", "status": "記載なし", "note": "郭太傳の附の史叔賓の記事を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 54, "juan_common": "24", "biography": "馬援傳（子廖子防兄子嚴族孫棱）"},
+ "passages": [
+  {"id": "maxu-p01", "layer": "本文", "quote": "續字季則七歲能通論語十三明尚書十六治詩博觀羣籍善九章算術"},
+  {"id": "maxu-p02", "layer": "本文", "quote": "順帝時為䕶羌校尉遷度遼將軍所在有威恩稱"},
+  {"id": "maxu-a01", "layer": "本文", "juan": 114, "juan_common": "84", "biography": "曹世叔妻", "quote": "後又詔融兄續繼昭成之"}
+ ],
+ "events": [
+  {"id": "maxu-e01", "person": "ma-xu", "kind": "学業", "layer": "本文", "summary": "字は季則。七歳で論語、十三で尚書、十六で詩に通じ、群籍を観て九章算術を善くした。", "evidence": ["maxu-p01"], "links": [{"to": "maxu-e02", "kind": "経路"}, {"to": "maxu-e03", "kind": "作用"}]},
+  {"id": "maxu-e02", "person": "ma-xu", "kind": "任命", "office": "䕶羌校尉・度遼將軍", "layer": "本文", "summary": "順帝の時に護羌校尉、度遼將軍。在所で威恩があった。", "participants": [{"role": "時の帝", "name": "順帝", "person": "shun-di"}], "evidence": ["maxu-p02"]},
+  {"id": "maxu-e03", "person": "ma-xu", "kind": "著作", "layer": "本文", "summary": "漢書の表と天文志を、班昭のあとに継いで成した。", "participants": [{"role": "相手", "name": "昭", "person": "ban-zhao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["maxu-a01"]}
+ ],
+ "surveys": [
+  {"person": "ma-xu", "topic": "孝廉", "status": "記載なし", "note": "馬援傳の附の馬續の記事を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

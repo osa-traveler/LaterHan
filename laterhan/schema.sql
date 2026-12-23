@@ -284,3 +284,25 @@ CREATE TABLE IF NOT EXISTS origin_gaps (
     person_id TEXT PRIMARY KEY REFERENCES persons(id),
     reason    TEXT NOT NULL
 );
+
+-- 参照する側の索引。無いと、二度目の投入で、行を書き換えるたびに表を端から読む。
+CREATE INDEX IF NOT EXISTS ix_source_pages_source ON source_pages (source_id);
+CREATE INDEX IF NOT EXISTS ix_passages_page ON passages (page_title);
+CREATE INDEX IF NOT EXISTS ix_passages_source ON passages (source_id);
+CREATE INDEX IF NOT EXISTS ix_events_era ON events (era_id);
+CREATE INDEX IF NOT EXISTS ix_events_person ON events (person_id);
+CREATE INDEX IF NOT EXISTS ix_participants_mention ON event_participants (mention_id);
+CREATE INDEX IF NOT EXISTS ix_participants_person ON event_participants (person_id);
+CREATE INDEX IF NOT EXISTS ix_mentions_passage ON mentions (passage_id);
+CREATE INDEX IF NOT EXISTS ix_identifications_person ON identifications (person_id);
+CREATE INDEX IF NOT EXISTS ix_event_evidence_passage ON event_evidence (passage_id);
+CREATE INDEX IF NOT EXISTS ix_event_links_to ON event_links (to_event);
+CREATE INDEX IF NOT EXISTS ix_relations_person ON relations (person_id);
+CREATE INDEX IF NOT EXISTS ix_relations_other ON relations (other_id);
+CREATE INDEX IF NOT EXISTS ix_relation_evidence_passage ON relation_evidence (passage_id);
+CREATE INDEX IF NOT EXISTS ix_note_persons_person ON note_persons (person_id);
+CREATE INDEX IF NOT EXISTS ix_era_evidence_passage ON era_evidence (passage_id);
+CREATE INDEX IF NOT EXISTS ix_origins_passage ON origins (passage_id);
+CREATE INDEX IF NOT EXISTS ix_origins_place ON origins (place_id);
+CREATE INDEX IF NOT EXISTS ix_origin_via_passage ON origin_via (passage_id);
+CREATE INDEX IF NOT EXISTS ix_origin_via_person ON origin_via (via_person_id);

@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 98, "juan_common": "68", "biography": "郭太𫝊"},
+ "passages": [
+  {"id": "maorong-p01", "layer": "本文", "quote": "茅容字季偉陳留人也年四十餘耕於野時與等軰避雨樹下衆皆夷踞相對容獨危坐愈㳟林宗行見之而竒其異"},
+  {"id": "maorong-p02", "layer": "本文", "quote": "旦日容殺鷄為饌林宗謂為已設既而以共其母自以草蔬與客同飯林宗起拜之曰卿賢乎哉因勸令學卒以成徳"},
+  {"id": "maorong-a01", "layer": "本文", "juan": 83, "juan_common": "53", "biography": "徐穉傳", "quote": "聞之疑其穉也乃選能言語生茅容輕騎追之及於塗容為設飲共言稼穡之事"}
+ ],
+ "events": [
+  {"id": "maorong-e01", "person": "mao-rong", "kind": "発見", "layer": "本文", "summary": "字は季偉。四十余で耕し、雨宿りの樹の下で皆が足を投げ出すなか独り正坐していた。郭林宗が奇として宿を請うた。", "participants": [{"role": "発見者", "name": "林宗", "person": "guo-linzong"}], "evidence": ["maorong-p01"], "links": [{"to": "maorong-e02", "kind": "経路"}]},
+  {"id": "maorong-e02", "person": "mao-rong", "kind": "行状", "layer": "本文", "summary": "翌朝に鶏を殺したのを自分のためと思うと、母に供し、客とは草蔬で食べた。林宗は拝して「賢なるかな」と学ばせ、徳を成した。", "participants": [{"role": "評価者", "name": "林宗", "person": "guo-linzong"}], "evidence": ["maorong-p02"], "links": [{"to": "maorong-e03", "kind": "経路"}]},
+  {"id": "maorong-e03", "person": "mao-rong", "kind": "使者", "layer": "本文", "summary": "黃瓊の葬で、名のらず去った徐穉らしい人を、会した名士に選ばれて軽騎で追い、稼穡のことを語った。", "participants": [{"role": "相手", "name": "穉", "person": "xu-zhi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["maorong-a01"]}
+ ],
+ "surveys": [
+  {"person": "mao-rong", "topic": "孝廉", "status": "記載なし", "note": "郭太傳の附の茅容の記事を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

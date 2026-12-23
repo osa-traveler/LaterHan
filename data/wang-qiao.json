@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112上", "juan_common": "82上", "biography": "王喬傳"},
+ "passages": [
+  {"id": "wangqiao-p01", "layer": "本文", "quote": "王喬者河東人也顯宗世為葉令喬有神術"},
+  {"id": "wangqiao-p02", "layer": "本文", "quote": "輒有雙鳬從東南飛來於是候鳬至舉羅張之但得一隻舄焉"},
+  {"id": "wangqiao-p03", "layer": "本文", "quote": "喬曰天帝獨召我邪乃沐浴服飾寢其中盖便立覆"},
+  {"id": "wangqiao-p04", "layer": "本文", "quote": "百姓乃為立廟號葉君祠"},
+  {"id": "wangqiao-p05", "layer": "本文", "quote": "或云此即古仙人王子喬也"}
+ ],
+ "events": [
+  {"id": "wangqiao-e01", "person": "wang-qiao", "kind": "逸話", "office": "葉令", "layer": "本文", "summary": "河東の人で、顯宗の世の葉令。朔望に車騎も無く朝に来るのを帝が怪しみ、太史に見張らせると、二羽の鳧が飛んで来た。網で捕えると、尚書の官属に賜った靴の片方だった。", "participants": [{"role": "相手", "name": "顯宗", "person": "ming-di"}], "evidence": ["wangqiao-p01", "wangqiao-p02"]},
+  {"id": "wangqiao-e02", "person": "wang-qiao", "kind": "死", "layer": "本文", "summary": "天が玉棺を堂の前に下し、吏が押しても動かない。「天帝が私だけを召すのか」と沐浴して中に寝ると、蓋が閉じたと伝わる。百姓は葉君祠を立てた。", "evidence": ["wangqiao-p03", "wangqiao-p04"]}
+ ],
+ "notes": [
+  {"id": "wangqiao-q01", "kind": "考察", "person": "wang-qiao", "title": "仙人の話が重なる", "detail": "伝の末は「これは古の仙人の王子喬だともいう」と結ぶ。葉縣の実在の令に、名の似た仙人の話が重なったのかもしれない。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["wangqiao-p05"]}
+ ],
+ "surveys": [
+  {"person": "wang-qiao", "topic": "孝廉", "status": "記載なし", "note": "王喬傳を終わりまで読んだ。葉令。孝廉の記事は無い。"}
+ ]
+}

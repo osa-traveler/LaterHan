@@ -19,8 +19,8 @@
  "events": [
   {"id": "lxn-e01", "person": "li-xun-an", "kind": "出自", "layer": "本文", "summary": "字は叔英、安定臨涇の人。韓詩を習い、いつも数百人に教えた。", "evidence": ["lxn-p01"]},
   {"id": "lxn-e02", "person": "li-xun-an", "kind": "招聘", "layer": "本文", "count_status": "件数不定", "summary": "太守の李鴻が功曹に請うたが、着く前に州に辟された。鴻が死ぬと州命に応じず、喪を郷里に送り、三年の喪に服した。", "participants": [{"role": "招聘者", "name": "李鴻", "person": "li-hong-ych"}], "evidence": ["lxn-p02", "lxn-p03"]},
-  {"id": "lxn-e03", "person": "li-xun-an", "kind": "辟召", "office": "侍御史", "layer": "本文", "count_status": "1件", "summary": "司徒の桓虞の府に辟され、侍御史となった。", "participants": [{"role": "辟した者", "name": "桓虞", "person": "huan-yu-st"}], "evidence": ["lxn-p04"]},
-  {"id": "lxn-e04", "person": "li-xun-an", "kind": "使者", "layer": "本文", "summary": "幽州に使いし、通った山川・屯田・集落をみな図に写して百余巻を奉り、肅宗に嘉された。", "participants": [{"role": "評価者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["lxn-p05"], "links": [{"to": "lxn-e03", "kind": "作用"}]},
+  {"id": "lxn-e03", "person": "li-xun-an", "kind": "辟召", "office": "侍御史", "layer": "本文", "count_status": "1件", "summary": "司徒の桓虞の府に辟され、侍御史となった。", "participants": [{"role": "辟した者", "name": "桓虞", "person": "huan-yu-st"}], "evidence": ["lxn-p04"], "links": [{"to": "lxn-e04", "kind": "作用"}]},
+  {"id": "lxn-e04", "person": "li-xun-an", "kind": "使者", "layer": "本文", "summary": "幽州に使いし、通った山川・屯田・集落をみな図に写して百余巻を奉り、肅宗に嘉された。", "participants": [{"role": "評価者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["lxn-p05"]},
   {"id": "lxn-e05", "person": "li-xun-an", "kind": "行状", "office": "兖州刺史", "layer": "本文", "summary": "兖州刺史として、いつも羊の皮に坐り、布の被を用いた。", "evidence": ["lxn-p06"]},
   {"id": "lxn-e06", "person": "li-xun-an", "kind": "免職", "office": "張掖太守", "layer": "本文", "summary": "張掖太守のとき、州郡がみな竇憲に礼物を贈るなか従わず、憲に奏されて免じられた。", "participants": [{"role": "弾劾した者", "name": "竇憲", "person": "dou-xian"}], "evidence": ["lxn-p07"]},
   {"id": "lxn-e07", "person": "li-xun-an", "kind": "治績", "office": "西域副校尉", "layer": "本文", "summary": "西域副校尉となり、贈られる奴婢・名馬・金銀を一つも受けず、匈奴の将を斬って道を通じた。", "evidence": ["lxn-p08", "lxn-p09", "lxn-p10"]},

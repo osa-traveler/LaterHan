@@ -1,0 +1,16 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "許曼傳"},
+ "passages": [
+  {"id": "xuman-p01", "layer": "本文", "quote": "許曼者汝南平輿人也祖父峻字季山善卜占之術"},
+  {"id": "xuman-p02", "layer": "本文", "quote": "行遇道士張巨君授以方術所著易林至今行於世曼少傳峻學"},
+  {"id": "xuman-p03", "layer": "本文", "quote": "三歲之後君當為邊官有東名當東北行三千里復五年更為大將軍南征延熹元年緄出為遼東太守討鮮卑至五年復拜車騎將軍擊武陵蠻賊皆如占"}
+ ],
+ "events": [
+  {"id": "xuman-e01", "person": "xu-man", "kind": "出自", "layer": "本文", "summary": "汝南平輿の人。祖父の峻は病が癒えず太山に命を請いに行く道で道士の張巨君に術を授かったといい、易林を著した。", "participants": [{"role": "祖父", "name": "峻"}], "evidence": ["xuman-p01", "xuman-p02"], "links": [{"to": "xuman-e02", "kind": "経路"}]},
+  {"id": "xuman-e02", "person": "xu-man", "kind": "問答", "layer": "本文", "summary": "隴西太守になった馮緄の笥から赤い蛇が二匹出て南北に分かれた。三年後に東北の辺官、さらに五年で大將軍として南征すると占い、そのとおりになったと伝わる。", "participants": [{"role": "相手", "name": "緄", "person": "feng-gun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xuman-p03"]}
+ ],
+ "surveys": [
+  {"person": "xu-man", "topic": "孝廉", "status": "記載なし", "note": "許曼傳を終わりまで読んだ。仕えた記事も孝廉の記事も無い。"}
+ ]
+}

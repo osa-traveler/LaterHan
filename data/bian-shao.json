@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110上", "juan_common": "80上", "biography": "邊韶傳"},
+ "passages": [
+  {"id": "bianshao-p01", "layer": "本文", "quote": "邊韶字孝先陳留浚儀人也以文學知名教授數百人"},
+  {"id": "bianshao-p02", "layer": "本文", "quote": "曾晝日假臥弟子私謿之曰邊孝先腹便便懶讀書但欲眠韶潛聞之應時對曰邊為姓孝為字腹便便五經笥但欲眠思經事寐與周公通夢静與孔子同意師而可謿出何典記謿者大慙"},
+  {"id": "bianshao-p03", "layer": "本文", "quote": "桓帝時為臨潁侯相徴拜太中大夫著作東觀再遷北地太守入拜尚書令後為陳相卒官"},
+  {"id": "bianshao-p04", "layer": "本文", "quote": "著詩頌碑銘書策凡十五篇"}
+ ],
+ "events": [
+  {"id": "bianshao-e01", "person": "bian-shao", "kind": "出自", "layer": "本文", "summary": "字は孝先、陳留浚儀の人。文学で知られ、数百人に教えた。", "evidence": ["bianshao-p01"]},
+  {"id": "bianshao-e02", "person": "bian-shao", "kind": "問答", "layer": "本文", "summary": "昼寝していると弟子が「邊孝先、腹は便便、書を読むに懶く、ただ眠らんと欲す」と嘲った。韶は「便便たるは五経の笥、眠らんと欲するは経を思うため。寐ては周公と夢を通じ、静かなるは孔子と意を同じくす。師を嘲ってよいとは何の典にある」と応じた。", "participants": [{"role": "相手", "name": "弟子"}], "evidence": ["bianshao-p02"]},
+  {"id": "bianshao-e03", "person": "bian-shao", "kind": "任命", "office": "臨潁侯相・太中大夫・北地太守・尚書令・陳相", "layer": "本文", "summary": "桓帝の時に臨潁侯相、太中大夫として東觀で著作し、北地太守、尚書令、陳相となって在官で死んだ。", "participants": [{"role": "時の帝", "name": "桓帝", "person": "huan-di"}], "evidence": ["bianshao-p03"]},
+  {"id": "bianshao-e04", "person": "bian-shao", "kind": "著作", "layer": "本文", "summary": "詩・頌・碑銘・書策、十五篇。", "evidence": ["bianshao-p04"]}
+ ],
+ "surveys": [
+  {"person": "bian-shao", "topic": "孝廉", "status": "記載なし", "note": "邊韶傳を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

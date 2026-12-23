@@ -1,0 +1,50 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 45, "juan_common": "15", "biography": "王常傳"},
+ "passages": [
+  {"id": "wangchangyq-p01", "layer": "本文", "quote": "王常字顔卿潁川舞陽人也王莽末為弟報仇亡命江夏"},
+  {"id": "wangchangyq-p02", "layer": "本文", "quote": "與王鳳王匡等起兵雲杜綠林中聚衆數萬人以常為偏裨"},
+  {"id": "wangchangyq-p03", "layer": "本文", "quote": "後與成丹張卬别入南郡藍口號下江兵王莽遣嚴尤陳茂擊破之"},
+  {"id": "wangchangyq-p04", "layer": "本文", "quote": "引軍與荆州牧戰於上唐大破之"},
+  {"id": "wangchangyq-p05", "layer": "本文", "quote": "願見下江一賢将議大事成丹張卬共推遣常伯升見常說以合從之利"},
+  {"id": "wangchangyq-p06", "layer": "本文", "quote": "今劉氏復興即真主也誠思出身為用輔成大功"},
+  {"id": "wangchangyq-p07", "layer": "本文", "quote": "大丈夫既起當各自為主何故受人制乎"},
+  {"id": "wangchangyq-p08", "layer": "本文", "quote": "夫民所怨者天所去也民所思者天所與也舉大事必當下順民心上合天意功乃可成"},
+  {"id": "wangchangyq-p09", "layer": "本文", "quote": "即引兵與漢軍及新市平林合於是諸部齊心同力"},
+  {"id": "wangchangyq-p10", "layer": "本文", "quote": "及諸将議立宗室唯常與南陽士大夫同意欲立伯升而朱鮪張卬等不聼"},
+  {"id": "wangchangyq-p11", "layer": "本文", "quote": "及更始立以常為廷尉大将軍封知命侯别徇汝南沛郡還入昆陽與光武共擊破王尋王邑"},
+  {"id": "wangchangyq-p12", "layer": "本文", "quote": "封為鄧王食八縣賜姓劉氏常性恭儉遵法度南方稱之"},
+  {"id": "wangchangyq-p13", "layer": "本文", "quote": "建武二年夏常将妻子詣洛陽肉袒自歸光武見常甚歡勞之曰王廷尉良苦毎念往時共更艱戹何日忘之莫往莫来豈違平生之言乎"},
+  {"id": "wangchangyq-p14", "layer": "本文", "quote": "今得見闕庭死無遺恨"},
+  {"id": "wangchangyq-p15", "layer": "本文", "quote": "常以匹夫興義兵眀扵知天命"},
+  {"id": "wangchangyq-p16", "layer": "本文", "quote": "拜為左曹封山桑侯"},
+  {"id": "wangchangyq-p17", "layer": "本文", "quote": "此家率下江諸将輔翼漢室心如金石真忠臣也是日遷常為漢忠将軍"},
+  {"id": "wangchangyq-p18", "layer": "本文", "quote": "後帝於大㑹中指常謂羣臣曰"},
+  {"id": "wangchangyq-p19", "layer": "本文", "quote": "遣南擊鄧奉董訢"},
+  {"id": "wangchangyq-p20", "layer": "本文", "quote": "常部當城門戰一日數合賊反走入城常追迫之城上射矢雨下帝從百餘騎自城南髙處望常戰力甚馳遣中黄門詔使引還賊遂降"},
+  {"id": "wangchangyq-p21", "layer": "本文", "quote": "七年使使者持璽書即拜常為横野大将軍位次與諸将絶席常别擊破隗囂将高峻於朝那"},
+  {"id": "wangchangyq-p22", "layer": "本文", "quote": "後北屯故安拒盧芳"},
+  {"id": "wangchangyq-p23", "layer": "本文", "quote": "十二年薨于屯所謚曰節侯子廣嗣"},
+  {"id": "wangchangyq-p24", "layer": "本文", "quote": "大丈夫既起當各自為主"},
+  {"id": "wangchangyq-p25", "layer": "本文", "quote": "以秦項之埶尚至夷覆"}
+ ],
+ "events": [
+  {"id": "wangchangyq-e01", "person": "wang-chang-yq", "kind": "亡命", "date_original": "王莽末", "layer": "本文", "summary": "字は顔卿、潁川舞陽の人。王莽の末、弟の仇を討って江夏に亡命した。", "evidence": ["wangchangyq-p01"], "links": [{"to": "wangchangyq-e02", "kind": "経路"}]},
+  {"id": "wangchangyq-e02", "person": "wang-chang-yq", "kind": "起兵", "layer": "本文", "summary": "王鳳・王匡らと緑林で数万を集め、成丹・張卬と別れて藍口に入り「下江兵」と号した。嚴尤に破られ、立て直して荆州牧を上唐で大いに破った。", "participants": [{"role": "共同者", "name": "王鳳"}, {"role": "共同者", "name": "王匡"}, {"role": "共同者", "name": "成丹"}, {"role": "共同者", "name": "張卬", "person": "zhang-ang"}, {"role": "敗った者", "name": "嚴尤", "person": "yan-you"}], "evidence": ["wangchangyq-p02", "wangchangyq-p03", "wangchangyq-p04"], "links": [{"to": "wangchangyq-e03", "kind": "作用"}]},
+  {"id": "wangchangyq-e03", "person": "wang-chang-yq", "kind": "同志", "layer": "本文", "summary": "小長安で敗れた伯升が、光武と李通を連れて訪ね「一賢将と大事を議したい」と言った。常は「劉氏が復た興れば真の主だ」と、深く結んだ。", "participants": [{"role": "説いた者", "name": "伯升", "person": "liu-bosheng"}], "evidence": ["wangchangyq-p05", "wangchangyq-p06"], "links": [{"to": "wangchangyq-e04", "kind": "経路"}]},
+  {"id": "wangchangyq-e04", "person": "wang-chang-yq", "kind": "進言", "layer": "本文", "summary": "「丈夫なら自ら主となるべきで、なぜ人の制を受ける」という丹と卬、諸将に、民の怨むところは天の去るところ、民の思うところは天の与するところだと説いて、漢兵と合わせた。", "evidence": ["wangchangyq-p07", "wangchangyq-p08", "wangchangyq-p09"], "links": [{"to": "wangchangyq-e05", "kind": "経路"}]},
+  {"id": "wangchangyq-e05", "person": "wang-chang-yq", "kind": "推戴", "layer": "本文", "summary": "宗室を立てる議で、常は南陽の士大夫とともに伯升を立てようとしたが、朱鮪・張卬らが聴かなかった。", "participants": [{"role": "拒んだ者", "name": "朱鮪", "person": "zhu-wei"}, {"role": "拒んだ者", "name": "張卬", "person": "zhang-ang"}, {"role": "立てられた者", "name": "伯升", "person": "liu-bosheng"}], "evidence": ["wangchangyq-p10"]},
+  {"id": "wangchangyq-e06", "person": "wang-chang-yq", "kind": "封爵", "office": "廷尉大将軍・行南陽太守事", "layer": "本文", "summary": "更始の廷尉大将軍・知命侯となり、昆陽で光武と王尋・王邑を破った。鄧王に封じられ劉の姓を賜ったが、恭倹で法を守った。", "participants": [{"role": "封じた者", "name": "更始", "person": "gengshi-di"}, {"role": "共同者", "name": "光武", "person": "guangwu-di"}, {"role": "敗れた者", "name": "王尋"}, {"role": "敗れた者", "name": "王邑", "person": "wang-yi-mang"}], "evidence": ["wangchangyq-p11", "wangchangyq-p12"], "links": [{"to": "wangchangyq-e05", "kind": "応答"}, {"to": "wangchangyq-e07", "kind": "経路"}]},
+  {"id": "wangchangyq-e07", "person": "wang-chang-yq", "kind": "帰属", "date_original": "建武二年", "layer": "本文", "summary": "建武二年の夏、妻子を連れて洛陽に来て肉袒した。光武は喜び「王廷尉、ご苦労だった。往って来ないのは平生の言に違わないか」と戯れ、常は「死んでも恨みはない」と謝した。", "participants": [{"role": "迎えた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["wangchangyq-p13", "wangchangyq-p14"]},
+  {"id": "wangchangyq-e08", "person": "wang-chang-yq", "kind": "評価", "office": "左曹・漢忠将軍", "layer": "本文", "summary": "帝は群臣に、常は匹夫で義兵を興し天命を知る者だと言い、左曹・山桑侯とし、のち「心は金石のような真の忠臣だ」と言って漢忠将軍とした。", "participants": [{"role": "評価者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wangchangyq-p15", "wangchangyq-p16", "wangchangyq-p17", "wangchangyq-p18"], "links": [{"to": "wangchangyq-e07", "kind": "応答"}, {"to": "wangchangyq-e09", "kind": "経路"}]},
+  {"id": "wangchangyq-e09", "person": "wang-chang-yq", "kind": "戦功", "layer": "本文", "summary": "鄧奉・董訢、河間・漁陽の屯聚を撃ち、下邳では城門で一日に何度も戦い、城上の矢が雨のように降るので、望み見た帝が使いを馳せて引かせた。", "participants": [{"role": "討たれる者", "name": "鄧奉", "person": "deng-feng-xy"}, {"role": "討たれる者", "name": "董訢"}], "evidence": ["wangchangyq-p19", "wangchangyq-p20"], "links": [{"to": "wangchangyq-e10", "kind": "経路"}]},
+  {"id": "wangchangyq-e10", "person": "wang-chang-yq", "kind": "任命", "office": "横野大将軍", "date_original": "七年", "date_reading": {"era": "建武", "year": 7, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "七年、横野大将軍となり、位は諸将と席を絶った。隗囂の将の高峻を朝那に破り、盧芳を故安で防いだ。", "participants": [{"role": "敵", "name": "隗囂", "person": "wei-xiao"}, {"role": "敗れた者", "name": "高峻"}, {"role": "敵", "name": "盧芳", "person": "lu-fang"}], "evidence": ["wangchangyq-p21", "wangchangyq-p22"]},
+  {"id": "wangchangyq-e11", "person": "wang-chang-yq", "kind": "死", "date_original": "十二年", "date_reading": {"era": "建武", "year": 12, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "建武十二年、屯所で死に、節侯と諡された。", "evidence": ["wangchangyq-p23"]}
+ ],
+ "notes": [
+  {"id": "wangchangyq-q01", "kind": "考察", "person": "wang-chang-yq", "persons": ["liu-bosheng", "guangwu-di", "zhu-wei", "zhang-ang"], "title": "流民の軍を、漢の軍に変えた説得", "detail": "下江・新市・平林は飢えた民の兵で、「各自が主となればよい」という声が初めの答えだった。王常は、秦と項羽の失敗を引いて民の思いを得よと説いた。伯升を立てる案が破れたあとも、更始の下で働き、光武に帰している。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["wangchangyq-e04", "wangchangyq-e05", "wangchangyq-e07"], "evidence": ["wangchangyq-p24", "wangchangyq-p25"]}
+ ],
+ "surveys": [
+  {"person": "wang-chang-yq", "topic": "孝廉", "status": "記載なし", "note": "王常傳を終わりまで読んだ。起兵から将。孝廉の記事は無い。"}
+ ]
+}

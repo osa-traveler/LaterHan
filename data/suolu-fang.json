@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 111, "juan_common": "81", "biography": "索盧放傳"},
+ "passages": [
+  {"id": "suolufang-p01", "layer": "本文", "quote": "索盧放字君陽東郡人也以尚書教授千餘人"},
+  {"id": "suolufang-p02", "layer": "本文", "quote": "夫使功者不如使過願以身代太守之命遂前就斬使者義而赦之由是顯名"},
+  {"id": "suolufang-p03", "layer": "本文", "quote": "建武六年徴為洛陽令政有能名以病乞身徙諫議大夫數納忠言後以疾去"},
+  {"id": "suolufang-p04", "layer": "本文", "quote": "建武末復徵不起光武使人輿之見於南宫雲臺賜榖二千斛遣歸"}
+ ],
+ "events": [
+  {"id": "suolufang-e01", "person": "suolu-fang", "kind": "出自", "layer": "本文", "summary": "字は君陽、東郡の人。尚書を千余人に教えた。", "evidence": ["suolufang-p01"]},
+  {"id": "suolufang-e02", "person": "suolu-fang", "kind": "救済", "office": "門下掾", "layer": "本文", "summary": "郡の門下掾のとき、更始の使者が太守を斬ろうとした。「功ある者を使うより過ちある者を使うがよい。身をもって代わりたい」と進み出て、使者は義として許した。", "participants": [{"role": "救われた者", "name": "太守"}], "evidence": ["suolufang-p02"], "links": [{"to": "suolufang-e03", "kind": "経路"}]},
+  {"id": "suolufang-e03", "person": "suolu-fang", "kind": "任命", "office": "洛陽令・諫議大夫", "date_original": "建武六年", "layer": "本文", "summary": "建武六年に洛陽令、有能の名があった。病で乞い、諫議大夫となって忠言を納れた。", "evidence": ["suolufang-p03"], "links": [{"to": "suolufang-e04", "kind": "経路"}]},
+  {"id": "suolufang-e04", "person": "suolu-fang", "kind": "召見", "date_original": "建武末", "layer": "本文", "summary": "建武の末に徴されて起たず、光武は人に輿で運ばせて雲臺で会い、穀二千斛を賜って帰した。", "participants": [{"role": "徴した者", "name": "光武", "person": "guangwu-di"}], "evidence": ["suolufang-p04"]}
+ ],
+ "surveys": [
+  {"person": "suolu-fang", "topic": "孝廉", "status": "記載なし", "note": "索盧放傳を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 76, "juan_common": "46", "biography": "郭躬傳（弟子鎭）"},
+ "passages": [
+  {"id": "guozhen-p01", "layer": "本文", "quote": "鎭字桓鍾少脩家業辟太尉府"},
+  {"id": "guozhen-p02", "layer": "本文", "quote": "再遷延光中為尚書及中黃門孫程誅中常侍江京等而立濟隂王鎭率羽林士擊殺衞尉閻景以成大功"},
+  {"id": "guozhen-p03", "layer": "本文", "quote": "再遷尚書令太傅三公奏鎭冒犯白刃手劔賊臣姦黨殄滅宗廟以寧功比劉章宜顯爵土以勵忠貞乃封鎭為定潁侯食邑二千戸"},
+  {"id": "guozhen-p04", "layer": "本文", "quote": "拜河南尹轉廷尉免永建四年卒於家"},
+  {"id": "guozhen-p05", "layer": "本文", "quote": "順帝追思鎮功下詔賜鎭諡曰昭武侯"},
+  {"id": "guozhen-p06", "layer": "本文", "quote": "長子賀當嗣爵讓與小弟時而逃去積數年詔大鴻臚下州郡追之賀不得已乃出受封累遷復至廷尉"},
+  {"id": "guozhen-p07", "layer": "本文", "quote": "弟子鎭鎭字桓鍾"}
+ ],
+ "events": [
+  {"id": "guozhen-e01", "person": "guo-zhen", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "字は桓鍾。家業の法律を修め、太尉府に辟された。", "evidence": ["guozhen-p01"], "links": [{"to": "guozhen-e02", "kind": "経路"}]},
+  {"id": "guozhen-e02", "person": "guo-zhen", "kind": "戦功", "office": "尚書", "date_original": "延光中", "layer": "本文", "summary": "延光中に尚書。孫程が江京らを誅して濟陰王を立てたとき、羽林の士を率いて衞尉の閻景を撃ち殺し、大功を成した。", "participants": [{"role": "共同者", "name": "孫程", "person": "sun-cheng"}, {"role": "殺された者", "name": "閻景", "person": "yan-jing-ws"}, {"role": "立てられた者", "name": "濟隂王", "person": "shun-di"}], "evidence": ["guozhen-p02"]},
+  {"id": "guozhen-e03", "person": "guo-zhen", "kind": "封爵", "office": "尚書令", "layer": "本文", "summary": "尚書令。太傅と三公が、刃を冒して賊臣を斬った功は劉章に比すると奏し、定潁侯に封じられた。", "evidence": ["guozhen-p03"], "links": [{"to": "guozhen-e02", "kind": "応答"}, {"to": "guozhen-e04", "kind": "経路"}]},
+  {"id": "guozhen-e04", "person": "guo-zhen", "kind": "任命", "office": "河南尹・廷尉", "layer": "本文", "summary": "河南尹、廷尉となって免じ、永建四年に家で死んだ。のち順帝が功を思い、昭武侯と諡した。", "participants": [{"role": "賜った者", "name": "順帝", "person": "shun-di"}], "evidence": ["guozhen-p04", "guozhen-p05"]},
+  {"id": "guozhen-e05", "person": "guo-zhen", "kind": "逸話", "layer": "本文", "summary": "長子の賀は爵を弟に譲って逃げ、数年、州郡に追われてやむなく受け、廷尉に至った。", "participants": [{"role": "子", "name": "賀"}], "evidence": ["guozhen-p06"]}
+ ],
+ "relations": [
+  {"id": "guozhen-r01", "person": "guo-zhen", "kind": "叔父", "other": "guo-gong-tw", "layer": "本文", "note": "躬の弟の子。躬は伯父にあたるが、続柄は「叔父」として置く。", "evidence": ["guozhen-p07"]}
+ ],
+ "surveys": [
+  {"person": "guo-zhen", "topic": "孝廉", "status": "記載なし", "note": "郭躬傳の弟の子の鎭の附を読んだ。太尉府の辟。孝廉の記事は無い。"}
+ ]
+}

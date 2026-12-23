@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 85, "juan_common": "55", "biography": "河間孝王開傳"},
+ "passages": [
+  {"id": "liuyilw-p01", "layer": "本文", "quote": "鄧太后徴濟北河間王諸子詣京師竒翼美儀容故以為平原懷王後焉留在京師"},
+  {"id": "liuyilw-p02", "layer": "本文", "quote": "安帝乳母王聖與中常侍江京等譖鄧騭兄弟及翼云與中大夫趙王謀圖不軌"},
+  {"id": "liuyilw-p03", "layer": "本文", "quote": "貶為都鄉侯遣歸河間翼於是謝賔客閉門自處"},
+  {"id": "liuyilw-p04", "layer": "本文", "quote": "翼卒子志嗣為大將軍梁冀所立是為桓帝"},
+  {"id": "liuyilw-p05", "layer": "本文", "quote": "蠡吾先侯曰孝崇皇廟曰烈廟陵曰博陵"}
+ ],
+ "events": [
+  {"id": "liuyilw-e01", "person": "liu-yi-lw", "kind": "封爵", "date_original": "元初六年", "date_reading": {"era": "元初", "year": 6, "certainty": "文脈", "reason": "前に出る「元初」の年の数えに続く。"}, "layer": "本文", "summary": "元初六年、諸王の子とともに徴され、鄧太后に奇とされて平原懷王の後となった。", "participants": [{"role": "相手", "name": "鄧太后", "person": "deng-taihou"}, {"role": "相手", "name": "平原懷王", "person": "liu-sheng-py"}], "evidence": ["liuyilw-p01"]},
+  {"id": "liuyilw-e02", "person": "liu-yi-lw", "kind": "誣告", "layer": "本文", "summary": "太后が崩じると、王聖と江京らに、鄧騭兄弟と不軌を図ると譖られ、都鄉侯に貶されて河間へ帰された。賓客を謝して門を閉じた。", "participants": [{"role": "誣告者", "name": "王聖", "person": "wang-sheng"}, {"role": "誣告者", "name": "江京", "person": "jiang-jing"}, {"role": "相手", "name": "鄧騭", "person": "deng-zhi"}], "evidence": ["liuyilw-p02", "liuyilw-p03"], "links": [{"to": "liuyilw-e01", "kind": "応答"}, {"to": "liuyilw-e03", "kind": "経路"}]},
+  {"id": "liuyilw-e03", "person": "liu-yi-lw", "kind": "追贈", "layer": "本文", "summary": "父が蠡吾縣を分けて封じさせた。死後、子の志が梁冀に立てられて桓帝となり、孝崇皇と追尊された。", "participants": [{"role": "相手", "name": "志", "person": "huan-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "立てた者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["liuyilw-p04", "liuyilw-p05"]}
+ ],
+ "surveys": [
+  {"person": "liu-yi-lw", "topic": "孝廉", "status": "該当なし", "note": "河間孝王開傳の附の翼の記事を終わりまで読んだ。推薦の入口を通らない。"}
+ ]
+}

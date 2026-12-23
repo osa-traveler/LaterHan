@@ -16,9 +16,9 @@
  "events": [
   {"id": "thi-e01", "person": "tong-hui", "kind": "出自", "layer": "本文", "summary": "字は漢宗、琅邪姑幕の人。父の仲玉は凶荒に家を傾けて百を数える人を救った。", "evidence": ["thi-p01"]},
   {"id": "thi-e02", "person": "tong-hui", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司徒の楊賜に、法を執ること廉平と聞かれて辟された。", "participants": [{"role": "辟した者", "name": "楊賜", "person": "yang-ci"}], "evidence": ["thi-p02"]},
-  {"id": "thi-e03", "person": "tong-hui", "kind": "行状", "layer": "本文", "summary": "賜が劾されて掾屬がみな去るなか、一人で闕に行って争った。理を得て皆が戻ると、杖をついて去った。", "evidence": ["thi-p03"], "links": [{"to": "thi-e02", "kind": "応答"}]},
-  {"id": "thi-e04", "person": "tong-hui", "kind": "任命", "office": "不其令", "layer": "本文", "summary": "再び公府に辟されて不其令となった。獄に囚はなく、二万余戸が移ってきた。", "evidence": ["thi-p04", "thi-p05"], "links": [{"to": "thi-e03", "kind": "作用"}]},
-  {"id": "thi-e05", "person": "tong-hui", "kind": "逸話", "layer": "本文", "summary": "人を害した虎を二頭捕え「人を殺したなら頭を垂れて罪に服せ、違うなら呼んで冤を称せ」と呪した。頭を垂れた虎を殺し、吼えた虎を放した。", "evidence": ["thi-p06"], "links": [{"to": "thi-e04", "kind": "作用"}]},
+  {"id": "thi-e03", "person": "tong-hui", "kind": "行状", "layer": "本文", "summary": "賜が劾されて掾屬がみな去るなか、一人で闕に行って争った。理を得て皆が戻ると、杖をついて去った。", "evidence": ["thi-p03"], "links": [{"to": "thi-e02", "kind": "応答"}, {"to": "thi-e04", "kind": "作用"}]},
+  {"id": "thi-e04", "person": "tong-hui", "kind": "任命", "office": "不其令", "layer": "本文", "summary": "再び公府に辟されて不其令となった。獄に囚はなく、二万余戸が移ってきた。", "evidence": ["thi-p04", "thi-p05"], "links": [{"to": "thi-e05", "kind": "作用"}]},
+  {"id": "thi-e05", "person": "tong-hui", "kind": "逸話", "layer": "本文", "summary": "人を害した虎を二頭捕え「人を殺したなら頭を垂れて罪に服せ、違うなら呼んで冤を称せ」と呪した。頭を垂れた虎を殺し、吼えた虎を放した。", "evidence": ["thi-p06"]},
   {"id": "thi-e06", "person": "tong-hui", "kind": "死", "office": "丹陽太守", "layer": "本文", "summary": "尤異に挙げられて丹陽太守となり、にわかに病んで死んだ。", "evidence": ["thi-p07"]},
   {"id": "thi-e07", "person": "tong-yi", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "弟の翊は、兄が用いられるまで口がきけないふりをして仕えず、兄が命を受けてから孝廉に就いた。", "evidence": ["thi-p08"], "links": [{"to": "thi-e08", "kind": "経路"}]},
   {"id": "thi-e08", "person": "tong-yi", "kind": "任命", "office": "須昌長", "layer": "本文", "summary": "翊は須昌長となり、生きているうちに碑を立てられた。", "evidence": ["thi-p09"]}

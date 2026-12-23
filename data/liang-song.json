@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 64, "juan_common": "34", "biography": "梁統傳　（子松竦曾孫商𤣥孫冀）"},
+ "passages": [
+  {"id": "liangsong-p01", "layer": "本文", "quote": "松字伯孫少為郎尚光武女舞隂長公主再遷虎賁中郎將松博通經書明習故事與諸儒脩明堂辟雍郊祀封禪禮儀常與論議寵幸莫比"},
+  {"id": "liangsong-p02", "layer": "本文", "quote": "光武崩受遺詔輔政永平元年遷太僕"},
+  {"id": "liangsong-p03", "layer": "本文", "quote": "松數為私書請託郡縣二年發覺免官遂懐怨望"},
+  {"id": "liangsong-p04", "layer": "本文", "quote": "四年冬乃縣飛書誹謗下獄死國除"},
+  {"id": "liangsong-p05", "layer": "本文", "quote": "子松嗣"},
+  {"id": "liangsong-p06", "layer": "本文", "quote": "尚光武女舞隂長公主"},
+  {"id": "liangsong-p07", "layer": "本文", "quote": "松數為私書請託郡縣"}
+ ],
+ "events": [
+  {"id": "liangsong-e01", "person": "liang-song", "kind": "任用", "office": "虎賁中郎將", "layer": "本文", "summary": "字は伯孫。郎となり、光武の女の舞陰長公主を娶って虎賁中郎將。経書と故事に明るく、明堂・辟雍・郊祀・封禪の礼を定め、寵は並ぶ者が無かった。", "participants": [{"role": "妻", "name": "舞隂長公主", "person": "wuyin-gongzhu"}], "evidence": ["liangsong-p01"], "links": [{"to": "liangsong-e02", "kind": "経路"}]},
+  {"id": "liangsong-e02", "person": "liang-song", "kind": "任命", "office": "太僕", "date_original": "永平元年", "layer": "本文", "summary": "光武の遺詔で政を輔け、永平元年に太僕。", "evidence": ["liangsong-p02"], "links": [{"to": "liangsong-e03", "kind": "経路"}]},
+  {"id": "liangsong-e03", "person": "liang-song", "kind": "免職", "date_original": "二年", "date_reading": {"era": "永平", "year": 2, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "たびたび私書で郡縣に請託し、二年に発覚して免じられ、怨みを抱いた。", "evidence": ["liangsong-p03"], "links": [{"to": "liangsong-e04", "kind": "経路"}]},
+  {"id": "liangsong-e04", "person": "liang-song", "kind": "下獄", "date_original": "四年", "date_reading": {"era": "永平", "year": 4, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "四年の冬、名を隠した誹謗の書を掛け、獄に下されて死に、国は除かれた。", "evidence": ["liangsong-p04"]}
+ ],
+ "relations": [
+  {"id": "liangsong-r01", "person": "liang-song", "kind": "父", "other": "liang-tong", "layer": "本文", "note": "統が父。", "evidence": ["liangsong-p05"]},
+  {"id": "liangsong-r02", "person": "liang-song", "kind": "妻", "other": "wuyin-gongzhu", "layer": "本文", "note": "光武帝の女が妻。", "evidence": ["liangsong-p06"]}
+ ],
+ "notes": [
+  {"id": "liangsong-q01", "kind": "調べたいこと", "person": "liang-song", "persons": ["ma-yuan"], "title": "馬援との怨み", "detail": "馬援伝に、梁松が馬援を恨んで、死後に陥れる記事がある。この伝は触れない。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["liangsong-p07"]}
+ ],
+ "surveys": [
+  {"person": "liang-song", "topic": "孝廉", "status": "記載なし", "note": "梁統傳の子の松の附を読んだ。郎から。孝廉の記事は無い。"}
+ ]
+}

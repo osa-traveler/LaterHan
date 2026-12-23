@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 59, "juan_common": "29", "biography": "申屠剛傳"},
+ "passages": [
+  {"id": "shentugang-p01", "layer": "本文", "quote": "申屠剛字巨卿扶風茂陵人也"},
+  {"id": "shentugang-p02", "layer": "本文", "quote": "及舉賢良方正因對䇿"},
+  {"id": "shentugang-p03", "layer": "本文", "quote": "功冠天下者不安威震人主者不全"},
+  {"id": "shentugang-p04", "layer": "本文", "quote": "莽令元后下詔曰剛所言僻經妄說違背大義其罷歸田里"},
+  {"id": "shentugang-p05", "layer": "本文", "quote": "愚聞人所歸者天所與人所畔者天所去也"},
+  {"id": "shentugang-p06", "layer": "本文", "quote": "囂不納遂畔從述"},
+  {"id": "shentugang-p07", "layer": "本文", "quote": "囂書曰愚聞専已者孤拒諫者塞孤塞之政亡國之風也"},
+  {"id": "shentugang-p08", "layer": "本文", "quote": "光武嘗欲出游剛以隴蜀未平不宜宴安逸豫諫不見聽遂以頭軔乘輿輪帝遂爲止"},
+  {"id": "shentugang-p09", "layer": "本文", "quote": "尚書近臣至乃捶撲牽曵於前羣臣莫敢正言剛每輒極諫"},
+  {"id": "shentugang-p10", "layer": "本文", "quote": "帝並不納以數切諫失㫖數年出爲平隂令復徵拜太中大夫以病去官卒於家"}
+ ],
+ "events": [
+  {"id": "shentugang-e01", "person": "shentu-gang", "kind": "推薦", "category": "賢良方正", "office": "功曹", "layer": "本文", "count_status": "1件", "summary": "字は巨卿。史鰌・汲黯を慕った。賢良方正に挙げられ、対策で外戚の馮・衞を隔てる王莽の専政を戒めた。莽は「大義に違う」と田里に帰した。", "participants": [{"role": "退けた者", "name": "莽", "person": "wang-mang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["shentugang-p01", "shentugang-p02", "shentugang-p03", "shentugang-p04"], "links": [{"to": "shentugang-e02", "kind": "経路"}]},
+  {"id": "shentugang-e02", "person": "shentu-gang", "kind": "進言", "layer": "本文", "summary": "隗囂が公孫述に附こうとすると「天の与えるところに人は帰す。久しく疑えば非常の変がある」と説いたが、納れられなかった。", "participants": [{"role": "説かれた者", "name": "囂", "person": "wei-xiao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "述", "person": "gongsun-shu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["shentugang-p05", "shentugang-p06"], "links": [{"to": "shentugang-e03", "kind": "経路"}]},
+  {"id": "shentugang-e03", "person": "shentu-gang", "kind": "書", "date_original": "建武七年", "date_reading": {"era": "建武", "year": 7, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "建武七年に徴され、囂に「己を専らにする者は孤、諫を拒む者は塞。亡国の風」と書を残した。", "participants": [{"role": "相手", "name": "囂", "person": "wei-xiao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["shentugang-p07"], "links": [{"to": "shentugang-e04", "kind": "経路"}]},
+  {"id": "shentugang-e04", "person": "shentu-gang", "kind": "進言", "office": "侍御史・尚書令", "layer": "本文", "summary": "尚書令となり、隴蜀が平らがぬのに出遊しようとする帝の車輪に頭を当てて止めた。", "participants": [{"role": "諫められた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["shentugang-p08"], "links": [{"to": "shentugang-e05", "kind": "経路"}]},
+  {"id": "shentugang-e05", "person": "shentu-gang", "kind": "進言", "office": "平隂令・太中大夫", "layer": "本文", "summary": "帝が尚書の近臣を前で捶つのを極諫し、太子に賢い保傅をつけよと数々言った。納れられず、平隂令に出され、太中大夫で去った。", "participants": [{"role": "退けた者", "name": "帝"}], "evidence": ["shentugang-p09", "shentugang-p10"]}
+ ],
+ "surveys": [
+  {"person": "shentu-gang", "topic": "孝廉", "status": "記載なし", "note": "申屠剛傳を終わりまで読んだ。科目は賢良方正。孝廉の記事は無い。"}
+ ]
+}

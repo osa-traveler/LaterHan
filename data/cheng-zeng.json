@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "程曽傳"},
+ "passages": [
+  {"id": "chengzeng-p01", "layer": "本文", "quote": "程曽字秀升豫章南昌人也受業長安習嚴氏春秋積十餘年還家講授㑹稽顧奉等數百人常居門下"},
+  {"id": "chengzeng-p02", "layer": "本文", "quote": "著書百餘篇皆五經通難又作孟子章句"},
+  {"id": "chengzeng-p03", "layer": "本文", "quote": "建初三年舉孝亷遷海西令"},
+  {"id": "chengzeng-p04", "layer": "本文", "quote": "遷海西令卒於官"}
+ ],
+ "events": [
+  {"id": "chengzeng-e01", "person": "cheng-zeng", "kind": "学業", "layer": "本文", "summary": "字は秀升、豫章南昌の人。長安で嚴氏春秋を十余年習い、帰って教えた。㑹稽の顧奉ら数百人が門下にいた。", "participants": [{"role": "弟子", "name": "顧奉"}], "evidence": ["chengzeng-p01"]},
+  {"id": "chengzeng-e02", "person": "cheng-zeng", "kind": "著作", "layer": "本文", "summary": "五経の通難百余篇と、孟子章句を著した。", "evidence": ["chengzeng-p02"]},
+  {"id": "chengzeng-e03", "person": "cheng-zeng", "kind": "推薦", "category": "孝廉", "date_original": "建初三年", "layer": "本文", "count_status": "1件", "summary": "建初三年、孝廉に挙げられた。", "evidence": ["chengzeng-p03"], "links": [{"to": "chengzeng-e04", "kind": "経路"}]},
+  {"id": "chengzeng-e04", "person": "cheng-zeng", "kind": "任命", "office": "海西令", "layer": "本文", "summary": "海西令に遷り、在官で死んだ。", "evidence": ["chengzeng-p04"]}
+ ],
+ "surveys": [
+  {"person": "cheng-zeng", "topic": "孝廉", "status": "記載あり", "note": "程曽傳を終わりまで読んだ。「建初三年舉孝亷遷海西令」。"}
+ ]
+}

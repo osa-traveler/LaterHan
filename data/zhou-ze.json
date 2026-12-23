@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "周澤傳"},
+ "passages": [
+  {"id": "zhouze-p01", "layer": "本文", "quote": "周澤字穉都北海安丘人也少習公羊嚴氏春秋隠居敎授門徒常數百人"},
+  {"id": "zhouze-p02", "layer": "本文", "quote": "建武末辟大司馬府署議曹祭酒數月徴試博士"},
+  {"id": "zhouze-p03", "layer": "本文", "quote": "中元元年遷黽池令奉公剋己矜恤孤羸吏人歸愛之"},
+  {"id": "zhouze-p04", "layer": "本文", "quote": "永平五年遷右中郎將十年拜太常澤果敢直言數有據爭"},
+  {"id": "zhouze-p05", "layer": "本文", "quote": "北地太守廖信坐貪穢下獄没入財産顯宗以信臧物班諸亷吏唯澤及光禄勲孫堪大司農常冲特蒙賜焉"},
+  {"id": "zhouze-p06", "layer": "本文", "quote": "堪行類於澤故京師號曰二穉"},
+  {"id": "zhouze-p07", "layer": "本文", "quote": "十二年以澤行司徒事如眞澤性簡忽威儀頗失宰相之望數月復為太常"},
+  {"id": "zhouze-p08", "layer": "本文", "quote": "常卧病齋宫其妻哀澤老病闚問所苦澤大怒以妻干犯齋禁遂收送詔獄謝罪當世疑其詭激"},
+  {"id": "zhouze-p09", "layer": "本文", "quote": "生世不諧作太常妻一嵗三百六十日三百五十九日齋"},
+  {"id": "zhouze-p10", "layer": "本文", "quote": "十八年拜侍中騎都尉後數為三老五更建初中致仕卒於家"}
+ ],
+ "events": [
+  {"id": "zhouze-e01", "person": "zhou-ze", "kind": "学業", "layer": "本文", "summary": "字は穉都、北海安丘の人。公羊嚴氏春秋を習い、隠れ住んで数百人に教えた。", "evidence": ["zhouze-p01"]},
+  {"id": "zhouze-e02", "person": "zhou-ze", "kind": "辟召", "office": "議曹祭酒・博士", "date_original": "建武末", "layer": "本文", "count_status": "1件", "summary": "建武の末、大司馬府に辟されて議曹祭酒となり、数か月で博士に試みられた。", "evidence": ["zhouze-p02"], "links": [{"to": "zhouze-e03", "kind": "経路"}]},
+  {"id": "zhouze-e03", "person": "zhou-ze", "kind": "任命", "office": "黽池令", "date_original": "中元元年", "layer": "本文", "summary": "中元元年、黽池令。己を抑えて孤児と弱い者を憐れみ、吏人が帰愛した。", "evidence": ["zhouze-p03"], "links": [{"to": "zhouze-e04", "kind": "経路"}]},
+  {"id": "zhouze-e04", "person": "zhou-ze", "kind": "任命", "office": "右中郎將・太常", "date_original": "永平五年", "layer": "本文", "summary": "永平五年に右中郎將、十年に太常。果敢に直言し、根拠を挙げて争った。", "evidence": ["zhouze-p04"], "links": [{"to": "zhouze-e05", "kind": "作用"}, {"to": "zhouze-e07", "kind": "経路"}]},
+  {"id": "zhouze-e05", "person": "zhou-ze", "kind": "褒賞", "layer": "本文", "summary": "北地太守の廖信が貪りで獄に下り、顯宗はその贓物を廉吏に分けた。賜ったのは澤と孫堪、常冲だけだった。", "participants": [{"role": "賜った者", "name": "顯宗", "person": "ming-di"}, {"role": "罰せられた者", "name": "廖信"}, {"role": "合わせて書かれる者", "name": "孫堪", "person": "sun-kan"}, {"role": "合わせて書かれる者", "name": "常冲"}], "evidence": ["zhouze-p05"]},
+  {"id": "zhouze-e06", "person": "zhou-ze", "kind": "人物評", "layer": "本文", "summary": "堪の行いが澤に似るので、京師は二人を「二穉」と呼んだ。", "participants": [{"role": "合わせて書かれる者", "name": "堪", "person": "sun-kan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhouze-p06"]},
+  {"id": "zhouze-e07", "person": "zhou-ze", "kind": "任用", "office": "行司徒事", "date_original": "十二年", "date_reading": {"era": "永平", "year": 12, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "十二年、太常のまま司徒の事を行ったが、簡忽で威儀を欠き、数か月で太常に戻った。", "evidence": ["zhouze-p07"], "links": [{"to": "zhouze-e08", "kind": "作用"}]},
+  {"id": "zhouze-e08", "person": "zhou-ze", "kind": "逸話", "layer": "本文", "summary": "齋宫で病に臥し、心配して訪れた妻を、斎の禁を犯したと怒って詔獄に送った。世は行きすぎを疑い「世に生まれて諧わず、太常の妻となる。一歳三百六十日、三百五十九日は齋」と歌った。", "participants": [{"role": "捕えられた者", "name": "妻"}], "evidence": ["zhouze-p08", "zhouze-p09"]},
+  {"id": "zhouze-e09", "person": "zhou-ze", "kind": "任命", "office": "侍中・騎都尉", "date_original": "十八年", "date_reading": {"era": "永平", "year": 18, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "十八年に侍中・騎都尉、のち数度三老五更となった。建初中に致仕し、家で死んだ。", "evidence": ["zhouze-p10"]}
+ ],
+ "surveys": [
+  {"person": "zhou-ze", "topic": "孝廉", "status": "記載なし", "note": "周澤傳を、附の孫堪まで読んだ。大司馬府の辟。孝廉の記事は無い。"}
+ ]
+}

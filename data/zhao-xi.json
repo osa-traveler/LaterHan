@@ -1,0 +1,45 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 56, "juan_common": "26", "biography": "趙憙傳"},
+ "passages": [
+  {"id": "zhaoxi-p01", "layer": "本文", "quote": "趙憙字伯陽南陽宛人也"},
+  {"id": "zhaoxi-p02", "layer": "本文", "quote": "憙以因疾報殺非仁者心且釋之而去"},
+  {"id": "zhaoxi-p03", "layer": "本文", "quote": "悉自縛詣憙憙不與相見後竟殺之"},
+  {"id": "zhaoxi-p04", "layer": "本文", "quote": "聞宛之趙氏有孤孫憙信義著名願得降之"},
+  {"id": "zhaoxi-p05", "layer": "本文", "quote": "始笑曰繭栗犢豈能負重致逺乎"},
+  {"id": "zhaoxi-p06", "layer": "本文", "quote": "而李氏遂降"},
+  {"id": "zhaoxi-p07", "layer": "本文", "quote": "更始乃拜憙為五威偏將軍使助諸將拒尋邑於昆陽光武破尋邑憙被創有戰勞還拜中郎將封勇功侯"},
+  {"id": "zhaoxi-p08", "layer": "本文", "quote": "韓仲伯等數十人携小弱越山阻徑出武關仲伯以婦色美慮有强𭧂者而己受其害欲棄之於道憙責怒不聽因以泥塗仲伯婦面載以鹿車身自推之每道逄賊或欲逼略憙輙言其病狀以此得免"},
+  {"id": "zhaoxi-p09", "layer": "本文", "quote": "所装縑帛資糧悉以與之將䕶歸鄉里"},
+  {"id": "zhaoxi-p10", "layer": "本文", "quote": "及奉敗帝得憙書乃驚曰趙憙真長者也"},
+  {"id": "zhaoxi-p11", "layer": "本文", "quote": "憙不肯受兵單車馳之簡陽"},
+  {"id": "zhaoxi-p12", "layer": "本文", "quote": "其帥即開門面縛自歸"},
+  {"id": "zhaoxi-p13", "layer": "本文", "quote": "憙下車聞其二孫殺人事未發覺即窮詰其姦收考子春二孫自殺京師為請者數十終不聼時趙王良"},
+  {"id": "zhaoxi-p14", "layer": "本文", "quote": "懷令趙憙欲殺之願乞其命帝曰吏奉法律不可枉也"},
+  {"id": "zhaoxi-p15", "layer": "本文", "quote": "惡惡止其身可一切徙京師近郡帝從之乃悉移置潁川陳留"},
+  {"id": "zhaoxi-p16", "layer": "本文", "quote": "後青州大蝗侵入平原界輙死歲屢有年百姓歌之"},
+  {"id": "zhaoxi-p17", "layer": "本文", "quote": "往遭赤眉出長安皆為憙所濟活"},
+  {"id": "zhaoxi-p18", "layer": "本文", "quote": "卿非但為英雄所保也婦人亦懐卿之恩"},
+  {"id": "zhaoxi-p19", "layer": "本文", "quote": "二十七年拜太尉賜爵關内侯"},
+  {"id": "zhaoxi-p20", "layer": "本文", "quote": "帝令憙典邊事思為久長規憙上復縁邊諸郡幽幷二州由是而定"},
+  {"id": "zhaoxi-p21", "layer": "本文", "quote": "皇太子與東海王等雜止同席憲章無序憙乃正色横劍殿階扶下諸王以明尊卑"},
+  {"id": "zhaoxi-p22", "layer": "本文", "quote": "八年代虞延行太尉事居府如真"},
+  {"id": "zhaoxi-p23", "layer": "本文", "quote": "及帝崩復典䘮事再奉大行禮事修舉肅宗即位進為太傅録尚書事"},
+  {"id": "zhaoxi-p24", "layer": "本文", "quote": "建初五年憙疾病帝親幸視及薨車駕往臨弔時年八十四"}
+ ],
+ "events": [
+  {"id": "zhaoxi-e01", "person": "zhao-xi", "kind": "行状", "layer": "本文", "summary": "字は伯陽。十五で従兄の仇を討ちに行ったが、相手が病と見て「病に乗じるのは仁者の心でない」と去り、のちに自縛して来ても会わず、ついに殺した。", "evidence": ["zhaoxi-p01", "zhaoxi-p02", "zhaoxi-p03"], "links": [{"to": "zhaoxi-e02", "kind": "作用"}]},
+  {"id": "zhaoxi-e02", "person": "zhao-xi", "kind": "使者", "office": "郎中", "layer": "本文", "summary": "舞隂の李氏は「宛の趙氏の孤孫、憙なら信じて降る」と言った。更始は二十前の憙を「繭栗の犢」と笑ったが、行くと李氏は降った。", "participants": [{"role": "遣わした者", "name": "始", "person": "gengshi-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhaoxi-p04", "zhaoxi-p05", "zhaoxi-p06"], "links": [{"to": "zhaoxi-e03", "kind": "経路"}]},
+  {"id": "zhaoxi-e03", "person": "zhao-xi", "kind": "戦功", "office": "五威偏將軍・中郎將", "layer": "本文", "summary": "昆陽で光武を助けて傷を負い、中郎將、勇功侯。", "participants": [{"role": "共同者", "name": "光武", "person": "guangwu-di"}], "evidence": ["zhaoxi-p07"], "links": [{"to": "zhaoxi-e04", "kind": "経路"}]},
+  {"id": "zhaoxi-e04", "person": "zhao-xi", "kind": "行状", "layer": "本文", "summary": "赤眉から逃れる道で、美しい妻を棄てようとする友の韓仲伯を怒り、妻の顔に泥を塗って自ら鹿車を推し、賊には病と言って免れた。更始の親族に会って糧を尽く与えた。", "participants": [{"role": "友", "name": "韓仲伯"}], "evidence": ["zhaoxi-p08", "zhaoxi-p09"], "links": [{"to": "zhaoxi-e05", "kind": "経路"}, {"to": "zhaoxi-e08", "kind": "作用"}]},
+  {"id": "zhaoxi-e05", "person": "zhao-xi", "kind": "任命", "office": "簡陽侯相", "layer": "本文", "summary": "親しい鄧奉が背くと責める書を送っていたが、合謀と讒された。奉が敗れて書が出ると帝は「真の長者」と驚き、簡陽侯相とした。単車で行って諭し、開門させた。", "participants": [{"role": "友", "name": "奉", "person": "deng-feng-xy", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "評価者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhaoxi-p10", "zhaoxi-p11", "zhaoxi-p12"], "links": [{"to": "zhaoxi-e06", "kind": "経路"}]},
+  {"id": "zhaoxi-e06", "person": "zhao-xi", "kind": "治績", "office": "平林侯相・懷令", "layer": "本文", "summary": "懐令として豪猾の李子春を調べ、京師の請う者数十も、死に臨む趙王良の命乞いも容れなかった。帝も「吏は法律を奉じる。枉げられぬ」。", "participants": [{"role": "相手", "name": "趙王良", "person": "liu-liang"}, {"role": "時の帝", "name": "帝"}], "evidence": ["zhaoxi-p13", "zhaoxi-p14"], "links": [{"to": "zhaoxi-e07", "kind": "経路"}]},
+  {"id": "zhaoxi-e07", "person": "zhao-xi", "kind": "治績", "office": "平原太守", "layer": "本文", "summary": "平原太守として盗の首領だけを斬り、残る数千を近郡に徙すよう願った。蝗は界に入ると死んだと歌われた。", "evidence": ["zhaoxi-p15", "zhaoxi-p16"]},
+  {"id": "zhaoxi-e08", "person": "zhao-xi", "kind": "任命", "office": "太僕・太尉", "date_original": "二十七年", "date_reading": {"era": "建武", "year": 27, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "内戚の宴で夫人たちが、赤眉の時に憙に救われたと口々に言い、太僕に徴された。「英雄に保たれるだけでなく婦人も恩を懐く」。太尉となり、縁辺の諸郡を復した。", "participants": [{"role": "評価者", "name": "帝"}], "evidence": ["zhaoxi-p17", "zhaoxi-p18", "zhaoxi-p19", "zhaoxi-p20"], "links": [{"to": "zhaoxi-e09", "kind": "経路"}]},
+  {"id": "zhaoxi-e09", "person": "zhao-xi", "kind": "行状", "layer": "本文", "summary": "光武が崩じて諸王が太子と席を雑えるなか、剣を横たえて殿の階に立ち、諸王を扶け下ろして尊卑を明らかにした。", "participants": [{"role": "相手", "name": "皇太子", "person": "ming-di"}], "evidence": ["zhaoxi-p21"], "links": [{"to": "zhaoxi-e10", "kind": "経路"}]},
+  {"id": "zhaoxi-e10", "person": "zhao-xi", "kind": "任命", "office": "衞尉・行太尉事・太傅録尚書事", "date_original": "建初五年", "date_reading": {"era": "建初", "year": 5, "certainty": "文脈", "reason": "死んだ年。"}, "layer": "本文", "summary": "免じられたのち衞尉、行太尉。明帝の崩でも喪を典り、肅宗の太傅・録尚書事となった。建初五年、八十四で死んだ。", "participants": [{"role": "前任", "name": "虞延", "person": "yu-yan"}, {"role": "命じた者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["zhaoxi-p22", "zhaoxi-p23", "zhaoxi-p24"]}
+ ],
+ "surveys": [
+  {"person": "zhao-xi", "topic": "孝廉", "status": "記載なし", "note": "趙憙傳を終わりまで読んだ。更始の徴で郎中。孝廉の記事は無い。"}
+ ]
+}

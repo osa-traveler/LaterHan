@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "戴憑傳"},
+ "passages": [
+  {"id": "daiping-p01", "layer": "本文", "quote": "戴憑字次仲汝南平輿人也習京氏易年十六郡舉明經徴試博士拜郎中"},
+  {"id": "daiping-p02", "layer": "本文", "quote": "時詔公卿大會羣臣皆就席憑獨立光武問其意憑對曰博士説經皆不如臣而坐居臣上是以不得就席帝即召上殿令與諸儒難説憑多所解釋帝善之拜為侍中"},
+  {"id": "daiping-p03", "layer": "本文", "quote": "帝謂憑曰侍中當匡補國政勿有隠情憑對曰陛下嚴帝曰朕何用嚴憑曰伏見前太尉西曹掾蔣遵清亮忠孝學通古今陛下納膚受之訴遂致禁錮世以是為嚴"},
+  {"id": "daiping-p04", "layer": "本文", "quote": "帝怒曰汝南子欲復黨乎憑出自繫廷尉"},
+  {"id": "daiping-p05", "layer": "本文", "quote": "憑謝曰臣無謇諤之節而有狂瞽之言不能以尸伏諫偸生茍活誠慙聖朝帝即勅尚書解遵禁錮拜憑虎賁中郎將以侍中兼領之"},
+  {"id": "daiping-p06", "layer": "本文", "quote": "帝令羣臣能説經者更相難詰義有不通輒奪其席以益通者憑遂重坐五十餘席故京師為之語曰解經不窮戴侍中"},
+  {"id": "daiping-p07", "layer": "本文", "quote": "在職十八年卒於官詔賜東園梓器錢二十萬"},
+  {"id": "daiping-p08", "layer": "本文", "quote": "汝南子欲復黨乎"}
+ ],
+ "events": [
+  {"id": "daiping-e01", "person": "dai-ping", "kind": "推薦", "category": "明經", "office": "郎中", "layer": "本文", "count_status": "1件", "summary": "字は次仲、汝南平輿の人。京氏易を習い、十六で郡に明經に挙げられ、博士に試みられて郎中となった。", "evidence": ["daiping-p01"], "links": [{"to": "daiping-e02", "kind": "経路"}]},
+  {"id": "daiping-e02", "person": "dai-ping", "kind": "問答", "office": "侍中", "layer": "本文", "summary": "公卿の大会で一人だけ席に就かず、光武が問うと「博士の説は臣に及ばないのに、席は臣の上です」と答えた。難じ合わせると解くところが多く、侍中となった。", "participants": [{"role": "問うた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["daiping-p02"], "links": [{"to": "daiping-e03", "kind": "経路"}]},
+  {"id": "daiping-e03", "person": "dai-ping", "kind": "進言", "layer": "本文", "summary": "隠さず言えと言われ「陛下は厳しい」と答えた。太尉の西曹掾だった蔣遵が、譖りを納れられて禁錮されたことを挙げた。", "participants": [{"role": "諫められた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "救おうとした相手", "name": "蔣遵"}], "evidence": ["daiping-p03"]},
+  {"id": "daiping-e04", "person": "dai-ping", "kind": "譴責", "layer": "本文", "summary": "帝は「汝南子はまた党するのか」と怒り、憑は自ら廷尉に繋がれた。", "participants": [{"role": "怒った帝", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["daiping-p04"], "links": [{"to": "daiping-e03", "kind": "応答"}]},
+  {"id": "daiping-e05", "person": "dai-ping", "kind": "謝罪", "office": "虎賁中郎將", "layer": "本文", "summary": "のち引見されて「蹇諤の節が無く、狂瞽の言だけがある。屍で諫めることもできず生を偸んだ」と謝した。帝は蔣遵の禁錮を解き、憑を虎賁中郎將とした。", "participants": [{"role": "救われた者", "name": "遵"}, {"role": "命じた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["daiping-p05"], "links": [{"to": "daiping-e04", "kind": "応答"}]},
+  {"id": "daiping-e06", "person": "dai-ping", "kind": "逸話", "layer": "本文", "summary": "正旦の朝賀で、帝が経を説ける者を難じ合わせ、通じない者の席を奪って勝った者に与えた。憑は五十余の席を重ね「解經不窮戴侍中」と言われた。", "evidence": ["daiping-p06"]},
+  {"id": "daiping-e07", "person": "dai-ping", "kind": "死", "layer": "本文", "summary": "在職十八年、在官で死に、東園の棺と銭二十万を賜った。", "evidence": ["daiping-p07"]}
+ ],
+ "notes": [
+  {"id": "daiping-q01", "kind": "考察", "person": "dai-ping", "persons": ["guangwu-di"], "title": "「汝南子、また党せんと欲するか」", "detail": "光武の時にすでに、汝南の人が同郷をかばうことを「党」と呼んで怒っている。蔣遵が汝南の人かは書かれない。百年あまりのちの党錮で、汝南は名士の中心の一つになる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["daiping-e04"], "evidence": ["daiping-p08"]}
+ ],
+ "surveys": [
+  {"person": "dai-ping", "topic": "孝廉", "status": "記載なし", "note": "戴憑傳を、附の魏滿まで読んだ。明經に挙げられた。孝廉の記事は無い。"}
+ ]
+}

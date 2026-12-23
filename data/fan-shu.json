@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 62, "juan_common": "32", "biography": "樊宏傳　（子儵族曾孫凖）"},
+ "passages": [
+  {"id": "fanshu-p01", "layer": "本文", "quote": "儵字長魚謹約有父風事後母至孝"},
+  {"id": "fanshu-p02", "layer": "本文", "quote": "就侍中丁㳟受公羊嚴氏春秋"},
+  {"id": "fanshu-p03", "layer": "本文", "quote": "儵清靜自保無所結交及沛王輔事發貴戚子弟多見收捕儵以不豫得免"},
+  {"id": "fanshu-p04", "layer": "本文", "quote": "永平元年拜長水校尉"},
+  {"id": "fanshu-p05", "layer": "本文", "quote": "北海周澤琅邪承宫並海内大儒儵皆以為師友而致之於朝上言郡國舉孝廉率取年少能報恩者耆宿大賢多見廢棄宜勅郡國簡用良俊"},
+  {"id": "fanshu-p06", "layer": "本文", "quote": "顯宗並從之"},
+  {"id": "fanshu-p07", "layer": "本文", "quote": "隗雜理其獄事竟奏請誅荆引見宣明殿帝怒曰諸卿以我弟故欲誅之即我子卿等敢爾邪儵仰而對曰天下髙帝天下非陛下之天下也"},
+  {"id": "fanshu-p08", "layer": "本文", "quote": "如今陛下子臣等専誅而已帝歎息良久儵益以此知名"},
+  {"id": "fanshu-p09", "layer": "本文", "quote": "英女敬鄉公主儵聞而止之曰建武時吾家並受榮寵一宗五侯時特進一言女可以配王男可以尚主但以貴寵過盛即為禍患故不為也且爾一子柰何棄之於楚乎鮪不從"},
+  {"id": "fanshu-p10", "layer": "本文", "quote": "其後楚事發覺帝追念儵謹恪又聞其止鮪婚事故其諸子得不坐焉"},
+  {"id": "fanshu-p11", "layer": "本文", "quote": "十年儵卒賵贈甚厚諡曰哀侯"},
+  {"id": "fanshu-p12", "layer": "本文", "quote": "帝覽之而悲歎勅二郡並令從之"},
+  {"id": "fanshu-p13", "layer": "本文", "quote": "儵刪定公羊嚴氏春秋章句世號樊侯學教授門徒前後三千餘人弟子潁川李脩九江夏勤皆為三公"},
+  {"id": "fanshu-p14", "layer": "本文", "quote": "上言郡國舉孝廉率取年少能報恩者耆宿大賢多見廢棄"}
+ ],
+ "events": [
+  {"id": "fanshu-e01", "person": "fan-shu", "kind": "学業", "layer": "本文", "summary": "字は長魚。継母に至孝。丁恭に公羊嚴氏春秋を受けた。諸王が賓客を招いても交わらず、沛王の事に連なる貴戚のなかで免れた。", "note": "四庫本の本文は「儵」。人物の名は、ほかの記録に合わせて「鯈」のまま置いた。", "participants": [{"role": "師", "name": "丁㳟", "person": "ding-gong"}], "evidence": ["fanshu-p01", "fanshu-p02", "fanshu-p03"], "links": [{"to": "fanshu-e02", "kind": "経路"}, {"to": "fanshu-e06", "kind": "作用"}]},
+  {"id": "fanshu-e02", "person": "fan-shu", "kind": "上言", "category": "孝廉", "office": "復土校尉・長水校尉", "date_original": "永平元年", "date_reading": {"era": "永平", "year": 1, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "永平元年に長水校尉。周澤・承宫を朝に致し、「郡國の孝廉は年少で恩に報いる者ばかりを取り、耆宿大賢が棄てられる」と上言した。刑は秋にとも議し、從われた。", "participants": [{"role": "相手", "name": "周澤", "person": "zhou-ze"}, {"role": "相手", "name": "承宫", "person": "cheng-gong"}, {"role": "納れた者", "name": "顯宗", "person": "ming-di"}], "evidence": ["fanshu-p04", "fanshu-p05", "fanshu-p06"], "links": [{"to": "fanshu-e03", "kind": "経路"}]},
+  {"id": "fanshu-e03", "person": "fan-shu", "kind": "議", "layer": "本文", "summary": "廣陵王荊の罪を任隗と治めて誅を請うた。「我が子でもそうするか」と怒る帝に「天下は髙帝の天下、陛下の天下にあらず」と答え、名を知られた。", "participants": [{"role": "共同者", "name": "隗", "person": "ren-wei", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "荆", "person": "liu-jing-gl", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "怒った帝", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fanshu-p07", "fanshu-p08"], "links": [{"to": "fanshu-e04", "kind": "経路"}]},
+  {"id": "fanshu-e04", "person": "fan-shu", "kind": "進言", "layer": "本文", "summary": "弟の鮪が子に楚王英の女を求めると「貴寵が過ぎれば禍となる。一子を楚に棄てるのか」と止めた。聴かれなかったが、楚の獄で帝は思い出し、諸子は連坐を免れた。", "participants": [{"role": "相手", "name": "鮪"}, {"role": "姻戚", "name": "英", "person": "liu-ying-chu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fanshu-p09", "fanshu-p10"], "links": [{"to": "fanshu-e05", "kind": "経路"}]},
+  {"id": "fanshu-e05", "person": "fan-shu", "kind": "死", "date_original": "十年", "date_reading": {"era": "永平", "year": 10, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "十年に死んだ。官銭を人に負わせる弊と、野王の甘醪の献の弊を奏そうとしていたと聞き、帝は悲しんで二郡に從わせた。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["fanshu-p11", "fanshu-p12"]},
+  {"id": "fanshu-e06", "person": "fan-shu", "kind": "教授", "layer": "本文", "summary": "嚴氏春秋の章句を刪定し「樊侯学」と号した。門徒は三千余人、李脩と夏勤は三公になった。", "participants": [{"role": "弟子", "name": "李脩", "person": "li-xiu"}, {"role": "弟子", "name": "夏勤", "person": "xia-qin"}], "evidence": ["fanshu-p13"]}
+ ],
+ "notes": [
+  {"id": "fanshu-q01", "kind": "考察", "person": "fan-shu", "persons": ["ming-di", "wei-biao"], "title": "孝廉への早い批判", "detail": "永平元年に、もう孝廉が「恩に報いられる若者」に偏ると言われている。推薦が挙げる側と挙げられる側の恩の関わりになっていたことを、制度の内から述べた早い記事。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "陽嘉元年の限年の詔（左雄傳）と引き比べる", "date": "2026-12-23", "events": ["fanshu-e02"], "evidence": ["fanshu-p14"]}
+ ],
+ "surveys": [
+  {"person": "fan-shu", "topic": "孝廉", "status": "記載なし", "note": "樊宏傳の附の樊鯈の記事を終わりまで読んだ。本人の孝廉の記事は無く、孝廉についての上言がある。"}
+ ]
+}

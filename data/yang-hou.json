@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "60上", "juan_common": "30上", "biography": "楊厚傳"},
+ "passages": [
+  {"id": "yanghou-p01", "layer": "本文", "quote": "楊厚字仲桓廣漢新都人也"},
+  {"id": "yanghou-p02", "layer": "本文", "quote": "吾綈袠中有先祖所傳祕記為漢家用爾其修之"},
+  {"id": "yanghou-p03", "layer": "本文", "quote": "厚年九歲思令和親乃託疾不言不食母知其㫖懼然改意"},
+  {"id": "yanghou-p04", "layer": "本文", "quote": "安帝永初二年太白入北斗洛陽大水"},
+  {"id": "yanghou-p05", "layer": "本文", "quote": "諸王子多在京師容有非常宜亟發遣各還本國太后從之"},
+  {"id": "yanghou-p06", "layer": "本文", "quote": "除為中郎"},
+  {"id": "yanghou-p07", "layer": "本文", "quote": "厚對不合免歸復習業犍為不應州郡三公之命方正有道公車特徵皆不就"},
+  {"id": "yanghou-p08", "layer": "本文", "quote": "永建二年順帝特徵"},
+  {"id": "yanghou-p09", "layer": "本文", "quote": "因陳漢三百五十年之戹宜蠲法改憲之道"},
+  {"id": "yanghou-p10", "layer": "本文", "quote": "拜議郎三遷為侍中"},
+  {"id": "yanghou-p11", "layer": "本文", "quote": "是歲果六州大蝗疫氣流行"},
+  {"id": "yanghou-p12", "layer": "本文", "quote": "永和元年復上京師應有水患又當火災三公有免者蠻夷當反畔"},
+  {"id": "yanghou-p13", "layer": "本文", "quote": "又言陰臣近戚妃黨當受禍明年宋阿母與宦者襃信侯李元等遘姦廢退"},
+  {"id": "yanghou-p14", "layer": "本文", "quote": "梁冀威權傾朝遣弟侍中不疑以車馬珍玩致遺於厚欲與相見厚不答固稱病求退"},
+  {"id": "yanghou-p15", "layer": "本文", "quote": "敎授門生上名録者三千餘人太尉李固數薦言之"},
+  {"id": "yanghou-p16", "layer": "本文", "quote": "年八十二卒於家䇿書弔祭鄉人諡曰文父門人為立廟"}
+ ],
+ "events": [
+  {"id": "yanghou-e01", "person": "yang-hou", "kind": "出自", "layer": "本文", "summary": "字は仲桓。公孫述の将だった祖父の春卿は、滅亡に自殺して秘記を子の綂に託した。九歳の厚は病と偽って食わず、母と異母兄を和させた。", "evidence": ["yanghou-p01", "yanghou-p02", "yanghou-p03"], "links": [{"to": "yanghou-e02", "kind": "作用"}]},
+  {"id": "yanghou-e02", "person": "yang-hou", "kind": "任命", "office": "中郎", "date_original": "永初二年", "date_reading": {"era": "永初", "year": 2, "certainty": "文脈", "reason": "前に出る「永初」の年の数えに続く。"}, "layer": "本文", "summary": "永初二年、太白が北斗に入り洛陽が大水となった。老いた父に代わって「諸王子を國へ帰せ」と答え、太后は從った。言葉どおりになり、中郎となった。", "participants": [{"role": "用いた者", "name": "太后", "person": "deng-taihou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yanghou-p04", "yanghou-p05", "yanghou-p06"], "links": [{"to": "yanghou-e03", "kind": "経路"}]},
+  {"id": "yanghou-e03", "person": "yang-hou", "kind": "辞退", "category": "方正・有道・公車特徵", "layer": "本文", "summary": "図䜟の問いに答えが合わず帰り、州郡三公の命、方正・有道の挙、公車の徴に就かなかった。", "evidence": ["yanghou-p07"], "links": [{"to": "yanghou-e04", "kind": "経路"}]},
+  {"id": "yanghou-e04", "person": "yang-hou", "kind": "任命", "office": "議郎・侍中", "date_original": "永建二年", "date_reading": {"era": "永建", "year": 2, "certainty": "文脈", "reason": "前に出る「永建」の年の数えに続く。"}, "layer": "本文", "summary": "永建二年、順帝の特徴に長安で病と称し、漢三百五十年の厄と改憲の道を上った。議郎、侍中。蝗や羌の寇を言い当てた。", "participants": [{"role": "徴した者", "name": "順帝", "person": "shun-di"}], "evidence": ["yanghou-p08", "yanghou-p09", "yanghou-p10", "yanghou-p11"], "links": [{"to": "yanghou-e05", "kind": "経路"}]},
+  {"id": "yanghou-e05", "person": "yang-hou", "kind": "上言", "date_original": "永和元年", "date_reading": {"era": "永和", "year": 1, "certainty": "文脈", "reason": "前に出る「永和」の年の数えに続く。"}, "layer": "本文", "summary": "永和元年、水害と火災、陰臣近戚の禍を上言した。翌年、宋阿母と宦者が廃退された。", "participants": [{"role": "相手", "name": "宋阿母", "person": "song-e"}], "evidence": ["yanghou-p12", "yanghou-p13"], "links": [{"to": "yanghou-e06", "kind": "経路"}]},
+  {"id": "yanghou-e06", "person": "yang-hou", "kind": "辞退", "layer": "本文", "summary": "会おうとする梁冀の車馬珍玩に答えず、病と言って帰り、黄老を修めた。門生は三千余人。李固に薦められ、太后が二度聘しても辞した。", "participants": [{"role": "相手", "name": "梁冀", "person": "liang-ji"}, {"role": "推薦者", "name": "李固", "person": "li-gu"}], "evidence": ["yanghou-p14", "yanghou-p15"]},
+  {"id": "yanghou-e07", "person": "yang-hou", "kind": "死", "layer": "本文", "summary": "八十二で家で死に、鄉人は文父と諡し、門人は廟を立てた。", "evidence": ["yanghou-p16"], "links": [{"to": "yanghou-e06", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "yang-hou", "topic": "孝廉", "status": "記載なし", "note": "楊厚傳を終わりまで読んだ。挙げられた科目は方正・有道（就かず）。孝廉の記事は無い。"}
+ ]
+}

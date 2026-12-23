@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "宋登傳"},
+ "passages": [
+  {"id": "songdeng-p01", "layer": "本文", "quote": "宋登字叔陽京兆長安人也父由為太尉登少傳歐陽尚書教授數千人"},
+  {"id": "songdeng-p02", "layer": "本文", "quote": "為汝陰令政為明能號稱神父"},
+  {"id": "songdeng-p03", "layer": "本文", "quote": "遷趙相入為尚書僕射順帝以登明識禮樂使持節臨太學奏定典律轉拜侍中"},
+  {"id": "songdeng-p04", "layer": "本文", "quote": "數上封事抑退權臣由是出為潁川太守市無二價道不拾遺"},
+  {"id": "songdeng-p05", "layer": "本文", "quote": "病免卒於家汝陰人配社祠之"},
+  {"id": "songdeng-p06", "layer": "本文", "quote": "父由為太尉"}
+ ],
+ "events": [
+  {"id": "songdeng-e01", "person": "song-deng", "kind": "学業", "layer": "本文", "summary": "字は叔陽、京兆長安の人。父の由は太尉。歐陽尚書を伝え、数千人に教えた。", "participants": [{"role": "父", "name": "由", "person": "song-you", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["songdeng-p01"]},
+  {"id": "songdeng-e02", "person": "song-deng", "kind": "任命", "office": "汝陰令", "layer": "本文", "summary": "汝陰令となり、政は明らかで「神父」と称された。", "evidence": ["songdeng-p02"], "links": [{"to": "songdeng-e03", "kind": "経路"}, {"to": "songdeng-e05", "kind": "作用"}]},
+  {"id": "songdeng-e03", "person": "song-deng", "kind": "任命", "office": "趙相・尚書僕射・侍中", "layer": "本文", "summary": "趙相、尚書僕射。順帝は礼楽に明るいとして、節を持って太学に臨ませ、典律を定めさせた。", "participants": [{"role": "命じた者", "name": "順帝", "person": "shun-di"}], "evidence": ["songdeng-p03"], "links": [{"to": "songdeng-e04", "kind": "作用"}]},
+  {"id": "songdeng-e04", "person": "song-deng", "kind": "上書", "office": "潁川太守", "layer": "本文", "summary": "たびたび封事を上って権臣を抑え、そのため潁川太守に出された。市の値は一つ、落とし物を拾う者もなかった。", "evidence": ["songdeng-p04"]},
+  {"id": "songdeng-e05", "person": "song-deng", "kind": "死", "layer": "本文", "summary": "病で免じ、家で死んだ。汝陰の人は社に配して祠った。", "evidence": ["songdeng-p05"]}
+ ],
+ "relations": [
+  {"id": "songdeng-r01", "person": "song-deng", "kind": "父", "other": "song-you", "layer": "本文", "note": "由が父。", "evidence": ["songdeng-p06"]}
+ ],
+ "surveys": [
+  {"person": "song-deng", "topic": "孝廉", "status": "記載なし", "note": "宋登傳を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

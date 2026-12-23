@@ -1,0 +1,42 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 53, "juan_common": "23", "biography": "竇融傳　（弟子固曾孫憲𤣥孫章）"},
+ "passages": [
+  {"id": "douxian-p01", "layer": "本文", "quote": "憲字伯度父勲被誅憲少孤建初二年女弟立為皇后拜憲為郎稍遷侍中虎賁中郎將"},
+  {"id": "douxian-p02", "layer": "本文", "quote": "以賤直請奪沁水公主園田"},
+  {"id": "douxian-p03", "layer": "本文", "quote": "帝大怒召憲切責曰深思前過奪主田園時何用愈趙高指鹿為馬"},
+  {"id": "douxian-p04", "layer": "本文", "quote": "國家棄憲如孤雛腐鼠耳憲大震懼皇后為毁服深謝"},
+  {"id": "douxian-p05", "layer": "本文", "quote": "太后臨朝憲以侍中内幹機密出宣誥命"},
+  {"id": "douxian-p06", "layer": "本文", "quote": "令彪奏内白太后事無不從"},
+  {"id": "douxian-p07", "layer": "本文", "quote": "憲遂令客斬紆子以首祭勲冡"},
+  {"id": "douxian-p08", "layer": "本文", "quote": "憲懼見幸分宮省之權遣客刺殺暢於屯衞之中而歸罪於暢弟利侯剛"},
+  {"id": "douxian-p09", "layer": "本文", "quote": "憲懼誅自求擊匈奴以贖死"},
+  {"id": "douxian-p10", "layer": "本文", "quote": "大破之虜衆崩潰單于遁走"},
+  {"id": "douxian-p11", "layer": "本文", "quote": "憲秉遂登燕然山去塞三千餘里刻石勒功紀漢威德令班固作銘"},
+  {"id": "douxian-p12", "layer": "本文", "quote": "拜憲大將軍封武陽侯"},
+  {"id": "douxian-p13", "layer": "本文", "quote": "公卿希㫖奏憲位次太傅下三公上"},
+  {"id": "douxian-p14", "layer": "本文", "quote": "復遣右校尉耿䕫司馬任尚趙博等將兵擊北虜於金微山大破之"},
+  {"id": "douxian-p15", "layer": "本文", "quote": "以耿䕫任尚等為爪牙鄧疊郭璜為心腹班固傅毅之徒皆置幕府以典文章刺史守令多出其門尚書僕射郅壽樂恢並以忤意相繼自殺"},
+  {"id": "douxian-p16", "layer": "本文", "quote": "乃與近幸中常侍鄭衆定議誅之"},
+  {"id": "douxian-p17", "layer": "本文", "quote": "收捕疊磊璜舉皆下獄誅"},
+  {"id": "douxian-p18", "layer": "本文", "quote": "帝以太后故不欲名誅憲為選嚴能相督察之憲篤景到國皆迫令自殺"},
+  {"id": "douxian-p19", "layer": "本文", "quote": "列其功庸兼茂於前多矣而後世莫稱者章末釁以降其實也"}
+ ],
+ "events": [
+  {"id": "douxian-e01", "person": "dou-xian", "kind": "任命", "office": "郎・侍中・虎賁中郎將", "date_original": "建初二年", "layer": "本文", "summary": "字は伯度。父の勲は誅され孤だった。女弟が皇后となり、郎、侍中、虎賁中郎將。", "participants": [{"role": "父", "name": "勲", "person": "dou-xun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "弟", "name": "皇后", "person": "dou-taihou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["douxian-p01"], "links": [{"to": "douxian-e02", "kind": "作用"}]},
+  {"id": "douxian-e02", "person": "dou-xian", "kind": "譴責", "layer": "本文", "summary": "沁水公主の園田を安く奪い、気づいた帝に「趙髙の鹿を馬と為すに何の違いがある。国家が憲を棄てるのは孤雛腐鼠のようなもの」と責められた。皇后が服を毀って謝した。", "participants": [{"role": "責めた帝", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["douxian-p02", "douxian-p03", "douxian-p04"], "links": [{"to": "douxian-e03", "kind": "経路"}]},
+  {"id": "douxian-e03", "person": "dou-xian", "kind": "専権", "layer": "本文", "summary": "和帝が即位して太后が臨朝すると内に機密を幹し、鄧彪を太傅に立てて奏させた。睚眦の怨みにも報い、父の獄を調べた韓紆の子の首で父の冢を祭った。", "participants": [{"role": "使い", "name": "彪", "person": "deng-biao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺された者", "name": "紆子"}], "evidence": ["douxian-p05", "douxian-p06", "douxian-p07"], "links": [{"to": "douxian-e04", "kind": "経路"}]},
+  {"id": "douxian-e04", "person": "dou-xian", "kind": "事件", "layer": "本文", "summary": "太后に近づく都鄉侯の劉暢を刺客に殺させ、罪を弟に帰した。発覚して内宮に閉じ込められ、匈奴を撃って死を贖いたいと求めた。", "participants": [{"role": "殺された者", "name": "暢", "person": "liu-chang-dx", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["douxian-p08", "douxian-p09"]},
+  {"id": "douxian-e05", "person": "dou-xian", "kind": "戦功", "office": "車騎將軍", "date_original": "永元元年", "layer": "本文", "summary": "永元元年、耿秉と塞を出て、稽落山で北單于を大破し、降る者は二十余万。塞を去ること三千余里の燕然山に登り、班固に銘を作らせて刻んだ。", "participants": [{"role": "共同者", "name": "秉", "person": "geng-bing", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "班固", "person": "ban-gu"}], "evidence": ["douxian-p10", "douxian-p11"], "links": [{"to": "douxian-e04", "kind": "応答"}, {"to": "douxian-e06", "kind": "経路"}]},
+  {"id": "douxian-e06", "person": "dou-xian", "kind": "任命", "office": "大將軍", "layer": "本文", "summary": "大將軍となり、公卿は旨を希って位を三公の上とした。翌々年、耿夔らに金微山で北單于を破らせた。", "participants": [{"role": "部将", "name": "耿䕫", "person": "geng-kui"}, {"role": "部将", "name": "任尚", "person": "ren-shang"}], "evidence": ["douxian-p12", "douxian-p13", "douxian-p14"], "links": [{"to": "douxian-e07", "kind": "作用"}]},
+  {"id": "douxian-e07", "person": "dou-xian", "kind": "専権", "layer": "本文", "summary": "耿夔・任尚を爪牙、鄧疊・郭璜を心腹、班固・傅毅を幕府に置き、刺史守令は多く門から出た。郅壽と樂恢は忤って自殺し、景の奴客は人の財と婦女を奪った。", "participants": [{"role": "配下", "name": "耿䕫", "person": "geng-kui"}, {"role": "配下", "name": "任尚", "person": "ren-shang"}, {"role": "配下", "name": "鄧疊", "person": "deng-die"}, {"role": "配下", "name": "班固", "person": "ban-gu"}, {"role": "配下", "name": "傅毅", "person": "fu-yi"}, {"role": "害された者", "name": "郅壽", "person": "zhi-shou"}, {"role": "害された者", "name": "樂恢", "person": "yue-hui"}], "evidence": ["douxian-p15"], "links": [{"to": "douxian-e08", "kind": "作用"}]},
+  {"id": "douxian-e08", "person": "dou-xian", "kind": "誅", "date_original": "四年", "date_reading": {"era": "永元", "year": 4, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "四年、帝は中常侍の鄭衆と誅を定め、憲が帰京するのを待って北宮に幸し、鄧疊らを獄に下して誅した。憲は印綬を収められ、太后の故に名を立てて誅さず、國で自殺を迫られた。", "participants": [{"role": "誅した者", "name": "帝", "person": "he-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "謀った者", "name": "鄭衆", "person": "zheng-zhong"}], "evidence": ["douxian-p16", "douxian-p17", "douxian-p18"]}
+ ],
+ "notes": [
+  {"id": "douxian-q01", "kind": "考察", "person": "dou-xian", "persons": ["zheng-zhong", "he-di", "liang-ji", "shan-chao", "he-jin"], "title": "宦官の時代の入口", "detail": "帝が外戚を除くのに頼れたのは、傍の宦官の鄭衆だけだった。このあと梁冀と單超、何進と十常侍まで、同じ形がくり返される。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["douxian-e07"], "evidence": ["douxian-p16"]},
+  {"id": "douxian-q02", "kind": "考察", "person": "dou-xian", "persons": ["geng-bing"], "title": "功を称されない訳", "detail": "論は、衞青・霍去病より功が多いのに後世が称えないのは、章の末の釁が実を降したからだと書く。贖罪のための戦だったことも、書かれている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["douxian-e05", "douxian-e04"], "evidence": ["douxian-p19"]}
+ ],
+ "surveys": [
+  {"person": "dou-xian", "topic": "孝廉", "status": "記載なし", "note": "竇融傳の附の竇憲の記事を終わりまで読んだ。外戚で郎。孝廉の記事は無い。"}
+ ]
+}

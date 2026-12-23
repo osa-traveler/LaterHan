@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 49, "juan_common": "19", "biography": "耿弇傳　（弟國國子秉秉弟夔國弟子恭）"},
+ "passages": [
+  {"id": "gengguo-p01", "layer": "本文", "quote": "國字叔慮建武四年初入侍光武拜為黄門侍郎應對左右帝以為能遷射聲校尉七年射聲官罷拜駙馬都尉"},
+  {"id": "gengguo-p02", "layer": "本文", "quote": "國於次當嗣上疏以先侯愛少子霸固自陳讓有詔許焉後歴頓丘陽翟上蔡令所在吏人稱之"},
+  {"id": "gengguo-p03", "layer": "本文", "quote": "國獨曰臣以為宜如孝宣故事受之令東扞鮮卑北拒匈奴"},
+  {"id": "gengguo-p04", "layer": "本文", "quote": "帝従其議遂立比為南單于由是烏桓鮮卑保塞自守北虜逺遁"},
+  {"id": "gengguo-p05", "layer": "本文", "quote": "代馮勤為大司馬又上言宜置度遼將軍左右校尉屯五原以防逃亡永平元年卒官顯宗追思國言後遂致度遼將軍左右校尉如其議焉"}
+ ],
+ "events": [
+  {"id": "gengguo-e01", "person": "geng-guo", "kind": "任命", "office": "黄門侍郎・射聲校尉・駙馬都尉", "date_original": "建武四年", "layer": "本文", "summary": "字は叔慮、耿弇の弟。建武四年に入侍し、黄門侍郎、射聲校尉、駙馬都尉。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["gengguo-p01"], "links": [{"to": "gengguo-e02", "kind": "作用"}]},
+  {"id": "gengguo-e02", "person": "geng-guo", "kind": "謝絶", "office": "頓丘令・陽翟令・上蔡令", "layer": "本文", "summary": "父の況の爵を嗣ぐ次だったが、父が末子の霸を愛したとして譲った。のち三縣の令となり、称された。", "participants": [{"role": "弟", "name": "霸"}], "evidence": ["gengguo-p02"], "links": [{"to": "gengguo-e03", "kind": "経路"}]},
+  {"id": "gengguo-e03", "person": "geng-guo", "kind": "議", "office": "五官中郎將", "layer": "本文", "summary": "日逐王の比が呼韓邪單于と称して塞を欵くと、公卿がみな許すなと言うなか一人で、宣帝の故事のように受けて鮮卑と北匈奴を防がせよと言い、帝が従った。北虜は遠く遁れた。", "participants": [{"role": "納れた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gengguo-p03", "gengguo-p04"], "links": [{"to": "gengguo-e04", "kind": "経路"}]},
+  {"id": "gengguo-e04", "person": "geng-guo", "kind": "任命", "office": "大司馬", "date_original": "二十七年", "date_reading": {"era": "建武", "year": 27, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "馮勤に代わって大司馬（大司農の誤りか）。度遼將軍を置いて逃亡を防ぐよう上言し、死後に顯宗が置いた。", "note": "馮勤の伝では馮勤は大司農から司徒。ここの「大司馬」は誤りとみられるが、底本のまま写した。", "participants": [{"role": "前任", "name": "馮勤", "person": "feng-qin"}, {"role": "納れた者", "name": "顯宗", "person": "ming-di"}], "evidence": ["gengguo-p05"]}
+ ],
+ "surveys": [
+  {"person": "geng-guo", "topic": "孝廉", "status": "記載なし", "note": "耿弇傳の附の耿國の記事を終わりまで読んだ。入侍。孝廉の記事は無い。"}
+ ]
+}

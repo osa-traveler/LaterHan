@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 114, "juan_common": "84", "biography": "劉長卿妻"},
+ "passages": [
+  {"id": "liuchangqingqi-p01", "layer": "本文", "quote": "沛劉長卿妻者同郡桓鸞之女也鸞已見前傳生一男五歲而長卿卒妻防遠嫌疑不肯歸寧"},
+  {"id": "liuchangqingqi-p02", "layer": "本文", "quote": "兒年十五晚又夭殁妻慮不免乃豫刑其耳以自誓"},
+  {"id": "liuchangqingqi-p03", "layer": "本文", "quote": "昔我先君五更學為儒宗尊為帝師五更以來歷代不替男以忠孝顯女以貞順稱"},
+  {"id": "liuchangqingqi-p04", "layer": "本文", "quote": "沛相王吉上奏高行顯其門閭號曰行義桓嫠縣邑有祀必膰焉"},
+  {"id": "liuchangqingqi-p05", "layer": "本文", "quote": "同郡桓鸞之女也"},
+  {"id": "liuchangqingqi-p06", "layer": "本文", "quote": "沛相王吉上奏高行顯其門閭"}
+ ],
+ "events": [
+  {"id": "liuchangqingqi-e01", "person": "liu-changqing-qi", "kind": "行状", "layer": "本文", "summary": "桓鸞の女。五歳の男子を残して夫が死に、嫌疑を避けて里帰りもしなかった。", "participants": [{"role": "父", "name": "桓鸞", "person": "huan-luan"}, {"role": "夫", "name": "長卿"}], "evidence": ["liuchangqingqi-p01"], "links": [{"to": "liuchangqingqi-e02", "kind": "経路"}]},
+  {"id": "liuchangqingqi-e02", "person": "liu-changqing-qi", "kind": "事件", "layer": "本文", "summary": "子も十五で死ぬと、再嫁を迫られるのを慮って自ら耳を切った。「先君の五更は儒宗、帝の師。男は忠孝、女は貞順で代々替わらない」と言った。", "participants": [{"role": "引かれた例", "name": "五更"}], "evidence": ["liuchangqingqi-p02", "liuchangqingqi-p03"], "links": [{"to": "liuchangqingqi-e03", "kind": "作用"}]},
+  {"id": "liuchangqingqi-e03", "person": "liu-changqing-qi", "kind": "顕彰", "layer": "本文", "summary": "沛相の王吉が高行を上奏し、門に顕して「行義桓嫠」と号した。", "participants": [{"role": "評価者", "name": "王吉", "person": "wang-ji"}], "evidence": ["liuchangqingqi-p04"]}
+ ],
+ "relations": [
+  {"id": "liuchangqingqi-r01", "person": "liu-changqing-qi", "kind": "父", "other": "huan-luan", "layer": "本文", "note": "鸞が父。", "evidence": ["liuchangqingqi-p05"]}
+ ],
+ "notes": [
+  {"id": "liuchangqingqi-q01", "kind": "考察", "person": "liu-changqing-qi", "persons": ["wang-ji", "huan-dian", "huan-luan"], "title": "王吉と桓氏", "detail": "酷吏列傳の沛相の王吉は、桓氏の女を顕彰し、桓典は誅された國相の王吉を葬って三年喪に服した。同じ人なら、桓典の行いの背後に、桓氏の門を顕した恩が見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["liuchangqingqi-p06"]}
+ ],
+ "surveys": [
+  {"person": "liu-changqing-qi", "topic": "孝廉", "status": "該当なし", "note": "劉長卿妻の伝を終わりまで読んだ。官の推薦の外にいる人。"}
+ ]
+}

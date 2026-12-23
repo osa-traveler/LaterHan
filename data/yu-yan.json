@@ -1,0 +1,40 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 63, "juan_common": "33", "biography": "虞延傳"},
+ "passages": [
+  {"id": "yuyan-p01", "layer": "本文", "quote": "虞延字子大陳留東昏人也"},
+  {"id": "yuyan-p02", "layer": "本文", "quote": "及長長八尺六寸要帶十圍力能扛鼎"},
+  {"id": "yuyan-p03", "layer": "本文", "quote": "延率吏卒突入其家捕之以此見怨故位不升"},
+  {"id": "yuyan-p04", "layer": "本文", "quote": "延常嬰甲胄擁衛親族扞禦鈔盗賴其全者甚衆"},
+  {"id": "yuyan-p05", "layer": "本文", "quote": "延聞其號聲哀而收之養至成人"},
+  {"id": "yuyan-p06", "layer": "本文", "quote": "每至歲時伏臘輒休遣徒繫各使歸家並感其恩德應期而還有囚於家被病自載詣獄既至而死延率吏掾史殯于門外"},
+  {"id": "yuyan-p07", "layer": "本文", "quote": "以約失之者鮮矣宗不悦延即辭退"},
+  {"id": "yuyan-p08", "layer": "本文", "quote": "恨不用功曹虞延之諫"},
+  {"id": "yuyan-p09", "layer": "本文", "quote": "其陵樹株蘖皆諳其數"},
+  {"id": "yuyan-p10", "layer": "本文", "quote": "延因下見引咎以為罪在督郵言辭激揚有感帝意"},
+  {"id": "yuyan-p11", "layer": "本文", "quote": "於是聲名遂振"},
+  {"id": "yuyan-p12", "layer": "本文", "quote": "玊况辟焉時元正朝賀帝望而識延遣小黄門馳問之即日召拜公車令明年遷洛陽令"},
+  {"id": "yuyan-p13", "layer": "本文", "quote": "馬成者常為姦盗延收考之陰氏屢請獲一書輒加篣二百信陽侯陰就"},
+  {"id": "yuyan-p14", "layer": "本文", "quote": "爾人之巨蠧久依城社不畏熏燒"},
+  {"id": "yuyan-p15", "layer": "本文", "quote": "於是外戚歛手莫敢干法"},
+  {"id": "yuyan-p16", "layer": "本文", "quote": "延以衍雖有容儀而無實行未嘗加禮"},
+  {"id": "yuyan-p17", "layer": "本文", "quote": "知人則哲惟帝難之信哉斯言衍慙而退由是以延為明"},
+  {"id": "yuyan-p18", "layer": "本文", "quote": "三年徵代趙熹為太尉八年代范遷為司徒厯位二府十餘年無異政績"},
+  {"id": "yuyan-p19", "layer": "本文", "quote": "陰氏欲中傷之使人私以楚謀告延延以英藩戚至親不然其言"},
+  {"id": "yuyan-p20", "layer": "本文", "quote": "及英事發覺詔書切讓延遂自殺家至清貧子孫不免寒餒"}
+ ],
+ "events": [
+  {"id": "yuyan-e01", "person": "yu-yan", "kind": "容貌", "office": "亭長", "layer": "本文", "summary": "字は子大。八尺六寸、腰は十囲、鼎を扛げる力があった。亭長のとき王莽の貴人の客を家に突入して捕え、怨まれて昇れなかった。", "evidence": ["yuyan-p01", "yuyan-p02", "yuyan-p03"], "links": [{"to": "yuyan-e03", "kind": "経路"}]},
+  {"id": "yuyan-e02", "person": "yu-yan", "kind": "行状", "layer": "本文", "summary": "大乱に甲を着けて親族を守り、溝に棄てられた幼い從女弟を泣き声で拾って育てた。", "evidence": ["yuyan-p04", "yuyan-p05"]},
+  {"id": "yuyan-e03", "person": "yu-yan", "kind": "治績", "office": "細陽令", "layer": "本文", "summary": "細陽令のとき、伏臘に囚を家へ帰すと皆期に還った。病の囚は自ら車で獄に来て死に、延は門外に殯した。", "evidence": ["yuyan-p06"], "links": [{"to": "yuyan-e04", "kind": "経路"}]},
+  {"id": "yuyan-e04", "person": "yu-yan", "kind": "進言", "office": "功曹", "layer": "本文", "summary": "功曹として太守の富宗の奢りを諫めて退いた。宗は誅に臨み「虞延の諫めを用いなかったのが恨めしい」と嘆いた。", "participants": [{"role": "諫められた者", "name": "宗"}], "evidence": ["yuyan-p07", "yuyan-p08"], "links": [{"to": "yuyan-e05", "kind": "経路"}]},
+  {"id": "yuyan-e05", "person": "yu-yan", "kind": "召見", "office": "督郵", "date_original": "二十年", "date_reading": {"era": "建武", "year": 20, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "帝が小黄を通ると督郵の延が陵の樹も祭器も諳んじて答えた。封丘の門が低く車蓋が通らず侍御史が撻たれると「罪は督郵にある」と引き受け、名が振るった。", "participants": [{"role": "会った帝", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yuyan-p09", "yuyan-p10", "yuyan-p11"], "links": [{"to": "yuyan-e06", "kind": "経路"}]},
+  {"id": "yuyan-e06", "person": "yu-yan", "kind": "治績", "category": "辟", "office": "公車令・洛陽令", "date_original": "二十三年", "date_reading": {"era": "建武", "year": 23, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "司徒の玉況に辟され、元日に帝が見つけて公車令、洛陽令とした。陰氏の客の馬成を調べ、請う書一通ごとに二百を加えた。「人の巨蠧、城社に依る」と叱り、法に当てて外戚は手を斂めた。", "participants": [{"role": "辟した者", "name": "玊况"}, {"role": "訴えた者", "name": "就", "person": "yin-jiu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "馬成"}], "evidence": ["yuyan-p12", "yuyan-p13", "yuyan-p14", "yuyan-p15"], "links": [{"to": "yuyan-e07", "kind": "経路"}]},
+  {"id": "yuyan-e07", "person": "yu-yan", "kind": "人物評", "office": "南陽太守", "layer": "本文", "summary": "容儀で顯宗を感心させた功曹の鄧衍を「実行が無い」と礼しなかった。衍が父の喪に服さず、帝は「人を知るは哲、この言は信だ」と嘆じた。", "participants": [{"role": "評された者", "name": "衍"}, {"role": "評価者", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yuyan-p16", "yuyan-p17"], "links": [{"to": "yuyan-e08", "kind": "経路"}]},
+  {"id": "yuyan-e08", "person": "yu-yan", "kind": "任命", "office": "太尉・司徒", "date_original": "三年", "date_reading": {"era": "永平", "year": 3, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "趙熹に代わって太尉、范遷に代わって司徒。十余年、目立つ政績は無かった。", "participants": [{"role": "前任", "name": "趙熹", "person": "zhao-xi"}, {"role": "前任", "name": "范遷", "person": "fan-qian"}], "evidence": ["yuyan-p18"]},
+  {"id": "yuyan-e09", "person": "yu-yan", "kind": "死", "layer": "本文", "summary": "陰氏は人を遣って楚王英の謀反を延に告げさせた。延は宗親だと信じず奏さなかった。事が発いて切に責められ、自殺した。家は清貧だった。", "participants": [{"role": "相手", "name": "英", "person": "liu-ying-chu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "責めた者", "name": "詔書"}], "evidence": ["yuyan-p19", "yuyan-p20"], "links": [{"to": "yuyan-e06", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "yu-yan", "topic": "孝廉", "status": "記載なし", "note": "虞延傳を終わりまで読んだ。司徒の辟。孝廉の記事は無い。"}
+ ]
+}

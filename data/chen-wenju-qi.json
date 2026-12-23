@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 114, "juan_common": "84", "biography": "陳文矩妻"},
+ "passages": [
+  {"id": "chenwenjuqi-p01", "layer": "本文", "quote": "漢中陳文矩妻者同郡李法之姊也字穆姜有二男而前妻四子文矩為安衆令喪於官"},
+  {"id": "chenwenjuqi-p02", "layer": "本文", "quote": "或謂母曰四子不孝甚矣何不别居以遠之對曰吾方以義相導使其自遷善也"},
+  {"id": "chenwenjuqi-p03", "layer": "本文", "quote": "前妻長子興遇疾困篤母惻隱自然親調藥膳恩情篤密"},
+  {"id": "chenwenjuqi-p04", "layer": "本文", "quote": "遂將三弟詣南鄭獄陳母之德狀已之過乞就刑辟縣言之於郡郡守表異其母蠲除家徭"},
+  {"id": "chenwenjuqi-p05", "layer": "本文", "quote": "吾弟伯度智達士也所論薄葬其義至矣"},
+  {"id": "chenwenjuqi-p06", "layer": "本文", "quote": "同郡李法之姊也"}
+ ],
+ "events": [
+  {"id": "chenwenjuqi-e01", "person": "chen-wenju-qi", "kind": "行状", "layer": "本文", "summary": "李法の姉、字は穆姜。夫は安衆令で死んだ。前妻の四子に憎まれても、衣食を実の二子の倍にし「義をもって導き、自ら善に遷らせたい」と、別居の勧めを断った。", "participants": [{"role": "夫", "name": "文矩"}, {"role": "弟", "name": "李法", "person": "li-fa"}], "evidence": ["chenwenjuqi-p01", "chenwenjuqi-p02"], "links": [{"to": "chenwenjuqi-e02", "kind": "作用"}]},
+  {"id": "chenwenjuqi-e02", "person": "chen-wenju-qi", "kind": "事績", "layer": "本文", "summary": "長子の興の重い病を自ら薬を調えて看た。興は弟たちと南鄭の獄に行き、母の徳と己の過ちを述べて刑を乞うた。郡守は母を表し、徭役を除き、四子は良い士となった。", "participants": [{"role": "子", "name": "興"}], "evidence": ["chenwenjuqi-p03", "chenwenjuqi-p04"]},
+  {"id": "chenwenjuqi-e03", "person": "chen-wenju-qi", "kind": "遺命", "layer": "本文", "summary": "八十余で死ぬとき「弟の伯度は智の達した人だ。薄葬の論は至れる義だ」と、俗と同じくするなと命じた。", "participants": [{"role": "弟", "name": "伯度"}], "evidence": ["chenwenjuqi-p05"]}
+ ],
+ "relations": [
+  {"id": "chenwenjuqi-r01", "person": "chen-wenju-qi", "kind": "弟", "other": "li-fa", "layer": "本文", "note": "李法が弟。", "evidence": ["chenwenjuqi-p06"]}
+ ],
+ "surveys": [
+  {"person": "chen-wenju-qi", "topic": "孝廉", "status": "該当なし", "note": "陳文矩妻の伝を終わりまで読んだ。官の推薦の外にいる人。"}
+ ]
+}

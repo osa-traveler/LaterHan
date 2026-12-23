@@ -1,0 +1,33 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 63, "juan_common": "33", "biography": "馮魴傳"},
+ "passages": [
+  {"id": "fengfang-p01", "layer": "本文", "quote": "馮魴字孝孫南陽湖陽人也"},
+  {"id": "fengfang-p02", "layer": "本文", "quote": "我與季雖無素故士窮相歸要當以死任之卿為何言"},
+  {"id": "fengfang-p03", "layer": "本文", "quote": "吾老親弱弟皆在賊中今日相與尚無所顧何云財物乎"},
+  {"id": "fengfang-p04", "layer": "本文", "quote": "唯魴自守兼有方略光武聞而嘉之建武三年徵詣行在所見於雲臺拜虞令"},
+  {"id": "fengfang-p05", "layer": "本文", "quote": "延襃等衆三千餘人攻圍縣舍魴率吏士七十許人力戰連日弩矢盡城陷魴乃遁去"},
+  {"id": "fengfang-p06", "layer": "本文", "quote": "帝案行闘處知魴力戰乃嘉之曰此健令也所當討擊勿拘州郡"},
+  {"id": "fengfang-p07", "layer": "本文", "quote": "汝知悔過伏罪今一切相赦聽各反農桑為令作耳目皆稱萬歲是時每有盗賊並為襃等所發無敢動者縣界清浄"},
+  {"id": "fengfang-p08", "layer": "本文", "quote": "遷魏郡太守二十七年以髙第入代趙熹為太僕中元元年從東封岱宗行衛尉事還代張純為司空賜爵關内侯"},
+  {"id": "fengfang-p09", "layer": "本文", "quote": "使魴持節起原陵"},
+  {"id": "fengfang-p10", "layer": "本文", "quote": "永平四年坐考隴西太守鄧融聽任姦吏䇿免削爵土"},
+  {"id": "fengfang-p11", "layer": "本文", "quote": "代隂嵩為執金吾魴性矜嚴公正在位數進忠言多見納用"},
+  {"id": "fengfang-p12", "layer": "本文", "quote": "元和二年卒時年八十六"},
+  {"id": "fengfang-p13", "layer": "本文", "quote": "坐考隴西太守鄧融聽任姦吏"}
+ ],
+ "events": [
+  {"id": "fengfang-e01", "person": "feng-fang", "kind": "行状", "layer": "本文", "summary": "字は孝孫。営塹を作って守った。仇に追われて来た申屠季を「士は窮して頼る。死をもって任じる」と守り、財の礼には色を作して断った。", "participants": [{"role": "救われた者", "name": "季"}], "evidence": ["fengfang-p01", "fengfang-p02", "fengfang-p03"], "links": [{"to": "fengfang-e02", "kind": "経路"}]},
+  {"id": "fengfang-e02", "person": "feng-fang", "kind": "任命", "office": "虞令・郟令", "date_original": "建武三年", "date_reading": {"era": "建武", "year": 3, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "矯って称する者の多いなか自ら守るのを光武が聞いて徴し、虞令、郟令とした。", "participants": [{"role": "徴した者", "name": "光武", "person": "guangwu-di"}], "evidence": ["fengfang-p04"], "links": [{"to": "fengfang-e03", "kind": "経路"}]},
+  {"id": "fengfang-e03", "person": "feng-fang", "kind": "戦功", "layer": "本文", "summary": "賊の延襃ら三千余人に七十人ばかりで矢の尽きるまで戦った。帝は跡を見て「健令だ」と称した。", "participants": [{"role": "戦った者", "name": "延襃"}, {"role": "評価者", "name": "帝"}], "evidence": ["fengfang-p05", "fengfang-p06"], "links": [{"to": "fengfang-e04", "kind": "経路"}]},
+  {"id": "fengfang-e04", "person": "feng-fang", "kind": "治績", "layer": "本文", "summary": "帝が誅せよと還した襃らを「過ちを悔いるなら」と赦して農に帰し、耳目とした。以後の盗賊は彼らが知らせ、県は清まった。", "participants": [{"role": "相手", "name": "襃"}], "evidence": ["fengfang-p07"], "links": [{"to": "fengfang-e05", "kind": "経路"}]},
+  {"id": "fengfang-e05", "person": "feng-fang", "kind": "任命", "category": "髙第", "office": "魏郡太守・太僕・司空", "date_original": "二十七年", "date_reading": {"era": "建武", "year": 27, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "魏郡太守から髙第で太僕、張純に代わって司空。帝の崩に原陵を起こした。", "participants": [{"role": "前任", "name": "趙熹", "person": "zhao-xi"}, {"role": "前任", "name": "張純", "person": "zhang-chun"}], "evidence": ["fengfang-p08", "fengfang-p09"], "links": [{"to": "fengfang-e06", "kind": "経路"}]},
+  {"id": "fengfang-e06", "person": "feng-fang", "kind": "免職", "office": "執金吾", "date_original": "永平四年", "date_reading": {"era": "永平", "year": 4, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "隴西太守の鄧融の件で免じられ爵を削られたが、執金吾に復して忠言が多く用いられた。元和二年、八十六で死んだ。", "participants": [{"role": "前任", "name": "隂嵩", "person": "yin-song"}, {"role": "連坐のもと", "name": "鄧融", "person": "deng-rong"}], "evidence": ["fengfang-p10", "fengfang-p11", "fengfang-p12"]}
+ ],
+ "notes": [
+  {"id": "fengfang-q01", "kind": "調べたいこと", "person": "feng-fang", "persons": ["guo-dan", "deng-rong"], "title": "鄧融の件で三人が免じられた", "detail": "馮魴・郭丹が、同じ永平四年に「隴西太守の鄧融を考した」件で免じられている。鄧融が何をしたのかは、二人の伝には「姦吏に任せた」としか書かれていない。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "廉范傳の鄧融（隴西太守、廉范の挙主）の記事", "date": "2026-12-23", "events": ["fengfang-e06"], "evidence": ["fengfang-p13"]}
+ ],
+ "surveys": [
+  {"person": "feng-fang", "topic": "孝廉", "status": "記載なし", "note": "馮魴傳を、馮石まで読んだ。徴で虞令。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 42, "juan_common": "12", "biography": "劉永傳"},
+ "passages": [
+  {"id": "liuyong-p01", "layer": "本文", "quote": "劉永者梁郡睢陽人梁孝王八世孫也傳國至父立元始中立與平帝外家衞氏交通為王莽所誅更始即位永先詣洛陽紹封為梁王都睢陽"},
+  {"id": "liuyong-p02", "layer": "本文", "quote": "永聞更始政亂遂據國起兵"},
+  {"id": "liuyong-p03", "layer": "本文", "quote": "凡得二十八城"},
+  {"id": "liuyong-p04", "layer": "本文", "quote": "遣使拜憲翼漢大將軍步輔漢大將軍與共連兵遂專據東方"},
+  {"id": "liuyong-p05", "layer": "本文", "quote": "及更始敗永自稱天子"},
+  {"id": "liuyong-p06", "layer": "本文", "quote": "茂遂反殺淮陽太守掠得數縣據廣樂而臣於永"},
+  {"id": "liuyong-p07", "layer": "本文", "quote": "蓋延遂圍睢陽數月拔之"},
+  {"id": "liuyong-p08", "layer": "本文", "quote": "永將慶吾斬永首降封吾為列侯"}
+ ],
+ "events": [
+  {"id": "liuyong-e01", "person": "liu-yong", "kind": "封爵", "layer": "本文", "summary": "梁孝王の八世孫。父の立は王莽に誅された。更始に詣でて梁王に紹封された。", "participants": [{"role": "父", "name": "立"}], "evidence": ["liuyong-p01"], "links": [{"to": "liuyong-e02", "kind": "経路"}]},
+  {"id": "liuyong-e02", "person": "liu-yong", "kind": "起兵", "layer": "本文", "summary": "更始の政の乱れを聞いて起兵し、二十八城を得、董憲・張步と連なって東方を専らにした。", "participants": [{"role": "結んだ者", "name": "憲"}, {"role": "結んだ者", "name": "步", "person": "zhang-bu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liuyong-p02", "liuyong-p03", "liuyong-p04"], "links": [{"to": "liuyong-e03", "kind": "経路"}]},
+  {"id": "liuyong-e03", "person": "liu-yong", "kind": "即位", "layer": "本文", "summary": "更始が敗れると天子を称した。蘇茂が漢に背いて臣となった。", "participants": [{"role": "従った者", "name": "茂"}], "evidence": ["liuyong-p05", "liuyong-p06"], "links": [{"to": "liuyong-e04", "kind": "作用"}]},
+  {"id": "liuyong-e04", "person": "liu-yong", "kind": "死", "layer": "本文", "summary": "蓋延に睢陽を囲まれて逃れ、三年、再び囲まれて鄼へ走る途中、将の慶吾に首を斬られた。慶吾は列侯に封じられた。", "participants": [{"role": "攻めた者", "name": "蓋延", "person": "ge-yan"}, {"role": "殺した者", "name": "慶吾"}], "evidence": ["liuyong-p07", "liuyong-p08"]}
+ ],
+ "surveys": [
+  {"person": "liu-yong", "topic": "孝廉", "status": "該当なし", "note": "劉永傳を終わりまで読んだ。諸侯王の子孫で、自ら帝を称した人。"}
+ ]
+}

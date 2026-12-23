@@ -32,8 +32,8 @@
   {"id": "lkg-e07", "person": "lu-kang", "kind": "戦功", "office": "廬江太守", "layer": "本文", "summary": "廬江太守となり、十余万の黄穰らを破った。孫の尚が郎中に拝された。", "participants": [{"role": "敗れた者", "name": "黄穰", "person": "huang-rang"}], "evidence": ["lkg-p09"]},
   {"id": "lkg-e08", "person": "lu-kang", "kind": "事績", "layer": "本文", "summary": "天下の乱れに、険しい道を孝廉と計吏に貢がせ、忠義將軍を加えられた。", "evidence": ["lkg-p10"]},
   {"id": "lkg-e09", "person": "lu-kang", "kind": "謝絶", "layer": "本文", "summary": "袁術が兵糧と甲を求めたが、叛逆として門を閉じた。", "participants": [{"role": "相手", "name": "袁術", "person": "yuan-shu"}], "evidence": ["lkg-p11"]},
-  {"id": "lkg-e10", "person": "lu-kang", "kind": "敗北", "layer": "本文", "summary": "術が孫策に攻めさせ、二年守った。休みで出ていた吏士も夜に城壁を伝って戻った。", "participants": [{"role": "攻めた者", "name": "孫䇿", "person": "sun-ce"}, {"role": "命令者", "name": "術", "person": "yuan-shu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lkg-p12", "lkg-p13"], "links": [{"to": "lkg-e09", "kind": "応答"}]},
-  {"id": "lkg-e11", "person": "lu-kang", "kind": "死", "layer": "本文", "summary": "城が落ちて一月余りで病死した。七十歳。宗族百余人の半ばが飢えて死んだ。", "evidence": ["lkg-p14"], "links": [{"to": "lkg-e10", "kind": "作用"}]},
+  {"id": "lkg-e10", "person": "lu-kang", "kind": "敗北", "layer": "本文", "summary": "術が孫策に攻めさせ、二年守った。休みで出ていた吏士も夜に城壁を伝って戻った。", "participants": [{"role": "攻めた者", "name": "孫䇿", "person": "sun-ce"}, {"role": "命令者", "name": "術", "person": "yuan-shu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lkg-p12", "lkg-p13"], "links": [{"to": "lkg-e09", "kind": "応答"}, {"to": "lkg-e11", "kind": "作用"}]},
+  {"id": "lkg-e11", "person": "lu-kang", "kind": "死", "layer": "本文", "summary": "城が落ちて一月余りで病死した。七十歳。宗族百余人の半ばが飢えて死んだ。", "evidence": ["lkg-p14"]},
   {"id": "lkg-e12", "person": "lu-kang", "kind": "逸話", "layer": "本文", "summary": "子の績は、幼いとき袁術に会って、橘を懐から落とした。のち呉の鬱林太守。", "participants": [{"role": "子", "name": "績", "person": "lu-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "袁術", "person": "yuan-shu"}], "evidence": ["lkg-p15", "lkg-p16"]}
  ],
  "relations": [

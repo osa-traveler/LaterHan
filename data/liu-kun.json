@@ -1,0 +1,37 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "劉昆傳"},
+ "passages": [
+  {"id": "liukun-p01", "layer": "本文", "quote": "劉昆字桓公陳留東昏人梁孝王之𦙍也少習容禮平帝時受施氏易於沛人戴賓能彈雅琴知清角之操"},
+  {"id": "liukun-p02", "layer": "本文", "quote": "王莽世教授弟子恒五百餘人每春秋饗射常備列典儀以素木瓠葉為爼豆桑弧蒿矢以射菟首"},
+  {"id": "liukun-p03", "layer": "本文", "quote": "王莽以昆多聚徒衆私行大禮有僭上心乃繫昆及家屬於外黄獄尋莽敗得免"},
+  {"id": "liukun-p04", "layer": "本文", "quote": "昆避難河南負犢山中建武五年舉孝㢘不行"},
+  {"id": "liukun-p05", "layer": "本文", "quote": "建武五年舉孝㢘不行遂逃教授於江陵"},
+  {"id": "liukun-p06", "layer": "本文", "quote": "光武聞之即除為江陵令時縣連年火災昆輒向火叩頭多能降雨止風"},
+  {"id": "liukun-p07", "layer": "本文", "quote": "徴拜議郎稍遷侍中𢎞農太守先是崤黽驛道多虎災行旅不通昆為政三年仁化大行虎皆負子渡河"},
+  {"id": "liukun-p08", "layer": "本文", "quote": "二十二年徴代杜林為光禄勲"},
+  {"id": "liukun-p09", "layer": "本文", "quote": "詔問昆曰前在江陵反風滅火後守𢎞農虎北渡河行何徳政而致是事昆對曰偶然耳左右皆笑其質訥帝歎曰此乃長者之言也"},
+  {"id": "liukun-p10", "layer": "本文", "quote": "乃令入授皇太子及諸王小侯五十餘人二十七年拜騎都尉"},
+  {"id": "liukun-p11", "layer": "本文", "quote": "三十年以老乞骸骨詔賜洛陽第舍以千石禄終其身中元二年卒"},
+  {"id": "liukun-p12", "layer": "本文", "quote": "昆對曰偶然耳"}
+ ],
+ "events": [
+  {"id": "liukun-e01", "person": "liu-kun", "kind": "出自", "layer": "本文", "summary": "字は桓公、陳留東昏の人、梁孝王の後裔。平帝の時、沛の戴賓に施氏易を受け、雅琴をよくした。", "participants": [{"role": "師", "name": "戴賓"}], "evidence": ["liukun-p01"]},
+  {"id": "liukun-e02", "person": "liu-kun", "kind": "教授", "layer": "本文", "summary": "王莽の世に常に五百余人を教え、春秋の饗射には、素木と瓠の葉を器とし、桑の弓と蒿の矢で礼を行った。", "evidence": ["liukun-p02"]},
+  {"id": "liukun-e03", "person": "liu-kun", "kind": "下獄", "layer": "本文", "summary": "王莽は、多く人を集めて大礼を行うのは僭上の心だとして、昆と家族を外黄の獄に繋いだ。莽が敗れて免れた。", "participants": [{"role": "繋いだ者", "name": "王莽", "person": "wang-mang"}], "evidence": ["liukun-p03"], "links": [{"to": "liukun-e02", "kind": "応答"}, {"to": "liukun-e04", "kind": "経路"}]},
+  {"id": "liukun-e04", "person": "liu-kun", "kind": "推薦", "category": "孝廉", "date_original": "建武五年", "layer": "本文", "count_status": "1件", "summary": "乱を河南の負犢山に避け、建武五年に孝廉に挙げられた。", "evidence": ["liukun-p04"]},
+  {"id": "liukun-e05", "person": "liu-kun", "kind": "辞退", "date_original": "建武五年", "layer": "本文", "summary": "行かず、逃れて江陵で教えた。", "evidence": ["liukun-p05"], "links": [{"to": "liukun-e04", "kind": "応答"}]},
+  {"id": "liukun-e06", "person": "liu-kun", "kind": "任命", "office": "江陵令", "layer": "本文", "summary": "光武が聞いて江陵令とした。火災が続くと、火に向かって叩頭し、多くは雨が降り風が止んだ。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["liukun-p06"], "links": [{"to": "liukun-e05", "kind": "応答"}, {"to": "liukun-e07", "kind": "経路"}]},
+  {"id": "liukun-e07", "person": "liu-kun", "kind": "任命", "office": "議郎・侍中・弘農太守", "layer": "本文", "summary": "議郎に徴され、侍中、弘農太守。驛道の虎災が、三年の仁政で、虎が子を負って河を渡り去ったとされる。", "evidence": ["liukun-p07"], "links": [{"to": "liukun-e08", "kind": "経路"}, {"to": "liukun-e09", "kind": "作用"}]},
+  {"id": "liukun-e08", "person": "liu-kun", "kind": "任命", "office": "光禄勲", "date_original": "二十二年", "date_reading": {"era": "建武", "year": 22, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "二十二年、杜林に代わって光禄勲。", "participants": [{"role": "前任", "name": "杜林", "person": "du-lin"}], "evidence": ["liukun-p08"], "links": [{"to": "liukun-e09", "kind": "作用"}]},
+  {"id": "liukun-e09", "person": "liu-kun", "kind": "問答", "layer": "本文", "summary": "帝が、火を消し虎を去らせたのは何の徳政かと問うと「たまたまです」と答えた。左右は質朴さを笑い、帝は「これこそ長者の言だ」と歎じて策に書かせた。", "participants": [{"role": "問うた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liukun-p09"], "links": [{"to": "liukun-e10", "kind": "経路"}]},
+  {"id": "liukun-e10", "person": "liu-kun", "kind": "任用", "office": "騎都尉", "layer": "本文", "summary": "皇太子と諸王・小侯五十余人に授けた。二十七年に騎都尉。", "participants": [{"role": "弟子", "name": "皇太子"}], "evidence": ["liukun-p10"], "links": [{"to": "liukun-e11", "kind": "作用"}]},
+  {"id": "liukun-e11", "person": "liu-kun", "kind": "致仕", "date_original": "三十年", "date_reading": {"era": "建武", "year": 30, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "三十年に老いて骸骨を乞い、洛陽の邸と千石の禄を賜った。中元二年に死んだ。", "evidence": ["liukun-p11"]}
+ ],
+ "notes": [
+  {"id": "liukun-q01", "kind": "考察", "person": "liu-kun", "persons": ["guangwu-di", "song-jun", "zhuo-mao", "lu-gong"], "title": "「偶然耳」", "detail": "治績の奇瑞を手柄としなかった一言が、かえって帝に評価された。後漢書には、虎が去る・蝗が境に入らないという治績の話がほかにもある（宋均・卓茂・魯恭）。言い立てた人でなく、打ち消した人として記録された点が違う。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["liukun-e09", "liukun-e07"], "evidence": ["liukun-p12"]}
+ ],
+ "surveys": [
+  {"person": "liu-kun", "topic": "孝廉", "status": "記載あり", "note": "劉昆傳を終わりまで読んだ。「建武五年舉孝㢘不行」。"}
+ ]
+}

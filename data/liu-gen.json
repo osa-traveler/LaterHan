@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "劉根傳"},
+ "passages": [
+  {"id": "liugen-p01", "layer": "本文", "quote": "劉根者潁川人也隱居嵩山中諸好事者自遠而至就根學道"},
+  {"id": "liugen-p02", "layer": "本文", "quote": "太守史祈以根為妖妄乃收執詣郡"},
+  {"id": "liugen-p03", "layer": "本文", "quote": "於是左顧而嘯有頃祈之亡父祖近親數十人皆反縛在前"},
+  {"id": "liugen-p04", "layer": "本文", "quote": "祈驚懼悲哀頓首流血"}
+ ],
+ "events": [
+  {"id": "liugen-e01", "person": "liu-gen", "kind": "逸話", "layer": "本文", "summary": "潁川の人。嵩山に隠れ、道を学ぶ者が集まった。", "evidence": ["liugen-p01"], "links": [{"to": "liugen-e02", "kind": "作用"}]},
+  {"id": "liugen-e02", "person": "liu-gen", "kind": "逸話", "layer": "本文", "summary": "妖妄だと捕えた太守の史祈に、験を示さねば殺すと言われ、左を向いて嘯くと、祈の亡き父祖が縛られて現れ、根に謝れと祈を叱った。祈が血を流して叩頭すると、みな消えたと伝わる。", "participants": [{"role": "捕えた者", "name": "史祈"}], "evidence": ["liugen-p02", "liugen-p03", "liugen-p04"]}
+ ],
+ "surveys": [
+  {"person": "liu-gen", "topic": "孝廉", "status": "記載なし", "note": "劉根傳を終わりまで読んだ。官も孝廉の記事も無い。"}
+ ]
+}

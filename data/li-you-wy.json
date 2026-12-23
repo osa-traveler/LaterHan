@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110上", "juan_common": "80上", "biography": "李尤傳"},
+ "passages": [
+  {"id": "liyouwy-p01", "layer": "本文", "quote": "李尤字伯仁廣漢雒人也少以文章顯和帝時侍中賈逵薦尤有相如揚雄之風召詣東觀"},
+  {"id": "liyouwy-p02", "layer": "本文", "quote": "受詔作賦拜蘭臺令史稍遷安帝時為諫議大夫受詔與謁者僕射劉珍等俱撰漢記"},
+  {"id": "liyouwy-p03", "layer": "本文", "quote": "後帝廢太子為濟陰王尤上書諫爭"},
+  {"id": "liyouwy-p04", "layer": "本文", "quote": "順帝立遷樂安相年八十三卒所著詩賦銘誄頌七歎哀典凡二十八篇"}
+ ],
+ "events": [
+  {"id": "liyouwy-e01", "person": "li-you-wy", "kind": "推薦", "category": "薦", "layer": "本文", "count_status": "1件", "summary": "字は伯仁、廣漢雒の人。侍中の賈逵が、相如・揚雄の風があると和帝に薦め、東觀に召された。", "participants": [{"role": "推薦者", "name": "賈逵", "person": "jia-kui"}], "evidence": ["liyouwy-p01"], "links": [{"to": "liyouwy-e02", "kind": "経路"}]},
+  {"id": "liyouwy-e02", "person": "li-you-wy", "kind": "任命", "office": "蘭臺令史・諫議大夫", "layer": "本文", "summary": "賦を作って蘭臺令史となり、安帝の時に諫議大夫。劉珍らと漢記を撰した。", "participants": [{"role": "共同者", "name": "劉珍", "person": "liu-zhen"}], "evidence": ["liyouwy-p02"], "links": [{"to": "liyouwy-e03", "kind": "経路"}]},
+  {"id": "liyouwy-e03", "person": "li-you-wy", "kind": "上書", "layer": "本文", "summary": "太子が濟陰王に廃されると、上書して諫めた。", "evidence": ["liyouwy-p03"]},
+  {"id": "liyouwy-e04", "person": "li-you-wy", "kind": "任命", "office": "樂安相", "layer": "本文", "summary": "順帝が立ち、樂安相に遷った。八十三で死に、詩賦二十八篇があった。", "evidence": ["liyouwy-p04"], "links": [{"to": "liyouwy-e03", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "li-you-wy", "topic": "孝廉", "status": "記載なし", "note": "李尤傳を、附の李勝まで読んだ。賈逵の薦め。孝廉の記事は無い。"}
+ ]
+}

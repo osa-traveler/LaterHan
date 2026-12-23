@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 52, "juan_common": "22", "biography": "朱祐傳"},
+ "passages": [
+  {"id": "zhuyou-p01", "layer": "本文", "quote": "朱祐字仲先南陽宛人也少孤歸外家復陽劉氏往來舂陵世祖與伯升皆親愛之"},
+  {"id": "zhuyou-p02", "layer": "本文", "quote": "以祐為護軍常見親幸舍止於中祐侍讌從容曰長安政亂公有日角之相此天命也世祖曰召刺姦收護軍祐乃不敢復言"},
+  {"id": "zhuyou-p03", "layer": "本文", "quote": "祐軍敗為奉所獲明年奉破乃肉袒因祐降帝復祐位而厚加慰賜"},
+  {"id": "zhuyou-p04", "layer": "本文", "quote": "明年夏城中窮困豐乃將其母妻子九人肉袒降祐轞車傳豐送洛陽斬之大司馬吳漢劾奏祐廢詔受降違將帥之任帝不加罪"},
+  {"id": "zhuyou-p05", "layer": "本文", "quote": "祐為人質直尚儒學將兵率衆多受降以克定城邑為本不存首級之功又禁制士卒不得虜掠百姓軍人樂放縱多以此怨之"},
+  {"id": "zhuyou-p06", "layer": "本文", "quote": "祐奏古者人臣受封不加王爵可改諸王為公帝即施行又奏宜令三公並去大名以法經典後遂從其議"},
+  {"id": "zhuyou-p07", "layer": "本文", "quote": "祐初學長安帝往𠋫之祐不時相勞苦而先升講舍後車駕幸其第帝因笑曰主人得無捨我講乎"}
+ ],
+ "events": [
+  {"id": "zhuyou-e01", "person": "zhu-you", "kind": "境遇", "layer": "本文", "summary": "字は仲先、南陽宛の人。孤で外家の復陽劉氏に育ち、舂陵へ往来して光武と伯升に親愛された。", "participants": [{"role": "親しかった者", "name": "世祖", "person": "guangwu-di"}, {"role": "親しかった者", "name": "伯升", "person": "liu-bosheng"}], "evidence": ["zhuyou-p01"], "links": [{"to": "zhuyou-e02", "kind": "経路"}, {"to": "zhuyou-e07", "kind": "作用"}]},
+  {"id": "zhuyou-e02", "person": "zhu-you", "kind": "進言", "office": "護軍", "layer": "本文", "summary": "護軍として内に起居し、宴で「長安は乱れ、公には日角の相がある」と言うと、光武は「刺姦を召して護軍を捕えよ」と戯れて黙らせた。", "participants": [{"role": "説かれた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["zhuyou-p02"], "links": [{"to": "zhuyou-e03", "kind": "経路"}]},
+  {"id": "zhuyou-e03", "person": "zhu-you", "kind": "敗北", "office": "建義大將軍", "date_original": "建武二年冬", "layer": "本文", "summary": "建義大將軍として鄧奉に敗れて捕えられ、翌年、奉は祐を介して肉袒して降った。帝は位を復した。", "participants": [{"role": "敗った者", "name": "奉", "person": "deng-feng-xy", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhuyou-p03"], "links": [{"to": "zhuyou-e04", "kind": "経路"}]},
+  {"id": "zhuyou-e04", "person": "zhu-you", "kind": "戦功", "layer": "本文", "summary": "岑彭に代わって黎丘を囲み、秦豐を降して洛陽へ送った。吳漢に、詔を廃して降を受けたと劾されたが、罪とされなかった。", "participants": [{"role": "弾劾した者", "name": "吳漢", "person": "wu-han"}, {"role": "敗れた者", "name": "豐"}], "evidence": ["zhuyou-p04"], "links": [{"to": "zhuyou-e05", "kind": "作用"}]},
+  {"id": "zhuyou-e05", "person": "zhu-you", "kind": "行状", "layer": "本文", "summary": "質直で儒学を尚び、降を受けて城邑を定めるのを本とし、首級の功を存せず、士卒の略奪を禁じた。放縦を楽しむ軍人には怨まれた。", "evidence": ["zhuyou-p05"]},
+  {"id": "zhuyou-e06", "person": "zhu-you", "kind": "上言", "layer": "本文", "summary": "人臣に王爵は加えられないとして諸王を公とし、三公から「大」の名を去るよう奏し、のちみな従われた。", "participants": [{"role": "納れた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhuyou-p06"]},
+  {"id": "zhuyou-e07", "person": "zhu-you", "kind": "逸話", "layer": "本文", "summary": "長安で学んでいたころ、訪ねた光武を待たせて先に講舎へ昇った。のち第に来た帝は「主人は私を捨てて講じに行かないか」と笑った。", "participants": [{"role": "訪ねられた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhuyou-p07"]}
+ ],
+ "surveys": [
+  {"person": "zhu-you", "topic": "孝廉", "status": "記載なし", "note": "朱祐傳を終わりまで読んだ。光武の旧友。孝廉の記事は無い。"}
+ ]
+}

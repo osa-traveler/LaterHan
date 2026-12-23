@@ -1,0 +1,23 @@
+<noinclude><pagequality level="1" user="CollationBot" /></noinclude><section begin="葉3420b" />
+{{gap|1em}}後漢書卷七十上<br>
+<section end="葉3420b" />
+<section begin="葉3421a" />
+{{gap|1em}}後漢書卷七十上考證<br>
+班彪傳後好事者頗或綴集時事○何焯校本引史通<br>
+{{gap|1em}}云其後劉向向子歆及諸好事者若馮商衛衡揚雄<br>
+{{gap|1em}}史岑梁審肆仁晋馮叚肅金丹馮衍韋融蕭奮劉恂<br>
+{{gap|1em}}等相次撰續迄于哀平間猶名史記<br>
+從漢元至武以絶則其功也○舊本作從漢元至武則<br>
+{{gap|1em}}絶其功也毛本作従漢元至武則以絶其功也皆不<br>
+{{gap|1em}}成文理今従監本<br>
+<section end="葉3421a" />
+<section begin="葉3421b" />
+黜淮南衡山○何焯校本云淮南衡山之不為世家與<br>
+{{gap|1em}}淮陰黥彭同例<br>
+性相近習相遠也注見論語○{{small|臣㑹汾}}按宋本作見何<br>
+{{gap|1em}}論盖何晏注論語故唐人以何氏本為何論後人不<br>
+{{gap|1em}}考所由認為錯誤改作論語義雖無害要湏仍古人<br>
+{{gap|1em}}之舊不必竄易也<br>
+後察司徒㢘注云司徒薦為㢘○諸本同{{small|臣㑹汾}}按正<br>
+{{gap|1em}}文及注㢘字上皆脫一孝字前云舉司𨽻茂才注司<br>
+<section end="葉3421b" /><noinclude></noinclude>

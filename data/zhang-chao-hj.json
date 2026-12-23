@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110下", "juan_common": "80下", "biography": "張超傳"},
+ "passages": [
+  {"id": "zhangchaohj-p01", "layer": "本文", "quote": "張超字子並河間鄚人也留侯良之後有文才"},
+  {"id": "zhangchaohj-p02", "layer": "本文", "quote": "靈帝時從車騎將軍朱儁征黄巾為别部司馬"},
+  {"id": "zhangchaohj-p03", "layer": "本文", "quote": "著賦頌碑文薦檄牋書謁文嘲凡十九篇超又善於草書妙絶時人世共傳之"}
+ ],
+ "events": [
+  {"id": "zhangchaohj-e01", "person": "zhang-chao-hj", "kind": "出自", "layer": "本文", "summary": "字は子並、河間鄚の人。留侯の張良の後裔。", "evidence": ["zhangchaohj-p01"]},
+  {"id": "zhangchaohj-e02", "person": "zhang-chao-hj", "kind": "任用", "office": "别部司馬", "layer": "本文", "summary": "靈帝の時、車騎將軍の朱儁に従って黄巾を征し、别部司馬となった。", "participants": [{"role": "上官", "name": "朱儁", "person": "zhu-jun"}], "evidence": ["zhangchaohj-p02"]},
+  {"id": "zhangchaohj-e03", "person": "zhang-chao-hj", "kind": "著作", "layer": "本文", "summary": "賦・頌・檄など十九篇。草書は時の人に絶した。", "evidence": ["zhangchaohj-p03"]}
+ ],
+ "surveys": [
+  {"person": "zhang-chao-hj", "topic": "孝廉", "status": "記載なし", "note": "張超傳を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

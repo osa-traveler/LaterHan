@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 57, "juan_common": "27", "biography": "郭丹傳"},
+ "passages": [
+  {"id": "guodan-p01", "layer": "本文", "quote": "郭丹字少卿南陽穰人也"},
+  {"id": "guodan-p02", "layer": "本文", "quote": "後母哀憐之為鬻衣裝買産業後從師長安買符入函谷闗乃慨然歎曰丹不乗使者車終不出關"},
+  {"id": "guodan-p03", "layer": "本文", "quote": "更始二年三公舉丹賢能徴為諌議大夫持節使歸南陽安集受降丹自去家十有二年果乘髙車出闗如其志焉"},
+  {"id": "guodan-p04", "layer": "本文", "quote": "丹獨保平氏不下為更始發喪衰絰盡哀"},
+  {"id": "guodan-p05", "layer": "本文", "quote": "求謁更始妻子奉還節傳因歸鄉里"},
+  {"id": "guodan-p06", "layer": "本文", "quote": "太守杜詩請為功曹丹薦鄉人長者自代而去"},
+  {"id": "guodan-p07", "layer": "本文", "quote": "今功曹推賢可謂至徳勑以丹事編署黄堂以為後法"},
+  {"id": "guodan-p08", "layer": "本文", "quote": "大司馬呉漢辟舉髙第再遷并州牧有清平稱轉使匃奴中郎將遷左馮翊永平三年代李訢為司徒"},
+  {"id": "guodan-p09", "layer": "本文", "quote": "坐考隴西太守鄧融事無所據䇿免五年卒於家時年八十七"},
+  {"id": "guodan-p10", "layer": "本文", "quote": "丹出典州郡入為三公而家無遺産子孫困匱帝乃下南陽訪求其嗣"}
+ ],
+ "events": [
+  {"id": "guodan-e01", "person": "guo-dan", "kind": "逸話", "layer": "本文", "summary": "字は少卿。七歳で孤となり、継母が衣を売って産業を買った。函谷関に入るとき「使者の車に乗らなければ関を出ない」と嘆じた。", "evidence": ["guodan-p01", "guodan-p02"], "links": [{"to": "guodan-e02", "kind": "経路"}]},
+  {"id": "guodan-e02", "person": "guo-dan", "kind": "任命", "category": "賢能", "office": "諌議大夫", "date_original": "更始二年", "layer": "本文", "summary": "王莽の徴を北地に逃れ、更始に賢能と挙げられて諫議大夫。節を持って南陽に使いし、十二年で志のとおり高車で関を出た。", "evidence": ["guodan-p03"], "links": [{"to": "guodan-e03", "kind": "経路"}]},
+  {"id": "guodan-e03", "person": "guo-dan", "kind": "行状", "date_original": "建武二年", "date_reading": {"era": "建武", "year": 2, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "諸将が光武に帰しても独り平氏で降らず、更始のために喪に服し、険しい道を行って妻子に節と傳を奉還した。", "participants": [{"role": "相手", "name": "更始", "person": "gengshi-di"}], "evidence": ["guodan-p04", "guodan-p05"], "links": [{"to": "guodan-e04", "kind": "経路"}]},
+  {"id": "guodan-e04", "person": "guo-dan", "kind": "行状", "office": "功曹", "layer": "本文", "summary": "杜詩の功曹に請われ、郷の長者を薦めて代わった。詩は「至徳」と嘆じ、事を黄堂に掲げて後の手本とした。", "participants": [{"role": "辟した者", "name": "杜詩", "person": "du-shi"}], "evidence": ["guodan-p06", "guodan-p07"], "links": [{"to": "guodan-e05", "kind": "経路"}]},
+  {"id": "guodan-e05", "person": "guo-dan", "kind": "任命", "category": "辟", "office": "并州牧・使匈奴中郎將・左馮翊・司徒", "date_original": "永平三年", "date_reading": {"era": "永平", "year": 3, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "吳漢の辟で高第となり、并州牧、使匈奴中郎將、左馮翊、司徒。隴西太守を考した件で罷免され、八十七で死んだ。", "participants": [{"role": "辟した者", "name": "呉漢", "person": "wu-han"}, {"role": "前任", "name": "李訢", "person": "li-xin"}], "evidence": ["guodan-p08", "guodan-p09"]},
+  {"id": "guodan-e06", "person": "guo-dan", "kind": "顕彰", "layer": "本文", "summary": "のちに顯宗が家の様子を問うと、三公となっても遺産は無く子孫は困窮していた。帝は嗣を訪ね求めさせた。", "participants": [{"role": "相手", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["guodan-p10"], "links": [{"to": "guodan-e05", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "guo-dan", "topic": "孝廉", "status": "記載なし", "note": "郭丹傳を終わりまで読んだ。三公の賢能、呉漢の辟。孝廉の記事は無い。"}
+ ]
+}

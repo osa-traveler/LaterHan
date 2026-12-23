@@ -15,8 +15,8 @@
  "events": [
   {"id": "wcg-e01", "person": "wang-chong", "kind": "出自", "layer": "本文", "summary": "字は仲任、㑹稽上虞の人。幼くして父を失い、郷里で孝と称された。", "evidence": ["wcg-p01"]},
   {"id": "wcg-e02", "person": "wang-chong", "kind": "学業", "layer": "本文", "summary": "太學で班彪に師事し、博く読んで章句を守らなかった。貧しく本が無く、洛陽の市で売り物の書を読み、一度見れば覚えた。", "participants": [{"role": "師", "name": "班彪", "person": "ban-biao"}], "evidence": ["wcg-p02"]},
-  {"id": "wcg-e03", "person": "wang-chong", "kind": "地方属吏", "office": "功曹", "layer": "本文", "summary": "郡の功曹となったが、たびたび諫めて合わず去った。", "evidence": ["wcg-p03"]},
-  {"id": "wcg-e04", "person": "wang-chong", "kind": "著作", "layer": "本文", "summary": "俗儒が文にとらわれて真を失うとして、門を閉じ、戸や窓や壁に筆と刀を置いて、論衡八十五篇を著した。", "evidence": ["wcg-p04"], "links": [{"to": "wcg-e03", "kind": "作用"}]},
+  {"id": "wcg-e03", "person": "wang-chong", "kind": "地方属吏", "office": "功曹", "layer": "本文", "summary": "郡の功曹となったが、たびたび諫めて合わず去った。", "evidence": ["wcg-p03"], "links": [{"to": "wcg-e04", "kind": "作用"}]},
+  {"id": "wcg-e04", "person": "wang-chong", "kind": "著作", "layer": "本文", "summary": "俗儒が文にとらわれて真を失うとして、門を閉じ、戸や窓や壁に筆と刀を置いて、論衡八十五篇を著した。", "evidence": ["wcg-p04"]},
   {"id": "wcg-e05", "person": "wang-chong", "kind": "辟召", "office": "從事・治中", "layer": "本文", "count_status": "1件", "summary": "刺史の董勤に辟されて從事、治中となり、自ら免じて帰った。", "participants": [{"role": "辟した者", "name": "董勤", "person": "dong-qin"}], "evidence": ["wcg-p05"]},
   {"id": "wcg-e06", "person": "wang-chong", "kind": "推薦", "category": "薦", "layer": "本文", "count_status": "1件", "summary": "友人の謝夷吾が才学を薦めた。", "participants": [{"role": "推薦者", "name": "謝夷吾", "person": "xie-yiwu"}], "evidence": ["wcg-p06"]},
   {"id": "wcg-e07", "person": "wang-chong", "kind": "辞退", "layer": "本文", "summary": "肅宗が公車で徴したが、病で行かなかった。", "participants": [{"role": "徴した者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["wcg-p07"], "links": [{"to": "wcg-e06", "kind": "応答"}]},

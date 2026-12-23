@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "單颺傳"},
+ "passages": [
+  {"id": "shanyang-p01", "layer": "本文", "quote": "單颺字武宣山陽湖陸人也以孤特清苦自立善明天官算術舉孝廉稍遷太史令侍中"},
+  {"id": "shanyang-p02", "layer": "本文", "quote": "出為漢中太守公事免後拜尚書卒於官"},
+  {"id": "shanyang-p03", "layer": "本文", "quote": "熹平末黄龍見譙光禄大夫橋𤣥問颺此何祥也颺曰其國當有王者興不及五十年龍當復見此其應也"},
+  {"id": "shanyang-p04", "layer": "本文", "quote": "至建安二十五年春黄龍復見譙其冬魏受禪"},
+  {"id": "shanyang-p05", "layer": "本文", "quote": "橋𤣥問颺此何祥也"}
+ ],
+ "events": [
+  {"id": "shanyang-e01", "person": "shan-yang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "字は武宣、山陽湖陸の人。天官と算術に明るく、孝廉に挙げられた。", "evidence": ["shanyang-p01"], "links": [{"to": "shanyang-e04", "kind": "経路"}]},
+  {"id": "shanyang-e04", "person": "shan-yang", "kind": "任命", "office": "太史令・侍中", "layer": "本文", "summary": "しだいに遷って太史令、侍中。", "evidence": ["shanyang-p01"], "links": [{"to": "shanyang-e02", "kind": "経路"}]},
+  {"id": "shanyang-e02", "person": "shan-yang", "kind": "任命", "office": "漢中太守・尚書", "layer": "本文", "summary": "漢中太守となり、公事で免じ、のち尚書となって在官で死んだ。", "evidence": ["shanyang-p02"]},
+  {"id": "shanyang-e03", "person": "shan-yang", "kind": "問答", "date_original": "熹平末", "layer": "本文", "summary": "熹平末に譙に黄龍が現れ、橋玄に問われて「その国に王者が興る。五十年のうちに龍がまた現れる」と言った。建安二十五年に再び現れ、その冬に魏が禅を受けたと伝わる。", "participants": [{"role": "問うた者", "name": "橋𤣥", "person": "qiao-xuan"}], "evidence": ["shanyang-p03", "shanyang-p04"]}
+ ],
+ "notes": [
+  {"id": "shanyang-q01", "kind": "考察", "person": "shan-yang", "persons": ["qiao-xuan", "cao-cao"], "title": "橋玄と曹操と譙の龍", "detail": "橋玄は若い曹操を見いだした人で、譙は曹操の郷里。王者の興る国の予言が、その橋玄の問いで始まる形になっている。魏の側で作られた話の可能性もある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["shanyang-p05"]}
+ ],
+ "surveys": [
+  {"person": "shan-yang", "topic": "孝廉", "status": "記載あり", "note": "單颺傳を終わりまで読んだ。「善明天官算術舉孝廉」。"}
+ ]
+}

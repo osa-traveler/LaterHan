@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 56, "juan_common": "26", "biography": "韋彪傳（族子義）"},
+ "passages": [
+  {"id": "weibiao-p01", "layer": "本文", "quote": "韋彪字孟逹扶風平陵人也高祖賢宣帝時為丞相"},
+  {"id": "weibiao-p02", "layer": "本文", "quote": "父母卒哀毁三年不出廬寢服竟羸瘠骨立異形醫療數年乃起"},
+  {"id": "weibiao-p03", "layer": "本文", "quote": "建武末舉孝廉除郎中以病免復歸教授安貧樂道恬於進趣三輔諸儒莫不慕仰之"},
+  {"id": "weibiao-p04", "layer": "本文", "quote": "顯宗聞彪名永平六年召拜謁者"},
+  {"id": "weibiao-p05", "layer": "本文", "quote": "三遷魏郡太守肅宗即位以病免徴為左中郎將長樂衛尉數陳政術每歸寛厚"},
+  {"id": "weibiao-p06", "layer": "本文", "quote": "彪因建言今西廵舊都宜追録高祖中宗功臣襃顯先勲紀其子孫帝納之"},
+  {"id": "weibiao-p07", "layer": "本文", "quote": "唯封何末孫熊為鄼侯"},
+  {"id": "weibiao-p08", "layer": "本文", "quote": "是以求忠臣必於孝子之門"},
+  {"id": "weibiao-p09", "layer": "本文", "quote": "士宜以才行為先不可純以閥閲然其要歸在於選二千石二千石賢則貢舉皆得其人帝深納之"},
+  {"id": "weibiao-p10", "layer": "本文", "quote": "欲急人所務當先除其所患天下樞要在於尚書"},
+  {"id": "weibiao-p11", "layer": "本文", "quote": "然察察小慧類無大能宜簡嘗歴州宰素有名者"},
+  {"id": "weibiao-p12", "layer": "本文", "quote": "宜增秩重賞勿妄遷徙惟留聖心書奏帝"},
+  {"id": "weibiao-p13", "layer": "本文", "quote": "永元元年卒"},
+  {"id": "weibiao-p14", "layer": "本文", "quote": "彪清儉好施禄賜分與宗族家無餘財著書十二篇號曰韋卿子"},
+  {"id": "weibiao-p15", "layer": "本文", "quote": "是時陳事者多言郡國貢舉率非功次故守職益懈而吏事寖疏咎在州郡"},
+  {"id": "weibiao-p16", "layer": "本文", "quote": "夫人才行少能相兼"}
+ ],
+ "events": [
+  {"id": "weibiao-e01", "person": "wei-biao", "kind": "行状", "layer": "本文", "summary": "字は孟達。前漢の丞相の子孫。父母の喪に三年廬を出ず、痩せて骨が立ち、治すのに数年かかった。", "evidence": ["weibiao-p01", "weibiao-p02"], "links": [{"to": "weibiao-e02", "kind": "作用"}]},
+  {"id": "weibiao-e02", "person": "wei-biao", "kind": "推薦", "category": "孝廉", "date_original": "建武末", "layer": "本文", "count_status": "1件", "summary": "建武の末に孝廉に挙げられた。", "evidence": ["weibiao-p03"], "links": [{"to": "weibiao-e08", "kind": "経路"}]},
+  {"id": "weibiao-e08", "person": "wei-biao", "kind": "任命", "office": "郎中", "layer": "本文", "summary": "郎中に除された。病で帰って教授し、三輔の儒者に慕われた。", "evidence": ["weibiao-p03"], "links": [{"to": "weibiao-e03", "kind": "経路"}, {"to": "weibiao-e05", "kind": "作用"}]},
+  {"id": "weibiao-e03", "person": "wei-biao", "kind": "任命", "office": "謁者・魏郡太守・左中郎將・長樂衛尉・奉車都尉", "date_original": "永平六年", "date_reading": {"era": "永平", "year": 6, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "顯宗に召されて謁者、魏郡太守。肅宗の左中郎將、長樂衞尉、奉車都尉。政の寛厚を説いた。", "participants": [{"role": "召した者", "name": "顯宗", "person": "ming-di"}, {"role": "命じた者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["weibiao-p04", "weibiao-p05"], "links": [{"to": "weibiao-e04", "kind": "経路"}]},
+  {"id": "weibiao-e04", "person": "wei-biao", "kind": "進言", "date_original": "建初七年", "date_reading": {"era": "建初", "year": 7, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "西巡に従い、三輔の旧事を問われて髙祖・中宗の功臣の子孫を記せと建言し、蕭何の末孫が酇侯に封じられた。", "participants": [{"role": "納れた者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["weibiao-p06", "weibiao-p07"]},
+  {"id": "weibiao-e05", "person": "wei-biao", "kind": "議", "office": "大鴻臚", "layer": "本文", "summary": "郡國の貢挙が功次によらず職が怠るという議に、「忠臣は必ず孝子の門に求める」「士は才と行いを先とし、閥閲だけによるべきでない。要は二千石を選ぶこと」と答え、納れられた。", "participants": [{"role": "納れた者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["weibiao-p08", "weibiao-p09"], "links": [{"to": "weibiao-e06", "kind": "経路"}]},
+  {"id": "weibiao-e06", "person": "wei-biao", "kind": "上疏", "layer": "本文", "summary": "苛刻を能とする世に、尚書を郎から選べば小賢しいだけだ、州宰を歴た者を選べ、令史を省け、二千石は妄りに遷すなと諫めた。", "participants": [{"role": "納れた者", "name": "帝"}], "evidence": ["weibiao-p10", "weibiao-p11", "weibiao-p12"], "links": [{"to": "weibiao-e07", "kind": "経路"}]},
+  {"id": "weibiao-e07", "person": "wei-biao", "kind": "死", "date_original": "永元元年", "date_reading": {"era": "永元", "year": 1, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "病が篤いと退くのを許され、永元元年に死んだ。禄は宗族に分け、家に余財が無かった。韋卿子十二篇を著した。", "evidence": ["weibiao-p13", "weibiao-p14"]}
+ ],
+ "notes": [
+  {"id": "weibiao-q01", "kind": "考察", "person": "wei-biao", "persons": ["zhang-di"], "title": "孝廉をめぐる議", "detail": "郡國の挙が功績の順でないことが、孝廉の盛んな章帝の時に朝議になった。彪の答えは、孝と才の両立が難しいことを認めたうえで、挙げる側の二千石の質に帰している。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "元和前後の詔の選挙の語を、章帝紀で引き比べる", "date": "2026-12-23", "events": ["weibiao-e05", "weibiao-e02"], "evidence": ["weibiao-p15", "weibiao-p16"]}
+ ],
+ "surveys": [
+  {"person": "wei-biao", "topic": "孝廉", "status": "記載あり", "note": "韋彪傳を終わりまで読んだ。「建武末舉孝廉除郎中」。"}
+ ]
+}

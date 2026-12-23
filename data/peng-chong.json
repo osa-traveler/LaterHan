@@ -1,0 +1,36 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 42, "juan_common": "12", "biography": "彭寵傳"},
+ "passages": [
+  {"id": "pengchong-p01", "layer": "本文", "quote": "彭寵字伯通南陽宛人也"},
+  {"id": "pengchong-p02", "layer": "本文", "quote": "更始立使謁者韓鴻持節徇北州"},
+  {"id": "pengchong-p03", "layer": "本文", "quote": "即拜寵偏將軍行漁陽太守事"},
+  {"id": "pengchong-p04", "layer": "本文", "quote": "吳漢説寵從光武"},
+  {"id": "pengchong-p05", "layer": "本文", "quote": "上谷太守耿況亦使功曹寇恂詣寵結謀共歸光武寵乃發步騎三千人"},
+  {"id": "pengchong-p06", "layer": "本文", "quote": "寵轉糧食前後不絶"},
+  {"id": "pengchong-p07", "layer": "本文", "quote": "及即位吳漢王梁寵之所遣並為三公而寵獨無所加愈怏怏不得志歎曰我功當為王但爾者陛下忘我邪"},
+  {"id": "pengchong-p08", "layer": "本文", "quote": "朱浮與寵不相能浮數譖搆之建武二年春詔徴寵"},
+  {"id": "pengchong-p09", "layer": "本文", "quote": "而其妻素剛不堪抑屈固勸無受召"},
+  {"id": "pengchong-p10", "layer": "本文", "quote": "遂發兵反拜署將帥自將二萬餘人攻朱浮於薊"},
+  {"id": "pengchong-p11", "layer": "本文", "quote": "要結和親"},
+  {"id": "pengchong-p12", "layer": "本文", "quote": "又南結張步及富平獲索諸豪桀皆與交質連衡遂攻拔薊城自立為燕王"},
+  {"id": "pengchong-p13", "layer": "本文", "quote": "五年春寵齋獨在便室蒼頭子宻等三人因寵卧寐共縛著牀"},
+  {"id": "pengchong-p14", "layer": "本文", "quote": "聴其語遂不敢解"},
+  {"id": "pengchong-p15", "layer": "本文", "quote": "即斬寵及妻頭置囊中便持記馳出城因以詣闕封為不義侯"},
+  {"id": "pengchong-p16", "layer": "本文", "quote": "因以詣闕封為不義侯"}
+ ],
+ "events": [
+  {"id": "pengchong-e01", "person": "peng-chong", "kind": "任命", "office": "行漁陽太守事", "layer": "本文", "summary": "字は伯通、南陽宛の人。漁陽へ逃れ、更始の使者の韓鴻が同郷の故人として漁陽太守を行わせた。", "participants": [{"role": "任じた者", "name": "韓鴻"}], "evidence": ["pengchong-p01", "pengchong-p02", "pengchong-p03"], "links": [{"to": "pengchong-e02", "kind": "作用"}]},
+  {"id": "pengchong-e02", "person": "peng-chong", "kind": "帰属", "layer": "本文", "summary": "吳漢の説と、上谷の耿況の使いの寇恂との謀で光武に帰し、突騎を出し、邯鄲を囲む間の糧を絶やさなかった。", "participants": [{"role": "説いた者", "name": "吳漢", "person": "wu-han"}, {"role": "謀った者", "name": "寇恂", "person": "kou-xun"}, {"role": "謀った者", "name": "耿況", "person": "geng-kuang"}], "evidence": ["pengchong-p04", "pengchong-p05", "pengchong-p06"], "links": [{"to": "pengchong-e03", "kind": "作用"}]},
+  {"id": "pengchong-e03", "person": "peng-chong", "kind": "事件", "layer": "本文", "summary": "光武に会って満足できず、ともに遣った吳漢・王梁が三公となるのに独り加わらず「我が功は王に当たる。陛下は私を忘れたのか」と歎いた。", "participants": [{"role": "同列", "name": "吳漢", "person": "wu-han"}, {"role": "同列", "name": "王梁", "person": "wang-liang-yy"}], "evidence": ["pengchong-p07"], "links": [{"to": "pengchong-e04", "kind": "経路"}]},
+  {"id": "pengchong-e04", "person": "peng-chong", "kind": "事件", "date_original": "建武二年春", "layer": "本文", "summary": "幽州牧の朱浮に譖られて徴されると、妻も親吏も行くなと勧め、建武二年に背いて薊を攻めた。", "participants": [{"role": "譖った者", "name": "朱浮", "person": "zhu-fu-pg"}], "evidence": ["pengchong-p08", "pengchong-p09", "pengchong-p10"], "links": [{"to": "pengchong-e05", "kind": "経路"}]},
+  {"id": "pengchong-e05", "person": "peng-chong", "kind": "即位", "layer": "本文", "summary": "匈奴・張步と結び、薊を抜いて燕王と称した。", "participants": [{"role": "結んだ者", "name": "張步", "person": "zhang-bu"}], "evidence": ["pengchong-p11", "pengchong-p12"], "links": [{"to": "pengchong-e06", "kind": "作用"}]},
+  {"id": "pengchong-e06", "person": "peng-chong", "kind": "死", "date_original": "五年春", "date_reading": {"era": "建武", "year": 5, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "五年春、斎戒で独り寝ていると、蒼頭の子密ら三人に縛られた。見張りの奴に女と家財を約して解かせようとしたが解けず、偽の命令書を書かされて妻とともに斬られた。子密は不義侯に封じられた。", "participants": [{"role": "殺した者", "name": "子宻"}], "evidence": ["pengchong-p13", "pengchong-p14", "pengchong-p15"]}
+ ],
+ "notes": [
+  {"id": "pengchong-q01", "kind": "考察", "person": "peng-chong", "persons": ["guangwu-di"], "title": "不義侯という名", "detail": "主を殺した功に侯を与えながら、その名を「不義」とした。功は賞しても行いは是としない、という処し方が見える。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["pengchong-p16"]}
+ ],
+ "surveys": [
+  {"person": "peng-chong", "topic": "孝廉", "status": "記載なし", "note": "彭寵傳を終わりまで読んだ。郡の吏、大司空士から。孝廉の記事は無い。"}
+ ]
+}

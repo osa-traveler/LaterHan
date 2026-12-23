@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 61, "juan_common": "31", "biography": "蘇章傳（族孫不韋）"},
+ "passages": [
+  {"id": "subuwei-p01", "layer": "本文", "quote": "部案得其臧論輸左校謙"},
+  {"id": "subuwei-p02", "layer": "本文", "quote": "時暠為司𨽻校尉收謙詰掠死獄中暠又因刑其屍以報昔怨"},
+  {"id": "subuwei-p03", "layer": "本文", "quote": "不韋字公先"},
+  {"id": "subuwei-p04", "layer": "本文", "quote": "伍子胥獨何人也"},
+  {"id": "subuwei-p05", "layer": "本文", "quote": "盡以家財募劍客邀暠於諸陵間不剋"},
+  {"id": "subuwei-p06", "layer": "本文", "quote": "夜則鑿地晝則逃伏如此經月遂得傍逹暠之寢室出其牀下値暠在厠因殺其妾并及小兒留書而去"},
+  {"id": "subuwei-p07", "layer": "本文", "quote": "暠有備乃日夜飛馳徑到魏郡掘其父阜冢斷取阜頭以祭父墳又標之於市曰李君遷父頭"},
+  {"id": "subuwei-p08", "layer": "本文", "quote": "憤恚感傷發病毆血死"},
+  {"id": "subuwei-p09", "layer": "本文", "quote": "唯任城何休方之伍員太原郭林宗聞而論之"},
+  {"id": "subuwei-p10", "layer": "本文", "quote": "力唯匹夫功隆千乗"},
+  {"id": "subuwei-p11", "layer": "本文", "quote": "陳蕃辟不應為郡五官掾"},
+  {"id": "subuwei-p12", "layer": "本文", "quote": "初𢎞農張奐睦於蘇氏而武威叚熲與暠素善"},
+  {"id": "subuwei-p13", "layer": "本文", "quote": "即時收執并其一門六十餘人盡誅滅之"},
+  {"id": "subuwei-p14", "layer": "本文", "quote": "及叚熲為陽球所誅天下以為蘇氏之報焉"}
+ ],
+ "events": [
+  {"id": "subuwei-e01", "person": "su-buwei", "kind": "家族の被害", "layer": "本文", "summary": "父の謙は貪暴の李暠を調べた。のち京師に来た謙を、司隷校尉の暠が捕えて獄中で死なせ、屍まで刑した。", "participants": [{"role": "殺した者", "name": "暠", "person": "li-hao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["subuwei-p01", "subuwei-p02", "subuwei-p03"]},
+  {"id": "subuwei-e02", "person": "su-buwei", "kind": "行状", "layer": "本文", "summary": "十八で姓名を変え、家財で剣客を募って暠を狙ったが果たせなかった。大司農となった暠の寺の芻廥に潜み、夜に掘り昼は伏して月を経て、寝室の牀の下に出た。暠は厠にいて、妾と小児を殺し書を残した。", "participants": [{"role": "相手", "name": "暠", "person": "li-hao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["subuwei-p04", "subuwei-p05", "subuwei-p06"], "links": [{"to": "subuwei-e01", "kind": "応答"}, {"to": "subuwei-e03", "kind": "経路"}]},
+  {"id": "subuwei-e03", "person": "su-buwei", "kind": "行状", "layer": "本文", "summary": "一晩に九度寝所を移す暠の備えを知ると、魏郡へ馳せて暠の父の冢を掘り、首を父の墳に祭り、市に標した。暠は憤って血を吐いて死んだ。", "participants": [{"role": "相手", "name": "暠", "person": "li-hao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["subuwei-p07", "subuwei-p08"]},
+  {"id": "subuwei-e04", "person": "su-buwei", "kind": "評価", "layer": "本文", "summary": "士大夫は冢を暴くのを譏ったが、何休は伍員に比べ、郭林宗は「力は匹夫、功は千乘より隆い」と論じ、貴ばれた。陳蕃の辟には応じなかった。", "participants": [{"role": "評価者", "name": "何休", "person": "he-xiu"}, {"role": "評価者", "name": "郭林宗", "person": "guo-linzong"}, {"role": "辟した者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["subuwei-p09", "subuwei-p10", "subuwei-p11"], "links": [{"to": "subuwei-e03", "kind": "応答"}, {"to": "subuwei-e05", "kind": "経路"}]},
+  {"id": "subuwei-e05", "person": "su-buwei", "kind": "死", "layer": "本文", "summary": "張奐が蘇氏と睦まじく、暠と親しい段熲は奐を憎んだ。辟に懼れて病と称した不韋を怒り、張賢を遣って、一門六十余人とともに殺させた。熲が陽球に誅されると、天下は蘇氏の報いとした。", "participants": [{"role": "殺した者", "name": "叚熲", "person": "duan-jiong"}, {"role": "相手", "name": "張奐", "person": "zhang-huan"}, {"role": "相手", "name": "陽球", "person": "yang-qiu"}], "evidence": ["subuwei-p12", "subuwei-p13", "subuwei-p14"]}
+ ],
+ "surveys": [
+  {"person": "su-buwei", "topic": "孝廉", "status": "記載なし", "note": "蘇章傳の附の蘇不韋の記事を終わりまで読んだ。公車に徴され、陳蕃の辟は受けなかった。孝廉の記事は無い。"}
+ ]
+}

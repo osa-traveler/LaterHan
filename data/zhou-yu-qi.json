@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 114, "juan_common": "84", "biography": "周郁妻"},
+ "passages": [
+  {"id": "zhouyuqi-p01", "layer": "本文", "quote": "沛郡周郁妻者同郡趙孝之女也字阿少習儀訓閑於婦道而郁驕淫輕躁多行無禮郁父偉謂阿曰"},
+  {"id": "zhouyuqi-p02", "layer": "本文", "quote": "我言而不用君必謂我不奉教令則罪在我矣若言而見用是為子違父而從婦則罪在彼矣生如此亦何聊哉乃自殺"},
+  {"id": "zhouyuqi-p03", "layer": "本文", "quote": "若言而見用是為子違父而從婦"},
+  {"id": "zhouyuqi-p04", "layer": "本文", "quote": "同郡趙孝之女也"}
+ ],
+ "events": [
+  {"id": "zhouyuqi-e01", "person": "zhou-yu-qi", "kind": "死", "layer": "本文", "summary": "趙孝の女、字は阿。夫の郁は驕淫で無礼が多く、舅の偉に「改まらないのは新婦の過ちだ」と言われた。「言って用いられなければ私の罪、用いられれば、子が父に違って婦に従ったことで夫の罪。生きて何になろう」と自殺した。", "participants": [{"role": "夫", "name": "郁"}, {"role": "父", "name": "趙孝", "person": "zhao-xiao"}, {"role": "責めた者", "name": "偉"}], "evidence": ["zhouyuqi-p01", "zhouyuqi-p02"]}
+ ],
+ "relations": [
+  {"id": "zhouyuqi-r01", "person": "zhou-yu-qi", "kind": "父", "other": "zhao-xiao", "layer": "本文", "note": "孝が父。", "evidence": ["zhouyuqi-p04"]}
+ ],
+ "notes": [
+  {"id": "zhouyuqi-q01", "kind": "考察", "person": "zhou-yu-qi", "persons": ["zhao-xiao"], "title": "どちらに転んでも罪になる", "detail": "夫に正道を教えよと言う舅の言葉は、婦が夫を従わせてよいのかという別の決まりとぶつかる。彼女はそれを言葉にしてから死んだ。列女傳は「傷まぬ者は無かった」とだけ書く。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["zhouyuqi-p03"]}
+ ],
+ "surveys": [
+  {"person": "zhou-yu-qi", "topic": "孝廉", "status": "該当なし", "note": "周郁妻の伝を終わりまで読んだ。官の推薦の外にいる人。"}
+ ]
+}

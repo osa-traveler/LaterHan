@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "樊志張傳"},
+ "passages": [
+  {"id": "fanzhizhang-p01", "layer": "本文", "quote": "樊志張者漢中南鄭人也博學多通隱身不仕"},
+  {"id": "fanzhizhang-p02", "layer": "本文", "quote": "夜謂熲曰東南角無復羌宜乘虚引出住百里還師攻之可以全勝熲從之果以破賊"},
+  {"id": "fanzhizhang-p03", "layer": "本文", "quote": "於是以狀表聞"},
+  {"id": "fanzhizhang-p04", "layer": "本文", "quote": "於是有詔特徵會病終"}
+ ],
+ "events": [
+  {"id": "fanzhizhang-e01", "person": "fan-zhizhang", "kind": "進言", "layer": "本文", "summary": "漢中南鄭の人。仕えず、隴西で段熲の軍とともに羌に囲まれ「東南の角に羌はいない。虚に乗じて出、百里で還って攻めよ」と説き、熲は勝った。", "participants": [{"role": "説かれた者", "name": "熲", "person": "duan-jiong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fanzhizhang-p01", "fanzhizhang-p02"], "links": [{"to": "fanzhizhang-e02", "kind": "作用"}]},
+  {"id": "fanzhizhang-e02", "person": "fan-zhizhang", "kind": "徴召", "layer": "本文", "summary": "熲が上表して薦め、特に徴されたが、病で死んだ。", "evidence": ["fanzhizhang-p03", "fanzhizhang-p04"]}
+ ],
+ "surveys": [
+  {"person": "fan-zhizhang", "topic": "孝廉", "status": "記載なし", "note": "樊志張傳を終わりまで読んだ。特徴。孝廉の記事は無い。"}
+ ]
+}

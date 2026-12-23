@@ -1,0 +1,48 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 64, "juan_common": "34", "biography": "梁統傳　（子松竦曾孫商𤣥孫冀）"},
+ "passages": [
+  {"id": "liangsongshu-p01", "layer": "本文", "quote": "竦字叔敬少習孟氏易弱冠能敎授後坐兄松事與弟恭俱徙九真"},
+  {"id": "liangsongshu-p02", "layer": "本文", "quote": "既徂南土歴江湖濟沅湘感悼子胥屈原以非辜沈身乃作悼騷賦繫𤣥石而沈之"},
+  {"id": "liangsongshu-p03", "layer": "本文", "quote": "顯宗後詔聽還本郡竦閉門自養以經籍為娱著書數篇名曰七序班固見而稱曰孔子著春秋而亂臣賊子懼梁竦作七序而竊位素餐者慙"},
+  {"id": "liangsongshu-p04", "layer": "本文", "quote": "性好施不事産業長嫂舞隂公主贍給諸梁親疎有序特重敬竦雖衣食器物必有加異竦悉分與親族自無所服"},
+  {"id": "liangsongshu-p05", "layer": "本文", "quote": "嘗登髙逺望歎息言曰大丈夫居世生當封侯死當廟食如其不然閑居可以養志詩書足以自娱州郡之職徒勞人耳"},
+  {"id": "liangsongshu-p06", "layer": "本文", "quote": "後辟命交至並無所就"},
+  {"id": "liangsongshu-p07", "layer": "本文", "quote": "肅宗納其二女皆為貴人小貴人生和帝竇皇后養以為子而竦家私相慶後諸竇聞之恐梁氏得志終為已害建初八年遂譛殺二貴人而陷竦等以惡逆詔使漢陽太守鄭據傳考竦罪死獄中家屬復徙九真"},
+  {"id": "liangsongshu-p08", "layer": "本文", "quote": "永元九年竇太后崩"},
+  {"id": "liangsongshu-p09", "layer": "本文", "quote": "㑹貴人姊南陽樊調妻嫕上書自訟曰"},
+  {"id": "liangsongshu-p10", "layer": "本文", "quote": "願乞收竦朽骨使母弟得歸本郡"},
+  {"id": "liangsongshu-p11", "layer": "本文", "quote": "帝益愛之加號梁夫人"},
+  {"id": "liangsongshu-p12", "layer": "本文", "quote": "其追封諡皇太后父竦為襃親愍侯"},
+  {"id": "liangsongshu-p13", "layer": "本文", "quote": "建塋於恭懐皇后陵傍帝親臨送𦵏百官畢㑹徵還竦妻子封子棠為樂平侯棠弟雍乘氏侯雍弟翟單父侯邑各五千戸"},
+  {"id": "liangsongshu-p14", "layer": "本文", "quote": "松弟竦"},
+  {"id": "liangsongshu-p15", "layer": "本文", "quote": "肅宗納其二女皆為貴人小貴人生和帝"},
+  {"id": "liangsongshu-p16", "layer": "本文", "quote": "棠弟雍乘氏侯"},
+  {"id": "liangsongshu-p17", "layer": "本文", "quote": "竦家私相慶"},
+  {"id": "liangsongshu-p18", "layer": "本文", "quote": "宫省事密莫有知和帝梁氏生者"}
+ ],
+ "events": [
+  {"id": "liangsongshu-e01", "person": "liang-song-shu", "kind": "処罰", "layer": "本文", "summary": "字は叔敬。孟氏易を習い、弱冠で教えた。兄の松の事に坐し、弟の恭と九真に徙された。", "participants": [{"role": "連坐のもと", "name": "松", "person": "liang-song", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liangsongshu-p01"], "links": [{"to": "liangsongshu-e02", "kind": "作用"}, {"to": "liangsongshu-e03", "kind": "経路"}]},
+  {"id": "liangsongshu-e02", "person": "liang-song-shu", "kind": "著作", "layer": "本文", "summary": "南へ下る途中、江湖を渡り、罪なく沈んだ伍子胥と屈原を悼んで悼騷賦を作り、黒い石に繋いで沈めた。", "participants": [{"role": "引かれた例", "name": "子胥"}, {"role": "引かれた例", "name": "屈原"}], "evidence": ["liangsongshu-p02"]},
+  {"id": "liangsongshu-e03", "person": "liang-song-shu", "kind": "著作", "layer": "本文", "summary": "顯宗に許されて帰り、七序を著した。班固は「孔子が春秋を著して乱臣賊子が懼れ、梁竦が七序を作って位を盗み素餐する者が慙じる」と称えた。", "participants": [{"role": "救済者", "name": "顯宗", "person": "ming-di"}, {"role": "評価者", "name": "班固", "person": "ban-gu"}], "evidence": ["liangsongshu-p03"]},
+  {"id": "liangsongshu-e04", "person": "liang-song-shu", "kind": "行状", "layer": "本文", "summary": "産業を事とせず、嫂の舞陰公主が衣食を特に厚くしても、親族に分けて自分は着けなかった。", "participants": [{"role": "養った者", "name": "舞隂公主", "person": "wuyin-gongzhu"}], "evidence": ["liangsongshu-p04"]},
+  {"id": "liangsongshu-e05", "person": "liang-song-shu", "kind": "逸話", "layer": "本文", "summary": "高みに登って「大丈夫は生きて侯に封じられ、死して廟に食すべきだ。そうでなければ閑居して志を養い、詩書で楽しむ。州郡の職は人を疲れさせるだけだ」と歎じた。", "evidence": ["liangsongshu-p05"], "links": [{"to": "liangsongshu-e06", "kind": "作用"}]},
+  {"id": "liangsongshu-e06", "person": "liang-song-shu", "kind": "辞退", "layer": "本文", "count_status": "件数不定", "summary": "辟命が次々に来たが、どれにも就かなかった。", "evidence": ["liangsongshu-p06"]},
+  {"id": "liangsongshu-e07", "person": "liang-song-shu", "kind": "家族の被害", "date_original": "建初八年", "layer": "本文", "summary": "二人の女が肅宗の貴人となり、小貴人が和帝を生んで竇皇后が養った。竦の家が密かに祝ったのを竇氏が聞き、建初八年に二貴人を譖って殺し、竦を惡逆に陥れて獄死させた。家族はまた九真へ徙された。", "participants": [{"role": "陥れた者", "name": "竇皇后", "person": "dou-taihou"}, {"role": "殺された者", "name": "小貴人", "person": "liang-guiren"}], "evidence": ["liangsongshu-p07"]},
+  {"id": "liangsongshu-e08", "person": "liang-song-shu", "kind": "上書", "date_original": "永元九年", "layer": "本文", "summary": "永元九年に竇太后が崩じ、女の嫕が「父は冤罪で獄死し、骸は掩われず、七十の母と弟は絶域にいる。朽ちた骨を収めたい」と上書した。和帝は確かめて引見し、梁夫人と号した。", "participants": [{"role": "上書した者", "name": "嫕", "person": "liang-yi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "納れた者", "name": "帝"}], "evidence": ["liangsongshu-p08", "liangsongshu-p09", "liangsongshu-p10", "liangsongshu-p11"], "links": [{"to": "liangsongshu-e07", "kind": "応答"}]},
+  {"id": "liangsongshu-e09", "person": "liang-song-shu", "kind": "追贈", "layer": "本文", "summary": "襃親愍侯を追贈され、喪は西から迎えられて恭懐皇后の陵のそばに改葬され、帝が自ら送った。妻子は徴し還され、棠・雍・翟がみな侯となった。", "participants": [{"role": "子", "name": "棠"}, {"role": "子", "name": "雍", "person": "liang-yong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "子", "name": "翟"}], "evidence": ["liangsongshu-p12", "liangsongshu-p13"], "links": [{"to": "liangsongshu-e08", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "liangsongshu-r01", "person": "liang-song-shu", "kind": "父", "other": "liang-tong", "layer": "本文", "note": "統が父。", "evidence": ["liangsongshu-p14"]},
+  {"id": "liangsongshu-r02", "person": "liang-song-shu", "kind": "兄", "other": "liang-song", "layer": "本文", "note": "松が兄。", "evidence": ["liangsongshu-p14"]},
+  {"id": "liangsongshu-r03", "person": "liang-song-shu", "kind": "女", "other": "liang-guiren", "layer": "本文", "note": "小貴人が和帝の母。", "evidence": ["liangsongshu-p15"]},
+  {"id": "liangsongshu-r04", "person": "liang-song-shu", "kind": "女", "other": "liang-yi", "layer": "本文", "note": "嫕が女。", "evidence": ["liangsongshu-p09"]},
+  {"id": "liangsongshu-r05", "person": "liang-song-shu", "kind": "子", "other": "liang-yong", "layer": "本文", "note": "雍が子。梁商の父。", "evidence": ["liangsongshu-p16"]}
+ ],
+ "notes": [
+  {"id": "liangsongshu-q01", "kind": "考察", "person": "liang-song-shu", "persons": ["dou-taihou", "he-di", "liang-guiren", "liang-shang"], "title": "喜んだことが滅びのもとになる", "detail": "宮中の子の出生を家で祝ったことが竇氏の耳に入り、二人の女も父も殺された。和帝は竇太后が死ぬまで、自分の母を知らされなかったと伝は書く。梁氏が次の外戚となる道は、この冤罪の償いから開く。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["liangsongshu-e07", "liangsongshu-e08"], "evidence": ["liangsongshu-p17", "liangsongshu-p18"]}
+ ],
+ "surveys": [
+  {"person": "liang-song-shu", "topic": "孝廉", "status": "記載なし", "note": "梁統傳の竦の附を終わりまで読んだ。辟命に就かない。孝廉の記事は無い。"}
+ ]
+}

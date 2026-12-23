@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "周防傳"},
+ "passages": [
+  {"id": "zhoufang-p01", "layer": "本文", "quote": "周防字偉公汝南汝陽人也"},
+  {"id": "zhoufang-p02", "layer": "本文", "quote": "防年十六仕郡小吏世祖廵狩汝南召掾史試經防尤能誦讀拜為守丞"},
+  {"id": "zhoufang-p03", "layer": "本文", "quote": "防以未冠謁去師事徐州刺史蓋豫受古文尚書"},
+  {"id": "zhoufang-p04", "layer": "本文", "quote": "經明舉孝㢘拜郎中"},
+  {"id": "zhoufang-p05", "layer": "本文", "quote": "撰尚書雜記三十二篇四十萬言"},
+  {"id": "zhoufang-p06", "layer": "本文", "quote": "太尉張禹薦補博士"},
+  {"id": "zhoufang-p07", "layer": "本文", "quote": "稍遷陳留太守坐法免年七十八卒於家子舉自有傳"},
+  {"id": "zhoufang-p08", "layer": "本文", "quote": "子舉自有傳"}
+ ],
+ "events": [
+  {"id": "zhoufang-e01", "person": "zhou-fang", "kind": "召見", "office": "守丞", "layer": "本文", "summary": "字は偉公、汝南汝陽の人。十六で郡の小吏だったとき、世祖が汝南で掾史に経を試み、よく誦したので守丞とされた。", "participants": [{"role": "命じた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["zhoufang-p01", "zhoufang-p02"]},
+  {"id": "zhoufang-e02", "person": "zhou-fang", "kind": "謝絶", "layer": "本文", "summary": "まだ冠していないとして去り、徐州刺史の蓋豫に古文尚書を受けた。", "participants": [{"role": "師", "name": "蓋豫"}], "evidence": ["zhoufang-p03"], "links": [{"to": "zhoufang-e01", "kind": "応答"}, {"to": "zhoufang-e03", "kind": "経路"}]},
+  {"id": "zhoufang-e03", "person": "zhou-fang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "經明で孝廉に挙げられた。", "evidence": ["zhoufang-p04"], "links": [{"to": "zhoufang-e07", "kind": "経路"}]},
+  {"id": "zhoufang-e07", "person": "zhou-fang", "kind": "任命", "office": "郎中", "layer": "本文", "summary": "郎中に拝された。", "evidence": ["zhoufang-p04"], "links": [{"to": "zhoufang-e05", "kind": "経路"}]},
+  {"id": "zhoufang-e04", "person": "zhou-fang", "kind": "著作", "layer": "本文", "summary": "尚書雜記三十二篇、四十万言を著した。", "evidence": ["zhoufang-p05"]},
+  {"id": "zhoufang-e05", "person": "zhou-fang", "kind": "推薦", "category": "薦", "office": "博士", "layer": "本文", "count_status": "1件", "summary": "太尉の張禹が薦めて博士に補した。", "participants": [{"role": "推薦者", "name": "張禹", "person": "zhang-yu"}], "evidence": ["zhoufang-p06"], "links": [{"to": "zhoufang-e06", "kind": "経路"}]},
+  {"id": "zhoufang-e06", "person": "zhou-fang", "kind": "免職", "office": "陳留太守", "layer": "本文", "summary": "陳留太守となり、法に坐して免じ、七十八で家で死んだ。", "participants": [{"role": "子", "name": "舉", "person": "zhou-ju", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhoufang-p07"]}
+ ],
+ "relations": [
+  {"id": "zhoufang-r01", "person": "zhou-fang", "kind": "子", "other": "zhou-ju", "layer": "本文", "note": "舉が子。", "evidence": ["zhoufang-p08"]}
+ ],
+ "surveys": [
+  {"person": "zhou-fang", "topic": "孝廉", "status": "記載あり", "note": "周防傳を終わりまで読んだ。「經明舉孝㢘拜郎中」。"}
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 108, "juan_common": "78", "biography": "單超傳"},
+ "passages": [
+  {"id": "xuhuang-p01", "layer": "本文", "quote": "徐璜具瑗常私忿疾外舍放横口不敢道"},
+  {"id": "xuhuang-p02", "layer": "本文", "quote": "更召璜瑗等五人遂定其議"},
+  {"id": "xuhuang-p03", "layer": "本文", "quote": "冀及宗親黨與悉誅之悺衡遷中常侍封超新豐侯二萬戸璜武原侯"},
+  {"id": "xuhuang-p04", "layer": "本文", "quote": "五人同日封故世謂之五侯"},
+  {"id": "xuhuang-p05", "layer": "本文", "quote": "左回天具獨坐徐臥虎唐兩墮"},
+  {"id": "xuhuang-p06", "layer": "本文", "quote": "兄弟姻戚皆宰州臨郡辜較百姓與盗賊無異"},
+  {"id": "xuhuang-p07", "layer": "本文", "quote": "載其女歸戲射殺之埋著寺内"},
+  {"id": "xuhuang-p08", "layer": "本文", "quote": "今日殺之明日坐死足以瞑目矣即案宣罪棄市𭧂其尸以示百姓"},
+  {"id": "xuhuang-p09", "layer": "本文", "quote": "璜於是訴怨於帝帝大怒浮坐髠鉗輸作右校"},
+  {"id": "xuhuang-p10", "layer": "本文", "quote": "璜卒賻贈錢布賜冢塋地"},
+  {"id": "xuhuang-p11", "layer": "本文", "quote": "超及璜衡襲封者並降為鄉侯"}
+ ],
+ "events": [
+  {"id": "xuhuang-e01", "person": "xu-huang", "kind": "事件", "office": "中常侍", "date_original": "延熹二年", "date_reading": {"era": "延熹", "year": 2, "certainty": "文脈", "reason": "前に出る「延熹」の年の数えに続く。"}, "layer": "本文", "summary": "中常侍。外戚に憤っていたのを唐衡が挙げ、桓帝・單超らと梁冀の誅を定め、武原侯に封じられた。世に五侯と言った。", "participants": [{"role": "誅された者", "name": "冀", "person": "liang-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "共同者", "name": "瑗", "person": "ju-yuan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xuhuang-p01", "xuhuang-p02", "xuhuang-p03", "xuhuang-p04"], "links": [{"to": "xuhuang-e02", "kind": "作用"}]},
+  {"id": "xuhuang-e02", "person": "xu-huang", "kind": "専権", "layer": "本文", "summary": "天下は「左回天、具獨坐、徐臥虎、唐兩墮」と言った。楼観を競い、兄弟姻戚は州郡に臨んで盗賊と異ならなかった。", "evidence": ["xuhuang-p05", "xuhuang-p06"], "links": [{"to": "xuhuang-e03", "kind": "経路"}]},
+  {"id": "xuhuang-e03", "person": "xu-huang", "kind": "暴虐", "layer": "本文", "summary": "兄の子の宣は下邳令として、故太守の李暠の娘を奪って戯れに射殺した。東海相の黃浮は「今日殺して明日死んでも瞑目する」と棄市した。璜が帝に訴え、浮は髠鉗された。", "participants": [{"role": "相手", "name": "浮"}, {"role": "怒った帝", "name": "帝", "person": "huan-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺された者", "name": "宣"}], "evidence": ["xuhuang-p07", "xuhuang-p08", "xuhuang-p09"], "links": [{"to": "xuhuang-e04", "kind": "経路"}]},
+  {"id": "xuhuang-e04", "person": "xu-huang", "kind": "死", "layer": "本文", "summary": "死ぬと銭布と冢地を賜った。のち襲封は鄉侯に降された。", "evidence": ["xuhuang-p10", "xuhuang-p11"]}
+ ],
+ "surveys": [
+  {"person": "xu-huang", "topic": "孝廉", "status": "該当なし", "note": "單超傳の附の徐璜の記事を終わりまで読んだ。宦官で、推薦の入口を通らない。"}
+ ]
+}

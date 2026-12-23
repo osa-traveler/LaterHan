@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 111, "juan_common": "81", "biography": "諒輔傳"},
+ "passages": [
+  {"id": "liangfu-p01", "layer": "本文", "quote": "諒輔字漢儒廣漢新都人也仕郡為五官掾時夏大旱"},
+  {"id": "liangfu-p02", "layer": "本文", "quote": "輔為股肱不能進諫納忠薦賢退惡"},
+  {"id": "liangfu-p03", "layer": "本文", "quote": "若至日中不雨乞以身塞無狀於是積薪柴聚茭茅以自環搆火其旁將自焚焉未及日中時而天雲晦合須臾澍雨一郡沾潤"}
+ ],
+ "events": [
+  {"id": "liangfu-e01", "person": "liang-fu", "kind": "事績", "office": "五官掾", "layer": "本文", "summary": "字は漢儒、廣漢新都の人。大旱に太守の祈りも効かず、「股肱として忠を納れ賢を薦められなかった咎は私にある。日中までに雨が降らなければ身で塞ぐ」と、薪を積んで焼け死のうとした。日中の前に雨が降ったと伝わる。", "evidence": ["liangfu-p01", "liangfu-p02", "liangfu-p03"]}
+ ],
+ "surveys": [
+  {"person": "liang-fu", "topic": "孝廉", "status": "記載なし", "note": "諒輔傳を終わりまで読んだ。郡の五官掾。孝廉の記事は無い。"}
+ ]
+}

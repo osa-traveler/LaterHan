@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 85, "juan_common": "55", "biography": "濟北惠王夀傳"},
+ "passages": [
+  {"id": "liushoujb-p01", "layer": "本文", "quote": "濟北惠王夀母申貴人潁川人也世吏二千石貴人年十三入掖庭夀以永元二年封"},
+  {"id": "liushoujb-p02", "layer": "本文", "quote": "和帝遵肅宗故事兄弟皆留京師恩寵篤密"},
+  {"id": "liushoujb-p03", "layer": "本文", "quote": "夀立三十一年薨"},
+  {"id": "liushoujb-p04", "layer": "本文", "quote": "時唯夀最尊親特賻錢三千萬布三萬匹"}
+ ],
+ "events": [
+  {"id": "liushoujb-e01", "person": "liu-shou-jb", "kind": "封爵", "date_original": "永元二年", "date_reading": {"era": "永元", "year": 2, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "母は潁川の申貴人。永元二年に封じられ、和帝は國に就かせず京師に留めた。", "participants": [{"role": "相手", "name": "和帝", "person": "he-di"}], "evidence": ["liushoujb-p01", "liushoujb-p02"], "links": [{"to": "liushoujb-e02", "kind": "経路"}]},
+  {"id": "liushoujb-e02", "person": "liu-shou-jb", "kind": "死", "layer": "本文", "summary": "三十一年立って死んだ。乱で王の賻銭が減らされていたが、最も尊親だとして特に三千万を贈られた。", "evidence": ["liushoujb-p03", "liushoujb-p04"]}
+ ],
+ "surveys": [
+  {"person": "liu-shou-jb", "topic": "孝廉", "status": "該当なし", "note": "濟北惠王夀傳を、九歳で喪に服した孫の次の記事まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

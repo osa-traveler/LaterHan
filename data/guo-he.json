@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 56, "juan_common": "26", "biography": "蔡茂傳（郭賀附）"},
+ "passages": [
+  {"id": "guohe-p01", "layer": "本文", "quote": "賀離席慶曰大殿者宫府之形象也"},
+  {"id": "guohe-p02", "layer": "本文", "quote": "茂徴焉乃辟賀為掾賀字喬卿雒陽人祖父堅伯父游君並修清節不仕王莽"},
+  {"id": "guohe-p03", "layer": "本文", "quote": "賀能明法累官建武中為尚書令在職六年曉習故事多所匡益"},
+  {"id": "guohe-p04", "layer": "本文", "quote": "厥徳仁明郭喬卿忠正朝廷上下平"},
+  {"id": "guohe-p05", "layer": "本文", "quote": "顯宗廵狩至南陽特見嗟歎賜以三公之服黼黻冕旒勅行部去䄡帷使百姓見其容服以章有徳"},
+  {"id": "guohe-p06", "layer": "本文", "quote": "永平四年徴拜河南尹以清静稱在官三年卒"}
+ ],
+ "events": [
+  {"id": "guohe-e01", "person": "guo-he", "kind": "辟召", "office": "主簿・掾", "layer": "本文", "count_status": "1件", "summary": "字は喬卿。祖父と伯父は王莽に仕えなかった。蔡茂の夢を解いて司徒の掾に辟された。", "participants": [{"role": "辟した者", "name": "茂", "person": "cai-mao-hn", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["guohe-p01", "guohe-p02"], "links": [{"to": "guohe-e02", "kind": "経路"}]},
+  {"id": "guohe-e02", "person": "guo-he", "kind": "任命", "office": "尚書令", "layer": "本文", "summary": "法に明るく、建武中に尚書令。六年、故事に通じて益が多かった。", "evidence": ["guohe-p03"], "links": [{"to": "guohe-e03", "kind": "経路"}]},
+  {"id": "guohe-e03", "person": "guo-he", "kind": "治績", "office": "荆州刺史", "layer": "本文", "summary": "荊州刺史として「厥徳仁明なり郭喬卿」と歌われた。明帝は南陽で三公の服を賜り、車の帷を外して民に容を見せよと命じた。", "participants": [{"role": "相手", "name": "顯宗", "person": "ming-di"}], "evidence": ["guohe-p04", "guohe-p05"], "links": [{"to": "guohe-e04", "kind": "経路"}]},
+  {"id": "guohe-e04", "person": "guo-he", "kind": "任命", "office": "河南尹", "date_original": "永平四年", "date_reading": {"era": "永平", "year": 4, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "永平四年に河南尹。清静で称され、三年で死んだ。", "evidence": ["guohe-p06"]}
+ ],
+ "surveys": [
+  {"person": "guo-he", "topic": "孝廉", "status": "記載なし", "note": "蔡茂傳の附の郭賀の記事を終わりまで読んだ。蔡茂の辟召。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 75, "juan_common": "45", "biography": "周榮傳（孫景）"},
+ "passages": [
+  {"id": "zhoujing-p01", "layer": "本文", "quote": "景字仲饗辟大將軍梁冀府"},
+  {"id": "zhoujing-p02", "layer": "本文", "quote": "稍遷豫州刺史河内太守好賢愛士其拔才薦善常恐不及"},
+  {"id": "zhoujing-p03", "layer": "本文", "quote": "每至歲時延請舉吏入上後堂與共宴㑹如此數四乃遣之贈送什物無不充備既而選其父兄子弟事相優異嘗稱曰臣子同貫若之何不厚"},
+  {"id": "zhoujing-p04", "layer": "本文", "quote": "先是司徒韓演在河内志在無私舉吏當行一辭而已恩亦不及其家曰我舉若可矣豈可令徧積一門故當時論者議此二人"},
+  {"id": "zhoujing-p05", "layer": "本文", "quote": "景後徵入為將作大匠及梁冀誅景以故吏免官禁錮朝廷以景素著忠正頃之復引拜尚書令"},
+  {"id": "zhoujing-p06", "layer": "本文", "quote": "遷太僕衞尉六年代劉寵為司空"},
+  {"id": "zhoujing-p07", "layer": "本文", "quote": "景初視事與太尉楊秉舉奏諸姦猾自將軍牧守以下免者五十餘人遂連及中常侍防東陽侯侯覽東武陽侯具瑗皆坐黜"},
+  {"id": "zhoujing-p08", "layer": "本文", "quote": "視事二年以地震策免歲餘復代陳蕃為太尉建寧元年薨以豫議定策立靈帝追封安陽鄉侯"},
+  {"id": "zhoujing-p09", "layer": "本文", "quote": "景字仲饗"},
+  {"id": "zhoujing-p10", "layer": "本文", "quote": "臣子同貫若之何不厚"},
+  {"id": "zhoujing-p11", "layer": "本文", "quote": "豈可令徧積一門"}
+ ],
+ "events": [
+  {"id": "zhoujing-e01", "person": "zhou-jing", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "字は仲饗。大將軍の梁冀の府に辟された。", "participants": [{"role": "辟した者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["zhoujing-p01"], "links": [{"to": "zhoujing-e02", "kind": "経路"}, {"to": "zhoujing-e05", "kind": "作用"}]},
+  {"id": "zhoujing-e02", "person": "zhou-jing", "kind": "任命", "office": "豫州刺史・河内太守", "layer": "本文", "summary": "豫州刺史、河内太守。賢を好み、才を抜くことに間に合わないのを恐れた。", "evidence": ["zhoujing-p02"], "links": [{"to": "zhoujing-e03", "kind": "作用"}]},
+  {"id": "zhoujing-e03", "person": "zhou-jing", "kind": "人選", "layer": "本文", "summary": "歳時に、挙げた吏を後堂に上げて宴を何度も開き、贈り物を満たして送り、父兄子弟まで選んで優遇した。「臣と子は同じだ。どうして厚くしないでいられよう」と言った。", "evidence": ["zhoujing-p03"], "links": [{"to": "zhoujing-e04", "kind": "作用"}]},
+  {"id": "zhoujing-e04", "person": "zhou-jing", "kind": "人物評", "layer": "本文", "summary": "前の河内太守の韓演は、挙げる吏に別れを告げるだけで、恩を家に及ぼさず「一門に集めてよいものか」と言った。論者は二人を並べて議した。", "participants": [{"role": "合わせて書かれる者", "name": "韓演", "person": "han-yan-yc"}], "evidence": ["zhoujing-p04"]},
+  {"id": "zhoujing-e05", "person": "zhou-jing", "kind": "免職", "office": "將作大匠・尚書令", "layer": "本文", "summary": "將作大匠のとき梁冀が誅され、故吏として免官・禁錮されたが、忠正で知られていたので尚書令に戻された。", "participants": [{"role": "連坐のもと", "name": "梁冀", "person": "liang-ji"}], "evidence": ["zhoujing-p05"], "links": [{"to": "zhoujing-e06", "kind": "経路"}]},
+  {"id": "zhoujing-e06", "person": "zhou-jing", "kind": "任命", "office": "太僕・衞尉・司空", "date_original": "六年", "date_reading": {"era": "延熹", "year": 6, "certainty": "文脈", "reason": "桓帝のときの三公の順（楊秉が太尉）から。年号は書かれない。"}, "layer": "本文", "summary": "太僕、衞尉、延熹六年に劉寵に代わって司空。", "participants": [{"role": "前任", "name": "劉寵", "person": "liu-chong"}], "evidence": ["zhoujing-p06"], "links": [{"to": "zhoujing-e07", "kind": "作用"}, {"to": "zhoujing-e08", "kind": "経路"}]},
+  {"id": "zhoujing-e07", "person": "zhou-jing", "kind": "弾劾", "layer": "本文", "summary": "太尉の楊秉と、将軍・牧守以下の姦猾五十余人を免じ、中常侍の侯覽と具瑗にも及んだ。朝廷は称えない者が無かった。", "participants": [{"role": "共同者", "name": "楊秉", "person": "yang-bing"}, {"role": "弾劾された者", "name": "侯覽", "person": "hou-lan"}, {"role": "弾劾された者", "name": "具瑗", "person": "ju-yuan"}], "evidence": ["zhoujing-p07"]},
+  {"id": "zhoujing-e08", "person": "zhou-jing", "kind": "任命", "office": "太尉", "date_original": "建寧元年", "layer": "本文", "summary": "地震で免じ、陳蕃に代わって太尉。建寧元年に死に、靈帝を立てる策に加わった功で安陽鄉侯を追封された。", "participants": [{"role": "前任", "name": "陳蕃", "person": "chen-fan"}, {"role": "立てられた者", "name": "靈帝", "person": "ling-di"}], "evidence": ["zhoujing-p08"]}
+ ],
+ "relations": [
+  {"id": "zhoujing-r01", "person": "zhou-jing", "kind": "祖父", "other": "zhou-rong", "layer": "本文", "note": "榮が祖父（伝の見出しに「孫景」）。", "evidence": ["zhoujing-p09"]}
+ ],
+ "notes": [
+  {"id": "zhoujing-q01", "kind": "考察", "person": "zhou-jing", "persons": ["han-yan-yc", "liang-ji"], "title": "挙げた吏に恩を売るか、売らないか", "detail": "周景は推挙を親子のような縁とし、韓演は公の務めとして切り離した。論者が二人を並べたのは、挙主と故吏の私的な結びつきが、当時から問われていたため。周景の子の忠は太尉となり、同じ家から三国の周瑜が出るが、この伝は周瑜に触れない。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zhoujing-e03"], "evidence": ["zhoujing-p10", "zhoujing-p11"]}
+ ],
+ "surveys": [
+  {"person": "zhou-jing", "topic": "孝廉", "status": "記載なし", "note": "周榮傳の孫の景の附を贊まで読んだ。大將軍府の辟。孝廉の記事は無い。"}
+ ]
+}

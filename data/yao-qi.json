@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 50, "juan_common": "20", "biography": "銚期傳"},
+ "passages": [
+  {"id": "yaoqi-p01", "layer": "本文", "quote": "銚期字次況潁川郟人也長八尺二寸容貌絶異矜嚴有威父猛為桂陽太守卒期服喪三年鄕里稱之"},
+  {"id": "yaoqi-p02", "layer": "本文", "quote": "光武略地潁川聞期志義召署賊曹掾"},
+  {"id": "yaoqi-p03", "layer": "本文", "quote": "期騎馬奮㦸瞋目大呼左右曰䟆衆皆披靡"},
+  {"id": "yaoqi-p04", "layer": "本文", "quote": "手殺五十餘人被創中額攝幩復戰遂大破之"},
+  {"id": "yaoqi-p05", "layer": "本文", "quote": "拜期虎牙大將軍"},
+  {"id": "yaoqi-p06", "layer": "本文", "quote": "卿欲遂前䟆邪"},
+  {"id": "yaoqi-p07", "layer": "本文", "quote": "為吏儻不若為賊樂者可歸與老母往就陸也使吏送出城"},
+  {"id": "yaoqi-p08", "layer": "本文", "quote": "陸不勝愧感自殺以謝期期嗟嘆以禮葬之而還熊故職於是郡中服其威信"},
+  {"id": "yaoqi-p09", "layer": "本文", "quote": "帝嘗輕與期門近出期頓首車前曰臣聞古今之戒變生不意誠不願陛下微行數出帝為之回輿而還"},
+  {"id": "yaoqi-p10", "layer": "本文", "quote": "十年卒帝親臨襚歛贈以衞尉安成侯印綬諡曰忠侯"}
+ ],
+ "events": [
+  {"id": "yaoqi-e01", "person": "yao-qi", "kind": "容貌", "layer": "本文", "summary": "字は次況、潁川郟の人。八尺二寸で容貌は絶異、厳しい威があった。父の喪に三年服した。", "participants": [{"role": "父", "name": "猛"}], "evidence": ["yaoqi-p01"], "links": [{"to": "yaoqi-e02", "kind": "経路"}]},
+  {"id": "yaoqi-e02", "person": "yao-qi", "kind": "任用", "office": "賊曹掾", "layer": "本文", "summary": "志義を聞いた光武に召されて賊曹掾。薊で人が道を塞ぐと、馬を躍らせ戟を奮い目を瞋らせて「䟆」と叫び、みな靡いた。", "participants": [{"role": "用いた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["yaoqi-p02", "yaoqi-p03"], "links": [{"to": "yaoqi-e03", "kind": "経路"}]},
+  {"id": "yaoqi-e03", "person": "yao-qi", "kind": "戦功", "office": "虎牙大將軍", "layer": "本文", "summary": "鉅鹿で先登して五十余人を手ずから殺し、額に創を受けると幘を直してまた戦った。虎牙大將軍となり、天下を得よと説くと「前の䟆を遂げたいのか」と笑われた。", "evidence": ["yaoqi-p04", "yaoqi-p05", "yaoqi-p06"], "links": [{"to": "yaoqi-e04", "kind": "経路"}]},
+  {"id": "yaoqi-e04", "person": "yao-qi", "kind": "治績", "office": "魏郡太守", "layer": "本文", "summary": "魏郡太守のとき、弟が賊を迎えようとする李熊を召し「賊の方が楽なら、老母と弟のもとへ行け」と送り出した。弟の陸は恥じて自殺して謝し、期は礼をもって葬り、熊を元の職に還した。", "participants": [{"role": "対象", "name": "熊"}], "evidence": ["yaoqi-p07", "yaoqi-p08"], "links": [{"to": "yaoqi-e05", "kind": "経路"}]},
+  {"id": "yaoqi-e05", "person": "yao-qi", "kind": "進言", "office": "太中大夫・衞尉", "layer": "本文", "summary": "衞尉のとき、期門と軽々しく近くへ出る帝の車の前に頓首し「変は不意に生じる。微行はお控えを」と諫め、帝は輿を回した。", "participants": [{"role": "諫められた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yaoqi-p09"], "links": [{"to": "yaoqi-e06", "kind": "経路"}]},
+  {"id": "yaoqi-e06", "person": "yao-qi", "kind": "死", "date_original": "十年", "date_reading": {"era": "建武", "year": 10, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "十年に死に、帝が自ら臨んだ。", "evidence": ["yaoqi-p10"]}
+ ],
+ "surveys": [
+  {"person": "yao-qi", "topic": "孝廉", "status": "記載なし", "note": "銚期傳を終わりまで読んだ。光武の召し。孝廉の記事は無い。"}
+ ]
+}

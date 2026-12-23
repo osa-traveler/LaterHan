@@ -1,0 +1,60 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 47, "juan_common": "17", "biography": "馮異傳"},
+ "passages": [
+  {"id": "fengyi-p01", "layer": "本文", "quote": "馮異字公孫潁川父城人也好讀書通左氏春秋孫子兵法"},
+  {"id": "fengyi-p02", "layer": "本文", "quote": "異従兄孝及同郡丁綝呂晏並従光武因共薦異得召見"},
+  {"id": "fengyi-p03", "layer": "本文", "quote": "有老母在城中願歸據五城以効功報德光武曰善"},
+  {"id": "fengyi-p04", "layer": "本文", "quote": "獨有劉將軍所到不虜掠觀其言語舉止非庸人也"},
+  {"id": "fengyi-p05", "layer": "本文", "quote": "異等即開門奉牛酒迎光武署異為主簿"},
+  {"id": "fengyi-p06", "layer": "本文", "quote": "苗萌為従事異因薦邑子銚期"},
+  {"id": "fengyi-p07", "layer": "本文", "quote": "更始數欲遣光武徇河北諸将皆以為不可是時左丞相曹竟子詡為尚書父子用事異勸光武厚結納之及度河北詡有力焉"},
+  {"id": "fengyi-p08", "layer": "本文", "quote": "枕席有涕泣䖏異獨叩頭寛譬哀情"},
+  {"id": "fengyi-p09", "layer": "本文", "quote": "夫有桀紂之亂乃見湯武之功人久饑渴易為充飽宜急分遣官屬循行郡縣理寃結布恵澤光武納之"},
+  {"id": "fengyi-p10", "layer": "本文", "quote": "至饒陽無蔞亭時天寒烈衆皆饑疲異上豆粥"},
+  {"id": "fengyi-p11", "layer": "本文", "quote": "異抱薪鄧禹𤍽火光武對竈燎衣異復進麥飯莵肩"},
+  {"id": "fengyi-p12", "layer": "本文", "quote": "諸将並坐論功異常獨屏樹下軍中號曰大樹将軍"},
+  {"id": "fengyi-p13", "layer": "本文", "quote": "軍士皆言願屬大樹将軍光武以此多之"},
+  {"id": "fengyi-p14", "layer": "本文", "quote": "異乃遺李軼書曰"},
+  {"id": "fengyi-p15", "layer": "本文", "quote": "軼自通書之後不復與異爭鋒"},
+  {"id": "fengyi-p16", "layer": "本文", "quote": "光武故宣露軼書令朱鮪知之鮪怒遂使人刺殺軼"},
+  {"id": "fengyi-p17", "layer": "本文", "quote": "光武曰我昨夜夢乗赤龍上天覺悟心中動悸異因下席再拜賀曰此天命發於精神"},
+  {"id": "fengyi-p18", "layer": "本文", "quote": "乃遣異代禹討之"},
+  {"id": "fengyi-p19", "layer": "本文", "quote": "𢎞軍潰亂異與禹合兵救之赤眉小郤異以士卒饑倦可且休禹不聼復戰大為所敗死傷者三千餘人禹得脱歸宜陽異棄馬歩走上回谿阪"},
+  {"id": "fengyi-p20", "layer": "本文", "quote": "使壯士變服與赤眉同伏於道側"},
+  {"id": "fengyi-p21", "layer": "本文", "quote": "追擊大破於崤底"},
+  {"id": "fengyi-p22", "layer": "本文", "quote": "始雖垂翅回谿終能奮翼黽池可謂失之東隅收之桑榆"},
+  {"id": "fengyi-p23", "layer": "本文", "quote": "黄金一斤易豆五升"},
+  {"id": "fengyi-p24", "layer": "本文", "quote": "出入三嵗上林成都"},
+  {"id": "fengyi-p25", "layer": "本文", "quote": "百姓歸心號為咸陽王帝使以章示異"},
+  {"id": "fengyi-p26", "layer": "本文", "quote": "義為君臣恩猶父子何嫌何疑而有懼意"},
+  {"id": "fengyi-p27", "layer": "本文", "quote": "帝謂公卿曰是我起兵時主簿也為吾披荆棘定關中"},
+  {"id": "fengyi-p28", "layer": "本文", "quote": "無蔞亭豆粥虖沱河麥飯厚意乆不報"},
+  {"id": "fengyi-p29", "layer": "本文", "quote": "願國家無忘河北之難小臣不敢忘巾車之恩"},
+  {"id": "fengyi-p30", "layer": "本文", "quote": "今先據城以逸待勞"},
+  {"id": "fengyi-p31", "layer": "本文", "quote": "復領安定太守事"},
+  {"id": "fengyi-p32", "layer": "本文", "quote": "與諸將攻落門未拔病發薨于軍謚曰節侯"},
+  {"id": "fengyi-p33", "layer": "本文", "quote": "小臣不敢忘巾車之恩"},
+  {"id": "fengyi-p34", "layer": "本文", "quote": "無蔞亭豆粥"}
+ ],
+ "events": [
+  {"id": "fengyi-e01", "person": "feng-yi", "kind": "帰属", "office": "郡掾", "layer": "本文", "summary": "字は公孫、潁川父城の人。郡掾として漢を拒み、出歩いて捕えられたが、從兄らの薦めで光武に会い「老母が城中にいる。帰って五城に拠り、功を効して徳に報いたい」と言って許された。", "participants": [{"role": "推薦者", "name": "丁綝", "person": "ding-lin"}, {"role": "救済者", "name": "光武", "person": "guangwu-di"}], "evidence": ["fengyi-p01", "fengyi-p02", "fengyi-p03"], "links": [{"to": "fengyi-e02", "kind": "経路"}]},
+  {"id": "fengyi-e02", "person": "feng-yi", "kind": "任用", "office": "主簿", "layer": "本文", "summary": "苗萌に「劉将軍だけが掠めない。庸人でない」と説き、更始の諸将を拒み続けて、光武が通ると門を開いた。主簿となり、銚期らを薦めた。", "participants": [{"role": "説かれた者", "name": "苗萌"}, {"role": "被推薦者", "name": "銚期", "person": "yao-qi"}, {"role": "用いた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["fengyi-p04", "fengyi-p05", "fengyi-p06"], "links": [{"to": "fengyi-e03", "kind": "経路"}]},
+  {"id": "fengyi-e03", "person": "feng-yi", "kind": "進言", "layer": "本文", "summary": "更始が光武を河北へ遣るのを諸将が拒むと、左丞相の曹竟の子の詡と厚く結べと勧め、それが力となった。", "participants": [{"role": "説かれた者", "name": "光武", "person": "guangwu-di"}, {"role": "結んだ者", "name": "詡"}], "evidence": ["fengyi-p07"], "links": [{"to": "fengyi-e04", "kind": "経路"}]},
+  {"id": "fengyi-e04", "person": "feng-yi", "kind": "進言", "layer": "本文", "summary": "兄を殺された光武の枕席の涙に独り気づいて慰め、「桀紂の乱があって湯武の功が見える。飢えた人は満たしやすい」と、官属を分けて冤獄を理めさせるよう説いた。", "participants": [{"role": "納れた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["fengyi-p08", "fengyi-p09"], "links": [{"to": "fengyi-e05", "kind": "作用"}]},
+  {"id": "fengyi-e05", "person": "feng-yi", "kind": "逸話", "layer": "本文", "summary": "王郎に追われる無蔞亭で豆粥を、南宮の風雨の空き家で麦飯と兔の肩を進めた。鄧禹が火を熱し、光武は竈で衣を乾かした。", "participants": [{"role": "対象", "name": "光武", "person": "guangwu-di"}, {"role": "共同者", "name": "鄧禹", "person": "deng-yu"}], "evidence": ["fengyi-p10", "fengyi-p11"], "links": [{"to": "fengyi-e06", "kind": "作用"}]},
+  {"id": "fengyi-e06", "person": "feng-yi", "kind": "行状", "layer": "本文", "summary": "諸将に会えば車を引いて道を避け、功を論じる席では常に独り樹の下に退いた。「大樹将軍」と号し、軍士を配するとき、みな大樹将軍に属したいと言った。", "participants": [{"role": "評価者", "name": "光武", "person": "guangwu-di"}], "evidence": ["fengyi-p12", "fengyi-p13"], "links": [{"to": "fengyi-e07", "kind": "経路"}]},
+  {"id": "fengyi-e07", "person": "feng-yi", "kind": "事件", "office": "孟津將軍", "layer": "本文", "summary": "孟津將軍として洛陽の李軼に書を送った。兄を陥れた軼は返書して争わなくなり、異は河南を平らげた。光武がわざと軼の書を漏らすと、朱鮪が怒って軼を殺させた。", "participants": [{"role": "殺された者", "name": "軼", "person": "li-yi-wy", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺した者", "name": "朱鮪", "person": "zhu-wei"}], "evidence": ["fengyi-p14", "fengyi-p15", "fengyi-p16"], "links": [{"to": "fengyi-e08", "kind": "経路"}]},
+  {"id": "fengyi-e08", "person": "feng-yi", "kind": "推戴", "layer": "本文", "summary": "鄗に召され、即位を勧めた。赤龍に乗って天に上る夢に胸が騒ぐと聞き「天命が精神に発したもの」と賀した。", "participants": [{"role": "相手", "name": "光武"}], "evidence": ["fengyi-p17"], "links": [{"to": "fengyi-e09", "kind": "経路"}]},
+  {"id": "fengyi-e09", "person": "feng-yi", "kind": "戦功", "office": "征西大將軍", "date_original": "三年", "date_reading": {"era": "建武", "year": 3, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "鄧禹に代わって関中を討った。禹・鄧弘に強いられて回谿で大敗したが、散卒を収めて賊と同じ服の伏兵で崤底に大破し、八万人を降した。「東隅に失い、桑榆に収める」と勞われた。", "participants": [{"role": "前任", "name": "禹", "person": "deng-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "同僚", "name": "𢎞"}], "evidence": ["fengyi-p18", "fengyi-p19", "fengyi-p20", "fengyi-p21", "fengyi-p22"], "links": [{"to": "fengyi-e10", "kind": "経路"}]},
+  {"id": "fengyi-e10", "person": "feng-yi", "kind": "治績", "layer": "本文", "summary": "金一斤で豆五升の飢えの中、延岑らを破り、理枉を行って三年で上林は都を成した。「咸陽王」と告げる章が来て懼れて謝すと「義は君臣、恩は父子。何を疑う」と答えられた。", "participants": [{"role": "書の送り手", "name": "帝"}], "evidence": ["fengyi-p23", "fengyi-p24", "fengyi-p25", "fengyi-p26"], "links": [{"to": "fengyi-e11", "kind": "作用"}]},
+  {"id": "fengyi-e11", "person": "feng-yi", "kind": "召見", "date_original": "六年春", "date_reading": {"era": "建武", "year": 6, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "六年、公卿に「起兵のときの主簿だ。私のために荊棘を披き関中を定めた」と紹介され、豆粥と麦飯の厚意に久しく報いなかったと詔された。「国家は河北の難を、私は巾車の恩を忘れないよう」と答えた。", "participants": [{"role": "会った帝", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fengyi-p27", "fengyi-p28", "fengyi-p29"], "links": [{"to": "fengyi-e12", "kind": "経路"}]},
+  {"id": "fengyi-e12", "person": "feng-yi", "kind": "死", "office": "領北地太守・安定太守・行天水太守事", "date_original": "明年夏", "date_reading": {"era": "建武", "year": 10, "certainty": "文脈", "reason": "前の「九年春」の翌年。"}, "layer": "本文", "summary": "栒邑を隗囂の兵より先に押さえ、北地・安定・天水の太守を領した。十年夏、落門を攻めるうちに病で軍に薨じた。", "evidence": ["fengyi-p30", "fengyi-p31", "fengyi-p32"]}
+ ],
+ "notes": [
+  {"id": "fengyi-q01", "kind": "考察", "person": "feng-yi", "persons": ["guangwu-di"], "title": "恩を忘れない二人", "detail": "敵として捕えられ、老母のために放された日を、馮異は十余年後の朝廷で「巾車の恩」と呼んだ。帝が思い出したのは豆粥だった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["fengyi-e01", "fengyi-e05", "fengyi-e11"], "evidence": ["fengyi-p33", "fengyi-p34"]}
+ ],
+ "surveys": [
+  {"person": "feng-yi", "topic": "孝廉", "status": "記載なし", "note": "馮異傳を終わりまで読んだ。郡掾。孝廉の記事は無い。"}
+ ]
+}

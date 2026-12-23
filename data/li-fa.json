@@ -15,8 +15,8 @@
   {"id": "lfa-e02", "person": "li-fa", "kind": "推薦", "category": "賢良方正", "date_original": "永元九年", "layer": "本文", "count_status": "1件", "summary": "永元九年、賢良方正の対策に応じ、博士となった。", "evidence": ["lfa-p02"], "links": [{"to": "lfa-e03", "kind": "経路"}]},
   {"id": "lfa-e03", "person": "li-fa", "kind": "任命", "office": "博士・侍中・光禄大夫", "layer": "本文", "summary": "博士、侍中、光祿大夫。", "evidence": ["lfa-p03"]},
   {"id": "lfa-e04", "person": "li-fa", "kind": "上疏", "layer": "本文", "summary": "政が細かすぎ、宦官と皇后の家が重く、史官の記事が実でないと上疏した。", "evidence": ["lfa-p04"]},
-  {"id": "lfa-e05", "person": "li-fa", "kind": "免職", "layer": "本文", "summary": "旨を失い、庶人とされて郷里に帰った。", "evidence": ["lfa-p05"], "links": [{"to": "lfa-e04", "kind": "応答"}]},
-  {"id": "lfa-e06", "person": "li-fa", "kind": "問答", "layer": "本文", "summary": "なぜ帝の意に合わなかったのかと問われ、「失うことを恐れれば、何でもするようになる」と論語と孟子を引いて答えた。", "evidence": ["lfa-p06"], "links": [{"to": "lfa-e05", "kind": "作用"}]},
+  {"id": "lfa-e05", "person": "li-fa", "kind": "免職", "layer": "本文", "summary": "旨を失い、庶人とされて郷里に帰った。", "evidence": ["lfa-p05"], "links": [{"to": "lfa-e04", "kind": "応答"}, {"to": "lfa-e06", "kind": "作用"}]},
+  {"id": "lfa-e06", "person": "li-fa", "kind": "問答", "layer": "本文", "summary": "なぜ帝の意に合わなかったのかと問われ、「失うことを恐れれば、何でもするようになる」と論語と孟子を引いて答えた。", "evidence": ["lfa-p06"]},
   {"id": "lfa-e07", "person": "li-fa", "kind": "任命", "office": "諫議大夫・汝南太守", "layer": "本文", "summary": "八年のち議郎・諫議大夫に徴され、直言は変わらず、汝南太守に出て治績があった。", "evidence": ["lfa-p07"]}
  ],
  "surveys": [

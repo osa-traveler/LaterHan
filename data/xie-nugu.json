@@ -1,0 +1,13 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "解奴辜傳"},
+ "passages": [
+  {"id": "xienugu-p01", "layer": "本文", "quote": "解奴辜張貂者亦不知是何郡國人也皆能隱淪出入不由門戸奴辜能變易物形以誑幻人"}
+ ],
+ "events": [
+  {"id": "xienugu-e01", "person": "xie-nugu", "kind": "逸話", "layer": "本文", "summary": "張貂とともに、戸を通らずに隠れて出入りし、物の形を変えて人を惑わしたと伝わる。", "participants": [{"role": "ともに書かれた者", "name": "張貂"}], "evidence": ["xienugu-p01"]}
+ ],
+ "surveys": [
+  {"person": "xie-nugu", "topic": "孝廉", "status": "記載なし", "note": "解奴辜傳を、麴聖卿・編盲意・壽光侯の附まで読んだ。官も孝廉の記事も無い。"}
+ ]
+}

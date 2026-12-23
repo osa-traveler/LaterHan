@@ -1,0 +1,36 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 62, "juan_common": "32", "biography": "樊宏傳　（子儵族曾孫凖）"},
+ "passages": [
+  {"id": "fanhong-p01", "layer": "本文", "quote": "樊宏字靡卿南陽湖陽人也世祖之舅"},
+  {"id": "fanhong-p02", "layer": "本文", "quote": "重堂髙閤陂渠灌注又池魚牧畜有求必給嘗欲作器物先種梓漆時人嗤之然積以歲月皆得其用"},
+  {"id": "fanhong-p03", "layer": "本文", "quote": "其素所假貸人間數百萬遺令焚削文契"},
+  {"id": "fanhong-p04", "layer": "本文", "quote": "湖陽由是收繫宏妻子令出辟伯升宏因留不反"},
+  {"id": "fanhong-p05", "layer": "本文", "quote": "樊重子父禮義恩德行於鄉里雖有罪且當有後"},
+  {"id": "fanhong-p06", "layer": "本文", "quote": "遂得免脫"},
+  {"id": "fanhong-p07", "layer": "本文", "quote": "始立欲以宏為將宏叩頭辭曰書生不習兵事竟得免歸與宗家親屬作營壍自守老弱歸之者千餘家"},
+  {"id": "fanhong-p08", "layer": "本文", "quote": "樊君素善且今見待如此何心攻之引兵而去"},
+  {"id": "fanhong-p09", "layer": "本文", "quote": "世祖即位拜光禄大夫位特進次三公建武五年封長羅侯"},
+  {"id": "fanhong-p10", "layer": "本文", "quote": "十五年定封宏夀張侯"},
+  {"id": "fanhong-p11", "layer": "本文", "quote": "樊氏侯者凡五國"},
+  {"id": "fanhong-p12", "layer": "本文", "quote": "富貴盈溢未有能終者吾非不喜榮埶也天道惡滿而好謙"},
+  {"id": "fanhong-p13", "layer": "本文", "quote": "宏所上便宜及言得失輒手自書寫毁削草本"},
+  {"id": "fanhong-p14", "layer": "本文", "quote": "願還夀張食小鄉亭帝悲傷其言而竟不許二十七年卒遺勅薄𦵏一無所用"},
+  {"id": "fanhong-p15", "layer": "本文", "quote": "使與夫人同墳異臧帝善其令以書示百官"},
+  {"id": "fanhong-p16", "layer": "本文", "quote": "子儵嗣"}
+ ],
+ "events": [
+  {"id": "fanhong-e01", "person": "fan-hong", "kind": "出自", "layer": "本文", "summary": "字は靡卿。父の重は農と殖財に優れ、田三百余頃を開き、器を作るために先に漆の木を植えた。死に際、貸した数百万の証文を焼かせた。", "participants": [{"role": "父", "name": "重"}, {"role": "相手", "name": "世祖", "person": "guangwu-di"}], "evidence": ["fanhong-p01", "fanhong-p02", "fanhong-p03"], "links": [{"to": "fanhong-e02", "kind": "作用"}]},
+  {"id": "fanhong-e02", "person": "fan-hong", "kind": "危難", "layer": "本文", "summary": "湖陽は妻子を捕えて劉伯升を諭しに出したが、宏は留まって反らなかった。父子の恩徳を思う長吏らは妻子を殺さなかった。", "participants": [{"role": "相手", "name": "伯升", "person": "liu-bosheng"}], "evidence": ["fanhong-p04", "fanhong-p05", "fanhong-p06"], "links": [{"to": "fanhong-e03", "kind": "経路"}]},
+  {"id": "fanhong-e03", "person": "fan-hong", "kind": "事績", "layer": "本文", "summary": "更始の将を断り、営塹を作って千余家を守った。赤眉に牛酒を贈ると「樊君は善い人」と引き上げた。", "participants": [{"role": "退けた者", "name": "始", "person": "gengshi-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fanhong-p07", "fanhong-p08"], "links": [{"to": "fanhong-e04", "kind": "経路"}]},
+  {"id": "fanhong-e04", "person": "fan-hong", "kind": "封爵", "office": "光禄大夫", "date_original": "建武五年", "date_reading": {"era": "建武", "year": 5, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "世祖の光祿大夫・特進。長羅侯、のち夀張侯。一門の侯は五人に及んだ。", "participants": [{"role": "封じた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["fanhong-p09", "fanhong-p10", "fanhong-p11"], "links": [{"to": "fanhong-e05", "kind": "作用"}]},
+  {"id": "fanhong-e05", "person": "fan-hong", "kind": "行状", "layer": "本文", "summary": "「富貴が盈溢して終わりを能くした者は無い」と子を戒めた。朝会には早くから伏して待ち、上奏は手ずから書いて草を毀した。", "evidence": ["fanhong-p12", "fanhong-p13"], "links": [{"to": "fanhong-e06", "kind": "経路"}]},
+  {"id": "fanhong-e06", "person": "fan-hong", "kind": "死", "date_original": "二十七年", "date_reading": {"era": "建武", "year": 27, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "大国を返して小鄉亭を食みたいと願い、許されなかった。二十七年に死に、薄葬し、夫人と同じ墳で別の蔵にさせた。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["fanhong-p14", "fanhong-p15"]}
+ ],
+ "relations": [
+  {"id": "fanhong-r01", "person": "fan-hong", "kind": "子", "other": "fan-shu", "layer": "本文", "note": "子の儵。", "evidence": ["fanhong-p16"]}
+ ],
+ "surveys": [
+  {"person": "fan-hong", "topic": "孝廉", "status": "記載なし", "note": "樊宏傳を、論まで読んだ。外戚。孝廉の記事は無い。"}
+ ]
+}

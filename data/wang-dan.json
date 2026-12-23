@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 57, "juan_common": "27", "biography": "王丹傳"},
+ "passages": [
+  {"id": "wangdan-p01", "layer": "本文", "quote": "王丹字仲回京兆下邽人也"},
+  {"id": "wangdan-p02", "layer": "本文", "quote": "每歳農時輙載酒肴於田間𠉀勤者而勞之其墯孏者恥不致丹皆兼功自厲"},
+  {"id": "wangdan-p03", "layer": "本文", "quote": "行之十餘年其化大洽風俗以篤"},
+  {"id": "wangdan-p04", "layer": "本文", "quote": "丹乃懷縑一匹陳之於主人前曰如丹此縑出自機杼遵聞而有慙色自以知名欲結交於丹丹拒而不許"},
+  {"id": "wangdan-p05", "layer": "本文", "quote": "丹率宗族上麥二千斛禹表丹領左馮翊稱疾不視事免歸後徴為太子少傅"},
+  {"id": "wangdan-p06", "layer": "本文", "quote": "君房有是言丹未之許也"},
+  {"id": "wangdan-p07", "layer": "本文", "quote": "丹怒而撻之令寄縑以祠焉"},
+  {"id": "wangdan-p08", "layer": "本文", "quote": "交道之難未易言也世稱管鮑次則王貢張陳凶其終蕭朱隙其末故知全之者鮮矣"},
+  {"id": "wangdan-p09", "layer": "本文", "quote": "後所舉者陷罪丹坐以免客慚懼自絶而丹終無所言尋復徴為太子太傅乃呼客謂曰子之自絶何量丹之薄也不為設食以罰之相待如舊"}
+ ],
+ "events": [
+  {"id": "wangdan-e01", "person": "wang-dan", "kind": "行状", "layer": "本文", "summary": "字は仲回。王莽の徴に応じず、家に千金を累ねた。農時に酒肴を田へ運んで勤める者を労い、怠る者は恥じて励んだ。葬を助け、十余年で風俗が篤くなった。", "evidence": ["wangdan-p01", "wangdan-p02", "wangdan-p03"], "links": [{"to": "wangdan-e02", "kind": "経路"}]},
+  {"id": "wangdan-e02", "person": "wang-dan", "kind": "交友", "layer": "本文", "summary": "大侠の陳遵が友の葬に手厚く贈るところへ、縑一匹を「自分の機から出たもの」と陳べて遵を恥じ入らせ、交わりを許さなかった。", "participants": [{"role": "相手", "name": "遵"}], "evidence": ["wangdan-p04"], "links": [{"to": "wangdan-e03", "kind": "経路"}]},
+  {"id": "wangdan-e03", "person": "wang-dan", "kind": "任命", "office": "左馮翊・太子少傅", "layer": "本文", "summary": "鄧禹の軍に麦二千斛を上り、左馮翊に表されたが病と言って免じられた。太子少傅に徴され、交わりを望む侯霸の子の拝に「まだ許していない」と答えた。", "participants": [{"role": "推薦者", "name": "禹", "person": "deng-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "君房", "person": "hou-ba"}], "evidence": ["wangdan-p05", "wangdan-p06"], "links": [{"to": "wangdan-e05", "kind": "経路"}]},
+  {"id": "wangdan-e04", "person": "wang-dan", "kind": "行状", "layer": "本文", "summary": "同門の喪に中山まで行こうとする子を撻ち「交わりの道は難しい。管鮑、王貢。張陳は終わりを凶にし、蕭朱は末に隙ができた」と言った。", "evidence": ["wangdan-p07", "wangdan-p08"]},
+  {"id": "wangdan-e05", "person": "wang-dan", "kind": "行状", "office": "太子太傅", "layer": "本文", "summary": "薦められて挙げた者が罪に陥り免じられたが、慚じて絶交した客をのちに呼び「丹の薄さを量ったのか」と、食を出さぬ罰だけで元のように待した。", "evidence": ["wangdan-p09"]}
+ ],
+ "surveys": [
+  {"person": "wang-dan", "topic": "孝廉", "status": "記載なし", "note": "王丹傳を終わりまで読んだ。哀平の時に州郡に仕えた。孝廉の記事は無い。"}
+ ]
+}

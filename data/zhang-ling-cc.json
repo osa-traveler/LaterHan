@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 66, "juan_common": "36", "biography": "張霸傳　（子楷楷子陵陵弟𤣥）"},
+ "passages": [
+  {"id": "zhanglingcc-p01", "layer": "本文", "quote": "元嘉中嵗首朝賀大將軍梁冀帶劔入省陵呵叱之令出勑羽林虎賁奪冀劔冀跪謝陵不應即劾奏冀請廷尉論罪有詔以一嵗俸贖而百寮肅然"},
+  {"id": "zhanglingcc-p02", "layer": "本文", "quote": "冀弟不疑為河南尹舉陵孝廉"},
+  {"id": "zhanglingcc-p03", "layer": "本文", "quote": "昔舉君適所以自罰也陵對曰明府不以陵不肖誤見擢序今申公憲以報私恩不疑有愧色"},
+  {"id": "zhanglingcc-p04", "layer": "本文", "quote": "今申公憲以報私恩"}
+ ],
+ "events": [
+  {"id": "zhanglingcc-e01", "person": "zhang-ling-cc", "kind": "弾劾", "office": "尚書", "date_original": "元嘉中嵗首", "layer": "本文", "summary": "字は處冲。元嘉中の元日の朝賀に、大將軍の梁冀が剣を帯びて省に入った。叱って出し、羽林虎賁に剣を奪わせ、跪いて謝るのに答えず、廷尉に論じるよう劾奏した。冀は一年の俸で贖い、百僚は肅然とした。", "participants": [{"role": "弾劾された者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["zhanglingcc-p01"]},
+  {"id": "zhanglingcc-e02", "person": "zhang-ling-cc", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "冀の弟の不疑が孝廉に挙げた。「君を挙げたのは自ら罰するためだったか」と言われ「公憲を申べて私恩に報いるのです」と答え、不疑は恥じた。", "participants": [{"role": "推薦者", "name": "不疑", "person": "liang-buyi"}], "evidence": ["zhanglingcc-p02", "zhanglingcc-p03"], "links": [{"to": "zhanglingcc-e01", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "zhanglingcc-q01", "kind": "考察", "person": "zhang-ling-cc", "persons": ["liang-buyi", "zheng-hong"], "title": "挙主の恩と公の法", "detail": "挙げた人の兄を劾して「公憲で私恩に報いる」と言い切る。鄭弘が挙主に身を曲げたのと並べると、恩を法に置き換える言い方が際立つ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zhanglingcc-e02", "zhanglingcc-e01"], "evidence": ["zhanglingcc-p04"]}
+ ],
+ "surveys": [
+  {"person": "zhang-ling-cc", "topic": "孝廉", "status": "記載あり", "note": "張霸傳の附の張陵の記事を終わりまで読んだ。「冀弟不疑為河南尹舉陵孝廉」。"}
+ ]
+}

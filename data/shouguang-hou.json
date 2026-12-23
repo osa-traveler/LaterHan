@@ -1,0 +1,14 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "解奴辜傳"},
+ "passages": [
+  {"id": "shouguanghou-p01", "layer": "本文", "quote": "初章帝時有壽光侯者能劾百鬼衆魅令自縛見形"},
+  {"id": "shouguanghou-p02", "layer": "本文", "quote": "帝偽使三人為之侯劾三人登時仆地無氣帝大驚曰非魅也朕相試耳解之而蘇"}
+ ],
+ "events": [
+  {"id": "shouguanghou-e01", "person": "shouguang-hou", "kind": "召見", "layer": "本文", "summary": "鬼や魅を縛り形を見せさせたと伝わる。章帝が徴し、殿下に夜出る怪に扮した三人を劾させると、地に倒れた。「試しただけだ」と言うと解いて蘇らせた。", "participants": [{"role": "相手", "name": "章帝", "person": "zhang-di"}], "evidence": ["shouguanghou-p01", "shouguanghou-p02"]}
+ ],
+ "surveys": [
+  {"person": "shouguang-hou", "topic": "孝廉", "status": "記載なし", "note": "解奴辜傳に附された記事を終わりまで読んだ。官も孝廉の記事も無い。"}
+ ]
+}

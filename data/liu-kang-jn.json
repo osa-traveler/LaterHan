@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 72, "juan_common": "42", "biography": "濟南安王康傳"},
+ "passages": [
+  {"id": "liukangjn-p01", "layer": "本文", "quote": "康在國不循法度交通賔客其後人上書告康招来州郡姦猾漁陽顔忠劉子産等"},
+  {"id": "liukangjn-p02", "layer": "本文", "quote": "顯宗以親親故不忍窮竟其事但削祝阿隰隂東朝陽安徳西平昌五縣"},
+  {"id": "liukangjn-p03", "layer": "本文", "quote": "康遂多殖財貨大修宫室奴婢至千四百人廐馬千二百匹私田八百頃奢侈恣欲㳺觀無節"},
+  {"id": "liukangjn-p04", "layer": "本文", "quote": "國傅何敞上疏諫康"},
+  {"id": "liukangjn-p05", "layer": "本文", "quote": "增無用之口以自蠶食"},
+  {"id": "liukangjn-p06", "layer": "本文", "quote": "康素敬重敞雖無所嫌牾然終不能改"},
+  {"id": "liukangjn-p07", "layer": "本文", "quote": "立五十九年薨子簡王錯嗣"}
+ ],
+ "events": [
+  {"id": "liukangjn-e01", "person": "liu-kang-jn", "kind": "譴責", "layer": "本文", "summary": "法度に循わず賓客に交わり、顔忠らを招いて図書を案じ不軌を謀ると告げられた。帝は窮めるに忍びず、五県を削った。", "participants": [{"role": "相手", "name": "顯宗", "person": "ming-di"}, {"role": "相手", "name": "顔忠", "person": "yan-zhong-chu"}], "evidence": ["liukangjn-p01", "liukangjn-p02"], "links": [{"to": "liukangjn-e02", "kind": "経路"}]},
+  {"id": "liukangjn-e02", "person": "liu-kang-jn", "kind": "行状", "date_original": "建初八年", "date_reading": {"era": "建初", "year": 8, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "建初八年に地を還されると、財貨を殖し宮室を修め、奴婢千四百人、馬千二百匹、私田八百頃に至った。", "evidence": ["liukangjn-p03"]},
+  {"id": "liukangjn-e03", "person": "liu-kang-jn", "kind": "進言", "date_original": "永元初", "date_reading": {"era": "永元", "year": 1, "certainty": "文脈", "reason": "「永元初」。"}, "layer": "本文", "summary": "國傅の何敞が「無用の口を増やして自ら蚕食する」と上疏して諫めた。敬い重んじて逆らわなかったが、改められなかった。", "participants": [{"role": "諫めた者", "name": "何敞", "person": "he-chang"}], "evidence": ["liukangjn-p04", "liukangjn-p05", "liukangjn-p06"], "links": [{"to": "liukangjn-e02", "kind": "応答"}, {"to": "liukangjn-e04", "kind": "経路"}]},
+  {"id": "liukangjn-e04", "person": "liu-kang-jn", "kind": "死", "layer": "本文", "summary": "五十九年立って死んだ。", "evidence": ["liukangjn-p07"]}
+ ],
+ "surveys": [
+  {"person": "liu-kang-jn", "topic": "孝廉", "status": "該当なし", "note": "濟南安王康傳を、子孫まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

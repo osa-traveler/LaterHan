@@ -1,0 +1,38 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 47, "juan_common": "17", "biography": "賈復傳"},
+ "passages": [
+  {"id": "jiafu-p01", "layer": "本文", "quote": "賈復字君文南陽冠軍人也少好學習尚書事舞陰李生李生竒之"},
+  {"id": "jiafu-p02", "layer": "本文", "quote": "將相之器也"},
+  {"id": "jiafu-p03", "layer": "本文", "quote": "歸漢中王劉嘉以為校尉"},
+  {"id": "jiafu-p04", "layer": "本文", "quote": "卿言大非吾任也大司馬劉公在河北必能相施第持我書往"},
+  {"id": "jiafu-p05", "layer": "本文", "quote": "因鄧禹得召見光武竒之"},
+  {"id": "jiafu-p06", "layer": "本文", "quote": "官屬以復後来而好陵折等輩調補鄗尉光武曰賈督有折衝千里之威方任以職勿得擅除"},
+  {"id": "jiafu-p07", "layer": "本文", "quote": "先破之然後食耳於是被羽先登所向皆靡"},
+  {"id": "jiafu-p08", "layer": "本文", "quote": "失吾名將聞其婦有孕生女邪我子娶之生男邪我女嫁之不令其憂妻子也"},
+  {"id": "jiafu-p09", "layer": "本文", "quote": "拜為執金吾封冠軍侯"},
+  {"id": "jiafu-p10", "layer": "本文", "quote": "復率然對曰臣請擊郾帝笑曰執金吾擊郾吾復何憂"},
+  {"id": "jiafu-p11", "layer": "本文", "quote": "身被十二創帝以復敢深入希令逺征而壯其勇節常自従之"},
+  {"id": "jiafu-p12", "layer": "本文", "quote": "復未嘗有言帝輙曰賈君之功我自知之"},
+  {"id": "jiafu-p13", "layer": "本文", "quote": "復知帝欲偃干戈脩文徳不欲功臣擁衆京師乃與髙密侯鄧禹並剽甲兵敦儒學帝深然之遂罷左右將軍復以列侯𭕒第加位特進"},
+  {"id": "jiafu-p14", "layer": "本文", "quote": "三十一年卒諡曰剛侯"},
+  {"id": "jiafu-p15", "layer": "本文", "quote": "朱祐等薦復宜為宰相帝方以吏事責三公故功臣並不用是時列侯唯髙密固始膠東三侯與公卿參議國家大事"},
+  {"id": "jiafu-p16", "layer": "本文", "quote": "復知帝欲偃干戈脩文徳不欲功臣擁衆京師"}
+ ],
+ "events": [
+  {"id": "jiafu-e01", "person": "jia-fu", "kind": "学業", "layer": "本文", "summary": "字は君文、南陽冠軍の人。尚書を舞陰の李生に習い、「容貌志気がこうで学に勤める。将相の器だ」と奇とされた。", "participants": [{"role": "師", "name": "李生"}], "evidence": ["jiafu-p01", "jiafu-p02"], "links": [{"to": "jiafu-e02", "kind": "経路"}]},
+  {"id": "jiafu-e02", "person": "jia-fu", "kind": "帰属", "office": "校尉・破虜將軍督", "layer": "本文", "summary": "漢中王の劉嘉の校尉となり、天下がまだ定まらないのに安んじるのを諫めた。嘉は「私の任でない。河北の劉公へ」と書を持たせ、鄧禹を介して光武に会った。", "participants": [{"role": "推薦者", "name": "劉嘉", "person": "liu-jia-sy"}, {"role": "取り次いだ者", "name": "鄧禹", "person": "deng-yu"}, {"role": "用いた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["jiafu-p03", "jiafu-p04", "jiafu-p05"], "links": [{"to": "jiafu-e03", "kind": "作用"}]},
+  {"id": "jiafu-e03", "person": "jia-fu", "kind": "逸話", "layer": "本文", "summary": "後から来て同輩を凌ぐとして鄗尉に移されかけたが、光武は「千里に折衝する威がある。擅に除くな」と留めた。", "participants": [{"role": "留めた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["jiafu-p06"], "links": [{"to": "jiafu-e04", "kind": "経路"}]},
+  {"id": "jiafu-e04", "person": "jia-fu", "kind": "戦功", "layer": "本文", "summary": "射犬で、食べてからと言われ「まず破ってから」と先登した。真定で重傷を負うと、光武は「我が名将を失う。孕む妻に女が生まれれば我が子に娶り、男なら我が女を嫁がせる」と言った。", "evidence": ["jiafu-p07", "jiafu-p08"], "links": [{"to": "jiafu-e05", "kind": "経路"}]},
+  {"id": "jiafu-e05", "person": "jia-fu", "kind": "任命", "office": "執金吾", "layer": "本文", "summary": "執金吾、冠軍侯。最も強い郾を誰が撃つかと問われて即座に請い、帝は「執金吾が郾を撃つなら、何を憂えよう」と笑った。", "participants": [{"role": "命じた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["jiafu-p09", "jiafu-p10"], "links": [{"to": "jiafu-e06", "kind": "作用"}]},
+  {"id": "jiafu-e06", "person": "jia-fu", "kind": "評価", "office": "左將軍", "layer": "本文", "summary": "身に十二の創を負った。深入りするので遠征させず常に従わせた。功を論じる席で黙っていると、帝は「賈君の功は私が知る」と言った。", "participants": [{"role": "評価者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["jiafu-p11", "jiafu-p12"], "links": [{"to": "jiafu-e07", "kind": "経路"}]},
+  {"id": "jiafu-e07", "person": "jia-fu", "kind": "事績", "layer": "本文", "summary": "帝が功臣に京師で兵を擁させたくないのを知り、鄧禹とともに甲兵を収めて儒学を敦くした。左右將軍が罷められ、列侯として第に就いた。三十一年に死んだ。", "participants": [{"role": "共同者", "name": "鄧禹", "person": "deng-yu"}, {"role": "納れた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["jiafu-p13", "jiafu-p14"], "links": [{"to": "jiafu-e08", "kind": "作用"}]},
+  {"id": "jiafu-e08", "person": "jia-fu", "kind": "評価", "layer": "本文", "summary": "朱祐らが宰相に薦めたが、帝は吏事を三公に責めたので功臣を用いなかった。髙密・固始・膠東の三侯だけが国家の大事に参与した。", "participants": [{"role": "推薦者", "name": "朱祐", "person": "zhu-you"}], "evidence": ["jiafu-p15"]}
+ ],
+ "notes": [
+  {"id": "jiafu-q01", "kind": "考察", "person": "jia-fu", "persons": ["deng-yu", "guangwu-di"], "title": "功臣が殺されなかった訳", "detail": "前漢の高祖の功臣の多くが滅ぼされたのと違い、光武の功臣は兵を手放して家を保った。賈復と鄧禹は、帝の望みを先に読んで自分から動いた。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["jiafu-e07"], "evidence": ["jiafu-p16"]}
+ ],
+ "surveys": [
+  {"person": "jia-fu", "topic": "孝廉", "status": "記載なし", "note": "賈復傳を、子の宗・建まで読んだ。縣掾、劉嘉の書。孝廉の記事は無い。"}
+ ]
+}

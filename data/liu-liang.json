@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 44, "juan_common": "14", "biography": "趙孝王良傳"},
+ "passages": [
+  {"id": "liuliang-p01", "layer": "本文", "quote": "趙孝王良字次伯光武之叔父也平帝時舉孝亷為蕭令光武兄弟少孤良撫循甚篤"},
+  {"id": "liuliang-p02", "layer": "本文", "quote": "光武起兵以事告良大怒曰汝與伯升志操不同今家欲危亡而反共謀如是既而不得已從軍至小長安漢兵大敗良妻及二子皆被害"},
+  {"id": "liuliang-p03", "layer": "本文", "quote": "更始立以良為國三老從入關更始敗良聞光武即位乃亡奔洛陽"},
+  {"id": "liuliang-p04", "layer": "本文", "quote": "建武二年封良為廣陽王五年徙為趙王始就國十三年降為趙公頻嵗來朝十七年薨于京師"}
+ ],
+ "events": [
+  {"id": "liuliang-e01", "person": "liu-liang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "字は次伯、光武の叔父。平帝の時、孝廉に挙げられた。", "note": "平帝の時（前漢）。", "evidence": ["liuliang-p01"], "links": [{"to": "liuliang-e05", "kind": "経路"}]},
+  {"id": "liuliang-e05", "person": "liu-liang", "kind": "任命", "office": "蕭令", "layer": "本文", "summary": "蕭令となった。孤になった光武の兄弟を篤く育てた。", "participants": [{"role": "養った者", "name": "光武", "person": "guangwu-di"}], "evidence": ["liuliang-p01"], "links": [{"to": "liuliang-e02", "kind": "作用"}]},
+  {"id": "liuliang-e02", "person": "liu-liang", "kind": "問答", "layer": "本文", "summary": "起兵を告げられると「お前は伯升と志が違うのに、家が危ういとき共に謀るとは」と怒った。やむなく従軍し、小長安で妻と二子を失った。", "participants": [{"role": "相手", "name": "光武", "person": "guangwu-di"}, {"role": "対象", "name": "伯升", "person": "liu-bosheng"}], "evidence": ["liuliang-p02"], "links": [{"to": "liuliang-e03", "kind": "経路"}]},
+  {"id": "liuliang-e03", "person": "liu-liang", "kind": "任命", "office": "國三老", "layer": "本文", "summary": "更始の國三老となり、長安に従った。光武の即位を聞いて洛陽へ逃れた。", "participants": [{"role": "命じた者", "name": "更始", "person": "gengshi-di"}], "evidence": ["liuliang-p03"], "links": [{"to": "liuliang-e04", "kind": "経路"}]},
+  {"id": "liuliang-e04", "person": "liu-liang", "kind": "封爵", "date_original": "建武二年", "layer": "本文", "summary": "建武二年に廣陽王、五年に趙王、十三年に趙公となり、十七年に京師で薨じた。", "evidence": ["liuliang-p04"]}
+ ],
+ "surveys": [
+  {"person": "liu-liang", "topic": "孝廉", "status": "記載あり", "note": "趙孝王良傳を、珪まで読んだ。「平帝時舉孝亷為蕭令」。前漢の孝廉。"}
+ ]
+}

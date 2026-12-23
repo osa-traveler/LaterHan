@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 46, "juan_common": "16", "biography": "寇恂傳（曾孫榮）"},
+ "passages": [
+  {"id": "kouxun-p01", "layer": "本文", "quote": "寇恂字子翼上谷昌平人也世為著姓恂初為郡功曹太守耿況甚重之"},
+  {"id": "kouxun-p02", "layer": "本文", "quote": "恂進取印綬帶況"},
+  {"id": "kouxun-p03", "layer": "本文", "quote": "今聞大司馬劉公伯升母弟尊賢下士士多歸之可攀附也"},
+  {"id": "kouxun-p04", "layer": "本文", "quote": "乃遣恂到漁陽結謀彭寵"},
+  {"id": "kouxun-p05", "layer": "本文", "quote": "遂與況子弇等俱南及光武於廣阿拜恂為偏將軍"},
+  {"id": "kouxun-p06", "layer": "本文", "quote": "光武難其守問於鄧禹"},
+  {"id": "kouxun-p07", "layer": "本文", "quote": "寇恂文武備足有牧人禦衆之才非此子莫可使也乃拜恂河内太守行大將軍事"},
+  {"id": "kouxun-p08", "layer": "本文", "quote": "伐淇園之竹為矢百餘萬養馬二千匹收租肆百萬斛轉以給軍"},
+  {"id": "kouxun-p09", "layer": "本文", "quote": "蘇茂軍聞之陳動恂因奔擊大破之"},
+  {"id": "kouxun-p10", "layer": "本文", "quote": "光武傳聞朱鮪破河内有頃恂檄至大喜曰吾知寇子翼可任也"},
+  {"id": "kouxun-p11", "layer": "本文", "quote": "恂同門生茂陵董崇説恂曰"},
+  {"id": "kouxun-p12", "layer": "本文", "quote": "無乃當以前人為鏡戒恂然其言稱疾不視事"},
+  {"id": "kouxun-p13", "layer": "本文", "quote": "乃遣兄子寇張姊子谷崇將突騎願為軍鋒"},
+  {"id": "kouxun-p14", "layer": "本文", "quote": "今見恂必手劒之"},
+  {"id": "kouxun-p15", "layer": "本文", "quote": "昔藺相如不畏秦王而屈於廉頗者爲國也"},
+  {"id": "kouxun-p16", "layer": "本文", "quote": "一人皆兼二人之饌"},
+  {"id": "kouxun-p17", "layer": "本文", "quote": "復先在坐欲起相避帝曰天下未定兩虎安得私鬬今日朕分之於是並坐極歡遂共車同出結友而去"},
+  {"id": "kouxun-p18", "layer": "本文", "quote": "即拜為汝南太守"},
+  {"id": "kouxun-p19", "layer": "本文", "quote": "恂素好學乃脩鄉校教生徒聘能為左氏春秋者親受學焉"},
+  {"id": "kouxun-p20", "layer": "本文", "quote": "恂從至潁川盗賊悉降而竟不拜郡百姓遮道曰願従陛下復借寇君一年乃留恂長社鎮撫吏人"},
+  {"id": "kouxun-p21", "layer": "本文", "quote": "恂怒將誅文"},
+  {"id": "kouxun-p22", "layer": "本文", "quote": "軍師無禮已戮之矣欲降急降不欲固守"},
+  {"id": "kouxun-p23", "layer": "本文", "quote": "皇甫文峻之腹心其所取計者也"},
+  {"id": "kouxun-p24", "layer": "本文", "quote": "全之則文得其計殺之則峻亡其膽是以降耳"},
+  {"id": "kouxun-p25", "layer": "本文", "quote": "吾因士大夫以致此其可獨享之乎時人歸其長者以為有宰相噐十二年卒諡曰威侯"}
+ ],
+ "events": [
+  {"id": "kouxun-e01", "person": "kou-xun", "kind": "地方属吏", "office": "功曹", "layer": "本文", "summary": "字は子翼、上谷昌平の人。郡の功曹で、太守の耿況に重んじられた。更始の使者が況の印綬を返さないと、兵を勒えて入り、信を損なうと説いて印綬を取り、況に帯びさせた。", "participants": [{"role": "上官", "name": "耿況", "person": "geng-kuang"}], "evidence": ["kouxun-p01", "kouxun-p02"], "links": [{"to": "kouxun-e02", "kind": "作用"}]},
+  {"id": "kouxun-e02", "person": "kou-xun", "kind": "進言", "office": "偏將軍", "layer": "本文", "summary": "王郎が起こると「劉公は賢を尊び士に下る。攀じ附くべきだ」と況に説き、彭寵と結び、耿弇らと南へ下って光武に会った。", "participants": [{"role": "説かれた者", "name": "況", "person": "geng-kuang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "謀った者", "name": "彭寵", "person": "peng-chong"}, {"role": "ともに用いられた者", "name": "弇", "person": "geng-yan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["kouxun-p03", "kouxun-p04", "kouxun-p05"], "links": [{"to": "kouxun-e03", "kind": "経路"}]},
+  {"id": "kouxun-e03", "person": "kou-xun", "kind": "推薦", "category": "薦", "office": "河内太守", "layer": "本文", "count_status": "1件", "summary": "河内の守を問われた鄧禹が「髙祖は蕭何を関中に任じた。寇恂は文武を備え、民を牧し衆を禦ぐ才がある」と薦め、河内太守となった。", "participants": [{"role": "推薦者", "name": "鄧禹", "person": "deng-yu"}, {"role": "命じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["kouxun-p06", "kouxun-p07"], "links": [{"to": "kouxun-e04", "kind": "経路"}]},
+  {"id": "kouxun-e04", "person": "kou-xun", "kind": "治績", "layer": "本文", "summary": "淇園の竹で矢百余万を作り、馬二千匹、穀四百万斛を送った。温を攻めた蘇茂を、衆軍を待たず馳せて破り、洛陽は昼も門を閉じた。「寇子翼に任せられると知っていた」。", "participants": [{"role": "評価者", "name": "光武"}, {"role": "敗れた者", "name": "蘇茂"}], "evidence": ["kouxun-p08", "kouxun-p09", "kouxun-p10"], "links": [{"to": "kouxun-e05", "kind": "作用"}, {"to": "kouxun-e06", "kind": "経路"}]},
+  {"id": "kouxun-e05", "person": "kou-xun", "kind": "応答", "layer": "本文", "summary": "同門の董崇に、蕭何が鮑生の言で身を守ったのを鑑とせよと言われ、病と称して事を視ず、従軍を願って兄の子と姊の子を軍鋒に出した。", "participants": [{"role": "説いた者", "name": "董崇"}], "evidence": ["kouxun-p11", "kouxun-p12", "kouxun-p13"]},
+  {"id": "kouxun-e06", "person": "kou-xun", "kind": "逸話", "office": "潁川太守", "layer": "本文", "summary": "潁川太守として賈復の部将を殺人の罪で市に戮した。復は恥じて「見れば手ずから斬る」と言ったが、恂は藺相如に倣い、一人に二人分の馳走を出して道に迎え、病と称して還った。帝が「両虎がどうして私に闘うか」と分けさせ、車をともにして友となった。", "participants": [{"role": "怒った者", "name": "復", "person": "jia-fu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "介入者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["kouxun-p14", "kouxun-p15", "kouxun-p16", "kouxun-p17"], "links": [{"to": "kouxun-e07", "kind": "経路"}]},
+  {"id": "kouxun-e07", "person": "kou-xun", "kind": "治績", "office": "汝南太守", "layer": "本文", "summary": "汝南太守のとき、鄉校を修めて生徒に教え、左氏春秋の師を招いて自ら学を受けた。", "evidence": ["kouxun-p18", "kouxun-p19"], "links": [{"to": "kouxun-e08", "kind": "経路"}]},
+  {"id": "kouxun-e08", "person": "kou-xun", "kind": "逸話", "layer": "本文", "summary": "潁川の盗賊が起こって帝に従って行くと、みな降った。百姓は道を遮り「陛下からまた一年、寇君をお借りしたい」と願い、恂は長社に留められた。", "participants": [{"role": "留めた者", "name": "百姓"}], "evidence": ["kouxun-p20"], "links": [{"to": "kouxun-e09", "kind": "経路"}]},
+  {"id": "kouxun-e09", "person": "kou-xun", "kind": "戦功", "layer": "本文", "summary": "降らない髙峻の軍師の皇甫文が礼に屈しないと、斬って副使を帰し「降るなら急ぎ降れ」と告げ、即日に門が開いた。「文は腹心で、計を取る人。全うすれば文が計を得、殺せば峻は胆を失う」。", "participants": [{"role": "殺された者", "name": "皇甫文"}, {"role": "敗れた者", "name": "峻"}], "evidence": ["kouxun-p21", "kouxun-p22", "kouxun-p23", "kouxun-p24"], "links": [{"to": "kouxun-e10", "kind": "作用"}]},
+  {"id": "kouxun-e10", "person": "kou-xun", "kind": "行状", "date_original": "十二年", "date_reading": {"era": "建武", "year": 12, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "秩禄を友や従った吏士に厚く施し「士大夫のおかげでここに至った。独り享けられようか」と言った。長者として宰相の器があるとされた。十二年に死んだ。", "evidence": ["kouxun-p25"]}
+ ],
+ "surveys": [
+  {"person": "kou-xun", "topic": "孝廉", "status": "記載なし", "note": "寇恂傳を、曾孫の榮まで読んだ。郡の功曹と鄧禹の薦め。孝廉の記事は無い。"}
+ ]
+}

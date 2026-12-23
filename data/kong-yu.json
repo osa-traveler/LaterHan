@@ -15,8 +15,8 @@
   {"id": "kyu-e02", "person": "kong-yu", "kind": "辞退", "layer": "本文", "summary": "大將軍の梁冀の辟に応じなかった。", "participants": [{"role": "辟した者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["kyu-p03"]},
   {"id": "kyu-e03", "person": "kong-yu", "kind": "推薦", "category": "方正", "layer": "本文", "count_status": "1件", "summary": "太尉に方正で挙げられたが、対策が合わず、病と言って去った。", "evidence": ["kyu-p04"]},
   {"id": "kyu-e04", "person": "kong-yu", "kind": "連坐", "layer": "本文", "summary": "黨事で禁錮された。", "evidence": ["kyu-p05"]},
-  {"id": "kyu-e05", "person": "kong-yu", "kind": "任命", "office": "議郎・洛陽令", "layer": "本文", "summary": "靈帝のとき徴されて議郎、洛陽令。", "evidence": ["kyu-p06"]},
-  {"id": "kyu-e06", "person": "kong-yu", "kind": "辞任", "layer": "本文", "summary": "師の喪で官を棄て、家で死んだ。", "evidence": ["kyu-p07"], "links": [{"to": "kyu-e05", "kind": "作用"}]}
+  {"id": "kyu-e05", "person": "kong-yu", "kind": "任命", "office": "議郎・洛陽令", "layer": "本文", "summary": "靈帝のとき徴されて議郎、洛陽令。", "evidence": ["kyu-p06"], "links": [{"to": "kyu-e06", "kind": "作用"}]},
+  {"id": "kyu-e06", "person": "kong-yu", "kind": "辞任", "layer": "本文", "summary": "師の喪で官を棄て、家で死んだ。", "evidence": ["kyu-p07"]}
  ],
  "surveys": [
   {"person": "kong-yu", "topic": "孝廉", "status": "記載なし", "note": "黨錮列傳の孔昱の項を終わりまで読んだ。方正に挙げられた。孝廉の記事は無い。"}

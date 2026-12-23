@@ -1,0 +1,33 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 111, "juan_common": "81", "biography": "譙𤣥傳"},
+ "passages": [
+  {"id": "qiaoxuanbj-p01", "layer": "本文", "quote": "譙𤣥字君黄巴郡閬中人也少好學能說易春秋仕於州郡成帝永始二年有日食之災乃詔舉敦樸遜讓有行義者各一人州舉𤣥詣公車對策髙第拜議郎"},
+  {"id": "qiaoxuanbj-p02", "layer": "本文", "quote": "𤣥上書諫曰臣聞王者承天繼宗統極保業延祚莫急𦙍嗣"},
+  {"id": "qiaoxuanbj-p03", "layer": "本文", "quote": "既不省納故久稽郎官"},
+  {"id": "qiaoxuanbj-p04", "layer": "本文", "quote": "平帝元始元年日食又詔公卿舉敦朴直言大鴻臚左咸舉𤣥詣公車對䇿復拜議郎遷中散大夫"},
+  {"id": "qiaoxuanbj-p05", "layer": "本文", "quote": "四年選明逹政事能班化風俗者八人時並舉𤣥為繡衣使者"},
+  {"id": "qiaoxuanbj-p06", "layer": "本文", "quote": "事未及終而王莽居攝𤣥於是縱使者車變易姓名間竄歸家因以隱遁"},
+  {"id": "qiaoxuanbj-p07", "layer": "本文", "quote": "公孫述僣號於蜀連聘不詣述乃遣使者備禮徵之若𤣥不肻起便賜以毒藥"},
+  {"id": "qiaoxuanbj-p08", "layer": "本文", "quote": "𤣥仰天歎曰唐堯大聖許由耻仕周武至徳伯夷守餓彼獨何人我亦何人保志全髙死亦奚恨遂受毒藥"},
+  {"id": "qiaoxuanbj-p09", "layer": "本文", "quote": "𤣥子瑛泣血叩頭於太守曰"},
+  {"id": "qiaoxuanbj-p10", "layer": "本文", "quote": "願奉家錢千萬以贖父死太守為請述聼許之"},
+  {"id": "qiaoxuanbj-p11", "layer": "本文", "quote": "𤣥獨訓諸子勤習經書建武十一年卒明年天下平定𤣥弟慶以狀詣闕自陳光武美之策詔本郡祠以中牢勅所在還𤣥家錢"},
+  {"id": "qiaoxuanbj-p12", "layer": "本文", "quote": "𤣥子瑛泣血叩頭"}
+ ],
+ "events": [
+  {"id": "qiaoxuanbj-e01", "person": "qiao-xuan-bj", "kind": "推薦", "category": "敦樸", "office": "議郎", "layer": "本文", "count_status": "1件", "summary": "字は君黄、巴郡閬中の人。成帝の永始二年、日食の詔で州が挙げ、対策が高第で議郎となった。", "note": "成帝の永始二年は前漢（前15年）。", "evidence": ["qiaoxuanbj-p01"], "links": [{"to": "qiaoxuanbj-e02", "kind": "作用"}]},
+  {"id": "qiaoxuanbj-e02", "person": "qiao-xuan-bj", "kind": "上書", "layer": "本文", "summary": "成帝の微行と趙飛燕の専寵を諫めた。容れられず、長く郎官に留まった。", "evidence": ["qiaoxuanbj-p02", "qiaoxuanbj-p03"]},
+  {"id": "qiaoxuanbj-e03", "person": "qiao-xuan-bj", "kind": "推薦", "category": "敦朴直言", "office": "議郎・中散大夫", "layer": "本文", "count_status": "1件", "summary": "平帝の元始元年、敦朴直言の詔に大鴻臚の左咸が挙げ、再び議郎、中散大夫。", "participants": [{"role": "推薦者", "name": "左咸"}], "evidence": ["qiaoxuanbj-p04"], "links": [{"to": "qiaoxuanbj-e04", "kind": "経路"}]},
+  {"id": "qiaoxuanbj-e04", "person": "qiao-xuan-bj", "kind": "使者", "office": "繡衣使者", "layer": "本文", "summary": "四年、繡衣使者として風俗を観て回る途中、王莽の居攝を聞き、使者の車を放って姓名を変え、家に帰って隠れた。", "evidence": ["qiaoxuanbj-p05", "qiaoxuanbj-p06"]},
+  {"id": "qiaoxuanbj-e05", "person": "qiao-xuan-bj", "kind": "辞退", "layer": "本文", "summary": "蜀の公孫述に連聘されて行かず、起たねば毒薬を賜うとの璽書に「許由は仕えるを恥じ、伯夷は餓えを守った。志を保って死ぬなら恨みはない」と薬を受けようとした。", "participants": [{"role": "迫った者", "name": "公孫述", "person": "gongsun-shu"}], "evidence": ["qiaoxuanbj-p07", "qiaoxuanbj-p08"], "links": [{"to": "qiaoxuanbj-e04", "kind": "応答"}]},
+  {"id": "qiaoxuanbj-e06", "person": "qiao-xuan-bj", "kind": "救済", "layer": "本文", "summary": "子の瑛が血を流して叩頭し、家の銭千万で父の死を贖うと願い、許された。", "participants": [{"role": "救済者", "name": "瑛", "person": "qiao-ying", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["qiaoxuanbj-p09", "qiaoxuanbj-p10"], "links": [{"to": "qiaoxuanbj-e05", "kind": "応答"}]},
+  {"id": "qiaoxuanbj-e07", "person": "qiao-xuan-bj", "kind": "死", "date_original": "建武十一年", "layer": "本文", "summary": "田野に隠れて子に経を教え、建武十一年に死んだ。翌年、光武が中牢で祠らせ、家の銭を返させた。", "participants": [{"role": "評価者", "name": "光武", "person": "guangwu-di"}], "evidence": ["qiaoxuanbj-p11"]}
+ ],
+ "relations": [
+  {"id": "qiaoxuanbj-r01", "person": "qiao-xuan-bj", "kind": "子", "other": "qiao-ying", "layer": "本文", "note": "瑛が子。顯宗に易を授けた北宫衞士令。", "evidence": ["qiaoxuanbj-p12"]}
+ ],
+ "surveys": [
+  {"person": "qiao-xuan-bj", "topic": "孝廉", "status": "記載なし", "note": "譙玄傳を、費貽・瑛まで読んだ。前漢の敦樸の挙。孝廉の記事は無い。"}
+ ]
+}

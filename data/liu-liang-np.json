@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110下", "juan_common": "80下", "biography": "劉梁傳"},
+ "passages": [
+  {"id": "liuliangnp-p01", "layer": "本文", "quote": "劉梁字曼山一名岑東平寧陽人也梁宗室子孫而少孤貧賣書於市以自資"},
+  {"id": "liuliangnp-p02", "layer": "本文", "quote": "常疾世多利交以邪曲相黨乃著破羣論時之覽者以為仲尼作春秋亂臣知懼今此論之作俗士豈不愧心"},
+  {"id": "liuliangnp-p03", "layer": "本文", "quote": "又著辯和同之論"},
+  {"id": "liuliangnp-p04", "layer": "本文", "quote": "以可濟否謂之和好惡不殊謂之同"},
+  {"id": "liuliangnp-p05", "layer": "本文", "quote": "不在逆順以義為斷不在憎愛以道為貴"},
+  {"id": "liuliangnp-p06", "layer": "本文", "quote": "桓帝時舉孝廉除北新城長"},
+  {"id": "liuliangnp-p07", "layer": "本文", "quote": "昔文翁在蜀道著巴漢庚桑瑣隸風移碨磥吾雖小宰猶有社稷茍赴期㑹理文墨豈本志乎乃更大作講舎延聚生徒數百人朝夕自往勸誡身執經卷試䇿殿最儒化大行"},
+  {"id": "liuliangnp-p08", "layer": "本文", "quote": "特召入拜尚書郎累遷後為野王令未行光和中病卒孫楨亦以文才知名"},
+  {"id": "liuliangnp-p09", "layer": "本文", "quote": "孫楨亦以文才知名"}
+ ],
+ "events": [
+  {"id": "liuliangnp-e01", "person": "liu-liang-np", "kind": "境遇", "layer": "本文", "summary": "字は曼山、東平寧陽の人。宗室の子孫だが孤で貧しく、市で書を売った。", "evidence": ["liuliangnp-p01"]},
+  {"id": "liuliangnp-e02", "person": "liu-liang-np", "kind": "著作", "layer": "本文", "summary": "利で交わる世を疾み、破羣論を著した。仲尼が春秋を作って乱臣が懼れたように、俗士も心に愧じるだろうと言われた。", "evidence": ["liuliangnp-p02"]},
+  {"id": "liuliangnp-e03", "person": "liu-liang-np", "kind": "著作", "layer": "本文", "summary": "辯和同論で、和は可否を済うこと、同は好悪が違わないことで、逆か順かでなく義で断ぜよと論じた。", "evidence": ["liuliangnp-p03", "liuliangnp-p04", "liuliangnp-p05"]},
+  {"id": "liuliangnp-e04", "person": "liu-liang-np", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "桓帝の時に孝廉に挙げられた。", "evidence": ["liuliangnp-p06"], "links": [{"to": "liuliangnp-e07", "kind": "経路"}]},
+  {"id": "liuliangnp-e07", "person": "liu-liang-np", "kind": "任命", "office": "北新城長", "layer": "本文", "summary": "北新城長に除された。", "evidence": ["liuliangnp-p06"], "links": [{"to": "liuliangnp-e05", "kind": "作用"}]},
+  {"id": "liuliangnp-e05", "person": "liu-liang-np", "kind": "治績", "layer": "本文", "summary": "「小さな長でも社稷がある。期日に走り文書を理めるのが本志か」と縣人に告げ、講舍を大いに作り、数百人を集め、朝夕に自ら経を執って試した。", "evidence": ["liuliangnp-p07"], "links": [{"to": "liuliangnp-e06", "kind": "経路"}]},
+  {"id": "liuliangnp-e06", "person": "liu-liang-np", "kind": "任命", "office": "尚書郎・野王令", "layer": "本文", "summary": "召されて尚書郎。のち野王令となったが行く前に、光和中に病で死んだ。孫の楨も文才で知られた。", "evidence": ["liuliangnp-p08"]}
+ ],
+ "notes": [
+  {"id": "liuliangnp-q01", "kind": "考察", "person": "liu-liang-np", "title": "三国へつながる線", "detail": "孫の劉楨は、建安の文人（曹丕の周りの一人）として知られる（伝の外の知識）。伝は「文才をもって名を知らる」とだけ書く。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["liuliangnp-p09"]}
+ ],
+ "surveys": [
+  {"person": "liu-liang-np", "topic": "孝廉", "status": "記載あり", "note": "劉梁傳を終わりまで読んだ。「桓帝時舉孝廉除北新城長」。"}
+ ]
+}

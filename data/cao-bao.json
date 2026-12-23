@@ -1,0 +1,51 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 65, "juan_common": "35", "biography": "曹褒傳"},
+ "passages": [
+  {"id": "caobao-p01", "layer": "本文", "quote": "曹襃字叔通魯國薛人也父充持慶氏禮建武中為博士從廵狩岱宗定封禪禮還受詔議立七郊三雍大射養老禮儀"},
+  {"id": "caobao-p02", "layer": "本文", "quote": "大漢當自制禮以示百世"},
+  {"id": "caobao-p03", "layer": "本文", "quote": "襃少篤志有大度結髮傳充業博雅疎通尤好禮士常憾朝廷制度未備慕叔孫通漢禮儀晝夜硏精沈吟専思寢則懐抱筆札行則誦習文書當其念至忘所之適"},
+  {"id": "caobao-p04", "layer": "本文", "quote": "初舉孝廉再遷圉令"},
+  {"id": "caobao-p05", "layer": "本文", "quote": "初舉孝廉再遷圉令以禮理人以徳化俗"},
+  {"id": "caobao-p06", "layer": "本文", "quote": "陳留太守馬嚴聞而疾惡風縣殺之褒勑吏曰夫絶人命者天亦絶之"},
+  {"id": "caobao-p07", "layer": "本文", "quote": "如得全此人命而身坐之吾所願也遂不為殺嚴奏褒耎弱免官"},
+  {"id": "caobao-p08", "layer": "本文", "quote": "歸郡為功曹徵拜博士"},
+  {"id": "caobao-p09", "layer": "本文", "quote": "太常巢堪以為一世大典非褒所定不可許"},
+  {"id": "caobao-p10", "layer": "本文", "quote": "當仁不讓吾何辭哉遂復上疏具陳禮樂之本制改之意拜褒侍中"},
+  {"id": "caobao-p11", "layer": "本文", "quote": "帝曰諺言作舍道傍三年不成㑹禮之家名為聚訟互生疑異筆不得下昔堯作大章一䕫足矣章和元年正月乃召褒詣嘉徳門令小黄門持班固所上叔孫通漢儀十二篇"},
+  {"id": "caobao-p12", "layer": "本文", "quote": "撰次天子至於庻人冠婚吉凶終始制度以為百五十篇寫以二尺四寸簡其年十二月奏上"},
+  {"id": "caobao-p13", "layer": "本文", "quote": "帝遂以新禮二篇冠擢褒監羽林左騎永元四年遷射聲校尉"},
+  {"id": "caobao-p14", "layer": "本文", "quote": "後太尉張酺尚書張敏等奏褒擅制漢禮破亂聖術宜加刑誅帝雖寢其奏而漢禮遂不行"},
+  {"id": "caobao-p15", "layer": "本文", "quote": "褒在射聲營舍有停棺不𦵏者百餘所"},
+  {"id": "caobao-p16", "layer": "本文", "quote": "褒乃愴然為買空地悉𦵏其無主者設祭以祀之遷城門校尉將作大匠時有疾疫褒廵行病徒為致醫藥經理饘粥多蒙濟活"},
+  {"id": "caobao-p17", "layer": "本文", "quote": "七年出為河内太守時春夏大旱糧榖踊貴褒到乃省吏并職退去姦殘"},
+  {"id": "caobao-p18", "layer": "本文", "quote": "後坐上灾害不實免有頃徴再遷復為侍中"},
+  {"id": "caobao-p19", "layer": "本文", "quote": "十四年卒官作通義十二篇演經雜論百二十篇又傳禮記四十九篇敎授諸生千餘人慶氏學遂行於世"},
+  {"id": "caobao-p20", "layer": "本文", "quote": "父充持慶氏禮"},
+  {"id": "caobao-p21", "layer": "本文", "quote": "帝以衆論難一故但納之不復令有司平奏"}
+ ],
+ "events": [
+  {"id": "caobao-e01", "person": "cao-bao", "kind": "出自", "layer": "本文", "summary": "字は叔通、魯國薛の人。父の充は慶氏禮を持ち、建武の封禪と七郊・三雍の礼を議し、顯宗に漢の礼を自ら制すべきだと説いた。", "participants": [{"role": "父", "name": "充", "person": "cao-chong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["caobao-p01", "caobao-p02"]},
+  {"id": "caobao-e02", "person": "cao-bao", "kind": "学業", "layer": "本文", "summary": "父の業を伝え、朝廷の制度が整わないのを憾み、叔孫通を慕った。寝ては筆と札を抱き、歩いては誦し、思い詰めると行き先を忘れた。", "evidence": ["caobao-p03"]},
+  {"id": "caobao-e03", "person": "cao-bao", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["caobao-p04"], "links": [{"to": "caobao-e04", "kind": "経路"}]},
+  {"id": "caobao-e04", "person": "cao-bao", "kind": "任命", "office": "圉令", "layer": "本文", "summary": "圉令となり、礼で人を治めた。", "evidence": ["caobao-p05"], "links": [{"to": "caobao-e05", "kind": "作用"}]},
+  {"id": "caobao-e05", "person": "cao-bao", "kind": "救済", "layer": "本文", "summary": "他郡の盗五人を捕えると、陳留太守の馬嚴が殺すよう促した。褒は「人の命を絶てば天もこれを絶つ。この命を全うして坐するなら願うところだ」と殺さず、耎弱として奏されて免じた。", "participants": [{"role": "弾劾した者", "name": "馬嚴", "person": "ma-yan"}], "evidence": ["caobao-p06", "caobao-p07"], "links": [{"to": "caobao-e06", "kind": "経路"}]},
+  {"id": "caobao-e06", "person": "cao-bao", "kind": "任命", "office": "功曹・博士", "layer": "本文", "summary": "郡の功曹となり、博士に徴された。", "evidence": ["caobao-p08"], "links": [{"to": "caobao-e07", "kind": "経路"}]},
+  {"id": "caobao-e07", "person": "cao-bao", "kind": "上疏", "office": "侍中", "layer": "本文", "summary": "肅宗の詔に制作の意を知り、漢の礼を定めるよう上疏した。太常の巢堪は一代の大典を褒には定められないとしたが、再び詔が出ると「仁に当たっては譲らず。どうして辞そうか」と重ねて上疏し、侍中となった。", "participants": [{"role": "反対した者", "name": "巢堪"}, {"role": "評価者", "name": "肅宗"}], "evidence": ["caobao-p09", "caobao-p10"]},
+  {"id": "caobao-e08", "person": "cao-bao", "kind": "制度", "date_original": "章和元年", "layer": "本文", "summary": "諸儒を集めよという班固に、帝は「道端に家を建てれば三年できない。礼の家を集めれば聚訟と言う。堯は一人の䕫で足りた」と言い、章和元年正月、叔孫通の漢儀十二篇を授けて命じた。褒は天子から庶人までの冠婚・吉凶の制度百五十篇を作り、十二月に奏した。", "participants": [{"role": "命じた者", "name": "帝"}, {"role": "ともに問われた者", "name": "班固", "person": "ban-gu"}], "evidence": ["caobao-p11", "caobao-p12"], "links": [{"to": "caobao-e07", "kind": "応答"}, {"to": "caobao-e09", "kind": "経路"}]},
+  {"id": "caobao-e09", "person": "cao-bao", "kind": "任命", "office": "監羽林左騎・射聲校尉", "layer": "本文", "summary": "帝が崩じ、和帝が立つと新礼二篇で冠し、褒を監羽林左騎、永元四年に射聲校尉とした。", "evidence": ["caobao-p13"], "links": [{"to": "caobao-e11", "kind": "作用"}]},
+  {"id": "caobao-e10", "person": "cao-bao", "kind": "弾劾", "layer": "本文", "summary": "太尉の張酺と尚書の張敏らが、漢の礼をほしいままに制し聖術を乱したとして誅を請うた。帝は奏を寝かせたが、漢の礼は行われなかった。", "participants": [{"role": "弾劾した者", "name": "張酺", "person": "zhang-pu"}, {"role": "弾劾した者", "name": "張敏", "person": "zhang-min"}], "evidence": ["caobao-p14"], "links": [{"to": "caobao-e08", "kind": "応答"}]},
+  {"id": "caobao-e11", "person": "cao-bao", "kind": "事績", "office": "城門校尉・將作大匠", "layer": "本文", "summary": "射聲の營に、葬られない棺が百余あった。建武以来、跡の絶えた者と聞き、愴然として空き地を買って葬り、祀った。疫病には病徒を巡り、医薬と粥を整えた。", "evidence": ["caobao-p15", "caobao-p16"], "links": [{"to": "caobao-e12", "kind": "経路"}]},
+  {"id": "caobao-e12", "person": "cao-bao", "kind": "任命", "office": "河内太守・侍中", "date_original": "七年", "date_reading": {"era": "永元", "year": 7, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "七年に河内太守。大旱で穀が貴いなか、吏を省き職を併せ、秋は大いに熟した。災害の報告の不実に坐して免じ、のち侍中。", "evidence": ["caobao-p17", "caobao-p18"]},
+  {"id": "caobao-e13", "person": "cao-bao", "kind": "死", "date_original": "十四年", "date_reading": {"era": "永元", "year": 14, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "十四年に在官で死んだ。通義十二篇、演經雜論百二十篇を作り、禮記四十九篇を伝え、慶氏の学が世に行われた。", "evidence": ["caobao-p19"]}
+ ],
+ "relations": [
+  {"id": "caobao-r01", "person": "cao-bao", "kind": "父", "other": "cao-chong", "layer": "本文", "note": "充が父。", "evidence": ["caobao-p20"]}
+ ],
+ "notes": [
+  {"id": "caobao-q01", "kind": "考察", "person": "cao-bao", "persons": ["zhang-di", "ban-gu", "zhang-pu", "zhang-min"], "title": "一人に作らせた礼は、なぜ行われなかったか", "detail": "章帝は論議がまとまらないのを見越して一人に任せ、出来たものも「衆論一にし難し」として平議にかけなかった。後ろ盾の帝が一年ほどで崩じると、手続きを経ないことが攻める理由になった。論は、章帝の志が絶えたことを惜しむ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["caobao-e08"], "evidence": ["caobao-p21"]}
+ ],
+ "surveys": [
+  {"person": "cao-bao", "topic": "孝廉", "status": "記載あり", "note": "曹褒傳を論まで読んだ。「初舉孝廉再遷圉令」。"}
+ ]
+}

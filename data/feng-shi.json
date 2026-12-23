@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 63, "juan_common": "33", "biography": "馮魴傳"},
+ "passages": [
+  {"id": "fengshi-p01", "layer": "本文", "quote": "石襲母公主封獲嘉侯亦為侍中稍遷衛尉能取悅當世為安帝所寵帝嘗幸其府留飲十許日賜駁犀具劒佩刀紫艾綬玉玦各一"},
+  {"id": "fengshi-p02", "layer": "本文", "quote": "遷光禄勲遂代楊震為太尉及北鄉侯立遷太傅與太尉東萊劉喜參録尚書事"},
+  {"id": "fengshi-p03", "layer": "本文", "quote": "順帝既立石與喜皆以阿黨閻顯江京等䇿免復為衛尉卒"}
+ ],
+ "events": [
+  {"id": "fengshi-e01", "person": "feng-shi", "kind": "任命", "office": "侍中・衛尉", "layer": "本文", "summary": "母の公主の封を襲いで獲嘉侯。侍中、衞尉。世に悦ばれることを能くし、帝はその府に十日も留まって飲み、佩刀などを賜った。", "participants": [{"role": "寵した帝", "name": "安帝", "person": "an-di"}], "evidence": ["fengshi-p01"], "links": [{"to": "fengshi-e02", "kind": "経路"}]},
+  {"id": "fengshi-e02", "person": "feng-shi", "kind": "任命", "office": "光禄勲・太尉・太傅録尚書事", "layer": "本文", "summary": "楊震に代わって太尉。北鄉侯が立つと太傅となり、太尉の劉喜と録尚書事を参じた。", "participants": [{"role": "前任", "name": "楊震", "person": "yang-zhen"}, {"role": "共同者", "name": "劉喜"}], "evidence": ["fengshi-p02"], "links": [{"to": "fengshi-e03", "kind": "経路"}]},
+  {"id": "fengshi-e03", "person": "feng-shi", "kind": "免職", "layer": "本文", "summary": "順帝が立つと、閻顯・江京に阿ったとして免じられ、また衞尉となって死んだ。", "participants": [{"role": "相手", "name": "閻顯", "person": "yan-xian"}, {"role": "相手", "name": "江京", "person": "jiang-jing"}], "evidence": ["fengshi-p03"]}
+ ],
+ "surveys": [
+  {"person": "feng-shi", "topic": "孝廉", "status": "記載なし", "note": "馮魴傳の附の馮石の記事を終わりまで読んだ。公主の子。孝廉の記事は無い。"}
+ ]
+}

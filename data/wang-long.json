@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110上", "juan_common": "80上", "biography": "王隆傳"},
+ "passages": [
+  {"id": "wanglong-p01", "layer": "本文", "quote": "王隆字文山馮翊雲陽人也王莽時以父任為郎"},
+  {"id": "wanglong-p02", "layer": "本文", "quote": "後避難河西為竇融左䕶軍"},
+  {"id": "wanglong-p03", "layer": "本文", "quote": "建武中為新汲令能文章所著詩賦銘書凡二十六篇"}
+ ],
+ "events": [
+  {"id": "wanglong-e01", "person": "wang-long", "kind": "恩蔭", "office": "郎", "layer": "本文", "summary": "字は文山、馮翊雲陽の人。王莽の時に父の任で郎となった。", "evidence": ["wanglong-p01"], "links": [{"to": "wanglong-e02", "kind": "経路"}]},
+  {"id": "wanglong-e02", "person": "wang-long", "kind": "任用", "office": "左護軍", "layer": "本文", "summary": "河西に避け、竇融の左護軍となった。", "participants": [{"role": "用いた者", "name": "竇融", "person": "dou-rong"}], "evidence": ["wanglong-p02"], "links": [{"to": "wanglong-e03", "kind": "経路"}]},
+  {"id": "wanglong-e03", "person": "wang-long", "kind": "任命", "office": "新汲令", "date_original": "建武中", "layer": "本文", "summary": "建武中に新汲令。詩賦銘書二十六篇を著した。", "evidence": ["wanglong-p03"]}
+ ],
+ "surveys": [
+  {"person": "wang-long", "topic": "孝廉", "status": "記載なし", "note": "王隆傳を、附の史岑まで読んだ。父の任で郎。孝廉の記事は無い。"}
+ ]
+}

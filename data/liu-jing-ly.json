@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 72, "juan_common": "42", "biography": "琅邪孝王京傳"},
+ "passages": [
+  {"id": "liujingly-p01", "layer": "本文", "quote": "京性恭孝好經學顯宗尤愛幸賞賜恩寵殊異莫與為比"},
+  {"id": "liujingly-p02", "layer": "本文", "quote": "光烈皇后崩帝悉以太后遺金寳財物賜京"},
+  {"id": "liujingly-p03", "layer": "本文", "quote": "京都莒好修宫室窮極伎巧殿館璧帶皆飾以金銀數上詩賦頌徳帝嘉美下之史官"},
+  {"id": "liujingly-p04", "layer": "本文", "quote": "吏人奉祠神數下言宮中多不便利京上書願徙宮開陽"},
+  {"id": "liujingly-p05", "layer": "本文", "quote": "肅宗許之立三十一年薨"}
+ ],
+ "events": [
+  {"id": "liujingly-e01", "person": "liu-jing-ly", "kind": "行状", "layer": "本文", "summary": "恭孝で経学を好み、顯宗に最も愛された。太后の遺した金寳を悉く賜った。", "participants": [{"role": "相手", "name": "顯宗", "person": "ming-di"}, {"role": "母", "name": "光烈皇后", "person": "yin-lihua"}], "evidence": ["liujingly-p01", "liujingly-p02"], "links": [{"to": "liujingly-e02", "kind": "作用"}]},
+  {"id": "liujingly-e02", "person": "liu-jing-ly", "kind": "行状", "layer": "本文", "summary": "莒に都し、宮の壁帯まで金銀で飾った。詩賦を上して帝に嘉された。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["liujingly-p03"], "links": [{"to": "liujingly-e03", "kind": "経路"}]},
+  {"id": "liujingly-e03", "person": "liu-jing-ly", "kind": "転任", "layer": "本文", "summary": "城陽景王の祠の神が、宮中は不便と言うので、開陽へ徙ることを願って許された。三十一年で死んだ。", "participants": [{"role": "相手", "name": "肅宗", "person": "zhang-di"}], "evidence": ["liujingly-p04", "liujingly-p05"]}
+ ],
+ "surveys": [
+  {"person": "liu-jing-ly", "topic": "孝廉", "status": "該当なし", "note": "琅邪孝王京傳を、曹操を称えた子孫の邈の記事まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

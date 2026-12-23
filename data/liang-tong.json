@@ -1,0 +1,42 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 64, "juan_common": "34", "biography": "梁統傳　（子松竦曾孫商𤣥孫冀）"},
+ "passages": [
+  {"id": "liangtong-p01", "layer": "本文", "quote": "梁統字仲寧安定烏氏人晉大夫梁益耳即其先也"},
+  {"id": "liangtong-p02", "layer": "本文", "quote": "子橋以貲十萬徙茂陵至哀平之末歸安定統性剛毅而好法律"},
+  {"id": "liangtong-p03", "layer": "本文", "quote": "更始二年召補中郎將使安集凉州拜酒泉太守"},
+  {"id": "liangtong-p04", "layer": "本文", "quote": "赤眉入長安統與竇融及諸郡守起兵保境謀共立帥初以位次咸共推統統固辭曰昔陳嬰不受王者以有老母也今統内有尊親又德薄能寡誠不足以當之遂共推融為河西大將軍更以統為武威太守"},
+  {"id": "liangtong-p05", "layer": "本文", "quote": "建武五年統等各遣使隨竇融長史劉鈞詣闕奉貢願得詣行在所詔加統宣徳將軍"},
+  {"id": "liangtong-p06", "layer": "本文", "quote": "八年夏光武自征隗囂統與竇融等將兵㑹車駕及囂敗封統為成義侯"},
+  {"id": "liangtong-p07", "layer": "本文", "quote": "十二年統與融等俱詣京師以列侯奉朝請更封髙山侯拜太中大夫除四子為郎"},
+  {"id": "liangtong-p08", "layer": "本文", "quote": "臣竊見元哀二帝輕殊死之刑以一百二十三事手殺人者減死一等自是以後著為常準故人輕犯法吏易殺人"},
+  {"id": "liangtong-p09", "layer": "本文", "quote": "議者以為隆刑峻法非明王急務施行日久豈一朝所釐"},
+  {"id": "liangtong-p10", "layer": "本文", "quote": "衷之為言不輕不重之謂也"},
+  {"id": "liangtong-p11", "layer": "本文", "quote": "議上遂寢不報"},
+  {"id": "liangtong-p12", "layer": "本文", "quote": "後出為九江太守定封陵鄉侯統在郡亦有治迹吏人畏愛之卒於官"},
+  {"id": "liangtong-p13", "layer": "本文", "quote": "子松嗣"},
+  {"id": "liangtong-p14", "layer": "本文", "quote": "松弟竦竦字叔敬少習孟氏易"},
+  {"id": "liangtong-p15", "layer": "本文", "quote": "刑輕之作反生大患"}
+ ],
+ "events": [
+  {"id": "liangtong-e01", "person": "liang-tong", "kind": "出自", "layer": "本文", "summary": "字は仲寧、安定烏氏の人。先祖の子橋は貲十万で茂陵に徙され、哀帝・平帝の末に安定へ帰った。剛毅で法律を好んだ。", "evidence": ["liangtong-p01", "liangtong-p02"]},
+  {"id": "liangtong-e02", "person": "liang-tong", "kind": "任命", "office": "中郎將・酒泉太守", "date_original": "更始二年", "layer": "本文", "summary": "更始二年、中郎將として凉州を安集し、酒泉太守となった。", "evidence": ["liangtong-p03"], "links": [{"to": "liangtong-e03", "kind": "経路"}]},
+  {"id": "liangtong-e03", "person": "liang-tong", "kind": "推戴", "office": "武威太守", "layer": "本文", "summary": "赤眉が長安に入ると、竇融や諸郡守と兵を起こして境を守った。位の順で帥に推されたが「陳嬰が王を受けなかったのは老母がいたからだ。私も親があり徳も薄い」と固辞し、融を河西大將軍に推した。", "participants": [{"role": "立てられた者", "name": "竇融", "person": "dou-rong"}], "evidence": ["liangtong-p04"], "links": [{"to": "liangtong-e04", "kind": "経路"}]},
+  {"id": "liangtong-e04", "person": "liang-tong", "kind": "帰属", "office": "宣徳將軍", "date_original": "建武五年", "layer": "本文", "summary": "建武五年、竇融の長史とともに使いを送って貢を奉り、宣徳將軍を加えられた。", "participants": [{"role": "共同者", "name": "竇融", "person": "dou-rong"}], "evidence": ["liangtong-p05"], "links": [{"to": "liangtong-e05", "kind": "経路"}]},
+  {"id": "liangtong-e05", "person": "liang-tong", "kind": "封爵", "date_original": "八年", "date_reading": {"era": "建武", "year": 8, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "八年、光武の隗囂征討に竇融らと兵を率いて会い、囂が敗れて成義侯。兄と弟も關内侯。", "participants": [{"role": "共同者", "name": "竇融", "person": "dou-rong"}, {"role": "敗れた者", "name": "隗囂", "person": "wei-xiao"}, {"role": "封じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["liangtong-p06"], "links": [{"to": "liangtong-e06", "kind": "経路"}]},
+  {"id": "liangtong-e06", "person": "liang-tong", "kind": "任命", "office": "太中大夫", "date_original": "十二年", "date_reading": {"era": "建武", "year": 12, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "十二年、融と京師に来て髙山侯・太中大夫となった。", "evidence": ["liangtong-p07"], "links": [{"to": "liangtong-e07", "kind": "経路"}, {"to": "liangtong-e09", "kind": "経路"}]},
+  {"id": "liangtong-e07", "person": "liang-tong", "kind": "上疏", "layer": "本文", "summary": "元帝・哀帝が死刑を軽くして百二十三の事で一等を減じてから、人は法を軽んじ吏は人を殺しやすくなったとして、高帝から宣帝までの法に戻すよう請うた。", "evidence": ["liangtong-p08"], "links": [{"to": "liangtong-e08", "kind": "作用"}]},
+  {"id": "liangtong-e08", "person": "liang-tong", "kind": "問答", "layer": "本文", "summary": "三公と廷尉が「峻法は明王の急務でない」と退けると、厳刑を言うのではなく「衷」（軽くも重くもない）を言うのだと上言し、尚書の問いに答えた。議は上られたが返事は無かった。", "evidence": ["liangtong-p09", "liangtong-p10", "liangtong-p11"]},
+  {"id": "liangtong-e09", "person": "liang-tong", "kind": "任命", "office": "九江太守", "layer": "本文", "summary": "九江太守に出て治績があり、吏人に畏れ愛され、在官で死んだ。陵鄉侯。", "evidence": ["liangtong-p12"]}
+ ],
+ "relations": [
+  {"id": "liangtong-r01", "person": "liang-tong", "kind": "子", "other": "liang-song", "layer": "本文", "note": "松が子。", "evidence": ["liangtong-p13"]},
+  {"id": "liangtong-r02", "person": "liang-tong", "kind": "子", "other": "liang-song-shu", "layer": "本文", "note": "竦は松の弟。", "evidence": ["liangtong-p14"]}
+ ],
+ "notes": [
+  {"id": "liangtong-q01", "kind": "考察", "person": "liang-tong", "persons": ["liang-song", "liang-song-shu", "liang-ji"], "title": "刑を重くせよと言った人の家", "detail": "梁統は、法を軽くしたから盗賊が増えたと説いた。その子の松は誹謗の罪で獄死し、竦は惡逆の名を着せられて獄死、孫の孫の冀は法の外で人を殺し続けて族滅する。伝はこれを一つの巻に並べる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["liangtong-e07"], "evidence": ["liangtong-p15"]}
+ ],
+ "surveys": [
+  {"person": "liang-tong", "topic": "孝廉", "status": "記載なし", "note": "梁統傳を、子の松・竦まで読んだ。州郡の吏から。孝廉の記事は無い。"}
+ ]
+}

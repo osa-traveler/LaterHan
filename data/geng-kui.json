@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 49, "juan_common": "19", "biography": "耿弇傳　（弟國國子秉秉弟夔國弟子恭）"},
+ "passages": [
+  {"id": "gengkui-p01", "layer": "本文", "quote": "夔字定公少有氣決永元初為車騎將軍竇憲"},
+  {"id": "gengkui-p02", "layer": "本文", "quote": "將精騎八百出居延塞直奔北單于廷於金㣲山斬閼氏名王已下五千餘級"},
+  {"id": "gengkui-p03", "layer": "本文", "quote": "去塞五千餘里而還自漢出師所未嘗至也乃封夔粟邑侯"},
+  {"id": "gengkui-p04", "layer": "本文", "quote": "及竇憲敗夔亦免官奪爵土後復為長水校尉拜五原太守遷遼東太守"},
+  {"id": "gengkui-p05", "layer": "本文", "quote": "永初三年南單于檀反畔"},
+  {"id": "gengkui-p06", "layer": "本文", "quote": "熙推夔為先鋒"},
+  {"id": "gengkui-p07", "layer": "本文", "quote": "追斬千餘級殺其名王六人"},
+  {"id": "gengkui-p08", "layer": "本文", "quote": "不䏻獨進以不窮追左轉雲中太守"},
+  {"id": "gengkui-p09", "layer": "本文", "quote": "夔勇而有氣數侵陵匈奴中郎將鄭戩元初元年坐徴下獄以减死論笞二百建光中復拜度遼將軍"},
+  {"id": "gengkui-p10", "layer": "本文", "quote": "夔與幽州刺史龎參救之"}
+ ],
+ "events": [
+  {"id": "gengkui-e01", "person": "geng-kui", "kind": "戦功", "date_original": "三年", "date_reading": {"era": "永元", "year": 3, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "字は定公。竇憲の左校尉として精騎八百で居延塞を出、金微山で閼氏・名王以下五千余を斬った。塞を去ること五千余里、漢の軍が至ったことのない所だった。粟邑侯。", "participants": [{"role": "上官", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gengkui-p01", "gengkui-p02", "gengkui-p03"], "links": [{"to": "gengkui-e02", "kind": "作用"}]},
+  {"id": "gengkui-e02", "person": "geng-kui", "kind": "免職", "office": "長水校尉・五原太守・遼東太守", "layer": "本文", "summary": "竇憲が敗れると官を免じ爵を奪われた。のち五原・遼東の太守となり、貊人を破った。", "participants": [{"role": "連坐のもと", "name": "竇憲", "person": "dou-xian"}], "evidence": ["gengkui-p04"], "links": [{"to": "gengkui-e03", "kind": "経路"}]},
+  {"id": "gengkui-e03", "person": "geng-kui", "kind": "戦功", "office": "雲中太守", "date_original": "永初三年", "layer": "本文", "summary": "永初三年、南單于の檀が背くと、何熙の先鋒として薁鞬日逐王を破った。窮追しなかったとして雲中太守に左転された。", "participants": [{"role": "上官", "name": "熙", "person": "he-xi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gengkui-p05", "gengkui-p06", "gengkui-p07", "gengkui-p08"], "links": [{"to": "gengkui-e04", "kind": "経路"}]},
+  {"id": "gengkui-e04", "person": "geng-kui", "kind": "下獄", "office": "度遼將軍", "date_original": "元初元年", "layer": "本文", "summary": "勇で気が強く、中郎將の鄭戩をしばしば侵し、元初元年に獄に下り、死を減じて笞二百。建光中に再び度遼將軍となり、馬城の囲みを龐参と救った。のち法に坐して免じた。", "participants": [{"role": "害された者", "name": "鄭戩"}, {"role": "共同者", "name": "龎參", "person": "pang-can"}], "evidence": ["gengkui-p09", "gengkui-p10"]}
+ ],
+ "surveys": [
+  {"person": "geng-kui", "topic": "孝廉", "status": "記載なし", "note": "耿弇傳の附の耿夔の記事を終わりまで読んだ。竇憲の假司馬から。孝廉の記事は無い。"}
+ ]
+}

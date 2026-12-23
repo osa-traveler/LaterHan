@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 57, "juan_common": "27", "biography": "杜林傳"},
+ "passages": [
+  {"id": "dulin-p01", "layer": "本文", "quote": "杜林字伯山扶風茂陵人也"},
+  {"id": "dulin-p02", "layer": "本文", "quote": "林從竦受學博洽多聞時稱通儒"},
+  {"id": "dulin-p03", "layer": "本文", "quote": "杜伯山天子所不能臣諸侯所不能友盖伯夷叔齊恥食周粟"},
+  {"id": "dulin-p04", "layer": "本文", "quote": "林雖拘於囂而終不屈節"},
+  {"id": "dulin-p05", "layer": "本文", "quote": "囂乃聽林持喪東歸既遣而悔追令刺客楊賢於隴坻遮殺之賢見林身推鹿車載致弟喪乃歎曰當今之世誰能行義我雖小人何忍殺義士因亡去"},
+  {"id": "dulin-p06", "layer": "本文", "quote": "興等固諧矣使宏得林且有以益之及宏見林闇然而服濟南徐廵始師事宏後皆更受林學林前於西州得漆書古文尚書一卷常寳愛之雖遭艱困握持不離身"},
+  {"id": "dulin-p07", "layer": "本文", "quote": "何意東海衛子濟南徐生復能傳之是道竟不墜於地也"},
+  {"id": "dulin-p08", "layer": "本文", "quote": "宏廵益重之於是古文遂行"},
+  {"id": "dulin-p09", "layer": "本文", "quote": "議者僉同帝亦然之林獨以為周室之興祚由后稷漢業特起功不縁堯祖宗故事所冝因循定從林議"},
+  {"id": "dulin-p10", "layer": "本文", "quote": "周密敬愼選舉稱平"},
+  {"id": "dulin-p11", "layer": "本文", "quote": "法防繁多則茍免之行興"},
+  {"id": "dulin-p12", "layer": "本文", "quote": "臣愚以為宜如舊制不合翻移帝從之"},
+  {"id": "dulin-p13", "layer": "本文", "quote": "代朱浮為大司空博雅多通稱為任職相明年薨帝親自臨喪送葬"}
+ ],
+ "events": [
+  {"id": "dulin-e01", "person": "du-lin", "kind": "学業", "layer": "本文", "summary": "字は伯山。蔵書の家に生まれ、外家の張竦に学び、通儒と称された。", "participants": [{"role": "師", "name": "竦"}], "evidence": ["dulin-p01", "dulin-p02"], "links": [{"to": "dulin-e02", "kind": "経路"}, {"to": "dulin-e04", "kind": "経路"}]},
+  {"id": "dulin-e02", "person": "du-lin", "kind": "行状", "office": "持書", "layer": "本文", "summary": "河西に客し、隗囂に持書とされたが病と言って辞した。「天子も臣とできず、諸侯も友とできない」と囂は許したが、囂に拘われても節を屈しなかった。", "participants": [{"role": "相手", "name": "囂", "person": "wei-xiao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dulin-p03", "dulin-p04"], "links": [{"to": "dulin-e03", "kind": "経路"}]},
+  {"id": "dulin-e03", "person": "du-lin", "kind": "逸話", "date_original": "建武六年", "date_reading": {"era": "建武", "year": 6, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "弟の喪で帰るのを許した囂は、悔いて刺客の楊賢に追わせた。賢は林が自ら鹿車を推すのを見て「小人でも義士を殺せようか」と逃げた。", "participants": [{"role": "相手", "name": "楊賢"}, {"role": "命じた者", "name": "囂", "person": "wei-xiao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dulin-p05"]},
+  {"id": "dulin-e04", "person": "du-lin", "kind": "学業", "office": "侍御史", "layer": "本文", "summary": "西州で得た漆書の古文尚書一巻を、艱難にも身から離さなかった。衛宏と徐巡に伝え「この道は地に墜ちない」と言い、古文が行われた。", "participants": [{"role": "相手", "name": "宏", "person": "wei-hong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "徐廵"}, {"role": "相手", "name": "興", "person": "zheng-xing", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dulin-p06", "dulin-p07", "dulin-p08"], "links": [{"to": "dulin-e05", "kind": "経路"}]},
+  {"id": "dulin-e05", "person": "du-lin", "kind": "議", "layer": "本文", "summary": "漢は堯を祀るべきかの議に、独り「漢の業は特に起こり、功は堯に縁らない」と旧のままを主張し、從われた。", "participants": [{"role": "時の帝", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dulin-p09"], "links": [{"to": "dulin-e06", "kind": "経路"}]},
+  {"id": "dulin-e06", "person": "du-lin", "kind": "議", "office": "大司徒司直・光祿勲", "date_original": "十四年", "date_reading": {"era": "建武", "year": 14, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "光祿勲として公平に選挙した。肉刑を重くせよという議に「法が多ければ苟くも免れる行いが興る」と反対し、從われた。", "participants": [{"role": "納れた者", "name": "帝"}], "evidence": ["dulin-p10", "dulin-p11", "dulin-p12"], "links": [{"to": "dulin-e07", "kind": "経路"}]},
+  {"id": "dulin-e07", "person": "du-lin", "kind": "任命", "office": "王傅・少府・光祿勲・大司空", "date_original": "二十二年", "date_reading": {"era": "建武", "year": 22, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "東海王の傅、少府を経て、朱浮に代わり大司空。翌年に死に、帝が喪に臨んだ。", "participants": [{"role": "前任", "name": "朱浮", "person": "zhu-fu-pg"}], "evidence": ["dulin-p13"]}
+ ],
+ "surveys": [
+  {"person": "du-lin", "topic": "孝廉", "status": "記載なし", "note": "杜林傳を、論まで読んだ。郡吏から、徴で侍御史。孝廉の記事は無い。"}
+ ]
+}

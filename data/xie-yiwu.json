@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112上", "juan_common": "82上", "biography": "謝夷吾傳"},
+ "passages": [
+  {"id": "xieyiwu-p01", "layer": "本文", "quote": "謝夷吾字堯卿會稽山隂人也少為郡吏學風角占候太守第五倫擢為督郵"},
+  {"id": "xieyiwu-p02", "layer": "本文", "quote": "夷吾到縣無所驗但望閤伏哭而還"},
+  {"id": "xieyiwu-p03", "layer": "本文", "quote": "竊以占候知長當死近三十日逺不過六十日"},
+  {"id": "xieyiwu-p04", "layer": "本文", "quote": "倫以此益禮信之"},
+  {"id": "xieyiwu-p05", "layer": "本文", "quote": "舉孝廉為夀張令稍遷荆州刺史遷鉅鹿太守所在愛育人物有善績"},
+  {"id": "xieyiwu-p06", "layer": "本文", "quote": "及倫作司徒令班固為文薦夷吾曰"},
+  {"id": "xieyiwu-p07", "layer": "本文", "quote": "臣以頑駑器非其疇尸祿負乘夕惕若厲願乞骸骨更授夷吾"},
+  {"id": "xieyiwu-p08", "layer": "本文", "quote": "後以行春乘柴車從兩吏冀州刺史上其儀序失中有損國典左轉下邳令"},
+  {"id": "xieyiwu-p09", "layer": "本文", "quote": "豫剋死日如期果卒勅其子曰漢末當亂必有發掘露骸之禍使懸棺下葬墓不起墳"}
+ ],
+ "events": [
+  {"id": "xieyiwu-e01", "person": "xie-yiwu", "kind": "任用", "office": "督郵", "layer": "本文", "summary": "字は堯卿、會稽山陰の人。太守の第五倫が督郵に抜いた。", "participants": [{"role": "抜擢した者", "name": "第五倫", "person": "diwu-lun"}], "evidence": ["xieyiwu-p01"], "links": [{"to": "xieyiwu-e02", "kind": "経路"}]},
+  {"id": "xieyiwu-e02", "person": "xie-yiwu", "kind": "逸話", "layer": "本文", "summary": "罪のある烏程長を捕えに行き、門で哭して帰った。「六十日のうちに死ぬ人で、刑を加えるものではない」と言い、果たして死んだと伝わる。倫はますます信じた。", "participants": [{"role": "評価者", "name": "倫"}], "evidence": ["xieyiwu-p02", "xieyiwu-p03", "xieyiwu-p04"], "links": [{"to": "xieyiwu-e03", "kind": "作用"}]},
+  {"id": "xieyiwu-e03", "person": "xie-yiwu", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["xieyiwu-p05"], "links": [{"to": "xieyiwu-e07", "kind": "経路"}]},
+  {"id": "xieyiwu-e07", "person": "xie-yiwu", "kind": "任命", "office": "壽張令・荆州刺史・鉅鹿太守", "layer": "本文", "summary": "壽張令となり、荆州刺史、鉅鹿太守に遷った。", "evidence": ["xieyiwu-p05"], "links": [{"to": "xieyiwu-e04", "kind": "作用"}]},
+  {"id": "xieyiwu-e04", "person": "xie-yiwu", "kind": "推薦", "category": "薦", "layer": "本文", "count_status": "1件", "summary": "司徒となった倫は、班固に文を作らせて「私は駑頑で器でない。骸骨を乞い、夷吾に代わって授けたい」と薦めた。", "note": "第五倫の伝では倫は司空。ここは司徒とある。", "participants": [{"role": "推薦者", "name": "倫"}, {"role": "相手", "name": "班固", "person": "ban-gu"}], "evidence": ["xieyiwu-p06", "xieyiwu-p07"], "links": [{"to": "xieyiwu-e05", "kind": "作用"}]},
+  {"id": "xieyiwu-e05", "person": "xie-yiwu", "kind": "転任", "office": "下邳令", "layer": "本文", "summary": "春の巡行に粗末な車で吏二人だけを従え、儀に欠けて国の典を損なうと冀州刺史に奏され、下邳令に左遷された。", "participants": [{"role": "弾劾した者", "name": "冀州刺史"}], "evidence": ["xieyiwu-p08"]},
+  {"id": "xieyiwu-e06", "person": "xie-yiwu", "kind": "遺命", "layer": "本文", "summary": "死ぬ日を知り「漢末は乱れ、墓を暴かれる禍がある」と、棺を懸けて下ろし墳を起こすなと命じた。", "evidence": ["xieyiwu-p09"]}
+ ],
+ "surveys": [
+  {"person": "xie-yiwu", "topic": "孝廉", "status": "記載あり", "note": "謝夷吾傳を、附の郭鳳まで読んだ。「舉孝廉為夀張令」。"}
+ ]
+}

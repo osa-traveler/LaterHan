@@ -25,10 +25,10 @@
   {"id": "lch-e02", "person": "liu-chong", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "父の業を受け、経に明るいので孝廉に挙げられた。", "evidence": ["lch-p03"], "links": [{"to": "lch-e03", "kind": "経路"}]},
   {"id": "lch-e03", "person": "liu-chong", "kind": "任命", "office": "東平陵令", "layer": "本文", "summary": "東平陵令。仁恵で愛され、母の病で官を棄てると、送る民が道を塞ぎ、軽服で遁れ帰った。", "evidence": ["lch-p04", "lch-p05"]},
   {"id": "lch-e04", "person": "liu-chong", "kind": "任命", "office": "豫章太守・㑹稽太守", "layer": "本文", "summary": "豫章太守、のち㑹稽太守。煩わしい令を除き、非法を禁じ、郡は大いに化した。", "evidence": ["lch-p06", "lch-p07"]},
-  {"id": "lch-e05", "person": "liu-chong", "kind": "逸話", "layer": "本文", "summary": "將作大匠に徴されて去るとき、山から五、六人の老人が百銭ずつ持って送りに来た。「下車されてから、狗は夜吠えず、民は吏を見ない」。寵は一人から大銭を一つだけ受けた。", "evidence": ["lch-p08", "lch-p09", "lch-p10"], "links": [{"to": "lch-e04", "kind": "応答"}]},
+  {"id": "lch-e05", "person": "liu-chong", "kind": "逸話", "layer": "本文", "summary": "將作大匠に徴されて去るとき、山から五、六人の老人が百銭ずつ持って送りに来た。「下車されてから、狗は夜吠えず、民は吏を見ない」。寵は一人から大銭を一つだけ受けた。", "evidence": ["lch-p08", "lch-p09", "lch-p10"], "links": [{"to": "lch-e04", "kind": "応答"}, {"to": "lch-e08", "kind": "作用"}]},
   {"id": "lch-e06", "person": "liu-chong", "kind": "任命", "office": "司空", "date_original": "延熹四年", "layer": "本文", "summary": "宗正、大鴻臚を経て、黄瓊に代わって司空となった。", "participants": [{"role": "前任者", "name": "黄瓊", "person": "huang-qiong"}], "evidence": ["lch-p11"]},
   {"id": "lch-e07", "person": "liu-chong", "kind": "昇進", "office": "司空・司徒・太尉", "date_original": "建寜元年", "layer": "本文", "summary": "王暢に代わってまた司空、司徒、太尉と遷り、日食で策免された。", "participants": [{"role": "前任者", "name": "王暢", "person": "wang-chang"}], "evidence": ["lch-p12"]},
-  {"id": "lch-e08", "person": "liu-chong", "kind": "行状", "layer": "本文", "summary": "二つの郡と卿相を重ねたが、家に蓄えが無かった。亭舎で「劉公を待って掃除してある、泊まれない」と断られ、黙って去った。", "evidence": ["lch-p13", "lch-p14"], "links": [{"to": "lch-e05", "kind": "作用"}]},
+  {"id": "lch-e08", "person": "liu-chong", "kind": "行状", "layer": "本文", "summary": "二つの郡と卿相を重ねたが、家に蓄えが無かった。亭舎で「劉公を待って掃除してある、泊まれない」と断られ、黙って去った。", "evidence": ["lch-p13", "lch-p14"]},
   {"id": "lch-e09", "person": "liu-chong", "kind": "死", "layer": "本文", "summary": "老いて家で死んだ。", "evidence": ["lch-p15"]}
  ],
  "notes": [

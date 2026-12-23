@@ -1,0 +1,43 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 55, "juan_common": "25", "biography": "卓茂傳"},
+ "passages": [
+  {"id": "zhuomao-p01", "layer": "本文", "quote": "卓茂字子康南陽宛人也父祖皆至郡守茂元帝時學於長安事博士江生習詩禮及歴算究極師法稱為通儒"},
+  {"id": "zhuomao-p02", "layer": "本文", "quote": "初辟丞相府史事孔光光稱為長者"},
+  {"id": "zhuomao-p03", "layer": "本文", "quote": "時嘗出行有人認其馬茂問曰子亡馬幾何時對曰月餘日矣茂有馬數年心知其謬嘿解與之挽車去頋曰若非公馬幸至丞相府歸我他日馬主别得亡者乃詣府送馬叩頭謝之"},
+  {"id": "zhuomao-p04", "layer": "本文", "quote": "後以儒術舉為侍郎給事黄門遷密令勞心諄諄視人如子舉善而教口無惡言吏人親愛而不忍欺之"},
+  {"id": "zhuomao-p05", "layer": "本文", "quote": "亭長為從汝求乎為汝有事囑之而受乎将平居自以恩意遺之乎"},
+  {"id": "zhuomao-p06", "layer": "本文", "quote": "茍如此律何故禁之茂笑曰律設大法禮順人情今我以禮教汝汝必無怨惡以律治汝何所措其手足乎"},
+  {"id": "zhuomao-p07", "layer": "本文", "quote": "初茂到縣有所廢置吏人笑之"},
+  {"id": "zhuomao-p08", "layer": "本文", "quote": "河南郡為置守令茂不為嫌理事自若數年教化大行道不拾遺平帝時天下大蝗河南二十餘縣皆被其災獨不入密縣界"},
+  {"id": "zhuomao-p09", "layer": "本文", "quote": "遷茂為京部丞密人老少皆涕泣随送"},
+  {"id": "zhuomao-p10", "layer": "本文", "quote": "及莽居攝以病免歸郡常為門下掾祭酒不肯作職吏"},
+  {"id": "zhuomao-p11", "layer": "本文", "quote": "更始立以茂為侍中祭酒從至長安知更始政亂以年老乞骸骨歸"},
+  {"id": "zhuomao-p12", "layer": "本文", "quote": "時光武初即位先訪求茂茂詣河陽謁見"},
+  {"id": "zhuomao-p13", "layer": "本文", "quote": "名冠天下當受天下重賞"},
+  {"id": "zhuomao-p14", "layer": "本文", "quote": "今以茂為太傅封褒徳侯食邑二千戸賜几杖車馬"},
+  {"id": "zhuomao-p15", "layer": "本文", "quote": "建武四年薨賜棺槨冢地車駕素服親臨送葬"},
+  {"id": "zhuomao-p16", "layer": "本文", "quote": "初茂與同縣孔休陳留蔡勲安衆劉宣楚國龔勝上黨鮑宣六人同志不仕王莽時並名重當時"},
+  {"id": "zhuomao-p17", "layer": "本文", "quote": "卓茂斷斷小宰無它庸䏻時已七十餘矣而首加聘命優辭重禮其與周燕之君表閭立館何異哉"}
+ ],
+ "events": [
+  {"id": "zhuomao-e01", "person": "zhuo-mao", "kind": "学業", "layer": "本文", "summary": "字は子康、南陽宛の人。元帝の時に長安で博士の江生に詩・礼・暦算を学び、通儒と称された。", "participants": [{"role": "師", "name": "江生"}], "evidence": ["zhuomao-p01"]},
+  {"id": "zhuomao-e02", "person": "zhuo-mao", "kind": "辟召", "office": "丞相府史", "layer": "本文", "count_status": "1件", "summary": "丞相府の史に辟されて孔光に仕え、光は長者と称えた。", "participants": [{"role": "評価者", "name": "孔光"}], "evidence": ["zhuomao-p02"], "links": [{"to": "zhuomao-e03", "kind": "作用"}]},
+  {"id": "zhuomao-e03", "person": "zhuo-mao", "kind": "逸話", "layer": "本文", "summary": "茂の馬を自分のだと言う人に「いつ無くしたか」と問うと一月余り。数年飼った馬なので誤りと知りつつ渡し「あなたの馬でなければ丞相府へ返してほしい」と言った。のち馬が見つかり、人は返しに来て謝った。", "evidence": ["zhuomao-p03"]},
+  {"id": "zhuomao-e04", "person": "zhuo-mao", "kind": "任命", "office": "侍郎・密令", "layer": "本文", "summary": "儒術で侍郎・給事黄門となり、密令に遷った。人を子のように視、悪い言を口にせず、吏人は欺くに忍びなかった。", "evidence": ["zhuomao-p04"], "links": [{"to": "zhuomao-e05", "kind": "作用"}, {"to": "zhuomao-e06", "kind": "作用"}, {"to": "zhuomao-e10", "kind": "作用"}]},
+  {"id": "zhuomao-e05", "person": "zhuo-mao", "kind": "問答", "layer": "本文", "summary": "亭長が米肉を受け取ったと訴える人に、求められたのか、自ら贈ったのかと問い、贈り物は人の情だと諭した。「ではなぜ律は禁じるのか」と問われ「律は大法を設け、礼は人情に順う。礼で教えれば怨みは無く、律で治めれば手足の置き場も無い」と笑った。", "evidence": ["zhuomao-p05", "zhuomao-p06"]},
+  {"id": "zhuomao-e06", "person": "zhuo-mao", "kind": "治績", "layer": "本文", "summary": "着任の初めは吏人に笑われ、河南郡は守令まで置いたが、変わらず事を治め、数年で道に落ちた物を拾わなくなった。大蝗が二十余縣に及んでも、密の界には入らなかったとされる。", "evidence": ["zhuomao-p07", "zhuomao-p08"], "links": [{"to": "zhuomao-e07", "kind": "経路"}]},
+  {"id": "zhuomao-e07", "person": "zhuo-mao", "kind": "転任", "office": "京部丞", "layer": "本文", "summary": "京部丞に遷り、密の老少が泣いて見送った。", "evidence": ["zhuomao-p09"], "links": [{"to": "zhuomao-e08", "kind": "経路"}]},
+  {"id": "zhuomao-e08", "person": "zhuo-mao", "kind": "辞任", "layer": "本文", "summary": "王莽が居攝すると病で免じて帰り、郡の門下掾祭酒となっても職吏になるのを肯じなかった。", "evidence": ["zhuomao-p10"], "links": [{"to": "zhuomao-e09", "kind": "経路"}]},
+  {"id": "zhuomao-e09", "person": "zhuo-mao", "kind": "任用", "office": "侍中祭酒", "layer": "本文", "summary": "更始の侍中祭酒となり長安に従ったが、政の乱れを知り、老いを理由に帰った。", "participants": [{"role": "用いた者", "name": "更始", "person": "gengshi-di"}], "evidence": ["zhuomao-p11"], "links": [{"to": "zhuomao-e10", "kind": "経路"}]},
+  {"id": "zhuomao-e10", "person": "zhuo-mao", "kind": "任命", "office": "太傅", "layer": "本文", "summary": "光武は即位するとまず茂を訪ね、「名は天下に冠たり、天下の重賞を受くべし」と太傅・褒徳侯とし、食邑二千戸と几杖・車馬を賜った。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["zhuomao-p12", "zhuomao-p13", "zhuomao-p14"], "links": [{"to": "zhuomao-e11", "kind": "経路"}]},
+  {"id": "zhuomao-e11", "person": "zhuo-mao", "kind": "死", "date_original": "建武四年", "layer": "本文", "summary": "建武四年に死に、帝は素服で自ら送った。", "evidence": ["zhuomao-p15"]},
+  {"id": "zhuomao-e12", "person": "zhuo-mao", "kind": "同志", "layer": "本文", "summary": "同じ縣の孔休、陳留の蔡勲、安衆の劉宣、楚國の龔勝、上黨の鮑宣と六人、王莽に仕えないことで志を同じくした。", "participants": [{"role": "同志", "name": "孔休"}, {"role": "同志", "name": "蔡勲"}, {"role": "同志", "name": "劉宣"}, {"role": "同志", "name": "龔勝"}, {"role": "同志", "name": "鮑宣", "person": "bao-xuan"}], "evidence": ["zhuomao-p16"]}
+ ],
+ "notes": [
+  {"id": "zhuomao-q01", "kind": "考察", "person": "zhuo-mao", "persons": ["guangwu-di"], "title": "戦のさなかに、なぜ七十余の縣令を一番に置いたか", "detail": "論は、群雄が争う時に、ほかに才能もない小さな縣の長を首に招いたのは、燕が郭隗を尊んだのと同じで、人が遠くから集まるようになったと言う。雲臺の功臣を並べた馬武伝の末にも、太傅の卓茂の名がある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zhuomao-e10"], "evidence": ["zhuomao-p17"]}
+ ],
+ "surveys": [
+  {"person": "zhuo-mao", "topic": "孝廉", "status": "記載なし", "note": "卓茂傳を、附の孔休・劉宣と論まで読んだ。丞相府の史から。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 57, "juan_common": "27", "biography": "宣秉傳"},
+ "passages": [
+  {"id": "xuanbing-p01", "layer": "本文", "quote": "宣秉字巨公馮翊雲陽人也"},
+  {"id": "xuanbing-p02", "layer": "本文", "quote": "見王氏據權專政侵削宗室有逆亂萌遂𨼆遯深山州郡連召常稱疾不仕"},
+  {"id": "xuanbing-p03", "layer": "本文", "quote": "莽簒位又遣使者徴之秉固稱疾病"},
+  {"id": "xuanbing-p04", "layer": "本文", "quote": "建武元年拜御史中丞光武特詔御史中丞與司隸校尉尚書令㑹同並專席而坐故京師號曰三獨坐"},
+  {"id": "xuanbing-p05", "layer": "本文", "quote": "秉性節約常服布被蔬食瓦器帝嘗幸其府舍見而歎曰楚國二龔不如雲陽宣巨公即賜布帛帳帷什物"},
+  {"id": "xuanbing-p06", "layer": "本文", "quote": "四年拜大司徒司直所得祿奉輙以收養親族其孤弱者分與田地自無擔石之儲六年卒於官"}
+ ],
+ "events": [
+  {"id": "xuanbing-e01", "person": "xuan-bing", "kind": "行状", "layer": "本文", "summary": "字は巨公。王氏の専権に乱の萌しを見て深山に隠れ、王莽の辟も徴も病と言って断った。", "participants": [{"role": "辟した者", "name": "莽", "person": "wang-mang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xuanbing-p01", "xuanbing-p02", "xuanbing-p03"], "links": [{"to": "xuanbing-e02", "kind": "経路"}]},
+  {"id": "xuanbing-e02", "person": "xuan-bing", "kind": "任命", "office": "御史中丞", "date_original": "建武元年", "date_reading": {"era": "建武", "year": 1, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "建武元年に御史中丞。朝会で司隷校尉・尚書令とともに席を専らにさせ、京師は「三独坐」と呼んだ。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["xuanbing-p04"], "links": [{"to": "xuanbing-e03", "kind": "経路"}]},
+  {"id": "xuanbing-e03", "person": "xuan-bing", "kind": "行状", "office": "司隸校尉", "layer": "本文", "summary": "司隷校尉となっても布の衾、蔬食、瓦器。帝は「楚国の二龔も雲陽の宣巨公に如かず」と嘆じ、帷帳を賜った。", "participants": [{"role": "評価者", "name": "帝"}], "evidence": ["xuanbing-p05"], "links": [{"to": "xuanbing-e04", "kind": "経路"}]},
+  {"id": "xuanbing-e04", "person": "xuan-bing", "kind": "死", "office": "大司徒司直", "date_original": "六年", "date_reading": {"era": "建武", "year": 6, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "大司徒司直。禄は親族を養い、孤弱に田を分け、自らは一石の蓄えも無かった。六年に在官で死んだ。", "evidence": ["xuanbing-p06"]}
+ ],
+ "surveys": [
+  {"person": "xuan-bing", "topic": "孝廉", "status": "記載なし", "note": "宣秉傳を終わりまで読んだ。更始の徴で侍中。孝廉の記事は無い。"}
+ ]
+}

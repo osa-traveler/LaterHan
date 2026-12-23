@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110上", "juan_common": "80上", "biography": "蘇順傳"},
+ "passages": [
+  {"id": "sushun-p01", "layer": "本文", "quote": "蘇順字孝山京兆霸陵人也和安間以才學見稱好養生術隐處求道"},
+  {"id": "sushun-p02", "layer": "本文", "quote": "晚乃仕拜郎中卒於官所著賦論誄哀辭雜文凡十六篇"}
+ ],
+ "events": [
+  {"id": "sushun-e01", "person": "su-shun", "kind": "行状", "layer": "本文", "summary": "字は孝山、京兆霸陵の人。和帝・安帝の間に才学で称され、養生の術を好んで隠れた。", "evidence": ["sushun-p01"], "links": [{"to": "sushun-e02", "kind": "経路"}]},
+  {"id": "sushun-e02", "person": "su-shun", "kind": "任命", "office": "郎中", "layer": "本文", "summary": "晩年に仕えて郎中となり、在官で死んだ。著作十六篇。", "evidence": ["sushun-p02"]}
+ ],
+ "surveys": [
+  {"person": "su-shun", "topic": "孝廉", "status": "記載なし", "note": "蘇順傳を、附の曹衆・曹朔まで読んだ。孝廉の記事は無い。"}
+ ]
+}

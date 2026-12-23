@@ -19,12 +19,12 @@
  "events": [
   {"id": "lyn-e01", "person": "li-yan", "kind": "出自", "layer": "本文", "summary": "字は文勝、范陽の人。酈食其の後。", "evidence": ["lyn-p01"]},
   {"id": "lyn-e02", "person": "li-yan", "kind": "学業", "layer": "本文", "summary": "文才があり、音律を解し、言論は敏かった。", "evidence": ["lyn-p02"]},
-  {"id": "lyn-e03", "person": "li-yan", "kind": "辞退", "layer": "本文", "summary": "靈帝の時、州郡の辟命にみな就かなかった。", "evidence": ["lyn-p03"]},
-  {"id": "lyn-e04", "person": "li-yan", "kind": "著作", "layer": "本文", "summary": "詩二篇。「賢愚豈に嘗て類せんや、稟性は清濁に在り。通塞は苟くも己に由る、志士は相卜せず」。", "evidence": ["lyn-p04", "lyn-p05"], "links": [{"to": "lyn-e03", "kind": "作用"}]},
-  {"id": "lyn-e05", "person": "li-yan", "kind": "著作", "layer": "本文", "summary": "二篇めは、賢才が抑えられて用いられないのを嘆き、「安くんぞ孔仲尼を得て、世の為に四科を陳べん」と結ぶ。", "evidence": ["lyn-p06", "lyn-p07"], "links": [{"to": "lyn-e04", "kind": "作用"}]},
-  {"id": "lyn-e06", "person": "li-yan", "kind": "境遇", "layer": "本文", "summary": "風病で気が乱れ、至孝だったので、母の憂いに会って甚だしくなった。", "evidence": ["lyn-p08"]},
-  {"id": "lyn-e07", "person": "li-yan", "kind": "事件", "layer": "本文", "summary": "産んだばかりの妻が、発作に驚いて死に、妻の家に訟えられて獄に繋がれた。", "evidence": ["lyn-p09"], "links": [{"to": "lyn-e06", "kind": "作用"}]},
-  {"id": "lyn-e08", "person": "li-yan", "kind": "死", "date_original": "熹平六年", "layer": "本文", "summary": "病で弁明できず、熹平六年、獄で死んだ。二十八歳。", "evidence": ["lyn-p10"], "links": [{"to": "lyn-e07", "kind": "作用"}]},
+  {"id": "lyn-e03", "person": "li-yan", "kind": "辞退", "layer": "本文", "summary": "靈帝の時、州郡の辟命にみな就かなかった。", "evidence": ["lyn-p03"], "links": [{"to": "lyn-e04", "kind": "作用"}]},
+  {"id": "lyn-e04", "person": "li-yan", "kind": "著作", "layer": "本文", "summary": "詩二篇。「賢愚豈に嘗て類せんや、稟性は清濁に在り。通塞は苟くも己に由る、志士は相卜せず」。", "evidence": ["lyn-p04", "lyn-p05"], "links": [{"to": "lyn-e05", "kind": "作用"}]},
+  {"id": "lyn-e05", "person": "li-yan", "kind": "著作", "layer": "本文", "summary": "二篇めは、賢才が抑えられて用いられないのを嘆き、「安くんぞ孔仲尼を得て、世の為に四科を陳べん」と結ぶ。", "evidence": ["lyn-p06", "lyn-p07"]},
+  {"id": "lyn-e06", "person": "li-yan", "kind": "境遇", "layer": "本文", "summary": "風病で気が乱れ、至孝だったので、母の憂いに会って甚だしくなった。", "evidence": ["lyn-p08"], "links": [{"to": "lyn-e07", "kind": "作用"}]},
+  {"id": "lyn-e07", "person": "li-yan", "kind": "事件", "layer": "本文", "summary": "産んだばかりの妻が、発作に驚いて死に、妻の家に訟えられて獄に繋がれた。", "evidence": ["lyn-p09"], "links": [{"to": "lyn-e08", "kind": "作用"}]},
+  {"id": "lyn-e08", "person": "li-yan", "kind": "死", "date_original": "熹平六年", "layer": "本文", "summary": "病で弁明できず、熹平六年、獄で死んだ。二十八歳。", "evidence": ["lyn-p10"]},
   {"id": "lyn-e09", "person": "li-yan", "kind": "顕彰", "layer": "本文", "summary": "尚書の盧植が誄を作って徳を顕した。", "participants": [{"role": "評価者", "name": "盧植", "person": "lu-zhi"}], "evidence": ["lyn-p11"]}
  ],
  "notes": [

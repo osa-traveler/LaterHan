@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 44, "juan_common": "14", "biography": "城陽恭王祉傳"},
+ "passages": [
+  {"id": "liuzhi-p01", "layer": "本文", "quote": "城陽恭王祉字巨伯光武族兄舂陵康侯敞之子也"},
+  {"id": "liuzhi-p02", "layer": "本文", "quote": "敞懼欲結援樹黨乃為祉娶髙陵侯翟宣女為妻㑹宣弟義起兵欲攻莽南陽捕殺宣女祉坐繫獄"},
+  {"id": "liuzhi-p03", "layer": "本文", "quote": "祉挺身還保棘陽甄阜盡殺其母弟妻子"},
+  {"id": "liuzhi-p04", "layer": "本文", "quote": "更始立以祉為太常將軍"},
+  {"id": "liuzhi-p05", "layer": "本文", "quote": "封為定陶王别將擊破劉嬰於臨涇"},
+  {"id": "liuzhi-p06", "layer": "本文", "quote": "是時宗室唯祉先至光武見之歡甚建武二年封為城陽王"},
+  {"id": "liuzhi-p07", "layer": "本文", "quote": "十一年祉疾病上城陽王璽綬願以列侯奉先人祭祀帝自臨其疾祉薨年四十三謚曰恭王"}
+ ],
+ "events": [
+  {"id": "liuzhi-e01", "person": "liu-zhi", "kind": "婚姻", "layer": "本文", "summary": "字は巨伯、舂陵康侯の敞の子。父は宗室の崇の挙兵の失敗を懼れて翟宣の女を娶らせたが、その弟の翟義が王莽を攻め、祉は繋がれた。", "participants": [{"role": "父", "name": "敞"}], "evidence": ["liuzhi-p01", "liuzhi-p02"], "links": [{"to": "liuzhi-e02", "kind": "作用"}]},
+  {"id": "liuzhi-e02", "person": "liu-zhi", "kind": "家族の被害", "layer": "本文", "summary": "光武の起兵に兄弟で従い、甄阜に母・弟・妻子をみな殺された。", "participants": [{"role": "殺した者", "name": "甄阜"}], "evidence": ["liuzhi-p03"], "links": [{"to": "liuzhi-e03", "kind": "経路"}]},
+  {"id": "liuzhi-e03", "person": "liu-zhi", "kind": "封爵", "office": "太常將軍", "date_original": "建武二年", "layer": "本文", "summary": "更始の定陶王となり、劉嬰を臨涇に破った。更始が降ると間道から洛陽へ走り、宗室で最も先に着いて喜ばれ、城陽王となった。", "participants": [{"role": "封じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["liuzhi-p04", "liuzhi-p05", "liuzhi-p06"]},
+  {"id": "liuzhi-e04", "person": "liu-zhi", "kind": "辞任", "date_original": "十一年", "date_reading": {"era": "建武", "year": 11, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "十一年、病んで王の璽綬を上り、列侯として先祖を祀りたいと願った。帝は自ら見舞い、四十三で薨じた。", "evidence": ["liuzhi-p07"], "links": [{"to": "liuzhi-e03", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "liu-zhi", "topic": "孝廉", "status": "該当なし", "note": "城陽恭王祉傳を終わりまで読んだ。諸侯王。推薦の記事は無い。"}
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110上", "juan_common": "80上", "biography": "葛龔傳"},
+ "passages": [
+  {"id": "gegong-p01", "layer": "本文", "quote": "葛龔字元甫梁國寜陵人也和帝時以善文記知名性慷慨壯烈勇力過人"},
+  {"id": "gegong-p02", "layer": "本文", "quote": "安帝永初中舉孝廉為太官丞"},
+  {"id": "gegong-p03", "layer": "本文", "quote": "上便宜四事拜蕩隂令辟太尉府病不就"},
+  {"id": "gegong-p04", "layer": "本文", "quote": "州舉茂才為臨汾令居二縣皆有稱績著文賦碑誄書記十二篇"}
+ ],
+ "events": [
+  {"id": "gegong-e01", "person": "ge-gong", "kind": "行状", "layer": "本文", "summary": "字は元甫、梁國寧陵の人。書記で名を知られ、慷慨壮烈、力も人に過ぎた。", "evidence": ["gegong-p01"]},
+  {"id": "gegong-e02", "person": "ge-gong", "kind": "推薦", "category": "孝廉", "date_original": "永初中", "layer": "本文", "count_status": "1件", "summary": "安帝の永初中、孝廉に挙げられた。", "evidence": ["gegong-p02"], "links": [{"to": "gegong-e05", "kind": "経路"}]},
+  {"id": "gegong-e05", "person": "ge-gong", "kind": "任命", "office": "太官丞", "layer": "本文", "summary": "太官丞となった。", "evidence": ["gegong-p02"], "links": [{"to": "gegong-e03", "kind": "経路"}]},
+  {"id": "gegong-e03", "person": "ge-gong", "kind": "任命", "office": "蕩陰令", "layer": "本文", "summary": "便宜四事を上って蕩陰令。太尉府の辟には病で就かなかった。", "evidence": ["gegong-p03"], "links": [{"to": "gegong-e04", "kind": "経路"}]},
+  {"id": "gegong-e04", "person": "ge-gong", "kind": "推薦", "category": "茂才", "office": "臨汾令", "layer": "本文", "count_status": "1件", "summary": "州が茂才に挙げ、臨汾令となった。二縣とも治績を称された。著作十二篇。", "evidence": ["gegong-p04"]}
+ ],
+ "surveys": [
+  {"person": "ge-gong", "topic": "孝廉", "status": "記載あり", "note": "葛龔傳を終わりまで読んだ。「安帝永初中舉孝廉為太官丞」。"}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 69, "juan_common": "39", "biography": "周磐傳（蔡順附）"},
+ "passages": [
+  {"id": "zhoupan-p01", "layer": "本文", "quote": "周磐字堅伯汝南安成人"},
+  {"id": "zhoupan-p02", "layer": "本文", "quote": "嘗誦詩至汝墳之卒章慨然而歎乃解韋帶就孝廉之舉"},
+  {"id": "zhoupan-p03", "layer": "本文", "quote": "和帝初拜謁者除任城長遷陽夏重合令頻歴三城皆有惠政後思母棄官還鄉里"},
+  {"id": "zhoupan-p04", "layer": "本文", "quote": "公府三辟皆以有道特徵"},
+  {"id": "zhoupan-p05", "layer": "本文", "quote": "吾親以没矣從物何為遂不應"},
+  {"id": "zhoupan-p06", "layer": "本文", "quote": "吾日者夢見先師東里先生與我講於隂堂之奥"},
+  {"id": "zhoupan-p07", "layer": "本文", "quote": "編二尺四寸簡寫堯典一篇并刀筆各一以置棺前示不忘聖道其月望日無病忽終"}
+ ],
+ "events": [
+  {"id": "zhoupan-e01", "person": "zhou-pan", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "字は堅伯。古文尚書・左氏傳を学んだ。詩の汝墳の終章を誦して嘆じ、貧しい母のために孝廉の挙に就いた。", "evidence": ["zhoupan-p01", "zhoupan-p02"], "links": [{"to": "zhoupan-e02", "kind": "経路"}]},
+  {"id": "zhoupan-e02", "person": "zhou-pan", "kind": "任命", "office": "謁者・任城長・陽夏令・重合令", "date_original": "和帝初", "layer": "本文", "summary": "和帝の初めに謁者、任城長、陽夏・重合の令。三つの城で惠政があり、母を思って官を棄てた。", "evidence": ["zhoupan-p03"]},
+  {"id": "zhoupan-e03", "person": "zhou-pan", "kind": "辞退", "category": "有道", "layer": "本文", "summary": "母が死ぬと冢の側に廬し、門徒は千人。有道の特徵に「親はもう没した。何のために物に從うのか」と応じなかった。", "evidence": ["zhoupan-p04", "zhoupan-p05"], "links": [{"to": "zhoupan-e02", "kind": "応答"}, {"to": "zhoupan-e04", "kind": "経路"}]},
+  {"id": "zhoupan-e04", "person": "zhou-pan", "kind": "遺命", "date_original": "建光元年", "date_reading": {"era": "建光", "year": 1, "certainty": "文脈", "reason": "前に出る「建光」の年の数えに続く。"}, "layer": "本文", "summary": "七十三の正月、諸生と終日論じ、先師と陰堂で語る夢を話して、桐の棺と堯典一篇を置けと命じた。その月に病なく死んだ。", "participants": [{"role": "師", "name": "東里先生"}], "evidence": ["zhoupan-p06", "zhoupan-p07"]}
+ ],
+ "surveys": [
+  {"person": "zhou-pan", "topic": "孝廉", "status": "記載あり", "note": "周磐傳を、蔡順まで読んだ。「乃解韋帶就孝廉之舉」。"}
+ ]
+}

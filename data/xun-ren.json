@@ -1,0 +1,16 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 83, "juan_common": "53", "biography": null},
+ "passages": [
+  {"id": "xunren-p01", "layer": "本文", "quote": "荀恁字君大少亦脩清節資財千萬父越卒悉散與九族隠居山澤以求厥志"},
+  {"id": "xunren-p02", "layer": "本文", "quote": "匈奴宼其本縣廣武聞恁名節相約不入荀氏閭"},
+  {"id": "xunren-p03", "layer": "本文", "quote": "先帝秉徳以惠下故臣可得不来驃騎執法以檢下故臣不敢不至後月餘罷歸卒於家桓帝"}
+ ],
+ "events": [
+  {"id": "xunren-e01", "person": "xun-ren", "kind": "行状", "layer": "本文", "summary": "字は君大。父の遺した千万の財を九族に散じ、山沢に隠れた。匈奴も名節を聞いて、荀氏の里に入らぬと約した。", "evidence": ["xunren-p01", "xunren-p02"], "links": [{"to": "xunren-e02", "kind": "経路"}]},
+  {"id": "xunren-e02", "person": "xun-ren", "kind": "問答", "date_original": "永平初", "layer": "本文", "summary": "光武の徴には病で至らず、東平王蒼の辟に応じた。顯宗が戯れて問うと「先帝は徳で下を惠むので来ないでいられ、驃騎は法で下を検めるので来ないではいられない」と答えた。月余で帰った。", "participants": [{"role": "辟した者", "name": "驃騎", "person": "liu-cang"}, {"role": "問うた者", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xunren-p03"]}
+ ],
+ "surveys": [
+  {"person": "xun-ren", "topic": "孝廉", "status": "記載なし", "note": "底本の巻83の序の、荀恁の記事を終わりまで読んだ。東平王の辟。孝廉の記事は無い。"}
+ ]
+}

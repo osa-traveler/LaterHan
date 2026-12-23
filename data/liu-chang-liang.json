@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 80, "juan_common": "50", "biography": "梁節王暢傳"},
+ "passages": [
+  {"id": "liuchangliang-p01", "layer": "本文", "quote": "母隂貴人有寵暢尤被愛幸國土租入倍於諸國"},
+  {"id": "liuchangliang-p02", "layer": "本文", "quote": "忌等諂媚云神言王當為天子暢心喜與相應荅永元五年豫州刺史梁相舉奏暢不道"},
+  {"id": "liuchangliang-p03", "layer": "本文", "quote": "帝不忍但削成武單父二縣"},
+  {"id": "liuchangliang-p04", "layer": "本文", "quote": "帝不忍但削成武單父二縣暢慙懼上疏辭謝曰臣天性狂愚生在深宫長養傅母之手信惑左右之言"},
+  {"id": "liuchangliang-p05", "layer": "本文", "quote": "其無子者願還本家"},
+  {"id": "liuchangliang-p06", "layer": "本文", "quote": "王其安心静意茂率休徳"},
+  {"id": "liuchangliang-p07", "layer": "本文", "quote": "立二十七年薨子恭王堅嗣"}
+ ],
+ "events": [
+  {"id": "liuchangliang-e01", "person": "liu-chang-liang", "kind": "境遇", "layer": "本文", "summary": "母の陰貴人に寵があり、最も愛され、國の租入は諸國に倍した。", "evidence": ["liuchangliang-p01"], "links": [{"to": "liuchangliang-e02", "kind": "経路"}]},
+  {"id": "liuchangliang-e02", "person": "liu-chang-liang", "kind": "事件", "date_original": "永元五年", "date_reading": {"era": "永元", "year": 5, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "悪い夢を見て、占う卞忌と乳母の王禮に「王は天子となる」と諂われ、喜んで応じた。不道と奏され、和帝は徙すのを許さず二県を削った。", "participants": [{"role": "相手", "name": "忌"}, {"role": "相手", "name": "帝", "person": "he-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liuchangliang-p02", "liuchangliang-p03"]},
+  {"id": "liuchangliang-e03", "person": "liu-chang-liang", "kind": "上疏", "layer": "本文", "summary": "「深宮に生まれ傅母の手に長じ、左右の言に惑わされた」と慙懼して、四県と奴婢・虎賁・技工を還し、子の無い小妻を家に帰したいと願った。帝は慰めて許さなかった。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["liuchangliang-p04", "liuchangliang-p05", "liuchangliang-p06"], "links": [{"to": "liuchangliang-e02", "kind": "応答"}, {"to": "liuchangliang-e04", "kind": "経路"}]},
+  {"id": "liuchangliang-e04", "person": "liu-chang-liang", "kind": "死", "layer": "本文", "summary": "二十七年立って死んだ。", "evidence": ["liuchangliang-p07"]}
+ ],
+ "surveys": [
+  {"person": "liu-chang-liang", "topic": "孝廉", "status": "該当なし", "note": "梁節王暢傳を、子孫まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

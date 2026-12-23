@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 67, "juan_common": "37", "biography": "桓榮傳（子郁孫焉曾孫鸞𤣥孫典𤣥孫彬）"},
+ "passages": [
+  {"id": "huanye-p01", "layer": "本文", "quote": "曄字文林一名嚴尤修志介姑為司空楊賜夫人初鸞卒姑歸寧赴哀將至止於傳舍整飾從者而後入曄心非之及姑勞問終無所言號哭而已"},
+  {"id": "huanye-p02", "layer": "本文", "quote": "賜遣吏奉祠因縣發取祠具曄拒不受後每至京師未嘗舍宿楊氏其貞忮若此"},
+  {"id": "huanye-p03", "layer": "本文", "quote": "仕為郡功曹後舉孝廉有道方正茂才三公並辟皆不應"},
+  {"id": "huanye-p04", "layer": "本文", "quote": "後舉孝廉有道方正茂才三公並辟皆不應"},
+  {"id": "huanye-p05", "layer": "本文", "quote": "初平中天下亂避地㑹稽遂浮海客交阯越人化其節至閭里不為訟為凶人所誣遂死于合浦獄"},
+  {"id": "huanye-p06", "layer": "本文", "quote": "子曄曄字文林"}
+ ],
+ "events": [
+  {"id": "huanye-e01", "person": "huan-ye", "kind": "行状", "layer": "本文", "summary": "字は文林、一名は嚴。司空の楊賜の夫人だった姑が、鸞の喪に帰る途中、傳舎で従者を整えてから入ったのを非として、泣くだけで何も答えなかった。", "participants": [{"role": "父", "name": "鸞", "person": "huan-luan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["huanye-p01"], "links": [{"to": "huanye-e02", "kind": "経路"}]},
+  {"id": "huanye-e02", "person": "huan-ye", "kind": "謝絶", "layer": "本文", "summary": "賜が吏を遣わし、縣から祠の具を取って祭ろうとしたのを拒み、京師に来ても楊氏に泊まらなかった。", "participants": [{"role": "断った者", "name": "曄"}, {"role": "贈ろうとした者", "name": "賜", "person": "yang-ci", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["huanye-p02"]},
+  {"id": "huanye-e03", "person": "huan-ye", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "郡の功曹となり、のち孝廉・有道・方正・茂才に挙げられた。", "note": "有道・方正・茂才にも挙げられたと、まとめて書かれる。", "evidence": ["huanye-p03"]},
+  {"id": "huanye-e04", "person": "huan-ye", "kind": "辞退", "layer": "本文", "summary": "孝廉などの推挙と、三公の辟に、みな応じなかった。", "evidence": ["huanye-p04"], "links": [{"to": "huanye-e03", "kind": "応答"}, {"to": "huanye-e05", "kind": "経路"}]},
+  {"id": "huanye-e05", "person": "huan-ye", "kind": "亡命", "date_original": "初平中", "layer": "本文", "summary": "初平中に㑹稽へ避け、海を渡って交阯に客となった。越人はその節に化し、里に訴えごとが無くなった。凶人に誣いられ、合浦の獄で死んだ。", "evidence": ["huanye-p05"]}
+ ],
+ "relations": [
+  {"id": "huanye-r01", "person": "huan-ye", "kind": "父", "other": "huan-luan", "layer": "本文", "note": "鸞が父。", "evidence": ["huanye-p06"]}
+ ],
+ "surveys": [
+  {"person": "huan-ye", "topic": "孝廉", "status": "記載あり", "note": "桓榮傳の曄の附を読んだ。「後舉孝廉有道方正茂才三公並辟皆不應」。"}
+ ]
+}

@@ -21,9 +21,9 @@
   {"id": "yfg-e03", "person": "ying-feng", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "大將軍の梁冀が茂才に挙げた。", "participants": [{"role": "推薦者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["yfg-p04"]},
   {"id": "yfg-e04", "person": "ying-feng", "kind": "推薦", "category": "將帥", "office": "武陵太守", "date_original": "永興元年", "layer": "本文", "count_status": "1件", "summary": "武陵蠻が反し、四府に将帥に堪えると挙げられて、永興元年に武陵太守となった。", "evidence": ["yfg-p05"]},
   {"id": "yfg-e05", "person": "ying-feng", "kind": "治績", "layer": "本文", "summary": "慰めて降らせ、学校を興し、埋もれた者を挙げた。", "evidence": ["yfg-p06"], "links": [{"to": "yfg-e04", "kind": "応答"}]},
-  {"id": "yfg-e06", "person": "ying-feng", "kind": "戦功", "office": "從事中郎・司𨽻校尉", "layer": "本文", "summary": "延熹中、馮緄に請われて從事中郎となり、功を推されて司隸校尉に薦められた。", "participants": [{"role": "推薦者", "name": "馮緄", "person": "feng-gun"}], "evidence": ["yfg-p07", "yfg-p08"]},
+  {"id": "yfg-e06", "person": "ying-feng", "kind": "戦功", "office": "從事中郎・司𨽻校尉", "layer": "本文", "summary": "延熹中、馮緄に請われて從事中郎となり、功を推されて司隸校尉に薦められた。", "participants": [{"role": "推薦者", "name": "馮緄", "person": "feng-gun"}], "evidence": ["yfg-p07", "yfg-p08"], "links": [{"to": "yfg-e08", "kind": "作用"}]},
   {"id": "yfg-e07", "person": "ying-feng", "kind": "上書", "layer": "本文", "summary": "桓帝が田貴人を皇后に立てようとすると、微賤だと諫め、帝は竇皇后を立てた。", "participants": [{"role": "退けられた者", "name": "田氏", "person": "tian-guiren"}, {"role": "立てられた者", "name": "竇皇后", "person": "dou-miao"}], "evidence": ["yfg-p09", "yfg-p10"]},
-  {"id": "yfg-e08", "person": "ying-feng", "kind": "辞任", "layer": "本文", "summary": "黨事が起ると病と称して退き、屈原を悼んで感騷三十篇を著した。薦める者は多かったが、病死した。", "evidence": ["yfg-p11"], "links": [{"to": "yfg-e06", "kind": "作用"}]}
+  {"id": "yfg-e08", "person": "ying-feng", "kind": "辞任", "layer": "本文", "summary": "黨事が起ると病と称して退き、屈原を悼んで感騷三十篇を著した。薦める者は多かったが、病死した。", "evidence": ["yfg-p11"]}
  ],
  "relations": [
   {"id": "yfg-r01", "person": "ying-feng", "kind": "子", "other": "ying-shao", "layer": "本文", "note": "劭が子。", "evidence": ["yfg-p12"]}

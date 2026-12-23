@@ -38,8 +38,8 @@
   {"id": "lya-e09", "person": "liu-yan", "kind": "事件", "layer": "本文", "summary": "母が家に往来していた張魯を督義司馬とし、漢中の太守を殺して斜谷を絶ち、使者を殺させた。", "participants": [{"role": "配下", "name": "張魯", "person": "zhang-lu"}], "evidence": ["lya-p10", "lya-p11"]},
   {"id": "lya-e10", "person": "liu-yan", "kind": "暴虐", "layer": "本文", "summary": "威を立てようと、州の豪強十余人を他の事に託して殺した。背いた任岐と賈龍も破って殺した。", "participants": [{"role": "殺された者", "name": "賈龍", "person": "jia-long"}], "evidence": ["lya-p12", "lya-p13"]},
   {"id": "lya-e11", "person": "liu-yan", "kind": "専権", "layer": "本文", "summary": "天子の乗る輿を千余り造った。", "evidence": ["lya-p14"]},
-  {"id": "lya-e12", "person": "liu-yan", "kind": "家族の被害", "layer": "本文", "summary": "馬騰が子の範と李傕を誅しようとし、焉は兵五千を遣ったが敗れ、範と誕が殺された。", "participants": [{"role": "共同者", "name": "馬騰", "person": "ma-teng"}, {"role": "殺した者", "name": "李傕", "person": "li-jue"}], "evidence": ["lya-p15"]},
-  {"id": "lya-e13", "person": "liu-yan", "kind": "死", "layer": "本文", "summary": "二子を失い、天火が城と輿を焼いた。成都に移り、背の疽で死んだ。", "evidence": ["lya-p16", "lya-p17"], "links": [{"to": "lya-e12", "kind": "作用"}, {"to": "lya-e11", "kind": "応答"}]},
+  {"id": "lya-e12", "person": "liu-yan", "kind": "家族の被害", "layer": "本文", "summary": "馬騰が子の範と李傕を誅しようとし、焉は兵五千を遣ったが敗れ、範と誕が殺された。", "participants": [{"role": "共同者", "name": "馬騰", "person": "ma-teng"}, {"role": "殺した者", "name": "李傕", "person": "li-jue"}], "evidence": ["lya-p15"], "links": [{"to": "lya-e13", "kind": "作用"}]},
+  {"id": "lya-e13", "person": "liu-yan", "kind": "死", "layer": "本文", "summary": "二子を失い、天火が城と輿を焼いた。成都に移り、背の疽で死んだ。", "evidence": ["lya-p16", "lya-p17"], "links": [{"to": "lya-e11", "kind": "応答"}]},
   {"id": "lya-e14", "person": "liu-yan", "kind": "後任", "layer": "本文", "summary": "州の大吏の趙韙らが、温仁なのを貪って子の璋を立てた。のち劉備を迎えて州を失う。", "participants": [{"role": "継いだ子", "name": "璋", "person": "liu-zhang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lya-p18", "lya-p19"]}
  ],
  "relations": [

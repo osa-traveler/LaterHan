@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 65, "juan_common": "35", "biography": "張純傳　（子奮）"},
+ "passages": [
+  {"id": "zhangfen-p01", "layer": "本文", "quote": "奮字穉通父純臨終勑家丞曰"},
+  {"id": "zhangfen-p02", "layer": "本文", "quote": "奮兄根少被病光武詔奮嗣爵奮稱純遺勑固不肯受帝以奮違詔勑收下獄奮惶怖乃襲封"},
+  {"id": "zhangfen-p03", "layer": "本文", "quote": "奮少好學節儉行義常分損租奉贍䘏宗親雖至傾匱而施與不怠"},
+  {"id": "zhangfen-p04", "layer": "本文", "quote": "十年儋耳降附奮來朝上壽引見宣平殿應對合㫖顯宗異其才以為侍祠侯建初元年拜左中郎將轉五官中郎將遷長水校尉七年為將作大匠"},
+  {"id": "zhangfen-p05", "layer": "本文", "quote": "永元元年復拜城門校尉四年遷長樂衛尉明年代桓郁為太常六年代劉方為司空"},
+  {"id": "zhangfen-p06", "layer": "本文", "quote": "時嵗灾旱祈雨不應乃上表曰"},
+  {"id": "zhangfen-p07", "layer": "本文", "quote": "復口陳時政之宜眀日和帝召太尉司徒幸洛陽獄録囚徒收洛陽令陳歆即大雨三日"},
+  {"id": "zhangfen-p08", "layer": "本文", "quote": "九年以病罷在家上疏曰"},
+  {"id": "zhangfen-p09", "layer": "本文", "quote": "誠冀先死見禮樂之定"},
+  {"id": "zhangfen-p10", "layer": "本文", "quote": "帝雖善之猶未施行"},
+  {"id": "zhangfen-p11", "layer": "本文", "quote": "十三年更召拜太常復上疏曰"},
+  {"id": "zhangfen-p12", "layer": "本文", "quote": "其冬復以病罷明年卒於家"},
+  {"id": "zhangfen-p13", "layer": "本文", "quote": "奮字穉通父純"}
+ ],
+ "events": [
+  {"id": "zhangfen-e01", "person": "zhang-fen", "kind": "封爵", "layer": "本文", "summary": "字は穉通。兄の根が病弱で嗣げと詔されたが、父の遺勅を称えて受けず、獄に下されて、惶れて継いだ。", "participants": [{"role": "封じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["zhangfen-p01", "zhangfen-p02"], "links": [{"to": "zhangfen-e03", "kind": "経路"}]},
+  {"id": "zhangfen-e02", "person": "zhang-fen", "kind": "行状", "layer": "本文", "summary": "学を好み節倹で、租を分けて宗親に施し、尽きても止めなかった。", "evidence": ["zhangfen-p03"]},
+  {"id": "zhangfen-e03", "person": "zhang-fen", "kind": "任命", "office": "侍祠侯・左中郎將・五官中郎將・長水校尉・將作大匠", "date_original": "十年", "date_reading": {"era": "永平", "year": 10, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "永平十年、朝して上寿し、答えが旨にかなって侍祠侯となった。建初元年に左中郎將、五官中郎將、長水校尉、七年に將作大匠。", "participants": [{"role": "評価者", "name": "顯宗", "person": "ming-di"}], "evidence": ["zhangfen-p04"], "links": [{"to": "zhangfen-e04", "kind": "経路"}]},
+  {"id": "zhangfen-e04", "person": "zhang-fen", "kind": "任命", "office": "城門校尉・長樂衛尉・太常・司空", "date_original": "永元元年", "layer": "本文", "summary": "永元元年に城門校尉、長樂衛尉、太常、六年に司空。", "participants": [{"role": "前任", "name": "桓郁", "person": "huan-yu"}], "evidence": ["zhangfen-p05"], "links": [{"to": "zhangfen-e05", "kind": "作用"}, {"to": "zhangfen-e06", "kind": "経路"}]},
+  {"id": "zhangfen-e05", "person": "zhang-fen", "kind": "上疏", "layer": "本文", "summary": "旱に憂えて対えを願い、時政を口で述べた。翌日、和帝が洛陽の獄に行って囚徒を録し、洛陽令の陳歆を収めると、三日大雨が降った。", "participants": [{"role": "納れた者", "name": "和帝", "person": "he-di"}, {"role": "罰せられた者", "name": "陳歆"}], "evidence": ["zhangfen-p06", "zhangfen-p07"]},
+  {"id": "zhangfen-e06", "person": "zhang-fen", "kind": "上疏", "date_original": "九年", "date_reading": {"era": "永元", "year": 9, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "九年に病で罷め、礼楽を定めるよう二度上疏した。「臣は死ぬ前に礼楽の定まるのを見たい」。帝は善しとしたが行わなかった。", "participants": [{"role": "納れなかった者", "name": "帝"}], "evidence": ["zhangfen-p08", "zhangfen-p09", "zhangfen-p10"], "links": [{"to": "zhangfen-e07", "kind": "経路"}]},
+  {"id": "zhangfen-e07", "person": "zhang-fen", "kind": "任命", "office": "太常", "date_original": "十三年", "date_reading": {"era": "永元", "year": 13, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "十三年に再び太常、その冬に病で罷め、翌年に家で死んだ。", "evidence": ["zhangfen-p11", "zhangfen-p12"]}
+ ],
+ "relations": [
+  {"id": "zhangfen-r01", "person": "zhang-fen", "kind": "父", "other": "zhang-chun-jz", "layer": "本文", "note": "純が父。", "evidence": ["zhangfen-p13"]}
+ ],
+ "surveys": [
+  {"person": "zhang-fen", "topic": "孝廉", "status": "記載なし", "note": "張純傳の子の奮の附を終わりまで読んだ。嗣いだ列侯。孝廉の記事は無い。"}
+ ]
+}

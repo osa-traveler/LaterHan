@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 55, "juan_common": "25", "biography": "魏覇傳"},
+ "passages": [
+  {"id": "weiba-p01", "layer": "本文", "quote": "魏覇字喬卿濟陰句陽人也世有禮義覇少䘮親兄弟同居州里慕其雍和"},
+  {"id": "weiba-p02", "layer": "本文", "quote": "建初中舉孝㢘八遷和帝時為鉅鹿太守"},
+  {"id": "weiba-p03", "layer": "本文", "quote": "建初中舉孝㢘八遷和帝時為鉅鹿太守以簡朴寛恕為政"},
+  {"id": "weiba-p04", "layer": "本文", "quote": "吏或相毁訴霸輙稱他吏之長終不及人短言者懐慙譛訟遂息"},
+  {"id": "weiba-p05", "layer": "本文", "quote": "永元十六年徴拜將作大匠明年和帝崩典作順陵時盛冬地凍中使督促數罰縣吏以厲霸霸撫循而巳初不切責而反勞之曰今諸卿被辱大匠過也吏皆懐恩力作倍功"},
+  {"id": "weiba-p06", "layer": "本文", "quote": "延平元年代尹勤為太常明年以病致仕為光禄大夫永初五年拜長樂衛尉以病乞身復為光禄大夫卒於官"}
+ ],
+ "events": [
+  {"id": "weiba-e01", "person": "wei-ba", "kind": "行状", "layer": "本文", "summary": "字は喬卿、濟陰句陽の人。早く親を亡くし、兄弟が一緒に住み、州里が和やかさを慕った。", "evidence": ["weiba-p01"]},
+  {"id": "weiba-e02", "person": "wei-ba", "kind": "推薦", "category": "孝廉", "date_original": "建初中", "layer": "本文", "count_status": "1件", "summary": "建初中、孝廉に挙げられた。", "evidence": ["weiba-p02"], "links": [{"to": "weiba-e03", "kind": "経路"}]},
+  {"id": "weiba-e03", "person": "wei-ba", "kind": "任命", "office": "鉅鹿太守", "layer": "本文", "summary": "八たび遷り、和帝の時に鉅鹿太守。過ちはまず諭し、改めなければ罷めた。吏が謗り合うと、別の吏の長所を言い、人の短所に触れなかったので、譖訟が息んだ。", "evidence": ["weiba-p03", "weiba-p04"], "links": [{"to": "weiba-e04", "kind": "経路"}]},
+  {"id": "weiba-e04", "person": "wei-ba", "kind": "事績", "office": "將作大匠", "date_original": "永元十六年", "layer": "本文", "summary": "将作大匠として和帝の順陵を作った。凍る冬に中使が縣吏を罰して急がせたが、覇は責めず「諸卿が辱められるのは大匠の過ちだ」と労い、吏は力を倍にした。", "evidence": ["weiba-p05"], "links": [{"to": "weiba-e05", "kind": "経路"}]},
+  {"id": "weiba-e05", "person": "wei-ba", "kind": "任命", "office": "太常・光禄大夫・長樂衛尉", "date_original": "延平元年", "layer": "本文", "summary": "延平元年に太常、翌年に病で致仕して光禄大夫。永初五年に長樂衛尉、病で辞して光禄大夫で死んだ。", "participants": [{"role": "前任", "name": "尹勤", "person": "yin-qin"}], "evidence": ["weiba-p06"]}
+ ],
+ "surveys": [
+  {"person": "wei-ba", "topic": "孝廉", "status": "記載あり", "note": "魏覇傳を終わりまで読んだ。「建初中舉孝㢘八遷」。"}
+ ]
+}

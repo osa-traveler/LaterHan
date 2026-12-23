@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 59, "juan_common": "29", "biography": "鮑永傳　（子昱）"},
+ "passages": [
+  {"id": "baoyu-p01", "layer": "本文", "quote": "太行山中有劇賊太守戴渉聞昱鮑永子有智略乃就謁請署守髙都長昱應之遂討擊羣賊誅其渠帥道路開通由是知名"},
+  {"id": "baoyu-p02", "layer": "本文", "quote": "中元元年拜司𨽻校尉"},
+  {"id": "baoyu-p03", "layer": "本文", "quote": "帝報曰吾固欲令天下知忠臣之子復為司𨽻也"},
+  {"id": "baoyu-p04", "layer": "本文", "quote": "後拜汝南太守郡多陂池歲歳决壞年費常三十餘萬昱乃上作方梁石洫水常饒足漑田倍多人以殷富"},
+  {"id": "baoyu-p05", "layer": "本文", "quote": "臣前在汝南典理楚事繫者千餘人恐未能盡當其罪先帝詔言大獄一起寃者過半"},
+  {"id": "baoyu-p06", "layer": "本文", "quote": "宜一切還諸徙家屬蠲除禁錮"},
+  {"id": "baoyu-p07", "layer": "本文", "quote": "帝納其言"},
+  {"id": "baoyu-p08", "layer": "本文", "quote": "四年代牟融爲太尉六年薨年七十餘"},
+  {"id": "baoyu-p09", "layer": "本文", "quote": "子德修志節有名稱累官為南陽太守"},
+  {"id": "baoyu-p10", "layer": "本文", "quote": "吏人愛悅號為神父時郡學久廢德乃修起横舎"},
+  {"id": "baoyu-p11", "layer": "本文", "quote": "昻字叔雅有孝義節行"},
+  {"id": "baoyu-p12", "layer": "本文", "quote": "舉孝㢘辟公府連徵不至卒于家"}
+ ],
+ "events": [
+  {"id": "baoyu-e01", "person": "bao-yu", "kind": "推薦", "office": "髙都長", "date_original": "建武初", "layer": "本文", "count_status": "1件", "summary": "字は文泉。太行山の劇賊に、太守の戴渉が智略を聞いて請い、髙都長として渠帥を誅し道を開いた。", "participants": [{"role": "辟した者", "name": "戴渉", "person": "dai-she"}, {"role": "父", "name": "永"}], "evidence": ["baoyu-p01"], "links": [{"to": "baoyu-e02", "kind": "経路"}]},
+  {"id": "baoyu-e02", "person": "bao-yu", "kind": "任命", "office": "沘陽長・司𨽻校尉", "date_original": "中元元年", "date_reading": {"era": "中元", "year": 1, "certainty": "文脈", "reason": "前に出る「中元」の年の数えに続く。"}, "layer": "本文", "summary": "司隷校尉となり、匈奴への檄に姓を書かされて怪しんだ。光武は「忠臣の子がまた司隷となったことを天下に知らせたいのだ」と言った。", "participants": [{"role": "命じた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["baoyu-p02", "baoyu-p03"], "links": [{"to": "baoyu-e03", "kind": "経路"}]},
+  {"id": "baoyu-e03", "person": "bao-yu", "kind": "治績", "office": "汝南太守", "layer": "本文", "summary": "汝南太守として、年々決壊する陂に方梁石洫を作り、水は常に足りて田は倍し、民は富んだ。", "evidence": ["baoyu-p04"], "links": [{"to": "baoyu-e04", "kind": "経路"}]},
+  {"id": "baoyu-e04", "person": "bao-yu", "kind": "進言", "office": "司徒", "date_original": "建初元年", "date_reading": {"era": "建初", "year": 1, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "司徒のとき旱を問われ「楚の獄に繋がれた千余人を治めたが、大獄は冤が半ばを過ぎる。徙された家を還し、禁錮を除け」と答え、納れられた。", "participants": [{"role": "納れた者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "楚", "person": "liu-ying-chu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["baoyu-p05", "baoyu-p06", "baoyu-p07"], "links": [{"to": "baoyu-e05", "kind": "経路"}]},
+  {"id": "baoyu-e05", "person": "bao-yu", "kind": "任命", "office": "太尉", "date_original": "四年", "date_reading": {"era": "建初", "year": 4, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "牟融に代わって太尉。六年に七十余で死んだ。", "participants": [{"role": "前任", "name": "牟融", "person": "mou-rong"}], "evidence": ["baoyu-p08"]},
+  {"id": "baoyu-e06", "person": "bao-yu", "kind": "顕彰", "layer": "本文", "summary": "子の德は南陽太守として「神父」と呼ばれ、廃れた郡学を修めた。その子の昻は孝廉にも辟にも就かなかった。", "participants": [{"role": "子", "name": "德"}, {"role": "相手", "name": "昻"}], "evidence": ["baoyu-p09", "baoyu-p10", "baoyu-p11", "baoyu-p12"]}
+ ],
+ "surveys": [
+  {"person": "bao-yu", "topic": "孝廉", "status": "記載なし", "note": "鮑永傳の附の鮑昱の記事を、德・昻まで読んだ。戴渉の招き。本人の孝廉の記事は無い（孫の昻にある）。"}
+ ]
+}

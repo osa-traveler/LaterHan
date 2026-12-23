@@ -560,6 +560,21 @@ class DatabaseTest(unittest.TestCase):
         for person in ("yin-lihua", "ma-huanghou", "cao-e", "ma-lun", "wang-ji"):
             self.assertEqual(q("SELECT status FROM surveys WHERE person_id = ?", person), ["該当なし"], person)
 
+    def test_path_links_go_forward(self):
+        """「経路」は前の出来事から後の出来事へ張る。逆だと、推薦から就任をたどれない。"""
+        back = []
+        for path in sorted(db.DATA_DIR.glob("*.json")):
+            data = json.loads(path.read_text(encoding="utf-8"))
+            events = data.get("events", []) if isinstance(data, dict) else []
+            order = {e["id"]: i for i, e in enumerate(events)}
+            back += [e["id"] for e in events for l in e.get("links", [])
+                     if l["kind"] == "経路" and order.get(l["to"], len(events)) < order[e["id"]]]
+        self.assertEqual(back, [])
+
+    def test_no_missing_recommendation(self):
+        """記載ありとした人には、推薦の記録がある。"""
+        self.assertIn("欠損（記載ありとしたのに推薦の記録が無い）：0 人", self.run_cli("stats", "孝廉"))
+
     def test_note_at_end_of_biography_belongs_to_it(self):
         # 伝の末の字に付く注は、次の伝の見出しの位置と重なるが、前の伝のもの
         p = {"id": "x", "layer": "注", "quote": "君公明易為郎"}
@@ -614,6 +629,8 @@ class DatabaseTest(unittest.TestCase):
         self.assertEqual(self.origin("cao-jie")[0]["county"], "新野")
         self.assertEqual(self.origin("zuo-xiong")[0]["commandery"], "南郡")  # 底本の字のまま
         self.assertIsNone(self.origin("huangfu-gui-qi")[0])  # 夫の本貫を入れない
+        row, via = self.origin("liu-cang")  # 諸王は、本紀の光武帝までたどる
+        self.assertEqual((row["commandery"], row["county"], via), ("南陽", "蔡陽", ["guangwu-di"]))
 
     def test_origin_without_county_stays_without_county(self):
         for person in ("zhang-rang", "cai-lun", "chen-gui", "ban-zhao"):

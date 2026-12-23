@@ -1,0 +1,69 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 55, "juan_common": "25", "biography": "魯恭傳　（弟丕）"},
+ "passages": [
+  {"id": "lugong-p01", "layer": "本文", "quote": "魯恭字仲康扶風平陵人也其先出於魯頃公"},
+  {"id": "lugong-p02", "layer": "本文", "quote": "祖父匡王葬時為羲和有權數號曰智囊"},
+  {"id": "lugong-p03", "layer": "本文", "quote": "父某建武初為武陵太守卒官時恭年十二弟丕七歳晝夜號踴不絶聲郡中賻贈無所受乃歸服䘮禮過成人鄉里奇之"},
+  {"id": "lugong-p04", "layer": "本文", "quote": "十五與母及丕俱居太學習魯詩閉戸講誦絶人間事"},
+  {"id": "lugong-p05", "layer": "本文", "quote": "太尉趙熹慕其志每歳時遣子問以酒糧皆辭不受"},
+  {"id": "lugong-p06", "layer": "本文", "quote": "恭憐丕小欲先就其名託疾不仕郡數以禮請謝不肯應母强遣之恭不得已而西因留新豐教授"},
+  {"id": "lugong-p07", "layer": "本文", "quote": "建初初丕舉方正恭乃始為郡吏太傅趙熹聞而辟之"},
+  {"id": "lugong-p08", "layer": "本文", "quote": "熹復舉恭直言待詔公車拜中牟令"},
+  {"id": "lugong-p09", "layer": "本文", "quote": "恭専以徳化為理不任刑罰"},
+  {"id": "lugong-p10", "layer": "本文", "quote": "恭歎曰是教化不行也欲解印綬去掾史泣涕共留之亭長乃慙悔還牛詣獄受罪恭貰不問"},
+  {"id": "lugong-p11", "layer": "本文", "quote": "建初七年郡國螟傷稼犬牙縁界不入中牟河南尹袁安聞之疑其不寔使仁恕掾肥親往廉之"},
+  {"id": "lugong-p12", "layer": "本文", "quote": "兒言雉方将雛親瞿然而起"},
+  {"id": "lugong-p13", "layer": "本文", "quote": "今蟲不犯境此一異也化及鳥獸此二異也豎子有仁心此三異也"},
+  {"id": "lugong-p14", "layer": "本文", "quote": "㑹詔百官舉賢良方正恭薦中牟名士王方帝即徴方詣公車禮之與公卿所舉同方致位侍中"},
+  {"id": "lugong-p15", "layer": "本文", "quote": "恭在事三年州舉尤異㑹遭母䘮去官吏人思之"},
+  {"id": "lugong-p16", "layer": "本文", "quote": "和帝初立議遣車騎将軍竇憲與征西將軍耿秉擊匈奴恭上疏諌曰"},
+  {"id": "lugong-p17", "layer": "本文", "quote": "羣僚百姓咸曰不可陛下獨奈何以一人之計棄萬人之命不卹其言乎"},
+  {"id": "lugong-p18", "layer": "本文", "quote": "書奏不從"},
+  {"id": "lugong-p19", "layer": "本文", "quote": "其後拜為魯詩博士由是家法學者曰盛遷侍中"},
+  {"id": "lugong-p20", "layer": "本文", "quote": "遷樂安相是時東州多盗賊"},
+  {"id": "lugong-p21", "layer": "本文", "quote": "其渠帥張漢等率支黨降恭上以漢補博昌尉其餘遂自相捕擊盡破平之"},
+  {"id": "lugong-p22", "layer": "本文", "quote": "永元九年徴拜議郎"},
+  {"id": "lugong-p23", "layer": "本文", "quote": "其夜拜侍中"},
+  {"id": "lugong-p24", "layer": "本文", "quote": "冬遷光禄勲選舉清平京師貴戚莫能枉其正十二年代呂蓋為司徒"},
+  {"id": "lugong-p25", "layer": "本文", "quote": "後坐事䇿免殤帝即位以恭為長樂衛尉永初元年復代梁鮪為司徒"},
+  {"id": "lugong-p26", "layer": "本文", "quote": "初和帝末下令麥秋得案騐薄刑而州郡好以苛察為政因此遂盛夏斷獄恭上疏諌曰"},
+  {"id": "lugong-p27", "layer": "本文", "quote": "其决獄案考皆以立秋為斷以順時節育成萬物"},
+  {"id": "lugong-p28", "layer": "本文", "quote": "鄧太后詔公卿以下㑹議恭議奏曰"},
+  {"id": "lugong-p29", "layer": "本文", "quote": "可令疑罪使詳其法大辟之科盡冬月乃斷"},
+  {"id": "lugong-p30", "layer": "本文", "quote": "後卒施行"},
+  {"id": "lugong-p31", "layer": "本文", "quote": "恭再在公位選辟高第至列卿郡守者數十人而其耆舊大姓或不蒙薦舉至有怨望者恭聞之曰學之不講是吾憂也諸生不有鄉舉者乎"},
+  {"id": "lugong-p32", "layer": "本文", "quote": "三年以老病䇿罷六年年八十一卒於家"},
+  {"id": "lugong-p33", "layer": "本文", "quote": "弟丕七歳"},
+  {"id": "lugong-p34", "layer": "本文", "quote": "恭憐丕小欲先就其名託疾不仕"}
+ ],
+ "events": [
+  {"id": "lugong-e01", "person": "lu-gong", "kind": "出自", "layer": "本文", "summary": "字は仲康、扶風平陵の人。魯の頃公の後裔。祖父の匡は王莽の羲和で「智囊」と呼ばれた。", "participants": [{"role": "祖父", "name": "匡"}], "evidence": ["lugong-p01", "lugong-p02"]},
+  {"id": "lugong-e02", "person": "lu-gong", "kind": "行状", "layer": "本文", "summary": "父は建武の初めに武陵太守で死んだ。恭は十二、弟の丕は七歳。昼夜泣き続け、郡中の贈り物を受けず、喪の礼は大人に過ぎた。", "participants": [{"role": "弟", "name": "丕", "person": "lu-pi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lugong-p03"]},
+  {"id": "lugong-e03", "person": "lu-gong", "kind": "学業", "layer": "本文", "summary": "十五で母と丕と太学に住み、魯詩を習い、門を閉じて誦した。太尉の趙熹が毎年、子に酒と糧を持たせたが受けなかった。", "participants": [{"role": "評価者", "name": "趙熹", "person": "zhao-xi"}], "evidence": ["lugong-p04", "lugong-p05"], "links": [{"to": "lugong-e04", "kind": "経路"}]},
+  {"id": "lugong-e04", "person": "lu-gong", "kind": "辞退", "layer": "本文", "summary": "丕が小さいので先に名を成させようと、病として仕えなかった。母に強いられ、西の新豐に留まって教えた。", "participants": [{"role": "弟", "name": "丕", "person": "lu-pi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lugong-p06"]},
+  {"id": "lugong-e05", "person": "lu-gong", "kind": "辟召", "date_original": "建初初", "layer": "本文", "count_status": "1件", "summary": "建初の初め、丕が方正に挙げられてようやく郡吏となり、太傅の趙熹に辟された。", "participants": [{"role": "辟した者", "name": "趙熹", "person": "zhao-xi"}], "evidence": ["lugong-p07"], "links": [{"to": "lugong-e04", "kind": "応答"}, {"to": "lugong-e06", "kind": "経路"}]},
+  {"id": "lugong-e06", "person": "lu-gong", "kind": "推薦", "category": "直言", "office": "中牟令", "layer": "本文", "count_status": "1件", "summary": "白虎觀の議に經明で召され、熹が直言に挙げ、中牟令となった。", "participants": [{"role": "推薦者", "name": "熹", "person": "zhao-xi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lugong-p08"], "links": [{"to": "lugong-e07", "kind": "作用"}]},
+  {"id": "lugong-e07", "person": "lu-gong", "kind": "治績", "layer": "本文", "summary": "刑罰に頼らず徳で治めた。田を争う者は退いて自ら責めた。牛を借りて返さない亭長が従わないと「教化が行われないのだ」と印綬を解いて去ろうとし、亭長は慙じて牛を返した。", "evidence": ["lugong-p09", "lugong-p10"], "links": [{"to": "lugong-e08", "kind": "作用"}, {"to": "lugong-e10", "kind": "経路"}]},
+  {"id": "lugong-e08", "person": "lu-gong", "kind": "逸話", "date_original": "建初七年", "layer": "本文", "summary": "建初七年、螟が中牟に入らないと聞いた河南尹の袁安が肥親を遣わした。桑の下に雉が来て、そばの童が捕らないわけを問うと「雛を育てているから」。親は「虫が入らず、鳥獣に化が及び、豎子に仁心がある。三つの異だ」と言って帰った。", "participants": [{"role": "遣わした者", "name": "袁安", "person": "yuan-an"}, {"role": "評価者", "name": "肥親"}], "evidence": ["lugong-p11", "lugong-p12", "lugong-p13"]},
+  {"id": "lugong-e09", "person": "lu-gong", "kind": "人物の推薦", "layer": "本文", "summary": "賢良方正の詔に中牟の名士の王方を薦め、公卿の挙げた者と同じく扱われて侍中に至った。", "participants": [{"role": "被推薦者", "name": "王方"}], "evidence": ["lugong-p14"]},
+  {"id": "lugong-e10", "person": "lu-gong", "kind": "推薦", "category": "尤異", "layer": "本文", "count_status": "1件", "summary": "三年で州が尤異に挙げたが、母の喪で去り、吏人が思った。", "evidence": ["lugong-p15"], "links": [{"to": "lugong-e11", "kind": "経路"}]},
+  {"id": "lugong-e11", "person": "lu-gong", "kind": "上疏", "office": "侍御史", "layer": "本文", "summary": "侍御史のとき、竇憲と耿秉の匈奴征討を諫めた。大喪のあと盛春に民を動かすのは天心に合わず、「一人の計で万人の命を棄てるのか」と言ったが、従われなかった。", "participants": [{"role": "反対した者", "name": "竇憲", "person": "dou-xian"}, {"role": "反対した者", "name": "耿秉", "person": "geng-bing"}, {"role": "納れなかった者", "name": "和帝", "person": "he-di"}], "evidence": ["lugong-p16", "lugong-p17", "lugong-p18"], "links": [{"to": "lugong-e12", "kind": "経路"}]},
+  {"id": "lugong-e12", "person": "lu-gong", "kind": "任命", "office": "博士・侍中・樂安相", "layer": "本文", "summary": "魯詩の博士、侍中、樂安相。賞と恩信で賊の頭の張漢らを降し、漢を博昌尉に補して、残りは自ら捕え合わせて平らげた。", "participants": [{"role": "従った者", "name": "張漢"}], "evidence": ["lugong-p19", "lugong-p20", "lugong-p21"], "links": [{"to": "lugong-e13", "kind": "経路"}]},
+  {"id": "lugong-e13", "person": "lu-gong", "kind": "任命", "office": "議郎・侍中・光禄勲・司徒", "date_original": "永元九年", "layer": "本文", "summary": "永元九年に議郎、その夜に侍中。光禄勲となって選挙が清平で、貴戚も正を枉げられなかった。十二年に司徒。", "participants": [{"role": "前任", "name": "呂蓋"}], "evidence": ["lugong-p22", "lugong-p23", "lugong-p24"], "links": [{"to": "lugong-e14", "kind": "経路"}]},
+  {"id": "lugong-e14", "person": "lu-gong", "kind": "任命", "office": "長樂衛尉・司徒", "date_original": "永初元年", "layer": "本文", "summary": "事に坐して免じ、殤帝の即位で長樂衛尉、永初元年に再び司徒。", "participants": [{"role": "前任", "name": "梁鮪"}], "evidence": ["lugong-p25"], "links": [{"to": "lugong-e15", "kind": "作用"}, {"to": "lugong-e17", "kind": "作用"}]},
+  {"id": "lugong-e15", "person": "lu-gong", "kind": "上疏", "layer": "本文", "summary": "麦秋に薄刑を調べてよいとした和帝の末の令から、州郡が盛夏に人を捕えるようになったと諫め、孟夏の断獄を月令に合わせ、立秋からとするよう請うた。", "evidence": ["lugong-p26", "lugong-p27"], "links": [{"to": "lugong-e16", "kind": "経路"}]},
+  {"id": "lugong-e16", "person": "lu-gong", "kind": "議", "layer": "本文", "summary": "鄧太后の詔で断獄の月を議し、冬至の前に限ると、小吏が十一月に急いで殺すので、疑わしい罪は詳しく調べ、大辟は冬月の終わりまでとするよう奏し、行われた。", "participants": [{"role": "諮った相手", "name": "鄧太后", "person": "deng-taihou"}], "evidence": ["lugong-p28", "lugong-p29", "lugong-p30"]},
+  {"id": "lugong-e17", "person": "lu-gong", "kind": "人選", "layer": "本文", "summary": "公の位にあって辟した者から列卿・郡守が数十人出た。挙げられない大姓が怨むと「学を講じないのが私の憂いだ。諸生には郷の挙があるではないか」と言った。", "evidence": ["lugong-p31"]},
+  {"id": "lugong-e18", "person": "lu-gong", "kind": "死", "date_original": "六年", "date_reading": {"era": "永初", "year": 6, "certainty": "文脈", "reason": "前に出る「永初」の年の数えに続く。"}, "layer": "本文", "summary": "永初三年に老病で罷め、六年、八十一で家で死んだ。", "evidence": ["lugong-p32"]}
+ ],
+ "relations": [
+  {"id": "lugong-r01", "person": "lu-gong", "kind": "弟", "other": "lu-pi", "layer": "本文", "note": "丕が弟。", "evidence": ["lugong-p33"]}
+ ],
+ "notes": [
+  {"id": "lugong-q01", "kind": "考察", "person": "lu-gong", "persons": ["lu-pi", "xu-wu", "zhao-xi"], "title": "弟のために待つ兄", "detail": "弟の名が成るまで仕えないという話は、許荆の祖父の許武が弟のために悪い評判をかぶった話と似る。魯恭の場合は、丕が方正に挙げられた同じ建初の初めに、はじめて郡吏になっている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lugong-e04", "lugong-e05"], "evidence": ["lugong-p34"]}
+ ],
+ "surveys": [
+  {"person": "lu-gong", "topic": "孝廉", "status": "記載なし", "note": "魯恭傳を、弟の丕まで読んだ。太傅の辟と直言。孝廉の記事は無い。"}
+ ]
+}

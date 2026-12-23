@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 51, "juan_common": "21", "biography": "任光傳（子隗）"},
+ "passages": [
+  {"id": "renguang-p01", "layer": "本文", "quote": "任光字伯卿南陽宛人也少忠厚為鄉里所愛初為鄉嗇夫郡縣吏"},
+  {"id": "renguang-p02", "layer": "本文", "quote": "將殺而奪之㑹光祿勲劉賜適至視光容貌長者乃救全之"},
+  {"id": "renguang-p03", "layer": "本文", "quote": "更始至洛陽以光為信都太守及王郎起郡國皆降之光獨不肯"},
+  {"id": "renguang-p04", "layer": "本文", "quote": "忠令萬脩功曹阮況五官掾郭唐等同心固守廷掾持王郎檄詣府白光光斬之於市以狥百姓發精兵四千人城守"},
+  {"id": "renguang-p05", "layer": "本文", "quote": "聞世祖至大喜吏民皆稱萬歲即時開門"},
+  {"id": "renguang-p06", "layer": "本文", "quote": "光乃多作檄文曰大司馬劉公將城頭子路刁子都兵百萬衆從東方來"},
+  {"id": "renguang-p07", "layer": "本文", "quote": "使騎各持炬火彌滿澤中光炎燭天地"},
+  {"id": "renguang-p08", "layer": "本文", "quote": "是歲更封光阿陵侯食邑萬户五年徵詣京師奉朝請其冬卒"}
+ ],
+ "events": [
+  {"id": "renguang-e01", "person": "ren-guang", "kind": "救済", "office": "鄉嗇夫・安集掾", "layer": "本文", "summary": "字は伯卿、南陽宛の人。鄉嗇夫。冠服が鮮やかで漢兵に殺されかけたが、劉賜が長者と見て救い、安集掾とした。", "participants": [{"role": "救済者", "name": "劉賜", "person": "liu-ci"}], "evidence": ["renguang-p01", "renguang-p02"], "links": [{"to": "renguang-e02", "kind": "経路"}]},
+  {"id": "renguang-e02", "person": "ren-guang", "kind": "事績", "office": "信都太守", "layer": "本文", "summary": "信都太守として、王郎の檄を持って来た廷掾を市に斬り、四千人で城守した。", "participants": [{"role": "同志", "name": "忠", "person": "li-zhong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "同志", "name": "萬脩", "person": "wan-xiu"}, {"role": "殺された者", "name": "廷掾"}], "evidence": ["renguang-p03", "renguang-p04"], "links": [{"to": "renguang-e03", "kind": "作用"}]},
+  {"id": "renguang-e03", "person": "ren-guang", "kind": "帰属", "office": "左大將軍", "layer": "本文", "summary": "追われる光武を門を開いて迎え、吏民は萬歲を称した。賊に入ろうという光武を止め、百万の兵が来ると檄を撒き、夜に火を沢に満たして堂陽を降した。", "participants": [{"role": "迎えられた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["renguang-p05", "renguang-p06", "renguang-p07"], "links": [{"to": "renguang-e04", "kind": "経路"}]},
+  {"id": "renguang-e04", "person": "ren-guang", "kind": "死", "date_original": "五年", "date_reading": {"era": "建武", "year": 5, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "阿陵侯に封じられ、五年に徴されて冬に死んだ。", "evidence": ["renguang-p08"]}
+ ],
+ "surveys": [
+  {"person": "ren-guang", "topic": "孝廉", "status": "記載なし", "note": "任光傳を終わりまで読んだ。鄉嗇夫。孝廉の記事は無い。"}
+ ]
+}

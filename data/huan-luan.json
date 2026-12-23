@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 67, "juan_common": "37", "biography": "桓榮傳（子郁孫焉曾孫鸞𤣥孫典𤣥孫彬）"},
+ "passages": [
+  {"id": "huanluan-p01", "layer": "本文", "quote": "鸞字始春焉弟子也少立操行褞袍糟食不求盈餘以世濁州郡多非其人恥不肯仕"},
+  {"id": "huanluan-p02", "layer": "本文", "quote": "年四十餘時太守向苖有名迹乃舉鸞孝廉"},
+  {"id": "huanluan-p03", "layer": "本文", "quote": "遷為膠東令始到官而苖卒鸞即去職奔喪終三年然後歸淮汝之間髙其義"},
+  {"id": "huanluan-p04", "layer": "本文", "quote": "後為已吾汲二縣令甚有名迹諸公並薦復徴辟拜議郎"},
+  {"id": "huanluan-p05", "layer": "本文", "quote": "上陳五事舉賢才審授用黜佞倖省苑囿息役賦書奏御牾内豎故不省"},
+  {"id": "huanluan-p06", "layer": "本文", "quote": "以病免中平元年年七十七卒于家"},
+  {"id": "huanluan-p07", "layer": "本文", "quote": "始到官而苖卒鸞即去職奔喪終三年"}
+ ],
+ "events": [
+  {"id": "huanluan-e01", "person": "huan-luan", "kind": "行状", "layer": "本文", "summary": "字は始春。粗い袍と糟の食で満ち足り、世が濁り州郡に人がいないとして仕えるのを恥じた。", "evidence": ["huanluan-p01"]},
+  {"id": "huanluan-e02", "person": "huan-luan", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "四十余のとき、名のある太守の向苖が孝廉に挙げた。", "participants": [{"role": "推薦者", "name": "向苖"}], "evidence": ["huanluan-p02"], "links": [{"to": "huanluan-e01", "kind": "応答"}, {"to": "huanluan-e03", "kind": "経路"}]},
+  {"id": "huanluan-e03", "person": "huan-luan", "kind": "任命", "office": "膠東令", "layer": "本文", "summary": "膠東令となったが、着任して苖が死んだので、職を去って喪に奔り、三年を終えて帰った。淮汝の間は義を高しとした。", "participants": [{"role": "弔った者", "name": "苖"}], "evidence": ["huanluan-p03"], "links": [{"to": "huanluan-e04", "kind": "経路"}]},
+  {"id": "huanluan-e04", "person": "huan-luan", "kind": "任命", "office": "已吾令・汲令・議郎", "layer": "本文", "summary": "已吾と汲の二縣の令で名があり、諸公に薦められ、辟されて議郎となった。", "evidence": ["huanluan-p04"], "links": [{"to": "huanluan-e05", "kind": "作用"}]},
+  {"id": "huanluan-e05", "person": "huan-luan", "kind": "上言", "layer": "本文", "summary": "賢才を挙げ、授用を審らかにし、佞倖を退け、苑囿を省き、役賦を息めよと五事を陳べたが、宦官に逆らって顧みられなかった。", "evidence": ["huanluan-p05"]},
+  {"id": "huanluan-e06", "person": "huan-luan", "kind": "死", "date_original": "中平元年", "layer": "本文", "summary": "病で免じ、中平元年に七十七で家で死んだ。", "evidence": ["huanluan-p06"]}
+ ],
+ "notes": [
+  {"id": "huanluan-q01", "kind": "考察", "person": "huan-luan", "persons": ["huan-dian"], "title": "挙げてくれた人のための三年の喪", "detail": "推挙した太守の喪に、着任したばかりの縣令が官を捨てて三年服する。桓典が王吉を葬ったのと同じく、故吏と挙主の結びつきが、官の務めより重く扱われている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["huanluan-e02", "huanluan-e03"], "evidence": ["huanluan-p07"]}
+ ],
+ "surveys": [
+  {"person": "huan-luan", "topic": "孝廉", "status": "記載あり", "note": "桓榮傳の鸞の附を読んだ。「太守向苖有名迹乃舉鸞孝廉」。"}
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 54, "juan_common": "24", "biography": "馬援傳（子廖子防兄子嚴族孫棱）"},
+ "passages": [
+  {"id": "mayan-p01", "layer": "本文", "quote": "嚴字威卿父余"},
+  {"id": "mayan-p02", "layer": "本文", "quote": "好擊劒習騎射後乃白援從平原楊太伯講學專心墳典能通春秋左氏"},
+  {"id": "mayan-p03", "layer": "本文", "quote": "敦俱歸安陵居鉅下三輔稱其義行號曰鉅下二卿"},
+  {"id": "mayan-p04", "layer": "本文", "quote": "明德皇后既立嚴乃閉門自守猶復慮致譏嫌遂更徙北地斷絶賓客"},
+  {"id": "mayan-p05", "layer": "本文", "quote": "顯宗召見嚴進對閑雅意甚異之有詔留仁壽闥與校書郎杜撫班固等雜定建武注記"},
+  {"id": "mayan-p06", "layer": "本文", "quote": "取與自己同則舉為尤異異則中以刑法"},
+  {"id": "mayan-p07", "layer": "本文", "quote": "州郡所舉必得其人若不如言裁以法令"},
+  {"id": "mayan-p08", "layer": "本文", "quote": "帝納其言而免酺等官"},
+  {"id": "mayan-p09", "layer": "本文", "quote": "顯親侯竇固誤先帝出兵西域"},
+  {"id": "mayan-p10", "layer": "本文", "quote": "又竇勲受誅其家不宜親近京師"},
+  {"id": "mayan-p11", "layer": "本文", "quote": "有側聽嚴言者以告竇憲兄弟由是失權貴心"},
+  {"id": "mayan-p12", "layer": "本文", "quote": "時京師訛言賊從東方來"},
+  {"id": "mayan-p13", "layer": "本文", "quote": "嚴察其虛妄獨不為備"},
+  {"id": "mayan-p14", "layer": "本文", "quote": "後卒如言"},
+  {"id": "mayan-p15", "layer": "本文", "quote": "後既為竇氏所忌遂不復在位及帝崩竇太后臨朝嚴乃退居自守訓教子孫永元十年卒於家時年八十二"},
+  {"id": "mayan-p16", "layer": "本文", "quote": "嚴七子唯續融知名"}
+ ],
+ "events": [
+  {"id": "mayan-e01", "person": "ma-yan", "kind": "学業", "layer": "本文", "summary": "字は威卿。孤で剣と騎射を好んだが、楊太伯に学んで春秋左氏に通じ、京師の大人に器とされた。弟の敦とともに「鉅下の二卿」と称された。", "participants": [{"role": "師", "name": "楊太伯"}, {"role": "弟", "name": "敦"}], "evidence": ["mayan-p01", "mayan-p02", "mayan-p03"], "links": [{"to": "mayan-e02", "kind": "作用"}]},
+  {"id": "mayan-e02", "person": "ma-yan", "kind": "召見", "date_original": "永平十五年", "layer": "本文", "summary": "従妹が明徳皇后に立つと門を閉じ、北地へ徙って賓客を断った。のち顯宗に召され、仁壽闥で班固らと建武注記を定めた。", "participants": [{"role": "会った帝", "name": "顯宗", "person": "ming-di"}, {"role": "共同者", "name": "班固", "person": "ban-gu"}, {"role": "共同者", "name": "杜撫", "person": "du-fu"}], "evidence": ["mayan-p04", "mayan-p05"], "links": [{"to": "mayan-e03", "kind": "経路"}]},
+  {"id": "mayan-e03", "person": "ma-yan", "kind": "上言", "category": "尤異", "office": "侍御史中丞", "layer": "本文", "summary": "御史中丞として日食に封事を上り、州郡の挙が虚実を確かめず、己に同じなら尤異、異なれば刑とする、挙は必ずその人を得、違えば法で裁けと言った。帝は三人の刺史を免じた。", "participants": [{"role": "納れた者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "免じられた者", "name": "酺"}], "evidence": ["mayan-p06", "mayan-p07", "mayan-p08"], "links": [{"to": "mayan-e04", "kind": "経路"}]},
+  {"id": "mayan-e04", "person": "ma-yan", "kind": "進言", "office": "陳留太守", "date_original": "二年", "date_reading": {"era": "建初", "year": 2, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "陳留太守になると、竇固の伊吾屯田は無益、竇勲の家は京師に近づけるべきでないと帝に言い、女が皇后の竇氏に恨まれた。", "participants": [{"role": "対象", "name": "竇固", "person": "dou-gu"}, {"role": "怨んだ者", "name": "竇憲", "person": "dou-xian"}], "evidence": ["mayan-p09", "mayan-p10", "mayan-p11"], "links": [{"to": "mayan-e05", "kind": "経路"}, {"to": "mayan-e06", "kind": "作用"}]},
+  {"id": "mayan-e05", "person": "ma-yan", "kind": "治績", "layer": "本文", "summary": "賊が東から来るという訛言に郡々が騒ぐなか、独り虚妄と見て備えなかった。", "evidence": ["mayan-p12", "mayan-p13", "mayan-p14"]},
+  {"id": "mayan-e06", "person": "ma-yan", "kind": "免職", "date_original": "永元十年", "layer": "本文", "summary": "竇氏に忌まれて位に復さず、太后の臨朝で退いて子孫を教えた。永元十年、八十二で死んだ。", "participants": [{"role": "怨んだ者", "name": "竇太后", "person": "dou-taihou"}], "evidence": ["mayan-p15"]}
+ ],
+ "relations": [
+  {"id": "mayan-r01", "person": "ma-yan", "kind": "子", "other": "ma-rong", "layer": "本文", "note": "融が子。", "evidence": ["mayan-p16"]},
+  {"id": "mayan-r02", "person": "ma-yan", "kind": "子", "other": "ma-xu", "layer": "本文", "note": "續が子。", "evidence": ["mayan-p16"]}
+ ],
+ "surveys": [
+  {"person": "ma-yan", "topic": "孝廉", "status": "記載なし", "note": "馬援傳の附の馬嚴の記事を、續まで読んだ。郡の督郵。孝廉の記事は無い。"}
+ ]
+}

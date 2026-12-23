@@ -1,0 +1,28 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 66, "juan_common": "36", "biography": "范升傳"},
+ "passages": [
+  {"id": "fansheng-p01", "layer": "本文", "quote": "范升字辯卿代郡人也少孤依外家居九嵗通論語孝經及長習梁丘易老子敎授後生"},
+  {"id": "fansheng-p02", "layer": "本文", "quote": "二者於公無可以免宜乎天下歸怨於公矣"},
+  {"id": "fansheng-p03", "layer": "本文", "quote": "邑不聽令乘傳使上黨升遂與漢兵㑹因留不還"},
+  {"id": "fansheng-p04", "layer": "本文", "quote": "臣不以時退與恭並立深知羌學又不能逹慙負二老"},
+  {"id": "fansheng-p05", "layer": "本文", "quote": "願推博士以避恭羌帝不許然由是重之"},
+  {"id": "fansheng-p06", "layer": "本文", "quote": "左氏不祖孔子而出於丘明師徒相傳又無其人且非先帝所存無因得立遂與韓歆及太中大夫許淑等互相辯難日中乃罷"},
+  {"id": "fansheng-p07", "layer": "本文", "quote": "謹奏左氏之失凡十四事"},
+  {"id": "fansheng-p08", "layer": "本文", "quote": "後升為出妻所告坐繫得出還鄉里永平中為聊城令坐事免卒於家"},
+  {"id": "fansheng-p09", "layer": "本文", "quote": "京費已行次復髙氏春秋之家又有騶夹如令左氏費氏得置博士髙氏騶夹五經竒異並復求立"}
+ ],
+ "events": [
+  {"id": "fansheng-e01", "person": "fan-sheng", "kind": "学業", "layer": "本文", "summary": "字は辯卿。孤で外家に依り、九歳で論語・孝経に通じ、梁丘易と老子を教えた。", "evidence": ["fansheng-p01"], "links": [{"to": "fansheng-e02", "kind": "経路"}]},
+  {"id": "fansheng-e02", "person": "fan-sheng", "kind": "奏記", "office": "議曹史", "layer": "本文", "summary": "王莽の大司空の王邑に辟され、「天下は湯火にある。公は知って令に從うなら過ちは大きい」と奏記したが用いられず、使いのついでに漢に帰した。", "participants": [{"role": "相手", "name": "邑", "person": "wang-yi-mang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fansheng-p02", "fansheng-p03"], "links": [{"to": "fansheng-e03", "kind": "経路"}]},
+  {"id": "fansheng-e03", "person": "fan-sheng", "kind": "辞退", "office": "議郎・博士", "date_original": "建武二年", "date_reading": {"era": "建武", "year": 2, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "議郎、博士。年長の梁恭と呂羌に譲ると上疏し、許されなかったが重んじられ、大議のたび問われた。", "participants": [{"role": "許さなかった者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "恭"}], "evidence": ["fansheng-p04", "fansheng-p05"], "links": [{"to": "fansheng-e04", "kind": "経路"}]},
+  {"id": "fansheng-e04", "person": "fan-sheng", "kind": "議", "date_original": "四年正月", "date_reading": {"era": "建武", "year": 4, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "費氏易と左氏の博士を立てるという韓歆の議に、雲臺で「左氏は孔子を祖とせず、師弟の伝も無い」と昼まで論じ、左氏の失十四事を奏した。", "participants": [{"role": "相手", "name": "韓歆", "person": "han-xin"}], "evidence": ["fansheng-p06", "fansheng-p07"], "links": [{"to": "fansheng-e05", "kind": "経路"}]},
+  {"id": "fansheng-e05", "person": "fan-sheng", "kind": "免職", "office": "聊城令", "layer": "本文", "summary": "去らせた妻に訴えられて繋がれ、出て帰郷した。永平中に聊城令、事に坐して免じられ、家で死んだ。", "participants": [{"role": "訴えた者", "name": "出妻"}], "evidence": ["fansheng-p08"]}
+ ],
+ "notes": [
+  {"id": "fansheng-q01", "kind": "考察", "person": "fan-sheng", "persons": ["chen-yuan-cw", "jia-kui"], "title": "学問の博士の席", "detail": "升の反対は、一つを立てれば費氏・髙氏・騶夾と次々求めて争うという、学官の席の事情にも及ぶ。陳元との応酬は十余度に及び、左氏は立てられ、李封の死ですぐ廃れた。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["fansheng-e04"], "evidence": ["fansheng-p09"]}
+ ],
+ "surveys": [
+  {"person": "fan-sheng", "topic": "孝廉", "status": "記載なし", "note": "范升傳を終わりまで読んだ。王邑の辟、光武の徴。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 111, "juan_common": "81", "biography": "李業傳"},
+ "passages": [
+  {"id": "liye-p01", "layer": "本文", "quote": "李業字巨游廣漢梓潼人也少有志操介特習魯詩師博士許晃元始中舉明經除為郎"},
+  {"id": "liye-p02", "layer": "本文", "quote": "會王莽居攝業以病去官杜門不應州郡之命"},
+  {"id": "liye-p03", "layer": "本文", "quote": "太守劉咸強召之業乃載病詣門咸怒出教曰"},
+  {"id": "liye-p04", "layer": "本文", "quote": "令詣獄養病欲殺之客有說咸曰趙殺鳴犢孔子臨河而逝未聞求賢而脅以牢獄者也咸乃出之"},
+  {"id": "liye-p05", "layer": "本文", "quote": "因舉方正王莽以業為酒士病不之官遂隱藏山谷絶匿名迹終莽之世"},
+  {"id": "liye-p06", "layer": "本文", "quote": "尹融持毒酒奉詔命以劫業若起則受公侯之位不起賜之以藥"},
+  {"id": "liye-p07", "layer": "本文", "quote": "業乃歎曰危國不入亂國不居"},
+  {"id": "liye-p08", "layer": "本文", "quote": "業曰以丈夫斷之於心久矣何妻子之為遂飲毒而死述"},
+  {"id": "liye-p09", "layer": "本文", "quote": "述聞業死大驚又耻有殺賢之名乃遣使弔祠賻贈百匹業子翬逃辭不受蜀平光武下詔表其閭"},
+  {"id": "liye-p10", "layer": "本文", "quote": "王嘉聞而歎之曰後之哉乃對使者伏劍而死"},
+  {"id": "liye-p11", "layer": "本文", "quote": "皆託青盲以避世難"}
+ ],
+ "events": [
+  {"id": "liye-e01", "person": "li-ye", "kind": "推薦", "category": "明經", "office": "郎", "date_original": "元始中", "layer": "本文", "count_status": "1件", "summary": "字は巨游、廣漢梓潼の人。許晃に魯詩を習い、元始中に明經に挙げられて郎となった。", "participants": [{"role": "師", "name": "許晃"}], "evidence": ["liye-p01"], "links": [{"to": "liye-e02", "kind": "経路"}]},
+  {"id": "liye-e02", "person": "li-ye", "kind": "辞任", "layer": "本文", "summary": "王莽が居攝すると病で官を去り、門を閉じた。", "evidence": ["liye-p02"]},
+  {"id": "liye-e03", "person": "li-ye", "kind": "下獄", "layer": "本文", "summary": "太守の劉咸に強く召され、病を載せて門に至ると、咸は怒って獄で病を養えと言い殺そうとしたが、「賢を求めるのに牢獄で脅すとは聞かない」と説く客がいて出された。", "participants": [{"role": "殺そうとした者", "name": "劉咸"}], "evidence": ["liye-p03", "liye-p04"], "links": [{"to": "liye-e02", "kind": "応答"}, {"to": "liye-e04", "kind": "経路"}]},
+  {"id": "liye-e04", "person": "li-ye", "kind": "推薦", "category": "方正", "layer": "本文", "count_status": "1件", "summary": "咸は方正に挙げ、王莽は酒士としたが、病として行かず、山谷に隠れて莽の世を終えた。", "evidence": ["liye-p05"], "links": [{"to": "liye-e05", "kind": "経路"}]},
+  {"id": "liye-e05", "person": "li-ye", "kind": "死", "layer": "本文", "summary": "公孫述が、起てば公侯、起たねば薬と毒酒で迫った。使いの尹融に「危国に入らず、乱国に居らず。丈夫は心に断じて久しい。妻子が何だ」と答え、毒を飲んで死んだ。", "participants": [{"role": "迫った者", "name": "述"}, {"role": "使い", "name": "尹融"}], "evidence": ["liye-p06", "liye-p07", "liye-p08"]},
+  {"id": "liye-e06", "person": "li-ye", "kind": "顕彰", "layer": "本文", "summary": "述は賢を殺した名を恥じて弔ったが、子の翬は受けなかった。蜀が平らぐと光武が里の門に表した。", "participants": [{"role": "評価者", "name": "光武", "person": "guangwu-di"}, {"role": "子", "name": "翬"}], "evidence": ["liye-p09"], "links": [{"to": "liye-e05", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "liye-q01", "kind": "考察", "person": "li-ye", "persons": ["gongsun-shu"], "title": "蜀の招きを断った人たち", "detail": "この伝には、首を渡した王皓、剣に伏した王嘉、盲を装い妻の不義も子が井戸に落ちるのも黙っていた任永と馮信まで並ぶ。公孫述の側から見れば、名士を得て漢を継ぐ形を整えたかったことが、毒酒という手段に表れている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["liye-e05"], "evidence": ["liye-p10", "liye-p11"]}
+ ],
+ "surveys": [
+  {"person": "li-ye", "topic": "孝廉", "status": "記載なし", "note": "李業傳を、王皓・王嘉・任永・馮信まで読んだ。明經と方正。孝廉の記事は無い。"}
+ ]
+}

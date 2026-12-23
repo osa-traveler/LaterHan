@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "穎容傳"},
+ "passages": [
+  {"id": "yingrong-p01", "layer": "本文", "quote": "穎容字子嚴陳國長平人也博學多通善春秋左氏師事太尉楊賜"},
+  {"id": "yingrong-p02", "layer": "本文", "quote": "郡舉孝亷州辟公車徴皆不就"},
+  {"id": "yingrong-p03", "layer": "本文", "quote": "初平中避亂荆州聚徒千餘人"},
+  {"id": "yingrong-p04", "layer": "本文", "quote": "劉表以為武陵太守不肯起"},
+  {"id": "yingrong-p05", "layer": "本文", "quote": "著春秋左氏條例五萬餘言建安中卒"}
+ ],
+ "events": [
+  {"id": "yingrong-e01", "person": "ying-rong", "kind": "学業", "layer": "本文", "summary": "字は子嚴、陳國長平の人。太尉の楊賜に師事し、左氏春秋に通じた。", "participants": [{"role": "師", "name": "楊賜", "person": "yang-ci"}], "evidence": ["yingrong-p01"]},
+  {"id": "yingrong-e02", "person": "ying-rong", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "郡が孝廉に挙げたが就かなかった。", "evidence": ["yingrong-p02"]},
+  {"id": "yingrong-e03", "person": "ying-rong", "kind": "辞退", "layer": "本文", "summary": "孝廉、州の辟、公車の徴にみな就かなかった。", "evidence": ["yingrong-p02"], "links": [{"to": "yingrong-e02", "kind": "応答"}, {"to": "yingrong-e04", "kind": "経路"}]},
+  {"id": "yingrong-e04", "person": "ying-rong", "kind": "亡命", "date_original": "初平中", "layer": "本文", "summary": "初平中、荆州に乱を避け、千余人を集めて教えた。", "evidence": ["yingrong-p03"]},
+  {"id": "yingrong-e05", "person": "ying-rong", "kind": "辞退", "layer": "本文", "summary": "劉表が武陵太守としたが、起たなかった。", "participants": [{"role": "任じた者", "name": "劉表", "person": "liu-biao"}], "evidence": ["yingrong-p04"], "links": [{"to": "yingrong-e04", "kind": "応答"}]},
+  {"id": "yingrong-e06", "person": "ying-rong", "kind": "著作", "layer": "本文", "summary": "春秋左氏條例五万余言を著し、建安中に死んだ。", "evidence": ["yingrong-p05"]}
+ ],
+ "surveys": [
+  {"person": "ying-rong", "topic": "孝廉", "status": "記載あり", "note": "穎容傳を終わりまで読んだ。「郡舉孝亷州辟公車徴皆不就」。"}
+ ]
+}

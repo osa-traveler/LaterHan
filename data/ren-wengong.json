@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112上", "juan_common": "82上", "biography": "任文公傳"},
+ "passages": [
+  {"id": "renwengong-p01", "layer": "本文", "quote": "任文公巴郡閬中人也父文孫明曉天官風角祕要文公少脩父術"},
+  {"id": "renwengong-p02", "layer": "本文", "quote": "文公遽起白諸從事促去當有逆變來害人者因起駕速驅諸從事未能自發郡果使兵殺之文公獨得免"},
+  {"id": "renwengong-p03", "layer": "本文", "quote": "時大旱白刺史曰五月一日當有大水"},
+  {"id": "renwengong-p04", "layer": "本文", "quote": "刺史笑之日將中天北雲起須臾大雨至餔時湔水涌起十餘丈突壊廬舎所害數千人"},
+  {"id": "renwengong-p05", "layer": "本文", "quote": "文公遂以占術馳名辟司空掾平帝即位稱疾歸家"},
+  {"id": "renwengong-p06", "layer": "本文", "quote": "文公推數知當大亂乃課家人負物百斤環舎趨走日數十時人莫知其故後兵寇並起其逃亡者少能自脱惟文公大小負糧㨗歩悉得完免"},
+  {"id": "renwengong-p07", "layer": "本文", "quote": "公孫述時蜀武擔石折文公曰噫西州智士死我乃當之"},
+  {"id": "renwengong-p08", "layer": "本文", "quote": "後三月果卒故益部為之語曰任文公智無雙"}
+ ],
+ "events": [
+  {"id": "renwengong-e01", "person": "ren-wengong", "kind": "学業", "layer": "本文", "summary": "巴郡閬中の人。天官・風角・秘要に明るい父の文孫の術を修めた。", "participants": [{"role": "父", "name": "文孫"}], "evidence": ["renwengong-p01"]},
+  {"id": "renwengong-e02", "person": "ren-wengong", "kind": "逸話", "layer": "本文", "summary": "州の從事として越巂の動きを探る途中、傳舍で暴風が起こると、害をなす者が来ると言って一人逃れた。残った從事は郡の兵に殺された。", "note": "哀帝の時（前漢）。", "evidence": ["renwengong-p02"], "links": [{"to": "renwengong-e03", "kind": "経路"}]},
+  {"id": "renwengong-e03", "person": "ren-wengong", "kind": "進言", "office": "治中從事", "layer": "本文", "summary": "治中從事のとき、大旱の中で五月一日に大水があると刺史に告げたが笑われた。その日、湔水が十余丈涌き、数千人が死んだと伝わる。", "evidence": ["renwengong-p03", "renwengong-p04"], "links": [{"to": "renwengong-e04", "kind": "作用"}]},
+  {"id": "renwengong-e04", "person": "ren-wengong", "kind": "辟召", "office": "司空掾", "layer": "本文", "count_status": "1件", "summary": "占術で名が馳せ、司空の掾に辟された。平帝が即位すると病と称して帰った。", "evidence": ["renwengong-p05"]},
+  {"id": "renwengong-e05", "person": "ren-wengong", "kind": "逸話", "layer": "本文", "summary": "王莽の簒奪のあと大乱を知り、家人に百斤を負わせて家の周りを日に数十度走らせた。兵乱が起こると、一家は荷を負って逃げおおせた。", "evidence": ["renwengong-p06"]},
+  {"id": "renwengong-e06", "person": "ren-wengong", "kind": "死", "layer": "本文", "summary": "公孫述の時、武擔の石が折れると「西州の智士が死ぬ。私がそれに当たる」と言い、三月後に死んだ。", "participants": [{"role": "時の帝", "name": "公孫述", "person": "gongsun-shu"}], "evidence": ["renwengong-p07", "renwengong-p08"]}
+ ],
+ "surveys": [
+  {"person": "ren-wengong", "topic": "孝廉", "status": "記載なし", "note": "任文公傳を終わりまで読んだ。州郡の辟と司空の辟。孝廉の記事は無い。"}
+ ]
+}

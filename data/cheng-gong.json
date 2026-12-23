@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 57, "juan_common": "27", "biography": "承宫傳"},
+ "passages": [
+  {"id": "chenggong-p01", "layer": "本文", "quote": "承宫字少子琅邪姑幕人也少孤年八歳為人牧豕鄉里徐子盛"},
+  {"id": "chenggong-p02", "layer": "本文", "quote": "因就聽經遂請留門下為諸生拾薪執苦數年勤學不倦經典既眀"},
+  {"id": "chenggong-p03", "layer": "本文", "quote": "肆力耕種禾黍將熟人有認之者宫不與計推之而去由是顯名"},
+  {"id": "chenggong-p04", "layer": "本文", "quote": "車駕臨辟雍召宫拜博士遷左中郎將數納忠言陳政論議切慤朝臣憚其節名播匃奴"},
+  {"id": "chenggong-p05", "layer": "本文", "quote": "臣狀醜不可以示逺宜選有威容者帝乃以大鴻臚魏應代之"},
+  {"id": "chenggong-p06", "layer": "本文", "quote": "十七年拜侍中祭酒建初元年卒肅宗褒歎賜以冡地妻上書乞歸葬鄉里"}
+ ],
+ "events": [
+  {"id": "chenggong-e01", "person": "cheng-gong", "kind": "学業", "layer": "本文", "summary": "字は少子。八歳で孤となり豚を飼い、徐子盛の講義を通りがかりに聴いて楽しみ、門下に留まって薪を拾い、数年で経に明るくなった。", "participants": [{"role": "師", "name": "徐子盛"}], "evidence": ["chenggong-p01", "chenggong-p02"], "links": [{"to": "chenggong-e02", "kind": "経路"}]},
+  {"id": "chenggong-e02", "person": "cheng-gong", "kind": "行状", "layer": "本文", "summary": "蒙陰山で耕し、実った禾黍を自分のものと言う人に、争わず譲って去った。", "evidence": ["chenggong-p03"], "links": [{"to": "chenggong-e03", "kind": "経路"}]},
+  {"id": "chenggong-e03", "person": "cheng-gong", "kind": "任命", "office": "博士・左中郎將", "date_original": "永平中", "layer": "本文", "summary": "永平中に徴され、辟雍で博士、左中郎將。忠言し論議は切で、名は匈奴に及んだ。", "evidence": ["chenggong-p04"], "links": [{"to": "chenggong-e04", "kind": "作用"}]},
+  {"id": "chenggong-e04", "person": "cheng-gong", "kind": "辞退", "layer": "本文", "summary": "会いたいと言う単于の使いに「夷狄は名に眩むだけ。臣は醜く、遠くに示せません。威容のある者を」と答え、魏應が代わった。", "participants": [{"role": "相手", "name": "魏應", "person": "wei-ying"}, {"role": "時の帝", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["chenggong-p05"], "links": [{"to": "chenggong-e05", "kind": "経路"}]},
+  {"id": "chenggong-e05", "person": "cheng-gong", "kind": "死", "office": "侍中祭酒", "date_original": "建初元年", "date_reading": {"era": "建初", "year": 1, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "侍中祭酒。建初元年に死に、妻が郷里への帰葬を願って許された。", "participants": [{"role": "相手", "name": "肅宗", "person": "zhang-di"}], "evidence": ["chenggong-p06"]}
+ ],
+ "surveys": [
+  {"person": "cheng-gong", "topic": "孝廉", "status": "記載なし", "note": "承宫傳を終わりまで読んだ。公車の徴。孝廉の記事は無い。"}
+ ]
+}

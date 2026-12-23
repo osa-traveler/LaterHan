@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "牟長傳"},
+ "passages": [
+  {"id": "mouchang-p01", "layer": "本文", "quote": "牟長字君高樂安臨濟人也其先封牟春秋之末國滅因氏焉長少習歐陽尚書不仕王莽世"},
+  {"id": "mouchang-p02", "layer": "本文", "quote": "建武二年大司空𢎞特辟拜博士"},
+  {"id": "mouchang-p03", "layer": "本文", "quote": "稍遷河内太守坐墾田不實免"},
+  {"id": "mouchang-p04", "layer": "本文", "quote": "諸生講學者常有千餘人著録前後萬人著尚書章句皆本之歐陽氏俗號為牟氏章句"},
+  {"id": "mouchang-p05", "layer": "本文", "quote": "復徴為中散大夫賜告一嵗卒於家子紆又以隠居教授門生千人肅宗聞而徴之欲以為博士道物故"}
+ ],
+ "events": [
+  {"id": "mouchang-e01", "person": "mou-chang", "kind": "学業", "layer": "本文", "summary": "字は君高、樂安臨濟の人。先祖は春秋の牟國。歐陽尚書を習い、王莽に仕えなかった。", "evidence": ["mouchang-p01"]},
+  {"id": "mouchang-e02", "person": "mou-chang", "kind": "辟召", "office": "博士", "date_original": "建武二年", "layer": "本文", "count_status": "1件", "summary": "建武二年、大司空の宋弘が特に辟し、博士となった。", "participants": [{"role": "辟した者", "name": "𢎞", "person": "song-hong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mouchang-p02"], "links": [{"to": "mouchang-e03", "kind": "経路"}]},
+  {"id": "mouchang-e03", "person": "mou-chang", "kind": "免職", "office": "河内太守", "layer": "本文", "summary": "河内太守に遷り、墾田の不実に坐して免じた。", "evidence": ["mouchang-p03"]},
+  {"id": "mouchang-e04", "person": "mou-chang", "kind": "門徒", "layer": "本文", "summary": "博士と河内のころ、学ぶ者は常に千余人、著録は前後一万人。牟氏章句を著した。", "evidence": ["mouchang-p04"]},
+  {"id": "mouchang-e05", "person": "mou-chang", "kind": "死", "layer": "本文", "summary": "中散大夫に徴され、一年の休みを賜って家で死んだ。子の紆は門生千人で、肅宗が博士にしようと徴したが道で死んだ。", "participants": [{"role": "子", "name": "紆"}], "evidence": ["mouchang-p05"]}
+ ],
+ "surveys": [
+  {"person": "mou-chang", "topic": "孝廉", "status": "記載なし", "note": "牟長傳を、子の紆まで読んだ。大司空の辟。孝廉の記事は無い。"}
+ ]
+}

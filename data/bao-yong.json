@@ -1,0 +1,42 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 59, "juan_common": "29", "biography": "鮑永傳　（子昱）"},
+ "passages": [
+  {"id": "baoyong-p01", "layer": "本文", "quote": "鮑永字君長上黨屯留人也父宣哀帝時任司𨽻校尉爲王莽所殺"},
+  {"id": "baoyong-p02", "layer": "本文", "quote": "太守茍諫擁護召以爲吏常置府中"},
+  {"id": "baoyong-p03", "layer": "本文", "quote": "君長幾事不密禍倚人門"},
+  {"id": "baoyong-p04", "layer": "本文", "quote": "事後母至孝妻嘗於母前叱狗而永郎去之"},
+  {"id": "baoyong-p05", "layer": "本文", "quote": "興遂駕徃永乃拔佩刀截馬當匈乃止後數日莽詔書果下捕矯稱者永由是知名舉秀才不應"},
+  {"id": "baoyong-p06", "layer": "本文", "quote": "更始二年徵再遷尚書僕射行大將軍事持節將兵安集河東并州朔部"},
+  {"id": "baoyong-p07", "layer": "本文", "quote": "因擊青犢大破之更始封爲中陽侯"},
+  {"id": "baoyong-p08", "layer": "本文", "quote": "臣事更始不能令全誠慙以其衆幸富貴故悉罷之帝曰卿言大而意不悅"},
+  {"id": "baoyong-p09", "layer": "本文", "quote": "於是開城而降帝大喜賜永洛陽商里宅固辭不受"},
+  {"id": "baoyong-p10", "layer": "本文", "quote": "彭豐虞休皮常等各千餘人稱將軍不肯下頃之孔子闕里無故荆棘自除從講堂至於里門"},
+  {"id": "baoyong-p11", "layer": "本文", "quote": "乃㑹人衆修鄉射之禮請豐等共㑹觀視欲因此禽之"},
+  {"id": "baoyong-p12", "layer": "本文", "quote": "手格殺豐等禽破黨與帝嘉其略"},
+  {"id": "baoyong-p13", "layer": "本文", "quote": "帝叔父趙王良尊戚貴重永以事劾良大不敬由是朝廷肅然莫不戒懼"},
+  {"id": "baoyong-p14", "layer": "本文", "quote": "恢亦抗直不避彊禦帝常曰貴戚且宜歛手以避二鮑"},
+  {"id": "baoyong-p15", "layer": "本文", "quote": "始墓引車入陌從事諫止之永曰親北靣事人寜有過墓不拜雖以獲罪司𨽻所不避也遂下拜哭盡哀而去西至扶風椎牛上茍諫"},
+  {"id": "baoyong-p16", "layer": "本文", "quote": "湛對曰仁者行之宗忠者義之主也仁不遺舊忠不忘君行之髙者也帝意乃釋"},
+  {"id": "baoyong-p17", "layer": "本文", "quote": "後大司徒韓歆坐事永固請之不得以此忤帝意出爲東海相"},
+  {"id": "baoyong-p18", "layer": "本文", "quote": "詔書迎拜爲兗州牧便道之官視事三年病卒"},
+  {"id": "baoyong-p19", "layer": "本文", "quote": "昱字文泉少傳父學"}
+ ],
+ "events": [
+  {"id": "baoyong-e01", "person": "bao-yong", "kind": "危難", "layer": "本文", "summary": "字は君長。父の宣は王莽に殺され、子孫も狙われたが、太守の苟諫が吏として府中に置いて守った。諫は「禍は人の門に倚る」と戒めた。", "participants": [{"role": "庇護者", "name": "茍諫"}, {"role": "相手", "name": "王莽", "person": "wang-mang"}], "evidence": ["baoyong-p01", "baoyong-p02", "baoyong-p03"], "links": [{"to": "baoyong-e03", "kind": "経路"}]},
+  {"id": "baoyong-e02", "person": "bao-yong", "kind": "行状", "layer": "本文", "summary": "継母に至孝で、母の前で犬を叱った妻を去らせた。", "evidence": ["baoyong-p04"]},
+  {"id": "baoyong-e03", "person": "bao-yong", "kind": "進言", "category": "秀才", "office": "功曹", "layer": "本文", "summary": "侍中と偽る者に会おうとする太守の趙興の馬の胸帯を佩刀で断って止め、果たして偽者で、名を知られた。秀才には応じなかった。", "participants": [{"role": "諫められた者", "name": "興"}], "evidence": ["baoyong-p05"], "links": [{"to": "baoyong-e04", "kind": "経路"}]},
+  {"id": "baoyong-e04", "person": "bao-yong", "kind": "任命", "office": "尚書僕射行大將軍事", "date_original": "更始二年", "layer": "本文", "summary": "更始の尚書僕射・行大將軍事として河東・并州を安集し、青犢を破って中陽侯。車服は敝れて素だった。", "participants": [{"role": "命じた者", "name": "更始", "person": "gengshi-di"}], "evidence": ["baoyong-p06", "baoyong-p07"], "links": [{"to": "baoyong-e05", "kind": "経路"}]},
+  {"id": "baoyong-e05", "person": "bao-yong", "kind": "帰属", "office": "諫議大夫", "layer": "本文", "summary": "更始の死を確かめて喪を発し、兵を罷め、幅巾で光武に会った。「主を全うできず、衆を以て富貴を幸うのを慙じ、罷めました」。帝は意に悦ばなかったが、懐の城を諭し落として喜ばれた。", "participants": [{"role": "会った帝", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["baoyong-p08", "baoyong-p09"], "links": [{"to": "baoyong-e06", "kind": "経路"}]},
+  {"id": "baoyong-e06", "person": "bao-yong", "kind": "戦功", "office": "魯郡太守", "layer": "本文", "summary": "魯郡太守として董憲の将を討った。孔子の闕里の荊棘が自ずと開けたのを見て鄉射の礼を行い、圖ろうとする彭豐らを手ずから殺した。", "participants": [{"role": "殺された者", "name": "彭豐"}], "evidence": ["baoyong-p10", "baoyong-p11", "baoyong-p12"], "links": [{"to": "baoyong-e07", "kind": "経路"}]},
+  {"id": "baoyong-e07", "person": "bao-yong", "kind": "弾劾", "office": "揚州牧・司𨽻校尉", "date_original": "建武十一年", "date_reading": {"era": "建武", "year": 11, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "司隷校尉として帝の叔父の趙王良を大不敬と劾し、朝廷は肅然とした。鮑恢を都官從事とし、帝は「貴戚は手を斂めて二鮑を避けよ」と言った。", "participants": [{"role": "弾劾された者", "name": "良", "person": "liu-liang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "配下", "name": "恢", "person": "bao-hui", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "評価者", "name": "帝"}], "evidence": ["baoyong-p13", "baoyong-p14"]},
+  {"id": "baoyong-e08", "person": "bao-yong", "kind": "行状", "layer": "本文", "summary": "巡察の道で更始の墓に会い「北面して仕えた人の墓を拝せずに過ぎようか。罪を獲ても避けない」と哭いて去り、苟諫の冢に牛を供えた。張湛が「忠は君を忘れない」と答え、帝の意は解けた。", "participants": [{"role": "哀を挙げた者", "name": "始", "person": "gengshi-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "湛", "person": "zhang-zhan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["baoyong-p15", "baoyong-p16"], "links": [{"to": "baoyong-e05", "kind": "応答"}, {"to": "baoyong-e09", "kind": "経路"}]},
+  {"id": "baoyong-e09", "person": "bao-yong", "kind": "死", "office": "東海相・兗州牧", "layer": "本文", "summary": "韓歆のために固く請うて帝の意に忤い、東海相に出された。度田の件で徴されたが、途中で兗州牧に任じられ、三年で死んだ。", "participants": [{"role": "救おうとした相手", "name": "韓歆", "person": "han-xin"}], "evidence": ["baoyong-p17", "baoyong-p18"]}
+ ],
+ "relations": [
+  {"id": "baoyong-r01", "person": "bao-yong", "kind": "子", "other": "bao-yu", "layer": "本文", "note": "子の昱。", "evidence": ["baoyong-p19"]}
+ ],
+ "surveys": [
+  {"person": "bao-yong", "topic": "孝廉", "status": "記載なし", "note": "鮑永傳を、論まで読んだ。挙げられた科目は秀才（応じず）。孝廉の記事は無い。"}
+ ]
+}

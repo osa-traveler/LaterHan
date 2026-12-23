@@ -1,0 +1,10 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 84, "juan_common": "54", "biography": "楊震傳（子秉孫賜曽孫彪𤣥孫脩）"},
+ "passages": [
+  {"id": "yangxiu-p02", "layer": "本文", "quote": "操於是出教唯曰雞肋而已外曹莫能曉修獨曰夫雞肋食之則無所得弃之則如可惜公歸計决矣乃令外白稍嚴操於此廻師"}
+ ],
+ "events": [
+  {"id": "yangxiu-e02", "person": "yang-xiu", "kind": "逸話", "layer": "本文", "summary": "漢中で進退に迷う操の教が「雞肋」とだけ出ると、独り「食うに得るところ無く、棄てるに惜しい。帰ると決めたのだ」と支度をさせ、操は軍を返した。", "participants": [{"role": "相手", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yangxiu-p02"]}
+ ]
+}

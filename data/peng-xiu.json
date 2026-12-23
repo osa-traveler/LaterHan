@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 111, "juan_common": "81", "biography": "彭脩傳"},
+ "passages": [
+  {"id": "pengxiu-p01", "layer": "本文", "quote": "彭脩字子陽會稽毘陵人也年十五時父為郡吏得休與脩俱歸道為盜所劫脩困迫乃拔佩刀前持盜帥曰父辱子死卿不顧死邪盜相謂曰此童子義士也不宜逼之遂辭謝而去"},
+  {"id": "pengxiu-p02", "layer": "本文", "quote": "主簿鍾離意争諫甚切鼂怒"},
+  {"id": "pengxiu-p03", "layer": "本文", "quote": "脩排閣直入拜於庭"},
+  {"id": "pengxiu-p04", "layer": "本文", "quote": "自非賢君焉得忠臣今慶明府為賢君主簿為忠臣鼂遂原意罰貰獄吏罪"},
+  {"id": "pengxiu-p05", "layer": "本文", "quote": "後州辟從事時賊張子林等數百人作亂郡言州請脩守吳令脩與太守俱出討賊賊望見車馬競交射之飛矢雨集脩障扞太守而為流矢所中死太守得全"},
+  {"id": "pengxiu-p06", "layer": "本文", "quote": "賊素聞其恩信即殺弩中脩者餘悉皆降散言曰自為彭君故降不為太守服也"}
+ ],
+ "events": [
+  {"id": "pengxiu-e01", "person": "peng-xiu", "kind": "危難", "layer": "本文", "summary": "字は子陽、會稽毘陵の人。十五のとき父と帰る道で盗に遇い、刀を抜いて帥に迫り「父が辱められれば子は死ぬ。卿は死を顧みないのか」と言った。盗は「義士だ」と謝して去った。", "evidence": ["pengxiu-p01"]},
+  {"id": "pengxiu-e02", "person": "peng-xiu", "kind": "進言", "office": "功曹", "layer": "本文", "summary": "郡の功曹のとき、太守の事を行う宰鼂が、獄吏を殺すのに反対した主簿の鍾離意を縛らせた。脩は門を押して入り「賢君でなければ忠臣は得られない。明府は賢君、主簿は忠臣」と言い、二人とも許された。", "participants": [{"role": "救われた者", "name": "鍾離意", "person": "zhongli-yi"}, {"role": "説かれた者", "name": "鼂"}], "evidence": ["pengxiu-p02", "pengxiu-p03", "pengxiu-p04"], "links": [{"to": "pengxiu-e03", "kind": "経路"}]},
+  {"id": "pengxiu-e03", "person": "peng-xiu", "kind": "死", "office": "從事・守吳令", "layer": "本文", "summary": "州の從事のとき、張子林の乱に吳令を守り、太守をかばって流れ矢で死んだ。", "participants": [{"role": "敵", "name": "張子林"}], "evidence": ["pengxiu-p05"], "links": [{"to": "pengxiu-e04", "kind": "作用"}]},
+  {"id": "pengxiu-e04", "person": "peng-xiu", "kind": "評価", "layer": "本文", "summary": "賊は彼の恩信を知っていたので、当てた者を殺し、残りは降って「彭君のために降る。太守に服するのではない」と言った。", "evidence": ["pengxiu-p06"]}
+ ],
+ "surveys": [
+  {"person": "peng-xiu", "topic": "孝廉", "status": "記載なし", "note": "彭脩傳を終わりまで読んだ。郡の功曹、州の從事。孝廉の記事は無い。"}
+ ]
+}

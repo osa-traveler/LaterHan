@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 114, "juan_common": "84", "biography": "姜詩妻"},
+ "passages": [
+  {"id": "jiangshiqi-p01", "layer": "本文", "quote": "廣漢姜詩妻者同郡龐盛之女也詩事母至孝妻奉順尤篤"},
+  {"id": "jiangshiqi-p02", "layer": "本文", "quote": "母好飲江水水去舍六七里妻嘗泝流而汲後値風不時得還母渴詩責而遣之妻乃寄止鄰舍晝夜紡績市珍羞使鄰母以意自遺其姑如是者久之姑怪問鄰母鄰母具對姑感慚呼還恩養愈謹"},
+  {"id": "jiangshiqi-p03", "layer": "本文", "quote": "其子後因遠汲溺死妻恐姑哀傷不敢言而託以行學不在"},
+  {"id": "jiangshiqi-p04", "layer": "本文", "quote": "舍側忽有涌泉味如江水每旦輒出雙鯉魚"},
+  {"id": "jiangshiqi-p05", "layer": "本文", "quote": "赤眉散賊經詩里弛兵而過曰驚大孝必觸鬼神"},
+  {"id": "jiangshiqi-p06", "layer": "本文", "quote": "永平三年察孝廉顯宗詔曰大孝入朝凡諸舉者一聽平之由是皆拜郎中詩尋除江陽令卒于官所居治鄉人為立祀"},
+  {"id": "jiangshiqi-p07", "layer": "本文", "quote": "廣漢姜詩妻者同郡龐盛之女也詩事母至孝"}
+ ],
+ "events": [
+  {"id": "jiangshiqi-e01", "person": "jiang-shi-qi", "kind": "出自", "layer": "本文", "summary": "同じ郡の龐盛の女。母（姑）に孝な詩に嫁ぎ、さらに篤く仕えた。", "participants": [{"role": "夫", "name": "詩", "person": "jiang-shi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "父", "name": "龐盛"}], "evidence": ["jiangshiqi-p01"]},
+  {"id": "jiangshiqi-e02", "person": "jiang-shi-qi", "kind": "境遇", "layer": "本文", "summary": "姑の好む江の水を六七里先まで汲みに行き、風で遅れた日に詩に追い出された。隣に寄って昼夜紡ぎ、珍味を隣の母の名で贈り続け、知った姑が慙じて呼び戻した。", "evidence": ["jiangshiqi-p02"], "links": [{"to": "jiangshiqi-e03", "kind": "経路"}]},
+  {"id": "jiangshiqi-e03", "person": "jiang-shi-qi", "kind": "家族の被害", "layer": "本文", "summary": "子が遠くへ水を汲みに行って溺れ死んだが、姑の哀しみを恐れ、学びに出ていると言った。", "participants": [{"role": "殺された子", "name": "子"}], "evidence": ["jiangshiqi-p03"]},
+  {"id": "jiangshiqi-e04", "person": "jiang-shi-qi", "kind": "逸話", "layer": "本文", "summary": "姑の嗜む魚の鱠のために力仕事をした。家の傍に江の水の味の泉が湧き、毎朝二匹の鯉が出たと伝わる。赤眉も「大孝を驚かせば鬼神に触れる」と兵を弛めて過ぎた。", "evidence": ["jiangshiqi-p04", "jiangshiqi-p05"]},
+  {"id": "jiangshiqi-e05", "person": "jiang-shi", "kind": "推薦", "category": "孝廉", "date_original": "永平三年", "layer": "本文", "count_status": "1件", "summary": "夫の詩は、永平三年に孝廉に察された。顯宗は「大孝が朝に入る」と詔した。", "participants": [{"role": "評価者", "name": "顯宗", "person": "ming-di"}], "evidence": ["jiangshiqi-p06"], "links": [{"to": "jiangshiqi-e06", "kind": "経路"}]},
+  {"id": "jiangshiqi-e06", "person": "jiang-shi", "kind": "任命", "office": "郎中・江陽令", "layer": "本文", "summary": "同じ年に挙げられた者はみな郎中となった。詩はやがて江陽令に除され、在官で死に、治所の人が祀を立てた。", "evidence": ["jiangshiqi-p06"]}
+ ],
+ "relations": [
+  {"id": "jiangshiqi-r01", "person": "jiang-shi-qi", "kind": "夫", "other": "jiang-shi", "layer": "本文", "note": "詩が夫。", "evidence": ["jiangshiqi-p07"]}
+ ],
+ "surveys": [
+  {"person": "jiang-shi-qi", "topic": "孝廉", "status": "該当なし", "note": "姜詩妻の伝を終わりまで読んだ。官の推薦の外にいる人。夫の詩は「永平三年察孝廉」。"}
+ ]
+}

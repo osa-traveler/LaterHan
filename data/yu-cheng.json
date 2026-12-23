@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 98, "juan_common": "68", "biography": "郭太𫝊"},
+ "passages": [
+  {"id": "yucheng-p01", "layer": "本文", "quote": "庾乗字世遊頴川鄢陵人也少給事縣庭為門士林宗見而拔之勸遊學宫"},
+  {"id": "yucheng-p02", "layer": "本文", "quote": "遂為諸生傭後能講論自以卑第毎處下坐諸生博士皆就讎問由是學中以下坐為貴徴辟並不起號曰徴君"}
+ ],
+ "events": [
+  {"id": "yucheng-e01", "person": "yu-cheng", "kind": "発見", "office": "門士", "layer": "本文", "summary": "字は世遊。県庭の門士だったのを林宗が見て抜き、学宮に遊ばせた。", "participants": [{"role": "発見者", "name": "林宗", "person": "guo-linzong"}], "evidence": ["yucheng-p01"], "links": [{"to": "yucheng-e02", "kind": "経路"}]},
+  {"id": "yucheng-e02", "person": "yu-cheng", "kind": "行状", "layer": "本文", "summary": "諸生の傭いをしながら講論できるまでになり、身分を卑しいとして下坐にいた。諸生も博士も就いて問い、学中は下坐を貴ぶようになった。徴辟に起たず「徴君」と号された。", "evidence": ["yucheng-p02"]}
+ ],
+ "surveys": [
+  {"person": "yu-cheng", "topic": "孝廉", "status": "記載なし", "note": "郭太傳の附の庾乘の記事を終わりまで読んだ。徴辟に起たず。孝廉の記事は無い。"}
+ ]
+}

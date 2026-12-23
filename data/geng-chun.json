@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 51, "juan_common": "21", "biography": "耿純傳"},
+ "passages": [
+  {"id": "gengchun-p01", "layer": "本文", "quote": "耿純字伯山鉅鹿宋子人也"},
+  {"id": "gengchun-p02", "layer": "本文", "quote": "寵祿暴興此智者之所忌也兢兢自危猶懼不終"},
+  {"id": "gengchun-p03", "layer": "本文", "quote": "軼竒之且以其鉅鹿大姓廼承制拜為騎都尉"},
+  {"id": "gengchun-p04", "layer": "本文", "quote": "率宗族賓客二千餘人老病者皆載木自隨"},
+  {"id": "gengchun-p05", "layer": "本文", "quote": "純恐宗家懷異心廼使訢宿歸燒其廬舍"},
+  {"id": "gengchun-p06", "layer": "本文", "quote": "故燔燒屋室絶其反顧之望世祖歎息"},
+  {"id": "gengchun-p07", "layer": "本文", "quote": "賊忽夜攻純雨射營中士多死傷純勒部曲堅守不動選敢死二千人俱持彊弩各傅三矢使銜枚間行繞出賊後"},
+  {"id": "gengchun-p08", "layer": "本文", "quote": "時眞定王劉揚復造作讖記"},
+  {"id": "gengchun-p09", "layer": "本文", "quote": "因延請其兄弟皆入廼閉閤悉誅之因勒兵而出眞定震怖無敢動者"},
+  {"id": "gengchun-p10", "layer": "本文", "quote": "願試治一郡盡力自効帝笑曰卿既治武復欲脩文邪廼拜純為東郡太守"},
+  {"id": "gengchun-p11", "layer": "本文", "quote": "百姓老小數千隨車駕涕泣云願復得耿君"},
+  {"id": "gengchun-p12", "layer": "本文", "quote": "東郡聞純入界盜賊九千餘人皆詣純降大兵不戰而還璽書復以為東郡太守"}
+ ],
+ "events": [
+  {"id": "gengchun-e01", "person": "geng-chun", "kind": "進言", "office": "納言士・騎都尉", "layer": "本文", "summary": "字は伯山、鉅鹿宋子の人。更始の李軼に「寵禄がにわかに興るのは智者の忌むところ」と説き、奇とされて騎都尉となった。", "participants": [{"role": "説かれた者", "name": "軼", "person": "li-yi-wy", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gengchun-p01", "gengchun-p02", "gengchun-p03"], "links": [{"to": "gengchun-e02", "kind": "作用"}]},
+  {"id": "gengchun-e02", "person": "geng-chun", "kind": "帰属", "office": "前將軍", "layer": "本文", "summary": "從兄弟と宗族賓客二千余人で光武に従い、老いて病む者は棺の木を載せて来た。二心の出るのを恐れて家を焼かせ「反顧の望みを絶つためです」と答えた。", "participants": [{"role": "問うた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["gengchun-p04", "gengchun-p05", "gengchun-p06"], "links": [{"to": "gengchun-e03", "kind": "経路"}]},
+  {"id": "gengchun-e03", "person": "geng-chun", "kind": "戦功", "layer": "本文", "summary": "射犬の夜襲に動かず守り、二千人に弩を持たせて賊の後ろへ回して破った。", "evidence": ["gengchun-p07"], "links": [{"to": "gengchun-e04", "kind": "経路"}]},
+  {"id": "gengchun-e04", "person": "geng-chun", "kind": "誅", "date_original": "建武二年春", "layer": "本文", "summary": "讖記を作った真定王の劉揚に、使者は先に行けないと伝舎へ来させ、兄弟をみな請じ入れて閣を閉じ、ことごとく誅した。", "participants": [{"role": "誅された者", "name": "揚"}], "evidence": ["gengchun-p08", "gengchun-p09"], "links": [{"to": "gengchun-e05", "kind": "経路"}]},
+  {"id": "gengchun-e05", "person": "geng-chun", "kind": "任命", "office": "東郡太守", "layer": "本文", "summary": "一郡を治めて力を尽くしたいと願い「武を治めて、また文を修めたいのか」と笑われて東郡太守となった。四年で免じた。", "participants": [{"role": "命じた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gengchun-p10"], "links": [{"to": "gengchun-e06", "kind": "作用"}]},
+  {"id": "gengchun-e06", "person": "geng-chun", "kind": "評価", "date_original": "八年", "date_reading": {"era": "建武", "year": 8, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "のち東郡を過ぎると、老小数千が車駕に随い「また耿君を得たい」と泣いた。八年、再び界に入ると盗賊九千余人がみな詣でて降り、太守に復した。", "evidence": ["gengchun-p11", "gengchun-p12"]}
+ ],
+ "surveys": [
+  {"person": "geng-chun", "topic": "孝廉", "status": "記載なし", "note": "耿純傳を終わりまで読んだ。父の縁で納言士。孝廉の記事は無い。"}
+ ]
+}

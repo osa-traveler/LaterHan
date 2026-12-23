@@ -33,8 +33,8 @@
   {"id": "htu-e08", "person": "hua-tuo", "kind": "逸話", "layer": "本文", "summary": "怒れば治る郡守から貨を受けて治さず、罵る書を残して去った。守は怒って黒い血を数升吐き、癒えた。", "evidence": ["htu-p08", "htu-p09"]},
   {"id": "htu-e09", "person": "hua-tuo", "kind": "逸話", "layer": "本文", "summary": "陳登の胃の虫を吐かせ、「三年後にまた発る」と言った。その時に佗は居らず、登は死んだ。", "participants": [{"role": "相手", "name": "陳登", "person": "chen-deng"}], "evidence": ["htu-p10", "htu-p11"]},
   {"id": "htu-e10", "person": "hua-tuo", "kind": "召見", "layer": "本文", "summary": "曹操に召されて左右にあり、頭風を針でたちまち治した。", "participants": [{"role": "召した者", "name": "曹操", "person": "cao-cao"}], "evidence": ["htu-p12"]},
-  {"id": "htu-e11", "person": "hua-tuo", "kind": "謝絶", "layer": "本文", "summary": "医を業と見られるのを恥じ、家を思って、方を取りに還り、妻の病に託して戻らなかった。", "evidence": ["htu-p13"], "links": [{"to": "htu-e10", "kind": "応答"}]},
-  {"id": "htu-e12", "person": "hua-tuo", "kind": "死", "layer": "本文", "summary": "操は人をやって妻の詐病を知り、獄に下した。荀彧が「人命の懸かるところ」と救おうとしたが、殺した。獄の吏に「人を活かせる」と一巻の書を渡そうとし、吏が畏れて受けず、焼いた。", "participants": [{"role": "殺した者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "救済者", "name": "荀彧", "person": "xun-yu"}], "evidence": ["htu-p14", "htu-p15"], "links": [{"to": "htu-e11", "kind": "作用"}]},
+  {"id": "htu-e11", "person": "hua-tuo", "kind": "謝絶", "layer": "本文", "summary": "医を業と見られるのを恥じ、家を思って、方を取りに還り、妻の病に託して戻らなかった。", "evidence": ["htu-p13"], "links": [{"to": "htu-e10", "kind": "応答"}, {"to": "htu-e12", "kind": "作用"}]},
+  {"id": "htu-e12", "person": "hua-tuo", "kind": "死", "layer": "本文", "summary": "操は人をやって妻の詐病を知り、獄に下した。荀彧が「人命の懸かるところ」と救おうとしたが、殺した。獄の吏に「人を活かせる」と一巻の書を渡そうとし、吏が畏れて受けず、焼いた。", "participants": [{"role": "殺した者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "救済者", "name": "荀彧", "person": "xun-yu"}], "evidence": ["htu-p14", "htu-p15"]},
   {"id": "htu-e13", "person": "hua-tuo", "kind": "教授", "layer": "本文", "summary": "吳普に「戸樞は朽ちず」と、虎・鹿・熊・猿・鳥の五禽の戲を教えた。普は九十余で、耳目も歯も確かだった。", "participants": [{"role": "弟子", "name": "吳普", "person": "wu-pu"}, {"role": "弟子", "name": "樊阿", "person": "fan-a"}], "evidence": ["htu-p16", "htu-p17", "htu-p18"]}
  ],
  "relations": [

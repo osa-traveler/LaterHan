@@ -18,8 +18,8 @@
  ],
  "events": [
   {"id": "kfn-e01", "person": "kong-fen", "kind": "出自", "layer": "本文", "summary": "字は君魚、扶風茂陵の人。劉歆に左氏春秋を学び、歆は「私が君魚から道を受けた」と言った。", "evidence": ["kfn-p01", "kfn-p02"]},
-  {"id": "kfn-e02", "person": "kong-fen", "kind": "任命", "office": "姑臧長", "layer": "本文", "summary": "河西に避け、竇融に請われて姑臧長を守った。", "evidence": ["kfn-p03"]},
-  {"id": "kfn-e03", "person": "kong-fen", "kind": "行状", "layer": "本文", "summary": "富んだ市の縣に四年いて財を増やさず、「脂の中にいて自ら潤えない」と笑われた。母には珍味を供し、妻子とは菜を食べた。", "evidence": ["kfn-p04", "kfn-p05"], "links": [{"to": "kfn-e02", "kind": "作用"}]},
+  {"id": "kfn-e02", "person": "kong-fen", "kind": "任命", "office": "姑臧長", "layer": "本文", "summary": "河西に避け、竇融に請われて姑臧長を守った。", "evidence": ["kfn-p03"], "links": [{"to": "kfn-e03", "kind": "作用"}]},
+  {"id": "kfn-e03", "person": "kong-fen", "kind": "行状", "layer": "本文", "summary": "富んだ市の縣に四年いて財を増やさず、「脂の中にいて自ら潤えない」と笑われた。母には珍味を供し、妻子とは菜を食べた。", "evidence": ["kfn-p04", "kfn-p05"]},
   {"id": "kfn-e04", "person": "kong-fen", "kind": "評価", "layer": "本文", "summary": "太守の梁統は属官の礼で遇さず、大門に迎えて母に会わせた。", "participants": [{"role": "評価者", "name": "梁統", "person": "liang-tong"}], "evidence": ["kfn-p06"]},
   {"id": "kfn-e05", "person": "kong-fen", "kind": "謝絶", "layer": "本文", "summary": "京師に徴され、ほかの長官の車が財物で道を埋めるなか一車で発った。吏民と羌胡が千万の牛馬や品を集めて追ったが、受けなかった。", "evidence": ["kfn-p07", "kfn-p08"], "links": [{"to": "kfn-e03", "kind": "応答"}]},
   {"id": "kfn-e06", "person": "kong-fen", "kind": "家族の被害", "office": "武都郡丞", "layer": "本文", "summary": "武都郡丞のとき、賊が妻子を質に取ったが、五十で一人子でも顧みず、氐の人と攻めて討った。妻子は殺された。", "evidence": ["kfn-p09", "kfn-p10", "kfn-p11"]},

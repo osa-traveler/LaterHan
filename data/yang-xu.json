@@ -30,8 +30,8 @@
   {"id": "yxu-e06", "person": "yang-xu", "kind": "任命", "office": "南陽太守", "date_original": "中平三年", "layer": "本文", "summary": "趙慈が南陽太守の秦頡を殺し、續が南陽太守となった。破れた服で童子一人を連れて縣を巡り、令長と民の善悪をすべて知ってから入った。", "participants": [{"role": "前任者", "name": "秦頡", "person": "qin-jie"}, {"role": "討たれる者", "name": "趙慈", "person": "zhao-ci"}], "evidence": ["yxu-p07", "yxu-p08"]},
   {"id": "yxu-e07", "person": "yang-xu", "kind": "戦功", "layer": "本文", "summary": "荆州刺史の王敏と趙慈を撃って斬った。", "participants": [{"role": "殺された者", "name": "慈", "person": "zhao-ci", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yxu-p09"], "links": [{"to": "yxu-e06", "kind": "応答"}]},
   {"id": "yxu-e08", "person": "yang-xu", "kind": "逸話", "layer": "本文", "summary": "府丞の献じた生魚を庭に懸け、また進められると、懸けた魚を出して見せた。", "evidence": ["yxu-p10"]},
-  {"id": "yxu-e09", "person": "yang-xu", "kind": "逸話", "layer": "本文", "summary": "妻が子の祕と来ると、門を閉じて入れなかった。蓄えは布の夜具と破れた肌着、塩と麦が数斛だけで、「これで母を養えるか」と帰した。", "evidence": ["yxu-p11", "yxu-p12"]},
-  {"id": "yxu-e10", "person": "yang-xu", "kind": "謝絶", "layer": "本文", "summary": "靈帝が太尉にしようとしたが、三公は東園の礼銭千万を納める習いだった。單席に坐らせ、綿入れを挙げて「臣の資はこれだけ」と示し、登れなかった。", "evidence": ["yxu-p13", "yxu-p14"], "links": [{"to": "yxu-e09", "kind": "作用"}]},
+  {"id": "yxu-e09", "person": "yang-xu", "kind": "逸話", "layer": "本文", "summary": "妻が子の祕と来ると、門を閉じて入れなかった。蓄えは布の夜具と破れた肌着、塩と麦が数斛だけで、「これで母を養えるか」と帰した。", "evidence": ["yxu-p11", "yxu-p12"], "links": [{"to": "yxu-e10", "kind": "作用"}]},
+  {"id": "yxu-e10", "person": "yang-xu", "kind": "謝絶", "layer": "本文", "summary": "靈帝が太尉にしようとしたが、三公は東園の礼銭千万を納める習いだった。單席に坐らせ、綿入れを挙げて「臣の資はこれだけ」と示し、登れなかった。", "evidence": ["yxu-p13", "yxu-p14"]},
   {"id": "yxu-e11", "person": "yang-xu", "kind": "死", "layer": "本文", "summary": "太常に徴されて行く前に病死した。四十八歳。二千石の賻の百万を受けるなと遺言し、詔でほめられた。", "evidence": ["yxu-p15"]}
  ],
  "notes": [

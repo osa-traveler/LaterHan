@@ -21,12 +21,12 @@
  ],
  "events": [
   {"id": "ryn-e01", "person": "ren-yan", "kind": "学業", "layer": "本文", "summary": "字は長孫、南陽宛の人。十二で太學に名を顯し「任聖童」と呼ばれた。", "evidence": ["ryn-p01"]},
-  {"id": "ryn-e02", "person": "ren-yan", "kind": "任命", "office": "㑹稽都尉", "date_original": "更始元年", "layer": "本文", "summary": "更始元年、十九で㑹稽都尉となり、迎えの官がその若さに驚いた。", "evidence": ["ryn-p02"]},
-  {"id": "ryn-e03", "person": "ren-yan", "kind": "招聘", "layer": "本文", "summary": "乱を避けた董子儀・嚴子陵（嚴光）らを聘して師友の礼で待った。", "participants": [{"role": "招かれた者", "name": "嚴子陵", "person": "yan-guang"}], "evidence": ["ryn-p03"], "links": [{"to": "ryn-e02", "kind": "作用"}]},
+  {"id": "ryn-e02", "person": "ren-yan", "kind": "任命", "office": "㑹稽都尉", "date_original": "更始元年", "layer": "本文", "summary": "更始元年、十九で㑹稽都尉となり、迎えの官がその若さに驚いた。", "evidence": ["ryn-p02"], "links": [{"to": "ryn-e03", "kind": "作用"}]},
+  {"id": "ryn-e03", "person": "ren-yan", "kind": "招聘", "layer": "本文", "summary": "乱を避けた董子儀・嚴子陵（嚴光）らを聘して師友の礼で待った。", "participants": [{"role": "招かれた者", "name": "嚴子陵", "person": "yan-guang"}], "evidence": ["ryn-p03"]},
   {"id": "ryn-e04", "person": "ren-yan", "kind": "人物の推薦", "layer": "本文", "summary": "召し出そうという掾吏に「門を掃くのさえ畏れ多い」と言い、隠者の龍丘萇に礼を尽くした。一年して萇は自ら府門に来た。", "participants": [{"role": "招かれた者", "name": "龍丘萇", "person": "longqiu-chang"}], "evidence": ["ryn-p04", "ryn-p05", "ryn-p06"]},
   {"id": "ryn-e05", "person": "ren-yan", "kind": "治績", "office": "九眞太守", "layer": "本文", "summary": "九眞太守として牛耕の田器を鋳させ、婚姻の礼を教えて二千余人をめあわせた。生まれた子に「任」と名づける者が多かった。", "evidence": ["ryn-p07", "ryn-p08", "ryn-p09"]},
-  {"id": "ryn-e06", "person": "ren-yan", "kind": "問答", "office": "武威太守", "layer": "本文", "summary": "武威太守となるとき、帝に「上官によく仕えよ」と戒められ「忠臣は私せず、上下が雷同するのは陛下の福でない」と詔を断った。帝は「そのとおりだ」と歎じた。", "evidence": ["ryn-p10", "ryn-p11"]},
-  {"id": "ryn-e07", "person": "ren-yan", "kind": "治績", "layer": "本文", "summary": "暴れる大姓の田紺を裁き、河西に水官を置いて溝渠を修め、校官を立てて掾吏の子弟を学ばせた。", "evidence": ["ryn-p12", "ryn-p13", "ryn-p14"], "links": [{"to": "ryn-e06", "kind": "作用"}]},
+  {"id": "ryn-e06", "person": "ren-yan", "kind": "問答", "office": "武威太守", "layer": "本文", "summary": "武威太守となるとき、帝に「上官によく仕えよ」と戒められ「忠臣は私せず、上下が雷同するのは陛下の福でない」と詔を断った。帝は「そのとおりだ」と歎じた。", "evidence": ["ryn-p10", "ryn-p11"], "links": [{"to": "ryn-e07", "kind": "作用"}]},
+  {"id": "ryn-e07", "person": "ren-yan", "kind": "治績", "layer": "本文", "summary": "暴れる大姓の田紺を裁き、河西に水官を置いて溝渠を修め、校官を立てて掾吏の子弟を学ばせた。", "evidence": ["ryn-p12", "ryn-p13", "ryn-p14"]},
   {"id": "ryn-e08", "person": "ren-yan", "kind": "死", "office": "潁川太守・河内太守", "layer": "本文", "summary": "顯宗の時に潁川・河内の太守となり、九年務めて病死した。", "evidence": ["ryn-p15"]}
  ],
  "notes": [

@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 51, "juan_common": "21", "biography": "邳彤傳"},
+ "passages": [
+  {"id": "pitong-p01", "layer": "本文", "quote": "邳彤字偉君信都人也父吉為遼西太守彤初為王莽和成卒正"},
+  {"id": "pitong-p02", "layer": "本文", "quote": "彤舉城降復以為太守"},
+  {"id": "pitong-p03", "layer": "本文", "quote": "唯和成信都堅守不下"},
+  {"id": "pitong-p04", "layer": "本文", "quote": "選精騎二千餘匹緣路迎世祖軍"},
+  {"id": "pitong-p05", "layer": "本文", "quote": "議者多言可因信都兵自送西還長安彤廷對曰議者之言皆非也"},
+  {"id": "pitong-p06", "layer": "本文", "quote": "何者明公既西則邯鄲城民不肯捐父母背城主而千里送公其離散亡逃可必也世祖善其言而止"},
+  {"id": "pitong-p07", "layer": "本文", "quote": "事君者不得顧家"},
+  {"id": "pitong-p08", "layer": "本文", "quote": "公方爭國事彤不得復念私也"},
+  {"id": "pitong-p09", "layer": "本文", "quote": "彤家屬得免"},
+  {"id": "pitong-p10", "layer": "本文", "quote": "建武元年更封靈壽侯行大司空事帝入洛陽拜彤太常月餘日轉少府是年免復為左曹侍中"},
+  {"id": "pitong-p11", "layer": "本文", "quote": "若乃議者欲因二郡之衆建入關之策"},
+  {"id": "pitong-p12", "layer": "本文", "quote": "語曰一言可以興邦斯近之矣"}
+ ],
+ "events": [
+  {"id": "pitong-e01", "person": "pi-tong", "kind": "帰属", "office": "和成卒正・和成太守", "layer": "本文", "summary": "字は偉君、信都の人。王莽の和成卒正で、城を挙げて降り太守となった。王郎に下らず、追われる光武へ二千騎を遣った。", "participants": [{"role": "迎えられた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["pitong-p01", "pitong-p02", "pitong-p03", "pitong-p04"], "links": [{"to": "pitong-e02", "kind": "作用"}]},
+  {"id": "pitong-e02", "person": "pi-tong", "kind": "議", "office": "後大將軍", "layer": "本文", "summary": "信都の兵に送られて長安へ還ろうという議に「議者はみな非だ。公が西すれば、邯鄲の民は父母を捐てて千里を送らない。離散は必ずだ」と反対し、光武は留まった。", "participants": [{"role": "納れた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["pitong-p05", "pitong-p06"], "links": [{"to": "pitong-e03", "kind": "経路"}]},
+  {"id": "pitong-e03", "person": "pi-tong", "kind": "応答", "layer": "本文", "summary": "父・弟・妻子を捕えられ、降らねば滅ぼすと書を書かされると「君に事える者は家を顧みられない。公は国の事を争う。私を念えない」と泣いて答えた。家族は更始の将に救われた。", "evidence": ["pitong-p07", "pitong-p08", "pitong-p09"], "links": [{"to": "pitong-e04", "kind": "経路"}]},
+  {"id": "pitong-e04", "person": "pi-tong", "kind": "任命", "office": "行大司空事・太常・少府・左曹侍中", "date_original": "建武元年", "layer": "本文", "summary": "大司空の事を行い、太常、少府。", "evidence": ["pitong-p10"]}
+ ],
+ "notes": [
+  {"id": "pitong-q01", "kind": "考察", "person": "pi-tong", "persons": ["guangwu-di"], "title": "一言で邦を興す", "detail": "論は、事が成る初めの理は隠れて見えにくいとし、邳彤の廷対を「一言もって邦を興すべし」に近いと書く。河北を捨てていれば、再興は無かった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["pitong-e02"], "evidence": ["pitong-p11", "pitong-p12"]}
+ ],
+ "surveys": [
+  {"person": "pi-tong", "topic": "孝廉", "status": "記載なし", "note": "邳彤傳を終わりまで読んだ。王莽の卒正。孝廉の記事は無い。"}
+ ]
+}

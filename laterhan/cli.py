@@ -485,26 +485,28 @@ def cmd_stats(con, args) -> None:
     main = [e for e in events if e["layer"] == "本文"]
     notes = [e for e in events if e["layer"] == "注"]
     results = {e["id"]: outcome(con, e["id"]) for e in main}
-    persons = sorted({e["person_name"] for e in main})
+    # 同じ名の別人がいるので、番号で数える
+    persons = sorted({(e["person_name"], e["person_id"]) for e in main})
     unsure = [e for e in main if e["count_status"] != "1件"]
 
     print("\n## 推薦（本文）")
     for e in main:
         print("  %s %s：%s → %s（%s）" % (e["id"], e["person_name"], e["summary"], results[e["id"]], e["count_status"]))
     print("\n## 数")
-    print("  推薦を受けた人：%d 人 / 分母 %d 人（%s）" % (len(persons), len(surveyed), "、".join(persons)))
+    print("  推薦を受けた人：%d 人 / 分母 %d 人（%s）" % (len(persons), len(surveyed), "、".join(n for n, _ in persons)))
     # 断った人ばかりの巻などを入れると分母が偏るので、組ごとにも出す
     groups = sorted({s["grp"] or "" for s in surveyed}, reverse=True)
     for g in groups if len(groups) > 1 else []:
-        members = {s["name"] for s in surveyed if (s["grp"] or "") == g}
-        got = [n for n in persons if n in members]
+        members = {s["id"] for s in surveyed if (s["grp"] or "") == g}
+        got = [n for n, i in persons if i in members]
         print("    うち%s：%d 人 / %d 人（%s）" % (g or "そのほか", len(got), len(members), "、".join(got) or "なし"))
     print("  推薦の記録：%d 件（うち回数を決められない記録 %d 件。推薦の回数は「少なくとも %d 回」）"
           % (len(main), len(unsure), len(main)))
     for label in ("就任", "辞退", "不明"):
         who = sorted({e["person_name"] for e in main if results[e["id"]] == label})
         print("  この推薦から%s：%d 人（%s）" % (label if label != "不明" else "の行き先が不明", len(who), "、".join(who) or "なし"))
-    missing = [s["name"] for s in surveyed if s["status"] == "記載あり" and s["name"] not in persons]
+    recommended = {i for _, i in persons}
+    missing = [s["name"] for s in surveyed if s["status"] == "記載あり" and s["id"] not in recommended]
     print("  欠損（記載ありとしたのに推薦の記録が無い）：%d 人%s" % (len(missing), "（%s）" % "、".join(missing) if missing else ""))
 
     print("\n## 注が引く別の伝え（数に入れない）")

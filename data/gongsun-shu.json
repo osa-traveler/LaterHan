@@ -1,0 +1,45 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 43, "juan_common": "13", "biography": "公孫述傳"},
+ "passages": [
+  {"id": "gongsunshu-p01", "layer": "本文", "quote": "公孫述字子陽扶風茂陵人也哀帝時以父任為郎後父仁為河南都尉而述補清水長"},
+  {"id": "gongsunshu-p02", "layer": "本文", "quote": "掾辭歸白仁曰述非待教者也"},
+  {"id": "gongsunshu-p03", "layer": "本文", "quote": "後太守以其能使兼攝五縣政事修理姦盜不發"},
+  {"id": "gongsunshu-p04", "layer": "本文", "quote": "王莽天鳳中為導江卒正居臨卭復有能名"},
+  {"id": "gongsunshu-p05", "layer": "本文", "quote": "使人詐稱漢使者自東方來假述輔漢將軍蜀郡太守兼益州牧印綬"},
+  {"id": "gongsunshu-p06", "layer": "本文", "quote": "成將垣副殺成以其衆降"},
+  {"id": "gongsunshu-p07", "layer": "本文", "quote": "功曹李熊説述曰"},
+  {"id": "gongsunshu-p08", "layer": "本文", "quote": "八厶子系十二為期覺謂其妻曰雖貴而祚短若何妻對曰朝聞道夕死尚可况十二乎"},
+  {"id": "gongsunshu-p09", "layer": "本文", "quote": "建武元年四月遂自立為天子號成家"},
+  {"id": "gongsunshu-p10", "layer": "本文", "quote": "述亦好為符命鬼神瑞應之事妄引䜟記"},
+  {"id": "gongsunshu-p11", "layer": "本文", "quote": "帝患之乃與述書曰圖䜟言公孫即宣帝也代漢者當塗髙君豈髙之身邪乃復以掌文為瑞王莽何足效乎君非吾賊臣亂子倉卒時人皆欲為君事耳何足數也"},
+  {"id": "gongsunshu-p12", "layer": "本文", "quote": "天下神器不可力爭宜留三思"},
+  {"id": "gongsunshu-p13", "layer": "本文", "quote": "述騎都尉平陵人荆邯見東方將平"},
+  {"id": "gongsunshu-p14", "layer": "本文", "quote": "令田戎據江陵"},
+  {"id": "gongsunshu-p15", "layer": "本文", "quote": "令延岑出漢中定三輔"},
+  {"id": "gongsunshu-p16", "layer": "本文", "quote": "述乃止延岑田戎亦數請兵立功終疑不聴述性苛細察於小事敢誅殺而不見大體"},
+  {"id": "gongsunshu-p17", "layer": "本文", "quote": "唯公孫氏得任事由此大臣皆怨"},
+  {"id": "gongsunshu-p18", "layer": "本文", "quote": "使刺客殺歙述復令刺殺岑彭"},
+  {"id": "gongsunshu-p19", "layer": "本文", "quote": "述曰廢興命也豈有降天子哉左右莫敢復言"},
+  {"id": "gongsunshu-p20", "layer": "本文", "quote": "述視占書云虜死城下大喜謂漢等當之乃自將數萬人攻漢"},
+  {"id": "gongsunshu-p21", "layer": "本文", "quote": "被刺洞胷墮馬左右輿入城述以兵屬延岑其夜死明旦岑降吳漢乃夷述妻子盡滅公孫氏"},
+  {"id": "gongsunshu-p22", "layer": "本文", "quote": "八厶子系十二為期"}
+ ],
+ "events": [
+  {"id": "gongsunshu-e01", "person": "gongsun-shu", "kind": "恩蔭", "office": "郎・清水長", "layer": "本文", "summary": "字は子陽、扶風茂陵の人。父の任で郎、清水長となった。若いので付けられた掾は、月余で「述は教えを待つ者でない」と帰った。", "note": "哀帝の時（前漢）。", "participants": [{"role": "父", "name": "仁"}], "evidence": ["gongsunshu-p01", "gongsunshu-p02"], "links": [{"to": "gongsunshu-e02", "kind": "経路"}]},
+  {"id": "gongsunshu-e02", "person": "gongsun-shu", "kind": "治績", "office": "導江卒正", "layer": "本文", "summary": "五縣の政を兼ね摂り、姦盗が発せず、鬼神がいるといわれた。王莽の導江卒正。", "evidence": ["gongsunshu-p03", "gongsunshu-p04"], "links": [{"to": "gongsunshu-e03", "kind": "経路"}]},
+  {"id": "gongsunshu-e03", "person": "gongsun-shu", "kind": "起兵", "layer": "本文", "summary": "漢を名のり略奪する宗成らを、漢の使者を装わせて蜀郡太守の印を受け、撃ち破って衆を併せた。", "participants": [{"role": "敗れた者", "name": "成"}], "evidence": ["gongsunshu-p05", "gongsunshu-p06"], "links": [{"to": "gongsunshu-e04", "kind": "経路"}]},
+  {"id": "gongsunshu-e04", "person": "gongsun-shu", "kind": "即位", "date_original": "建武元年四月", "layer": "本文", "summary": "功曹の李熊の説で蜀王となり、「八厶子系十二を期と為す」の夢に妻は「朝に道を聞けば夕に死すとも可、まして十二年は」と答え、建武元年四月に天子となった。", "participants": [{"role": "説いた者", "name": "李熊"}], "evidence": ["gongsunshu-p07", "gongsunshu-p08", "gongsunshu-p09"], "links": [{"to": "gongsunshu-e05", "kind": "作用"}]},
+  {"id": "gongsunshu-e05", "person": "gongsun-shu", "kind": "書", "layer": "本文", "summary": "䜟を引いて公孫の受命を説く書を中国へ送った。光武は「君は我が賊臣乱子ではない。天下の神器は力で争えない。三思せよ」と答えた。", "participants": [{"role": "書の送り手", "name": "帝"}], "evidence": ["gongsunshu-p10", "gongsunshu-p11", "gongsunshu-p12"], "links": [{"to": "gongsunshu-e06", "kind": "作用"}]},
+  {"id": "gongsunshu-e06", "person": "gongsun-shu", "kind": "進言", "layer": "本文", "summary": "荊邯が、発国の精兵で江陵と漢中へ同時に出よと説いたが、弟の光と蜀人が反対し、疑って用いなかった。細かいことに苛く、公孫氏だけを任じて大臣に怨まれた。", "participants": [{"role": "説いた者", "name": "荆邯"}], "evidence": ["gongsunshu-p13", "gongsunshu-p14", "gongsunshu-p15", "gongsunshu-p16", "gongsunshu-p17"], "links": [{"to": "gongsunshu-e07", "kind": "作用"}]},
+  {"id": "gongsunshu-e07", "person": "gongsun-shu", "kind": "事件", "layer": "本文", "summary": "刺客に、攻めて来た来歙と岑彭を続けて殺させた。", "participants": [{"role": "殺された者", "name": "歙", "person": "lai-xi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺された者", "name": "岑彭", "person": "cen-peng"}], "evidence": ["gongsunshu-p18"], "links": [{"to": "gongsunshu-e08", "kind": "作用"}]},
+  {"id": "gongsunshu-e08", "person": "gongsun-shu", "kind": "問答", "layer": "本文", "summary": "なお降れと招かれたが「廃興は命だ。降る天子があろうか」と言った。", "evidence": ["gongsunshu-p19"], "links": [{"to": "gongsunshu-e09", "kind": "経路"}]},
+  {"id": "gongsunshu-e09", "person": "gongsun-shu", "kind": "死", "date_original": "十二年", "date_reading": {"era": "建武", "year": 12, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "十二年十一月、延岑に吳漢を破らせ、占書の「虜は城下に死ぬ」を漢のことと喜んで自ら出たが、胸を刺されて落ち、その夜死んだ。吳漢は妻子と一族を滅ぼした。", "participants": [{"role": "殺した者", "name": "吳漢", "person": "wu-han"}, {"role": "部将", "name": "延岑"}], "evidence": ["gongsunshu-p20", "gongsunshu-p21"]}
+ ],
+ "notes": [
+  {"id": "gongsunshu-q01", "kind": "考察", "person": "gongsun-shu", "title": "死んだ年数", "detail": "「十二を期と為す」の夢は建武元年の即位から十二年の死までと合う。合いすぎていて、のちに作られた話の可能性がある。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["gongsunshu-p22"]}
+ ],
+ "surveys": [
+  {"person": "gongsun-shu", "topic": "孝廉", "status": "記載なし", "note": "公孫述傳を終わりまで読んだ。父の任で郎（前漢）。孝廉の記事は無い。"}
+ ]
+}

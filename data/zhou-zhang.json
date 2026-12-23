@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 63, "juan_common": "33", "biography": "周章傳"},
+ "passages": [
+  {"id": "zhouzhang-p01", "layer": "本文", "quote": "周章字次叔南陽隨人也初仕郡為功曹"},
+  {"id": "zhouzhang-p02", "layer": "本文", "quote": "章前拔佩刀絶馬鞅於是乃止"},
+  {"id": "zhouzhang-p03", "layer": "本文", "quote": "憲被誅公卿以下多以交關得罪太守幸免以此重章舉孝亷"},
+  {"id": "zhouzhang-p04", "layer": "本文", "quote": "六遷為五官中郎將延平元年為光禄勲永初元年代魏霸為太常其冬代尹勤為司空是時中常侍鄭衆蔡倫等皆秉埶豫政章數進直言"},
+  {"id": "zhouzhang-p05", "layer": "本文", "quote": "遂宻謀閉宫門誅車騎將軍鄧隲兄弟及鄭衆蔡倫劫尚書廢太后於南宫封帝為逺國王而立平原王事覺勝䇿免章自殺"},
+  {"id": "zhouzhang-p06", "layer": "本文", "quote": "家無餘財諸子易衣而出并日而食"},
+  {"id": "zhouzhang-p07", "layer": "本文", "quote": "地有既安之埶而創慮於難圖希功於理絶不已悖乎"},
+  {"id": "zhouzhang-p08", "layer": "本文", "quote": "周章反道小智大謀"}
+ ],
+ "events": [
+  {"id": "zhouzhang-e01", "person": "zhou-zhang", "kind": "進言", "office": "功曹", "layer": "本文", "summary": "字は次叔。郡の功曹。國に就いた竇憲を訪ねようとする太守の馬の鞅を佩刀で断って止めた。", "participants": [{"role": "相手", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhouzhang-p01", "zhouzhang-p02", "zhouzhang-p03"], "links": [{"to": "zhouzhang-e05", "kind": "経路"}, {"to": "zhouzhang-e02", "kind": "経路"}]},
+  {"id": "zhouzhang-e05", "person": "zhou-zhang", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "憲が誅されると、太守は独り免れ、章を重んじて孝廉に挙げた。", "participants": [{"role": "推薦者", "name": "太守"}], "evidence": ["zhouzhang-p03"]},
+  {"id": "zhouzhang-e02", "person": "zhou-zhang", "kind": "任命", "office": "五官中郎將・光禄勲・太常・司空", "date_original": "永初元年", "date_reading": {"era": "永初", "year": 1, "certainty": "文脈", "reason": "前に出る「永初」の年の数えに続く。"}, "layer": "本文", "summary": "五官中郎將、光祿勲、太常、尹勤に代わって司空。鄭衆と蔡倫が政に与るなか、直言した。", "participants": [{"role": "前任", "name": "魏霸", "person": "wei-ba"}, {"role": "前任", "name": "尹勤", "person": "yin-qin"}, {"role": "相手", "name": "鄭衆", "person": "zheng-zhong"}, {"role": "相手", "name": "蔡倫", "person": "cai-lun"}], "evidence": ["zhouzhang-p04"], "links": [{"to": "zhouzhang-e03", "kind": "経路"}]},
+  {"id": "zhouzhang-e03", "person": "zhou-zhang", "kind": "事件", "date_original": "永初元年", "date_reading": {"era": "永初", "year": 1, "certainty": "文脈", "reason": "前に出る「永初」の年の数えに続く。"}, "layer": "本文", "summary": "平原王の病が痼疾でないのに太后が安帝を立て、衆の心が附かないと見て、宮門を閉じて鄧隲と鄭衆らを誅し、太后を廃して平原王を立てようと謀った。覚られて免じられ、自殺した。", "participants": [{"role": "相手", "name": "鄧隲", "person": "deng-zhi"}, {"role": "相手", "name": "鄭衆", "person": "zheng-zhong"}, {"role": "相手", "name": "蔡倫", "person": "cai-lun"}, {"role": "相手", "name": "太后", "person": "deng-taihou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "平原王", "person": "liu-sheng-py"}, {"role": "相手", "name": "帝", "person": "an-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhouzhang-p05"]},
+  {"id": "zhouzhang-e04", "person": "zhou-zhang", "kind": "境遇", "layer": "本文", "summary": "家に余財は無く、諸子は一枚の衣を代わる代わる着て、一日の飯を二日で食べた。", "evidence": ["zhouzhang-p06"], "links": [{"to": "zhouzhang-e03", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "zhouzhang-q01", "kind": "考察", "person": "zhou-zhang", "persons": ["deng-taihou", "an-di"], "title": "早すぎた謀", "detail": "太后と外戚・宦官を除き帝を替える謀は、のちの竇武・何進、董卓の廃立まで続く題になる。論は、託孤も衆望も無く、難しい時でもないのに謀った「小智大謀」と退ける。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zhouzhang-e03"], "evidence": ["zhouzhang-p07", "zhouzhang-p08"]}
+ ],
+ "surveys": [
+  {"person": "zhou-zhang", "topic": "孝廉", "status": "記載あり", "note": "周章傳を、論まで読んだ。「以此重章舉孝亷」。"}
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 65, "juan_common": "35", "biography": "張純傳　（子奮）"},
+ "passages": [
+  {"id": "zhangchunjz-p01", "layer": "本文", "quote": "張純字伯仁京兆杜陵人也髙祖父安世宣帝時為大司馬衛將軍封富平侯"},
+  {"id": "zhangchunjz-p02", "layer": "本文", "quote": "遭值篡偽多亡爵土純以敦謹守約保全前封"},
+  {"id": "zhangchunjz-p03", "layer": "本文", "quote": "建武初先來詣闕故得復國"},
+  {"id": "zhangchunjz-p04", "layer": "本文", "quote": "有司奏列侯非宗室不宜復國光武曰張純宿衛十有餘年其勿廢更封武始侯"},
+  {"id": "zhangchunjz-p05", "layer": "本文", "quote": "五年拜太中大夫使將潁川突騎安集荆徐揚部督委輸監諸將營後又將兵屯田南陽遷五官中郎將"},
+  {"id": "zhangchunjz-p06", "layer": "本文", "quote": "建武初舊章多闕每有疑議輙以訪純自郊廟婚冠喪紀禮儀多所正定帝甚重之以純兼虎賁中郎將數被引見一日或至數四"},
+  {"id": "zhangchunjz-p07", "layer": "本文", "quote": "十九年乃與太僕朱浮共奏言"},
+  {"id": "zhangchunjz-p08", "layer": "本文", "quote": "既事太宗則降其私親"},
+  {"id": "zhangchunjz-p09", "layer": "本文", "quote": "臣愚謂宜除今親廟以則二帝舊典"},
+  {"id": "zhangchunjz-p10", "layer": "本文", "quote": "明年純代朱浮為太僕二十三年代杜林為大司空在位慕曹參之迹務於無為選辟掾史皆知名大儒"},
+  {"id": "zhangchunjz-p11", "layer": "本文", "quote": "明年上穿陽渠引洛水為漕百姓得其利"},
+  {"id": "zhangchunjz-p12", "layer": "本文", "quote": "二十六年詔純曰禘祫之祭不行已久矣"},
+  {"id": "zhangchunjz-p13", "layer": "本文", "quote": "禮三年一祫五年一禘"},
+  {"id": "zhangchunjz-p14", "layer": "本文", "quote": "帝從之自是禘祫遂定"},
+  {"id": "zhangchunjz-p15", "layer": "本文", "quote": "三十年純奏上宜封禪曰自古受命而帝治世之隆必有封禪以告成功焉"},
+  {"id": "zhangchunjz-p16", "layer": "本文", "quote": "中元元年帝乃東廵岱宗以純視御史大夫從幷上元封舊儀及刻石文三月薨諡曰節侯"},
+  {"id": "zhangchunjz-p17", "layer": "本文", "quote": "純臨終勑家丞曰司空無功於時猥䝉爵土身死之後勿議傳國"}
+ ],
+ "events": [
+  {"id": "zhangchunjz-e01", "person": "zhang-chun-jz", "kind": "出自", "layer": "本文", "summary": "字は伯仁、京兆杜陵の人。髙祖父の安世は富平侯。少くして爵を継ぎ、王莽の時も謹んで封を保った。", "evidence": ["zhangchunjz-p01", "zhangchunjz-p02"]},
+  {"id": "zhangchunjz-e02", "person": "zhang-chun-jz", "kind": "封爵", "date_original": "建武初", "layer": "本文", "summary": "建武の初めに闕に詣って国を復された。宗室でない列侯は復すべきでないとの奏に、光武は「張純は宿衛すること十余年、廃すな」と言い、武始侯に改めた。", "participants": [{"role": "救済者", "name": "光武", "person": "guangwu-di"}], "evidence": ["zhangchunjz-p03", "zhangchunjz-p04"], "links": [{"to": "zhangchunjz-e03", "kind": "経路"}]},
+  {"id": "zhangchunjz-e03", "person": "zhang-chun-jz", "kind": "事績", "office": "太中大夫・五官中郎將", "date_original": "五年", "date_reading": {"era": "建武", "year": 5, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "太中大夫として潁川の突騎で荆・徐・揚の運輸を督し、南陽に屯田し、五官中郎將に遷った。", "evidence": ["zhangchunjz-p05"], "links": [{"to": "zhangchunjz-e04", "kind": "経路"}]},
+  {"id": "zhangchunjz-e04", "person": "zhang-chun-jz", "kind": "制度", "office": "虎賁中郎將", "layer": "本文", "summary": "旧章の多くが欠け、疑いがあるたび純に問われ、郊廟・婚冠・喪紀の礼を正した。虎賁中郎將を兼ね、一日に四度まで召された。", "participants": [{"role": "諮った相手", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhangchunjz-p06"], "links": [{"to": "zhangchunjz-e05", "kind": "経路"}]},
+  {"id": "zhangchunjz-e05", "person": "zhang-chun-jz", "kind": "上言", "date_original": "十九年", "date_reading": {"era": "建武", "year": 19, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "十九年、太僕の朱浮と、親の四廟を除くよう奏した。人の後となった者は大宗に仕えて私親を降すべきだとし、宣帝・元帝を親ら祀り、南頓君には別に廟を立てることになった。", "participants": [{"role": "共同者", "name": "朱浮", "person": "zhu-fu-pg"}], "evidence": ["zhangchunjz-p07", "zhangchunjz-p08", "zhangchunjz-p09"], "links": [{"to": "zhangchunjz-e06", "kind": "経路"}]},
+  {"id": "zhangchunjz-e06", "person": "zhang-chun-jz", "kind": "任命", "office": "太僕・大司空", "date_original": "二十三年", "date_reading": {"era": "建武", "year": 23, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "翌年に太僕、二十三年に杜林に代わって大司空。曹參に倣って無為に努め、名の知られた大儒を掾に辟した。", "participants": [{"role": "前任", "name": "朱浮", "person": "zhu-fu-pg"}, {"role": "前任", "name": "杜林", "person": "du-lin"}], "evidence": ["zhangchunjz-p10"], "links": [{"to": "zhangchunjz-e07", "kind": "作用"}, {"to": "zhangchunjz-e08", "kind": "経路"}]},
+  {"id": "zhangchunjz-e07", "person": "zhang-chun-jz", "kind": "治績", "date_original": "明年", "date_reading": {"era": "建武", "year": 24, "certainty": "文脈", "reason": "前の「二十三年」の翌年。"}, "layer": "本文", "summary": "翌年、陽渠を穿って洛水を引き漕運とし、百姓が利を得た。", "evidence": ["zhangchunjz-p11"]},
+  {"id": "zhangchunjz-e08", "person": "zhang-chun-jz", "kind": "議", "date_original": "二十六年", "date_reading": {"era": "建武", "year": 26, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "二十六年、三年に一祫、五年に一禘の礼を詳しく奏し、帝が従って定まった。", "participants": [{"role": "納れた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhangchunjz-p12", "zhangchunjz-p13", "zhangchunjz-p14"], "links": [{"to": "zhangchunjz-e09", "kind": "経路"}]},
+  {"id": "zhangchunjz-e09", "person": "zhang-chun-jz", "kind": "上言", "date_original": "三十年", "date_reading": {"era": "建武", "year": 30, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "三十年、東巡して岱宗に封禪し、中興を明らかにするよう奏した。", "participants": [{"role": "勧められた者", "name": "帝"}], "evidence": ["zhangchunjz-p15"], "links": [{"to": "zhangchunjz-e10", "kind": "経路"}]},
+  {"id": "zhangchunjz-e10", "person": "zhang-chun-jz", "kind": "死", "date_original": "中元元年", "layer": "本文", "summary": "中元元年、帝の岱宗の巡狩に御史大夫の役で従い、三月に死んだ。節侯。", "evidence": ["zhangchunjz-p16"]},
+  {"id": "zhangchunjz-e11", "person": "zhang-chun-jz", "kind": "遺命", "layer": "本文", "summary": "臨終に「功が無くて爵土を蒙った。死後は国を伝えることを議すな」と家丞に命じた。", "evidence": ["zhangchunjz-p17"]}
+ ],
+ "surveys": [
+  {"person": "zhang-chun-jz", "topic": "孝廉", "status": "記載なし", "note": "張純傳を、子の奮まで読んだ。列侯の家。孝廉の記事は無い。"}
+ ]
+}

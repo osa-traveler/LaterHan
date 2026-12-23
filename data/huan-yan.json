@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 67, "juan_common": "37", "biography": "桓榮傳（子郁孫焉曾孫鸞𤣥孫典𤣥孫彬）"},
+ "passages": [
+  {"id": "huanyan-p01", "layer": "本文", "quote": "焉字叔元少以父任為郎明經篤行有名稱"},
+  {"id": "huanyan-p02", "layer": "本文", "quote": "永初元年入授安帝三遷為侍中歩兵校尉"},
+  {"id": "huanyan-p03", "layer": "本文", "quote": "永寧中順帝立為皇太子以焉為太子少傅月餘遷太傅以母憂自乞聽以大夫行喪踰年詔使者賜牛酒奪服即拜光禄大夫遷太常"},
+  {"id": "huanyan-p04", "layer": "本文", "quote": "時廢皇太子為濟隂王焉與太僕來歴廷尉張皓諌不能得"},
+  {"id": "huanyan-p05", "layer": "本文", "quote": "順帝即位拜太傅與太尉朱寵並録尚書事焉復入授經禁中因讌見建言宜引三公尚書入省事帝從之以焉前廷議守正封陽平侯固讓不受"},
+  {"id": "huanyan-p06", "layer": "本文", "quote": "視事三年坐辟召禁錮者為吏免"},
+  {"id": "huanyan-p07", "layer": "本文", "quote": "復拜光禄大夫陽嘉二年代來歴為大鴻臚數日遷為太常永和五年代王龔為太尉漢安元年以日食免明年卒於家"},
+  {"id": "huanyan-p08", "layer": "本文", "quote": "弟子傳業者數百人黄瓊楊賜最為顯貴"},
+  {"id": "huanyan-p09", "layer": "本文", "quote": "郁中子焉能世傳其家學"}
+ ],
+ "events": [
+  {"id": "huanyan-e01", "person": "huan-yan", "kind": "恩蔭", "office": "郎", "layer": "本文", "summary": "字は叔元。父の任で郎となり、經に明るく行いが篤いと称された。", "evidence": ["huanyan-p01"], "links": [{"to": "huanyan-e02", "kind": "経路"}]},
+  {"id": "huanyan-e02", "person": "huan-yan", "kind": "任用", "office": "侍中・歩兵校尉", "date_original": "永初元年", "layer": "本文", "summary": "永初元年、安帝に授け、侍中・歩兵校尉に遷った。", "participants": [{"role": "弟子", "name": "安帝", "person": "an-di"}], "evidence": ["huanyan-p02"], "links": [{"to": "huanyan-e03", "kind": "経路"}]},
+  {"id": "huanyan-e03", "person": "huan-yan", "kind": "任命", "office": "太子太傅・光禄大夫・太常", "date_original": "永寧中", "layer": "本文", "summary": "永寧中、皇太子（順帝）の少傅から太傅となった。母の喪に大夫の礼で服し、年を越えて詔で服を解かれ、光禄大夫、太常。", "participants": [{"role": "弟子", "name": "順帝", "person": "shun-di"}], "evidence": ["huanyan-p03"]},
+  {"id": "huanyan-e04", "person": "huan-yan", "kind": "進言", "layer": "本文", "summary": "太子が濟陰王に廃されると、來歴・張晧と諫めたが、得られなかった。", "participants": [{"role": "共同者", "name": "來歴", "person": "lai-li"}, {"role": "共同者", "name": "張皓", "person": "zhang-hao"}, {"role": "廃された者", "name": "皇太子"}], "evidence": ["huanyan-p04"], "links": [{"to": "huanyan-e03", "kind": "応答"}]},
+  {"id": "huanyan-e05", "person": "huan-yan", "kind": "任命", "office": "太傅・錄尚書事", "layer": "本文", "summary": "順帝の即位で太傅となり、太尉の朱寵と尚書の事を録した。三公・尚書を省に入れるよう建言して従われ、前の廷議を守った功で陽平侯に封じられたが、固く譲った。", "participants": [{"role": "命じた者", "name": "順帝", "person": "shun-di"}, {"role": "同僚", "name": "朱寵", "person": "zhu-chong"}], "evidence": ["huanyan-p05"], "links": [{"to": "huanyan-e04", "kind": "応答"}, {"to": "huanyan-e06", "kind": "経路"}]},
+  {"id": "huanyan-e06", "person": "huan-yan", "kind": "免職", "layer": "本文", "summary": "禁錮の者を辟して吏としたことに坐して免じた。", "evidence": ["huanyan-p06"], "links": [{"to": "huanyan-e07", "kind": "経路"}]},
+  {"id": "huanyan-e07", "person": "huan-yan", "kind": "任命", "office": "光禄大夫・大鴻臚・太常・太尉", "date_original": "陽嘉二年", "layer": "本文", "summary": "光禄大夫、大鴻臚、太常を経て、永和五年に王龔に代わって太尉。漢安元年に日食で免じ、翌年に死んだ。", "participants": [{"role": "前任", "name": "來歴", "person": "lai-li"}, {"role": "前任", "name": "王龔", "person": "wang-gong"}], "evidence": ["huanyan-p07"]},
+  {"id": "huanyan-e08", "person": "huan-yan", "kind": "門徒", "layer": "本文", "summary": "業を伝えた弟子は数百人、黄瓊と楊賜が最も顕れた。", "participants": [{"role": "弟子", "name": "黄瓊", "person": "huang-qiong"}, {"role": "弟子", "name": "楊賜", "person": "yang-ci"}], "evidence": ["huanyan-p08"]}
+ ],
+ "relations": [
+  {"id": "huanyan-r01", "person": "huan-yan", "kind": "父", "other": "huan-yu", "layer": "本文", "note": "郁の中子。", "evidence": ["huanyan-p09"]}
+ ],
+ "surveys": [
+  {"person": "huan-yan", "topic": "孝廉", "status": "記載なし", "note": "桓榮傳の焉の附を読んだ。父の任で郎。孝廉の記事は無い。"}
+ ]
+}

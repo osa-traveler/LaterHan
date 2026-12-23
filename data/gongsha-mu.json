@@ -1,0 +1,28 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "公沙穆傳"},
+ "passages": [
+  {"id": "gongshamu-p01", "layer": "本文", "quote": "公沙穆字文乂北海膠東人也家貧賤"},
+  {"id": "gongshamu-p02", "layer": "本文", "quote": "獨宿無侣時㬥風震雷有聲於外呼穆者三穆不與語"},
+  {"id": "gongshamu-p03", "layer": "本文", "quote": "穆誦經自若"},
+  {"id": "gongshamu-p04", "layer": "本文", "quote": "有富人王仲致產千金謂穆曰方今之世以貨自通吾奉百萬與子為資何如對曰來意厚矣夫富貴在天得之有命以貨求位吾不忍也"},
+  {"id": "gongshamu-p05", "layer": "本文", "quote": "後舉孝亷以高第為主事遷繒相"},
+  {"id": "gongshamu-p06", "layer": "本文", "quote": "京師咸謂臣曰繒有惡侯以弔小相"},
+  {"id": "gongshamu-p07", "layer": "本文", "quote": "乃上没敞所侵官民田地廢其庶子還立嫡嗣"},
+  {"id": "gongshamu-p08", "layer": "本文", "quote": "敞涕泣為謝多從其所規"},
+  {"id": "gongshamu-p09", "layer": "本文", "quote": "永壽元年霖雨大水三輔以東莫不湮没穆明曉占候乃豫告令百姓徙居高地故𢎞農人獨得免害"},
+  {"id": "gongshamu-p10", "layer": "本文", "quote": "遷遼東屬國都尉善得吏人歡心年六十六卒官六子皆知名"}
+ ],
+ "events": [
+  {"id": "gongshamu-e01", "person": "gongsha-mu", "kind": "行状", "layer": "本文", "summary": "字は文乂、北海膠東の人。貧賤で、建成山に一人宿って韓詩・公羊春秋と河洛推歩を習い、夜に呼ぶ声がしても経を誦して動じなかった。", "evidence": ["gongshamu-p01", "gongshamu-p02", "gongshamu-p03"], "links": [{"to": "gongshamu-e02", "kind": "経路"}]},
+  {"id": "gongshamu-e02", "person": "gongsha-mu", "kind": "謝絶", "layer": "本文", "summary": "富人の王仲が、百万を資にと言うと「貨で位を求めるのは忍びない」と断った。", "participants": [{"role": "贈ろうとした者", "name": "王仲"}], "evidence": ["gongshamu-p04"]},
+  {"id": "gongshamu-e03", "person": "gongsha-mu", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "のち孝廉に挙げられた。", "evidence": ["gongshamu-p05"], "links": [{"to": "gongshamu-e02", "kind": "応答"}, {"to": "gongshamu-e07", "kind": "経路"}]},
+  {"id": "gongshamu-e07", "person": "gongsha-mu", "kind": "任命", "office": "主事・繒相", "layer": "本文", "summary": "高第で主事となり、繒相に遷った。", "evidence": ["gongshamu-p05"], "links": [{"to": "gongshamu-e04", "kind": "経路"}]},
+  {"id": "gongshamu-e04", "person": "gongsha-mu", "kind": "治績", "layer": "本文", "summary": "不法の繒侯の劉敞に「繒に悪侯がいると弔われた」と言い、奪った田地を没し、廃した嫡子を立て戻させ、敞は泣いて謝した。", "participants": [{"role": "相手", "name": "敞"}], "evidence": ["gongshamu-p06", "gongshamu-p07", "gongshamu-p08"], "links": [{"to": "gongshamu-e05", "kind": "経路"}]},
+  {"id": "gongshamu-e05", "person": "gongsha-mu", "kind": "治績", "office": "弘農令", "date_original": "永壽元年", "layer": "本文", "summary": "弘農令となり、蟲害に身をもって祈り、永壽元年の大水では、先に百姓を高地へ移して害を免れさせたと伝わる。", "evidence": ["gongshamu-p09"], "links": [{"to": "gongshamu-e06", "kind": "経路"}]},
+  {"id": "gongshamu-e06", "person": "gongsha-mu", "kind": "任命", "office": "遼東屬國都尉", "layer": "本文", "summary": "遼東屬國都尉となり、六十六で在官で死んだ。六子はみな名を知られた。", "evidence": ["gongshamu-p10"]}
+ ],
+ "surveys": [
+  {"person": "gongsha-mu", "topic": "孝廉", "status": "記載あり", "note": "公沙穆傳を終わりまで読んだ。「後舉孝亷以高第為主事」。"}
+ ]
+}

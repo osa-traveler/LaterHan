@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "趙曄傳"},
+ "passages": [
+  {"id": "zhaoye-p01", "layer": "本文", "quote": "趙曄字長君㑹稽山陰人也少嘗為縣吏奉檄迎督郵曄耻於厮役遂棄車馬去"},
+  {"id": "zhaoye-p02", "layer": "本文", "quote": "到犍為資中詣杜撫受韓詩究竟其術積二十年絶問不還家為發喪制服撫卒乃歸"},
+  {"id": "zhaoye-p03", "layer": "本文", "quote": "州召補從事不就"},
+  {"id": "zhaoye-p04", "layer": "本文", "quote": "舉有道卒於家"},
+  {"id": "zhaoye-p05", "layer": "本文", "quote": "曄著吳越春秋詩細歴神淵蔡邕至㑹稽讀詩細而歎息以為長於論衡邕還京師傳之"},
+  {"id": "zhaoye-p06", "layer": "本文", "quote": "積二十年絶問不還家為發喪制服撫卒乃歸"}
+ ],
+ "events": [
+  {"id": "zhaoye-e01", "person": "zhao-ye", "kind": "行状", "office": "縣吏", "layer": "本文", "summary": "字は長君、㑹稽山陰の人。縣吏として督郵を迎えに遣られ、使い走りを恥じて車馬を棄てて去った。", "evidence": ["zhaoye-p01"], "links": [{"to": "zhaoye-e02", "kind": "作用"}]},
+  {"id": "zhaoye-e02", "person": "zhao-ye", "kind": "学業", "layer": "本文", "summary": "犍為の資中で杜撫に韓詩を受けて究めた。二十年便りが無く、家では喪を発して喪服を着けた。撫が死んで帰った。", "participants": [{"role": "師", "name": "杜撫", "person": "du-fu"}], "evidence": ["zhaoye-p02"], "links": [{"to": "zhaoye-e03", "kind": "経路"}]},
+  {"id": "zhaoye-e03", "person": "zhao-ye", "kind": "辞退", "layer": "本文", "summary": "州の從事に補されたが就かなかった。", "evidence": ["zhaoye-p03"]},
+  {"id": "zhaoye-e04", "person": "zhao-ye", "kind": "推薦", "category": "有道", "layer": "本文", "count_status": "1件", "summary": "有道に挙げられ、家で死んだ。", "evidence": ["zhaoye-p04"]},
+  {"id": "zhaoye-e05", "person": "zhao-ye", "kind": "著作", "layer": "本文", "summary": "吳越春秋と詩細歴神淵を著した。蔡邕が㑹稽で詩細を読んで歎じ、論衡に勝るとして京師に伝えた。", "participants": [{"role": "評価者", "name": "蔡邕", "person": "cai-yong"}], "evidence": ["zhaoye-p05"]}
+ ],
+ "notes": [
+  {"id": "zhaoye-q01", "kind": "考察", "person": "zhao-ye", "persons": ["du-fu", "wang-chong", "cai-yong"], "title": "二十年帰らない弟子", "detail": "家が死んだものとして喪服を着けるほど帰らなかった。董仲舒の故事のように学に没頭する話だが、孝を重んじる世にあって家を離れ続けたことを、伝は責めていない。詩細は今に伝わらず、吳越春秋だけが残る（残ったことは伝の外の知識で、確かめていない）。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zhaoye-e02"], "evidence": ["zhaoye-p06"]}
+ ],
+ "surveys": [
+  {"person": "zhao-ye", "topic": "孝廉", "status": "記載なし", "note": "趙曄傳を終わりまで読んだ。有道に挙げられた。孝廉の記事は無い。"}
+ ]
+}

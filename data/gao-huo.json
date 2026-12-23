@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112上", "juan_common": "82上", "biography": "髙獲傳"},
+ "passages": [
+  {"id": "gaohuo-p01", "layer": "本文", "quote": "髙獲字敬公汝南新息人也為人尼首方面少遊學京師與光武有素舊"},
+  {"id": "gaohuo-p02", "layer": "本文", "quote": "師事司徒歐陽歙歙下獄當斷獲冠鐵冠帯鐵鑕詣闕請歙帝雖不赦而引見之"},
+  {"id": "gaohuo-p03", "layer": "本文", "quote": "敬公朕欲用子為吏宜改常性獲對曰臣受性於父母不可改之於陛下出便辭去三公争辟不應"},
+  {"id": "gaohuo-p04", "layer": "本文", "quote": "後太守鮑昱請獲既至門令主簿就迎主簿曰但使騎吏迎之獲聞之即去"},
+  {"id": "gaohuo-p05", "layer": "本文", "quote": "府君但為主簿所欺不足與談遂不留"},
+  {"id": "gaohuo-p06", "layer": "本文", "quote": "昱自往問何以致雨獲曰急罷三部督郵明府當自北出到三十里亭雨可致也昱從之果得大雨"},
+  {"id": "gaohuo-p07", "layer": "本文", "quote": "獲遂逺遁江南卒於石城石城人思之共為立祠"}
+ ],
+ "events": [
+  {"id": "gaohuo-e01", "person": "gao-huo", "kind": "容貌", "layer": "本文", "summary": "字は敬公、汝南新息の人。頭の頂がくぼみ、顔が四角かった。京師に遊学し、光武と旧知。", "participants": [{"role": "故人", "name": "光武", "person": "guangwu-di"}], "evidence": ["gaohuo-p01"]},
+  {"id": "gaohuo-e02", "person": "gao-huo", "kind": "救済", "layer": "本文", "summary": "師の歐陽歙が獄に下ると、鐵冠を冠り鐵鑕を帯びて闕に詣で、歙を請うた。", "participants": [{"role": "救われた者", "name": "歐陽歙", "person": "ouyang-xi"}], "evidence": ["gaohuo-p02"], "links": [{"to": "gaohuo-e03", "kind": "経路"}]},
+  {"id": "gaohuo-e03", "person": "gao-huo", "kind": "問答", "layer": "本文", "summary": "帝に、吏に用いるから性を改めよと言われ「性は父母に受けたもの。陛下のために改められません」と答えて辞去した。三公の辟にも応じなかった。", "evidence": ["gaohuo-p03"], "links": [{"to": "gaohuo-e04", "kind": "作用"}]},
+  {"id": "gaohuo-e04", "person": "gao-huo", "kind": "辞退", "layer": "本文", "summary": "太守の鮑昱に請われて門まで来たが、主簿が騎吏に迎えさせたと聞いて去った。「主簿に欺かれる府君と談ずるに足りない」。", "participants": [{"role": "招聘者", "name": "鮑昱", "person": "bao-yu"}], "evidence": ["gaohuo-p04", "gaohuo-p05"], "links": [{"to": "gaohuo-e05", "kind": "作用"}]},
+  {"id": "gaohuo-e05", "person": "gao-huo", "kind": "進言", "layer": "本文", "summary": "大旱に昱が自ら雨の降らせ方を問うと「急いで三部の督郵を罷め、北へ三十里の亭まで出よ」と言い、従うと大雨になったと伝わる。のち江南に遁れて石城で死に、祠が立った。", "participants": [{"role": "問うた者", "name": "昱", "person": "bao-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gaohuo-p06", "gaohuo-p07"]}
+ ],
+ "surveys": [
+  {"person": "gao-huo", "topic": "孝廉", "status": "記載なし", "note": "高獲傳を終わりまで読んだ。三公の辟に応じない。孝廉の記事は無い。"}
+ ]
+}

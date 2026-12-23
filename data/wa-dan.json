@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "洼丹傳"},
+ "passages": [
+  {"id": "wadan-p01", "layer": "本文", "quote": "洼丹字子玉南陽育陽人也世傳孟氏易王莽時常避世教授専志不仕徒衆數百人"},
+  {"id": "wadan-p02", "layer": "本文", "quote": "建武初為博士稍遷十一年為大鴻臚"},
+  {"id": "wadan-p03", "layer": "本文", "quote": "作易通論七篇世號洼君通丹學義研深易家宗之稱為大儒"},
+  {"id": "wadan-p04", "layer": "本文", "quote": "十七年卒於官年七十"}
+ ],
+ "events": [
+  {"id": "wadan-e01", "person": "wa-dan", "kind": "学業", "layer": "本文", "summary": "字は子玉、南陽育陽の人。代々孟氏易を伝え、王莽の時は世を避けて仕えず、徒衆は数百人。", "evidence": ["wadan-p01"]},
+  {"id": "wadan-e02", "person": "wa-dan", "kind": "任命", "office": "博士・大鴻臚", "date_original": "建武初", "layer": "本文", "summary": "建武の初めに博士、十一年に大鴻臚。", "evidence": ["wadan-p02"]},
+  {"id": "wadan-e03", "person": "wa-dan", "kind": "著作", "layer": "本文", "summary": "易通論七篇を作り、世に「洼君通」と呼ばれ、大儒と称された。", "evidence": ["wadan-p03"]},
+  {"id": "wadan-e04", "person": "wa-dan", "kind": "死", "date_original": "十七年", "date_reading": {"era": "建武", "year": 17, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "十七年、七十で在官のまま死んだ。", "evidence": ["wadan-p04"]}
+ ],
+ "surveys": [
+  {"person": "wa-dan", "topic": "孝廉", "status": "記載なし", "note": "洼丹傳を、附の觟陽鴻まで読んだ。博士。孝廉の記事は無い。"}
+ ]
+}

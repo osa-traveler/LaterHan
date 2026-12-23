@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "衛宏傳"},
+ "passages": [
+  {"id": "weihong-p01", "layer": "本文", "quote": "衛宏字敬仲東海人也少與河南鄭興俱好古學初九江謝曼卿善毛詩乃為其訓宏從曼卿受學"},
+  {"id": "weihong-p02", "layer": "本文", "quote": "因作毛詩序善得風雅之㫖于今傳於世"},
+  {"id": "weihong-p03", "layer": "本文", "quote": "後從大司空杜林更受古文尚書作訓㫖時濟南徐廵師事宏後從林受學亦以儒顯由是古學大興"},
+  {"id": "weihong-p04", "layer": "本文", "quote": "光武以為議郎"},
+  {"id": "weihong-p05", "layer": "本文", "quote": "宏作漢舊儀四篇以載西京雜事又著賦頌誄七首皆傳於世"}
+ ],
+ "events": [
+  {"id": "weihong-e01", "person": "wei-hong", "kind": "学業", "layer": "本文", "summary": "字は敬仲、東海の人。鄭興とともに古学を好み、九江の謝曼卿に毛詩を受けた。", "participants": [{"role": "同学", "name": "鄭興", "person": "zheng-xing"}, {"role": "師", "name": "謝曼卿"}], "evidence": ["weihong-p01"]},
+  {"id": "weihong-e02", "person": "wei-hong", "kind": "著作", "layer": "本文", "summary": "毛詩序を作り、風雅の旨をよく得たとして今に伝わると書かれる。", "evidence": ["weihong-p02"]},
+  {"id": "weihong-e03", "person": "wei-hong", "kind": "学業", "layer": "本文", "summary": "のち大司空の杜林に古文尚書を受け、訓旨を作った。濟南の徐巡も宏に学び、のち林にも受け、古学が大いに興った。", "participants": [{"role": "師", "name": "杜林", "person": "du-lin"}, {"role": "弟子", "name": "徐廵", "person": "xu-xun-jn"}], "evidence": ["weihong-p03"]},
+  {"id": "weihong-e04", "person": "wei-hong", "kind": "任命", "office": "議郎", "layer": "本文", "summary": "光武は議郎とした。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["weihong-p04"], "links": [{"to": "weihong-e05", "kind": "作用"}]},
+  {"id": "weihong-e05", "person": "wei-hong", "kind": "著作", "layer": "本文", "summary": "西京の雑事を載せた漢舊儀四篇と、賦・頌・誄七首を作った。", "evidence": ["weihong-p05"]}
+ ],
+ "surveys": [
+  {"person": "wei-hong", "topic": "孝廉", "status": "記載なし", "note": "衛宏傳を終わりまで読んだ。議郎。孝廉の記事は無い。"}
+ ]
+}

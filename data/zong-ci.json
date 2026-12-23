@@ -13,8 +13,8 @@
   {"id": "zgc-e01", "person": "zong-ci", "kind": "出自", "layer": "本文", "summary": "字は孝初、南陽安衆の人。", "evidence": ["zgc-p01"]},
   {"id": "zgc-e02", "person": "zong-ci", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["zgc-p02"]},
   {"id": "zgc-e03", "person": "zong-ci", "kind": "辞退", "layer": "本文", "summary": "九たび公府に辟され、有道で徴されたが、就かなかった。", "note": "「不就」が孝廉までかかるかは、文からは決めにくい。九辟と徴にかかると読み、孝廉への応じ方にも「応答」で結んだ。", "evidence": ["zgc-p03"], "links": [{"to": "zgc-e02", "kind": "応答"}]},
-  {"id": "zgc-e04", "person": "zong-ci", "kind": "任命", "office": "脩武令", "layer": "本文", "summary": "のち脩武令となった。", "evidence": ["zgc-p04"]},
-  {"id": "zgc-e05", "person": "zong-ci", "kind": "辞任", "layer": "本文", "summary": "太守が権門の出で賂を取るので、官を棄てて去った。", "evidence": ["zgc-p05"], "links": [{"to": "zgc-e04", "kind": "作用"}]},
+  {"id": "zgc-e04", "person": "zong-ci", "kind": "任命", "office": "脩武令", "layer": "本文", "summary": "のち脩武令となった。", "evidence": ["zgc-p04"], "links": [{"to": "zgc-e05", "kind": "作用"}]},
+  {"id": "zgc-e05", "person": "zong-ci", "kind": "辞任", "layer": "本文", "summary": "太守が権門の出で賂を取るので、官を棄てて去った。", "evidence": ["zgc-p05"]},
   {"id": "zgc-e06", "person": "zong-ci", "kind": "死", "layer": "本文", "summary": "議郎に徴されたが、着かぬうちに道で死んだ。", "evidence": ["zgc-p06"]}
  ],
  "surveys": [

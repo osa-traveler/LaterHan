@@ -15,9 +15,9 @@
  ],
  "events": [
   {"id": "mln-e01", "person": "ma-lun", "kind": "出自", "layer": "本文", "summary": "扶風の馬融の女。字は倫。若くして才と弁があった。", "participants": [{"role": "父", "name": "馬融", "person": "ma-rong"}], "evidence": ["mln-p01"]},
-  {"id": "mln-e02", "person": "ma-lun", "kind": "婚姻", "layer": "本文", "summary": "袁隗に嫁ぎ、豪華な支度を問われて「鮑宣・梁鴻の高さを慕うなら、少君・孟光のことを請う」と返した。", "participants": [{"role": "夫", "name": "隗", "person": "yuan-wei", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mln-p02", "mln-p03"]},
-  {"id": "mln-e03", "person": "ma-lun", "kind": "問答", "layer": "本文", "summary": "姉がまだ嫁がないのにと問われ「姉は行いが高く、良い相手に遇わないだけ。鄙薄な私とは違う」と返した。", "evidence": ["mln-p04"], "links": [{"to": "mln-e02", "kind": "作用"}]},
-  {"id": "mln-e04", "person": "ma-lun", "kind": "問答", "layer": "本文", "summary": "父が任地で貨財の評判を落としたのはなぜかと問われ「孔子にも武叔の毀り、子路にも伯寮の愬えがあった」と返した。隗は黙り、帳の外で聴く者が慙じた。", "evidence": ["mln-p05", "mln-p06"], "links": [{"to": "mln-e03", "kind": "作用"}]},
+  {"id": "mln-e02", "person": "ma-lun", "kind": "婚姻", "layer": "本文", "summary": "袁隗に嫁ぎ、豪華な支度を問われて「鮑宣・梁鴻の高さを慕うなら、少君・孟光のことを請う」と返した。", "participants": [{"role": "夫", "name": "隗", "person": "yuan-wei", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mln-p02", "mln-p03"], "links": [{"to": "mln-e03", "kind": "作用"}]},
+  {"id": "mln-e03", "person": "ma-lun", "kind": "問答", "layer": "本文", "summary": "姉がまだ嫁がないのにと問われ「姉は行いが高く、良い相手に遇わないだけ。鄙薄な私とは違う」と返した。", "evidence": ["mln-p04"], "links": [{"to": "mln-e04", "kind": "作用"}]},
+  {"id": "mln-e04", "person": "ma-lun", "kind": "問答", "layer": "本文", "summary": "父が任地で貨財の評判を落としたのはなぜかと問われ「孔子にも武叔の毀り、子路にも伯寮の愬えがあった」と返した。隗は黙り、帳の外で聴く者が慙じた。", "evidence": ["mln-p05", "mln-p06"]},
   {"id": "mln-e05", "person": "ma-lun", "kind": "死", "layer": "本文", "summary": "隗の寵貴の時に名があり、六十余で死んだ。妹の芝は申情賦を作った。", "evidence": ["mln-p07"]}
  ],
  "relations": [

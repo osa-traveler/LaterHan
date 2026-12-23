@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 56, "juan_common": "26", "biography": "韋彪傳（族子義）"},
+ "passages": [
+  {"id": "weizhu-p01", "layer": "本文", "quote": "豹子著字休明少以經行知名不應州郡之命大將軍梁冀辟不就"},
+  {"id": "weizhu-p02", "layer": "本文", "quote": "延熹二年桓帝公車備禮徴至霸陵稱疾歸乃入雲陽山采藥不返有司舉奏加罪帝特原之"},
+  {"id": "weizhu-p03", "layer": "本文", "quote": "曹節以陳蕃竇氏既誅海内多怨欲借寵時賢以為名白帝就家拜著東海相詔書逼切不得已解巾之郡政任威刑為受罰者所奏坐論輸左校"},
+  {"id": "weizhu-p04", "layer": "本文", "quote": "又後妻驕恣亂政以之失名竟歸為姦人所害𨼆者恥之"}
+ ],
+ "events": [
+  {"id": "weizhu-e01", "person": "wei-zhu", "kind": "辞退", "layer": "本文", "summary": "字は休明。経と行いで名を知られたが、州郡にも大將軍の梁冀の辟にも就かなかった。", "participants": [{"role": "辟した者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["weizhu-p01"], "links": [{"to": "weizhu-e02", "kind": "経路"}]},
+  {"id": "weizhu-e02", "person": "wei-zhu", "kind": "辞退", "date_original": "延熹二年", "date_reading": {"era": "延熹", "year": 2, "certainty": "文脈", "reason": "前に出る「延熹」の年の数えに続く。"}, "layer": "本文", "summary": "延熹二年、桓帝の備礼の徴に霸陵まで来て病と称して帰り、雲陽山に入って薬を採った。罪に問われたが、帝が赦した。", "participants": [{"role": "徴した者", "name": "桓帝", "person": "huan-di"}], "evidence": ["weizhu-p02"], "links": [{"to": "weizhu-e03", "kind": "経路"}]},
+  {"id": "weizhu-e03", "person": "wei-zhu", "kind": "任命", "office": "東海相", "layer": "本文", "summary": "陳蕃と竇武を誅した曹節が、時の賢者で名を借りようと東海相に任じた。詔に逼られて郡に就き、威刑に任せて訴えられ、左校に輸された。", "participants": [{"role": "相手", "name": "曹節", "person": "cao-jie"}, {"role": "相手", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["weizhu-p03"], "links": [{"to": "weizhu-e04", "kind": "経路"}]},
+  {"id": "weizhu-e04", "person": "wei-zhu", "kind": "死", "layer": "本文", "summary": "後妻が驕って政を乱し、名を失って、姦人に害された。隠者はこれを恥じた。", "evidence": ["weizhu-p04"]}
+ ],
+ "surveys": [
+  {"person": "wei-zhu", "topic": "孝廉", "status": "記載なし", "note": "韋彪傳の附の韋著の記事を終わりまで読んだ。辟も徴も断った。孝廉の記事は無い。"}
+ ]
+}

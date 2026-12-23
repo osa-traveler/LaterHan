@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 41, "juan_common": "11", "biography": "劉盆子傳"},
+ "passages": [
+  {"id": "liupenzi-p01", "layer": "本文", "quote": "劉盆子者太山式人城陽景王章之後也"},
+  {"id": "liupenzi-p02", "layer": "本文", "quote": "掠盆子及二兄恭茂皆在軍中"},
+  {"id": "liupenzi-p03", "layer": "本文", "quote": "屬右校卒吏劉俠卿主芻牧牛號曰牛吏"},
+  {"id": "liupenzi-p04", "layer": "本文", "quote": "崇等欲立帝求軍中景王後者得七十餘人"},
+  {"id": "liupenzi-p05", "layer": "本文", "quote": "盆子最幼後探得符諸將乃皆稱臣拜盆子時年十五被髪徒跣敝衣赭汗見衆拜恐畏欲啼"},
+  {"id": "liupenzi-p06", "layer": "本文", "quote": "茂謂曰善藏符盆子即齧折棄之復還依俠卿"},
+  {"id": "liupenzi-p07", "layer": "本文", "quote": "而猶從牧兒遨"},
+  {"id": "liupenzi-p08", "layer": "本文", "quote": "盆子惶恐日夜啼泣獨與中黄門共卧起唯得上觀閣而不聞外事"},
+  {"id": "liupenzi-p09", "layer": "本文", "quote": "恭惶恐起去盆子乃下牀解璽綬叩頭曰今設置縣官而為賊如故"},
+  {"id": "liupenzi-p10", "layer": "本文", "quote": "必欲殺盆子以塞責者無所離死"},
+  {"id": "liupenzi-p11", "layer": "本文", "quote": "因共抱持盆子帶以璽綬盆子號呼不得已"},
+  {"id": "liupenzi-p12", "layer": "本文", "quote": "謂盆子曰自知當死不對曰罪當應死猶幸上憐赦之耳帝笑曰兒大黠宗室無蚩者"},
+  {"id": "liupenzi-p13", "layer": "本文", "quote": "帝憐盆子賞賜甚厚以為趙王郎中後病失明賜滎陽均輸官地以為列肆使食其稅終身"},
+  {"id": "liupenzi-p14", "layer": "本文", "quote": "諸卿獨完全以付朕是三善也"}
+ ],
+ "events": [
+  {"id": "liupenzi-e01", "person": "liu-penzi", "kind": "出自", "layer": "本文", "summary": "太山式の人、城陽景王の章の後裔。赤眉が式を過ぎたとき、兄の恭・茂とともに掠われ、軍で牛を飼った。", "participants": [{"role": "兄", "name": "恭", "person": "liu-gong-sh", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "兄", "name": "茂"}], "evidence": ["liupenzi-p01", "liupenzi-p02", "liupenzi-p03"], "links": [{"to": "liupenzi-e02", "kind": "経路"}]},
+  {"id": "liupenzi-e02", "person": "liu-penzi", "kind": "即位", "date_original": "建世元年", "layer": "本文", "summary": "赤眉は「上將軍」の札を笥に入れ、近い一族の三人に年の順で引かせた。最も幼い盆子が引き当て、将たちが臣と称して拝むと、裸足で怯え、泣きそうになった。", "participants": [{"role": "立てた者", "name": "崇", "person": "fan-chong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liupenzi-p04", "liupenzi-p05"]},
+  {"id": "liupenzi-e03", "person": "liu-penzi", "kind": "逸話", "layer": "本文", "summary": "茂に「符をよくしまえ」と言われると、噛み折って棄てた。衣と車馬を整えられても、なお牧童と遊んだ。", "evidence": ["liupenzi-p06", "liupenzi-p07"]},
+  {"id": "liupenzi-e04", "person": "liu-penzi", "kind": "境遇", "layer": "本文", "summary": "長安では諸将が功を争って殺し合い、盆子は日夜泣いて、中黄門と起き臥しした。", "evidence": ["liupenzi-p08"]},
+  {"id": "liupenzi-e05", "person": "liu-penzi", "kind": "辞任", "date_original": "建武二年正月朔", "layer": "本文", "summary": "兄の恭に教えられ、建武二年の正月、璽綬を解いて叩頭し「必ず私を殺して責めを塞ぐなら、死を逃れない」と涙した。崇らは抱いて璽綬を帯びさせ、二十余日だけ静まった。", "participants": [{"role": "兄", "name": "恭", "person": "liu-gong-sh", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liupenzi-p09", "liupenzi-p10", "liupenzi-p11"], "links": [{"to": "liupenzi-e04", "kind": "応答"}, {"to": "liupenzi-e06", "kind": "経路"}]},
+  {"id": "liupenzi-e06", "person": "liu-penzi", "kind": "帰属", "layer": "本文", "summary": "宜陽で光武に降った。「死に当たるのを知っているか」と問われ「罪は死に当たるが、上が憐れんで赦されるのを願う」と答え、帝は「児は大いに黠い」と笑った。", "evidence": ["liupenzi-p12"], "links": [{"to": "liupenzi-e07", "kind": "経路"}]},
+  {"id": "liupenzi-e07", "person": "liu-penzi", "kind": "任命", "office": "趙王郎中", "layer": "本文", "summary": "趙王の郎中となり、のち失明すると、滎陽の均輸の地の税で身を終えるまで養われた。", "evidence": ["liupenzi-p13"]}
+ ],
+ "notes": [
+  {"id": "liupenzi-q01", "kind": "考察", "person": "liu-penzi", "persons": ["guangwu-di"], "title": "赤眉の三つの善", "detail": "光武は降った赤眉に、本からの妻を替えない、宗室を君に立てた、君の首を持って降らず全うして渡した、の三つを善いこととして挙げた。盆子が生き延びたのは、この三つめによる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["liupenzi-e06"], "evidence": ["liupenzi-p14"]}
+ ],
+ "surveys": [
+  {"person": "liu-penzi", "topic": "孝廉", "status": "該当なし", "note": "劉盆子傳を終わりまで読んだ。帝に立てられた人。推薦の記事は無い。"}
+ ]
+}

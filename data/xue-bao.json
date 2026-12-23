@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 69, "juan_common": "39", "biography": null},
+ "passages": [
+  {"id": "xuebao-p01", "layer": "本文", "quote": "汝南薛包孟嘗好學篤行喪母以至孝聞"},
+  {"id": "xuebao-p02", "layer": "本文", "quote": "積歲餘父母慙而還之後行六年服喪過乎哀"},
+  {"id": "xuebao-p03", "layer": "本文", "quote": "引其老者曰與我共事久若不能使也田廬取其荒頓者"},
+  {"id": "xuebao-p04", "layer": "本文", "quote": "弟子數破其産輙復賑給"},
+  {"id": "xuebao-p05", "layer": "本文", "quote": "建光中公車特徵至拜侍中包性恬虚稱疾不起以死自乞有詔賜告歸加禮如毛義"}
+ ],
+ "events": [
+  {"id": "xuebao-e01", "person": "xue-bao", "kind": "行状", "layer": "本文", "summary": "字は孟嘗。後妻を娶った父に憎まれて追い出され、舎の外、里門に廬して昏晨の礼を欠かさず、父母は恥じて帰らせた。", "evidence": ["xuebao-p01", "xuebao-p02"], "links": [{"to": "xuebao-e02", "kind": "経路"}]},
+  {"id": "xuebao-e02", "person": "xue-bao", "kind": "行状", "layer": "本文", "summary": "弟の子が分財を求めると、老いた奴婢、荒れた田廬、朽ちた器物を取り、弟の子が産を破るたび賑わした。", "participants": [{"role": "相手", "name": "弟子"}], "evidence": ["xuebao-p03", "xuebao-p04"]},
+  {"id": "xuebao-e03", "person": "xue-bao", "kind": "徴召", "category": "公車特徴", "office": "侍中", "date_original": "建光中", "layer": "本文", "summary": "建光中、公車の特徴で侍中とされたが、疾と称して起たず、死を以て願い、毛義と同じ礼で帰された。八十余で死んだ。", "participants": [{"role": "相手", "name": "毛義", "person": "mao-yi"}], "evidence": ["xuebao-p05"], "links": [{"to": "xuebao-e02", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "xue-bao", "topic": "孝廉", "status": "記載なし", "note": "底本の巻69の序の、薛包の記事を終わりまで読んだ。公車の特徴。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 85, "juan_common": "55", "biography": "千乘貞王伉傳"},
+ "passages": [
+  {"id": "liukuibohai-p01", "layer": "本文", "quote": "太后立桓帝弟蠡吾侯悝為勃海王奉鴻祀延熹八年悝謀為不道有司請廢之帝不忍乃貶為癭陶王食一縣"},
+  {"id": "liukuibohai-p02", "layer": "本文", "quote": "悝後因中常侍王甫求復國許謝錢五千萬帝臨崩遺詔復為勃海王悝知非甫功不肯還謝錢甫怒隂求其過"},
+  {"id": "liukuibohai-p03", "layer": "本文", "quote": "甫伺察以為有姦密告司𨽻校尉叚熲熹平元年遂收颯送北寺獄使尚書令亷忠誣奏颯等謀迎立悝大逆不道"},
+  {"id": "liukuibohai-p04", "layer": "本文", "quote": "迫責悝悝自殺妃妾十一人子女七十人伎女二十四人皆死獄中"},
+  {"id": "liukuibohai-p05", "layer": "本文", "quote": "衆庶莫不憐之"}
+ ],
+ "events": [
+  {"id": "liukuibohai-e01", "person": "liu-kui-bohai", "kind": "封爵", "date_original": "延熹八年", "date_reading": {"era": "延熹", "year": 8, "certainty": "文脈", "reason": "前に出る「延熹」の年の数えに続く。"}, "layer": "本文", "summary": "桓帝の弟、蠡吾侯。鴻の祀りを奉じて勃海王に立てられたが、不道を謀ったとして癭陶王に貶された。", "participants": [{"role": "兄", "name": "帝", "person": "huan-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "立てた者", "name": "太后", "person": "liang-taihou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liukuibohai-p01"]},
+  {"id": "liukuibohai-e02", "person": "liu-kui-bohai", "kind": "請託", "layer": "本文", "summary": "王甫に、國を復せば五千万を謝すと約したが、桓帝の遺詔で復したので甫の功ではないと知って払わなかった。甫は怒って過ちを求めた。", "participants": [{"role": "頼まれた者", "name": "王甫", "person": "wang-fu"}, {"role": "怒った者", "name": "甫", "person": "wang-fu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liukuibohai-p02"], "links": [{"to": "liukuibohai-e01", "kind": "応答"}]},
+  {"id": "liukuibohai-e03", "person": "liu-kui-bohai", "kind": "死", "date_original": "熹平元年", "date_reading": {"era": "熹平", "year": 1, "certainty": "文脈", "reason": "前に出る「熹平」の年の数えに続く。"}, "layer": "本文", "summary": "鄭颯らと立とうとしたと、廉忠に誣奏させられ、熹平元年に迫られて自殺した。妃妾十一人、子女七十人、伎女二十四人が獄で死んだ。", "participants": [{"role": "陥れた者", "name": "甫", "person": "wang-fu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "叚熲", "person": "duan-jiong"}], "evidence": ["liukuibohai-p03", "liukuibohai-p04", "liukuibohai-p05"], "links": [{"to": "liukuibohai-e02", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "liu-kui-bohai", "topic": "孝廉", "status": "該当なし", "note": "千乘貞王伉傳の附の勃海王悝の記事を終わりまで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 80, "juan_common": "50", "biography": "樂成靖王黨傳"},
+ "passages": [
+  {"id": "liudang-p01", "layer": "本文", "quote": "黨聰慧善史書喜正文字與肅宗同年尤相親愛"},
+  {"id": "liudang-p02", "layer": "本文", "quote": "黨召哀置入宫與通初欲上書告之黨恐懼乃宻賂哀置姊焦使殺初事發覺黨乃縊殺内侍三人以絶口語"},
+  {"id": "liudang-p03", "layer": "本文", "quote": "永元七年國相舉奏之和帝詔削東光"},
+  {"id": "liudang-p04", "layer": "本文", "quote": "立二十五年薨子哀王崇嗣"}
+ ],
+ "events": [
+  {"id": "liudang-e01", "person": "liu-dang", "kind": "学業", "layer": "本文", "summary": "聰慧で史書を善くし、文字を正すのを喜んだ。肅宗と同い年で最も親愛された。", "participants": [{"role": "相手", "name": "肅宗", "person": "zhang-di"}], "evidence": ["liudang-p01"], "links": [{"to": "liudang-e02", "kind": "経路"}]},
+  {"id": "liudang-e02", "person": "liu-dang", "kind": "暴虐", "date_original": "永元七年", "date_reading": {"era": "永元", "year": 7, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "故の掖庭技人の哀置を宮に入れて通じ、夫が告げようとすると、その姉に夫を殺させ、発覚すると内侍三人を縊って口を絶った。國相に奏され県を削られた。", "participants": [{"role": "相手", "name": "和帝", "person": "he-di"}, {"role": "殺された者", "name": "初"}], "evidence": ["liudang-p02", "liudang-p03"], "links": [{"to": "liudang-e03", "kind": "経路"}]},
+  {"id": "liudang-e03", "person": "liu-dang", "kind": "死", "layer": "本文", "summary": "二十五年立って死んだ。", "evidence": ["liudang-p04"]}
+ ],
+ "surveys": [
+  {"person": "liu-dang", "topic": "孝廉", "status": "該当なし", "note": "樂成靖王黨傳を、子孫まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

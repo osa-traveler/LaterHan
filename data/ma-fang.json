@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 54, "juan_common": "24", "biography": "馬援傳（子廖子防兄子嚴族孫棱）"},
+ "passages": [
+  {"id": "mafang-p01", "layer": "本文", "quote": "防字江平永平十二年與弟光俱為黃門侍郎肅宗即位拜防中郎將稍遷城門校尉"},
+  {"id": "mafang-p02", "layer": "本文", "quote": "建初二年金城隴西保塞羌皆反拜防行車騎將軍事以長水校尉耿恭副"},
+  {"id": "mafang-p03", "layer": "本文", "quote": "多樹幡幟揚言大兵旦當進"},
+  {"id": "mafang-p04", "layer": "本文", "quote": "遂解臨洮圍"},
+  {"id": "mafang-p05", "layer": "本文", "quote": "布橋迫急將種人萬餘降"},
+  {"id": "mafang-p06", "layer": "本文", "quote": "防貴寵最盛與九卿絶席"},
+  {"id": "mafang-p07", "layer": "本文", "quote": "肅宗親御章臺下殿陳鼎爼自臨冠之"},
+  {"id": "mafang-p08", "layer": "本文", "quote": "京兆杜篤之徒數百人常為食客居門下刺史守令多出其家"},
+  {"id": "mafang-p09", "layer": "本文", "quote": "防又多牧馬畜賦歛羌胡帝不喜之數加譴勅"},
+  {"id": "mafang-p10", "layer": "本文", "quote": "有司奏防兄弟奢侈踰僭濁亂聖化悉免就國"},
+  {"id": "mafang-p11", "layer": "本文", "quote": "及竇憲誅光坐與厚善復免就封後憲奴誣光與憲逆自殺"},
+  {"id": "mafang-p12", "layer": "本文", "quote": "防為翟鄉侯"},
+  {"id": "mafang-p13", "layer": "本文", "quote": "上書乞歸本郡和帝聽之十三年卒"}
+ ],
+ "events": [
+  {"id": "mafang-e01", "person": "ma-fang", "kind": "任命", "office": "黄門侍郎・中郎將・城門校尉", "date_original": "永平十二年", "layer": "本文", "summary": "字は江平。弟の光とともに黄門侍郎、肅宗の中郎將、城門校尉。", "participants": [{"role": "弟", "name": "光", "person": "ma-guang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mafang-p01"], "links": [{"to": "mafang-e02", "kind": "経路"}]},
+  {"id": "mafang-e02", "person": "ma-fang", "kind": "戦功", "office": "行車騎將軍事", "date_original": "建初二年", "layer": "本文", "summary": "建初二年、行車騎將軍事として耿恭を副に羌を撃った。険しい臨洮の手前に旗を多く立てて大兵と見せ、囲みを解いた。三道から挟み、布橋を降した。", "participants": [{"role": "部将", "name": "耿恭", "person": "geng-gong"}, {"role": "敗れた者", "name": "布橋"}], "evidence": ["mafang-p02", "mafang-p03", "mafang-p04", "mafang-p05"], "links": [{"to": "mafang-e03", "kind": "作用"}]},
+  {"id": "mafang-e03", "person": "ma-fang", "kind": "専権", "office": "車騎將軍・光祿勲", "layer": "本文", "summary": "九卿と席を絶ち、子の冠礼に帝が自ら臨んだ。奴婢は千人以上、街に連なる第、郊廟に比べる楽。杜篤の徒数百人が食客となり、刺史守令は多くその家から出た。", "participants": [{"role": "客", "name": "杜篤", "person": "du-du"}], "evidence": ["mafang-p06", "mafang-p07", "mafang-p08"]},
+  {"id": "mafang-e04", "person": "ma-fang", "kind": "譴責", "date_original": "八年", "date_reading": {"era": "建初", "year": 8, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "馬を牧い羌胡から取り立てたのを帝が喜ばず、しばしば譴めた。八年、兄の子の豫の怨謗を機に、奢侈踰僭として國に就かされた。", "participants": [{"role": "責めた帝", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["mafang-p09", "mafang-p10"], "links": [{"to": "mafang-e03", "kind": "応答"}, {"to": "mafang-e05", "kind": "経路"}]},
+  {"id": "mafang-e05", "person": "ma-fang", "kind": "死", "date_original": "十三年", "date_reading": {"era": "永元", "year": 13, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "竇憲の誅で弟の光が誣いられて自殺し、丹陽に徙封された。本郡に帰るのを許され、十三年に死んだ。", "participants": [{"role": "連坐のもと", "name": "竇憲", "person": "dou-xian"}], "evidence": ["mafang-p11", "mafang-p12", "mafang-p13"]}
+ ],
+ "surveys": [
+  {"person": "ma-fang", "topic": "孝廉", "status": "記載なし", "note": "馬援傳の附の馬防の記事を、光まで読んだ。外戚で黄門侍郎。孝廉の記事は無い。"}
+ ]
+}

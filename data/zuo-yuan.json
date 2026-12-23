@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 98, "juan_common": "68", "biography": "郭太𫝊"},
+ "passages": [
+  {"id": "zuoyuan-p01", "layer": "本文", "quote": "為郡學生犯法見斥林宗嘗遇諸路為設酒肴以慰之"},
+  {"id": "zuoyuan-p02", "layer": "本文", "quote": "慎勿恚恨責躬而已"},
+  {"id": "zuoyuan-p03", "layer": "本文", "quote": "人而不仁疾之已甚亂也"},
+  {"id": "zuoyuan-p04", "layer": "本文", "quote": "結客欲報諸生其日林宗在學原愧負前言因遂罷去"}
+ ],
+ "events": [
+  {"id": "zuoyuan-e01", "person": "zuo-yuan", "kind": "救済", "layer": "本文", "summary": "郡学を斥けられた原に、林宗は路で酒肴を設け、盜賊や駔でさえ忠臣・名賢となったと説き「恚恨するな、己を責めよ」と慰めた。悪人を絶たぬと譏る者には「疾みすぎれば乱となる」と答えた。", "participants": [{"role": "相手", "name": "林宗", "person": "guo-linzong"}], "evidence": ["zuoyuan-p01", "zuoyuan-p02", "zuoyuan-p03"], "links": [{"to": "zuoyuan-e02", "kind": "作用"}]},
+  {"id": "zuoyuan-e02", "person": "zuo-yuan", "kind": "行状", "layer": "本文", "summary": "のち忿って客を結び諸生に報いようとしたが、その日林宗が学にいたので、前の言に負くのを愧じて去った。", "participants": [{"role": "相手", "name": "林宗", "person": "guo-linzong"}], "evidence": ["zuoyuan-p04"]}
+ ],
+ "surveys": [
+  {"person": "zuo-yuan", "topic": "孝廉", "status": "記載なし", "note": "郭太傳の附の左原の記事を終わりまで読んだ。郡学の学生。孝廉の記事は無い。"}
+ ]
+}

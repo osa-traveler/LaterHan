@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "董鈞傳"},
+ "passages": [
+  {"id": "dongjun-p01", "layer": "本文", "quote": "董鈞字文伯犍為資中人也習慶氏禮事大鴻臚王臨"},
+  {"id": "dongjun-p02", "layer": "本文", "quote": "元始中舉明經遷廪犧令病去官"},
+  {"id": "dongjun-p03", "layer": "本文", "quote": "建武中舉孝亷辟司徒府"},
+  {"id": "dongjun-p04", "layer": "本文", "quote": "建武中舉孝亷辟司徒府鈞博通古今數言政事"},
+  {"id": "dongjun-p05", "layer": "本文", "quote": "永平中為博士時草創五郊祭祀及宗廟禮樂威儀章服輒令鈞參議多見從用當世稱為通儒"},
+  {"id": "dongjun-p06", "layer": "本文", "quote": "累遷五官中郎將常敎授門生百餘人後坐事左轉騎都尉年七十餘卒於家"}
+ ],
+ "events": [
+  {"id": "dongjun-e01", "person": "dong-jun", "kind": "学業", "layer": "本文", "summary": "字は文伯、犍為資中の人。大鴻臚の王臨に師事して慶氏禮を習った。", "participants": [{"role": "師", "name": "王臨"}], "evidence": ["dongjun-p01"]},
+  {"id": "dongjun-e02", "person": "dong-jun", "kind": "推薦", "category": "明經", "office": "廪犧令", "date_original": "元始中", "layer": "本文", "count_status": "1件", "summary": "元始中、明經に挙げられて廪犧令に遷り、病で去った。", "evidence": ["dongjun-p02"], "links": [{"to": "dongjun-e03", "kind": "経路"}]},
+  {"id": "dongjun-e03", "person": "dong-jun", "kind": "推薦", "category": "孝廉", "date_original": "建武中", "layer": "本文", "count_status": "1件", "summary": "建武中、孝廉に挙げられた。", "evidence": ["dongjun-p03"], "links": [{"to": "dongjun-e04", "kind": "経路"}]},
+  {"id": "dongjun-e04", "person": "dong-jun", "kind": "辟召", "date_original": "建武中", "layer": "本文", "count_status": "1件", "summary": "司徒府に辟され、たびたび政を言った。", "evidence": ["dongjun-p04"], "links": [{"to": "dongjun-e05", "kind": "経路"}]},
+  {"id": "dongjun-e05", "person": "dong-jun", "kind": "事績", "office": "博士", "date_original": "永平中", "layer": "本文", "summary": "永平中に博士。五郊の祭祀と宗廟の礼楽・威儀・章服を創るのに参議し、多く用いられて通儒と称された。", "evidence": ["dongjun-p05"], "links": [{"to": "dongjun-e06", "kind": "経路"}]},
+  {"id": "dongjun-e06", "person": "dong-jun", "kind": "任命", "office": "五官中郎將・騎都尉", "layer": "本文", "summary": "五官中郎將となり、門生は百余人。事に坐して騎都尉に左遷され、七十余で家で死んだ。", "evidence": ["dongjun-p06"]}
+ ],
+ "surveys": [
+  {"person": "dong-jun", "topic": "孝廉", "status": "記載あり", "note": "董鈞傳を終わりまで読んだ。元始中の明經のあと「建武中舉孝亷辟司徒府」。前漢の末に官に就いた人が、後漢で孝廉に挙げられた例。"}
+ ]
+}

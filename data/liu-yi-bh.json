@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110上", "juan_common": "80上", "biography": "劉毅傳"},
+ "passages": [
+  {"id": "liuyibh-p01", "layer": "本文", "quote": "劉毅北海敬王子也初封平望侯永元中坐事奪爵"},
+  {"id": "liuyibh-p02", "layer": "本文", "quote": "毅少有文辯稱元初元年上漢徳論并憲論十二篇時劉珍鄧耽尹兌馬融共上書稱其美安帝嘉之賜錢三萬拜議郎"}
+ ],
+ "events": [
+  {"id": "liuyibh-e01", "person": "liu-yi-bh", "kind": "封爵", "layer": "本文", "summary": "北海敬王の子で平望侯に封じられ、永元中に坐して爵を奪われた。", "evidence": ["liuyibh-p01"]},
+  {"id": "liuyibh-e02", "person": "liu-yi-bh", "kind": "著作", "office": "議郎", "date_original": "元初元年", "layer": "本文", "summary": "元初元年、漢徳論と憲論十二篇を上った。劉珍・鄧耽・尹兌・馬融が美しさを称え、安帝は銭三万を賜って議郎とした。", "participants": [{"role": "推薦者", "name": "劉珍", "person": "liu-zhen"}, {"role": "推薦者", "name": "馬融", "person": "ma-rong"}, {"role": "評価者", "name": "安帝", "person": "an-di"}], "evidence": ["liuyibh-p02"], "links": [{"to": "liuyibh-e01", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "liu-yi-bh", "topic": "孝廉", "status": "記載なし", "note": "劉毅傳を終わりまで読んだ。宗室。孝廉の記事は無い。"}
+ ]
+}

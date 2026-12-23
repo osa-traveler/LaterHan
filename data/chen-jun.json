@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 48, "juan_common": "18", "biography": "陳俊傳"},
+ "passages": [
+  {"id": "chenjun-p01", "layer": "本文", "quote": "陳俊字子昭南陽西鄂人也少為郡吏更始立以宗室劉嘉為太常將軍俊為長史光武徇河北嘉遣書薦俊光武以為安集掾"},
+  {"id": "chenjun-p02", "layer": "本文", "quote": "俊下馬手接短兵所向必破"},
+  {"id": "chenjun-p03", "layer": "本文", "quote": "光武望而歎曰戰將盡如是豈有憂哉"},
+  {"id": "chenjun-p04", "layer": "本文", "quote": "宜令輕騎出賊前使百姓各自堅守壁以絶其食可不戰而殄也光武然之"},
+  {"id": "chenjun-p05", "layer": "本文", "quote": "困此虜者將軍策也"},
+  {"id": "chenjun-p06", "layer": "本文", "quote": "漢言於帝曰非陳俊莫䏻定此郡於是拜俊太山太守行大將軍事"},
+  {"id": "chenjun-p07", "layer": "本文", "quote": "徙俊為琅邪太守領將軍如故齊地素聞俊名入界盗賊皆解散"},
+  {"id": "chenjun-p08", "layer": "本文", "quote": "張歩畔還琅邪俊追討斬之"},
+  {"id": "chenjun-p09", "layer": "本文", "quote": "俊得撫貧弱表有義檢制軍吏不得與郡縣相干百姓歌之"}
+ ],
+ "events": [
+  {"id": "chenjun-e01", "person": "chen-jun", "kind": "推薦", "category": "薦", "office": "長史・安集掾", "layer": "本文", "count_status": "1件", "summary": "字は子昭、南陽西鄂の人。郡の吏、劉嘉の長史。嘉が書で光武に薦め、安集掾となった。", "participants": [{"role": "推薦者", "name": "嘉", "person": "liu-jia-sy", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "用いた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["chenjun-p01"], "links": [{"to": "chenjun-e02", "kind": "経路"}]},
+  {"id": "chenjun-e02", "person": "chen-jun", "kind": "戦功", "office": "彊弩將軍", "layer": "本文", "summary": "五校と安次に戦い、馬を下りて短兵を接し、光武に「戦将がみなこうなら憂いはない」と歎じさせた。", "participants": [{"role": "評価者", "name": "光武", "person": "guangwu-di"}], "evidence": ["chenjun-p02", "chenjun-p03"], "links": [{"to": "chenjun-e03", "kind": "経路"}]},
+  {"id": "chenjun-e03", "person": "chen-jun", "kind": "進言", "layer": "本文", "summary": "軽騎で賊の前へ出て百姓に壁を守らせ、食を断てと説き、そのとおりにして賊は散り敗れた。", "participants": [{"role": "納れた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["chenjun-p04", "chenjun-p05"], "links": [{"to": "chenjun-e04", "kind": "経路"}]},
+  {"id": "chenjun-e04", "person": "chen-jun", "kind": "推薦", "category": "薦", "office": "太山太守", "layer": "本文", "count_status": "1件", "summary": "吳漢が「陳俊でなければ太山は定まらない」と言い、太山太守となった。", "participants": [{"role": "推薦者", "name": "漢", "person": "wu-han", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["chenjun-p06"], "links": [{"to": "chenjun-e05", "kind": "経路"}]},
+  {"id": "chenjun-e05", "person": "chen-jun", "kind": "治績", "office": "琅邪太守", "layer": "本文", "summary": "琅邪太守に徙ると、名を聞いて盗賊は界で散った。張步を斬り、青徐の征討を専らにし、貧弱を撫で、軍吏に郡縣と干わらせなかった。百姓が歌った。", "participants": [{"role": "殺された者", "name": "張歩", "person": "zhang-bu"}], "evidence": ["chenjun-p07", "chenjun-p08", "chenjun-p09"]}
+ ],
+ "surveys": [
+  {"person": "chen-jun", "topic": "孝廉", "status": "記載なし", "note": "陳俊傳を終わりまで読んだ。郡の吏と劉嘉の薦め。孝廉の記事は無い。"}
+ ]
+}

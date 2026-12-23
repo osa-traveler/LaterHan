@@ -1,0 +1,21 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 57, "juan_common": "27", "biography": "鄭均傳"},
+ "passages": [
+  {"id": "zhengjun-p01", "layer": "本文", "quote": "兄為縣吏頗受禮遺均數諌止不聼則脫身為傭歳餘得錢帛歸以與兄曰物盡可復得為吏坐臧終身捐棄兄感其言遂為㢘潔"},
+  {"id": "zhengjun-p02", "layer": "本文", "quote": "郡將欲必致之使縣令譎將詣門既至卒不能屈"},
+  {"id": "zhengjun-p03", "layer": "本文", "quote": "建初三年司徒鮑昱辟之後舉直言並不詣"},
+  {"id": "zhengjun-p04", "layer": "本文", "quote": "六年公車特徴再遷尚書數納忠言肅宗敬重之後以病乞骸骨拜議郎告歸"},
+  {"id": "zhengjun-p05", "layer": "本文", "quote": "義躬履遜讓比徴辭病淳潔之風東州稱仁"},
+  {"id": "zhengjun-p06", "layer": "本文", "quote": "帝東廵過任城乃幸均舍勑賜尚書祿以終其身時人號為白衣尚書"}
+ ],
+ "events": [
+  {"id": "zhengjun-e01", "person": "zheng-jun", "kind": "進言", "layer": "本文", "summary": "字は仲虞。県吏の兄が礼遺を受けるのを諫めて聴かれず、傭われて一年余りの銭を兄に渡し「物は尽きても得られるが、吏が贓に坐せば終身捨てられる」と言った。兄は廉潔となった。", "participants": [{"role": "諫められた者", "name": "兄"}], "evidence": ["zhengjun-p01"], "links": [{"to": "zhengjun-e02", "kind": "経路"}]},
+  {"id": "zhengjun-e02", "person": "zheng-jun", "kind": "辞退", "category": "直言", "date_original": "建初三年", "date_reading": {"era": "建初", "year": 3, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "寡婦の嫂と孤児を養い、州郡の辟を避けた。県令が謀って門まで連れて来ても屈しなかった。司徒の鮑昱の辟と直言の挙にも応じなかった。", "participants": [{"role": "辟した者", "name": "鮑昱", "person": "bao-yu"}], "evidence": ["zhengjun-p02", "zhengjun-p03"], "links": [{"to": "zhengjun-e03", "kind": "経路"}]},
+  {"id": "zhengjun-e03", "person": "zheng-jun", "kind": "任命", "category": "公車特徴", "office": "尚書・議郎", "date_original": "六年", "date_reading": {"era": "建初", "year": 6, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "六年、公車の徴で出て尚書に再遷し、忠言した。病で議郎として帰った。", "participants": [{"role": "相手", "name": "肅宗", "person": "zhang-di"}], "evidence": ["zhengjun-p04"]},
+  {"id": "zhengjun-e04", "person": "zheng-jun", "kind": "顕彰", "date_original": "元和元年", "date_reading": {"era": "元和", "year": 1, "certainty": "文脈", "reason": "前に出る「元和」の年の数えに続く。"}, "layer": "本文", "summary": "毛義とともに「淳潔の風、東州に仁と称す」と穀千斛を賜り、翌年は帝が家に幸して終身の尚書の禄を賜った。人は「白衣尚書」と呼んだ。", "participants": [{"role": "相手", "name": "義", "person": "mao-yi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "賜った者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhengjun-p05", "zhengjun-p06"], "links": [{"to": "zhengjun-e03", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "zheng-jun", "topic": "孝廉", "status": "記載なし", "note": "鄭均傳を終わりまで読んだ。直言に挙げられて詣らず、公車の徴。孝廉の記事は無い。"}
+ ]
+}

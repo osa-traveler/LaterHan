@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "任末傳"},
+ "passages": [
+  {"id": "renmo-p01", "layer": "本文", "quote": "任末字叔本蜀郡繁人也少習齊詩遊京師敎授十餘年"},
+  {"id": "renmo-p02", "layer": "本文", "quote": "友人董奉徳於洛陽病亡末乃躬推鹿車載奉德喪致其墓所由是知名"},
+  {"id": "renmo-p03", "layer": "本文", "quote": "為郡功曹辭以病免"},
+  {"id": "renmo-p04", "layer": "本文", "quote": "後奔師喪於道物故臨命勅兄子造曰必致我尸於師門使死而有知魂靈不慙如其無知得土而已造從之"}
+ ],
+ "events": [
+  {"id": "renmo-e01", "person": "ren-mo", "kind": "学業", "layer": "本文", "summary": "字は叔本、蜀郡繁の人。齊詩を習い、京師に遊んで十余年教えた。", "evidence": ["renmo-p01"]},
+  {"id": "renmo-e02", "person": "ren-mo", "kind": "交友", "layer": "本文", "summary": "友人の董奉徳が洛陽で病死すると、自ら鹿車を押して亡骸を墓所まで届け、名を知られた。", "participants": [{"role": "友", "name": "董奉徳"}], "evidence": ["renmo-p02"], "links": [{"to": "renmo-e04", "kind": "作用"}]},
+  {"id": "renmo-e03", "person": "ren-mo", "kind": "辞任", "office": "功曹", "layer": "本文", "summary": "郡の功曹となり、病と辞して免じた。", "evidence": ["renmo-p03"]},
+  {"id": "renmo-e04", "person": "ren-mo", "kind": "死", "layer": "本文", "summary": "師の喪に奔る途中で死んだ。臨終に兄の子の造へ「必ず屍を師の門に届けよ。死んで知があれば魂は慙じず、知がなければ土を得るだけだ」と命じ、造は従った。", "evidence": ["renmo-p04"]}
+ ],
+ "surveys": [
+  {"person": "ren-mo", "topic": "孝廉", "status": "記載なし", "note": "任末傳を終わりまで読んだ。郡の功曹。孝廉の記事は無い。"}
+ ]
+}

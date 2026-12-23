@@ -1,0 +1,24 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 57, "juan_common": "27", "biography": "呉良傳"},
+ "passages": [
+  {"id": "wuliang-p01", "layer": "本文", "quote": "吳良字大儀齊國臨淄人也"},
+  {"id": "wuliang-p02", "layer": "本文", "quote": "望佞邪之人欺謟無狀願勿受其觴太守歛容而止讌罷轉良為功曹恥以言受進終不肯謁"},
+  {"id": "wuliang-p03", "layer": "本文", "quote": "驃騎將軍東平王蒼聞而辟之署為西曹"},
+  {"id": "wuliang-p04", "layer": "本文", "quote": "上疏薦良"},
+  {"id": "wuliang-p05", "layer": "本文", "quote": "顯宗以示公卿曰前以事見良鬚髮皓然衣冠甚偉"},
+  {"id": "wuliang-p06", "layer": "本文", "quote": "今以良為議郎"},
+  {"id": "wuliang-p07", "layer": "本文", "quote": "信陽侯就倚恃外戚干犯乗輿無人臣禮為大不敬匡執法守正反下於理"},
+  {"id": "wuliang-p08", "layer": "本文", "quote": "帝雖赦匡猶左轉良為即邱長"},
+  {"id": "wuliang-p09", "layer": "本文", "quote": "後遷司徒長史每處大議輙據經典不希㫖偶俗以徼時譽後坐事免復拜議郎卒於官"}
+ ],
+ "events": [
+  {"id": "wuliang-e01", "person": "wu-liang", "kind": "進言", "office": "郡吏", "layer": "本文", "summary": "字は大儀。元日、門下掾の王望が太守の功徳を称えて觴を挙げると、下座から「佞邪の人の諂い。受けるな」と進み出た。功曹にされると、言で進むのを恥じて断った。", "participants": [{"role": "退けられた者", "name": "望", "person": "wang-wang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wuliang-p01", "wuliang-p02"], "links": [{"to": "wuliang-e02", "kind": "作用"}]},
+  {"id": "wuliang-e02", "person": "wu-liang", "kind": "推薦", "category": "薦", "office": "西曹・議郎", "layer": "本文", "count_status": "1件", "summary": "東平王蒼が辟し、宿衞に備えるべきと薦めた。顯宗は「鬚髪は皓く衣冠は偉い」と、試さずに議郎とした。", "participants": [{"role": "推薦者", "name": "蒼", "person": "liu-cang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "命じた者", "name": "顯宗", "person": "ming-di"}], "evidence": ["wuliang-p03", "wuliang-p04", "wuliang-p05", "wuliang-p06"], "links": [{"to": "wuliang-e03", "kind": "経路"}]},
+  {"id": "wuliang-e03", "person": "wu-liang", "kind": "上言", "office": "即邱長", "layer": "本文", "summary": "外戚の陰就の車が禁衞を犯し、これを止めた車府令の徐匡が責められると、「就は大不敬、匡は法を守った」と上言して左遷された。", "participants": [{"role": "弾劾された者", "name": "就", "person": "yin-jiu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "救われた者", "name": "匡"}], "evidence": ["wuliang-p07", "wuliang-p08"], "links": [{"to": "wuliang-e04", "kind": "経路"}]},
+  {"id": "wuliang-e04", "person": "wu-liang", "kind": "任命", "office": "司徒長史・議郎", "layer": "本文", "summary": "司徒長史。大議のたびに経典により、意旨に迎合しなかった。議郎に復して死んだ。", "evidence": ["wuliang-p09"]}
+ ],
+ "surveys": [
+  {"person": "wu-liang", "topic": "孝廉", "status": "記載なし", "note": "呉良傳を終わりまで読んだ。東平王の薦め。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "計子勲傳"},
+ "passages": [
+  {"id": "jizixunx-p01", "layer": "本文", "quote": "計子勲者不知何郡縣人皆謂數百歲行來於人間一旦忽言日中當死主人與之葛衣子勲服而正寢至日中果死"}
+ ],
+ "events": [
+  {"id": "jizixunx-e01", "person": "ji-zixun-x", "kind": "死", "layer": "本文", "summary": "郡縣は知られず、数百歳といわれた。ある朝、日中に死ぬと言い、主人のくれた葛衣を着て寝て、日中に死んだ。", "evidence": ["jizixunx-p01"]}
+ ],
+ "surveys": [
+  {"person": "ji-zixun-x", "topic": "孝廉", "status": "記載なし", "note": "計子勲傳を終わりまで読んだ。官も孝廉の記事も無い。"}
+ ]
+}

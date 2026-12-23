@@ -1,0 +1,22 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 52, "juan_common": "22", "biography": "杜茂傳"},
+ "passages": [
+  {"id": "dumao-p01", "layer": "本文", "quote": "杜茂字諸公南陽冠軍人也初歸光武於河北為中堅將軍常從征伐世祖即位拜大將軍封樂鄉侯"},
+  {"id": "dumao-p02", "layer": "本文", "quote": "茂率捕虜將軍馬武進攻西防數月拔之彊奔董憲"},
+  {"id": "dumao-p03", "layer": "本文", "quote": "茂戰軍敗引入樓煩城"},
+  {"id": "dumao-p04", "layer": "本文", "quote": "因發邊卒築亭候脩烽火"},
+  {"id": "dumao-p05", "layer": "本文", "quote": "茂亦建屯田驢車轉運"},
+  {"id": "dumao-p06", "layer": "本文", "quote": "芳遂亡入匈奴"},
+  {"id": "dumao-p07", "layer": "本文", "quote": "十五年坐斷兵馬廪縑使軍吏殺人免官削户邑定封參蘧鄉侯"}
+ ],
+ "events": [
+  {"id": "dumao-e01", "person": "du-mao", "kind": "帰属", "office": "中堅將軍・大將軍", "layer": "本文", "summary": "字は諸公、南陽冠軍の人。河北で光武に帰し中堅將軍。", "participants": [{"role": "用いた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["dumao-p01"], "links": [{"to": "dumao-e02", "kind": "経路"}]},
+  {"id": "dumao-e02", "person": "du-mao", "kind": "戦功", "office": "驃騎大將軍", "date_original": "五年春", "date_reading": {"era": "建武", "year": 5, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "驃騎大將軍として西防を抜き、佼彊を走らせた。", "participants": [{"role": "共同者", "name": "馬武", "person": "ma-wu"}, {"role": "敗れた者", "name": "彊"}], "evidence": ["dumao-p02"], "links": [{"to": "dumao-e03", "kind": "経路"}]},
+  {"id": "dumao-e03", "person": "du-mao", "kind": "治績", "layer": "本文", "summary": "盧芳の将と匈奴に敗れたのち、辺を鎮めて亭候を築き烽火を修め、屯田と驢車の転運を行い、鴈門が平らいだ。", "participants": [{"role": "敵", "name": "芳", "person": "lu-fang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dumao-p03", "dumao-p04", "dumao-p05", "dumao-p06"], "links": [{"to": "dumao-e04", "kind": "経路"}]},
+  {"id": "dumao-e04", "person": "du-mao", "kind": "免職", "date_original": "十五年", "date_reading": {"era": "建武", "year": 15, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "十五年、廩の縑を断ち、軍吏に人を殺させた罪で官を免じ、参蘧鄉侯に落とされた。", "evidence": ["dumao-p07"]}
+ ],
+ "surveys": [
+  {"person": "du-mao", "topic": "孝廉", "status": "記載なし", "note": "杜茂傳を、附の郭凉まで読んだ。孝廉の記事は無い。"}
+ ]
+}

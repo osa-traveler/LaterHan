@@ -1,0 +1,15 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 98, "juan_common": "68", "biography": "郭太𫝊"},
+ "passages": [
+  {"id": "songguo-p01", "layer": "本文", "quote": "宋果字仲乙扶風人也性輕悍憙與人報讎為郡縣所疾林宗乃訓之義方懼以禍敗果感悔叩頭謝負遂改節自𠡠"},
+  {"id": "songguo-p02", "layer": "本文", "quote": "後以烈氣聞辟公府侍御史并州刺史所在能化"}
+ ],
+ "events": [
+  {"id": "songguo-e01", "person": "song-guo", "kind": "発見", "layer": "本文", "summary": "字は仲乙。軽悍で人のために仇を報い、郡県に疾まれた。林宗に義方を訓え禍敗を懼れさせられ、叩頭して節を改めた。", "participants": [{"role": "相手", "name": "林宗", "person": "guo-linzong"}], "evidence": ["songguo-p01"], "links": [{"to": "songguo-e02", "kind": "経路"}]},
+  {"id": "songguo-e02", "person": "song-guo", "kind": "任命", "office": "侍御史・并州刺史", "layer": "本文", "summary": "のち烈気で聞こえ、公府に辟され、侍御史、并州刺史。在る所で人を化した。", "evidence": ["songguo-p02"]}
+ ],
+ "surveys": [
+  {"person": "song-guo", "topic": "孝廉", "status": "記載なし", "note": "郭太傳の附の宋果の記事を終わりまで読んだ。公府の辟。孝廉の記事は無い。"}
+ ]
+}

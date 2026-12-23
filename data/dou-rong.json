@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 53, "juan_common": "23", "biography": "竇融傳　（弟子固曾孫憲𤣥孫章）"},
+ "passages": [
+  {"id": "dourong-p01", "layer": "本文", "quote": "竇融字周公扶風平陵人也七世祖廣國孝文皇后之弟"},
+  {"id": "dourong-p02", "layer": "本文", "quote": "以任俠為名然事母兄養弱弟内修行義"},
+  {"id": "dourong-p03", "layer": "本文", "quote": "拜為波水將軍"},
+  {"id": "dourong-p04", "layer": "本文", "quote": "杜絶河津足以自守此遺種處也"},
+  {"id": "dourong-p05", "layer": "本文", "quote": "融於是日往守萌辭讓鉅鹿圖出河西萌為言更始乃得為張掖屬國都尉"},
+  {"id": "dourong-p06", "layer": "本文", "quote": "統等計議曰今天下擾亂未知所歸河西斗絶在羌胡中不同心戮力則不能自守權鈞力齊復無以相率當推一人為大將軍共全五郡觀時變動"},
+  {"id": "dourong-p07", "layer": "本文", "quote": "乃推融行河西五郡大將軍事"},
+  {"id": "dourong-p08", "layer": "本文", "quote": "高可為六國下不失尉佗"},
+  {"id": "dourong-p09", "layer": "本文", "quote": "融小心精詳遂決策東向五年夏遣長史劉鈞奉書獻馬先是帝"},
+  {"id": "dourong-p10", "layer": "本文", "quote": "權在將軍舉足左右便有輕重"},
+  {"id": "dourong-p11", "layer": "本文", "quote": "因授融為涼州牧"},
+  {"id": "dourong-p12", "layer": "本文", "quote": "城郭皆為丘墟生人轉於溝壑"},
+  {"id": "dourong-p13", "layer": "本文", "quote": "囂書痛入骨髓畔臣見之當股慄慙愧忠臣則酸鼻流涕義士則曠若發矇"},
+  {"id": "dourong-p14", "layer": "本文", "quote": "囂融率五郡太守及羌虜小月氏等歩騎數萬輜重五千餘兩與大軍㑹高平第一融先遣從事問㑹見儀適"},
+  {"id": "dourong-p15", "layer": "本文", "quote": "封融為安豐侯"},
+  {"id": "dourong-p16", "layer": "本文", "quote": "吾與將軍如左右手耳數執謙退何不曉人意"},
+  {"id": "dourong-p17", "layer": "本文", "quote": "拜為冀州牧十餘日又遷大司空融自以非舊臣一旦入朝在功臣之右每召㑹進見容貌辭氣卑恭己甚帝"},
+  {"id": "dourong-p18", "layer": "本文", "quote": "有子年十五質性頑鈍臣融朝夕教導以經藝不得令觀天文見讖記誠欲令恭肅畏事恂恂循道不願其有才能"},
+  {"id": "dourong-p19", "layer": "本文", "quote": "竇氏一公兩侯三公主四二千石皆相與並時"},
+  {"id": "dourong-p20", "layer": "本文", "quote": "遂矯稱隂太后詔令六安侯劉盱去婦因以女妻之"},
+  {"id": "dourong-p21", "layer": "本文", "quote": "獨留融京師"},
+  {"id": "dourong-p22", "layer": "本文", "quote": "融卒時年七十八諡曰戴侯"},
+  {"id": "dourong-p23", "layer": "本文", "quote": "雖經國之術無足多談而進退之禮良可言矣"}
+ ],
+ "events": [
+  {"id": "dourong-e01", "person": "dou-rong", "kind": "出自", "office": "波水將軍", "layer": "本文", "summary": "字は周公、扶風平陵の人。孝文皇后の弟の後裔。任侠で名があったが、母と兄に事え弱い弟を養い、内に行いを修めた。王莽の波水將軍。", "evidence": ["dourong-p01", "dourong-p02", "dourong-p03"], "links": [{"to": "dourong-e02", "kind": "作用"}]},
+  {"id": "dourong-e02", "person": "dou-rong", "kind": "請託", "office": "張掖屬國都尉", "layer": "本文", "summary": "更始の趙萌に鉅鹿太守を薦められたが、累世の縁のある河西こそ「遺種の処」と兄弟に説き、日々請うて張掖屬國都尉となった。", "participants": [{"role": "頼まれた者", "name": "萌"}], "evidence": ["dourong-p04", "dourong-p05"], "links": [{"to": "dourong-e03", "kind": "経路"}]},
+  {"id": "dourong-e03", "person": "dou-rong", "kind": "推戴", "office": "行河西五郡大將軍事", "layer": "本文", "summary": "更始が敗れると、梁統らと「力の等しい者は率い合えない。一人を推して五郡を全うし、時変を観よう」と議し、行河西五郡大將軍事に推された。羌や匈奴を破り、寛和で、流民が帰した。", "participants": [{"role": "立てた者", "name": "統", "person": "liang-tong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dourong-p06", "dourong-p07"], "links": [{"to": "dourong-e04", "kind": "経路"}]},
+  {"id": "dourong-e04", "person": "dou-rong", "kind": "帰属", "office": "涼州牧", "date_original": "五年夏", "date_reading": {"era": "建武", "year": 5, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "隗囂の使いは六国か尉佗のように拠れと説いたが、豪傑と太守を集めて議し、洛陽が最も強く号令も明らかだとして東へ向かうと決めた。帝は「天水に隗、益州に公孫、権は将軍の足の挙げる左右にある」と書き、涼州牧を授けた。", "participants": [{"role": "書の送り手", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dourong-p08", "dourong-p09", "dourong-p10", "dourong-p11"], "links": [{"to": "dourong-e05", "kind": "経路"}]},
+  {"id": "dourong-e05", "person": "dou-rong", "kind": "書", "layer": "本文", "summary": "背いた隗囂に書を送り「城郭は丘墟となり、生人は溝壑に転じた。忠は易く、得難いのは時宜」と責めた。帝は「忠臣は酸鼻流涕し、義士は矇を発かれたよう」と称した。", "participants": [{"role": "対象", "name": "囂", "person": "wei-xiao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dourong-p12", "dourong-p13"], "links": [{"to": "dourong-e06", "kind": "経路"}]},
+  {"id": "dourong-e06", "person": "dou-rong", "kind": "戦功", "date_original": "八年夏", "date_reading": {"era": "建武", "year": 8, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "八年、五郡の太守と数万で高平に会した。先に儀を問い、諸将が乱れているなかで帝に称された。囂は潰え、安豐侯に封じられた。", "participants": [{"role": "敗れた者", "name": "囂", "person": "wei-xiao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dourong-p14", "dourong-p15"], "links": [{"to": "dourong-e07", "kind": "経路"}]},
+  {"id": "dourong-e07", "person": "dou-rong", "kind": "任命", "office": "冀州牧・大司空", "layer": "本文", "summary": "代わりを求めるたび「左右の手のようだ」と留められ、蜀が平らぐと入朝して冀州牧、大司空。旧臣でないと知って恭しく、辞を重ねた。", "participants": [{"role": "命じた者", "name": "帝"}], "evidence": ["dourong-p16", "dourong-p17"], "links": [{"to": "dourong-e08", "kind": "作用"}]},
+  {"id": "dourong-e08", "person": "dou-rong", "kind": "上疏", "layer": "本文", "summary": "「子が一人あり、質は頑鈍。天文や讖記を見せず、道に循わせ、才能のあるのを願わない。まして連城を伝えられようか」と退くのを請い、許されなかった。", "evidence": ["dourong-p18"]},
+  {"id": "dourong-e09", "person": "dou-rong", "kind": "境遇", "date_original": "五年", "date_reading": {"era": "永平", "year": 5, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "一公・両侯・三公主・四二千石、奴婢は千を数えた。融が老いて子孫は不法を働き、穆は太后の詔と偽って六安侯に婦を去らせ、みな郡へ帰された。融だけ京師に留まり、七十八で死んだ。", "evidence": ["dourong-p19", "dourong-p20", "dourong-p21", "dourong-p22"], "links": [{"to": "dourong-e08", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "dourong-q01", "kind": "考察", "person": "dou-rong", "persons": ["dou-xian", "guangwu-di"], "title": "退くことの上手さ", "detail": "論は、経国の術は多く談ずるに足りないが、進退の礼は言うに足ると書く。その慎みも、子の穆と孫の勲の獄死、曾孫の憲の誅を防げなかった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["dourong-e08"], "evidence": ["dourong-p23"]}
+ ],
+ "surveys": [
+  {"person": "dou-rong", "topic": "孝廉", "status": "記載なし", "note": "竇融傳を終わりまで読んだ。王莽の軍の司馬。孝廉の記事は無い。"}
+ ]
+}

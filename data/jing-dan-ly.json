@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 52, "juan_common": "22", "biography": "景丹傳"},
+ "passages": [
+  {"id": "jingdanly-p01", "layer": "本文", "quote": "景丹字孫卿馮翊櫟陽人也少學長安王莽時舉四科丹以言語為固德侯相有幹事稱遷朔調連率副貳"},
+  {"id": "jingdanly-p02", "layer": "本文", "quote": "況使丹與子弇及寇恂等將兵南歸世祖"},
+  {"id": "jingdanly-p03", "layer": "本文", "quote": "何意二郡良為吾來方與士大夫共此功名耳"},
+  {"id": "jingdanly-p04", "layer": "本文", "quote": "丹等縱突騎擊大破之追奔十餘里"},
+  {"id": "jingdanly-p05", "layer": "本文", "quote": "世祖謂曰吾聞突騎天下精兵今乃見其戰樂可言邪"},
+  {"id": "jingdanly-p06", "layer": "本文", "quote": "羣臣所推唯吳漢及丹帝"},
+  {"id": "jingdanly-p07", "layer": "本文", "quote": "而拜丹為驃騎大將軍"},
+  {"id": "jingdanly-p08", "layer": "本文", "quote": "富貴不歸故鄉如衣繡夜行故以封卿耳"},
+  {"id": "jingdanly-p09", "layer": "本文", "quote": "帝以其舊將欲令强起領郡事乃夜召入謂曰賊迫近京師但得將軍威重卧以鎮之足矣丹不敢辭乃力疾拜命將營到郡十餘日薨"}
+ ],
+ "events": [
+  {"id": "jingdanly-e01", "person": "jing-dan-ly", "kind": "推薦", "category": "四科", "office": "固德侯相・朔調連率副貳", "layer": "本文", "count_status": "1件", "summary": "字は孫卿、馮翊櫟陽の人。王莽の時、四科に言語で挙げられ固徳侯相、朔調（上谷）連率の副。", "evidence": ["jingdanly-p01"], "links": [{"to": "jingdanly-e02", "kind": "経路"}]},
+  {"id": "jingdanly-e02", "person": "jing-dan-ly", "kind": "帰属", "office": "上谷長史・偏將軍", "layer": "本文", "summary": "耿況と王郎を拒む謀をなし、耿弇・寇恂と兵を率いて南へ下り、光武に「二郡が本当に我がために来た」と笑って迎えられた。", "participants": [{"role": "共同者", "name": "弇", "person": "geng-yan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "共同者", "name": "寇恂", "person": "kou-xun"}, {"role": "用いた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["jingdanly-p02", "jingdanly-p03"], "links": [{"to": "jingdanly-e03", "kind": "経路"}]},
+  {"id": "jingdanly-e03", "person": "jing-dan-ly", "kind": "戦功", "layer": "本文", "summary": "漢軍の退くところに突騎を放って王郎の将を大破し「突騎は天下の精兵と聞いたが、戦うのを見た。楽しみは言えようか」と言われた。", "participants": [{"role": "評価者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["jingdanly-p04", "jingdanly-p05"], "links": [{"to": "jingdanly-e04", "kind": "経路"}]},
+  {"id": "jingdanly-e04", "person": "jing-dan-ly", "kind": "任命", "office": "驃騎大將軍", "date_original": "建武二年", "layer": "本文", "summary": "大司馬に推されて吳漢に次ぎ、驃騎大將軍。櫟陽侯に封じ「富貴になって故郷に帰らないのは、繡を着て夜行くようなもの」と言われた。", "participants": [{"role": "同列", "name": "吳漢", "person": "wu-han"}, {"role": "命じた者", "name": "帝"}], "evidence": ["jingdanly-p06", "jingdanly-p07", "jingdanly-p08"], "links": [{"to": "jingdanly-e05", "kind": "経路"}]},
+  {"id": "jingdanly-e05", "person": "jing-dan-ly", "kind": "死", "layer": "本文", "summary": "病のところを夜に召され「将軍の威重があれば臥して鎮めるだけでよい」と弘農を頼まれ、力めて赴き十余日で死んだ。", "participants": [{"role": "命じた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["jingdanly-p09"]}
+ ],
+ "surveys": [
+  {"person": "jing-dan-ly", "topic": "孝廉", "status": "記載なし", "note": "景丹傳を終わりまで読んだ。王莽の四科の挙。孝廉の記事は無い。"}
+ ]
+}

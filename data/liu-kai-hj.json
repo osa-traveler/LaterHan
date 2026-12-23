@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 85, "juan_common": "55", "biography": "河間孝王開傳"},
+ "passages": [
+  {"id": "liukaihj-p01", "layer": "本文", "quote": "河間孝王開以永元二年封分樂成勃海涿郡為國延平元年就國奉遵法度吏人敬之"},
+  {"id": "liukaihj-p02", "layer": "本文", "quote": "永建五年父開上書願分蠡吾縣以封翼順帝從之"},
+  {"id": "liukaihj-p03", "layer": "本文", "quote": "開立四十二年薨"},
+  {"id": "liukaihj-p04", "layer": "本文", "quote": "梁太后詔追尊河間孝王為孝穆皇夫人趙氏曰孝穆后"},
+  {"id": "liukaihj-p05", "layer": "本文", "quote": "觧瀆亭侯淑以河間孝王子封淑卒子長嗣長卒子宏嗣為大將軍竇武所立是為靈帝"},
+  {"id": "liukaihj-p06", "layer": "本文", "quote": "太后封開子翼為平原王"}
+ ],
+ "events": [
+  {"id": "liukaihj-e01", "person": "liu-kai-hj", "kind": "行状", "date_original": "延平元年", "date_reading": {"era": "延平", "year": 1, "certainty": "文脈", "reason": "前に出る「延平」の年の数えに続く。"}, "layer": "本文", "summary": "永元二年に封じられ、延平元年に國に就いた。法度を奉じ、吏人に敬われた。", "evidence": ["liukaihj-p01"], "links": [{"to": "liukaihj-e02", "kind": "経路"}]},
+  {"id": "liukaihj-e02", "person": "liu-kai-hj", "kind": "上書", "date_original": "永建五年", "date_reading": {"era": "永建", "year": 5, "certainty": "文脈", "reason": "前に出る「永建」の年の数えに続く。"}, "layer": "本文", "summary": "讒で帰された子の翼のため、蠡吾縣を分けて封じるよう願い、順帝は從った。", "participants": [{"role": "相手", "name": "順帝", "person": "shun-di"}, {"role": "子", "name": "翼", "person": "liu-yi-lw", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liukaihj-p02"]},
+  {"id": "liukaihj-e03", "person": "liu-kai-hj", "kind": "追贈", "layer": "本文", "summary": "四十二年で死んだ。孫が桓帝となって孝穆皇と追尊された。解瀆亭侯の淑の孫が靈帝。", "participants": [{"role": "相手", "name": "宏", "person": "ling-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "梁太后", "person": "liang-taihou"}], "evidence": ["liukaihj-p03", "liukaihj-p04", "liukaihj-p05"], "links": [{"to": "liukaihj-e02", "kind": "応答"}]}
+ ],
+ "relations": [
+  {"id": "liukaihj-r01", "person": "liu-kai-hj", "kind": "子", "other": "liu-yi-lw", "layer": "本文", "note": "子の翼。", "evidence": ["liukaihj-p06"]}
+ ],
+ "surveys": [
+  {"person": "liu-kai-hj", "topic": "孝廉", "status": "該当なし", "note": "河間孝王開傳を、靈帝の父祖まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

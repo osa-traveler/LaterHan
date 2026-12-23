@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110上", "juan_common": "80上", "biography": "王逸傳"},
+ "passages": [
+  {"id": "wangyisc-p01", "layer": "本文", "quote": "王逸字叔師南郡宜城人也元初中舉上計吏為校書郎"},
+  {"id": "wangyisc-p02", "layer": "本文", "quote": "順帝時為侍中"},
+  {"id": "wangyisc-p03", "layer": "本文", "quote": "著楚辭章句行於世其賦誄書論及雜文凡二十一篇又作漢詩百二十三篇"},
+  {"id": "wangyisc-p04", "layer": "本文", "quote": "子延壽字文考有儁才少遊魯國作靈光殿賦後蔡邕亦造此賦未成及見延夀所為甚竒之遂輟翰而已曾有異夢意惡之乃作夢賦以自厲後溺水死時年二十餘"},
+  {"id": "wangyisc-p05", "layer": "本文", "quote": "子延壽字文考"}
+ ],
+ "events": [
+  {"id": "wangyisc-e01", "person": "wang-yi-sc", "kind": "推薦", "category": "上計", "office": "校書郎", "date_original": "元初中", "layer": "本文", "count_status": "1件", "summary": "字は叔師、南郡宜城の人。元初中、上計吏に挙げられて校書郎となった。", "evidence": ["wangyisc-p01"], "links": [{"to": "wangyisc-e02", "kind": "経路"}]},
+  {"id": "wangyisc-e02", "person": "wang-yi-sc", "kind": "任命", "office": "侍中", "layer": "本文", "summary": "順帝の時に侍中。", "evidence": ["wangyisc-p02"]},
+  {"id": "wangyisc-e03", "person": "wang-yi-sc", "kind": "著作", "layer": "本文", "summary": "楚辭章句が世に行われ、賦・誄など二十一篇、漢詩百二十三篇を作った。", "evidence": ["wangyisc-p03"]},
+  {"id": "wangyisc-e04", "person": "wang-yi-sc", "kind": "逸話", "layer": "本文", "summary": "子の延壽は魯の靈光殿賦を作り、同じ賦を作りかけていた蔡邕は見て筆を止めた。怪しい夢を悪んで夢賦を作ったが、二十余で溺れ死んだ。", "participants": [{"role": "子", "name": "延壽", "person": "wang-yanshou"}, {"role": "評価者", "name": "蔡邕", "person": "cai-yong"}], "evidence": ["wangyisc-p04"]}
+ ],
+ "relations": [
+  {"id": "wangyisc-r01", "person": "wang-yi-sc", "kind": "子", "other": "wang-yanshou", "layer": "本文", "note": "延壽が子。", "evidence": ["wangyisc-p05"]}
+ ],
+ "surveys": [
+  {"person": "wang-yi-sc", "topic": "孝廉", "status": "記載なし", "note": "王逸傳を、子の延壽まで読んだ。上計吏。孝廉の記事は無い。"}
+ ]
+}

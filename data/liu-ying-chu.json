@@ -1,0 +1,35 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 72, "juan_common": "42", "biography": "楚王英傳"},
+ "passages": [
+  {"id": "liuyingchu-p01", "layer": "本文", "quote": "母許氏無寵故英國最貧小"},
+  {"id": "liuyingchu-p02", "layer": "本文", "quote": "自顯宗為太子時英常獨歸附太子太子特親愛之"},
+  {"id": "liuyingchu-p03", "layer": "本文", "quote": "英少時好㳺俠交通賔客"},
+  {"id": "liuyingchu-p04", "layer": "本文", "quote": "晚節更喜黄老學為浮屠齋戒祭祀"},
+  {"id": "liuyingchu-p05", "layer": "本文", "quote": "詔報曰楚王誦黄老之微言尚浮圗之仁祠潔齋三月與神為誓"},
+  {"id": "liuyingchu-p06", "layer": "本文", "quote": "其還贖以助伊蒲塞桑門之盛饌因以班示諸國中傅"},
+  {"id": "liuyingchu-p07", "layer": "本文", "quote": "大交通方士作金龜玉鶴刻文字以為符瑞十三年男子燕廣告英與漁陽王平顔忠等造作圗書有逆謀"},
+  {"id": "liuyingchu-p08", "layer": "本文", "quote": "帝以親親不忍乃廢英徙丹陽涇縣賜湯沐邑五百戸"},
+  {"id": "liuyingchu-p09", "layer": "本文", "quote": "眀年英至丹陽自殺立三十三年國除"},
+  {"id": "liuyingchu-p10", "layer": "本文", "quote": "以諸侯禮𦵏於涇"},
+  {"id": "liuyingchu-p11", "layer": "本文", "quote": "王不念顧太后竟不自免"},
+  {"id": "liuyingchu-p12", "layer": "本文", "quote": "楚獄遂至累年其辭語相連自京師親戚諸侯州郡豪傑及考案吏阿附相䧟坐死徙者以千數"},
+  {"id": "liuyingchu-p13", "layer": "本文", "quote": "建初二年肅宗封英子楚侯种五弟皆為列侯並不得置相臣吏人"},
+  {"id": "liuyingchu-p14", "layer": "本文", "quote": "改𦵏彭城加王赤綬羽盖華藻如嗣王儀追爵謚曰楚厲侯"},
+  {"id": "liuyingchu-p15", "layer": "本文", "quote": "坐死徙者以千數"}
+ ],
+ "events": [
+  {"id": "liuyingchu-e01", "person": "liu-ying-chu", "kind": "交友", "layer": "本文", "summary": "母に寵が無く、國は最も貧小だった。太子の明帝に独り附いて親しまれ、即位後しばしば賜った。游侠を好み賓客に交わった。", "participants": [{"role": "相手", "name": "顯宗", "person": "ming-di"}], "evidence": ["liuyingchu-p01", "liuyingchu-p02", "liuyingchu-p03"], "links": [{"to": "liuyingchu-e02", "kind": "経路"}]},
+  {"id": "liuyingchu-e02", "person": "liu-ying-chu", "kind": "逸話", "date_original": "八年", "date_reading": {"era": "永平", "year": 8, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "晩年は黄老を喜び、浮屠の齋戒祭祀を学んだ。贖罪の詔に縑を献じると、帝は「浮図の仁祠を尚び三月潔齋する。何の疑いがあろう」と返して、桑門の供養を助けさせた。", "participants": [{"role": "相手", "name": "詔"}], "evidence": ["liuyingchu-p04", "liuyingchu-p05", "liuyingchu-p06"], "links": [{"to": "liuyingchu-e03", "kind": "経路"}]},
+  {"id": "liuyingchu-e03", "person": "liu-ying-chu", "kind": "事件", "date_original": "十三年", "date_reading": {"era": "永平", "year": 13, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "金亀玉鶴に符瑞を刻み、王平・顔忠らと図書を作り、官を置いたと燕廣に告げられた。帝は誅するに忍びず、廃して丹陽の涇縣に徙した。", "participants": [{"role": "訴えた者", "name": "燕廣"}, {"role": "相手", "name": "顔忠", "person": "yan-zhong-chu"}, {"role": "相手", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liuyingchu-p07", "liuyingchu-p08"], "links": [{"to": "liuyingchu-e04", "kind": "経路"}]},
+  {"id": "liuyingchu-e04", "person": "liu-ying-chu", "kind": "死", "date_original": "眀年", "date_reading": {"era": "永平", "year": 14, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "翌年、丹陽に着いて自殺した。諸侯の礼で葬られ、帝は許太后を慰めた。", "evidence": ["liuyingchu-p09", "liuyingchu-p10", "liuyingchu-p11"]},
+  {"id": "liuyingchu-e05", "person": "liu-ying-chu", "kind": "連坐", "layer": "本文", "summary": "獄は年を累ね、京師の親戚・諸侯・州郡の豪傑、考案の吏まで、坐して死徙した者は千を数えた。", "evidence": ["liuyingchu-p12"], "links": [{"to": "liuyingchu-e04", "kind": "応答"}]},
+  {"id": "liuyingchu-e06", "person": "liu-ying-chu", "kind": "赦免", "date_original": "建初二年", "date_reading": {"era": "建初", "year": 2, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "肅宗は子の种らを列侯にし、彭城に改葬して楚厲侯と追諡し、夫人と六子を見舞った。", "participants": [{"role": "詔した者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["liuyingchu-p13", "liuyingchu-p14"], "links": [{"to": "liuyingchu-e05", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "liuyingchu-q01", "kind": "考察", "person": "liu-ying-chu", "persons": ["yu-yan", "zheng-hong", "bao-yu", "fan-shu", "yuan-an"], "title": "楚の獄の広がり", "detail": "虞延の自殺、焦貺の死、鮑昱の「冤は半ばを過ぎる」、樊鮪の縁組みと、多くの伝にこの獄が顔を出す。袁安・寒朗の伝の、冤を理めた記事も同じ獄のこと。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "袁安傳・寒朗傳の楚獄の記事", "date": "2026-12-23", "events": ["liuyingchu-e05"], "evidence": ["liuyingchu-p15"]}
+ ],
+ "surveys": [
+  {"person": "liu-ying-chu", "topic": "孝廉", "status": "該当なし", "note": "楚王英傳を終わりまで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

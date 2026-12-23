@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 114, "juan_common": "84", "biography": "孝女叔先雄"},
+ "passages": [
+  {"id": "shuxianxiong-p01", "layer": "本文", "quote": "孝女叔先雄者犍為人也父泥和永建初為縣功曹縣長遣泥和拜檄謁巴郡太守乘舩墮湍水物故尸喪不歸"},
+  {"id": "shuxianxiong-p02", "layer": "本文", "quote": "雄乃各作囊盛珠環以繫兒數為訣别之辭"},
+  {"id": "shuxianxiong-p03", "layer": "本文", "quote": "雄因乘小舩於父墮處慟哭遂自投水死弟賢其夕夢雄告之却後六日當共父同出至期伺之果與父相持浮於江上郡縣表言為雄立碑圖像其形焉"},
+  {"id": "shuxianxiong-p04", "layer": "本文", "quote": "所生男女二人並數歲"}
+ ],
+ "events": [
+  {"id": "shuxianxiong-e01", "person": "shuxian-xiong", "kind": "家族の被害", "date_original": "永建初", "layer": "本文", "summary": "犍為の人。父の泥和は、永建の初め、縣の功曹として使いに行く途中、湍水に落ちて死に、屍も帰らなかった。", "participants": [{"role": "父", "name": "泥和"}], "evidence": ["shuxianxiong-p01"], "links": [{"to": "shuxianxiong-e02", "kind": "作用"}]},
+  {"id": "shuxianxiong-e02", "person": "shuxian-xiong", "kind": "死", "layer": "本文", "summary": "幼い二人の子に珠環を入れた囊を繋いで別れの辞を残し、百日余りあと、小舟で父の落ちた所へ行って身を投げた。弟の賢の夢に告げた六日後、父と抱き合って江に浮かんだと伝わる。郡縣は碑を立てた。", "participants": [{"role": "弟", "name": "賢"}], "evidence": ["shuxianxiong-p02", "shuxianxiong-p03"]}
+ ],
+ "notes": [
+  {"id": "shuxianxiong-q01", "kind": "考察", "person": "shuxian-xiong", "persons": ["cao-e"], "title": "曹娥と並ぶ話", "detail": "巫の父を追った㑹稽の曹娥と同じ形の話が、西の犍為にもある。雄には幼い子がいた。伝は子のその後を書かない。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["shuxianxiong-p04"]}
+ ],
+ "surveys": [
+  {"person": "shuxian-xiong", "topic": "孝廉", "status": "該当なし", "note": "叔先雄の伝を終わりまで読んだ。官の推薦の外にいる人。"}
+ ]
+}

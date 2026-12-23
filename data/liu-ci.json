@@ -1,0 +1,28 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 44, "juan_common": "14", "biography": "安城孝侯賜傳"},
+ "passages": [
+  {"id": "liuci-p01", "layer": "本文", "quote": "安城孝侯賜字子琴光武族兄也"},
+  {"id": "liuci-p02", "layer": "本文", "quote": "賜少孤兄顯報怨殺人吏捕顯殺之賜與顯子信賣田宅同抛財産結客報吏皆亡命"},
+  {"id": "liuci-p03", "layer": "本文", "quote": "更始既立以賜為光祿勲封廣漢侯及伯升被害代為大司徒"},
+  {"id": "liuci-p04", "layer": "本文", "quote": "是日以賜為丞相"},
+  {"id": "liuci-p05", "layer": "本文", "quote": "賜言諸家子獨有文叔可用大司馬朱鮪等以為不可更始狐疑賜深勸之乃拜光武行大司馬持節過河"},
+  {"id": "liuci-p06", "layer": "本文", "quote": "聞光武即位乃西之武關迎更始妻子將詣洛陽帝嘉賜忠建武二年封為慎侯"},
+  {"id": "liuci-p07", "layer": "本文", "quote": "以賜有恩信故親厚之"},
+  {"id": "liuci-p08", "layer": "本文", "quote": "賜輒賑與故舊無有遺積"},
+  {"id": "liuci-p09", "layer": "本文", "quote": "二十八年卒"},
+  {"id": "liuci-p10", "layer": "本文", "quote": "賜深勸之乃拜光武行大司馬持節過河"}
+ ],
+ "events": [
+  {"id": "liuci-e01", "person": "liu-ci", "kind": "亡命", "layer": "本文", "summary": "字は子琴、光武の族兄。吏に捕えられて殺された兄の顯のため、その子の信と田宅を売って客を結び、吏に報いて逃げた。", "participants": [{"role": "殺された兄", "name": "顯"}, {"role": "共同者", "name": "信"}], "evidence": ["liuci-p01", "liuci-p02"], "links": [{"to": "liuci-e02", "kind": "経路"}]},
+  {"id": "liuci-e02", "person": "liu-ci", "kind": "任命", "office": "光祿勲・大司徒・丞相", "layer": "本文", "summary": "更始の光祿勲、伯升が害されると代わって大司徒、のち丞相、宛王。", "participants": [{"role": "前任", "name": "伯升", "person": "liu-bosheng"}], "evidence": ["liuci-p03", "liuci-p04"], "links": [{"to": "liuci-e03", "kind": "経路"}]},
+  {"id": "liuci-e03", "person": "liu-ci", "kind": "人物の推薦", "layer": "本文", "summary": "更始が河北へ遣る者を選ぶと「諸家の子で文叔だけが用いられる」と言った。朱鮪らの反対に迷う更始に深く勧め、光武が大司馬の事を行って河を渡った。", "participants": [{"role": "被推薦者", "name": "文叔", "person": "guangwu-di"}, {"role": "反対した者", "name": "朱鮪", "person": "zhu-wei"}], "evidence": ["liuci-p05"], "links": [{"to": "liuci-e04", "kind": "作用"}]},
+  {"id": "liuci-e04", "person": "liu-ci", "kind": "封爵", "date_original": "建武二年", "layer": "本文", "summary": "更始の妻子を迎えて洛陽に至り、慎侯、のち安城侯。恩信があったとして親しまれ、帝が私に第へ行き、賜り物は旧友に分けて残さなかった。二十八年に死んだ。", "participants": [{"role": "封じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["liuci-p06", "liuci-p07", "liuci-p08", "liuci-p09"]}
+ ],
+ "notes": [
+  {"id": "liuci-q01", "kind": "考察", "person": "liu-ci", "persons": ["guangwu-di", "zhu-wei", "feng-yi"], "title": "光武の河北行きを決めた推薦", "detail": "漢の再興は、更始の朝廷で賜が一人の族弟を推した場面から始まる。同じ事は馮異の伝では、曹竟・詡父子に結んだ結果として書かれる（まだ照らしていない）。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "馮異傳と照らす。", "date": "2026-12-23", "events": ["liuci-e03"], "evidence": ["liuci-p10"]}
+ ],
+ "surveys": [
+  {"person": "liu-ci", "topic": "孝廉", "status": "該当なし", "note": "安城孝侯賜傳を、信まで読んだ。宗室の侯。推薦の記事は無い。"}
+ ]
+}

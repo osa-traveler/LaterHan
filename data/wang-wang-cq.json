@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 69, "juan_common": "39", "biography": "劉平傳（王望王扶附）"},
+ "passages": [
+  {"id": "wangwangcq-p01", "layer": "本文", "quote": "王望字慈卿客授㑹稽自議郎遷青州刺史甚有威名"},
+  {"id": "wangwangcq-p02", "layer": "本文", "quote": "望行部道見飢者裸行草食五百餘人愍然哀之因以便宜出所在布粟給其廩糧為作褐衣事畢上言"},
+  {"id": "wangwangcq-p03", "layer": "本文", "quote": "時公卿皆以為望之專命法有常條鍾離意獨曰"},
+  {"id": "wangwangcq-p04", "layer": "本文", "quote": "今望懐義忘罪當仁不讓"},
+  {"id": "wangwangcq-p05", "layer": "本文", "quote": "帝嘉意議赦而不罪"}
+ ],
+ "events": [
+  {"id": "wangwangcq-e01", "person": "wang-wang-cq", "kind": "推薦", "category": "薦", "office": "議郎・青州刺史", "layer": "本文", "count_status": "1件", "summary": "字は慈卿。會稽で客授した。鍾離意に薦められて議郎、青州刺史となり、威名があった。", "evidence": ["wangwangcq-p01"], "links": [{"to": "wangwangcq-e02", "kind": "経路"}]},
+  {"id": "wangwangcq-e02", "person": "wang-wang-cq", "kind": "治績", "layer": "本文", "summary": "巡る道で裸で草を食う飢えた者五百余人を見て、便宜で布と粟を出し衣を作らせ、終えてから上言した。", "evidence": ["wangwangcq-p02"]},
+  {"id": "wangwangcq-e03", "person": "wang-wang-cq", "kind": "赦免", "layer": "本文", "summary": "帝は先に請わなかったとして百官に罪を議させた。公卿は法の常条だと言ったが、鍾離意だけが「義を懐いて罪を忘れた」と弁じ、赦された。", "participants": [{"role": "救済者", "name": "鍾離意", "person": "zhongli-yi"}, {"role": "相手", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wangwangcq-p03", "wangwangcq-p04", "wangwangcq-p05"], "links": [{"to": "wangwangcq-e02", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "wang-wang-cq", "topic": "孝廉", "status": "記載なし", "note": "劉平傳の附の王望の記事を終わりまで読んだ。鍾離意の薦め。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 85, "juan_common": "55", "biography": "清河孝王慶傳"},
+ "passages": [
+  {"id": "liuqing-p01", "layer": "本文", "quote": "竇皇后寵盛以貴人姊妹並幸慶為太子心内惡之"},
+  {"id": "liuqing-p02", "layer": "本文", "quote": "因誣言欲作蠱道祝詛"},
+  {"id": "liuqing-p03", "layer": "本文", "quote": "帝遂廢太子慶而立皇太子肇"},
+  {"id": "liuqing-p04", "layer": "本文", "quote": "倫考實之皆承風㫖傅致其事乃載送暴室二貴人同時飲藥自殺"},
+  {"id": "liuqing-p05", "layer": "本文", "quote": "慶時雖㓜而知避嫌畏禍言不敢及宋氏"},
+  {"id": "liuqing-p06", "layer": "本文", "quote": "太子特親愛慶入則共室出則同輿"},
+  {"id": "liuqing-p07", "layer": "本文", "quote": "帝將誅竇氏欲得外戚傳懼左右不敢使乃令慶私從千乘王求夜獨内之又令慶傳語中常侍鄭衆求索故事及大將軍竇憲誅"},
+  {"id": "liuqing-p08", "layer": "本文", "quote": "帝朝夕問訊進膳藥所以垂意甚備慶小心恭孝自以廢黜尤畏事慎法每朝謁陵廟常夜分嚴裝衣冠待明"},
+  {"id": "liuqing-p09", "layer": "本文", "quote": "慶求上冢致哀帝許之"},
+  {"id": "liuqing-p10", "layer": "本文", "quote": "欲求作祠堂恐有自同恭懷梁后之嫌遂不敢言常泣向左右以為没齒之恨"},
+  {"id": "liuqing-p11", "layer": "本文", "quote": "及帝崩慶號泣前殿嘔血數升因以發病"},
+  {"id": "liuqing-p12", "layer": "本文", "quote": "太后以殤帝襁抱逺慮不虞留慶長子祐與嫡母耿姬居清河邸至秋帝崩立祐為嗣是為安帝"},
+  {"id": "liuqing-p13", "layer": "本文", "quote": "欲乞骸骨於貴人冡傍下棺而已"},
+  {"id": "liuqing-p14", "layer": "本文", "quote": "遂薨年二十九"},
+  {"id": "liuqing-p15", "layer": "本文", "quote": "宜上尊號曰孝德皇皇妣左氏曰孝德后孝德皇母宋貴人追諡曰敬隠后"},
+  {"id": "liuqing-p16", "layer": "本文", "quote": "尊陵曰甘陵"},
+  {"id": "liuqing-p17", "layer": "本文", "quote": "冀惡清河名明年乃改為甘陵"}
+ ],
+ "events": [
+  {"id": "liuqing-e01", "person": "liu-qing", "kind": "境遇", "date_original": "七年", "date_reading": {"era": "建初", "year": 7, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "母の宋貴人は扶風平陵の人。竇皇后は寵を憎み「生莬」の書を蠱道と誣い、七年に慶は廃されて弟の肇が太子となった。母は薬を飲んで自殺した。", "participants": [{"role": "陥れた者", "name": "竇皇后", "person": "dou-taihou"}, {"role": "相手", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "倫", "person": "cai-lun", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "肇", "person": "he-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liuqing-p01", "liuqing-p02", "liuqing-p03", "liuqing-p04"]},
+  {"id": "liuqing-e02", "person": "liu-qing", "kind": "行状", "layer": "本文", "summary": "幼くても嫌疑を避け、宋氏のことを口にしなかった。太子は親しみ、入れば室を、出れば輿を共にした。", "participants": [{"role": "相手", "name": "太子", "person": "he-di"}], "evidence": ["liuqing-p05", "liuqing-p06"], "links": [{"to": "liuqing-e01", "kind": "応答"}, {"to": "liuqing-e03", "kind": "作用"}]},
+  {"id": "liuqing-e03", "person": "liu-qing", "kind": "事件", "date_original": "永元四年", "date_reading": {"era": "永元", "year": 4, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "永元四年、和帝が竇氏を誅するとき、密かに外戚傳を千乘王から求めて入れ、鄭衆に故事を求めさせた。", "participants": [{"role": "頼んだ者", "name": "帝", "person": "he-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "鄭衆", "person": "zheng-zhong"}, {"role": "誅された者", "name": "竇憲", "person": "dou-xian"}], "evidence": ["liuqing-p07"], "links": [{"to": "liuqing-e04", "kind": "経路"}]},
+  {"id": "liuqing-e04", "person": "liu-qing", "kind": "行状", "layer": "本文", "summary": "慎んで陵廟の謁には夜半から衣冠して待った。竇太后が死ぬと初めて母の冢に哀しみ、祠堂は恭懷后に並ぶ嫌いを恐れて言えず、常に泣いた。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["liuqing-p08", "liuqing-p09", "liuqing-p10"], "links": [{"to": "liuqing-e05", "kind": "経路"}]},
+  {"id": "liuqing-e05", "person": "liu-qing", "kind": "死", "layer": "本文", "summary": "和帝の崩に血を数升嘔き、國に就いた。子の祐は京師に留められて安帝となった。その年「母の冢の傍らに棺を下したい」と願い、二十九で死んだ。", "participants": [{"role": "相手", "name": "帝", "person": "he-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "子", "name": "安帝", "person": "an-di"}, {"role": "留めた者", "name": "太后", "person": "deng-taihou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liuqing-p11", "liuqing-p12", "liuqing-p13", "liuqing-p14"]},
+  {"id": "liuqing-e06", "person": "liu-qing", "kind": "追贈", "layer": "本文", "summary": "太后が崩じると孝德皇と追尊され、母は敬隠后、陵は甘陵と名づけられた。", "evidence": ["liuqing-p15", "liuqing-p16"], "links": [{"to": "liuqing-e05", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "liuqing-q01", "kind": "考察", "person": "liu-qing", "persons": ["liu-suan"], "title": "党人の「甘陵」の名のもと", "detail": "慶の陵の名が甘陵で、のち國名も甘陵に改められる。党錮の始まりとされる「甘陵の南北部」の地名は、ここから来ている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["liuqing-e05"], "evidence": ["liuqing-p17"]}
+ ],
+ "surveys": [
+  {"person": "liu-qing", "topic": "孝廉", "status": "該当なし", "note": "清河孝王慶傳を、子孫まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

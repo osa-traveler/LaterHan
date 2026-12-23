@@ -1,0 +1,34 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 69, "juan_common": "39", "biography": "劉般傳（子愷）"},
+ "passages": [
+  {"id": "liukai-p01", "layer": "本文", "quote": "愷字伯豫以當襲般爵讓與弟憲遁逃避封久之章和中有司奏請絶愷國肅宗美其義特優假之愷猶不出積十餘嵗至永元十年有司復奏之侍中賈逵"},
+  {"id": "liukai-p02", "layer": "本文", "quote": "非長克讓之風"},
+  {"id": "liukai-p03", "layer": "本文", "quote": "帝納之下詔曰故居巢侯劉般嗣子愷當襲般爵而稱父遺意致國弟憲遁亡七年所守彌篤盖王法崇善成人之美其聴憲嗣爵遭事之宜後不得以為比乃徵愷拜為郎"},
+  {"id": "liukai-p04", "layer": "本文", "quote": "愷性篤古貴處士每有徵舉必先巖穴"},
+  {"id": "liukai-p05", "layer": "本文", "quote": "永初六年代張敏為司空元初二年代夏勤為司徒"},
+  {"id": "liukai-p06", "layer": "本文", "quote": "詔長吏以下不為親行服者不得典城選舉"},
+  {"id": "liukai-p07", "layer": "本文", "quote": "是猶濁其源而望流清曲其形而欲景直不可得也太后從之"},
+  {"id": "liukai-p08", "layer": "本文", "quote": "太尉馬英司空李郃承望騭㫖不復先請即獨解尚臧錮愷不肯與議"},
+  {"id": "liukai-p09", "layer": "本文", "quote": "視事五嵗永寧元年稱病上書致仕"},
+  {"id": "liukai-p10", "layer": "本文", "quote": "陳忠上疏薦愷"},
+  {"id": "liukai-p11", "layer": "本文", "quote": "誠宜簡練卓異以厭衆望書奏詔引愷拜太尉"},
+  {"id": "liukai-p12", "layer": "本文", "quote": "范邠復犯臧罪詔下三公廷尉議司徒楊震司空陳襃廷尉張皓議依光比愷獨以為春秋之義善善及子孫惡惡止其身所以進人於善也"},
+  {"id": "liukai-p13", "layer": "本文", "quote": "有詔太尉議是"},
+  {"id": "liukai-p14", "layer": "本文", "quote": "視事三年以疾乞骸骨久乃許之"},
+  {"id": "liukai-p15", "layer": "本文", "quote": "卒于家詔使者䕶喪事"},
+  {"id": "liukai-p16", "layer": "本文", "quote": "茂與太尉陳蕃司徒劉矩共上書訟之帝不悅有司承㫖劾奏三公茂遂坐免"}
+ ],
+ "events": [
+  {"id": "liukai-e01", "person": "liu-kai", "kind": "辞退", "office": "郎", "date_original": "永元十年", "date_reading": {"era": "永元", "year": 10, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "字は伯豫。父の爵を弟の憲に譲って逃れ、十余年出なかった。賈逵が「譲の風を損なう」と上書し、和帝は憲の嗣ぐのを聴して愷を郎に徴した。", "participants": [{"role": "相手", "name": "賈逵", "person": "jia-kui"}, {"role": "徴した者", "name": "帝", "person": "he-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "憲"}], "evidence": ["liukai-p01", "liukai-p02", "liukai-p03"], "links": [{"to": "liukai-e02", "kind": "作用"}]},
+  {"id": "liukai-e02", "person": "liu-kai", "kind": "任命", "office": "侍中・宗正・長水校尉・太常・司空・司徒", "date_original": "永初六年", "date_reading": {"era": "永初", "year": 6, "certainty": "文脈", "reason": "前に出る「永初」の年の数えに続く。"}, "layer": "本文", "summary": "侍中、宗正、長水校尉、太常。徴挙には必ず巖穴の處士を先とした。張敏に代わって司空、夏勤に代わって司徒。", "participants": [{"role": "前任", "name": "張敏", "person": "zhang-min"}, {"role": "前任", "name": "夏勤", "person": "xia-qin"}], "evidence": ["liukai-p04", "liukai-p05"], "links": [{"to": "liukai-e03", "kind": "経路"}]},
+  {"id": "liukai-e03", "person": "liu-kai", "kind": "議", "date_original": "元初中", "layer": "本文", "summary": "親の喪に服さない者に城を典らせ選挙させるなという詔を、牧守には便ならずとする議のなかで、独り「源を濁して流れの清さを望むもの」と論じ、太后は從った。", "participants": [{"role": "納れた者", "name": "太后", "person": "deng-taihou", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liukai-p06", "liukai-p07"], "links": [{"to": "liukai-e04", "kind": "経路"}]},
+  {"id": "liukai-e04", "person": "liu-kai", "kind": "行状", "date_original": "永寧元年", "date_reading": {"era": "永寧", "year": 1, "certainty": "文脈", "reason": "前に出る「永寧」の年の数えに続く。"}, "layer": "本文", "summary": "贓に問われた任尚を、鄧騭に附いて解いた馬英と李郃の議に加わらず、二府が譴を受けて称された。永寧元年に致仕した。", "participants": [{"role": "対象", "name": "尚", "person": "ren-shang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "馬英"}, {"role": "相手", "name": "李郃", "person": "li-he"}, {"role": "相手", "name": "騭", "person": "deng-zhi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liukai-p08", "liukai-p09"], "links": [{"to": "liukai-e05", "kind": "経路"}]},
+  {"id": "liukai-e05", "person": "liu-kai", "kind": "推薦", "category": "薦", "office": "太尉", "layer": "本文", "count_status": "1件", "summary": "陳忠が「股肱元首、鼎足の職」に朱倀と荀遷より愷をと上疏し、太尉となった。", "participants": [{"role": "推薦者", "name": "陳忠", "person": "chen-zhong"}], "evidence": ["liukai-p10", "liukai-p11"], "links": [{"to": "liukai-e06", "kind": "経路"}]},
+  {"id": "liukai-e06", "person": "liu-kai", "kind": "議", "layer": "本文", "summary": "贓吏の子孫までの禁錮を居延都尉の范邠にも比べる議に、独り「善を善しとすれば子孫に及び、悪を悪むはその身に止まる」と反対し、從われた。", "participants": [{"role": "相手", "name": "震", "person": "yang-zhen", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "范邠"}], "evidence": ["liukai-p12", "liukai-p13"], "links": [{"to": "liukai-e07", "kind": "経路"}]},
+  {"id": "liukai-e07", "person": "liu-kai", "kind": "死", "layer": "本文", "summary": "三年で退き、家で死んだ。子の茂は司空となり、陳蕃らと成瑨・劉瓆を訴えて免じられた。", "participants": [{"role": "子", "name": "茂", "person": "liu-mao-ss", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liukai-p14", "liukai-p15", "liukai-p16"]}
+ ],
+ "surveys": [
+  {"person": "liu-kai", "topic": "孝廉", "status": "記載なし", "note": "劉般傳の附の劉愷の記事を、茂まで読んだ。譲りで徴された。孝廉の記事は無い。"}
+ ]
+}

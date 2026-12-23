@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 75, "juan_common": "45", "biography": "袁安傳（子敞𤣥孫閎）"},
+ "passages": [
+  {"id": "yuanzhong-p01", "layer": "本文", "quote": "忠字正甫與同郡范滂為友俱證黨事得釋"},
+  {"id": "yuanzhong-p02", "layer": "本文", "quote": "初平中為沛相乘葦車到官以清亮稱"},
+  {"id": "yuanzhong-p03", "layer": "本文", "quote": "及天下大亂忠棄官客㑹稽上虞一見太守王朗徒從整飾心嫌之遂稱病自絶後孫策破㑹稽忠等浮海南投交阯獻帝都許徵為衞尉未到卒"}
+ ],
+ "events": [
+  {"id": "yuanzhong-e01", "person": "yuan-zhong", "kind": "交友", "layer": "本文", "summary": "字は正甫。范滂と友で、ともに党事に引かれて釈された。", "participants": [{"role": "友", "name": "范滂", "person": "fan-pang"}], "evidence": ["yuanzhong-p01"], "links": [{"to": "yuanzhong-e02", "kind": "経路"}]},
+  {"id": "yuanzhong-e02", "person": "yuan-zhong", "kind": "治績", "office": "沛相", "date_original": "初平中", "layer": "本文", "summary": "初平中、葦の車で沛相の官に着き、清亮で称された。", "evidence": ["yuanzhong-p02"], "links": [{"to": "yuanzhong-e03", "kind": "経路"}]},
+  {"id": "yuanzhong-e03", "person": "yuan-zhong", "kind": "亡命", "office": "衞尉", "layer": "本文", "summary": "大乱に官を棄てて會稽の上虞に客し、王朗の従者の着飾るのを嫌って絶った。孫策が會稽を破ると海を渡って交阯へ行き、衞尉に徴されたが至る前に死んだ。", "participants": [{"role": "相手", "name": "孫策", "person": "sun-ce"}, {"role": "徴した者", "name": "獻帝", "person": "xian-di"}], "evidence": ["yuanzhong-p03"]}
+ ],
+ "surveys": [
+  {"person": "yuan-zhong", "topic": "孝廉", "status": "記載なし", "note": "袁安傳の附の袁忠の記事を終わりまで読んだ。孝廉の記事は無い（子の祕と並ぶ封觀に「當舉孝亷」がある）。"}
+ ]
+}

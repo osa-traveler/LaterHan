@@ -14,8 +14,8 @@
  "events": [
   {"id": "fqi-e01", "person": "fu-qian", "kind": "出自", "layer": "本文", "summary": "字は子愼、初めの名は重、また祗、のち䖍。河南滎陽の人。", "evidence": ["fqi-p01"]},
   {"id": "fqi-e02", "person": "fu-qian", "kind": "学業", "layer": "本文", "summary": "清苦をもって志を立て、太學で業を受け、文章と論をよくした。", "evidence": ["fqi-p02"]},
-  {"id": "fqi-e03", "person": "fu-qian", "kind": "著作", "layer": "本文", "summary": "『春秋左氏傳解』を作り、今も行われる。", "evidence": ["fqi-p03"]},
-  {"id": "fqi-e04", "person": "fu-qian", "kind": "著作", "layer": "本文", "summary": "左伝で、何休の駁した漢の事六十条を駁した。", "participants": [{"role": "相手", "name": "何休", "person": "he-xiu"}], "evidence": ["fqi-p04"], "links": [{"to": "fqi-e03", "kind": "作用"}]},
+  {"id": "fqi-e03", "person": "fu-qian", "kind": "著作", "layer": "本文", "summary": "『春秋左氏傳解』を作り、今も行われる。", "evidence": ["fqi-p03"], "links": [{"to": "fqi-e04", "kind": "作用"}]},
+  {"id": "fqi-e04", "person": "fu-qian", "kind": "著作", "layer": "本文", "summary": "左伝で、何休の駁した漢の事六十条を駁した。", "participants": [{"role": "相手", "name": "何休", "person": "he-xiu"}], "evidence": ["fqi-p04"]},
   {"id": "fqi-e05", "person": "fu-qian", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["fqi-p05"], "links": [{"to": "fqi-e06", "kind": "経路"}]},
   {"id": "fqi-e06", "person": "fu-qian", "kind": "任命", "office": "九江太守", "date_original": "中平末", "layer": "本文", "summary": "九江太守に拝された。", "evidence": ["fqi-p05"]},
   {"id": "fqi-e07", "person": "fu-qian", "kind": "死", "layer": "本文", "summary": "免ぜられ、乱に遭って流れ歩き、病死した。", "evidence": ["fqi-p06"]},

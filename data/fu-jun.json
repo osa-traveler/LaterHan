@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 52, "juan_common": "22", "biography": "傅俊傳"},
+ "passages": [
+  {"id": "fujun-p01", "layer": "本文", "quote": "傅俊字子衞潁川襄城人也世祖徇襄城俊以縣亭長迎軍拜為校尉襄城收其母弟宗族皆滅之"},
+  {"id": "fujun-p02", "layer": "本文", "quote": "遣歸潁川收葬家屬及世祖討河北俊與賔客十餘人北追及於邯鄲上謁"},
+  {"id": "fujun-p03", "layer": "本文", "quote": "三年拜俊積弩將軍與征南大將軍岑彭擊破秦豐因將兵徇江東揚州悉定七年卒諡曰威侯"}
+ ],
+ "events": [
+  {"id": "fujun-e01", "person": "fu-jun", "kind": "家族の被害", "office": "亭長・校尉", "layer": "本文", "summary": "字は子衞、潁川襄城の人。縣の亭長として光武を迎えて校尉となり、襄城は母・弟・宗族を捕えてみな滅ぼした。", "participants": [{"role": "迎えられた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["fujun-p01"], "links": [{"to": "fujun-e02", "kind": "作用"}]},
+  {"id": "fujun-e02", "person": "fu-jun", "kind": "帰属", "layer": "本文", "summary": "潁川へ帰って家族を葬り、賓客十余人と北へ追って邯鄲で謁した。", "participants": [{"role": "従った相手", "name": "世祖", "person": "guangwu-di"}], "evidence": ["fujun-p02"], "links": [{"to": "fujun-e03", "kind": "経路"}]},
+  {"id": "fujun-e03", "person": "fu-jun", "kind": "戦功", "office": "侍中・積弩將軍", "date_original": "三年", "date_reading": {"era": "建武", "year": 3, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "積弩將軍として岑彭と秦豐を破り、江東の揚州を定めた。七年に死んだ。", "participants": [{"role": "共同者", "name": "岑彭", "person": "cen-peng"}, {"role": "敗れた者", "name": "秦豐"}], "evidence": ["fujun-p03"]}
+ ],
+ "surveys": [
+  {"person": "fu-jun", "topic": "孝廉", "status": "記載なし", "note": "傅俊傳を終わりまで読んだ。縣の亭長から。孝廉の記事は無い。"}
+ ]
+}

@@ -11,8 +11,8 @@
  ],
  "events": [
   {"id": "pym-e01", "person": "pangyu-mu", "kind": "家族の被害", "layer": "本文", "summary": "酒泉の趙氏の女、字は娥。父を同じ縣の人に殺され、兄弟三人も病で死に、仇は安心して喜んだ。", "evidence": ["pym-p01"]},
-  {"id": "pym-e02", "person": "pangyu-mu", "kind": "事件", "layer": "本文", "summary": "兵を備え、帷のある車で十余年仇を伺い、都亭で刺し殺した。", "evidence": ["pym-p02"], "links": [{"to": "pym-e01", "kind": "応答"}]},
-  {"id": "pym-e03", "person": "pangyu-mu", "kind": "問答", "layer": "本文", "summary": "自首し、縣長の尹嘉が印綬を解いて一緒に逃げようとしたが「裁くのは君の常の理だ。生きて公の法を曲げられない」と去らなかった。", "evidence": ["pym-p03", "pym-p04"], "links": [{"to": "pym-e02", "kind": "作用"}]},
+  {"id": "pym-e02", "person": "pangyu-mu", "kind": "事件", "layer": "本文", "summary": "兵を備え、帷のある車で十余年仇を伺い、都亭で刺し殺した。", "evidence": ["pym-p02"], "links": [{"to": "pym-e01", "kind": "応答"}, {"to": "pym-e03", "kind": "作用"}]},
+  {"id": "pym-e03", "person": "pangyu-mu", "kind": "問答", "layer": "本文", "summary": "自首し、縣長の尹嘉が印綬を解いて一緒に逃げようとしたが「裁くのは君の常の理だ。生きて公の法を曲げられない」と去らなかった。", "evidence": ["pym-p03", "pym-p04"]},
   {"id": "pym-e04", "person": "pangyu-mu", "kind": "顕彰", "layer": "本文", "summary": "赦で免れ、州郡が里の門に表し、太常の張奐が束帛で礼した。", "participants": [{"role": "評価者", "name": "張奐", "person": "zhang-huan"}], "evidence": ["pym-p05"], "links": [{"to": "pym-e03", "kind": "応答"}]}
  ],
  "notes": [

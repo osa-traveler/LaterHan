@@ -60,7 +60,7 @@
   {"id": "yp-e24", "person": "yang-biao", "kind": "辞任", "date_original": "十一年", "count_original": "積十年", "layer": "本文", "summary": "恩沢で侯となった者がみな封を奪われた。彪は漢の命運が終わろうとするのを見て、脚が引きつると称し、行かなくなった。十年に及んだ。", "date_reading": {"era": "建安", "year": 11, "certainty": "文脈", "reason": "「四年」「十年」に続く「十一年」。"}, "evidence": ["yp-p22"]},
   {"id": "yp-e25", "person": "yang-biao", "kind": "問答", "layer": "本文", "summary": "のち子の修が曹操に殺された。曹操が「公はなぜそんなに痩せたのか」と問うと、「日磾の先見の明が無いのを恥じ、なお老牛が犢をなめる愛を懐いている」と答えた。曹操は容を改めた。", "participants": [{"role": "問うた者", "name": "操", "person": "cao-cao"}, {"role": "殺された子", "name": "修", "person": "yang-xiu"}], "evidence": ["yp-p23"]},
   {"id": "yp-e26", "person": "yang-xiu", "kind": "出自", "layer": "本文", "summary": "字は徳祖。楊彪の子。", "evidence": ["yp-p24"]},
-  {"id": "yp-e27", "person": "yang-xiu", "kind": "任命", "office": "丞相主簿", "layer": "本文", "summary": "学を好み、すぐれた才があり、丞相の曹操の主簿となって、曹氏で事を執った。", "note": "入口（推薦・辟）は書かれていない。「雞肋」などの逸話は入れていない。", "participants": [{"role": "主", "name": "曹操", "person": "cao-cao"}], "evidence": ["yp-p24"]},
+  {"id": "yp-e27", "person": "yang-xiu", "kind": "任命", "office": "丞相主簿", "layer": "本文", "summary": "学を好み、すぐれた才があり、丞相の曹操の主簿となって、曹氏で事を執った。", "note": "入口（推薦・辟）は書かれていない。", "participants": [{"role": "主", "name": "曹操", "person": "cao-cao"}], "evidence": ["yp-p24"]},
   {"id": "yp-e28", "person": "yang-xiu", "kind": "死", "layer": "本文", "summary": "曹操は、答えの速さを怪しんで調べさせ、これによって修を忌んだ。袁術の甥であることも後の患いと考え、事にかこつけて殺した。", "note": "殺された理由が二つ書かれる（才を忌む、袁術の甥）。", "participants": [{"role": "殺した者", "name": "操", "person": "cao-cao"}], "evidence": ["yp-p25"]},
   {"id": "yp-e29", "person": "yang-xiu", "kind": "著作", "count_original": "十五篇", "layer": "本文", "summary": "賦・頌・碑・讃・詩・哀辞・表・記・書、合わせて十五篇を著した。", "evidence": ["yp-p26"]},
   {"id": "yp-e30", "person": "yang-biao", "kind": "徴召", "office": "太尉", "date_original": "及魏文帝受禪", "layer": "本文", "summary": "魏の文帝が禅を受けると、彪を太尉にしようとし、先に吏を遣わして意を示した。", "participants": [{"role": "徴した者", "name": "魏文帝", "person": "wei-wendi"}], "date_reading": {"era": null, "reason": "魏の年号は一覧に無い。"}, "evidence": ["yp-p27"]},
@@ -80,6 +80,6 @@
  ],
  "surveys": [
   {"person": "yang-biao", "topic": "孝廉", "status": "記載あり", "note": "楊震伝の附伝のうち、彪の部分（「彪字文先」から巻末の総括まで）を読んだ。遷都の議と孔融の言は要点だけ。論・贊は入れていない。"},
-  {"person": "yang-xiu", "topic": "孝廉", "status": "記載なし", "note": "楊彪伝の中の修の記事を読んだ。孝廉・辟の記載は無い。雞肋などの逸話は入れていない。"}
+  {"person": "yang-xiu", "topic": "孝廉", "status": "記載なし", "note": "楊彪伝の中の修の記事を読んだ。孝廉・辟の記載は無い。雞肋の逸話は yang-xiu.json に入れた。"}
  ]
 }

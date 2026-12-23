@@ -10,8 +10,8 @@
  ],
  "events": [
   {"id": "bxq-e01", "person": "bao-xuan-qi", "kind": "婚姻", "layer": "本文", "summary": "桓氏の女、字は少君。父が弟子の鮑宣の清苦を奇として嫁がせた。", "participants": [{"role": "夫", "name": "鮑宣", "person": "bao-xuan"}], "evidence": ["bxq-p01"]},
-  {"id": "bxq-e02", "person": "bao-xuan-qi", "kind": "行状", "layer": "本文", "summary": "豪華な支度を宣が悦ばないと、服と侍女を返し、短い布の裳に着がえ、宣とともに鹿車を挽いて鄉里に帰った。姑に拝して甕を提げて水を汲んだ。", "evidence": ["bxq-p02"], "links": [{"to": "bxq-e01", "kind": "応答"}]},
-  {"id": "bxq-e03", "person": "bao-xuan-qi", "kind": "問答", "layer": "本文", "summary": "孫の昱に、鹿車を挽いたのを覚えているかと問われ、「存して亡を忘れず、安きに危うきを忘れず」と答えた。", "participants": [{"role": "問うた者", "name": "昱", "person": "bao-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["bxq-p03"], "links": [{"to": "bxq-e02", "kind": "作用"}]}
+  {"id": "bxq-e02", "person": "bao-xuan-qi", "kind": "行状", "layer": "本文", "summary": "豪華な支度を宣が悦ばないと、服と侍女を返し、短い布の裳に着がえ、宣とともに鹿車を挽いて鄉里に帰った。姑に拝して甕を提げて水を汲んだ。", "evidence": ["bxq-p02"], "links": [{"to": "bxq-e01", "kind": "応答"}, {"to": "bxq-e03", "kind": "作用"}]},
+  {"id": "bxq-e03", "person": "bao-xuan-qi", "kind": "問答", "layer": "本文", "summary": "孫の昱に、鹿車を挽いたのを覚えているかと問われ、「存して亡を忘れず、安きに危うきを忘れず」と答えた。", "participants": [{"role": "問うた者", "name": "昱", "person": "bao-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["bxq-p03"]}
  ],
  "relations": [
   {"id": "bxq-r01", "person": "bao-xuan-qi", "kind": "夫", "other": "bao-xuan", "layer": "本文", "note": "宣が夫。", "evidence": ["bxq-p04"]},

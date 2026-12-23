@@ -1,0 +1,30 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 50, "juan_common": "20", "biography": "祭遵傳（従弟彤）"},
+ "passages": [
+  {"id": "zhaizun-p01", "layer": "本文", "quote": "祭遵字弟孫潁川潁陽人也少好經書家富給而遵恭儉惡衣服喪母負土起墳嘗為部吏所侵結客殺之初縣中以其柔也既而皆憚焉"},
+  {"id": "zhaizun-p02", "layer": "本文", "quote": "光武愛其容儀署為門下史從征河北為軍市令舍中兒犯法遵格殺之光武怒命收遵時主簿陳副"},
+  {"id": "zhaizun-p03", "layer": "本文", "quote": "當備祭遵吾舍中兒犯法尚殺之必不私諸卿也"},
+  {"id": "zhaizun-p04", "layer": "本文", "quote": "弩中遵口洞出流血衆見遵傷稍引退遵呼叱止之士卒戰皆自倍"},
+  {"id": "zhaizun-p05", "layer": "本文", "quote": "張滿饑困城㧞生獲之初滿祭祀天地自云當王既執歎曰䜟文誤我"},
+  {"id": "zhaizun-p06", "layer": "本文", "quote": "猶曰肘石有玉璽遵為椎破之豐乃知被詐"},
+  {"id": "zhaizun-p07", "layer": "本文", "quote": "囂挾姦久矣今若按甲引時則使其詐謀益深"},
+  {"id": "zhaizun-p08", "layer": "本文", "quote": "遵獨留不郤"},
+  {"id": "zhaizun-p09", "layer": "本文", "quote": "九年春卒於軍遵為人廉約小心克己奉公賞賜輙盡與士卒家無私財身衣韋絝布被夫人裳不加緣"},
+  {"id": "zhaizun-p10", "layer": "本文", "quote": "帝每歎曰安得憂國奉公之臣如祭征虜者乎"},
+  {"id": "zhaizun-p11", "layer": "本文", "quote": "遵為將軍取士皆用儒術對酒設樂必雅歌投壺"},
+  {"id": "zhaizun-p12", "layer": "本文", "quote": "雖在軍旅不忘爼豆"},
+  {"id": "zhaizun-p13", "layer": "本文", "quote": "同產兄午以遵無子娶妾送之遵乃使人逆而不受"}
+ ],
+ "events": [
+  {"id": "zhaizun-e01", "person": "zhai-zun", "kind": "行状", "layer": "本文", "summary": "字は弟孫、潁川潁陽の人。富んでも恭倹で粗末な衣を着、母の墳は土を負って築いた。部吏に侵されると客を結んで殺し、柔だと思った縣中が憚った。", "evidence": ["zhaizun-p01"], "links": [{"to": "zhaizun-e02", "kind": "経路"}]},
+  {"id": "zhaizun-e02", "person": "zhai-zun", "kind": "任用", "office": "門下史・軍市令・刺姦將軍", "layer": "本文", "summary": "容儀を愛されて門下史、軍市令。光武の舎中の児が法を犯すと格殺し、怒って捕えさせた光武は陳副に諫められ、刺姦將軍とした。「祭遵に備えよ。私の舎中の児さえ殺した」。", "participants": [{"role": "怒った者", "name": "光武", "person": "guangwu-di"}, {"role": "諫めた者", "name": "陳副"}], "evidence": ["zhaizun-p02", "zhaizun-p03"], "links": [{"to": "zhaizun-e03", "kind": "経路"}]},
+  {"id": "zhaizun-e03", "person": "zhai-zun", "kind": "戦功", "office": "征虜將軍", "layer": "本文", "summary": "弩が口を貫いて血が流れたが、退く兵を叱って止め、倍して戦わせた。䜟文で王になると信じた張滿を捕え、石に玉璽があると信じた張豐の石を割って見せて斬った。", "participants": [{"role": "殺された者", "name": "張滿"}, {"role": "殺された者", "name": "豐"}], "evidence": ["zhaizun-p04", "zhaizun-p05", "zhaizun-p06"], "links": [{"to": "zhaizun-e04", "kind": "経路"}]},
+  {"id": "zhaizun-e04", "person": "zhai-zun", "kind": "進言", "layer": "本文", "summary": "隗囂に道を請うのを延ばそうという諸将に「囂の姦は久しい。引き延ばせば謀を深くする」と進むのを勧め、先鋒となった。諸将が退いても独り残った。", "participants": [{"role": "対象", "name": "囂", "person": "wei-xiao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhaizun-p07", "zhaizun-p08"], "links": [{"to": "zhaizun-e05", "kind": "経路"}]},
+  {"id": "zhaizun-e05", "person": "zhai-zun", "kind": "死", "date_original": "九年春", "date_reading": {"era": "建武", "year": 9, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "九年春に軍で死んだ。賞賜はみな士卒に与え、革の袴に布の被、夫人の裳に縁も無かった。帝は喪を迎えて哀慟し「憂国奉公の臣で祭征虜のような者を、どこで得られよう」と朝ごとに歎いた。", "participants": [{"role": "哀を挙げた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhaizun-p09", "zhaizun-p10"], "links": [{"to": "zhaizun-e06", "kind": "作用"}]},
+  {"id": "zhaizun-e06", "person": "zhai-zun", "kind": "評価", "layer": "本文", "summary": "范升は、取る士はみな儒術、酒を設ければ雅歌と投壺、軍旅にあっても俎豆を忘れなかったと称して諡を請うた。子の無いのを案じた兄が送った妾は受けなかった。", "evidence": ["zhaizun-p11", "zhaizun-p12", "zhaizun-p13"]}
+ ],
+ "surveys": [
+  {"person": "zhai-zun", "topic": "孝廉", "status": "記載なし", "note": "祭遵傳を終わりまで読んだ。縣吏から光武の門下史。孝廉の記事は無い。"}
+ ]
+}

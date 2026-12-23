@@ -1,0 +1,33 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 69, "juan_common": "39", "biography": "趙咨傳"},
+ "passages": [
+  {"id": "zhaozi-p01", "layer": "本文", "quote": "趙咨字文楚東郡燕人也"},
+  {"id": "zhaozi-p02", "layer": "本文", "quote": "州郡召舉孝廉並不就延熹元年大司農陳豨舉咨至孝有道仍遷博士"},
+  {"id": "zhaozi-p03", "layer": "本文", "quote": "太傅陳蕃大將軍竇武為宦者所誅咨乃謝病去太尉楊賜特辟使飾巾出入請與講議舉髙第累遷敦煌太守"},
+  {"id": "zhaozi-p04", "layer": "本文", "quote": "咨恐母驚懼乃先至門迎盗因請為設食"},
+  {"id": "zhaozi-p05", "layer": "本文", "quote": "乞少置衣糧妻子物餘一無所請"},
+  {"id": "zhaozi-p06", "layer": "本文", "quote": "言畢奔出咨追以物與之不及"},
+  {"id": "zhaozi-p07", "layer": "本文", "quote": "令敦煌曹暠咨之故孝廉也迎路謁𠉀咨不為留"},
+  {"id": "zhaozi-p08", "layer": "本文", "quote": "今過界不見必為天下笑即棄印綬追至東海謁咨畢辭歸家"},
+  {"id": "zhaozi-p09", "layer": "本文", "quote": "朱祗蕭建等使薄斂素棺藉以黄壤欲令速朽早歸后土"},
+  {"id": "zhaozi-p10", "layer": "本文", "quote": "但欲制坎令容棺椁棺歸即𦵏平地無墳"},
+  {"id": "zhaozi-p11", "layer": "本文", "quote": "祗建譬以顧命於是奉行"},
+  {"id": "zhaozi-p12", "layer": "本文", "quote": "今過界不見必為天下笑"}
+ ],
+ "events": [
+  {"id": "zhaozi-e06", "person": "zhao-zi", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "字は文楚。孤で孝行があった。州郡が孝廉に挙げた。", "participants": [{"role": "推薦者", "name": "州郡"}], "evidence": ["zhaozi-p01", "zhaozi-p02"]},
+  {"id": "zhaozi-e07", "person": "zhao-zi", "kind": "辞退", "layer": "本文", "summary": "州郡の召しにも孝廉にも就かなかった。", "evidence": ["zhaozi-p02"], "links": [{"to": "zhaozi-e06", "kind": "応答"}, {"to": "zhaozi-e01", "kind": "経路"}]},
+  {"id": "zhaozi-e01", "person": "zhao-zi", "kind": "推薦", "category": "至孝・有道", "office": "博士", "date_original": "延熹元年", "date_reading": {"era": "延熹", "year": 1, "certainty": "文脈", "reason": "前に出る「延熹」の年の数えに続く。"}, "layer": "本文", "count_status": "1件", "summary": "大司農の陳豨が至孝・有道に挙げ、博士。", "participants": [{"role": "推薦者", "name": "陳豨"}], "evidence": ["zhaozi-p02"], "links": [{"to": "zhaozi-e02", "kind": "経路"}]},
+  {"id": "zhaozi-e02", "person": "zhao-zi", "kind": "辞任", "category": "髙第", "office": "敦煌太守", "layer": "本文", "summary": "陳蕃と竇武が誅されると病と言って去った。楊賜が特に辟し、高第で敦煌太守となった。", "participants": [{"role": "辟した者", "name": "楊賜", "person": "yang-ci"}, {"role": "誅された者", "name": "陳蕃", "person": "chen-fan"}, {"role": "誅された者", "name": "竇武", "person": "dou-wu"}], "evidence": ["zhaozi-p03"], "links": [{"to": "zhaozi-e03", "kind": "経路"}]},
+  {"id": "zhaozi-e03", "person": "zhao-zi", "kind": "逸話", "layer": "本文", "summary": "農をして母を養う家に盗が来ると、母を驚かせまいと門で迎えて食を設け、「母の衣と糧のほかは持っていけ」と言った。盗は慙じて走り去り、追って与えようとしたが及ばなかった。", "evidence": ["zhaozi-p04", "zhaozi-p05", "zhaozi-p06"], "links": [{"to": "zhaozi-e04", "kind": "経路"}]},
+  {"id": "zhaozi-e04", "person": "zhao-zi", "kind": "交友", "office": "議郎・東海相", "layer": "本文", "summary": "東海相に赴く道で、かつて孝廉に挙げた滎陽令の曹暠が迎えたが留まらなかった。暠は「会わねば天下に笑われる」と印綬を棄てて東海まで追い、会って帰った。", "participants": [{"role": "相手", "name": "曹暠"}], "evidence": ["zhaozi-p07", "zhaozi-p08"], "links": [{"to": "zhaozi-e05", "kind": "経路"}]},
+  {"id": "zhaozi-e05", "person": "zhao-zi", "kind": "遺命", "layer": "本文", "summary": "清簡で日を計って俸を受けた。死に臨み、素棺に黄土を藉いて速く朽ちさせ、墳も封樹も作るなと長い書で子に命じた。故吏の朱祗らが子を諭して守らせた。", "participants": [{"role": "相手", "name": "朱祗"}], "evidence": ["zhaozi-p09", "zhaozi-p10", "zhaozi-p11"]}
+ ],
+ "notes": [
+  {"id": "zhaozi-q01", "kind": "考察", "person": "zhao-zi", "persons": ["zheng-hong", "zhang-ling-cc"], "title": "孝廉に挙げた相手との絆", "detail": "曹暠は、通り過ぎただけの挙主を追って官を棄てた。会わないことが「天下の笑い」になるほど、挙主と故孝廉の関わりが人に見られていた。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zhaozi-e04"], "evidence": ["zhaozi-p12"]}
+ ],
+ "surveys": [
+  {"person": "zhao-zi", "topic": "孝廉", "status": "記載あり", "note": "趙咨傳を終わりまで読んだ。「州郡召舉孝廉並不就」。"}
+ ]
+}

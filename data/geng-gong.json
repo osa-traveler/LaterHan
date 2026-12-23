@@ -1,0 +1,40 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 49, "juan_common": "19", "biography": "耿弇傳　（弟國國子秉秉弟夔國弟子恭）"},
+ "passages": [
+  {"id": "genggong-p01", "layer": "本文", "quote": "恭字伯宗國弟廣之子也少孤慷慨多大略有將帥才"},
+  {"id": "genggong-p02", "layer": "本文", "quote": "乃以恭為戊巳校尉屯後王部金蒲城"},
+  {"id": "genggong-p03", "layer": "本文", "quote": "匈奴曰漢家箭神其中瘡者必有異因發彊弩射之虜中矢者視創皆沸遂大驚"},
+  {"id": "genggong-p04", "layer": "本文", "quote": "漢兵神真可畏也遂解去"},
+  {"id": "genggong-p05", "layer": "本文", "quote": "穿井十五丈不得水吏士渇乏笮馬糞汁而飲之"},
+  {"id": "genggong-p06", "layer": "本文", "quote": "乃整衣服向井再拜為吏士禱有頃水泉奔出"},
+  {"id": "genggong-p07", "layer": "本文", "quote": "乃令吏士揚水以示虜虜出不意以為神眀遂引去"},
+  {"id": "genggong-p08", "layer": "本文", "quote": "乃煑鎧弩食其筋革恭與士推誠同死生故皆無二心"},
+  {"id": "genggong-p09", "layer": "本文", "quote": "若降者當封為白屋王妻以女子恭乃誘其使上城手擊殺之"},
+  {"id": "genggong-p10", "layer": "本文", "quote": "司空第五倫以為不宜救司徒鮑昱議曰"},
+  {"id": "genggong-p11", "layer": "本文", "quote": "急而棄之"},
+  {"id": "genggong-p12", "layer": "本文", "quote": "我范羌也漢遣軍迎校尉耳城中皆稱萬嵗"},
+  {"id": "genggong-p13", "layer": "本文", "quote": "三月至玉門唯餘十三人衣屨穿決形容枯槁"},
+  {"id": "genggong-p14", "layer": "本文", "quote": "中郎將鄭衆為恭已下洗沐易衣冠上疏曰"},
+  {"id": "genggong-p15", "layer": "本文", "quote": "鑿山為井煑弩為糧出於萬死無一生之望"},
+  {"id": "genggong-p16", "layer": "本文", "quote": "鮑昱奏恭節過蘇武宜𫎇爵賞於是拜為騎都尉"},
+  {"id": "genggong-p17", "layer": "本文", "quote": "由是大忤扵防及防還監營謁者李譚承旨奏恭不憂軍事被詔怨望坐徴下獄免官歸夲部卒於家"},
+  {"id": "genggong-p18", "layer": "本文", "quote": "喟然不覺涕之無従"},
+  {"id": "genggong-p19", "layer": "本文", "quote": "蘇君恩不及嗣恭亦終填牢户"}
+ ],
+ "events": [
+  {"id": "genggong-e01", "person": "geng-gong", "kind": "任命", "office": "戊巳校尉", "date_original": "永平十七年冬", "layer": "本文", "summary": "字は伯宗。孤で大略があった。永平十七年、劉張の司馬として車師を破り、戊巳校尉となって金蒲城に屯した。烏孫が馬を献じた。", "evidence": ["genggong-p01", "genggong-p02"], "links": [{"to": "genggong-e02", "kind": "経路"}]},
+  {"id": "genggong-e02", "person": "geng-gong", "kind": "戦功", "layer": "本文", "summary": "金蒲城を攻める匈奴に「漢家の箭は神だ。当たった者には異がある」と毒矢を射た。傷が沸くのを見た虜は大いに驚いて去った。", "participants": [{"role": "敵", "name": "匈奴"}], "evidence": ["genggong-p03", "genggong-p04"], "links": [{"to": "genggong-e03", "kind": "経路"}]},
+  {"id": "genggong-e03", "person": "geng-gong", "kind": "逸話", "layer": "本文", "summary": "疏勒城で水を絶たれ、十五丈掘っても出ず、馬糞の汁を飲んだ。衣を整えて井を拝すると水が奔り出、揚げて虜に示すと神だとして去った。", "evidence": ["genggong-p05", "genggong-p06", "genggong-p07"], "links": [{"to": "genggong-e04", "kind": "経路"}]},
+  {"id": "genggong-e04", "person": "geng-gong", "kind": "戦功", "layer": "本文", "summary": "車師も背き、鎧と弩を煮て筋と革を食った。士とともに死生を誠にし、二心は無かった。白屋王に封じ女を娶らせるという單于の使者を、城上で手ずから殺した。", "participants": [{"role": "殺された者", "name": "使"}], "evidence": ["genggong-p08", "genggong-p09"]},
+  {"id": "genggong-e05", "person": "geng-gong", "kind": "救済", "layer": "本文", "summary": "第五倫は救うなと言い、鮑昱が「危地に使い、急に棄てれば、のち誰を将とするか」と議して援軍が出た。范羌が大雪を越えて迎えた。二十六人で発ち、玉門に着いたのは十三人だった。", "participants": [{"role": "救済者", "name": "鮑昱", "person": "bao-yu"}, {"role": "反対した者", "name": "第五倫", "person": "diwu-lun"}, {"role": "迎えた者", "name": "范羌"}], "evidence": ["genggong-p10", "genggong-p11", "genggong-p12", "genggong-p13"], "links": [{"to": "genggong-e04", "kind": "応答"}, {"to": "genggong-e06", "kind": "作用"}]},
+  {"id": "genggong-e06", "person": "geng-gong", "kind": "推薦", "category": "薦", "office": "騎都尉", "layer": "本文", "count_status": "1件", "summary": "鄭衆が「山を鑿って井とし、弩を煮て糧とした」と上疏し、鮑昱は蘇武に過ぎると奏した。騎都尉となった。", "participants": [{"role": "推薦者", "name": "鮑昱", "person": "bao-yu"}, {"role": "推薦者", "name": "鄭衆", "person": "zheng-zhong-zn"}], "evidence": ["genggong-p14", "genggong-p15", "genggong-p16"], "links": [{"to": "genggong-e07", "kind": "経路"}]},
+  {"id": "genggong-e07", "person": "geng-gong", "kind": "下獄", "office": "長水校尉", "layer": "本文", "summary": "長水校尉として馬防の副で羌を討ち、十三種を降した。竇固を大使にと言ったことで馬防に忤い、軍事を憂えず怨望すると奏されて獄に下り、本郡に帰って家で死んだ。", "participants": [{"role": "弾劾した者", "name": "李譚"}, {"role": "怒った者", "name": "防", "person": "ma-fang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["genggong-p17"]}
+ ],
+ "notes": [
+  {"id": "genggong-q01", "kind": "考察", "person": "geng-gong", "persons": ["ma-fang"], "title": "范曄の涙", "detail": "論は、蘇武の伝に感じ、耿恭の疏勒を見て、覚えず涙が落ちたと書く。蘇武の恩は嗣に及ばず、恭も牢の戸で終わったと歎く。史官が自分の涙を書いた珍しい一節。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["genggong-e05", "genggong-e06"], "evidence": ["genggong-p18", "genggong-p19"]}
+ ],
+ "surveys": [
+  {"person": "geng-gong", "topic": "孝廉", "status": "記載なし", "note": "耿弇傳の附の耿恭の記事を、曅まで読んだ。軍の司馬から。孝廉の記事は無い。"}
+ ]
+}

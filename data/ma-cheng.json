@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 52, "juan_common": "22", "biography": "馬成傳"},
+ "passages": [
+  {"id": "macheng-p01", "layer": "本文", "quote": "馬成字君遷南陽棘陽人也少為縣吏世祖徇潁川以成為安集掾調守郟令及世祖討河北成即棄官歩負追及於滿陽以成為期門"},
+  {"id": "macheng-p02", "layer": "本文", "quote": "建武四年拜揚武將軍"},
+  {"id": "macheng-p03", "layer": "本文", "quote": "進圍憲於舒"},
+  {"id": "macheng-p04", "layer": "本文", "quote": "憲數挑戰成堅壁不出守之歲餘至六年春城中食盡乃攻之遂屠舒斬李憲"},
+  {"id": "macheng-p05", "layer": "本文", "quote": "以成行大司空事居府如眞"},
+  {"id": "macheng-p06", "layer": "本文", "quote": "繕治障塞"},
+  {"id": "macheng-p07", "layer": "本文", "quote": "皆築保壁起烽燧十里一𠋫在事五六年"},
+  {"id": "macheng-p08", "layer": "本文", "quote": "邊人多上書求請者復遣成還屯"},
+  {"id": "macheng-p09", "layer": "本文", "quote": "拜為中山太守"},
+  {"id": "macheng-p10", "layer": "本文", "quote": "二十四年南擊武谿蠻賊無功上太守印綬二十七年定封全椒侯就國三十二年卒"}
+ ],
+ "events": [
+  {"id": "macheng-e01", "person": "ma-cheng", "kind": "帰属", "office": "安集掾・守郟令・期門", "layer": "本文", "summary": "字は君遷、南陽棘陽の人。縣吏から光武の安集掾、守郟令。河北へ行くと官を棄て、荷を負って歩いて滿陽で追いついた。", "participants": [{"role": "従った相手", "name": "世祖", "person": "guangwu-di"}], "evidence": ["macheng-p01"], "links": [{"to": "macheng-e02", "kind": "経路"}]},
+  {"id": "macheng-e02", "person": "ma-cheng", "kind": "戦功", "office": "揚武將軍", "date_original": "建武四年", "layer": "本文", "summary": "揚武將軍として四郡の兵で李憲を舒に囲み、挑まれても出ず一年余り守り、食の尽きるのを待って斬った。", "participants": [{"role": "殺された者", "name": "李憲", "person": "li-xian-lj"}], "evidence": ["macheng-p02", "macheng-p03", "macheng-p04"], "links": [{"to": "macheng-e03", "kind": "経路"}]},
+  {"id": "macheng-e03", "person": "ma-cheng", "kind": "任命", "office": "天水太守・行大司空事・中山太守", "layer": "本文", "summary": "大司空の事を行い、のち北の障塞を西河から井陘・鄴まで修め、十里ごとに烽燧を置いた。辺の人が求めて再び遣られ、中山太守となった。", "evidence": ["macheng-p05", "macheng-p06", "macheng-p07", "macheng-p08", "macheng-p09"]},
+  {"id": "macheng-e04", "person": "ma-cheng", "kind": "死", "date_original": "二十四年", "date_reading": {"era": "建武", "year": 24, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "武谿の蠻を撃って功無く印綬を上り、三十二年に死んだ。", "evidence": ["macheng-p10"]}
+ ],
+ "surveys": [
+  {"person": "ma-cheng", "topic": "孝廉", "status": "記載なし", "note": "馬成傳を終わりまで読んだ。縣吏から。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 50, "juan_common": "20", "biography": "王霸傳"},
+ "passages": [
+  {"id": "wangbayy-p01", "layer": "本文", "quote": "王霸字元伯潁川潁陽人也世好文法父為郡決曹掾霸亦少為獄吏常慷慨不樂吏職"},
+  {"id": "wangbayy-p02", "layer": "本文", "quote": "吾老矣不任軍旅汝往勉之霸從至洛陽及光武"},
+  {"id": "wangbayy-p03", "layer": "本文", "quote": "光武謂霸曰潁川從我者皆逝而子獨留努力疾風知勁草"},
+  {"id": "wangbayy-p04", "layer": "本文", "quote": "霸恐驚衆欲且前阻水還即詭曰冰堅可度"},
+  {"id": "wangbayy-p05", "layer": "本文", "quote": "河冰亦合乃令霸護度未畢數騎而冰解"},
+  {"id": "wangbayy-p06", "layer": "本文", "quote": "光武謂官屬曰王霸權以濟事殆天瑞也"},
+  {"id": "wangbayy-p07", "layer": "本文", "quote": "霸追斬王郎得其璽綬"},
+  {"id": "wangbayy-p08", "layer": "本文", "quote": "霸獨善撫士卒死者脫衣以歛之傷者躬親以養之光武即位以霸曉兵愛士可獨任拜為偏將軍"},
+  {"id": "wangbayy-p09", "layer": "本文", "quote": "今閉營固守示不相援賊必乘勝輕進捕虜無救其戰自倍"},
+  {"id": "wangbayy-p10", "layer": "本文", "quote": "武各歸營賊復聚衆挑戰霸堅卧不出方饗士作倡樂茂雨射營中中霸前酒樽安坐不動"},
+  {"id": "wangbayy-p11", "layer": "本文", "quote": "所謂不戰而屈人之兵善之善者也"},
+  {"id": "wangbayy-p12", "layer": "本文", "quote": "治飛狐道堆石布土築起亭障自代至平城三百餘里凡與匈奴烏桓大小數十百戰"},
+  {"id": "wangbayy-p13", "layer": "本文", "quote": "霸在上谷二十餘歲"},
+  {"id": "wangbayy-p14", "layer": "本文", "quote": "三十年定封淮陵侯永平二年以病免後數月卒"}
+ ],
+ "events": [
+  {"id": "wangbayy-e01", "person": "wang-ba-yy", "kind": "帰属", "office": "獄吏", "layer": "本文", "summary": "字は元伯、潁川潁陽の人。獄吏だったが楽しまず、長安に学んだ。光武に上謁し、のち父の許しを得て従った。", "participants": [{"role": "従った相手", "name": "光武", "person": "guangwu-di"}], "evidence": ["wangbayy-p01", "wangbayy-p02"], "links": [{"to": "wangbayy-e02", "kind": "経路"}]},
+  {"id": "wangbayy-e02", "person": "wang-ba-yy", "kind": "評価", "office": "功曹令史", "layer": "本文", "summary": "功曹令史として河北に従い、賓客数十人が去るなか一人残った。「疾風に勁草を知る」。", "participants": [{"role": "評価者", "name": "光武", "person": "guangwu-di"}], "evidence": ["wangbayy-p03"], "links": [{"to": "wangbayy-e03", "kind": "作用"}]},
+  {"id": "wangbayy-e03", "person": "wang-ba-yy", "kind": "逸話", "layer": "本文", "summary": "追われて滹沱河に至り、船が無いという報告の確かめに遣られると、衆を驚かすのを恐れて「冰は堅く渡れる」と偽った。着くと冰が合っていて、数騎を残して解けた。", "participants": [{"role": "評価者", "name": "光武", "person": "guangwu-di"}], "evidence": ["wangbayy-p04", "wangbayy-p05", "wangbayy-p06"], "links": [{"to": "wangbayy-e04", "kind": "経路"}]},
+  {"id": "wangbayy-e04", "person": "wang-ba-yy", "kind": "任命", "office": "偏將軍", "layer": "本文", "summary": "王郎を追って斬り、士卒の死者は自分の衣で斂め、傷ついた者は自ら養ったので、独りで任せられるとして偏將軍となった。", "participants": [{"role": "殺された者", "name": "王郎", "person": "wang-chang-lang"}], "evidence": ["wangbayy-p07", "wangbayy-p08"], "links": [{"to": "wangbayy-e05", "kind": "経路"}]},
+  {"id": "wangbayy-e05", "person": "wang-ba-yy", "kind": "戦功", "layer": "本文", "summary": "垂惠で馬武に救いを求められたが営を閉じて固守し、武を自力で戦わせ、敵の疲れに背を襲った。挑まれると、前の酒樽に矢が当たっても坐して動かなかった。", "participants": [{"role": "共同者", "name": "武", "person": "ma-wu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wangbayy-p09", "wangbayy-p10", "wangbayy-p11"], "links": [{"to": "wangbayy-e06", "kind": "経路"}]},
+  {"id": "wangbayy-e06", "person": "wang-ba-yy", "kind": "治績", "office": "討虜將軍・上谷太守", "layer": "本文", "summary": "上谷太守として二十余年、飛狐道に三百余里の亭障を築き、匈奴・烏桓と大小数十百戦した。和親を言い、水運で転輸を省いた。", "evidence": ["wangbayy-p12", "wangbayy-p13"], "links": [{"to": "wangbayy-e07", "kind": "経路"}]},
+  {"id": "wangbayy-e07", "person": "wang-ba-yy", "kind": "死", "date_original": "永平二年", "layer": "本文", "summary": "三十年、淮陵侯。永平二年に病で免じ、数月で死んだ。", "evidence": ["wangbayy-p14"]}
+ ],
+ "surveys": [
+  {"person": "wang-ba-yy", "topic": "孝廉", "status": "記載なし", "note": "王霸傳を終わりまで読んだ。獄吏。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "上成公傳"},
+ "passages": [
+  {"id": "shangchenggong-p01", "layer": "本文", "quote": "上成公者宓縣人也"},
+  {"id": "shangchenggong-p02", "layer": "本文", "quote": "家人見其舉步稍髙良乆乃没云陳寔韓韶同見其事"}
+ ],
+ "events": [
+  {"id": "shangchenggong-e01", "person": "shangcheng-gong", "kind": "逸話", "layer": "本文", "summary": "宓縣の人。仙を得たと家に告げて去り、歩みが次第に高くなって見えなくなった。陳寔と韓韶がともに見たという。", "participants": [{"role": "相手", "name": "陳寔", "person": "chen-shi"}, {"role": "相手", "name": "韓韶", "person": "han-shao"}], "evidence": ["shangchenggong-p01", "shangchenggong-p02"]}
+ ],
+ "surveys": [
+  {"person": "shangcheng-gong", "topic": "孝廉", "status": "記載なし", "note": "上成公傳を終わりまで読んだ。官も孝廉の記事も無い。"}
+ ]
+}

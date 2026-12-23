@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110上", "juan_common": "80上", "biography": "劉珍傳"},
+ "passages": [
+  {"id": "liuzhen-p01", "layer": "本文", "quote": "劉珍字秋孫一名寳南陽蔡陽人也少好學永初中為謁者僕射"},
+  {"id": "liuzhen-p02", "layer": "本文", "quote": "鄧太后詔使與校書劉騊駼馬融及五經博士校定東觀五經諸子傳記百家藝術整齊脫誤是正文字"},
+  {"id": "liuzhen-p03", "layer": "本文", "quote": "永寜元年太后又詔珍與騊駼作建武已來名臣傳"},
+  {"id": "liuzhen-p04", "layer": "本文", "quote": "遷侍中越騎校尉延光四年拜宗正明年轉衞尉卒官"},
+  {"id": "liuzhen-p05", "layer": "本文", "quote": "著誄頌連珠凡七篇又撰釋名三十篇以辯萬物之稱號云"},
+  {"id": "liuzhen-p06", "layer": "本文", "quote": "又撰釋名三十篇"}
+ ],
+ "events": [
+  {"id": "liuzhen-e01", "person": "liu-zhen", "kind": "任命", "office": "謁者僕射", "date_original": "永初中", "layer": "本文", "summary": "字は秋孫、南陽蔡陽の人。永初中に謁者僕射。", "evidence": ["liuzhen-p01"], "links": [{"to": "liuzhen-e02", "kind": "作用"}]},
+  {"id": "liuzhen-e02", "person": "liu-zhen", "kind": "事績", "layer": "本文", "summary": "鄧太后の詔で、劉騊駼・馬融・五経博士と、東觀の五経・諸子・伝記・百家を校定した。", "participants": [{"role": "命令者", "name": "鄧太后", "person": "deng-taihou"}, {"role": "共同者", "name": "劉騊駼"}, {"role": "共同者", "name": "馬融", "person": "ma-rong"}], "evidence": ["liuzhen-p02"], "links": [{"to": "liuzhen-e03", "kind": "経路"}]},
+  {"id": "liuzhen-e03", "person": "liu-zhen", "kind": "著作", "date_original": "永寜元年", "layer": "本文", "summary": "永寧元年、騊駼と建武以来の名臣伝を作った。", "participants": [{"role": "共同者", "name": "騊駼"}], "evidence": ["liuzhen-p03"], "links": [{"to": "liuzhen-e04", "kind": "経路"}]},
+  {"id": "liuzhen-e04", "person": "liu-zhen", "kind": "任命", "office": "侍中・越騎校尉・宗正・衞尉", "date_original": "延光四年", "layer": "本文", "summary": "侍中・越騎校尉、延光四年に宗正、翌年に衞尉となって在官で死んだ。", "evidence": ["liuzhen-p04"]},
+  {"id": "liuzhen-e05", "person": "liu-zhen", "kind": "著作", "layer": "本文", "summary": "誄頌連珠七篇と、万物の称号を弁じた釋名三十篇。", "evidence": ["liuzhen-p05"]}
+ ],
+ "notes": [
+  {"id": "liuzhen-q01", "kind": "調べたいこと", "person": "liu-zhen", "title": "釋名の撰者", "detail": "釋名は、ふつう劉熙の書とされる（伝の外の知識で、確かめていない）。同じ名の別の書か、伝の誤りかは、この伝からは決められない。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "隋書經籍志に当たる。", "date": "2026-12-23", "evidence": ["liuzhen-p06"]}
+ ],
+ "surveys": [
+  {"person": "liu-zhen", "topic": "孝廉", "status": "記載なし", "note": "劉珍傳を終わりまで読んだ。謁者僕射から。孝廉の記事は無い。"}
+ ]
+}

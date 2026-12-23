@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "郭玉傳"},
+ "passages": [
+  {"id": "guoyu-p01", "layer": "本文", "quote": "郭玉者廣漢雒人也初有老父不知何出常漁釣於涪水因號涪翁"},
+  {"id": "guoyu-p02", "layer": "本文", "quote": "弟子程高尋求積年翁乃授之高亦隱跡不仕玉少師事高"},
+  {"id": "guoyu-p03", "layer": "本文", "quote": "和帝時為太醫丞"},
+  {"id": "guoyu-p04", "layer": "本文", "quote": "試令嬖臣羙手腕者與女子雜處帷中使玉各診一手"},
+  {"id": "guoyu-p05", "layer": "本文", "quote": "左隂右陽脉有男女狀若異人臣疑其故帝歎息稱善"},
+  {"id": "guoyu-p06", "layer": "本文", "quote": "夫貴者處尊高以臨臣臣懷怖懾以承之其為療也有四難焉自用意而不任臣一難也將身不謹二難也骨節不彊不能使藥三難也好逸惡勞四難也針有分寸時有破漏重以恐懼之心加以裁愼之志臣意且猶不盡何有於病哉此其所為不愈也帝"}
+ ],
+ "events": [
+  {"id": "guoyu-e01", "person": "guo-yu", "kind": "学業", "layer": "本文", "summary": "廣漢雒の人。涪水で魚を釣る老父（涪翁）の針経と診脈法が、弟子の程高を経て伝えられた。", "participants": [{"role": "師", "name": "高"}], "evidence": ["guoyu-p01", "guoyu-p02"], "links": [{"to": "guoyu-e02", "kind": "経路"}]},
+  {"id": "guoyu-e02", "person": "guo-yu", "kind": "逸話", "office": "太醫丞", "layer": "本文", "summary": "和帝の時の太醫丞。帝は手の美しい嬖臣と女子に帷の中で片手ずつ出させて試し、玉は「左は陰、右は陽。別人のようだ」と言い当てた。", "participants": [{"role": "相手", "name": "和帝", "person": "he-di"}], "evidence": ["guoyu-p03", "guoyu-p04", "guoyu-p05"], "links": [{"to": "guoyu-e03", "kind": "作用"}]},
+  {"id": "guoyu-e03", "person": "guo-yu", "kind": "問答", "layer": "本文", "summary": "貴人だけが治りにくい訳を詰められ「尊い方は高みから臨み、私は怖れて針を持つ。自らの考えで医に任せず、身を慎まず、骨節が弱くて薬を使えず、安逸を好む。四つの難がある」と答えた。", "participants": [{"role": "詰問者", "name": "帝"}], "evidence": ["guoyu-p06"]}
+ ],
+ "surveys": [
+  {"person": "guo-yu", "topic": "孝廉", "status": "記載なし", "note": "郭玉傳を終わりまで読んだ。太醫丞。孝廉の記事は無い。"}
+ ]
+}

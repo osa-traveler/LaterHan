@@ -1,0 +1,26 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 72, "juan_common": "42", "biography": "東海恭王彊傳"},
+ "passages": [
+  {"id": "liuqiang-p01", "layer": "本文", "quote": "彊為皇太子十七年而郭后廢彊常慼慼不自安數因左右及諸王陳其懇誠願備蕃國光武不忍遲囘者數嵗乃許焉十九年封為東海王"},
+  {"id": "liuqiang-p02", "layer": "本文", "quote": "帝以彊廢不以過去就有禮故優以大封兼食魯郡合二十九縣賜虎賁旄頭宫殿設鍾虡之縣擬於乗輿彊臨之國數上書讓還東海"},
+  {"id": "liuqiang-p03", "layer": "本文", "quote": "惟陛下加供養皇太后"},
+  {"id": "liuqiang-p04", "layer": "本文", "quote": "天子覽書悲慟從太后出幸津門亭發哀"},
+  {"id": "liuqiang-p05", "layer": "本文", "quote": "彊立十八年年三十四"},
+  {"id": "liuqiang-p06", "layer": "本文", "quote": "將作大匠視喪事贈以殊禮升龍旄頭鸞輅龍旂虎賁百人"},
+  {"id": "liuqiang-p07", "layer": "本文", "quote": "茅車瓦器物減於制以彰王卓爾獨行之志"},
+  {"id": "liuqiang-p08", "layer": "本文", "quote": "彊常慼慼不自安"}
+ ],
+ "events": [
+  {"id": "liuqiang-e01", "person": "liu-qiang", "kind": "辞退", "date_original": "十九年", "date_reading": {"era": "建武", "year": 19, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "建武二年に太子。母の郭后が廃されると慼慼として安んじず、左右と諸王を通じて数年、藩に備わりたいと願い、十九年に東海王となった。", "participants": [{"role": "相手", "name": "光武", "person": "guangwu-di"}, {"role": "相手", "name": "郭后", "person": "guo-huanghou"}], "evidence": ["liuqiang-p01"]},
+  {"id": "liuqiang-e02", "person": "liu-qiang", "kind": "褒賞", "layer": "本文", "summary": "過ちで廃されたのではないとして、魯郡を合わせ二十九県、虎賁・旄頭など天子に準じる待遇を受けた。東海を返したいと数々上書し、許されなかった。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["liuqiang-p02"], "links": [{"to": "liuqiang-e01", "kind": "応答"}, {"to": "liuqiang-e03", "kind": "経路"}]},
+  {"id": "liuqiang-e03", "person": "liu-qiang", "kind": "死", "date_original": "永平元年", "date_reading": {"era": "永平", "year": 1, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "永平元年、三人の娘を小国の侯とした恩を謝し、「天下は大憂に遭ったばかり、太后を供養して」と上疏して三十四で死んだ。顯宗は太后と津門亭に出て慟哭した。", "evidence": ["liuqiang-p03", "liuqiang-p04", "liuqiang-p05"]},
+  {"id": "liuqiang-e04", "person": "liu-qiang", "kind": "葬送", "layer": "本文", "summary": "殊礼を贈ったが、謙儉の意に違わぬよう、送る物は約し、茅車と瓦器にさせた。「卓爾として独り行う志」。", "evidence": ["liuqiang-p06", "liuqiang-p07"], "links": [{"to": "liuqiang-e03", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "liuqiang-q01", "kind": "考察", "person": "liu-qiang", "persons": ["zhi-yun", "liu-jing-gl", "liu-qing", "ming-di"], "title": "廃太子の処し方", "detail": "郅惲の勧めで退き、荊の偽書の謀反の誘いは、使いを執えて封じて上した。母の家も本人も害されずに終わる。清河王慶が廃された時と、引き比べられる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["liuqiang-e01"], "evidence": ["liuqiang-p08"]}
+ ],
+ "surveys": [
+  {"person": "liu-qiang", "topic": "孝廉", "status": "該当なし", "note": "東海恭王彊傳を、子孫まで読んだ。皇太子・藩王で、推薦の入口を通らない。"}
+ ]
+}

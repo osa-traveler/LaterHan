@@ -1,0 +1,37 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 72, "juan_common": "42", "biography": "東平憲王蒼傳　（子任城孝王尚）"},
+ "passages": [
+  {"id": "liucang-p01", "layer": "本文", "quote": "蒼少好經書雅有智思為人羙須𩓿要帶十圍顯宗甚愛重之"},
+  {"id": "liucang-p02", "layer": "本文", "quote": "顯宗甚愛重之及即位拜為驃騎將軍置長史掾史員四十人位在三公上"},
+  {"id": "liucang-p03", "layer": "本文", "quote": "與公卿共議定南北郊冠冕車服制度"},
+  {"id": "liucang-p04", "layer": "本文", "quote": "聞當遂校獵河内蒼即上書諫"},
+  {"id": "liucang-p05", "layer": "本文", "quote": "至秋冬乃振威靈"},
+  {"id": "liucang-p06", "layer": "本文", "quote": "帝覽奏即還宫"},
+  {"id": "liucang-p07", "layer": "本文", "quote": "而自以至親輔政聲望日重意不自安上疏歸職"},
+  {"id": "liucang-p08", "layer": "本文", "quote": "自漢興以来宗室子弟無得在公卿位者"},
+  {"id": "liucang-p09", "layer": "本文", "quote": "帝優詔不聽其後數陳乞辭甚懇切五年乃許還國而不聽上將軍印綬"},
+  {"id": "liucang-p10", "layer": "本文", "quote": "帝臨送歸宫悽然懐思乃遣使手詔國中傅曰辭别之後獨坐不樂因就車歸伏軾而吟瞻望永懐實勞我心誦及采菽以增歎息日者問東平王䖏家何等最樂王言為善最樂其言甚大副是要腹矣今送列侯印十九枚"},
+  {"id": "liucang-p11", "layer": "本文", "quote": "臣愚以園邑之興始自彊秦"},
+  {"id": "liucang-p12", "layer": "本文", "quote": "帝從而止自是朝廷每有疑政輙驛使諮問蒼悉心以對皆見納用"},
+  {"id": "liucang-p13", "layer": "本文", "quote": "讃皆勿名蒼既至升殿乃拜天子親答之"},
+  {"id": "liucang-p14", "layer": "本文", "quote": "帝特留蒼賜以祕書列仙圖道術祕方至八月飲酎畢有司復奏遣蒼乃許之手詔賜蒼曰骨肉天性誠不以逺近為親疏然數見顔色情重昔時"},
+  {"id": "liucang-p15", "layer": "本文", "quote": "車駕祖送流涕而訣"},
+  {"id": "liucang-p16", "layer": "本文", "quote": "建初八年三月己夘"},
+  {"id": "liucang-p17", "layer": "本文", "quote": "帝追感念蒼謂其諸子曰思其人至其鄉其處在其人亡因泣下沾襟遂幸蒼陵"},
+  {"id": "liucang-p18", "layer": "本文", "quote": "驃騎時吏丁牧周栩以蒼敬賢下士不忍去之"}
+ ],
+ "events": [
+  {"id": "liucang-e01", "person": "liu-cang", "kind": "容貌", "layer": "本文", "summary": "経書を好んだ。鬚髯が美しく、腰は十囲。顯宗に愛された。", "participants": [{"role": "相手", "name": "顯宗", "person": "ming-di"}], "evidence": ["liucang-p01"], "links": [{"to": "liucang-e02", "kind": "経路"}]},
+  {"id": "liucang-e02", "person": "liu-cang", "kind": "任命", "office": "驃騎將軍", "date_original": "永平元年", "date_reading": {"era": "永平", "year": 1, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "顯宗が立つと驃騎將軍となり、三公の上に位した。公卿と礼楽の制度を定め、巡狩には京師を守った。", "participants": [{"role": "命じた者", "name": "顯宗"}], "evidence": ["liucang-p02", "liucang-p03"], "links": [{"to": "liucang-e03", "kind": "経路"}, {"to": "liucang-e04", "kind": "経路"}]},
+  {"id": "liucang-e03", "person": "liu-cang", "kind": "進言", "date_original": "四年春", "date_reading": {"era": "永平", "year": 4, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "春に河内で校獵しようとする帝に「田を循り稼穡を視て、秋冬に威を振るえ」と上書し、帝はすぐ宮に還った。", "participants": [{"role": "諫められた者", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liucang-p04", "liucang-p05", "liucang-p06"]},
+  {"id": "liucang-e04", "person": "liu-cang", "kind": "辞任", "date_original": "五年", "date_reading": {"era": "永平", "year": 5, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "至親で輔政し声望が日に重くなるのを安んじず、漢の宗室で公卿の位にいた者は無いと上疏を重ね、五年に帰國を許された。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["liucang-p07", "liucang-p08", "liucang-p09"], "links": [{"to": "liucang-e05", "kind": "経路"}]},
+  {"id": "liucang-e05", "person": "liu-cang", "kind": "問答", "date_original": "十一年", "date_reading": {"era": "永平", "year": 11, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "何が最も楽しいかと問われ「善を為すのが最も楽しい」と答えた。帝は手詔で「その言は大きく、腰腹に副う」と書き、列侯の印を贈った。", "participants": [{"role": "問うた者", "name": "帝"}], "evidence": ["liucang-p10"], "links": [{"to": "liucang-e06", "kind": "経路"}]},
+  {"id": "liucang-e06", "person": "liu-cang", "kind": "進言", "layer": "本文", "summary": "肅宗が二陵に県邑を起こそうとすると「園邑の興りは彊秦から」と上疏して止めた。疑いのある政ごとに驛で諮られ、皆納れられた。", "participants": [{"role": "諫められた者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liucang-p11", "liucang-p12"], "links": [{"to": "liucang-e07", "kind": "経路"}]},
+  {"id": "liucang-e07", "person": "liu-cang", "kind": "召見", "layer": "本文", "summary": "入朝すると帝は自ら邸を検め、讃拝に名を呼ばせず、蒼が殿に升ってから答拝した。帰りは涙して別れた。", "participants": [{"role": "相手", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liucang-p13", "liucang-p14", "liucang-p15"], "links": [{"to": "liucang-e08", "kind": "経路"}]},
+  {"id": "liucang-e08", "person": "liu-cang", "kind": "死", "date_original": "建初八年", "date_reading": {"era": "建初", "year": 8, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "八年に死んだ。帝は章奏と書・歌詩を集めて覧、のち陵に幸して祠坐に哭き、旧い吏の丁牧と周栩を議郎にした。", "participants": [{"role": "相手", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liucang-p16", "liucang-p17", "liucang-p18"]}
+ ],
+ "surveys": [
+  {"person": "liu-cang", "topic": "孝廉", "status": "該当なし", "note": "東平憲王蒼傳を、子孫まで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

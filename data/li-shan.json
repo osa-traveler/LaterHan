@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 111, "juan_common": "81", "biography": "李善傳"},
+ "passages": [
+  {"id": "lishan-p01", "layer": "本文", "quote": "李善字次孫南陽淯陽人本同縣李元蒼頭也建武中疫疾元家相繼死沒唯孤兒續始生數旬而貲財千萬諸奴婢私共計議欲謀殺續分其財産善深傷李氏而力不能制乃潛負續逃亡隱山陽瑕丘界中親自哺養"},
+  {"id": "lishan-p02", "layer": "本文", "quote": "續雖在孩抱奉之不異長君有事輒長跪請白然後行之"},
+  {"id": "lishan-p03", "layer": "本文", "quote": "續年十嵗善與歸本縣脩理舊業告奴婢於長吏悉收殺之"},
+  {"id": "lishan-p04", "layer": "本文", "quote": "時鍾離意為瑕丘令上書薦善行狀光武詔拜善及續並為太子舎人"},
+  {"id": "lishan-p05", "layer": "本文", "quote": "善顯宗時辟公府以能理劇再遷日南太守從京師之官道經淯陽過李元冢未至一里乃脫朝服持鉏去草及拜墓哭泣甚悲身自炊㸑執鼎爼以脩祭祀垂泣曰君夫人善在此盡哀數日乃去"},
+  {"id": "lishan-p06", "layer": "本文", "quote": "到官以愛惠為政懐來異俗遷九江太守未至道病卒續至河間相"},
+  {"id": "lishan-p07", "layer": "本文", "quote": "詔拜善及續並為太子舎人"}
+ ],
+ "events": [
+  {"id": "lishan-e01", "person": "li-shan", "kind": "救済", "date_original": "建武中", "layer": "本文", "summary": "字は次孫、南陽淯陽の人。李元の家の蒼頭（奴）。疫で主家が次々に死に、生後数旬の續と千万の財だけが残り、奴婢が續を殺して分けようとした。善は續を負って瑕丘に逃れ、自ら哺んで育てた。", "participants": [{"role": "養った者", "name": "續", "person": "li-xu-yy", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lishan-p01"], "links": [{"to": "lishan-e03", "kind": "経路"}]},
+  {"id": "lishan-e02", "person": "li-shan", "kind": "行状", "layer": "本文", "summary": "赤子にも大人の主のように、事があれば跪いて申してから行った。", "evidence": ["lishan-p02"]},
+  {"id": "lishan-e03", "person": "li-shan", "kind": "事績", "layer": "本文", "summary": "續が十歳になると本縣に帰って旧業を修め、奴婢を告げてみな殺させた。", "participants": [{"role": "殺された者", "name": "奴婢"}], "evidence": ["lishan-p03"], "links": [{"to": "lishan-e04", "kind": "作用"}]},
+  {"id": "lishan-e04", "person": "li-shan", "kind": "推薦", "category": "薦", "office": "太子舍人", "layer": "本文", "count_status": "1件", "summary": "瑕丘令の鍾離意が行状を上書して薦め、光武は善と續をともに太子舍人とした。", "participants": [{"role": "推薦者", "name": "鍾離意", "person": "zhongli-yi"}, {"role": "ともに用いられた者", "name": "續", "person": "li-xu-yy", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lishan-p04"], "links": [{"to": "lishan-e05", "kind": "経路"}]},
+  {"id": "lishan-e05", "person": "li-shan", "kind": "任命", "office": "日南太守", "layer": "本文", "summary": "顯宗の時に公府に辟され、理劇で日南太守となった。赴く道で李元の冢に、一里前で朝服を脱ぎ鉏を持って草を取り、自ら炊いて祀り「君、夫人、善はここにおります」と数日泣いた。", "evidence": ["lishan-p05"], "links": [{"to": "lishan-e06", "kind": "経路"}]},
+  {"id": "lishan-e06", "person": "li-shan", "kind": "任命", "office": "九江太守", "layer": "本文", "summary": "恵みの政で異俗を懐け、九江太守に遷る道で病死した。續は河間相に至った。", "evidence": ["lishan-p06"]}
+ ],
+ "notes": [
+  {"id": "lishan-q01", "kind": "考察", "person": "li-shan", "persons": ["li-xu-yy", "zhongli-yi", "guangwu-di"], "title": "奴から太守へ", "detail": "奴婢だった人が太子舍人となり、太守に至った、後漢書でも珍しい道。ともに育った主と同じ官に、同じ詔で就いている。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["lishan-e04"], "evidence": ["lishan-p07"]}
+ ],
+ "surveys": [
+  {"person": "li-shan", "topic": "孝廉", "status": "記載なし", "note": "李善傳を終わりまで読んだ。鍾離意の薦め。孝廉の記事は無い。"}
+ ]
+}

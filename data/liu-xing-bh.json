@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 44, "juan_common": "14", "biography": "齊武王縯傳（子北海靜王興）"},
+ "passages": [
+  {"id": "liuxingbh-p01", "layer": "本文", "quote": "北海靖王興建武二年封為魯王嗣光武兄仲"},
+  {"id": "liuxingbh-p02", "layer": "本文", "quote": "興其嵗試守緱氏令為人有明略善聽訟甚得名稱遷𢎞農太守亦有善政視事四年上䟽乞骸骨"},
+  {"id": "liuxingbh-p03", "layer": "本文", "quote": "明年以魯國益東海故徙興為北海王"},
+  {"id": "liuxingbh-p04", "layer": "本文", "quote": "顯宗器重興每有異政輒乗驛問焉立三十九年薨"},
+  {"id": "liuxingbh-p05", "layer": "本文", "quote": "睦曰吁子危我哉此乃孤幼時進趣之行也大夫其對以孤襲爵以來志意衰惰聲色是娛犬馬是好使者受命而行其能屈申若此"},
+  {"id": "liuxingbh-p06", "layer": "本文", "quote": "永平中法憲頗峻睦乃謝絶賔客放心音樂"}
+ ],
+ "events": [
+  {"id": "liuxingbh-e01", "person": "liu-xing-bh", "kind": "封爵", "date_original": "建武二年", "layer": "本文", "summary": "建武二年、魯王に封じられ、光武の兄の仲の後を嗣いだ。", "evidence": ["liuxingbh-p01"], "links": [{"to": "liuxingbh-e02", "kind": "経路"}]},
+  {"id": "liuxingbh-e02", "person": "liu-xing-bh", "kind": "治績", "office": "緱氏令・弘農太守", "layer": "本文", "summary": "緱氏令を試み、明略があって訟を聴くに善く、名を得て弘農太守に遷った。四年で骸骨を乞うた。", "evidence": ["liuxingbh-p02"], "links": [{"to": "liuxingbh-e03", "kind": "経路"}]},
+  {"id": "liuxingbh-e03", "person": "liu-xing-bh", "kind": "封爵", "layer": "本文", "summary": "魯國が東海に加えられ、北海王に徙った。", "evidence": ["liuxingbh-p03"], "links": [{"to": "liuxingbh-e04", "kind": "作用"}]},
+  {"id": "liuxingbh-e04", "person": "liu-xing-bh", "kind": "顕彰", "layer": "本文", "summary": "顯宗は興を重んじ、異政があるたび驛で問うた。立って三十九年で薨じた。", "participants": [{"role": "評価者", "name": "顯宗", "person": "ming-di"}], "evidence": ["liuxingbh-p04"]},
+  {"id": "liuxingbh-e05", "person": "liu-mu", "kind": "問答", "layer": "本文", "summary": "子の睦は、正朝の使者に、帝に問われたら「爵を襲って以来、志は衰え、声色と犬馬だけを好むと答えよ」と言った。「忠孝で士を楽しむ」と答えると言われ「危ない」と止めた。", "participants": [{"role": "継いだ子", "name": "睦"}], "evidence": ["liuxingbh-p05"]}
+ ],
+ "notes": [
+  {"id": "liuxingbh-q01", "kind": "考察", "person": "liu-xing-bh", "persons": ["liu-ying-chu", "ming-di"], "title": "評判が危うかった王たち", "detail": "士と交わり名のあった睦は、永平の法が峻しくなると賓客を断ち、音楽に耽るふりをした。同じころ、楚王の英の獄で千を数える人が死んだ。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["liuxingbh-p06"]}
+ ],
+ "surveys": [
+  {"person": "liu-xing-bh", "topic": "孝廉", "status": "該当なし", "note": "齊武王縯傳の附の北海靖王興の記事を、睦・復・騊駼まで読んだ。諸侯王。"}
+ ]
+}

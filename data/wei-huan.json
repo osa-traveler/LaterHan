@@ -1,0 +1,14 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 83, "juan_common": "53", "biography": null},
+ "passages": [
+  {"id": "weihuan-p01", "layer": "本文", "quote": "帝時安陽人魏桓字仲英亦數被徴"},
+  {"id": "weihuan-p02", "layer": "本文", "quote": "今後宫千數其可損乎廐馬萬匹其可減乎左右悉權豪其可去乎皆對曰不可桓乃慨然歎曰使桓生行死歸於諸子何有哉遂隠身不出"}
+ ],
+ "events": [
+  {"id": "weihuan-e01", "person": "wei-huan", "kind": "辞退", "layer": "本文", "summary": "字は仲英。勧める郷人に「後宮は千を数える、減らせるか。厩馬は万匹、減らせるか。左右は権豪、去らせられるか」と問い、皆が否と答えると「桓に生きて行き死んで帰らせて、諸子に何の益があるか」と隠れて出なかった。", "note": "郡は本文に無い。安陽縣は郡國志では汝南郡にある。", "participants": [{"role": "徴した者", "name": "帝", "person": "huan-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["weihuan-p01", "weihuan-p02"]}
+ ],
+ "surveys": [
+  {"person": "wei-huan", "topic": "孝廉", "status": "記載なし", "note": "底本の巻83の序の、魏桓の記事を終わりまで読んだ。徴に応じず。孝廉の記事は無い。"}
+ ]
+}

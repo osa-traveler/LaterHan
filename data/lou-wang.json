@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109下", "juan_common": "79下", "biography": "樓望傳"},
+ "passages": [
+  {"id": "louwang-p01", "layer": "本文", "quote": "樓望字次子陳留雍丘人也少習嚴氏春秋操節清白有稱鄉閭"},
+  {"id": "louwang-p02", "layer": "本文", "quote": "建武中趙節王栩聞其高名遣使齎玉帛請以為師望不受"},
+  {"id": "louwang-p03", "layer": "本文", "quote": "後仕郡功曹永平初為侍中越騎校尉入講省内十六年遷大司農十八年代周澤為太常"},
+  {"id": "louwang-p04", "layer": "本文", "quote": "建初五年坐事左轉太中大夫後為左中郎將"},
+  {"id": "louwang-p05", "layer": "本文", "quote": "敎授不倦世稱儒宗諸生著録九千餘人"},
+  {"id": "louwang-p06", "layer": "本文", "quote": "年八十永元十三年卒於官門生㑹𦵏者數千人儒家以為榮"}
+ ],
+ "events": [
+  {"id": "louwang-e01", "person": "lou-wang", "kind": "学業", "layer": "本文", "summary": "字は次子、陳留雍丘の人。嚴氏春秋を習い、操が清く郷里に称された。", "evidence": ["louwang-p01"]},
+  {"id": "louwang-e02", "person": "lou-wang", "kind": "謝絶", "date_original": "建武中", "layer": "本文", "summary": "建武中、趙節王の栩が高名を聞き、玉帛で師に請うたが受けなかった。", "participants": [{"role": "招いた者", "name": "栩"}], "evidence": ["louwang-p02"]},
+  {"id": "louwang-e03", "person": "lou-wang", "kind": "任命", "office": "功曹・侍中・越騎校尉・大司農・太常", "date_original": "永平初", "layer": "本文", "summary": "郡の功曹から、永平の初めに侍中・越騎校尉となり省内で講じた。十六年に大司農、十八年に周澤に代わって太常。", "participants": [{"role": "前任", "name": "周澤", "person": "zhou-ze"}], "evidence": ["louwang-p03"], "links": [{"to": "louwang-e04", "kind": "経路"}]},
+  {"id": "louwang-e04", "person": "lou-wang", "kind": "任命", "office": "太中大夫・左中郎將", "date_original": "建初五年", "layer": "本文", "summary": "建初五年、事に坐して太中大夫に左遷され、のち左中郎將。", "evidence": ["louwang-p04"]},
+  {"id": "louwang-e05", "person": "lou-wang", "kind": "門徒", "layer": "本文", "summary": "倦まず教え、儒宗と称され、著録は九千余人。", "evidence": ["louwang-p05"]},
+  {"id": "louwang-e06", "person": "lou-wang", "kind": "死", "date_original": "永元十三年", "layer": "本文", "summary": "永元十三年、八十で在官のまま死に、会葬した門生は数千人。儒家は誉れとした。", "evidence": ["louwang-p06"]}
+ ],
+ "surveys": [
+  {"person": "lou-wang", "topic": "孝廉", "status": "記載なし", "note": "樓望傳を終わりまで読んだ。郡の功曹から侍中。孝廉の記事は無い。"}
+ ]
+}

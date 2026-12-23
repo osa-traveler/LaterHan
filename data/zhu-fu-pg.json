@@ -1,0 +1,46 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 63, "juan_common": "33", "biography": "朱浮傳"},
+ "passages": [
+  {"id": "zhufupg-p01", "layer": "本文", "quote": "朱浮字叔元沛國蕭人也初從光武為大司馬主簿遷偏將軍從破邯鄲"},
+  {"id": "zhufupg-p02", "layer": "本文", "quote": "拜浮為大將軍幽州牧守薊城遂討定北邊"},
+  {"id": "zhufupg-p03", "layer": "本文", "quote": "皆引置幕府乃多發諸郡倉穀廪贍其妻子"},
+  {"id": "zhufupg-p04", "layer": "本文", "quote": "浮宻奏寵遣吏迎妻而不迎其母又受貨賄殺害友人多聚兵穀意計難量"},
+  {"id": "zhufupg-p05", "layer": "本文", "quote": "往時遼東有豖生子白頭異而獻之行至河東見羣豕皆白懷慙而還若以子之功論於朝廷則為遼東豕也"},
+  {"id": "zhufupg-p06", "layer": "本文", "quote": "捧土以塞孟津多見其不知量也"},
+  {"id": "zhufupg-p07", "layer": "本文", "quote": "寵得書愈怒攻浮轉急"},
+  {"id": "zhufupg-p08", "layer": "本文", "quote": "甲胄生蟣蝨弓弩不得弛"},
+  {"id": "zhufupg-p09", "layer": "本文", "quote": "浮恐不得脫乃下馬刺殺其妻僅以身免城降於寵尚書令侯霸奏浮敗亂幽州搆成寵罪"},
+  {"id": "zhufupg-p10", "layer": "本文", "quote": "帝不忍以浮代賈復為執金吾"},
+  {"id": "zhufupg-p11", "layer": "本文", "quote": "而間者守宰數見換易迎新相代疲勞道路"},
+  {"id": "zhufupg-p12", "layer": "本文", "quote": "物暴長者必夭折功卒成者必亟壊"},
+  {"id": "zhufupg-p13", "layer": "本文", "quote": "帝下其議羣臣多同於浮自是牧守易代頗簡"},
+  {"id": "zhufupg-p14", "layer": "本文", "quote": "尚書之平决於百石之吏"},
+  {"id": "zhufupg-p15", "layer": "本文", "quote": "長憎愛在職皆競張空虚以要時利"},
+  {"id": "zhufupg-p16", "layer": "本文", "quote": "伏聞詔書更試五人唯取見在洛陽城者"},
+  {"id": "zhufupg-p17", "layer": "本文", "quote": "凡䇿試之本貴得其眞非有期㑹不及逺方也"},
+  {"id": "zhufupg-p18", "layer": "本文", "quote": "帝然之"},
+  {"id": "zhufupg-p19", "layer": "本文", "quote": "二十年代竇融為大司空二十二年坐賣弄國恩免"},
+  {"id": "zhufupg-p20", "layer": "本文", "quote": "帝以浮陵轢同列每衘之惜其功能不忍加罪"},
+  {"id": "zhufupg-p21", "layer": "本文", "quote": "有人單辭告浮事者顯宗大怒賜浮死長水校尉樊儵"},
+  {"id": "zhufupg-p22", "layer": "本文", "quote": "宜下廷尉章著其事帝亦悔之"},
+  {"id": "zhufupg-p23", "layer": "本文", "quote": "朱浮議諷苛察欲速之𡚁然矣焉得長者之言哉"}
+ ],
+ "events": [
+  {"id": "zhufupg-e01", "person": "zhu-fu-pg", "kind": "任命", "office": "大司馬主簿・偏將軍・大將軍幽州牧", "layer": "本文", "summary": "字は叔元。光武の主簿、偏將軍。呉漢が苗曽を誅したあと大將軍・幽州牧として薊城を守り、北辺を定めた。舞陽侯。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["zhufupg-p01", "zhufupg-p02"], "links": [{"to": "zhufupg-e02", "kind": "作用"}]},
+  {"id": "zhufupg-e02", "person": "zhu-fu-pg", "kind": "人選", "layer": "本文", "summary": "名士を從事に、王莽の時の二千石を幕府に集め、諸郡の倉穀で妻子を養った。漁陽太守の彭寵は軍の実を損なうと從わず、浮は密かに寵を奏した。", "participants": [{"role": "相手", "name": "寵", "person": "peng-chong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhufupg-p03", "zhufupg-p04"], "links": [{"to": "zhufupg-e03", "kind": "経路"}]},
+  {"id": "zhufupg-e03", "person": "zhu-fu-pg", "kind": "書", "layer": "本文", "summary": "攻めてきた寵に「遼東の豕は白い頭を珍しいと献じに行き、群れが皆白いのを見て恥じて還った。君の功はその豕だ」と責めた。寵はいよいよ怒った。", "participants": [{"role": "相手", "name": "寵", "person": "peng-chong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhufupg-p05", "zhufupg-p06", "zhufupg-p07"], "links": [{"to": "zhufupg-e04", "kind": "経路"}]},
+  {"id": "zhufupg-e04", "person": "zhu-fu-pg", "kind": "敗北", "office": "執金吾", "layer": "本文", "summary": "援けが来ず、上疏して「甲冑に蟣蝨を生じる」と訴えた。帝は来年の麦を待てと答え、城は人が食い合い、妻を刺し殺して身一つで逃れた。侯霸は誅を奏したが、帝は忍びず執金吾とした。", "participants": [{"role": "弾劾した者", "name": "侯霸", "person": "hou-ba"}, {"role": "前任", "name": "賈復", "person": "jia-fu"}, {"role": "救済者", "name": "帝"}], "evidence": ["zhufupg-p08", "zhufupg-p09", "zhufupg-p10"], "links": [{"to": "zhufupg-e05", "kind": "経路"}]},
+  {"id": "zhufupg-e05", "person": "zhu-fu-pg", "kind": "上疏", "date_original": "六年", "date_reading": {"era": "建武", "year": 6, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "日食に、守令が繊微の過で斥けられ、交代が道に続くと上疏した。「物の暴に長じるものは必ず夭折する」。以後、交代はやや減った。", "participants": [{"role": "相手", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhufupg-p11", "zhufupg-p12", "zhufupg-p13"], "links": [{"to": "zhufupg-e06", "kind": "経路"}]},
+  {"id": "zhufupg-e06", "person": "zhu-fu-pg", "kind": "上疏", "layer": "本文", "summary": "三公を経ず刺挙の吏に黜陟を任せるのを、「尚書の平が百石の吏に決せられる」と諫めた。", "evidence": ["zhufupg-p14", "zhufupg-p15"], "links": [{"to": "zhufupg-e07", "kind": "経路"}]},
+  {"id": "zhufupg-e07", "person": "zhu-fu-pg", "kind": "上書", "category": "博士", "office": "太僕", "layer": "本文", "summary": "太学の博士を洛陽にいる者だけから試すのを、広く詳しく選べと上書し、從われた。", "participants": [{"role": "納れた者", "name": "帝"}], "evidence": ["zhufupg-p16", "zhufupg-p17", "zhufupg-p18"], "links": [{"to": "zhufupg-e08", "kind": "経路"}]},
+  {"id": "zhufupg-e08", "person": "zhu-fu-pg", "kind": "任命", "office": "大司空", "date_original": "二十年", "date_reading": {"era": "建武", "year": 20, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "竇融に代わって大司空。二年で国の恩を売り弄んだとして免じられ、帝は同列を凌ぐのを憎んだが、功を惜しんで罪しなかった。", "participants": [{"role": "前任", "name": "竇融", "person": "dou-rong"}], "evidence": ["zhufupg-p19", "zhufupg-p20"]},
+  {"id": "zhufupg-e09", "person": "zhu-fu-pg", "kind": "死", "date_original": "永平中", "layer": "本文", "summary": "永平中、一人の告発だけで顯宗は死を賜った。樊鯈が「人に聞き届けられていない。廷尉に下すべきだった」と言い、帝も悔いた。", "participants": [{"role": "殺した者", "name": "顯宗", "person": "ming-di"}, {"role": "相手", "name": "樊儵", "person": "fan-shu"}], "evidence": ["zhufupg-p21", "zhufupg-p22"], "links": [{"to": "zhufupg-e08", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "zhufupg-q01", "kind": "考察", "person": "zhu-fu-pg", "persons": ["peng-chong", "guangwu-di"], "title": "速成を戒めた人の功", "detail": "「速やかに成すのは福でない」と論じた浮自身が、幽州では性急に寵を追いつめて乱を招いた。論は、苛察を諷した議だけを長者の言とする。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["zhufupg-e05", "zhufupg-e02"], "evidence": ["zhufupg-p23"]}
+ ],
+ "surveys": [
+  {"person": "zhu-fu-pg", "topic": "孝廉", "status": "記載なし", "note": "朱浮傳を、論まで読んだ。光武の主簿から。孝廉の記事は無い。"}
+ ]
+}

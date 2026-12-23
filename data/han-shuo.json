@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "韓說傳"},
+ "passages": [
+  {"id": "hanshuo-p01", "layer": "本文", "quote": "韓說字叔儒會稽山隂人也博通五經尤善圖緯之學舉孝廉與議郎蔡邕友善"},
+  {"id": "hanshuo-p02", "layer": "本文", "quote": "稍遷侍中光和元年十月說言於靈帝云其晦日必食乞百官嚴裝帝從之果如所言"},
+  {"id": "hanshuo-p03", "layer": "本文", "quote": "中平二年二月又上封事尅期宫中有災至日南宫大火"},
+  {"id": "hanshuo-p04", "layer": "本文", "quote": "遷說江夏太守公事免年七十卒於家"}
+ ],
+ "events": [
+  {"id": "hanshuo-e01", "person": "han-shuo", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "字は叔儒、會稽山陰の人。圖緯の学に善く、孝廉に挙げられた。議郎の蔡邕と友。", "participants": [{"role": "友", "name": "蔡邕", "person": "cai-yong"}], "evidence": ["hanshuo-p01"], "links": [{"to": "hanshuo-e02", "kind": "経路"}]},
+  {"id": "hanshuo-e02", "person": "han-shuo", "kind": "上言", "office": "侍中", "date_original": "光和元年十月", "layer": "本文", "summary": "侍中のとき、光和元年十月、晦に日食があると靈帝に言い、そのとおりになったと伝わる。", "participants": [{"role": "聞いた者", "name": "靈帝", "person": "ling-di"}], "evidence": ["hanshuo-p02"], "links": [{"to": "hanshuo-e03", "kind": "経路"}]},
+  {"id": "hanshuo-e03", "person": "han-shuo", "kind": "上書", "date_original": "中平二年二月", "layer": "本文", "summary": "中平二年二月、宮中の災の期日を封事で告げ、その日に南宮が大火になったと伝わる。", "evidence": ["hanshuo-p03"], "links": [{"to": "hanshuo-e04", "kind": "経路"}]},
+  {"id": "hanshuo-e04", "person": "han-shuo", "kind": "任命", "office": "江夏太守", "layer": "本文", "summary": "江夏太守に遷り、公事で免じた。七十で死んだ。", "evidence": ["hanshuo-p04"]}
+ ],
+ "surveys": [
+  {"person": "han-shuo", "topic": "孝廉", "status": "記載あり", "note": "韓說傳を終わりまで読んだ。「尤善圖緯之學舉孝廉」。"}
+ ]
+}

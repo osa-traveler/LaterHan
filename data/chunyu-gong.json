@@ -1,0 +1,24 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 69, "juan_common": "39", "biography": "淳于恭傳"},
+ "passages": [
+  {"id": "chunyugong-p01", "layer": "本文", "quote": "淳于恭字孟孫北海淳于人也善說老子清靜不慕榮名"},
+  {"id": "chunyugong-p02", "layer": "本文", "quote": "人或侵盜輙助為收採又見偷刈禾者恭念其愧因伏草中盜去乃起里落化之"},
+  {"id": "chunyugong-p03", "layer": "本文", "quote": "恭兄崇將為盗所烹恭請代得與俱免後崇卒恭養孤㓜教誨學問有不如法輙反用杖自箠以感悟之兒慙而改過"},
+  {"id": "chunyugong-p04", "layer": "本文", "quote": "縱我不得它人何傷墾耨不輟"},
+  {"id": "chunyugong-p05", "layer": "本文", "quote": "建武中郡舉孝廉司空辟皆不應客隱琅邪黔陬山遂數十年"},
+  {"id": "chunyugong-p06", "layer": "本文", "quote": "遣詣公車除為議郎引見極日訪以政事遷侍中騎都尉禮待甚優其所薦名賢無不徵用"},
+  {"id": "chunyugong-p07", "layer": "本文", "quote": "帝與之言未嘗不稱善五年病篤使者數存問卒於官"}
+ ],
+ "events": [
+  {"id": "chunyugong-e01", "person": "chunyu-gong", "kind": "行状", "layer": "本文", "summary": "字は孟孫。果樹を盗む人には手伝って採らせ、禾を刈る者には恥じさせまいと草の中に伏した。里は化した。", "evidence": ["chunyugong-p01", "chunyugong-p02"], "links": [{"to": "chunyugong-e02", "kind": "経路"}]},
+  {"id": "chunyugong-e02", "person": "chunyu-gong", "kind": "行状", "layer": "本文", "summary": "兄の崇が盗に烹られかけると身代わりを請い、二人とも免れた。孤となった兄の子を教え、至らぬと自ら杖で己を打った。", "participants": [{"role": "兄", "name": "崇"}], "evidence": ["chunyugong-p03"], "links": [{"to": "chunyugong-e03", "kind": "経路"}]},
+  {"id": "chunyugong-e03", "person": "chunyu-gong", "kind": "行状", "layer": "本文", "summary": "乱に誰も耕さぬなか「私が得なくても他の人に何の害がある」と耕した。", "evidence": ["chunyugong-p04"], "links": [{"to": "chunyugong-e05", "kind": "経路"}]},
+  {"id": "chunyugong-e05", "person": "chunyu-gong", "kind": "推薦", "category": "孝廉", "date_original": "建武中", "layer": "本文", "count_status": "1件", "summary": "郡が孝廉に挙げた。", "participants": [{"role": "推薦者", "name": "郡"}], "evidence": ["chunyugong-p05"]},
+  {"id": "chunyugong-e06", "person": "chunyu-gong", "kind": "辞退", "date_original": "建武中", "layer": "本文", "summary": "孝廉にも司空の辟にも応じず、黔陬の山に数十年隠れた。", "evidence": ["chunyugong-p05"], "links": [{"to": "chunyugong-e05", "kind": "応答"}]},
+  {"id": "chunyugong-e04", "person": "chunyu-gong", "kind": "任命", "office": "議郎・侍中騎都尉", "date_original": "建初元年", "date_reading": {"era": "建初", "year": 1, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "建初元年、肅宗が公車に詣らせて議郎、侍中騎都尉。薦めた名賢は徴用されぬ者が無かった。五年に在官で死んだ。", "participants": [{"role": "徴した者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["chunyugong-p06", "chunyugong-p07"], "links": [{"to": "chunyugong-e06", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "chunyu-gong", "topic": "孝廉", "status": "記載あり", "note": "淳于恭傳を終わりまで読んだ。「郡舉孝廉司空辟皆不應」。"}
+ ]
+}

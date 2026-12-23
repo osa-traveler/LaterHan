@@ -1,0 +1,20 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112上", "juan_common": "82上", "biography": "廖扶傳"},
+ "passages": [
+  {"id": "liaofu-p01", "layer": "本文", "quote": "廖扶字文起汝南平輿人也習韓詩歐陽尚書教授常數百人父為北地太守永初中坐羌沒郡下獄死"},
+  {"id": "liaofu-p02", "layer": "本文", "quote": "扶感父以法䘮身憚為吏及服終而歎曰老子有言名與身孰親吾豈為名乎遂絶志世外"},
+  {"id": "liaofu-p03", "layer": "本文", "quote": "州郡公府辟召皆不應"},
+  {"id": "liaofu-p04", "layer": "本文", "quote": "扶逆知嵗荒乃聚榖數千斛悉用給宗族姻親又斂葬遭疫死亡不能自收者"},
+  {"id": "liaofu-p05", "layer": "本文", "quote": "太守謁煥先為諸生從扶學後臨郡未到先遣吏脩門人之禮又欲擢扶子弟固不肯當時人因號為北郭先生"}
+ ],
+ "events": [
+  {"id": "liaofu-e01", "person": "liao-fu", "kind": "家族の被害", "date_original": "永初中", "layer": "本文", "summary": "字は文起、汝南平輿の人。父は北地太守で、永初中に羌に郡を没した罪で獄に下って死んだ。", "participants": [{"role": "父", "name": "父"}], "evidence": ["liaofu-p01"]},
+  {"id": "liaofu-e02", "person": "liao-fu", "kind": "辞退", "layer": "本文", "summary": "父が法で死んだのを悼み、喪が明けると「名と身とどちらが親しいか。名のために生きようか」と志を絶ち、州郡公府の辟にみな応じなかった。", "evidence": ["liaofu-p02", "liaofu-p03"], "links": [{"to": "liaofu-e01", "kind": "応答"}, {"to": "liaofu-e04", "kind": "作用"}]},
+  {"id": "liaofu-e03", "person": "liao-fu", "kind": "救済", "layer": "本文", "summary": "飢える歳を知って穀数千斛を蓄え、宗族と姻戚に給し、疫で死んで葬れない者を葬った。", "evidence": ["liaofu-p04"]},
+  {"id": "liaofu-e04", "person": "liao-fu", "kind": "謝絶", "layer": "本文", "summary": "弟子だった謁煥が太守として来て、先に吏を遣って門人の礼を修め、子弟を用いようとしたが受けなかった。北郭先生と号された。", "participants": [{"role": "弟子", "name": "謁煥"}], "evidence": ["liaofu-p05"]}
+ ],
+ "surveys": [
+  {"person": "liao-fu", "topic": "孝廉", "status": "記載なし", "note": "廖扶傳を終わりまで読んだ。辟に応じない。孝廉の記事は無い。"}
+ ]
+}

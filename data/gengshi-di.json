@@ -1,0 +1,44 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 41, "juan_common": "11", "biography": "劉𤣥傳"},
+ "passages": [
+  {"id": "gengshidi-p01", "layer": "本文", "quote": "劉𤣥字聖公光武族兄也弟為人所殺聖公結客欲報之"},
+  {"id": "gengshidi-p02", "layer": "本文", "quote": "聖公詐死使人持喪歸舂陵吏乃出子張聖公因自逃匿"},
+  {"id": "gengshidi-p03", "layer": "本文", "quote": "聖公因往從牧等為其軍安集掾"},
+  {"id": "gengshidi-p04", "layer": "本文", "quote": "號聖公為更始將軍"},
+  {"id": "gengshidi-p05", "layer": "本文", "quote": "諸將遂共議立更始為天子二月辛巳設壇場於淯水上沙中陳兵大㑹更始即帝位南面立朝羣臣素懦弱羞愧流汗舉手不能言"},
+  {"id": "gengshidi-p06", "layer": "本文", "quote": "更始忌伯升威名遂誅之"},
+  {"id": "gengshidi-p07", "layer": "本文", "quote": "更始時在便坐黄堂取視之喜曰莽不如是當與霍光等寵姬韓夫人笑曰若不如是帝焉得之乎"},
+  {"id": "gengshidi-p08", "layer": "本文", "quote": "更始羞怍俛首刮席不敢視諸將後至者更始問虜掠得㡬何左右侍官皆宫省久吏各驚相視"},
+  {"id": "gengshidi-p09", "layer": "本文", "quote": "更始納趙萌女為夫人有寵遂委政於萌日夜與婦人飲讌後庭"},
+  {"id": "gengshidi-p10", "layer": "本文", "quote": "長安為之語曰竈下養中郎將爛羊胃騎都尉爛羊頭關内侯"},
+  {"id": "gengshidi-p11", "layer": "本文", "quote": "軍帥將軍豫章李淑上書諫曰"},
+  {"id": "gengshidi-p12", "layer": "本文", "quote": "更始怒繫淑詔獄自是關中離心四方怨叛"},
+  {"id": "gengshidi-p13", "layer": "本文", "quote": "卬與湛殷遂勒兵掠東西市昏時燒門入戰於宫中更始大敗"},
+  {"id": "gengshidi-p14", "layer": "本文", "quote": "更始遂隨祿肉袒詣長樂宫上璽綬於盆子"},
+  {"id": "gengshidi-p15", "layer": "本文", "quote": "劉恭復為固請竟得封長沙王"},
+  {"id": "gengshidi-p16", "layer": "本文", "quote": "三輔苦赤眉𭧂虐皆憐更始而張卬等以為慮"},
+  {"id": "gengshidi-p17", "layer": "本文", "quote": "於是祿使從兵與更始共牧馬於郊下因令縊殺之"},
+  {"id": "gengshidi-p18", "layer": "本文", "quote": "光武聞而傷焉詔大司徒鄧禹𦵏之於霸陵"},
+  {"id": "gengshidi-a01", "layer": "本文", "juan": 44, "juan_common": "14", "biography": "齊武王縯傳（子北海靜王興）", "quote": "貪聖公懦弱先共定策立之"}
+ ],
+ "events": [
+  {"id": "gengshidi-e01", "person": "gengshi-di", "kind": "出自", "layer": "本文", "summary": "字は聖公、光武の族兄。弟を殺され、客を結んで報復しようとして法に触れ、死を装って逃れた。", "participants": [{"role": "相手", "name": "光武", "person": "guangwu-di"}], "evidence": ["gengshidi-p01", "gengshidi-p02"], "links": [{"to": "gengshidi-e02", "kind": "経路"}]},
+  {"id": "gengshidi-e02", "person": "gengshi-di", "kind": "起兵", "office": "安集掾・更始將軍", "layer": "本文", "summary": "平林の陳牧らの軍に入り、安集掾となった。のち更始將軍と号した。", "participants": [{"role": "上官", "name": "牧"}], "evidence": ["gengshidi-p03", "gengshidi-p04"], "links": [{"to": "gengshidi-e03", "kind": "経路"}]},
+  {"id": "gengshidi-e03", "person": "gengshi-di", "kind": "即位", "date_original": "更始元年二月", "layer": "本文", "summary": "更始元年二月、諸将に議立され、淯水の沙中で即位した。懦弱で、羞じて汗を流し、手を挙げても言えなかった。", "evidence": ["gengshidi-p05"], "links": [{"to": "gengshidi-e04", "kind": "作用"}]},
+  {"id": "gengshidi-e04", "person": "gengshi-di", "kind": "誅", "layer": "本文", "summary": "威名を忌んで、伯升を誅した。", "participants": [{"role": "殺された者", "name": "伯升", "person": "liu-bosheng"}], "evidence": ["gengshidi-p06"]},
+  {"id": "gengshidi-e05", "person": "gengshi-di", "kind": "問答", "layer": "本文", "summary": "王莽の首を見て「こうでなければ霍光に等しかったのに」と喜ぶと、寵姫の韓夫人が「こうでなければ、帝がどうして得られましたか」と笑った。", "participants": [{"role": "妻", "name": "韓夫人"}], "evidence": ["gengshidi-p07"]},
+  {"id": "gengshidi-e06", "person": "gengshi-di", "kind": "事件", "date_original": "二年", "layer": "本文", "summary": "二年、長安に入り、長樂宫で郎吏が並ぶと、羞じて俯き、席を掻いて視られなかった。遅れて来た諸将に「どれほど掠めたか」と問い、左右は驚いて顔を見合わせた。", "evidence": ["gengshidi-p08"], "links": [{"to": "gengshidi-e07", "kind": "作用"}]},
+  {"id": "gengshidi-e07", "person": "gengshi-di", "kind": "任用", "layer": "本文", "summary": "趙萌の女を夫人とし、政を萌に委ねて日夜飲んだ。官爵は小商人や料理人にも授けられ「竈下の養は中郎將、爛羊胃は騎都尉、爛羊頭は關内侯」と謡われた。", "participants": [{"role": "姻戚", "name": "趙萌"}], "evidence": ["gengshidi-p09", "gengshidi-p10"]},
+  {"id": "gengshidi-e08", "person": "gengshi-di", "kind": "下獄", "layer": "本文", "summary": "李淑が、名と器は聖人の重んじるもの、その人でない者に加えるなと諫めると、怒って詔獄に繋いだ。四方が離れた。", "participants": [{"role": "上書した者", "name": "李淑"}], "evidence": ["gengshidi-p11", "gengshidi-p12"], "links": [{"to": "gengshidi-e07", "kind": "応答"}]},
+  {"id": "gengshidi-e09", "person": "gengshi-di", "kind": "事件", "layer": "本文", "summary": "張卬らが劫そうとしたのを知って申屠建を斬り、卬らは宫中で戦って更始を破った。", "participants": [{"role": "敵", "name": "卬", "person": "zhang-ang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gengshidi-p13"], "links": [{"to": "gengshidi-e10", "kind": "作用"}]},
+  {"id": "gengshidi-e10", "person": "gengshi-di", "kind": "帰属", "layer": "本文", "summary": "赤眉が入ると単騎で逃れ、劉恭を遣って降を請い、肉袒して璽綬を盆子に上った。恭が自刎しようとして命を請い、長沙王に封じられた。", "participants": [{"role": "相手", "name": "盆子", "person": "liu-penzi"}, {"role": "救済者", "name": "劉恭", "person": "liu-gong-sh"}], "evidence": ["gengshidi-p14", "gengshidi-p15"], "links": [{"to": "gengshidi-e11", "kind": "経路"}]},
+  {"id": "gengshidi-e11", "person": "gengshi-di", "kind": "死", "layer": "本文", "summary": "三輔が赤眉の暴虐に苦しみ更始を憐れむと、張卬らが慮り、謝祿が牧馬の郊外で縊り殺させた。光武は鄧禹に霸陵へ葬らせた。", "participants": [{"role": "殺した者", "name": "祿"}, {"role": "葬った者", "name": "鄧禹", "person": "deng-yu"}], "evidence": ["gengshidi-p16", "gengshidi-p17", "gengshidi-p18"]}
+ ],
+ "notes": [
+  {"id": "gengshidi-q01", "kind": "考察", "person": "gengshi-di", "persons": ["liu-bosheng", "zhang-ang"], "title": "懦弱さで選ばれた帝", "detail": "齊武王の伝は、諸将が伯升の威明を憚り、聖公の懦弱を貪って立てたと書く。立てた人たちの望みどおりの帝が、立てた人たちに背かれて終わった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["gengshidi-e03", "gengshidi-e09"], "evidence": ["gengshidi-a01"]}
+ ],
+ "surveys": [
+  {"person": "gengshi-di", "topic": "孝廉", "status": "該当なし", "note": "劉玄傳を終わりまで読んだ。帝。推薦の記事は無い。"}
+ ]
+}

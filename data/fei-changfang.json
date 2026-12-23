@@ -16,10 +16,10 @@
  ],
  "events": [
   {"id": "fcf-e01", "person": "fei-changfang", "kind": "地方属吏", "office": "市掾", "layer": "本文", "summary": "汝南の人。市掾。", "evidence": ["fcf-p01"]},
-  {"id": "fcf-e02", "person": "fei-changfang", "kind": "逸話", "layer": "本文", "summary": "市が終わると店先の壺に跳び入る薬売りの翁を、楼から見つけた。翌日いっしょに壺に入ると、玉堂に酒と肴が満ちていた。", "evidence": ["fcf-p02", "fcf-p03"]},
-  {"id": "fcf-e03", "person": "fei-changfang", "kind": "学業", "layer": "本文", "summary": "背丈に切った竹を自分の屍に見せて家を出て、虎の群れと、頭上の大石の試しに耐えた。糞を食べる試しで悪み、道を得られなかった。", "evidence": ["fcf-p04", "fcf-p05"], "links": [{"to": "fcf-e02", "kind": "作用"}]},
-  {"id": "fcf-e04", "person": "fei-changfang", "kind": "帰郷", "layer": "本文", "summary": "竹杖に乗って帰り、十日のつもりが十余年たっていた。杖を葛陂に投げると龍になった。", "evidence": ["fcf-p06"], "links": [{"to": "fcf-e03", "kind": "応答"}]},
-  {"id": "fcf-e05", "person": "fei-changfang", "kind": "事績", "layer": "本文", "summary": "病を治し、鬼を鞭打ち、太守に化けた老鼈や、社公の馬を盗んだ狸を見破った。", "evidence": ["fcf-p07", "fcf-p08", "fcf-p09"], "links": [{"to": "fcf-e04", "kind": "作用"}]},
+  {"id": "fcf-e02", "person": "fei-changfang", "kind": "逸話", "layer": "本文", "summary": "市が終わると店先の壺に跳び入る薬売りの翁を、楼から見つけた。翌日いっしょに壺に入ると、玉堂に酒と肴が満ちていた。", "evidence": ["fcf-p02", "fcf-p03"], "links": [{"to": "fcf-e03", "kind": "作用"}]},
+  {"id": "fcf-e03", "person": "fei-changfang", "kind": "学業", "layer": "本文", "summary": "背丈に切った竹を自分の屍に見せて家を出て、虎の群れと、頭上の大石の試しに耐えた。糞を食べる試しで悪み、道を得られなかった。", "evidence": ["fcf-p04", "fcf-p05"]},
+  {"id": "fcf-e04", "person": "fei-changfang", "kind": "帰郷", "layer": "本文", "summary": "竹杖に乗って帰り、十日のつもりが十余年たっていた。杖を葛陂に投げると龍になった。", "evidence": ["fcf-p06"], "links": [{"to": "fcf-e03", "kind": "応答"}, {"to": "fcf-e05", "kind": "作用"}]},
+  {"id": "fcf-e05", "person": "fei-changfang", "kind": "事績", "layer": "本文", "summary": "病を治し、鬼を鞭打ち、太守に化けた老鼈や、社公の馬を盗んだ狸を見破った。", "evidence": ["fcf-p07", "fcf-p08", "fcf-p09"]},
   {"id": "fcf-e06", "person": "fei-changfang", "kind": "死", "layer": "本文", "summary": "符を失い、衆鬼に殺された。", "evidence": ["fcf-p10"]}
  ],
  "notes": [

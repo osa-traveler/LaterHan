@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "110上", "juan_common": "80上", "biography": "夏恭傳"},
+ "passages": [
+  {"id": "xiagong-p01", "layer": "本文", "quote": "夏恭字敬公梁國䝉人也習韓詩孟氏易講授門徒常千餘人"},
+  {"id": "xiagong-p02", "layer": "本文", "quote": "王莽末盜賊從横攻沒郡縣恭以㤙信為衆所附擁兵固守獨安全"},
+  {"id": "xiagong-p03", "layer": "本文", "quote": "光武即位嘉其忠果召拜郎中再遷太山都尉和集百姓甚得其歡心"},
+  {"id": "xiagong-p04", "layer": "本文", "quote": "恭善為文著賦頌詩勵學凡二十篇四十九卒官諸儒共諡曰宣明君"},
+  {"id": "xiagong-p05", "layer": "本文", "quote": "子牙少習家業著賦頌讃誄凡四十篇舉孝廉早卒鄉人號曰文徳先生"},
+  {"id": "xiagong-p06", "layer": "本文", "quote": "子牙少習家業"}
+ ],
+ "events": [
+  {"id": "xiagong-e01", "person": "xia-gong", "kind": "学業", "layer": "本文", "summary": "字は敬公、梁國蒙の人。韓詩と孟氏易を習い、門徒は常に千余人。", "evidence": ["xiagong-p01"], "links": [{"to": "xiagong-e02", "kind": "作用"}]},
+  {"id": "xiagong-e02", "person": "xia-gong", "kind": "事績", "date_original": "王莽末", "layer": "本文", "summary": "王莽の末、賊が郡縣を落とすなか、恩信で衆に附かれ、兵を擁して守り抜いた。", "evidence": ["xiagong-p02"]},
+  {"id": "xiagong-e03", "person": "xia-gong", "kind": "任命", "office": "郎中・太山都尉", "layer": "本文", "summary": "光武が忠果を嘉して郎中とし、太山都尉に遷って百姓を和らげた。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["xiagong-p03"], "links": [{"to": "xiagong-e02", "kind": "応答"}]},
+  {"id": "xiagong-e04", "person": "xia-gong", "kind": "死", "layer": "本文", "summary": "詩文二十篇。四十九で在官で死に、諸儒は宣明君と諡した。", "evidence": ["xiagong-p04"]},
+  {"id": "xiagong-e05", "person": "xia-ya", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "子の牙は孝廉に挙げられて早く死に、郷人は文徳先生と号した。", "evidence": ["xiagong-p05"]}
+ ],
+ "relations": [
+  {"id": "xiagong-r01", "person": "xia-gong", "kind": "子", "other": "xia-ya", "layer": "本文", "note": "牙が子。", "evidence": ["xiagong-p06"]}
+ ],
+ "surveys": [
+  {"person": "xia-gong", "topic": "孝廉", "status": "記載なし", "note": "夏恭傳を終わりまで読んだ。召されて郎中。孝廉に挙げられたのは子の牙。"}
+ ]
+}

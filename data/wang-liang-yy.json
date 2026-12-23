@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 52, "juan_common": "22", "biography": "王梁傳"},
+ "passages": [
+  {"id": "wangliangyy-p01", "layer": "本文", "quote": "王梁字君嚴漁陽安陽人也為郡吏太守彭寵以梁守狐奴令與蓋延吳漢俱將兵南及世祖於廣阿"},
+  {"id": "wangliangyy-p02", "layer": "本文", "quote": "拜野王令"},
+  {"id": "wangliangyy-p03", "layer": "本文", "quote": "赤伏符曰王梁主衞作𤣥武帝以野王衞之所徙𤣥武水神之名司空水土之官也於是擢拜梁為大司空封武彊侯"},
+  {"id": "wangliangyy-p04", "layer": "本文", "quote": "帝以梁前後違命大怒遣尚書宗廣持節軍中斬梁廣不忍乃檻車送京師既至赦之月餘以為中郎將行執金吾事"},
+  {"id": "wangliangyy-p05", "layer": "本文", "quote": "梁穿渠引穀水注洛陽城下東寫鞏川及渠成而水不流七年有司劾奏之梁慙懼上書乞骸骨"},
+  {"id": "wangliangyy-p06", "layer": "本文", "quote": "其以梁為濟南太守"},
+  {"id": "wangliangyy-p07", "layer": "本文", "quote": "於是擢拜梁為大司空"}
+ ],
+ "events": [
+  {"id": "wangliangyy-e01", "person": "wang-liang-yy", "kind": "帰属", "office": "守狐奴令・野王令", "layer": "本文", "summary": "字は君嚴、漁陽の人。狐奴令として蓋延・吳漢とともに南へ下って光武に会い、野王令となった。", "participants": [{"role": "上官", "name": "彭寵", "person": "peng-chong"}, {"role": "共同者", "name": "吳漢", "person": "wu-han"}], "evidence": ["wangliangyy-p01", "wangliangyy-p02"], "links": [{"to": "wangliangyy-e02", "kind": "作用"}]},
+  {"id": "wangliangyy-e02", "person": "wang-liang-yy", "kind": "任命", "office": "大司空", "layer": "本文", "summary": "赤伏符の「王梁、衞を主り玄武と作る」を、野王は衞の徙った地、玄武は水神、司空は水土の官と読まれて、大司空に抜擢された。", "evidence": ["wangliangyy-p03"], "links": [{"to": "wangliangyy-e03", "kind": "作用"}]},
+  {"id": "wangliangyy-e03", "person": "wang-liang-yy", "kind": "処罰", "layer": "本文", "summary": "軍事は大司馬に属せとの詔に背いて兵を発し、便宜で進んで、軍中で斬れと命じられた。使いの宗廣が忍びず檻車で送り、赦された。", "participants": [{"role": "救済者", "name": "宗廣"}, {"role": "怒った者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wangliangyy-p04"], "links": [{"to": "wangliangyy-e04", "kind": "経路"}]},
+  {"id": "wangliangyy-e04", "person": "wang-liang-yy", "kind": "事件", "office": "山陽太守・河南尹・濟南太守", "date_original": "七年", "date_reading": {"era": "建武", "year": 7, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "河南尹として穀水を洛陽の下へ引く渠を掘ったが、水が流れず劾奏され、骸骨を乞うた。帝は「渠を建てたのは人の利のため」と濟南太守とした。", "evidence": ["wangliangyy-p05", "wangliangyy-p06"]}
+ ],
+ "notes": [
+  {"id": "wangliangyy-q01", "kind": "考察", "person": "wang-liang-yy", "persons": ["guangwu-di", "wu-han"], "title": "䜟文の人事", "detail": "同じ赤伏符の別の句から、名も低い孫咸が大司馬の事を行い、衆が悦ばず吳漢に改められた（景丹の伝）。王梁の大司空も一年ほどで終わる。帝の䜟への信が、実際の人事をどこまで動かしたかの記録になる。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["wangliangyy-e02"], "evidence": ["wangliangyy-p07"]}
+ ],
+ "surveys": [
+  {"person": "wang-liang-yy", "topic": "孝廉", "status": "記載なし", "note": "王梁傳を終わりまで読んだ。郡吏から。孝廉の記事は無い。"}
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 43, "juan_common": "13", "biography": "隗囂傳（囂音五髙反）"},
+ "passages": [
+  {"id": "weixiao-p01", "layer": "本文", "quote": "隗囂字季孟天水成紀人也少仕州郡王莽國師劉歆引囂為士歆死囂歸鄉里"},
+  {"id": "weixiao-p02", "layer": "本文", "quote": "囂止之曰夫兵凶事也宗族何辜崔不聴"},
+  {"id": "weixiao-p03", "layer": "本文", "quote": "咸謂囂素有名好經書遂共推為上將軍"},
+  {"id": "weixiao-p04", "layer": "本文", "quote": "遣使聘請平陵人方望以為軍師"},
+  {"id": "weixiao-p05", "layer": "本文", "quote": "遂立廟邑東祀髙祖太宗世宗"},
+  {"id": "weixiao-p06", "layer": "本文", "quote": "移檄告郡國曰"},
+  {"id": "weixiao-p07", "layer": "本文", "quote": "更始二年遣使徴囂及崔義等囂將行方望以為更始未可知固止之囂不聴望以書辭謝而去"},
+  {"id": "weixiao-p08", "layer": "本文", "quote": "囂懼并禍即以事告之崔義誅死更始感囂忠以為御史大夫"},
+  {"id": "weixiao-p09", "layer": "本文", "quote": "囂即説更始歸政於光武叔父國三老良更始不聴諸將欲劫更始東歸囂亦與通謀"},
+  {"id": "weixiao-p10", "layer": "本文", "quote": "與數十騎夜斬平城門關亡歸天水"},
+  {"id": "weixiao-p11", "layer": "本文", "quote": "囂素謙恭愛士傾身引接為布衣交"},
+  {"id": "weixiao-p12", "layer": "本文", "quote": "平陵范逡為師友趙秉蘇衡鄭興為祭酒申屠剛杜林為持書"},
+  {"id": "weixiao-p13", "layer": "本文", "quote": "於是禹承制遣使持節命囂為西州大將軍"},
+  {"id": "weixiao-p14", "layer": "本文", "quote": "三年囂乃上書詣闕光武素聞其風聲報以殊禮言稱字用敵國之儀"},
+  {"id": "weixiao-p15", "layer": "本文", "quote": "元請以一丸泥為大王東封函谷關此萬世一時也"},
+  {"id": "weixiao-p16", "layer": "本文", "quote": "雖遣子入質猶負其險阸欲專方面於是㳺士長者稍稍去之"},
+  {"id": "weixiao-p17", "layer": "本文", "quote": "囂疑懼即勒兵使王元據隴坻伐木塞道謀欲殺歙歙得亡歸"},
+  {"id": "weixiao-p18", "layer": "本文", "quote": "遂遣使稱臣於公孫述明年述以囂為朔寧王"},
+  {"id": "weixiao-p19", "layer": "本文", "quote": "囂大將十三人屬縣十六衆十餘萬皆降"},
+  {"id": "weixiao-p20", "layer": "本文", "quote": "囂終不降於是誅其子恂"},
+  {"id": "weixiao-p21", "layer": "本文", "quote": "九年春囂病且餓出城餐糗糒恚憤而死王元周宗立囂少子純為王明年來歙耿弇蓋延等攻破落門"},
+  {"id": "weixiao-p22", "layer": "本文", "quote": "則知其道有足懷者所以棲有四方之桀士至投死絶亢而不悔者矣"}
+ ],
+ "events": [
+  {"id": "weixiao-e01", "person": "wei-xiao", "kind": "出仕", "layer": "本文", "summary": "字は季孟、天水成紀の人。州郡に仕え、王莽の國師の劉歆に引かれて士となった。", "participants": [{"role": "用いた者", "name": "劉歆"}], "evidence": ["weixiao-p01"], "links": [{"to": "weixiao-e02", "kind": "作用"}]},
+  {"id": "weixiao-e02", "person": "wei-xiao", "kind": "推戴", "layer": "本文", "summary": "季父の崔らの起兵を「兵は凶事、宗族に何の罪が」と止めたが、素より名があり経書を好むとして上將軍に推された。", "participants": [{"role": "立てた者", "name": "崔"}], "evidence": ["weixiao-p02", "weixiao-p03"], "links": [{"to": "weixiao-e03", "kind": "経路"}]},
+  {"id": "weixiao-e03", "person": "wei-xiao", "kind": "招聘", "layer": "本文", "summary": "平陵の方望を軍師に招き、その説で漢の廟を立てて三十一将が盟い、王莽の罪を数える檄を送って隴西から敦煌まで下した。", "participants": [{"role": "招かれた者", "name": "方望"}], "evidence": ["weixiao-p04", "weixiao-p05", "weixiao-p06"], "links": [{"to": "weixiao-e04", "kind": "作用"}]},
+  {"id": "weixiao-e04", "person": "wei-xiao", "kind": "徴召", "office": "御史大夫", "date_original": "更始二年", "layer": "本文", "summary": "更始に徴されると、方望は止め、聴かれずに去った。長安で、叔父の義らの叛く謀を告げて御史大夫となった。", "participants": [{"role": "去った者", "name": "方望"}], "evidence": ["weixiao-p07", "weixiao-p08"], "links": [{"to": "weixiao-e05", "kind": "作用"}]},
+  {"id": "weixiao-e05", "person": "wei-xiao", "kind": "事件", "layer": "本文", "summary": "光武に政を帰せと説いて聴かれず、更始を東へ劫す謀に加わって囲まれ、夜に平城門の関を斬って天水へ逃れた。", "participants": [{"role": "説かれた者", "name": "更始", "person": "gengshi-di"}], "evidence": ["weixiao-p09", "weixiao-p10"], "links": [{"to": "weixiao-e06", "kind": "作用"}]},
+  {"id": "weixiao-e06", "person": "wei-xiao", "kind": "人選", "layer": "本文", "summary": "身を傾けて士に接し布衣の交わりをした。谷恭・范逡を師友、鄭興を祭酒、申屠剛・杜林を持書とし、名は山東に聞こえた。", "participants": [{"role": "用いられた者", "name": "鄭興", "person": "zheng-xing"}, {"role": "用いられた者", "name": "申屠剛", "person": "shentu-gang"}, {"role": "用いられた者", "name": "杜林", "person": "du-lin"}], "evidence": ["weixiao-p11", "weixiao-p12"], "links": [{"to": "weixiao-e07", "kind": "経路"}]},
+  {"id": "weixiao-e07", "person": "wei-xiao", "kind": "帰属", "office": "西州大將軍", "layer": "本文", "summary": "鄧禹が承制して西州大將軍とし、三年に光武へ上書した。帝は字を称して敵国の礼で報いた。", "participants": [{"role": "命じた者", "name": "禹", "person": "deng-yu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "書の送り手", "name": "光武", "person": "guangwu-di"}], "evidence": ["weixiao-p13", "weixiao-p14"], "links": [{"to": "weixiao-e08", "kind": "作用"}]},
+  {"id": "weixiao-e08", "person": "wei-xiao", "kind": "進言", "layer": "本文", "summary": "王元が「一丸の泥で大王のために東の函谷關を封じよう」と説いた。子の恂を質に入れながら、険を負み、遊士が去り始めた。", "participants": [{"role": "説いた者", "name": "元"}], "evidence": ["weixiao-p15", "weixiao-p16"], "links": [{"to": "weixiao-e09", "kind": "作用"}]},
+  {"id": "weixiao-e09", "person": "wei-xiao", "kind": "事件", "layer": "本文", "summary": "蜀を伐つ道を貸さず、来歙を殺そうとして戦い、公孫述に臣と称して朔寧王となった。", "participants": [{"role": "仕えた相手", "name": "公孫述", "person": "gongsun-shu"}, {"role": "殺そうとした者", "name": "歙", "person": "lai-xi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["weixiao-p17", "weixiao-p18"], "links": [{"to": "weixiao-e10", "kind": "作用"}]},
+  {"id": "weixiao-e10", "person": "wei-xiao", "kind": "敗北", "date_original": "八年", "date_reading": {"era": "建武", "year": 8, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "八年、来歙に略陽を襲われ、光武の親征に大将十三人・十余万が降った。詔で招かれても降らず、質の恂は誅された。", "participants": [{"role": "ともに死んだ子", "name": "恂"}], "evidence": ["weixiao-p19", "weixiao-p20"], "links": [{"to": "weixiao-e11", "kind": "経路"}]},
+  {"id": "weixiao-e11", "person": "wei-xiao", "kind": "死", "date_original": "九年春", "date_reading": {"era": "建武", "year": 9, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "九年春、病んで餓え、城を出て糗を食い、憤って死んだ。子の純が立ち、翌年に降った。", "participants": [{"role": "継いだ子", "name": "純"}], "evidence": ["weixiao-p21"]}
+ ],
+ "notes": [
+  {"id": "weixiao-q01", "kind": "考察", "person": "wei-xiao", "persons": ["zheng-xing", "du-lin", "shentu-gang", "ma-yuan", "ban-biao"], "title": "死んでも悔いない士がいた人", "detail": "論は、四方の士が集い、投死しても悔いない者がいたのは、慕われるに足る道があったからだと書く。鄭興・杜林・申屠剛・馬援・班彪のように、一度ここに寄って去った人が、のちの朝廷を支えた。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["weixiao-e06"], "evidence": ["weixiao-p22"]}
+ ],
+ "surveys": [
+  {"person": "wei-xiao", "topic": "孝廉", "status": "記載なし", "note": "隗囂傳を、王遵・牛邯・王元まで読んだ。劉歆に引かれた。孝廉の記事は無い。"}
+ ]
+}

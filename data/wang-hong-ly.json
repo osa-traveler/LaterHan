@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 42, "juan_common": "12", "biography": "張步傳"},
+ "passages": [
+  {"id": "wanghongly-p01", "layer": "本文", "quote": "閎白元后請奪之即帶劒至宣徳後闥舉手叱賢曰"},
+  {"id": "wanghongly-p02", "layer": "本文", "quote": "何事久持璽綬以待禍至邪賢知閎必死不敢拒之乃跪授璽綬"},
+  {"id": "wanghongly-p03", "layer": "本文", "quote": "及王莽簒位潛忌閎乃出為東郡太守閎懼誅常繫藥手内莽敗漢兵起閎獨完全東郡三十餘萬户歸降更始"},
+  {"id": "wanghongly-p04", "layer": "本文", "quote": "閎懼其衆散乃詣步相見欲誘以義方步大陳兵引閎"},
+  {"id": "wanghongly-p05", "layer": "本文", "quote": "閎按劒曰太守奉朝命而文公擁兵相距閎攻賊耳何謂甚邪步嘿然良久離席跪謝"},
+  {"id": "wanghongly-p06", "layer": "本文", "quote": "王閎諫曰"},
+  {"id": "wanghongly-p07", "layer": "本文", "quote": "且齊人多詐宜且詳之步乃止"},
+  {"id": "wanghongly-p08", "layer": "本文", "quote": "王閎亦詣劇降"}
+ ],
+ "events": [
+  {"id": "wanghongly-e01", "person": "wang-hong-ly", "kind": "事件", "layer": "本文", "summary": "王莽の叔父の譚の子。哀帝が崩じるとき董賢に璽綬を渡すと、剣を帯びて賢を叱り「なぜ久しく璽綬を持って禍を待つか」と奪い、太后に上った。", "note": "哀帝の崩御のとき（前漢）。", "participants": [{"role": "責めた者", "name": "閎"}, {"role": "相手", "name": "賢"}], "evidence": ["wanghongly-p01", "wanghongly-p02"], "links": [{"to": "wanghongly-e02", "kind": "経路"}]},
+  {"id": "wanghongly-e02", "person": "wang-hong-ly", "kind": "任命", "office": "東郡太守", "layer": "本文", "summary": "莽に忌まれて東郡太守に出され、誅を懼れて常に薬を手に握っていた。莽が敗れると東郡三十余万戸を全うして更始に帰した。", "evidence": ["wanghongly-p03"], "links": [{"to": "wanghongly-e03", "kind": "経路"}]},
+  {"id": "wanghongly-e03", "person": "wang-hong-ly", "kind": "問答", "office": "琅邪太守", "layer": "本文", "summary": "更始の琅邪太守として張步と戦って勝てず、自ら会いに行った。兵を並べた步に「あなたが朝命を拒んだ。私は賊を攻めただけだ」と剣を按じて答え、步は跪いて謝した。", "participants": [{"role": "相手", "name": "步", "person": "zhang-bu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wanghongly-p04", "wanghongly-p05"]},
+  {"id": "wanghongly-e04", "person": "wang-hong-ly", "kind": "進言", "layer": "本文", "summary": "劉永の子の紆を天子に立てようとする步を「齊人は詐りが多い。詳らかにせよ」と止めた。のち劇で漢に降った。", "participants": [{"role": "説かれた者", "name": "步", "person": "zhang-bu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["wanghongly-p06", "wanghongly-p07", "wanghongly-p08"]}
+ ],
+ "surveys": [
+  {"person": "wang-hong-ly", "topic": "孝廉", "status": "記載なし", "note": "張步傳の附の王閎の記事を終わりまで読んだ。前漢の外戚。孝廉の記事は無い。"}
+ ]
+}

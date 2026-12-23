@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 66, "juan_common": "36", "biography": "張霸傳　（子楷楷子陵陵弟𤣥）"},
+ "passages": [
+  {"id": "zhangkai-p01", "layer": "本文", "quote": "楷字公超通嚴氏春秋古文尚書門徒常百人"},
+  {"id": "zhangkai-p02", "layer": "本文", "quote": "車馬填街徒從無所止黄門及貴戚之家皆起舍巷次以𠋫過客往来之利楷疾其如此輒徙避之"},
+  {"id": "zhangkai-p03", "layer": "本文", "quote": "常乘驢車至縣賣藥足給食者輒還鄉里"},
+  {"id": "zhangkai-p04", "layer": "本文", "quote": "司隷舉茂才除長陵令不至官隐居𢎞農山中學者随之所居成市後華隂山南遂有公超市五府連辟舉賢良方正不就"},
+  {"id": "zhangkai-p05", "layer": "本文", "quote": "帝特下詔告河南尹曰故長陵令張楷行慕原憲操擬夷齊"},
+  {"id": "zhangkai-p06", "layer": "本文", "quote": "楷復告疾不到"},
+  {"id": "zhangkai-p07", "layer": "本文", "quote": "能作五里霧時闗西人裴優亦能為三里霧自以不如楷從學之楷避不肯見"},
+  {"id": "zhangkai-p08", "layer": "本文", "quote": "楷坐繫廷尉詔獄積二年恒諷誦經籍作尚書注後以事無騐見原還家"},
+  {"id": "zhangkai-p09", "layer": "本文", "quote": "建和三年詔安車備禮聘之辭以篤疾不行年七十終於家"}
+ ],
+ "events": [
+  {"id": "zhangkai-e01", "person": "zhang-kai", "kind": "教授", "layer": "本文", "summary": "字は公超。門徒は常に百人。車馬が街を塞ぎ、貴戚が近くに宿を建てるのを疾んで、たびたび徙った。驢車で薬を売り、足りれば帰った。", "evidence": ["zhangkai-p01", "zhangkai-p02", "zhangkai-p03"], "links": [{"to": "zhangkai-e02", "kind": "経路"}]},
+  {"id": "zhangkai-e02", "person": "zhang-kai", "kind": "辞退", "category": "茂才・賢良方正", "office": "長陵令", "layer": "本文", "summary": "茂才に挙げられ長陵令となったが赴かず、弘農の山に隠れると学ぶ者で市となり、のち華陰山の南に公超市があった。五府の辟、賢良方正にも就かなかった。", "evidence": ["zhangkai-p04"], "links": [{"to": "zhangkai-e03", "kind": "経路"}, {"to": "zhangkai-e04", "kind": "作用"}]},
+  {"id": "zhangkai-e03", "person": "zhang-kai", "kind": "辞退", "date_original": "漢安元年", "date_reading": {"era": "漢安", "year": 1, "certainty": "文脈", "reason": "前に出る「漢安」の年の数えに続く。"}, "layer": "本文", "summary": "漢安元年、順帝が「行いは原憲を慕い操は夷齊に擬す」と詔して礼で発遣させたが、疾と告げて行かなかった。", "participants": [{"role": "徴した者", "name": "帝", "person": "shun-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhangkai-p05", "zhangkai-p06"]},
+  {"id": "zhangkai-e04", "person": "zhang-kai", "kind": "下獄", "layer": "本文", "summary": "道術で五里の霧を作れた。三里の霧の裴優が賊をして捕まり「楷に学んだ」と言い、二年繋がれた。経を誦し尚書注を作り、証が無く帰された。", "participants": [{"role": "訴えた者", "name": "優"}], "evidence": ["zhangkai-p07", "zhangkai-p08"], "links": [{"to": "zhangkai-e05", "kind": "経路"}]},
+  {"id": "zhangkai-e05", "person": "zhang-kai", "kind": "死", "date_original": "建和三年", "date_reading": {"era": "建和", "year": 3, "certainty": "文脈", "reason": "前に出る「建和」の年の数えに続く。"}, "layer": "本文", "summary": "建和三年の安車の聘も病と辞し、七十で家で死んだ。", "evidence": ["zhangkai-p09"]}
+ ],
+ "surveys": [
+  {"person": "zhang-kai", "topic": "孝廉", "status": "記載なし", "note": "張霸傳の附の張楷の記事を終わりまで読んだ。挙げられた科目は茂才・賢良方正（就かず）。孝廉の記事は無い。"}
+ ]
+}

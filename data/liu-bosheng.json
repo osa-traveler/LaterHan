@@ -1,0 +1,48 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 44, "juan_common": "14", "biography": "齊武王縯傳（子北海靜王興）"},
+ "passages": [
+  {"id": "liubosheng-p01", "layer": "本文", "quote": "齊武王縯字伯升光武之長兄也性剛毅慷慨有大節自王莽簒漢常憤憤懷復社稷之慮不事家人居業傾身破産交結天下雄俊"},
+  {"id": "liubosheng-p02", "layer": "本文", "quote": "復髙祖之業定萬世之秋也衆皆然之"},
+  {"id": "liubosheng-p03", "layer": "本文", "quote": "使鄧晨起新野光武與李通李軼起於宛伯升自發舂陵子弟合七八千人部署賔客自稱柱天都部"},
+  {"id": "liubosheng-p04", "layer": "本文", "quote": "至小長安與王莽前隊大夫甄阜屬正梁丘賜戰"},
+  {"id": "liubosheng-p05", "layer": "本文", "quote": "漢軍大敗姊元弟仲皆遇害宗從死者數十人"},
+  {"id": "liubosheng-p06", "layer": "本文", "quote": "至宜秋乃往為説合從之埶下江從之"},
+  {"id": "liubosheng-p07", "layer": "本文", "quote": "遂斬阜賜"},
+  {"id": "liubosheng-p08", "layer": "本文", "quote": "伯升乃陳兵誓衆焚積聚破釡甑鼓行而前與尤茂遇育陽下戰大破之"},
+  {"id": "liubosheng-p09", "layer": "本文", "quote": "王莽素聞其名大震懼購伯升邑五萬户黄金十萬斤位上公使長安中官署及天下鄉亭皆畫伯升像於塾旦起射之"},
+  {"id": "liubosheng-p10", "layer": "本文", "quote": "憚伯升威明而貪聖公懦弱先共定策立之"},
+  {"id": "liubosheng-p11", "layer": "本文", "quote": "今且稱王以號令"},
+  {"id": "liubosheng-p12", "layer": "本文", "quote": "張卬拔劒擊地曰疑事無功今日之議不得有二衆皆從之"},
+  {"id": "liubosheng-p13", "layer": "本文", "quote": "拜伯升為大司徒封漢信侯由是豪傑失望多不服"},
+  {"id": "liubosheng-p14", "layer": "本文", "quote": "聖公既即位拜伯升為大司徒"},
+  {"id": "liubosheng-p15", "layer": "本文", "quote": "得司徒劉公一言願先下及伯升軍至即開城門降"},
+  {"id": "liubosheng-p16", "layer": "本文", "quote": "更始取伯升寳劒視之繡衣御史申屠建随獻玉玦更始竟不能發"},
+  {"id": "liubosheng-p17", "layer": "本文", "quote": "伯升舅樊宏謂伯升曰昔鴻門之㑹范増舉玦以示項羽"},
+  {"id": "liubosheng-p18", "layer": "本文", "quote": "伯升笑而不應"},
+  {"id": "liubosheng-p19", "layer": "本文", "quote": "又不受伯升部將宗人劉稷數陷陳潰圍"},
+  {"id": "liubosheng-p20", "layer": "本文", "quote": "本起兵圖大事者伯升兄弟也今更始何為者邪"},
+  {"id": "liubosheng-p21", "layer": "本文", "quote": "伯升固爭李軼朱鮪因勸更始并執伯升即日害之"},
+  {"id": "liubosheng-p22", "layer": "本文", "quote": "光武感伯升功業不就撫育恩愛甚篤以其少貴欲令親吏事故使試守平陰令"},
+  {"id": "liubosheng-p23", "layer": "本文", "quote": "十五年追諡伯升為齊武王"},
+  {"id": "liubosheng-p24", "layer": "本文", "quote": "喜嗣立五年薨子承嗣建安十一年國除"}
+ ],
+ "events": [
+  {"id": "liubosheng-e01", "person": "liu-bosheng", "kind": "行状", "layer": "本文", "summary": "剛毅で大節があり、王莽の簒奪を憤って社稷を復す志を抱いた。家業を事とせず、身を傾けて産を破り、天下の雄俊と交わった。", "participants": [{"role": "弟", "name": "光武", "person": "guangwu-di"}], "evidence": ["liubosheng-p01"], "links": [{"to": "liubosheng-e02", "kind": "経路"}]},
+  {"id": "liubosheng-e02", "person": "liu-bosheng", "kind": "起兵", "layer": "本文", "summary": "諸豪傑に「髙祖の業を復し、万世を定める秋だ」と説き、舂陵の子弟七八千人を部署して柱天都部と称した。", "participants": [{"role": "配下", "name": "鄧晨", "person": "deng-chen"}, {"role": "配下", "name": "李通", "person": "li-tong"}], "evidence": ["liubosheng-p02", "liubosheng-p03"], "links": [{"to": "liubosheng-e03", "kind": "経路"}]},
+  {"id": "liubosheng-e03", "person": "liu-bosheng", "kind": "敗北", "layer": "本文", "summary": "小長安で甄阜・梁丘賜に敗れ、姊の元、弟の仲、宗族数十人が死んだ。", "participants": [{"role": "敗った者", "name": "甄阜"}, {"role": "殺された兄", "name": "仲"}], "evidence": ["liubosheng-p04", "liubosheng-p05"]},
+  {"id": "liubosheng-e04", "person": "liu-bosheng", "kind": "戦功", "layer": "本文", "summary": "下江兵と合従し、夜に藍鄉の輜重を襲い、沘水で阜と賜を斬った。さらに釜を破り鼓して進み、嚴尤・陳茂を破って宛を囲んだ。", "participants": [{"role": "敗れた者", "name": "尤", "person": "yan-you", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "敗れた者", "name": "阜"}], "evidence": ["liubosheng-p06", "liubosheng-p07", "liubosheng-p08"], "links": [{"to": "liubosheng-e03", "kind": "応答"}, {"to": "liubosheng-e05", "kind": "作用"}, {"to": "liubosheng-e06", "kind": "作用"}]},
+  {"id": "liubosheng-e05", "person": "liu-bosheng", "kind": "評価", "layer": "本文", "summary": "王莽は大いに懼れ、邑五万户・黄金十万斤で購い、姿を描かせて朝ごとに射させた。", "participants": [{"role": "怨んだ者", "name": "王莽", "person": "wang-mang"}], "evidence": ["liubosheng-p09"]},
+  {"id": "liubosheng-e06", "person": "liu-bosheng", "kind": "議", "layer": "本文", "summary": "諸将は、伯升の威明を憚って聖公を先に決めてから議を示した。伯升は「まず王と称して号令し、赤眉の立てた者の賢愚を見てから」と反対したが、張卬が剣で地を撃って退けた。", "participants": [{"role": "退けた者", "name": "張卬", "person": "zhang-ang"}, {"role": "立てられた者", "name": "聖公", "person": "gengshi-di"}], "evidence": ["liubosheng-p10", "liubosheng-p11", "liubosheng-p12"]},
+  {"id": "liubosheng-e07", "person": "liu-bosheng", "kind": "任命", "office": "大司徒", "layer": "本文", "summary": "大司徒となり漢信侯に封じられた。豪傑は望みを失った。新野の宰は「司徒劉公の一言があれば降る」と言い、来ると門を開いた。", "participants": [{"role": "命じた者", "name": "聖公", "person": "gengshi-di"}], "evidence": ["liubosheng-p13", "liubosheng-p14", "liubosheng-p15"], "links": [{"to": "liubosheng-e06", "kind": "応答"}, {"to": "liubosheng-e08", "kind": "作用"}]},
+  {"id": "liubosheng-e08", "person": "liu-bosheng", "kind": "危難", "layer": "本文", "summary": "大会で更始に剣を取って見られ、申屠建が玉玦を奉じたが発せられなかった。舅の樊宏が「鴻門の范増の玦と同じだ」と告げ、笑って応じなかった。", "participants": [{"role": "知らせた者", "name": "樊宏", "person": "fan-hong"}, {"role": "うかがっていた者", "name": "更始", "person": "gengshi-di"}], "evidence": ["liubosheng-p16", "liubosheng-p17", "liubosheng-p18"], "links": [{"to": "liubosheng-e09", "kind": "経路"}]},
+  {"id": "liubosheng-e09", "person": "liu-bosheng", "kind": "死", "layer": "本文", "summary": "「更始は何者か」と怒って官を受けない部将の劉稷が誅されるのを固く争い、李軼・朱鮪の勧めでその日に殺された。", "participants": [{"role": "殺した者", "name": "更始", "person": "gengshi-di"}, {"role": "勧めた者", "name": "李軼", "person": "li-yi-wy"}, {"role": "勧めた者", "name": "朱鮪", "person": "zhu-wei"}, {"role": "部将", "name": "劉稷"}], "evidence": ["liubosheng-p19", "liubosheng-p20", "liubosheng-p21"]},
+  {"id": "liubosheng-e10", "person": "liu-bosheng", "kind": "追贈", "date_original": "十五年", "date_reading": {"era": "建武", "year": 15, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "光武は功業の成らなかったのを傷み、子の章に吏事を親しくさせようと平陰令を試みさせた。十五年、齊武王と追諡した。", "participants": [{"role": "詔した者", "name": "光武", "person": "guangwu-di"}], "evidence": ["liubosheng-p22", "liubosheng-p23"], "links": [{"to": "liubosheng-e09", "kind": "応答"}]}
+ ],
+ "notes": [
+  {"id": "liubosheng-q01", "kind": "考察", "person": "liu-bosheng", "persons": ["guangwu-di"], "title": "三国へつながらない兄の系", "detail": "章和元年に孫の晃が譖られて降され、和帝の時に無忌が立てられて、建安十一年に國が除かれた。漢を復した兄の家は、曹操が司空のときに絶えた。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "evidence": ["liubosheng-p24"]}
+ ],
+ "surveys": [
+  {"person": "liu-bosheng", "topic": "孝廉", "status": "該当なし", "note": "齊武王縯傳を、子孫まで読んだ。起兵の主。推薦の記事は無い。"}
+ ]
+}

@@ -33,9 +33,9 @@
  ],
  "events": [
   {"id": "zjun-e01", "person": "zhu-jun", "kind": "出自", "layer": "本文", "summary": "字は公偉、㑹稽上虞の人。早く父を失い、母は繒を売って暮らした。孝養で名を得た。", "evidence": ["zjun-p01"]},
-  {"id": "zjun-e02", "person": "zhu-jun", "kind": "行状", "layer": "本文", "summary": "百万の借りを責められた同郡の周規のため、母の繒を盗んで返した。母には「小さな損は大きな益になる」と言った。", "evidence": ["zjun-p02"]},
+  {"id": "zjun-e02", "person": "zhu-jun", "kind": "行状", "layer": "本文", "summary": "百万の借りを責められた同郡の周規のため、母の繒を盗んで返した。母には「小さな損は大きな益になる」と言った。", "evidence": ["zjun-p02"], "links": [{"to": "zjun-e04", "kind": "作用"}]},
   {"id": "zjun-e03", "person": "zhu-jun", "kind": "発見", "layer": "本文", "summary": "縣長の度尚が奇として、太守の韋毅に薦めた。", "participants": [{"role": "発見者", "name": "度尚", "person": "du-shang"}], "evidence": ["zjun-p03"]},
-  {"id": "zjun-e04", "person": "zhu-jun", "kind": "救済", "layer": "本文", "summary": "主簿のとき、太守の尹端が死罪になりかけた。身をやつして京師に行き、吏に賂して奏を直させ、だれにも言わなかった。", "participants": [{"role": "上官", "name": "尹端", "person": "yin-duan"}], "evidence": ["zjun-p04", "zjun-p05"], "links": [{"to": "zjun-e02", "kind": "作用"}]},
+  {"id": "zjun-e04", "person": "zhu-jun", "kind": "救済", "layer": "本文", "summary": "主簿のとき、太守の尹端が死罪になりかけた。身をやつして京師に行き、吏に賂して奏を直させ、だれにも言わなかった。", "participants": [{"role": "上官", "name": "尹端", "person": "yin-duan"}], "evidence": ["zjun-p04", "zjun-p05"]},
   {"id": "zjun-e05", "person": "zhu-jun", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "太守の徐珪が孝廉に挙げた。", "participants": [{"role": "推薦者", "name": "徐珪"}], "evidence": ["zjun-p06"], "links": [{"to": "zjun-e06", "kind": "経路"}]},
   {"id": "zjun-e06", "person": "zhu-jun", "kind": "任命", "office": "蘭陵令", "layer": "本文", "summary": "蘭陵令。政に異能があった。", "evidence": ["zjun-p07"]},
   {"id": "zjun-e07", "person": "zhu-jun", "kind": "戦功", "office": "交阯刺史", "date_original": "光和元年", "layer": "本文", "summary": "交阯刺史となり、郷里の家兵を合わせた五千で梁龍を斬り、旬月で平らげた。都亭侯。", "evidence": ["zjun-p08", "zjun-p09"]},

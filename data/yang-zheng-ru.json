@@ -1,0 +1,28 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "楊政傳"},
+ "passages": [
+  {"id": "yangzhengru-p01", "layer": "本文", "quote": "楊政字子行京兆人也少好學從代郡范升受梁丘易善説經書京師為之語曰説經鏗鏗楊子行教授數百人"},
+  {"id": "yangzhengru-p02", "layer": "本文", "quote": "范升嘗為出婦所告坐繫獄政乃肉袒以箭貫耳抱升子潛伏道傍𠋫車駕而持章叩頭大言曰范升三娶唯有一子今適三嵗孤之可哀"},
+  {"id": "yangzhengru-p03", "layer": "本文", "quote": "武騎虎賁懼驚乗輿舉弓射之猶不肯去旄頭又以㦸义政傷胷政猶不退哀泣辭請有感帝心詔曰乞楊生師即尺一出升政由是顯名"},
+  {"id": "yangzhengru-p04", "layer": "本文", "quote": "時帝壻梁松皇后弟陰就皆慕其聲名而請與交友政每共言論常切磋懇至不為屈撓"},
+  {"id": "yangzhengru-p05", "layer": "本文", "quote": "武難見政稱疾不為起政入戸徑升牀排武把臂責之曰卿蒙國恩備位藩輔不思求賢以報殊寵而驕天下英俊此非養身之道也今日動者刀入脅"},
+  {"id": "yangzhengru-p06", "layer": "本文", "quote": "會陰就至責數武令為交友"},
+  {"id": "yangzhengru-p07", "layer": "本文", "quote": "建初中官至左中郎將"},
+  {"id": "yangzhengru-p08", "layer": "本文", "quote": "楊政字子行京兆人也"}
+ ],
+ "events": [
+  {"id": "yangzhengru-e01", "person": "yang-zheng-ru", "kind": "学業", "layer": "本文", "summary": "字は子行、京兆の人。范升に梁丘易を受け、京師は「説經鏗鏗楊子行」と言った。教えた者は数百人。", "participants": [{"role": "師", "name": "范升", "person": "fan-sheng"}], "evidence": ["yangzhengru-p01"], "links": [{"to": "yangzhengru-e02", "kind": "作用"}]},
+  {"id": "yangzhengru-e02", "person": "yang-zheng-ru", "kind": "救済", "layer": "本文", "summary": "范升が離縁した妻に告げられて獄に繋がれると、肌脱ぎになって耳に矢を貫き、升の子を抱いて道端に伏し、車駕を待って訴えた。", "participants": [{"role": "救われた者", "name": "范升", "person": "fan-sheng"}], "evidence": ["yangzhengru-p02"]},
+  {"id": "yangzhengru-e03", "person": "yang-zheng-ru", "kind": "事件", "layer": "本文", "summary": "騎士が弓で射ても去らず、旄頭が戟で胸を突いても退かなかった。帝は感じて「楊生に師を乞わせよう」と詔し、升を出した。政はこれで名を顕した。", "participants": [{"role": "救済者", "name": "帝"}, {"role": "救われた者", "name": "升", "person": "fan-sheng", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yangzhengru-p03"], "links": [{"to": "yangzhengru-e02", "kind": "応答"}]},
+  {"id": "yangzhengru-e04", "person": "yang-zheng-ru", "kind": "交友", "layer": "本文", "summary": "帝の壻の梁松、皇后の弟の陰就が名を慕って友となったが、政は切に磨き合い、屈しなかった。", "participants": [{"role": "友", "name": "梁松", "person": "liang-song"}, {"role": "友", "name": "陰就", "person": "yin-jiu"}], "evidence": ["yangzhengru-p04"], "links": [{"to": "yangzhengru-e05", "kind": "経路"}]},
+  {"id": "yangzhengru-e05", "person": "yang-zheng-ru", "kind": "逸話", "layer": "本文", "summary": "病と称して起たない馬武の牀に上がり、腕をつかんで「賢を求めず、天下の英俊に驕る。今日動けば刀が脇に入る」と責めた。陰就が来て武を責め、交わりを結ばせた。", "participants": [{"role": "詰った者", "name": "武"}, {"role": "介入者", "name": "陰就", "person": "yin-jiu"}], "evidence": ["yangzhengru-p05", "yangzhengru-p06"]},
+  {"id": "yangzhengru-e06", "person": "yang-zheng-ru", "kind": "任命", "office": "左中郎將", "date_original": "建初中", "layer": "本文", "summary": "建初中、官は左中郎將に至った。", "evidence": ["yangzhengru-p07"]}
+ ],
+ "notes": [
+  {"id": "yangzhengru-q01", "kind": "未解決点", "person": "yang-zheng-ru", "persons": ["yang-zheng", "yue-hui"], "title": "樂恢伝の楊政と同じ人か", "detail": "樂恢伝にも、恢を毀り、その子が恢に孝廉に挙げられた京兆の楊政が出る。同じ名で同じ郡だが、この伝は子に触れず、結ぶ記事が無いので、番号を分けた。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "樂恢伝の注を影印で読む。", "date": "2026-12-23", "evidence": ["yangzhengru-p08"]}
+ ],
+ "surveys": [
+  {"person": "yang-zheng-ru", "topic": "孝廉", "status": "記載なし", "note": "楊政傳を終わりまで読んだ。孝廉の記事は無い。"}
+ ]
+}

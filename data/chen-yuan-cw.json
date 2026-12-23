@@ -1,0 +1,27 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 66, "juan_common": "36", "biography": "陳元傳"},
+ "passages": [
+  {"id": "chenyuancw-p01", "layer": "本文", "quote": "陳元字長孫蒼梧廣信人也父欽習左氏春秋"},
+  {"id": "chenyuancw-p02", "layer": "本文", "quote": "王莽從欽受左氏學"},
+  {"id": "chenyuancw-p03", "layer": "本文", "quote": "元少傳父業為之訓詁銳精覃思至不與鄉里通以父任為郎"},
+  {"id": "chenyuancw-p04", "layer": "本文", "quote": "所謂小辯破言小言破道者也"},
+  {"id": "chenyuancw-p05", "layer": "本文", "quote": "此先帝後帝各有所立不必其相因也"},
+  {"id": "chenyuancw-p06", "layer": "本文", "quote": "范升復與元相辯難凡十餘上帝卒立左氏學"},
+  {"id": "chenyuancw-p07", "layer": "本文", "quote": "太常選博士四人元為第一帝以元新忿争乃用其次司隸從事李封"},
+  {"id": "chenyuancw-p08", "layer": "本文", "quote": "㑹封病卒左氏復廢"},
+  {"id": "chenyuancw-p09", "layer": "本文", "quote": "辟司空李通府"},
+  {"id": "chenyuancw-p10", "layer": "本文", "quote": "誠不宜使有司察公輔之名帝從之"},
+  {"id": "chenyuancw-p11", "layer": "本文", "quote": "李通罷元後復辟司徒歐陽歙府數陳當世便事郊廟之禮帝不能用以病去年老卒於家"}
+ ],
+ "events": [
+  {"id": "chenyuancw-e01", "person": "chen-yuan-cw", "kind": "学業", "office": "郎", "layer": "本文", "summary": "字は長孫。父の欽は王莽に左氏を授けた。父の業を伝えて訓詁し、郷里とも交わらないほど精しくした。父の任で郎。", "participants": [{"role": "父", "name": "欽"}], "evidence": ["chenyuancw-p01", "chenyuancw-p02", "chenyuancw-p03"], "links": [{"to": "chenyuancw-e02", "kind": "経路"}]},
+  {"id": "chenyuancw-e02", "person": "chen-yuan-cw", "kind": "上疏", "layer": "本文", "summary": "范升の奏に「小辯は言を破り、小言は道を破る」と闕に上疏し、先帝が必ずしも相い因らないと述べた。十余度の応酬で帝は左氏を立てた。", "participants": [{"role": "相手", "name": "范升", "person": "fan-sheng"}, {"role": "納れた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["chenyuancw-p04", "chenyuancw-p05", "chenyuancw-p06"]},
+  {"id": "chenyuancw-e03", "person": "chen-yuan-cw", "kind": "妨害", "category": "博士", "layer": "本文", "summary": "太常の選んだ博士四人の第一だったが、帝は争ったばかりだとして次の李封を用いた。封が病死すると左氏は廃れた。", "participants": [{"role": "相手", "name": "李封"}, {"role": "用いなかった者", "name": "帝"}], "evidence": ["chenyuancw-p07", "chenyuancw-p08"], "links": [{"to": "chenyuancw-e02", "kind": "応答"}, {"to": "chenyuancw-e04", "kind": "経路"}]},
+  {"id": "chenyuancw-e04", "person": "chen-yuan-cw", "kind": "上疏", "layer": "本文", "summary": "李通の府に辟された。司隷に三公を督察させる議を「有司に公輔の名を察させるのは宜しくない」と退けさせた。", "participants": [{"role": "辟した者", "name": "李通", "person": "li-tong"}, {"role": "納れた者", "name": "帝"}], "evidence": ["chenyuancw-p09", "chenyuancw-p10"], "links": [{"to": "chenyuancw-e05", "kind": "経路"}]},
+  {"id": "chenyuancw-e05", "person": "chen-yuan-cw", "kind": "死", "layer": "本文", "summary": "歐陽歙の府に辟され、当世の便事と郊廟の礼を陳べたが用いられず、去って老いて死んだ。", "participants": [{"role": "辟した者", "name": "歐陽歙", "person": "ouyang-xi"}], "evidence": ["chenyuancw-p11"]}
+ ],
+ "surveys": [
+  {"person": "chen-yuan-cw", "topic": "孝廉", "status": "記載なし", "note": "陳元傳を終わりまで読んだ。父の任で郎。孝廉の記事は無い。"}
+ ]
+}

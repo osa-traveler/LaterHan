@@ -1,0 +1,19 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 111, "juan_common": "81", "biography": "張武傳"},
+ "passages": [
+  {"id": "zhangwu-p01", "layer": "本文", "quote": "張武者吳郡由拳人也父業郡門下掾送太守妻子還鄉里至河内亭盜夜劫之業與賊戰死遂亡失屍骸"},
+  {"id": "zhangwu-p02", "layer": "本文", "quote": "武時年㓜不及識父後之太學受業每節常持父遺劒至亡處祭醊泣而還"},
+  {"id": "zhangwu-p03", "layer": "本文", "quote": "太守第五倫嘉其行舉孝廉"},
+  {"id": "zhangwu-p04", "layer": "本文", "quote": "遭母䘮過毁傷父魂靈不返因哀慟絶命"}
+ ],
+ "events": [
+  {"id": "zhangwu-e01", "person": "zhang-wu", "kind": "家族の被害", "layer": "本文", "summary": "吳郡由拳の人。父の業は郡の門下掾で、太守の妻子を送る途中、河内の亭で盗と戦って死に、屍も失われた。", "participants": [{"role": "父", "name": "業"}], "evidence": ["zhangwu-p01"], "links": [{"to": "zhangwu-e02", "kind": "作用"}]},
+  {"id": "zhangwu-e02", "person": "zhang-wu", "kind": "行状", "layer": "本文", "summary": "幼くて父の顔を知らず、太学に学ぶあいだ、節ごとに父の剣を持って死んだ所で祀り、泣いて帰った。", "evidence": ["zhangwu-p02"], "links": [{"to": "zhangwu-e03", "kind": "作用"}]},
+  {"id": "zhangwu-e03", "person": "zhang-wu", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "太守の第五倫が行いを嘉して孝廉に挙げた。", "participants": [{"role": "推薦者", "name": "第五倫", "person": "diwu-lun"}], "evidence": ["zhangwu-p03"]},
+  {"id": "zhangwu-e04", "person": "zhang-wu", "kind": "死", "layer": "本文", "summary": "母の喪で痩せ過ぎ、父の魂が返らないのを傷んで、哀慟のうちに死んだ。", "evidence": ["zhangwu-p04"]}
+ ],
+ "surveys": [
+  {"person": "zhang-wu", "topic": "孝廉", "status": "記載あり", "note": "張武傳を終わりまで読んだ。「太守第五倫嘉其行舉孝廉」。"}
+ ]
+}

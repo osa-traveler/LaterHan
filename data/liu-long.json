@@ -1,0 +1,28 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 52, "juan_common": "22", "biography": "劉隆傳"},
+ "passages": [
+  {"id": "liulong-p01", "layer": "本文", "quote": "劉隆字元伯南陽安衆侯宗室也王莽居攝中隆父禮與安衆侯崇起兵誅莽事泄隆以年未七歲故得免"},
+  {"id": "liulong-p02", "layer": "本文", "quote": "聞世祖在河内即追及於射犬以為騎都尉與馮異共拒朱鮪李軼等軼遂殺隆妻子"},
+  {"id": "liulong-p03", "layer": "本文", "quote": "潁川𢎞農可問河南南陽不可問"},
+  {"id": "liulong-p04", "layer": "本文", "quote": "河南帝城多近臣南陽帝鄉多近親田宅踰制不可為凖"},
+  {"id": "liulong-p05", "layer": "本文", "quote": "明年隆坐徵下獄其疇軰十餘人皆死帝以隆功臣特免為庶人"},
+  {"id": "liulong-p06", "layer": "本文", "quote": "以中郎將副伏波將軍馬援擊交阯蠻夷徵側等隆别於禁谿口破之獲其帥徵貳"},
+  {"id": "liulong-p07", "layer": "本文", "quote": "及大司馬吳漢薨隆為驃騎將軍行大司馬事隆奉法自守視事八歲上將軍印綬罷"},
+  {"id": "liulong-p08", "layer": "本文", "quote": "河南帝城多近臣南陽帝鄉多近親"}
+ ],
+ "events": [
+  {"id": "liulong-e01", "person": "liu-long", "kind": "境遇", "layer": "本文", "summary": "字は元伯、南陽安衆侯の宗室。父の禮は劉崇と王莽を討とうとして泄れ、七歳前の隆だけ免れた。", "participants": [{"role": "父", "name": "禮"}], "evidence": ["liulong-p01"], "links": [{"to": "liulong-e02", "kind": "経路"}]},
+  {"id": "liulong-e02", "person": "liu-long", "kind": "帰属", "office": "騎都尉", "layer": "本文", "summary": "更始の騎都尉から光武を射犬に追い、李軼を拒んだ。軼は隆の妻子を殺した。", "participants": [{"role": "用いた者", "name": "世祖", "person": "guangwu-di"}, {"role": "殺した者", "name": "軼", "person": "li-yi-wy", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "共同者", "name": "馮異", "person": "feng-yi"}], "evidence": ["liulong-p02"], "links": [{"to": "liulong-e03", "kind": "経路"}]},
+  {"id": "liulong-e03", "person": "liu-long", "kind": "事件", "date_original": "十五年", "date_reading": {"era": "建武", "year": 15, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "十五年、墾田の檢覈で不正が多かった。陳留の吏の牘に「潁川弘農は問うべく、河南南陽は問うべからず」とあり、十二歳の東海公（明帝）が幄の後ろから「河南は帝城で近臣が多く、南陽は帝郷で近親が多く、田宅は制を踰えて準とならないのです」と解いた。", "participants": [{"role": "相手", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liulong-p03", "liulong-p04"], "links": [{"to": "liulong-e04", "kind": "作用"}]},
+  {"id": "liulong-e04", "person": "liu-long", "kind": "下獄", "layer": "本文", "summary": "翌年、南郡太守だったときの罪で獄に下り、同類十余人が死んだが、功臣として庶人に免じられた。", "participants": [{"role": "救済者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liulong-p05"], "links": [{"to": "liulong-e05", "kind": "経路"}]},
+  {"id": "liulong-e05", "person": "liu-long", "kind": "戦功", "office": "中郎將", "layer": "本文", "summary": "馬援の副として交阯の徴側らを撃ち、徵貳を獲て長平侯となった。", "participants": [{"role": "上官", "name": "馬援", "person": "ma-yuan"}, {"role": "敗れた者", "name": "徵側"}], "evidence": ["liulong-p06"], "links": [{"to": "liulong-e06", "kind": "経路"}]},
+  {"id": "liulong-e06", "person": "liu-long", "kind": "任命", "office": "驃騎將軍・行大司馬事", "layer": "本文", "summary": "吳漢の死後、驃騎將軍として大司馬の事を行い、法を奉じて八年。", "participants": [{"role": "前任", "name": "吳漢", "person": "wu-han"}], "evidence": ["liulong-p07"]}
+ ],
+ "notes": [
+  {"id": "liulong-q01", "kind": "考察", "person": "liu-long", "persons": ["ming-di", "guangwu-di"], "title": "帝の郷里は量れない", "detail": "檢地の書付けは、帝の側近と親族の土地に地方官が手を出せなかったことを、吏の言葉のまま残す。解いたのが、のちに厳しい明帝となる十二歳の子だった。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["liulong-e03"], "evidence": ["liulong-p08"]}
+ ],
+ "surveys": [
+  {"person": "liu-long", "topic": "孝廉", "status": "記載なし", "note": "劉隆傳を終わりまで読んだ。宗室、更始の騎都尉。孝廉の記事は無い。"}
+ ]
+}

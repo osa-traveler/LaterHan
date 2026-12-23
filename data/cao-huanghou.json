@@ -19,8 +19,8 @@
   {"id": "cjh-e01", "person": "cao-huanghou", "kind": "出自", "layer": "本文", "summary": "諱は節、魏公曹操の中女。", "participants": [{"role": "父", "name": "曹操", "person": "cao-cao"}], "evidence": ["cjh-p01"]},
   {"id": "cjh-e02", "person": "cao-huanghou", "kind": "婚姻", "date_original": "建安十八年", "layer": "本文", "summary": "建安十八年、曹操が三人の女を獻帝の夫人として進め、十九年に貴人となった。", "participants": [{"role": "推薦者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cjh-p02", "cjh-p03"]},
   {"id": "cjh-e03", "person": "cao-huanghou", "kind": "任命", "office": "皇后", "layer": "本文", "summary": "伏皇后が殺された翌年、皇后に立てられた。", "participants": [{"role": "前任", "name": "伏皇后", "person": "fu-shou"}], "evidence": ["cjh-p04"]},
-  {"id": "cjh-e04", "person": "cao-huanghou", "kind": "譴責", "layer": "本文", "summary": "魏が禅りを受け、使いが璽綬を求めたが、怒って数度渡さなかった。使いを責めて璽を軒下に投げ「天はおまえに幸いしない」と泣き、左右は顔を上げられなかった。", "evidence": ["cjh-p05", "cjh-p06"]},
-  {"id": "cjh-e05", "person": "cao-huanghou", "kind": "任命", "office": "山陽公夫人", "layer": "本文", "summary": "魏のもとで山陽公夫人となった。", "evidence": ["cjh-p07"], "links": [{"to": "cjh-e04", "kind": "作用"}]},
+  {"id": "cjh-e04", "person": "cao-huanghou", "kind": "譴責", "layer": "本文", "summary": "魏が禅りを受け、使いが璽綬を求めたが、怒って数度渡さなかった。使いを責めて璽を軒下に投げ「天はおまえに幸いしない」と泣き、左右は顔を上げられなかった。", "evidence": ["cjh-p05", "cjh-p06"], "links": [{"to": "cjh-e05", "kind": "作用"}]},
+  {"id": "cjh-e05", "person": "cao-huanghou", "kind": "任命", "office": "山陽公夫人", "layer": "本文", "summary": "魏のもとで山陽公夫人となった。", "evidence": ["cjh-p07"]},
   {"id": "cjh-e06", "person": "cao-huanghou", "kind": "死", "date_original": "魏景初元年", "layer": "本文", "summary": "魏の景初元年に薨じ、漢の礼で禪陵に合葬された。", "evidence": ["cjh-p08"]}
  ],
  "relations": [

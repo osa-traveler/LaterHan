@@ -1,0 +1,17 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 85, "juan_common": "55", "biography": "河間孝王開傳"},
+ "passages": [
+  {"id": "liuzhenghj-p01", "layer": "本文", "quote": "政慠狠不奉法憲順帝以侍御史吳郡沈景有彊能稱故擢為河間相"},
+  {"id": "liuzhenghj-p02", "layer": "本文", "quote": "今相謁王豈謁無禮者邪王慙而更服景然後拜"},
+  {"id": "liuzhenghj-p03", "layer": "本文", "quote": "政遂為改節悔過自脩"},
+  {"id": "liuzhenghj-p04", "layer": "本文", "quote": "政立十年薨"}
+ ],
+ "events": [
+  {"id": "liuzhenghj-e01", "person": "liu-zheng-hj", "kind": "譴責", "layer": "本文", "summary": "慠狠で法を奉じず、順帝は彊能の沈景を相とした。王が箕踞すると景は拝さず「王はどこか。王服でなければ常人と同じ。無礼な者に謁せようか」と言い、王は慙じて着替えた。", "participants": [{"role": "責めた者", "name": "景", "person": "shen-jing", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "順帝", "person": "shun-di"}], "evidence": ["liuzhenghj-p01", "liuzhenghj-p02"]},
+  {"id": "liuzhenghj-e02", "person": "liu-zheng-hj", "kind": "行状", "layer": "本文", "summary": "傅が責められ、姦人が捕えられると、節を改め過ちを悔いて自ら修めた。十年で死んだ。", "evidence": ["liuzhenghj-p03", "liuzhenghj-p04"], "links": [{"to": "liuzhenghj-e01", "kind": "応答"}]}
+ ],
+ "surveys": [
+  {"person": "liu-zheng-hj", "topic": "孝廉", "status": "該当なし", "note": "河間孝王開傳の附の惠王政の記事を終わりまで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

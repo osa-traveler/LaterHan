@@ -1,0 +1,29 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 57, "juan_common": "27", "biography": "趙典傳"},
+ "passages": [
+  {"id": "zhaodian-p01", "layer": "本文", "quote": "趙典字仲經蜀郡成都人也父戒為太尉"},
+  {"id": "zhaodian-p02", "layer": "本文", "quote": "建和初四府表薦徵拜議郎侍講禁内"},
+  {"id": "zhaodian-p03", "layer": "本文", "quote": "鴻池汎溉已且百頃猶復増而深之"},
+  {"id": "zhaodian-p04", "layer": "本文", "quote": "帝納其言而止"},
+  {"id": "zhaodian-p05", "layer": "本文", "quote": "夫無功而賞勞者不勸上忝下辱"},
+  {"id": "zhaodian-p06", "layer": "本文", "quote": "宜一切削免爵土以存舊典帝不從"},
+  {"id": "zhaodian-p07", "layer": "本文", "quote": "轉太僕遷太常朝廷每有灾異疑議輙諮問之典據經正對無所曲折"},
+  {"id": "zhaodian-p08", "layer": "本文", "quote": "後以諌争違旨免官就國"},
+  {"id": "zhaodian-p09", "layer": "本文", "quote": "帝崩時禁藩國諸侯不得奔弔典慨然曰身從衣褐之中致位上列且烏鳥反哺報徳况於士邪遂解印綬符䇿付縣而馳到京師"},
+  {"id": "zhaodian-p10", "layer": "本文", "quote": "公卿百寮嘉典之義表請以租自贖詔書許之"},
+  {"id": "zhaodian-p11", "layer": "本文", "quote": "再遷長樂少府衛尉公卿復表典篤學博聞宜備國師㑹病卒"},
+  {"id": "zhaodian-p12", "layer": "本文", "quote": "諡曰獻侯"}
+ ],
+ "events": [
+  {"id": "zhaodian-e01", "person": "zhao-dian", "kind": "推薦", "category": "四府の表薦", "office": "議郎", "date_original": "建和初", "date_reading": {"era": "建和", "year": 1, "certainty": "文脈", "reason": "「建和初」とあるので、おおよそ。"}, "layer": "本文", "count_status": "1件", "summary": "字は仲經。父の戒は太尉。経書を博く学び、遠方から弟子が来た。四府の表薦で議郎、禁中に侍講した。", "participants": [{"role": "父", "name": "戒", "person": "zhao-jie", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhaodian-p01", "zhaodian-p02"], "links": [{"to": "zhaodian-e02", "kind": "経路"}]},
+  {"id": "zhaodian-e02", "person": "zhao-dian", "kind": "進言", "office": "侍中", "layer": "本文", "summary": "鴻池をさらに広げようとする帝に「既に百頃。唐虞の約に反する」と諫め、止めさせた。", "participants": [{"role": "諫められた者", "name": "帝", "person": "huan-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhaodian-p03", "zhaodian-p04"], "links": [{"to": "zhaodian-e03", "kind": "経路"}]},
+  {"id": "zhaodian-e03", "person": "zhao-dian", "kind": "上言", "office": "弘農太守・右扶風・城門校尉・將作大匠・少府・大鴻臚", "layer": "本文", "summary": "恩沢で封じられた侯について、独り「功無くして賞すれば労する者は勧まない。爵土を削れ」と奏し、從われなかった。", "participants": [{"role": "退けた者", "name": "帝", "person": "huan-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhaodian-p05", "zhaodian-p06"], "links": [{"to": "zhaodian-e04", "kind": "経路"}]},
+  {"id": "zhaodian-e04", "person": "zhao-dian", "kind": "任命", "office": "太僕・太常", "layer": "本文", "summary": "太僕、太常。災異や疑議を経で正しく答えた。諫争で免じられ國に就いた。", "evidence": ["zhaodian-p07", "zhaodian-p08"], "links": [{"to": "zhaodian-e05", "kind": "経路"}]},
+  {"id": "zhaodian-e05", "person": "zhao-dian", "kind": "行状", "layer": "本文", "summary": "帝が崩じ、藩侯の奔弔が禁じられたが、「烏でさえ反哺して徳に報いる」と印綬を県に付けて京師へ駆けた。公卿は義と称え、租で贖うことが許された。", "participants": [{"role": "相手", "name": "帝", "person": "huan-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhaodian-p09", "zhaodian-p10"], "links": [{"to": "zhaodian-e06", "kind": "経路"}]},
+  {"id": "zhaodian-e06", "person": "zhao-dian", "kind": "死", "office": "長樂少府・衛尉", "layer": "本文", "summary": "長樂少府、衞尉。國師に備えよと表されたところで病死した。獻侯。", "evidence": ["zhaodian-p11", "zhaodian-p12"]}
+ ],
+ "surveys": [
+  {"person": "zhao-dian", "topic": "孝廉", "status": "記載なし", "note": "趙典傳を終わりまで読んだ。四府の表薦。孝廉の記事は無い。党錮の趙典（李膺傳の人）との異同は、ここには書かれていない。"}
+ ]
+}

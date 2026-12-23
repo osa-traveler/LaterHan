@@ -1,0 +1,16 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 108, "juan_common": "78", "biography": "單超傳"},
+ "passages": [
+  {"id": "tangheng-p01", "layer": "本文", "quote": "帝因如厠獨呼衡問左右與外舍不相得者皆誰乎衡對曰單超左悺"},
+  {"id": "tangheng-p02", "layer": "本文", "quote": "衡汝陽侯"},
+  {"id": "tangheng-p03", "layer": "本文", "quote": "七年衡卒亦贈車騎將軍如超故事"}
+ ],
+ "events": [
+  {"id": "tangheng-e01", "person": "tang-heng", "kind": "事件", "office": "小黃門史・中常侍", "date_original": "延熹二年", "date_reading": {"era": "延熹", "year": 2, "certainty": "文脈", "reason": "前に出る「延熹」の年の数えに続く。"}, "layer": "本文", "summary": "桓帝は厠に行って独り衡を呼び、梁氏と相得ない者を問うた。衡は單超・左悺・徐璜・具瑗を挙げ、誅の後、中常侍、汝陽侯となった。", "participants": [{"role": "問うた者", "name": "帝", "person": "huan-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "單超", "person": "shan-chao"}, {"role": "相手", "name": "左悺", "person": "zuo-guan"}], "evidence": ["tangheng-p01", "tangheng-p02"], "links": [{"to": "tangheng-e02", "kind": "経路"}]},
+  {"id": "tangheng-e02", "person": "tang-heng", "kind": "死", "office": "車騎將軍（贈）", "date_original": "七年", "date_reading": {"era": "延熹", "year": 7, "certainty": "文脈", "reason": "前に出る「延熹」の年の数えに続く。"}, "layer": "本文", "summary": "七年に死に、單超の例で車騎將軍を贈られた。", "evidence": ["tangheng-p03"]}
+ ],
+ "surveys": [
+  {"person": "tang-heng", "topic": "孝廉", "status": "該当なし", "note": "單超傳の附の唐衡の記事を終わりまで読んだ。宦官で、推薦の入口を通らない。"}
+ ]
+}

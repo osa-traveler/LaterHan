@@ -1,0 +1,16 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "112下", "juan_common": "82下", "biography": "趙彥傳"},
+ "passages": [
+  {"id": "zhaoyanly-p01", "layer": "本文", "quote": "趙彥者琅邪人也少有術學延熹三年琅邪賊勞丙與太山賊叔孫無忌殺都尉"},
+  {"id": "zhaoyanly-p02", "layer": "本文", "quote": "宜發五陽郡兵從孤擊虚以討之資具以狀上詔書遣五陽兵到"},
+  {"id": "zhaoyanly-p03", "layer": "本文", "quote": "彥推遁甲教以時進兵一戰破賊燔燒屯塢徐兗二州一時平夷"}
+ ],
+ "events": [
+  {"id": "zhaoyanly-e01", "person": "zhao-yan-ly", "kind": "進言", "date_original": "延熹三年", "layer": "本文", "summary": "琅邪の人。延熹三年、勞丙と叔孫無忌の乱を討つ宗資に、五陽の名の郡の兵を発して孤から虚を撃てと説き、詔で兵が発せられた。", "participants": [{"role": "説かれた者", "name": "資", "person": "zong-zi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhaoyanly-p01", "zhaoyanly-p02"], "links": [{"to": "zhaoyanly-e02", "kind": "経路"}]},
+  {"id": "zhaoyanly-e02", "person": "zhao-yan-ly", "kind": "戦功", "layer": "本文", "summary": "遁甲で時を教えて進ませ、一戦で破り、徐・兗二州が平らいだ。", "evidence": ["zhaoyanly-p03"]}
+ ],
+ "surveys": [
+  {"person": "zhao-yan-ly", "topic": "孝廉", "status": "記載なし", "note": "趙彥傳を終わりまで読んだ。官も孝廉の記事も無い。"}
+ ]
+}

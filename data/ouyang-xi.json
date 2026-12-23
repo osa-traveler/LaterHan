@@ -1,0 +1,31 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "109上", "juan_common": "79上", "biography": "歐陽歙傳"},
+ "passages": [
+  {"id": "ouyangxi-p01", "layer": "本文", "quote": "歐陽歙字正思樂安千乗人也自歐陽生傳伏生尚書至歙八世皆為博士歙既傳業而恭謙好禮讓"},
+  {"id": "ouyangxi-p02", "layer": "本文", "quote": "王莽時為長社宰更始立為原武令世祖平河北到原武見歙在縣修政遷河南都尉後行太守事"},
+  {"id": "ouyangxi-p03", "layer": "本文", "quote": "世祖即位始為河南尹封被陽侯建武五年坐事免官明年拜揚州牧遷汝南太守"},
+  {"id": "ouyangxi-p04", "layer": "本文", "quote": "推用賢俊政稱異迹九年更封夜侯歙在郡教授數百人視事九嵗徴為大司徒"},
+  {"id": "ouyangxi-p05", "layer": "本文", "quote": "坐在汝南臧罪千餘萬發覺下獄諸生守闕為歙求哀者千餘人至有自髠剔者"},
+  {"id": "ouyangxi-p06", "layer": "本文", "quote": "平原禮震年十七聞獄當斷馳之京師行到河内獲嘉縣自繫上書求代歙死"},
+  {"id": "ouyangxi-p07", "layer": "本文", "quote": "書奏而歙已死獄中"},
+  {"id": "ouyangxi-p08", "layer": "本文", "quote": "歙掾陳元上書追訟之言甚切至帝乃賜棺木贈印綬賻縑三千匹"},
+  {"id": "ouyangxi-p09", "layer": "本文", "quote": "坐在汝南臧罪千餘萬發覺下獄"},
+  {"id": "ouyangxi-p10", "layer": "本文", "quote": "而以臧咎當伏重辜"}
+ ],
+ "events": [
+  {"id": "ouyangxi-e01", "person": "ouyang-xi", "kind": "出自", "layer": "本文", "summary": "字は正思、樂安千乗の人。伏生の尚書を伝えた歐陽生から八世、みな博士。恭謙で礼讓を好んだ。", "evidence": ["ouyangxi-p01"]},
+  {"id": "ouyangxi-e02", "person": "ouyang-xi", "kind": "任命", "office": "長社宰・原武令・河南都尉", "layer": "本文", "summary": "王莽の時に長社宰、更始の時に原武令。世祖が原武で縣の治まりを見て、河南都尉とした。", "participants": [{"role": "命じた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["ouyangxi-p02"], "links": [{"to": "ouyangxi-e03", "kind": "経路"}]},
+  {"id": "ouyangxi-e03", "person": "ouyang-xi", "kind": "任命", "office": "河南尹・揚州牧・汝南太守", "layer": "本文", "summary": "即位とともに初めて河南尹、被陽侯。建武五年に坐して免じ、翌年に揚州牧、汝南太守。", "evidence": ["ouyangxi-p03"], "links": [{"to": "ouyangxi-e04", "kind": "作用"}, {"to": "ouyangxi-e05", "kind": "作用"}]},
+  {"id": "ouyangxi-e04", "person": "ouyang-xi", "kind": "治績", "office": "大司徒", "layer": "本文", "summary": "汝南で賢俊を用い、数百人に教え、九年で大司徒に徴された。", "evidence": ["ouyangxi-p04"]},
+  {"id": "ouyangxi-e05", "person": "ouyang-xi", "kind": "下獄", "layer": "本文", "summary": "汝南での臧罪千余万が発覚して獄に下った。諸生千余人が闕で哀れみを求め、自ら髪を剃る者もいた。", "evidence": ["ouyangxi-p05"], "links": [{"to": "ouyangxi-e04", "kind": "応答"}, {"to": "ouyangxi-e07", "kind": "作用"}]},
+  {"id": "ouyangxi-e06", "person": "ouyang-xi", "kind": "救済", "layer": "本文", "summary": "平原の礼震は十七で、京師へ馳せ、獲嘉で自ら繋がれて上書し、身代わりの死を求めた。書が奏されたとき、歙は獄中で死んでいた。", "participants": [{"role": "弟子", "name": "禮震"}], "evidence": ["ouyangxi-p06", "ouyangxi-p07"], "links": [{"to": "ouyangxi-e05", "kind": "応答"}]},
+  {"id": "ouyangxi-e07", "person": "ouyang-xi", "kind": "死", "layer": "本文", "summary": "掾の陳元が上書して強く弁じ、帝は棺と印綬と縑三千匹を賜った。", "participants": [{"role": "部掾", "name": "陳元", "person": "chen-yuan-cw"}, {"role": "賜った者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["ouyangxi-p08"]}
+ ],
+ "notes": [
+  {"id": "ouyangxi-q01", "kind": "考察", "person": "ouyang-xi", "persons": ["guangwu-di", "chen-yuan-cw", "mou-chang"], "title": "学者としての名と、臧罪", "detail": "千余万の臧罪を、伝は冤罪とは書かない。千余人の弟子と、八世の家学が絶えることが嘆願の理由になっている。光武帝は許さず、死んでから印綬を贈った。牟長も「墾田不實」で免じられており、建武十五年ごろの田の検査とのかかわりが疑われる（年はこの伝に無い）。", "author": "AI", "certainty": "推測", "status": "未着手", "next_step": "光武帝紀の建武十五年の記事と突き合わせる。", "date": "2026-12-23", "events": ["ouyangxi-e05", "ouyangxi-e06"], "evidence": ["ouyangxi-p09", "ouyangxi-p10"]}
+ ],
+ "surveys": [
+  {"person": "ouyang-xi", "topic": "孝廉", "status": "記載なし", "note": "歐陽歙傳を、附の曹曾・陳弇まで読んだ。孝廉の記事は無い。"}
+ ]
+}

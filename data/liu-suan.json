@@ -1,0 +1,23 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 85, "juan_common": "55", "biography": "清河孝王慶傳"},
+ "passages": [
+  {"id": "liusuan-p01", "layer": "本文", "quote": "沖帝崩徴蒜詣京師將議為嗣㑹大將軍梁冀與梁太后立質帝罷歸國蒜為人嚴重動止有度朝臣太尉李固等莫不歸心焉"},
+  {"id": "liusuan-p02", "layer": "本文", "quote": "中常侍曺騰謁蒜蒜不為禮宦者由此惡之及帝崩公卿皆正義立蒜而曺騰説梁冀不聽遂立桓帝"},
+  {"id": "liusuan-p03", "layer": "本文", "quote": "劉文與南郡妖賊劉鮪交通訛言清河王當統天下欲共立蒜"},
+  {"id": "liusuan-p04", "layer": "本文", "quote": "文因刺殺暠"},
+  {"id": "liusuan-p05", "layer": "本文", "quote": "坐貶爵為尉氏侯徙桂陽自殺立三年國絶梁冀惡清河名明年乃改為甘陵"},
+  {"id": "liusuan-p06", "layer": "本文", "quote": "蒜不為禮宦者由此惡之"}
+ ],
+ "events": [
+  {"id": "liusuan-e01", "person": "liu-suan", "kind": "推戴", "layer": "本文", "summary": "沖帝が崩じて京師に徴されたが、梁冀が質帝を立てて帰された。厳重で度があり、李固らは心を寄せた。", "participants": [{"role": "退けた者", "name": "梁冀", "person": "liang-ji"}, {"role": "相手", "name": "李固", "person": "li-gu"}, {"role": "相手", "name": "質帝", "person": "zhi-di"}], "evidence": ["liusuan-p01"], "links": [{"to": "liusuan-e02", "kind": "経路"}]},
+  {"id": "liusuan-e02", "person": "liu-suan", "kind": "妨害", "layer": "本文", "summary": "挨拶に来た曹騰に礼せず、憎まれた。質帝が崩じて公卿は蒜を立てようとしたが、騰が冀に説き、桓帝が立った。", "participants": [{"role": "妨害者", "name": "曺騰", "person": "cao-teng"}, {"role": "退けた者", "name": "梁冀", "person": "liang-ji"}, {"role": "相手", "name": "桓帝", "person": "huan-di"}], "evidence": ["liusuan-p02"], "links": [{"to": "liusuan-e03", "kind": "経路"}]},
+  {"id": "liusuan-e03", "person": "liu-suan", "kind": "死", "date_original": "建和元年", "date_reading": {"era": "建和", "year": 1, "certainty": "文脈", "reason": "前に出る「建和」の年の数えに続く。"}, "layer": "本文", "summary": "劉文と劉鮪が「清河王が天下を統べる」と立てようとし、相の謝暠を殺した。蒜は坐して尉氏侯に貶され桂陽に徙され、自殺した。國は甘陵と改められた。", "participants": [{"role": "相手", "name": "梁冀", "person": "liang-ji"}, {"role": "相手", "name": "劉文"}, {"role": "相手", "name": "劉鮪"}], "evidence": ["liusuan-p03", "liusuan-p04", "liusuan-p05"]}
+ ],
+ "notes": [
+  {"id": "liusuan-q01", "kind": "考察", "person": "liu-suan", "persons": ["cao-teng", "li-gu", "huan-di"], "title": "一度の無礼", "detail": "曹騰は、蒜が立てば禍が及ぶと冀に説いた（曹騰・李固の伝）。蒜が騰に礼していれば桓帝も、その後の宦官の世も、曹騰の家の栄えも違っていたかもしれない。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-23", "events": ["liusuan-e02"], "evidence": ["liusuan-p06"]}
+ ],
+ "surveys": [
+  {"person": "liu-suan", "topic": "孝廉", "status": "該当なし", "note": "清河孝王慶傳の附の清河王蒜の記事を終わりまで読んだ。藩王で、推薦の入口を通らない。"}
+ ]
+}

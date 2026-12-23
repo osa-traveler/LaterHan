@@ -1,0 +1,25 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": 69, "juan_common": "39", "biography": "趙孝傳"},
+ "passages": [
+  {"id": "zhaoxiao-p01", "layer": "本文", "quote": "趙孝字長平沛國蘄人也父普王莽時為田禾將軍任孝為郎每告歸嘗白衣歩擔"},
+  {"id": "zhaoxiao-p02", "layer": "本文", "quote": "田禾將軍子當從長安来何時至乎孝曰尋到矣於是遂去"},
+  {"id": "zhaoxiao-p03", "layer": "本文", "quote": "即自縛詣賊曰禮久餓羸痩不如孝肥飽賊大驚並放之"},
+  {"id": "zhaoxiao-p04", "layer": "本文", "quote": "孝求不能得復徃報賊願就烹衆異之遂不害"},
+  {"id": "zhaoxiao-p05", "layer": "本文", "quote": "舉孝廉不應永平中辟太尉府顯宗素聞其行詔拜諫議大夫遷侍中又遷長樂衛尉"},
+  {"id": "zhaoxiao-p06", "layer": "本文", "quote": "復徵弟禮為御史中丞"},
+  {"id": "zhaoxiao-p07", "layer": "本文", "quote": "帝嘉其兄弟篤行欲寵異之詔禮十日一就衛尉府大官送供具令共相對盡歡"},
+  {"id": "zhaoxiao-p08", "layer": "本文", "quote": "孝無子拜禮兩子為郎"}
+ ],
+ "events": [
+  {"id": "zhaoxiao-e01", "person": "zhao-xiao", "kind": "行状", "office": "郎", "layer": "本文", "summary": "字は長平。父は田禾將軍。白衣で荷を担いで帰り、宿を断られても名のらず、「将軍の子はいつ来る」と問われて「もうじき」と答えて去った。", "evidence": ["zhaoxiao-p01", "zhaoxiao-p02"], "links": [{"to": "zhaoxiao-e02", "kind": "経路"}]},
+  {"id": "zhaoxiao-e02", "person": "zhao-xiao", "kind": "危難", "layer": "本文", "summary": "弟の禮が餓えた賊に捕まると、自ら縛って「禮は痩せ、孝の肥えたのに如かない」と申し出た。賊は二人を放ち、求めた米が得られず戻って烹られようとしたので、害さなかった。", "participants": [{"role": "弟", "name": "禮"}], "evidence": ["zhaoxiao-p03", "zhaoxiao-p04"], "links": [{"to": "zhaoxiao-e03", "kind": "作用"}]},
+  {"id": "zhaoxiao-e03", "person": "zhao-xiao", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["zhaoxiao-p05"]},
+  {"id": "zhaoxiao-e05", "person": "zhao-xiao", "kind": "辞退", "layer": "本文", "summary": "応じなかった。", "evidence": ["zhaoxiao-p05"], "links": [{"to": "zhaoxiao-e03", "kind": "応答"}]},
+  {"id": "zhaoxiao-e06", "person": "zhao-xiao", "kind": "任命", "office": "諫議大夫・侍中・長樂衛尉", "date_original": "永平中", "layer": "本文", "summary": "永平中、太尉府に辟され、顯宗が素行を聞いて諫議大夫に拝し、侍中、長樂衞尉に遷った。", "participants": [{"role": "用いた者", "name": "顯宗", "person": "ming-di"}], "evidence": ["zhaoxiao-p05"], "links": [{"to": "zhaoxiao-e04", "kind": "経路"}]},
+  {"id": "zhaoxiao-e04", "person": "zhao-xiao", "kind": "褒賞", "layer": "本文", "summary": "弟の禮も御史中丞に徴された。帝は十日に一度、大官の供具で兄弟を対させた。禮の喪を送り、のち衞尉のまま告を賜って帰り、子は無かった。", "participants": [{"role": "寵した帝", "name": "帝"}], "evidence": ["zhaoxiao-p06", "zhaoxiao-p07", "zhaoxiao-p08"]}
+ ],
+ "surveys": [
+  {"person": "zhao-xiao", "topic": "孝廉", "status": "記載あり", "note": "趙孝傳を、王琳・魏譚らの附まで読んだ。「舉孝廉不應」。"}
+ ]
+}
