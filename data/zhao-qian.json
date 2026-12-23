@@ -10,7 +10,7 @@
  "events": [
   {"id": "zhaoqian-e01", "person": "zhao-qian", "kind": "任命", "office": "太尉・行車騎將軍", "date_original": "初平元年", "date_reading": {"era": "初平", "year": 1, "certainty": "文脈", "reason": "前に出る「初平」の年の数えに続く。"}, "layer": "本文", "summary": "字は彦信。初平元年、黄琬に代わって太尉。遷都のとき行車騎將軍として前を治めた。", "participants": [{"role": "前任", "name": "黄琬", "person": "huang-wan"}, {"role": "時の帝", "name": "獻帝", "person": "xian-di"}], "evidence": ["zhaoqian-p01"], "links": [{"to": "zhaoqian-e02", "kind": "経路"}]},
   {"id": "zhaoqian-e02", "person": "zhao-qian", "kind": "処罰", "office": "司隸校尉", "layer": "本文", "summary": "司隷校尉として、卓に愛されて法を犯す車師王の侍子を殺した。卓は怒って都官從事を殺したが、謙を敬い憚って罪しなかった。", "participants": [{"role": "怒った者", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["zhaoqian-p02"], "links": [{"to": "zhaoqian-e03", "kind": "経路"}]},
-  {"id": "zhaoqian-e03", "person": "zhao-qian", "kind": "戦功", "office": "前將軍・司徒・尚書令", "layer": "本文", "summary": "前將軍として白波の賊を撃ち、郫侯。王允が殺されると代わって司徒となり、数月で免じられ、その年に死んだ。", "participants": [{"role": "前任", "name": "王允", "person": "wang-yun"}, {"role": "殺した者", "name": "李傕", "person": "li-jue"}], "evidence": ["zhaoqian-p03"]}
+  {"id": "zhaoqian-e03", "person": "zhao-qian", "kind": "戦功", "office": "前將軍・司徒・尚書令", "layer": "本文", "summary": "前將軍として白波の賊を撃ち、郫侯。王允が殺されると代わって司徒となり、数月で免じられ、その年に死んだ。", "participants": [{"role": "前任", "name": "王允", "person": "wang-yun"}, {"role": "ほかの人を殺した者", "name": "李傕", "person": "li-jue"}], "evidence": ["zhaoqian-p03"]}
  ],
  "relations": [
   {"id": "zhaoqian-r01", "person": "zhao-qian", "kind": "叔父", "other": "zhao-dian", "layer": "本文", "note": "典の兄の子。", "evidence": ["zhaoqian-p04"]}

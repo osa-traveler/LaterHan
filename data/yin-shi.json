@@ -10,13 +10,14 @@
   {"id": "yinshi-p06", "layer": "本文", "quote": "以識守執金吾輔導東宫"},
   {"id": "yinshi-p07", "layer": "本文", "quote": "及與賔客語未嘗及國事帝敬重之常指識以勅戒貴戚"},
   {"id": "yinshi-p08", "layer": "本文", "quote": "識所用掾史皆簡賢者如虞延傅寛薛愔等"},
-  {"id": "yinshi-p09", "layer": "本文", "quote": "顯宗即位拜為執金吾位特進永平二年卒贈以本官印綬諡曰貞侯"}
+  {"id": "yinshi-p09", "layer": "本文", "quote": "顯宗即位拜為執金吾位特進永平二年卒贈以本官印綬諡曰貞侯"},
+  {"id": "yinshi-v01", "layer": "本文", "quote": "遷侍中以母憂辭歸"}
  ],
  "events": [
   {"id": "yinshi-e01", "person": "yin-shi", "kind": "起兵", "office": "校尉", "layer": "本文", "summary": "字は次伯。長安に遊学中、劉伯升の挙兵を聞いて学を棄て、子弟・宗族・賓客千余人を率いて加わった。", "participants": [{"role": "従った相手", "name": "伯升", "person": "liu-bosheng"}, {"role": "相手", "name": "光烈皇后", "person": "yin-lihua"}], "evidence": ["yinshi-p01", "yinshi-p02"], "links": [{"to": "yinshi-e02", "kind": "経路"}]},
   {"id": "yinshi-e02", "person": "yin-shi", "kind": "戦功", "office": "偏將軍行大將軍事", "date_original": "更始元年", "layer": "本文", "summary": "偏將軍として宛・新野などを降し、更始の陰德侯。", "participants": [{"role": "封じた者", "name": "更始", "person": "gengshi-di"}], "evidence": ["yinshi-p03"], "links": [{"to": "yinshi-e03", "kind": "経路"}]},
   {"id": "yinshi-e03", "person": "yin-shi", "kind": "辞退", "office": "騎都尉・關都尉", "date_original": "建武元年", "layer": "本文", "summary": "貴人に随って光武に至った。軍功の増封に「掖庭に属を託す身が爵邑を加えられては天下に示せません」と譲り、帝は美とした。", "participants": [{"role": "相手", "name": "光武", "person": "guangwu-di"}], "evidence": ["yinshi-p04", "yinshi-p05"], "links": [{"to": "yinshi-e04", "kind": "経路"}]},
-  {"id": "yinshi-e04", "person": "yin-shi", "kind": "任命", "office": "侍中・執金吾", "layer": "本文", "summary": "執金吾として東宮を輔け、出巡には京師を守った。賓客に国事を語らず、帝は貴戚の手本に指した。虞延・傅寛・薛愔ら掾史は賢を選んだ。", "participants": [{"role": "相手", "name": "帝"}, {"role": "用いられた者", "name": "虞延", "person": "yu-yan"}], "evidence": ["yinshi-p06", "yinshi-p07", "yinshi-p08"], "links": [{"to": "yinshi-e05", "kind": "経路"}]},
+  {"id": "yinshi-e04", "person": "yin-shi", "kind": "任命", "office": "侍中・執金吾", "layer": "本文", "summary": "執金吾として東宮を輔け、出巡には京師を守った。賓客に国事を語らず、帝は貴戚の手本に指した。虞延・傅寛・薛愔ら掾史は賢を選んだ。", "participants": [{"role": "相手", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "文脈から、光武帝の時のこと。"}, {"role": "用いられた者", "name": "虞延", "person": "yu-yan"}], "evidence": ["yinshi-p06", "yinshi-p07", "yinshi-p08", "yinshi-v01"], "links": [{"to": "yinshi-e05", "kind": "経路"}]},
   {"id": "yinshi-e05", "person": "yin-shi", "kind": "死", "date_original": "永平二年", "date_reading": {"era": "永平", "year": 2, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "顯宗の執金吾・特進。永平二年に死んだ。", "participants": [{"role": "時の帝", "name": "顯宗", "person": "ming-di"}], "evidence": ["yinshi-p09"]}
  ],
  "surveys": [

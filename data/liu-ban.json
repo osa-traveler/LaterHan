@@ -13,12 +13,13 @@
   {"id": "liuban-p09", "layer": "本文", "quote": "帝悉從之"},
   {"id": "liuban-p10", "layer": "本文", "quote": "肅宗即位以為長樂少府建初二年遷宗正"},
   {"id": "liuban-p11", "layer": "本文", "quote": "收恤九族行義尤著時人稱之年六十建初三年卒"},
-  {"id": "liuban-p12", "layer": "本文", "quote": "愷字伯豫以當襲般爵"}
+  {"id": "liuban-p12", "layer": "本文", "quote": "愷字伯豫以當襲般爵"},
+  {"id": "liuban-v01", "layer": "本文", "quote": "兼屯騎校尉"}
  ],
  "events": [
   {"id": "liuban-e01", "person": "liu-ban", "kind": "境遇", "layer": "本文", "summary": "字は伯興。宣帝の子の楚王囂の後裔。数歳で父を失い、母と更始を頼り、敗れて隴から武威へ流れた。母らに止められても学をやめなかった。", "evidence": ["liuban-p01", "liuban-p02", "liuban-p03"], "links": [{"to": "liuban-e02", "kind": "経路"}]},
   {"id": "liuban-e02", "person": "liu-ban", "kind": "封爵", "date_original": "建武八年", "date_reading": {"era": "建武", "year": 9, "certainty": "文脈", "reason": "「明年」の封。"}, "layer": "本文", "summary": "建武八年に洛陽へ帰り、菑丘侯として孝王の祀りを奉じ、のち杼秋侯、居巢侯。諸侯の師と薦められ賞された。", "participants": [{"role": "封じた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["liuban-p04", "liuban-p05"], "links": [{"to": "liuban-e03", "kind": "経路"}]},
-  {"id": "liuban-e03", "person": "liu-ban", "kind": "任命", "category": "薦", "office": "行執金吾事・屯騎校尉", "date_original": "十年", "date_reading": {"era": "永平", "year": 10, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "刺史の觀恂が「口に擇言無く、行いに怨惡無し」と薦め、行執金吾事、屯騎校尉。", "participants": [{"role": "推薦者", "name": "觀恂"}, {"role": "徴した者", "name": "顯宗", "person": "ming-di"}], "evidence": ["liuban-p06"], "links": [{"to": "liuban-e04", "kind": "経路"}]},
+  {"id": "liuban-e03", "person": "liu-ban", "kind": "任命", "category": "薦", "office": "行執金吾事・屯騎校尉", "date_original": "十年", "date_reading": {"era": "永平", "year": 10, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "刺史の觀恂が「口に擇言無く、行いに怨惡無し」と薦め、行執金吾事、屯騎校尉。", "participants": [{"role": "推薦者", "name": "觀恂"}, {"role": "徴した者", "name": "顯宗", "person": "ming-di"}], "evidence": ["liuban-p06", "liuban-v01"], "links": [{"to": "liuban-e04", "kind": "経路"}]},
   {"id": "liuban-e04", "person": "liu-ban", "kind": "進言", "layer": "本文", "summary": "常平倉は豪右の姦となり小民に平が及ばないと反対して止めさせた。漁を禁じず、墾田を多く見せる吏の偽りを罰せよと上言し、從われた。", "participants": [{"role": "納れた者", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liuban-p07", "liuban-p08", "liuban-p09"], "links": [{"to": "liuban-e05", "kind": "経路"}]},
   {"id": "liuban-e05", "person": "liu-ban", "kind": "死", "office": "長樂少府・宗正", "date_original": "建初三年", "date_reading": {"era": "建初", "year": 3, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "肅宗の長樂少府、宗正。九族を収め恤れみ、建初三年、六十で死んだ。", "participants": [{"role": "命じた者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["liuban-p10", "liuban-p11"]}
  ],

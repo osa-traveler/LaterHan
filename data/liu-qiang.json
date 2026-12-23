@@ -13,7 +13,7 @@
  ],
  "events": [
   {"id": "liuqiang-e01", "person": "liu-qiang", "kind": "辞退", "date_original": "十九年", "date_reading": {"era": "建武", "year": 19, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "建武二年に太子。母の郭后が廃されると慼慼として安んじず、左右と諸王を通じて数年、藩に備わりたいと願い、十九年に東海王となった。", "participants": [{"role": "相手", "name": "光武", "person": "guangwu-di"}, {"role": "相手", "name": "郭后", "person": "guo-huanghou"}], "evidence": ["liuqiang-p01"]},
-  {"id": "liuqiang-e02", "person": "liu-qiang", "kind": "褒賞", "layer": "本文", "summary": "過ちで廃されたのではないとして、魯郡を合わせ二十九県、虎賁・旄頭など天子に準じる待遇を受けた。東海を返したいと数々上書し、許されなかった。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["liuqiang-p02"], "links": [{"to": "liuqiang-e01", "kind": "応答"}, {"to": "liuqiang-e03", "kind": "経路"}]},
+  {"id": "liuqiang-e02", "person": "liu-qiang", "kind": "褒賞", "layer": "本文", "summary": "過ちで廃されたのではないとして、魯郡を合わせ二十九県、虎賁・旄頭など天子に準じる待遇を受けた。東海を返したいと数々上書し、許されなかった。", "participants": [{"role": "相手", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "文脈から、光武帝の時のこと。"}], "evidence": ["liuqiang-p02"], "links": [{"to": "liuqiang-e01", "kind": "応答"}, {"to": "liuqiang-e03", "kind": "経路"}]},
   {"id": "liuqiang-e03", "person": "liu-qiang", "kind": "死", "date_original": "永平元年", "date_reading": {"era": "永平", "year": 1, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "永平元年、三人の娘を小国の侯とした恩を謝し、「天下は大憂に遭ったばかり、太后を供養して」と上疏して三十四で死んだ。顯宗は太后と津門亭に出て慟哭した。", "evidence": ["liuqiang-p03", "liuqiang-p04", "liuqiang-p05"]},
   {"id": "liuqiang-e04", "person": "liu-qiang", "kind": "葬送", "layer": "本文", "summary": "殊礼を贈ったが、謙儉の意に違わぬよう、送る物は約し、茅車と瓦器にさせた。「卓爾として独り行う志」。", "evidence": ["liuqiang-p06", "liuqiang-p07"], "links": [{"to": "liuqiang-e03", "kind": "応答"}]}
  ],

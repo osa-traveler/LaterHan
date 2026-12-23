@@ -9,7 +9,8 @@
   {"id": "jiantan-p05", "layer": "本文", "quote": "時萬脩病卒鐔獨孤絶南拒鄧奉北當董訢一年間道路隔塞糧饋不至鐔食蔬菜與士卒共勞苦每急輒先當矢石身被三創以此能全其衆"}
  ],
  "events": [
-  {"id": "jiantan-e01", "person": "jian-tan", "kind": "推薦", "category": "薦", "office": "主簿・偏將軍", "layer": "本文", "count_status": "1件", "summary": "字は子伋、潁川襄城の人。郡縣の吏。薦められて光武に会い、吏の能で主簿となった。", "participants": [{"role": "用いた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["jiantan-p01"], "links": [{"to": "jiantan-e02", "kind": "経路"}]},
+  {"id": "jiantan-e01", "person": "jian-tan", "kind": "推薦", "category": "薦", "layer": "本文", "count_status": "1件", "summary": "字は子伋、潁川襄城の人。郡縣の吏。薦められて光武に会い、吏の能で主簿となった。", "participants": [{"role": "用いた者", "name": "世祖", "person": "guangwu-di"}], "evidence": ["jiantan-p01"], "links": [{"to": "jiantan-w01", "kind": "経路"}]},
+  {"id": "jiantan-w01", "person": "jian-tan", "kind": "任命", "office": "主簿・偏將軍", "layer": "本文", "summary": "主簿、偏將軍となった。", "evidence": ["jiantan-p01"], "links": [{"to": "jiantan-e02", "kind": "経路"}]},
   {"id": "jiantan-e02", "person": "jian-tan", "kind": "戦功", "office": "揚化將軍", "layer": "本文", "summary": "洛陽の東城を守る朱鮪の別将と内通し、朝に門を開かせて朱祐と入り、武庫の下で大いに戦った。鮪はこれで降った。", "participants": [{"role": "敗れた者", "name": "朱鮪", "person": "zhu-wei"}, {"role": "共同者", "name": "朱祐", "person": "zhu-you"}], "evidence": ["jiantan-p02", "jiantan-p03"], "links": [{"to": "jiantan-e03", "kind": "経路"}]},
   {"id": "jiantan-e03", "person": "jian-tan", "kind": "戦功", "date_original": "建武二年", "layer": "本文", "summary": "夜に城壁を登って宛を抜いた。萬脩が病死し、董訢と鄧奉に挟まれて糧の届かない一年、野菜を食べて士卒と労苦を共にし、三創を受けて衆を全うした。", "participants": [{"role": "敵", "name": "鄧奉", "person": "deng-feng-xy"}, {"role": "敵", "name": "董訢"}], "evidence": ["jiantan-p04", "jiantan-p05"]}
  ],

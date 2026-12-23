@@ -14,7 +14,8 @@
   {"id": "caimaohn-p10", "layer": "本文", "quote": "旬月而茂徴焉乃辟賀為掾"}
  ],
  "events": [
-  {"id": "caimaohn-e01", "person": "cai-mao-hn", "kind": "推薦", "category": "博士", "office": "議郎・侍中", "layer": "本文", "count_status": "1件", "summary": "字は子禮。儒学で顕れ、博士に試みられて災異の対策が高等となり、議郎、侍中。王莽が居攝すると病と言って退いた。", "evidence": ["caimaohn-p01"], "links": [{"to": "caimaohn-e02", "kind": "経路"}]},
+  {"id": "caimaohn-e01", "person": "cai-mao-hn", "kind": "徴召", "category": "博士", "layer": "本文", "summary": "字は子禮。儒学で顕れ、博士に試みられて災異の対策が高等となり、議郎、侍中。王莽が居攝すると病と言って退いた。", "evidence": ["caimaohn-p01"], "links": [{"to": "caimaohn-w01", "kind": "経路"}]},
+  {"id": "caimaohn-w01", "person": "cai-mao-hn", "kind": "任命", "office": "議郎・侍中", "layer": "本文", "summary": "議郎、侍中となった。", "evidence": ["caimaohn-p01"], "links": [{"to": "caimaohn-e02", "kind": "経路"}]},
   {"id": "caimaohn-e02", "person": "cai-mao-hn", "kind": "亡命", "layer": "本文", "summary": "乱を避けて親しい竇融を頼り、張掖太守を断って、餉りも口の数だけを受けた。融とともに徴された。", "participants": [{"role": "友", "name": "竇融", "person": "dou-rong"}], "evidence": ["caimaohn-p02"], "links": [{"to": "caimaohn-e03", "kind": "経路"}]},
   {"id": "caimaohn-e03", "person": "cai-mao-hn", "kind": "上書", "office": "廣漢太守", "layer": "本文", "summary": "廣漢太守として隂氏の賓客を糾した。湖陽公主の奴を裁いた董宣が赦されたのを喜び、外戚の賓客の放縦を有司に調べさせよと上書し、納れられた。", "participants": [{"role": "対象", "name": "宣", "person": "dong-xuan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "納れた者", "name": "光武", "person": "guangwu-di"}], "evidence": ["caimaohn-p03", "caimaohn-p04", "caimaohn-p05", "caimaohn-p06"], "links": [{"to": "caimaohn-e04", "kind": "経路"}]},
   {"id": "caimaohn-e04", "person": "cai-mao-hn", "kind": "任命", "office": "司徒", "date_original": "建武二十年", "date_reading": {"era": "建武", "year": 20, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "建武二十年、戴渉に代わって司徒。清儉で怠らず、二十三年に七十二で死んだ。", "participants": [{"role": "前任", "name": "戴渉", "person": "dai-she"}], "evidence": ["caimaohn-p07"]},

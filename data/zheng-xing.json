@@ -19,7 +19,8 @@
   {"id": "zhengxing-p15", "layer": "本文", "quote": "坐左轉蓮勺令"},
   {"id": "zhengxing-p16", "layer": "本文", "quote": "客授閿鄉三公連辟不肯應卒于家"},
   {"id": "zhengxing-p17", "layer": "本文", "quote": "自杜林桓譚衛宏之屬莫不斟酌焉世言左氏者多祖興而賈逵自傳其父業故有鄭賈之學"},
-  {"id": "zhengxing-p18", "layer": "本文", "quote": "子衆衆字仲師"}
+  {"id": "zhengxing-p18", "layer": "本文", "quote": "子衆衆字仲師"},
+  {"id": "zhengxing-v01", "layer": "本文", "quote": "使監征南積弩營於津鄉"}
  ],
  "events": [
   {"id": "zhengxing-e01", "person": "zheng-xing", "kind": "学業", "layer": "本文", "summary": "字は少贛。公羊を学び、のち左氏を善くした。劉歆に大義を講じ、条例章句を撰んだ。", "participants": [{"role": "師", "name": "劉歆", "person": "liu-xin"}], "evidence": ["zhengxing-p01", "zhengxing-p02"], "links": [{"to": "zhengxing-e02", "kind": "経路"}]},
@@ -28,7 +29,7 @@
   {"id": "zhengxing-e04", "person": "zheng-xing", "kind": "帰郷", "date_original": "建武六年", "date_reading": {"era": "建武", "year": 6, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "父母の葬を理由に去ろうとし、「親を餌にするのは無礼の甚だしい」と言って、囂に妻子とともに東へ帰らせた。", "participants": [{"role": "救済者", "name": "囂", "person": "wei-xiao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhengxing-p07", "zhengxing-p08"], "links": [{"to": "zhengxing-e05", "kind": "経路"}]},
   {"id": "zhengxing-e05", "person": "zheng-xing", "kind": "推薦", "category": "薦", "office": "太中大夫", "layer": "本文", "count_status": "1件", "summary": "杜林に薦められ太中大夫。日食に、公卿の挙げる郭伋を大司空にせず功臣を用いる噂を戒め、柔らかな政を求めた。", "participants": [{"role": "推薦者", "name": "杜林", "person": "du-lin"}, {"role": "相手", "name": "郭伋", "person": "guo-ji"}], "evidence": ["zhengxing-p09", "zhengxing-p10", "zhengxing-p11"], "links": [{"to": "zhengxing-e06", "kind": "経路"}]},
   {"id": "zhengxing-e06", "person": "zheng-xing", "kind": "問答", "layer": "本文", "summary": "郊祀を讖で決めようとする帝に「臣は讖を為しません」と答え、怒られると「書に学ばぬところがあるだけで非るのではない」と言って解けた。それで任用されなかった。", "participants": [{"role": "怒った帝", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhengxing-p12", "zhengxing-p13"], "links": [{"to": "zhengxing-e07", "kind": "経路"}]},
-  {"id": "zhengxing-e07", "person": "zheng-xing", "kind": "任命", "office": "監征南積弩營・蓮勺令", "layer": "本文", "summary": "岑彭の営を領して公孫述を撃ち、成都に屯した。奴婢を買ったとして蓮勺令に左転され、免じられて再び仕えなかった。", "participants": [{"role": "共同者", "name": "吴漢", "person": "wu-han"}, {"role": "前任", "name": "岑彭", "person": "cen-peng"}, {"role": "敗れた者", "name": "公孫述", "person": "gongsun-shu"}], "evidence": ["zhengxing-p14", "zhengxing-p15", "zhengxing-p16"]},
+  {"id": "zhengxing-e07", "person": "zheng-xing", "kind": "任命", "office": "監征南積弩營・蓮勺令", "layer": "本文", "summary": "岑彭の営を領して公孫述を撃ち、成都に屯した。奴婢を買ったとして蓮勺令に左転され、免じられて再び仕えなかった。", "participants": [{"role": "共同者", "name": "吴漢", "person": "wu-han"}, {"role": "前任", "name": "岑彭", "person": "cen-peng"}, {"role": "敗れた者", "name": "公孫述", "person": "gongsun-shu"}], "evidence": ["zhengxing-p14", "zhengxing-p15", "zhengxing-p16", "zhengxing-v01"]},
   {"id": "zhengxing-e08", "person": "zheng-xing", "kind": "評価", "layer": "本文", "summary": "杜林・桓譚・衞宏も興に斟酌した。世の左氏は興を祖とし、賈逵は父の業を伝えて「鄭賈の学」があった。", "participants": [{"role": "相手", "name": "杜林", "person": "du-lin"}, {"role": "相手", "name": "桓譚", "person": "huan-tan"}, {"role": "相手", "name": "衛宏", "person": "wei-hong"}, {"role": "相手", "name": "賈逵", "person": "jia-kui"}], "evidence": ["zhengxing-p17"], "links": [{"to": "zhengxing-e01", "kind": "応答"}]}
  ],
  "relations": [

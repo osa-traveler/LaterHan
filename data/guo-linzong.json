@@ -38,7 +38,7 @@
   {"id": "glz-e03", "person": "guo-linzong", "kind": "発見", "layer": "本文", "summary": "洛陽に遊んで河南尹の李膺に会い、膺は大いに奇として友とした。名は京師に震った。", "participants": [{"role": "発見者", "name": "李膺", "person": "li-ying"}], "evidence": ["glz-p03"], "links": [{"to": "glz-e04", "kind": "経路"}]},
   {"id": "glz-e04", "person": "guo-linzong", "kind": "逸話", "layer": "本文", "summary": "郷里に帰るとき、衣冠の諸儒が河のほとりまで見送り、車は数千両。林宗は李膺とだけ舟を同じくして渡り、人びとは神仙のように眺めた。", "participants": [{"role": "友", "name": "李膺", "person": "li-ying"}], "evidence": ["glz-p04"]},
   {"id": "glz-e05", "person": "guo-linzong", "kind": "辟召", "layer": "本文", "count_status": "1件", "summary": "司徒の黄瓊が辟した。", "participants": [{"role": "辟した者", "name": "黃瓊", "person": "huang-qiong"}], "evidence": ["glz-p05"]},
-  {"id": "glz-e06", "person": "guo-linzong", "kind": "推薦", "category": "有道", "layer": "本文", "count_status": "1件", "summary": "太常の趙典が有道に挙げた。", "participants": [{"role": "推薦者", "name": "趙典"}], "evidence": ["glz-p05"]},
+  {"id": "glz-e06", "person": "guo-linzong", "kind": "推薦", "category": "有道", "layer": "本文", "count_status": "1件", "summary": "太常の趙典が有道に挙げた。", "participants": [{"role": "推薦者", "name": "趙典", "person": "zhao-dian"}], "evidence": ["glz-p05"]},
   {"id": "glz-e07", "person": "guo-linzong", "kind": "辞退", "layer": "本文", "summary": "「夜は乾象を観、昼は人事を察する。天の廃するところは支えられない」と、どちらにも応じなかった。", "evidence": ["glz-p06"], "links": [{"to": "glz-e05", "kind": "応答"}, {"to": "glz-e06", "kind": "応答"}]},
   {"id": "glz-e08", "person": "guo-linzong", "kind": "容貌", "layer": "本文", "summary": "身の丈八尺、容貌は魁偉、襃衣博帯で郡国を周遊した。", "evidence": ["glz-p07"]},
   {"id": "glz-e09", "person": "guo-linzong", "kind": "逸話", "layer": "本文", "summary": "陳・梁の間で雨に遇い、巾の一角が折れた。人びとはわざと巾の一角を折り、「林宗巾」と呼んだ。", "evidence": ["glz-p08"]},
@@ -51,7 +51,7 @@
   {"id": "glz-e16", "person": "guo-linzong", "kind": "発見", "layer": "本文", "summary": "雨宿りの樹の下で独り正しく坐る農夫の茅容を見て宿を請うた。容は鶏を母に供え、自分と客は草蔬だった。林宗は起って拝し、学を勧めた。", "participants": [{"role": "ほめられた者", "name": "容", "person": "mao-rong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["glz-p17", "glz-p18"]},
   {"id": "glz-e17", "person": "guo-linzong", "kind": "発見", "layer": "本文", "summary": "甑を落として割り、顧みずに去る孟敏に理由を問うと、「もう割れた。見て何の益がある」と答えた。学を勧め、十年で名を知られた。", "participants": [{"role": "ほめられた者", "name": "孟敏", "person": "meng-min"}], "evidence": ["glz-p19", "glz-p20"]},
   {"id": "glz-e18", "person": "guo-linzong", "kind": "逸話", "layer": "本文", "summary": "法を犯して学を追われた左原を、路に酒肴を設けて慰めた。悪人を絶たないと譏られ、「不仁を疾むこと甚だしければ乱れる」と言った。原は諸生に報復しようとしたが、林宗が学にいる日で、恥じて止めた。", "participants": [{"role": "相手", "name": "左原", "person": "zuo-yuan"}], "evidence": ["glz-p21", "glz-p22", "glz-p23"]},
-  {"id": "glz-e19", "person": "guo-linzong", "kind": "人物評", "layer": "本文", "summary": "才に満ちた黄允には、「守道が篤くなければ失う」と告げた。允は袁隗の従女を娶ろうと妻を出し、妻は別れの席で隠れた悪事十五を数えて去った。允は世に廃された。", "participants": [{"role": "評された者", "name": "允"}], "evidence": ["glz-p24", "glz-p25"]},
+  {"id": "glz-e19", "person": "guo-linzong", "kind": "人物評", "layer": "本文", "summary": "才に満ちた黄允には、「守道が篤くなければ失う」と告げた。允は袁隗の従女を娶ろうと妻を出し、妻は別れの席で隠れた悪事十五を数えて去った。允は世に廃された。", "participants": [{"role": "評された者", "name": "允", "person": "huang-yun"}], "evidence": ["glz-p24", "glz-p25"]},
   {"id": "glz-e20", "person": "guo-linzong", "kind": "評価", "layer": "本文", "summary": "范曄の論：林宗は雅俗を見誤らなかった。言葉を遜り行いを危くし、時の晦さのなかで士を導き、墨子・孟子の徒も及ばない。", "evidence": ["glz-p26", "glz-p27"]}
  ],
  "notes": [

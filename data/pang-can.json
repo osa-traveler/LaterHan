@@ -28,7 +28,8 @@
   {"id": "pcn-p24", "layer": "本文", "quote": "後參夫人疾前妻子投於井而殺之參素與洛陽令祝良不平良聞之率吏卒入太尉府案實其事乃上參罪遂因灾異䇿免"},
   {"id": "pcn-p25", "layer": "本文", "quote": "陽嘉四年復以參為太尉永和元年以乆病罷卒於家"},
   {"id": "pcn-p26", "layer": "本文", "quote": "比年羌冦特困隴右供徭賦役為損日滋官負人責數十億萬"},
-  {"id": "pcn-p27", "layer": "本文", "quote": "今宜徙邉郡不能自存者入居諸陵田戍故縣孤城絶郡以權徙之"}
+  {"id": "pcn-p27", "layer": "本文", "quote": "今宜徙邉郡不能自存者入居諸陵田戍故縣孤城絶郡以權徙之"},
+  {"id": "pcn-v01", "layer": "本文", "quote": "拜參為漢陽太守"}
  ],
  "events": [
   {"id": "pcn-e01", "person": "pang-can", "kind": "出自", "layer": "本文", "summary": "字は仲達、河南緱氏の人。", "evidence": ["pcn-p01"]},
@@ -37,7 +38,7 @@
   {"id": "pcn-e04", "person": "pang-can", "kind": "上書", "date_original": "永初元年", "layer": "本文", "summary": "徒の中から子の俊に、「万里に糧を運んで羌に就くより、兵を養って疲れを待つべき。鄧騭は兵を収め、涼州の士民を三輔に移せ」と上書させた。", "participants": [{"role": "子", "name": "俊"}, {"role": "評された者", "name": "騭", "person": "deng-zhi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["pcn-p04", "pcn-p05"]},
   {"id": "pcn-e05", "person": "pang-can", "kind": "救済", "office": "謁者", "layer": "本文", "summary": "御史中丞の樊準が「鷙鳥百羽も一羽の鶚に如かず」と薦め、鄧太后が徒中から謁者に抜き、三輔の諸軍を督させた。", "participants": [{"role": "推薦者", "name": "樊凖", "person": "fan-zhun"}, {"role": "抜擢した者", "name": "鄧太后", "person": "deng-taihou"}], "evidence": ["pcn-p06", "pcn-p07"], "links": [{"to": "pcn-e04", "kind": "応答"}]},
   {"id": "pcn-e06", "person": "pang-can", "kind": "奏記", "date_original": "四年", "date_reading": {"era": "永初", "year": 4, "certainty": "文脈", "reason": "「永初元年」に続く「四年」。"}, "layer": "本文", "summary": "鄧騭に、西域を棄て、辺郡で自存できない者を三輔に入れよと説いた。騭らは従おうとしたが、異論が多く止んだ。", "note": "涼州を縮める議。虞詡がこれに反対した（虞詡伝）。", "participants": [{"role": "説かれた者", "name": "鄧騭", "person": "deng-zhi"}], "evidence": ["pcn-p08", "pcn-p09", "pcn-p10"]},
-  {"id": "pcn-e07", "person": "pang-can", "kind": "任命", "office": "漢陽太守", "layer": "本文", "summary": "漢陽太守となり、隠者の任棠を訪ねた。棠は語らず、大きな薤の一株と水の一盂を屏の前に置き、孫を抱いて戸の下に伏せた。參は「水は清くあれ、大本の薤を抜くのは強宗を撃て、幼子を抱いて戸に当たるのは門を開いて孤を恤めということ」と悟り、そのとおりに治めて民の心を得た。", "participants": [{"role": "訪ねられた者", "name": "任棠", "person": "ren-tang"}], "evidence": ["pcn-p11", "pcn-p12", "pcn-p13"]},
+  {"id": "pcn-e07", "person": "pang-can", "kind": "任命", "office": "漢陽太守", "layer": "本文", "summary": "漢陽太守となり、隠者の任棠を訪ねた。棠は語らず、大きな薤の一株と水の一盂を屏の前に置き、孫を抱いて戸の下に伏せた。參は「水は清くあれ、大本の薤を抜くのは強宗を撃て、幼子を抱いて戸に当たるのは門を開いて孤を恤めということ」と悟り、そのとおりに治めて民の心を得た。", "participants": [{"role": "訪ねられた者", "name": "任棠", "person": "ren-tang"}], "evidence": ["pcn-p11", "pcn-p12", "pcn-p13", "pcn-v01"]},
   {"id": "pcn-e08", "person": "pang-can", "kind": "任命", "office": "䕶羌校尉", "date_original": "元初元年", "layer": "本文", "summary": "護羌校尉に遷り、叛羌は恩信に懐いた。令居に戻り、河西の路を通じた。", "evidence": ["pcn-p14"]},
   {"id": "pcn-e09", "person": "pang-can", "kind": "敗北", "layer": "本文", "summary": "北地の羌を撃つ期に、道で敗れて遅れ、病と言って兵を引いた。詐りの罪で獄に下った。", "evidence": ["pcn-p15"]},
   {"id": "pcn-e10", "person": "pang-can", "kind": "救済", "layer": "本文", "summary": "校書郎中の馬融が、荀林父・孟明の例を引いて、參と梁慬の赦しを上書し、赦された。", "participants": [{"role": "救済者", "name": "馬融", "person": "ma-rong"}, {"role": "ともに弾劾された者", "name": "慬", "person": "liang-qin", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["pcn-p16", "pcn-p17", "pcn-p18"], "links": [{"to": "pcn-e09", "kind": "応答"}]},

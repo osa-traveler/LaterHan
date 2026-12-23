@@ -47,14 +47,15 @@
   {"id": "cyo-p42", "layer": "本文", "quote": "意氣之感士所不能忘也"},
   {"id": "cyo-p43", "layer": "本文", "quote": "執政乃追怨子長謗書流後放此為戮"},
   {"id": "cyo-p44", "layer": "本文", "quote": "以為三互之禁禁之薄者"},
-  {"id": "cyo-p45", "layer": "本文", "quote": "而諸生競利作者鼎沸"}
+  {"id": "cyo-p45", "layer": "本文", "quote": "而諸生競利作者鼎沸"},
+  {"id": "cyo-v01", "layer": "本文", "quote": "出補河平長"}
  ],
  "events": [
   {"id": "cyo-e01", "person": "cai-yong", "kind": "出自", "layer": "本文", "summary": "字は伯喈、陳留圉の人。六世の祖の勲は、王莽に仕えず深山に逃げた。", "evidence": ["cyo-p01"]},
   {"id": "cyo-e02", "person": "cai-yong", "kind": "行状", "layer": "本文", "summary": "母の病に三年、襟帯を解かず、十旬も寝なかった。母が死ぬと冢の傍に廬し、叔父や從弟と三世、財を分けなかった。", "evidence": ["cyo-p02", "cyo-p03"]},
   {"id": "cyo-e03", "person": "cai-yong", "kind": "学業", "layer": "本文", "summary": "胡廣に師事し、辞章・数術・天文を好み、音律に妙だった。", "participants": [{"role": "師", "name": "胡廣", "person": "hu-guang"}], "evidence": ["cyo-p04"]},
   {"id": "cyo-e04", "person": "cai-yong", "kind": "謝絶", "layer": "本文", "summary": "桓帝の時、五侯が琴を聞いて召し、郡に急かされて偃師まで行き、病と称して帰った。「釋誨」を作って自ら戒めた。", "participants": [{"role": "時の帝", "name": "桓帝", "person": "huan-di"}], "evidence": ["cyo-p05", "cyo-p06", "cyo-p07"]},
-  {"id": "cyo-e05", "person": "cai-yong", "kind": "辟召", "office": "河平長・郎中・議郎", "date_original": "建寧三年", "layer": "本文", "count_status": "1件", "summary": "橋𤣥の府に辟され、河平長、郎中として東觀で書を校し、議郎に遷った。", "participants": [{"role": "辟した者", "name": "橋𤣥", "person": "qiao-xuan"}], "evidence": ["cyo-p08", "cyo-p09"]},
+  {"id": "cyo-e05", "person": "cai-yong", "kind": "辟召", "office": "河平長・郎中・議郎", "date_original": "建寧三年", "layer": "本文", "count_status": "1件", "summary": "橋𤣥の府に辟され、河平長、郎中として東觀で書を校し、議郎に遷った。", "participants": [{"role": "辟した者", "name": "橋𤣥", "person": "qiao-xuan"}], "evidence": ["cyo-p08", "cyo-p09", "cyo-v01"]},
   {"id": "cyo-e06", "person": "cai-yong", "kind": "事績", "layer": "本文", "summary": "六経の文字を正すことを奏し、自ら碑に書いて、太學の門の外に立てた。見て写す者の車が日に千余両、街を塞いだ。", "participants": [{"role": "時の帝", "name": "靈帝", "person": "ling-di"}], "evidence": ["cyo-p10", "cyo-p11"]},
   {"id": "cyo-e07", "person": "cai-yong", "kind": "上疏", "layer": "本文", "summary": "三互の法で幽州と冀州の刺史が久しく欠けるのを、禁を除いて器用の人を選ぶよう説いたが、省みられなかった。", "evidence": ["cyo-p12", "cyo-p13"]},
   {"id": "cyo-e08", "person": "cai-yong", "kind": "上書", "layer": "本文", "summary": "封事で七事を述べ、孝廉と賢良のほかに書画辞賦で人を取るのを「小才」とし、宣陵の孝子を郎とするのを「虚偽」とした。孝子は丞尉に改められた。", "evidence": ["cyo-p14", "cyo-p15", "cyo-p16"]},

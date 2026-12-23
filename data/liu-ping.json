@@ -13,15 +13,18 @@
   {"id": "liuping-p09", "layer": "本文", "quote": "後舉孝㢘拜濟隂郡丞太守劉育甚重之任以郡職上書薦平"},
   {"id": "liuping-p10", "layer": "本文", "quote": "獄無繫囚人自以得所"},
   {"id": "liuping-p11", "layer": "本文", "quote": "尚書僕射鍾離意上書薦平及琅邪王望東萊王扶"},
-  {"id": "liuping-p12", "layer": "本文", "quote": "永平三年拜宗正數薦達名士承宮郇恁等在位八年以老病上疏乞骸骨卒於家"}
+  {"id": "liuping-p12", "layer": "本文", "quote": "永平三年拜宗正數薦達名士承宮郇恁等在位八年以老病上疏乞骸骨卒於家"},
+  {"id": "liuping-v01", "layer": "本文", "quote": "服闋拜全椒長"},
+  {"id": "liuping-v02", "layer": "本文", "quote": "至皆拜議郎"},
+  {"id": "liuping-v03", "layer": "本文", "quote": "平再遷侍中"}
  ],
  "events": [
   {"id": "liuping-e01", "person": "liu-ping", "kind": "行状", "office": "菑丘長", "layer": "本文", "summary": "字は公子、もとの名は曠。弟の仲が殺され、母と逃げるとき一歳の姪を抱いて我が子を棄てた。「力は二人を活かせない。仲の類を絶てない」。", "evidence": ["liuping-p01", "liuping-p02"], "links": [{"to": "liuping-e02", "kind": "経路"}]},
   {"id": "liuping-e02", "person": "liu-ping", "kind": "危難", "layer": "本文", "summary": "食を求めて賊に烹られかけ、「母に食べさせたら戻る」と泣いて放された。約束どおり戻ると、賊は「烈士だ。食うに忍びない」と去らせた。", "evidence": ["liuping-p03", "liuping-p04", "liuping-p05"], "links": [{"to": "liuping-e03", "kind": "経路"}]},
   {"id": "liuping-e03", "person": "liu-ping", "kind": "救済", "office": "郡吏", "layer": "本文", "summary": "龐萌の反で郡守の孫萌の上に身を伏せて十の創を受け、「身を府君に代えたい」と泣いた。渇く萌に自分の血を飲ませ、死ぬと喪を送った。", "participants": [{"role": "相手", "name": "孫萌"}, {"role": "攻めた者", "name": "萌", "person": "pang-meng", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["liuping-p06", "liuping-p07", "liuping-p08"], "links": [{"to": "liuping-e04", "kind": "作用"}]},
   {"id": "liuping-e04", "person": "liu-ping", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "のち孝廉に挙げられた。", "evidence": ["liuping-p09"], "links": [{"to": "liuping-e06", "kind": "経路"}]},
-  {"id": "liuping-e06", "person": "liu-ping", "kind": "任命", "office": "濟隂郡丞・全椒長", "layer": "本文", "summary": "濟隂郡丞に拝された。太守の劉育が重んじて郡の職を任せ、上書して薦めた。全椒長として恩惠があり、獄に囚は無かった。", "participants": [{"role": "推薦者", "name": "劉育"}], "evidence": ["liuping-p09", "liuping-p10"], "links": [{"to": "liuping-e05", "kind": "経路"}]},
-  {"id": "liuping-e05", "person": "liu-ping", "kind": "推薦", "category": "薦", "office": "議郎・侍中・宗正", "date_original": "永平三年", "date_reading": {"era": "永平", "year": 3, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "count_status": "1件", "summary": "鍾離意が王望・王扶とともに薦め、議郎、侍中、宗正。承宫と郇恁らを薦めた。", "participants": [{"role": "推薦者", "name": "鍾離意", "person": "zhongli-yi"}, {"role": "相手", "name": "王望", "person": "wang-wang-cq"}, {"role": "相手", "name": "王扶", "person": "wang-fu-ziyuan"}, {"role": "相手", "name": "承宮", "person": "cheng-gong"}], "evidence": ["liuping-p11", "liuping-p12"]}
+  {"id": "liuping-e06", "person": "liu-ping", "kind": "任命", "office": "濟隂郡丞・全椒長", "layer": "本文", "summary": "濟隂郡丞に拝された。太守の劉育が重んじて郡の職を任せ、上書して薦めた。全椒長として恩惠があり、獄に囚は無かった。", "participants": [{"role": "推薦者", "name": "劉育"}], "evidence": ["liuping-p09", "liuping-p10", "liuping-v01"], "links": [{"to": "liuping-e05", "kind": "経路"}]},
+  {"id": "liuping-e05", "person": "liu-ping", "kind": "推薦", "category": "薦", "office": "議郎・侍中・宗正", "date_original": "永平三年", "date_reading": {"era": "永平", "year": 3, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "count_status": "1件", "summary": "鍾離意が王望・王扶とともに薦め、議郎、侍中、宗正。承宫と郇恁らを薦めた。", "participants": [{"role": "推薦者", "name": "鍾離意", "person": "zhongli-yi"}, {"role": "相手", "name": "王望", "person": "wang-wang-cq"}, {"role": "相手", "name": "王扶", "person": "wang-fu-ziyuan"}, {"role": "相手", "name": "承宮", "person": "cheng-gong"}], "evidence": ["liuping-p11", "liuping-p12", "liuping-v02", "liuping-v03"]}
  ],
  "surveys": [
   {"person": "liu-ping", "topic": "孝廉", "status": "記載あり", "note": "劉平傳を、王扶まで読んだ。「後舉孝㢘拜濟隂郡丞」。"}

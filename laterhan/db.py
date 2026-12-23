@@ -13,6 +13,7 @@ import urllib.parse
 from pathlib import Path
 from typing import Dict, List, Optional
 
+from .offices import Catalog
 from .wikitext import Volume, build_volume
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -20,7 +21,8 @@ DEFAULT_DB = ROOT / "build" / "laterhan.sqlite"
 SOURCES_DIR = ROOT / "sources"
 DATA_DIR = ROOT / "data"
 SCHEMA = Path(__file__).resolve().parent / "schema.sql"
-SOURCE_ID = "wikisource-skqs"
+# 底本。sources/ の下の置き場の名。巻の番号は、底本をまたいで重ならない（三國志は「魏1」のように書く）
+SOURCE_IDS = ("wikisource-skqs", "wikisource-skqs-sgz")
 REVIEW_RANK = {"機械抽出": 0, "AI入力": 1, "人手確認済": 2}
 
 
@@ -53,19 +55,23 @@ def init_db(path: Path, force: bool = False) -> None:
 
 def load_volumes(sources_dir: Path = SOURCES_DIR) -> Dict[str, Volume]:
     """sources/ のウィキテキストから、巻ごとの本文と注を組み立てる。"""
-    base = Path(sources_dir) / SOURCE_ID
-    manifest = json.loads((base / "manifest.json").read_text(encoding="utf-8"))
-    volumes = {}
-    for juan, v in manifest["volumes"].items():
-        pages = []
-        for n in range(v["first_page"], v["last_page"] + 1):
-            title = "Page:%s/%d" % (v["djvu"], n)
-            info = manifest["pages"][title]
-            text = (base / info["file"]).read_text(encoding="utf-8")
-            if hashlib.sha256(text.encode("utf-8")).hexdigest() != info["sha256"]:
-                raise DataError("取ってきたあとに変わっている: %s" % info["file"])
-            pages.append((title, text))
-        volumes[juan] = build_volume(pages, v["from_leaf"], v["to_leaf"])
+    volumes: Dict[str, Volume] = {}
+    for source_id in SOURCE_IDS:
+        base = Path(sources_dir) / source_id
+        manifest = json.loads((base / "manifest.json").read_text(encoding="utf-8"))
+        for juan, v in manifest["volumes"].items():
+            if juan in volumes:
+                raise DataError("巻の番号が、二つの底本で重なる: %s" % juan)
+            pages = []
+            for n in range(v["first_page"], v["last_page"] + 1):
+                title = "Page:%s/%d" % (v["djvu"], n)
+                info = manifest["pages"][title]
+                text = (base / info["file"]).read_text(encoding="utf-8")
+                if hashlib.sha256(text.encode("utf-8")).hexdigest() != info["sha256"]:
+                    raise DataError("取ってきたあとに変わっている: %s" % info["file"])
+                pages.append((title, text))
+            volumes[juan] = build_volume(pages, v["from_leaf"], v["to_leaf"])
+            volumes[juan].source_id = source_id
     return volumes
 
 
@@ -130,24 +136,21 @@ def _upsert(con, table: str, row: dict) -> None:
 
 
 def load_sources(con, sources_dir: Path = SOURCES_DIR) -> None:
-    base = Path(sources_dir) / SOURCE_ID
-    info = json.loads((base / "source.json").read_text(encoding="utf-8"))
-    _upsert(con, "sources", dict(info, id=SOURCE_ID))
-    manifest = json.loads((base / "manifest.json").read_text(encoding="utf-8"))
-    for title, p in manifest["pages"].items():
-        _upsert(
-            con,
-            "source_pages",
-            {
+    for source_id in SOURCE_IDS:
+        base = Path(sources_dir) / source_id
+        info = json.loads((base / "source.json").read_text(encoding="utf-8"))
+        _upsert(con, "sources", dict(info, id=source_id))
+        manifest = json.loads((base / "manifest.json").read_text(encoding="utf-8"))
+        for title, p in manifest["pages"].items():
+            _upsert(con, "source_pages", {
                 "page_title": title,
-                "source_id": SOURCE_ID,
+                "source_id": source_id,
                 "revid": p["revid"],
                 "rev_timestamp": p["rev_timestamp"],
                 "retrieved_at": p["retrieved_at"],
                 "proofread": p["proofread"],
                 "sha256": p["sha256"],
-            },
-        )
+            })
 
 
 def load_records(con, records: dict, volumes: Dict[str, Volume], default_review: Optional[str] = None) -> List[str]:
@@ -177,7 +180,7 @@ def load_records(con, records: dict, volumes: Dict[str, Volume], default_review:
             dict(
                 where,
                 id=p["id"],
-                source_id=SOURCE_ID,
+                source_id=volumes[juan].source_id,
                 juan=juan,
                 juan_common=p.get("juan_common"),
                 biography=p.get("biography"),
@@ -303,6 +306,30 @@ def check_kinds(con) -> None:
     if bad:
         raise DataError("種類の一覧（data/kinds.json）に無い種類: " + "、".join(
             "%s（%s）" % (r["kind"], r["ids"]) for r in bad))
+
+
+def load_offices(con, files: List[dict]) -> None:
+    """官の一覧を入れ、出来事の官を一つずつに割る。一覧に無い官名があれば止める。"""
+    records = next((r for r in files if r.get("office_groups")), None)
+    if not records:
+        return  # 一覧を置いていないデータ（試験用など）では割らない
+    try:
+        catalog = Catalog(records)
+    except ValueError as e:
+        raise DataError(str(e))
+    con.execute("DELETE FROM event_offices")
+    con.execute("DELETE FROM offices")
+    for seq, (title, group) in enumerate(catalog.rows, start=1):
+        _upsert(con, "offices", {"title": title, "grp": group, "seq": seq})
+    bad = []
+    for e in con.execute("SELECT id, office FROM events WHERE office IS NOT NULL").fetchall():
+        for seq, o in enumerate(catalog.read(e["office"]), start=1):
+            if o["title"] is None:
+                bad.append("%s（%s）" % (o["written"], e["id"]))
+                continue
+            _upsert(con, "event_offices", dict(o, event_id=e["id"], seq=seq))
+    if bad:
+        raise DataError("官の一覧（data/offices.json）に無い官名: " + "、".join(bad))
 
 
 def load_ties(con, records: dict) -> None:
@@ -674,6 +701,7 @@ def load_all(path: Path, data_dir: Path = DATA_DIR, sources_dir: Path = SOURCES_
             report += load_records(con, records, volumes)
         check_kinds(con)
         check_ties(con)
+        load_offices(con, files)
         for records in files:  # 年号は、根拠が入ってから
             report += load_eras(con, records)
         for records in files:  # 時の読み・登場・メモは、指す先の記録が全部入ってから

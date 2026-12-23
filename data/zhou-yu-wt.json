@@ -17,14 +17,15 @@
   {"id": "zyj-p13", "layer": "本文", "quote": "見無禮於君者誅之如鷹鸇之逐鳥雀按夏陽侯瓌本出輕薄"},
   {"id": "zyj-p14", "layer": "本文", "quote": "䊸遷司𨽻校尉六年夏旱車駕自幸洛陽錄囚徒二人被掠生蟲坐左轉騎都尉七年遷將作大匠九年卒於官"},
   {"id": "zyj-p15", "layer": "本文", "quote": "按夏陽侯瓌本出輕薄志在邪辟"},
-  {"id": "zyj-a01", "layer": "本文", "juan": 75, "juan_common": "45", "biography": "張酺傳", "quote": "伏見夏陽侯瓌每存忠善"}
+  {"id": "zyj-a01", "layer": "本文", "juan": 75, "juan_common": "45", "biography": "張酺傳", "quote": "伏見夏陽侯瓌每存忠善"},
+  {"id": "zyj-v01", "layer": "本文", "quote": "徴拜洛陽令"}
  ],
  "events": [
   {"id": "zyj-e01", "person": "zhou-yu-wt", "kind": "出自", "layer": "本文", "summary": "字は文通、下邳徐の人。刻薄で恩が少なく、韓非の術を好んだ。廷尉史となった。", "evidence": ["zyj-p01"]},
   {"id": "zyj-e02", "person": "zhou-yu-wt", "kind": "治績", "office": "南行唐長・博平令・齊相・勃海太守", "layer": "本文", "summary": "南行唐長となり「長は猾吏を仇とする、試すな」と告げて数十人を殺した。博平令、齊相、勃海太守。赦令が届くと隠れて、刑を済ませてから出た。", "evidence": ["zyj-p02", "zyj-p03"]},
   {"id": "zyj-e03", "person": "zhou-yu-wt", "kind": "境遇", "layer": "本文", "summary": "免じられて帰ると、築墼（土れんが）を作って自ら暮らした。肅宗が憐れんで郎とした。", "participants": [{"role": "用いた者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["zyj-p04"], "links": [{"to": "zyj-e02", "kind": "応答"}]},
   {"id": "zyj-e04", "person": "zhou-yu-wt", "kind": "逸話", "office": "召陵侯相", "layer": "本文", "summary": "召陵侯相のとき、廷掾が脅しに死人を寺門に立てた。死人と語るふりをし、口と眼の稲の芒から藁を積んで城に入った者をたどり、廷掾を割り出した。", "evidence": ["zyj-p05", "zyj-p06"]},
-  {"id": "zyj-e05", "person": "zhou-yu-wt", "kind": "任命", "office": "洛陽令", "layer": "本文", "summary": "洛陽令となり、吏が里の豪強を挙げると「問うたのは馬・竇らの貴戚だ。菜売りなど知るか」と怒った。貴戚は身を縮めた。", "evidence": ["zyj-p07", "zyj-p08"], "links": [{"to": "zyj-e06", "kind": "作用"}]},
+  {"id": "zyj-e05", "person": "zhou-yu-wt", "kind": "任命", "office": "洛陽令", "layer": "本文", "summary": "洛陽令となり、吏が里の豪強を挙げると「問うたのは馬・竇らの貴戚だ。菜売りなど知るか」と怒った。貴戚は身を縮めた。", "evidence": ["zyj-p07", "zyj-p08", "zyj-v01"], "links": [{"to": "zyj-e06", "kind": "作用"}]},
   {"id": "zyj-e06", "person": "zhou-yu-wt", "kind": "下獄", "layer": "本文", "summary": "竇篤が夜、止姦亭で亭長に剣を向けられたと訴え、廷尉の獄に送られたが、数日で出された。", "participants": [{"role": "訴えた者", "name": "竇篤", "person": "dou-du"}], "evidence": ["zyj-p09", "zyj-p10"], "links": [{"to": "zyj-e07", "kind": "作用"}]},
   {"id": "zyj-e07", "person": "zhou-yu-wt", "kind": "免職", "office": "御史中丞", "layer": "本文", "summary": "御史中丞のとき、太傅の鄧彪に過酷と奏されて免じられた。", "participants": [{"role": "免じさせた者", "name": "鄧彪", "person": "deng-biao"}], "evidence": ["zyj-p11"]},
   {"id": "zyj-e08", "person": "zhou-yu-wt", "kind": "弾劾", "office": "御史中丞", "date_original": "永元五年", "layer": "本文", "summary": "竇氏が貴盛になると門を閉じて禍を待ったが、公正を憚られて害されなかった。竇氏が誅されて御史中丞に戻り、残る竇瓌を鷹のように逐えと上疏した。", "participants": [{"role": "弾劾された者", "name": "夏陽侯瓌", "person": "dou-gui"}], "evidence": ["zyj-p12", "zyj-p13"]},

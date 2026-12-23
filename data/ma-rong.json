@@ -31,7 +31,7 @@
   {"id": "mrg-a02", "layer": "本文", "juan": 94, "juan_common": "64", "biography": "趙岐傳", "quote": "娶扶風馬融兄女融外戚豪家岐常鄙之不與融相見"}
  ],
  "events": [
-  {"id": "mrg-e01", "person": "ma-rong", "kind": "出自", "layer": "本文", "summary": "字は季長、扶風茂陵の人。将作大匠の嚴の子。", "participants": [{"role": "父", "name": "嚴"}], "evidence": ["mrg-p01"]},
+  {"id": "mrg-e01", "person": "ma-rong", "kind": "出自", "layer": "本文", "summary": "字は季長、扶風茂陵の人。将作大匠の嚴の子。", "participants": [{"role": "父", "name": "嚴", "person": "ma-yan"}], "evidence": ["mrg-p01"]},
   {"id": "mrg-e02", "person": "ma-rong", "kind": "容貌", "layer": "本文", "summary": "言葉と姿が美しく、俊才があった。", "evidence": ["mrg-p02"]},
   {"id": "mrg-e03", "person": "ma-rong", "kind": "学業", "layer": "本文", "summary": "南山に隠れる京兆の摯恂に学び、経籍に博く通じた。恂は才を奇として女を妻とした。", "participants": [{"role": "師", "name": "摯恂", "person": "zhi-xun"}], "evidence": ["mrg-p03"]},
   {"id": "mrg-e04", "person": "ma-rong", "kind": "辟召", "date_original": "永初二年", "layer": "本文", "count_status": "1件", "summary": "大将軍の鄧騭が名を聞いて舎人に召した。", "participants": [{"role": "辟した者", "name": "鄧騭", "person": "deng-zhi"}], "evidence": ["mrg-p04"]},

@@ -14,13 +14,14 @@
   {"id": "gengbing-p10", "layer": "本文", "quote": "軍行常自被甲在前休止不結營部然逺斥𠋫眀要誓有警軍陳立成士卒皆樂為死"},
   {"id": "gengbing-p11", "layer": "本文", "quote": "永元二年代桓虞為光禄勲眀年夏卒時年五十餘"},
   {"id": "gengbing-p12", "layer": "本文", "quote": "匈奴聞秉卒舉國號哭或至棃面流血"},
-  {"id": "gengbing-p13", "layer": "本文", "quote": "紀以操將簒漢建安二十三年"}
+  {"id": "gengbing-p13", "layer": "本文", "quote": "紀以操將簒漢建安二十三年"},
+  {"id": "gengbing-v01", "layer": "本文", "quote": "拜秉征西將軍"}
  ],
  "events": [
   {"id": "gengbing-e01", "person": "geng-bing", "kind": "容貌", "office": "郎", "layer": "本文", "summary": "字は伯初、耿國の子。腰の帯が八囲ある大きな体で、書記に通じ、司馬兵法を説いた。父の任で郎。", "evidence": ["gengbing-p01"], "links": [{"to": "gengbing-e02", "kind": "経路"}]},
   {"id": "gengbing-e02", "person": "geng-bing", "kind": "上言", "office": "謁者僕射", "layer": "本文", "summary": "中国が疲れるのは匈奴のため、戦をもって戦を去れとしばしば上言し、北伐の志のある顯宗に容れられて、公卿の会議のたび殿に上って問われた。", "participants": [{"role": "納れた者", "name": "顯宗", "person": "ming-di"}], "evidence": ["gengbing-p02", "gengbing-p03"], "links": [{"to": "gengbing-e03", "kind": "経路"}]},
   {"id": "gengbing-e03", "person": "geng-bing", "kind": "戦功", "office": "駙馬都尉", "date_original": "十七年夏", "date_reading": {"era": "永平", "year": 17, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "十七年、近い前王を攻めようという竇固に、後王を破れば前王は自ら服すると言い、決まらないうちに馬に乗って北へ入った。後王が固に降ろうとすると甲を着て「首を梟せよう」と怒り、王は帽を脱ぎ馬の足を抱いて降った。", "participants": [{"role": "共同者", "name": "固", "person": "dou-gu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["gengbing-p04", "gengbing-p05", "gengbing-p06"], "links": [{"to": "gengbing-e04", "kind": "経路"}]},
-  {"id": "gengbing-e04", "person": "geng-bing", "kind": "任命", "office": "征西將軍・度遼將軍・執金吾", "date_original": "建初元年", "layer": "本文", "summary": "度遼將軍として七年、匈奴がその恩信に懐いた。執金吾となって宿衞を領した。", "evidence": ["gengbing-p07"], "links": [{"to": "gengbing-e05", "kind": "経路"}]},
+  {"id": "gengbing-e04", "person": "geng-bing", "kind": "任命", "office": "征西將軍・度遼將軍・執金吾", "date_original": "建初元年", "layer": "本文", "summary": "度遼將軍として七年、匈奴がその恩信に懐いた。執金吾となって宿衞を領した。", "evidence": ["gengbing-p07", "gengbing-v01"], "links": [{"to": "gengbing-e05", "kind": "経路"}]},
   {"id": "gengbing-e05", "person": "geng-bing", "kind": "戦功", "date_original": "章和二年", "layer": "本文", "summary": "章和二年、竇憲の副として北匈奴を大破し、美陽侯に封じられた。常に先頭に立ち、休んでも営を結ばなかったが、斥候は遠く明らかで、士卒は死ぬのを楽しんだ。", "participants": [{"role": "上官", "name": "竇憲", "person": "dou-xian"}], "evidence": ["gengbing-p08", "gengbing-p09", "gengbing-p10"], "links": [{"to": "gengbing-e06", "kind": "経路"}]},
   {"id": "gengbing-e06", "person": "geng-bing", "kind": "死", "office": "光禄勲", "date_original": "永元二年", "layer": "本文", "summary": "光禄勲となり、翌年の夏、五十余で死んだ。匈奴は国を挙げて哭き、顔を切って血を流す者もいた。", "participants": [{"role": "前任", "name": "桓虞", "person": "huan-yu-st"}], "evidence": ["gengbing-p11", "gengbing-p12"]}
  ],

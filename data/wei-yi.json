@@ -8,7 +8,8 @@
   {"id": "weiyi-p04", "layer": "本文", "quote": "以兄順䘮去官比辟公府不就廣都為生立廟及卒三縣吏民為義舉哀若䘮考妣"}
  ],
  "events": [
-  {"id": "weiyi-e01", "person": "wei-yi", "kind": "推薦", "category": "理劇", "office": "廣都長・甘陵令・陳令", "layer": "本文", "count_status": "1件", "summary": "字は季節。二人の兄と名を斉しくした。太傅の桓焉に理劇に挙げられ、廣都長、甘陵と陳の令。獄は空になった。", "participants": [{"role": "推薦者", "name": "桓焉", "person": "huan-yan"}], "evidence": ["weiyi-p01", "weiyi-p02"], "links": [{"to": "weiyi-e02", "kind": "経路"}]},
+  {"id": "weiyi-e01", "person": "wei-yi", "kind": "推薦", "category": "理劇", "layer": "本文", "count_status": "1件", "summary": "字は季節。二人の兄と名を斉しくした。太傅の桓焉に理劇に挙げられ、廣都長、甘陵と陳の令。獄は空になった。", "participants": [{"role": "推薦者", "name": "桓焉", "person": "huan-yan"}], "evidence": ["weiyi-p01", "weiyi-p02"], "links": [{"to": "weiyi-w01", "kind": "経路"}]},
+  {"id": "weiyi-w01", "person": "wei-yi", "kind": "任命", "office": "廣都長・甘陵令・陳令", "layer": "本文", "summary": "廣都長、甘陵令、陳令となった。", "evidence": ["weiyi-p01", "weiyi-p02"], "links": [{"to": "weiyi-e02", "kind": "経路"}]},
   {"id": "weiyi-e02", "person": "wei-yi", "kind": "上書", "layer": "本文", "summary": "順帝に、考功で黜陟し名儒を集めよと説き、左右と竇氏を譏った。言は感ぜられず久しく遷らなかった。", "participants": [{"role": "相手", "name": "順帝", "person": "shun-di"}], "evidence": ["weiyi-p03"], "links": [{"to": "weiyi-e03", "kind": "経路"}]},
   {"id": "weiyi-e03", "person": "wei-yi", "kind": "辞任", "layer": "本文", "summary": "兄の順の喪で官を去り、公府の辟に就かなかった。廣都に生祠が立ち、死ぬと三県の吏民が父母のように哀しんだ。", "participants": [{"role": "兄", "name": "順"}], "evidence": ["weiyi-p04"]}
  ],

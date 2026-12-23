@@ -40,8 +40,10 @@ def passage_line(p) -> str:
     where = p["leaf_from"] if p["leaf_from"] == p["leaf_to"] else "%s〜%s" % (p["leaf_from"], p["leaf_to"])
     layer = p["layer"] + ("・" + p["cited_work"] if p["cited_work"] else "")
     checked = "影印と照合済" if p["scan_checked"] else "影印と未照合"
-    return "「%s」\n        %s 巻%s（通行の巻%s）%s %s［%s］%s\n        %s" % (
-        p["quote"], p["title"], p["juan"], p["juan_common"], p["biography"] or "", where, layer, checked, p["url"],
+    common = "（通行の巻%s）" % p["juan_common"] if p["juan_common"] else ""
+    juan = p["juan"][0] + "志 巻" + p["juan"][1:] if p["juan"][0] in "魏蜀吳" else "巻" + p["juan"]
+    return "「%s」\n        %s %s%s%s %s［%s］%s\n        %s" % (
+        p["quote"], p["title"], juan, common, p["biography"] or "", where, layer, checked, p["url"],
     )
 
 
@@ -303,6 +305,55 @@ def cmd_kinds(con, args) -> None:
     print("\n%d 種類、%d 件" % (len(rows), sum(r["n"] for r in rows)))
 
 
+def cmd_offices(con, args) -> None:
+    rows = con.execute(
+        "SELECT o.*, (SELECT COUNT(*) FROM event_offices x WHERE x.title = o.title) AS n FROM offices o ORDER BY o.seq").fetchall()
+    if not args.name:
+        print("# 官")
+        print("官名は data/offices.json の一覧に引き当てる。数は、出来事に書かれた回数で、就いた人の数ではない。\n")
+        group = None
+        for r in rows:
+            if r["grp"] != group:
+                group = r["grp"]
+                print("## %s（%d 件）" % (group, sum(x["n"] for x in rows if x["grp"] == group)))
+            if r["n"]:
+                print("  %s %d" % (r["title"], r["n"]))
+        return
+    found = con.execute(
+        "SELECT x.*, e.kind, e.office, e.era_year, p.name AS person_name, r.name AS era_name, "
+        "r.start_year + COALESCE(e.era_year, 1) - 1 AS west, "
+        "(SELECT COUNT(*) FROM event_offices y WHERE y.event_id = x.event_id) AS together "
+        "FROM event_offices x JOIN events e ON e.id = x.event_id JOIN persons p ON p.id = e.person_id "
+        "LEFT JOIN eras r ON r.id = e.era_id WHERE x.title = ? OR x.written = ? OR x.place || x.title = ? "
+        "ORDER BY west IS NULL, west, e.rowid", (args.name,) * 3).fetchall()
+    if not found:
+        raise SystemExit("官が見つからない: %s" % args.name)
+    print("# %s（%d 件）" % (args.name, len(found)))
+    print("「ほかの官と一緒」の年は、出来事の年で、この官に就いた年とは限らない。\n")
+    for r in found:
+        when = "%d年ごろ" % r["west"] if r["west"] and r["era_year"] is None else "%d年" % r["west"] if r["west"] else "年不明"
+        print("  %s %s：%s%s（%s、%s）%s" % (
+            when, r["person_name"], r["written"], "［%s］" % r["duty"] if r["duty"] else "", r["kind"], r["event_id"],
+            " ほかの官と一緒" if r["together"] > 1 else ""))
+
+
+def cmd_compare(con, args) -> None:
+    """二つの書が書いた同じ出来事を、引用つきで並べる。"""
+    person = find_person(con, args.person)["id"] if args.person else None
+    rows = [r for r in con.execute(
+        "SELECT l.*, a.person_id AS ap, b.person_id AS bp FROM event_links l JOIN events a ON a.id = l.from_event "
+        "JOIN events b ON b.id = l.to_event WHERE l.kind = '同事' ORDER BY a.person_id, a.seq, l.rowid")
+        if person in (None, r["ap"], r["bp"])]
+    print("# 二つの書が書いた同じ出来事（%d 組）\n" % len(rows))
+    for r in rows:
+        for event_id in (r["from_event"], r["to_event"]):
+            e = con.execute("SELECT e.*, p.name FROM events e JOIN persons p ON p.id = e.person_id WHERE e.id = ?", (event_id,)).fetchone()
+            print("%s %s：%s" % (e["id"], e["name"], e["summary"]))
+            for p in evidence_rows(con, "event_evidence", "event_id", event_id):
+                print("    『%s』%s" % (p["title"], p["quote"]))
+        print("    注記：%s\n" % r["note"] if r["note"] else "")
+
+
 EDICT_SQL = (
     "SELECT e.*, p.name AS person_name, r.name AS era_name, r.start_year + COALESCE(e.era_year, 1) - 1 AS west "
     "FROM events e JOIN persons p ON p.id = e.person_id LEFT JOIN eras r ON r.id = e.era_id "
@@ -546,6 +597,10 @@ def main(argv=None) -> int:
     p.add_argument("--done", action="store_true", help="照合済みのものを出す")
     p = sub.add_parser("kinds", help="出来事の種類と分類")
     p.add_argument("name", nargs="?")
+    p = sub.add_parser("offices", help="官の一覧と、その官が出る人")
+    p.add_argument("name", nargs="?", help="官名（太尉、潁川太守 など）")
+    p = sub.add_parser("compare", help="二つの書が書いた同じ出来事を並べる")
+    p.add_argument("person", nargs="?", help="人物（番号か名）")
     p = sub.add_parser("edicts", help="推薦を命じる詔と、選挙の制度の年表")
     p.add_argument("word", nargs="?", help="科目か、要約に含まれる語")
     p.add_argument("--full", action="store_true", help="注記と根拠の原文を出す")
@@ -583,7 +638,7 @@ def main(argv=None) -> int:
             print("書き出した: %s" % args.out)
             return 0
         con = db.connect(args.db)
-        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "check": cmd_check, "edicts": cmd_edicts, "patrons": cmd_patrons}[args.command](con, args)
+        {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "offices": cmd_offices, "compare": cmd_compare, "check": cmd_check, "edicts": cmd_edicts, "patrons": cmd_patrons}[args.command](con, args)
     except db.DataError as e:
         print("エラー: %s" % e, file=sys.stderr)
         return 1

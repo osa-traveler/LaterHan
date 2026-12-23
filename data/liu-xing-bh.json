@@ -11,7 +11,7 @@
  ],
  "events": [
   {"id": "liuxingbh-e01", "person": "liu-xing-bh", "kind": "封爵", "date_original": "建武二年", "layer": "本文", "summary": "建武二年、魯王に封じられ、光武の兄の仲の後を嗣いだ。", "evidence": ["liuxingbh-p01"], "links": [{"to": "liuxingbh-e02", "kind": "経路"}]},
-  {"id": "liuxingbh-e02", "person": "liu-xing-bh", "kind": "治績", "office": "緱氏令・弘農太守", "layer": "本文", "summary": "緱氏令を試み、明略があって訟を聴くに善く、名を得て弘農太守に遷った。四年で骸骨を乞うた。", "evidence": ["liuxingbh-p02"], "links": [{"to": "liuxingbh-e03", "kind": "経路"}]},
+  {"id": "liuxingbh-e02", "person": "liu-xing-bh", "kind": "治績", "office": "緱氏令・𢎞農太守", "layer": "本文", "summary": "緱氏令を試み、明略があって訟を聴くに善く、名を得て弘農太守に遷った。四年で骸骨を乞うた。", "evidence": ["liuxingbh-p02"], "links": [{"to": "liuxingbh-e03", "kind": "経路"}]},
   {"id": "liuxingbh-e03", "person": "liu-xing-bh", "kind": "封爵", "layer": "本文", "summary": "魯國が東海に加えられ、北海王に徙った。", "evidence": ["liuxingbh-p03"], "links": [{"to": "liuxingbh-e04", "kind": "作用"}]},
   {"id": "liuxingbh-e04", "person": "liu-xing-bh", "kind": "顕彰", "layer": "本文", "summary": "顯宗は興を重んじ、異政があるたび驛で問うた。立って三十九年で薨じた。", "participants": [{"role": "評価者", "name": "顯宗", "person": "ming-di"}], "evidence": ["liuxingbh-p04"]},
   {"id": "liuxingbh-e05", "person": "liu-mu", "kind": "問答", "layer": "本文", "summary": "子の睦は、正朝の使者に、帝に問われたら「爵を襲って以来、志は衰え、声色と犬馬だけを好むと答えよ」と言った。「忠孝で士を楽しむ」と答えると言われ「危ない」と止めた。", "participants": [{"role": "継いだ子", "name": "睦"}], "evidence": ["liuxingbh-p05"]}

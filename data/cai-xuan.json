@@ -11,7 +11,7 @@
   {"id": "caixuan-e01", "person": "cai-xuan", "kind": "門徒", "layer": "本文", "summary": "字は叔陵、汝南南頓の人。五経に通じ、門徒は常に千人、著録は一万六千人。", "evidence": ["caixuan-p01"]},
   {"id": "caixuan-e02", "person": "cai-xuan", "kind": "辞退", "layer": "本文", "summary": "徴辟に就かなかった。", "evidence": ["caixuan-p02"]},
   {"id": "caixuan-e03", "person": "cai-xuan", "kind": "徴召", "office": "議郎", "layer": "本文", "summary": "順帝が特に議郎に徴し、五経の異同を講論して意にかなった。", "participants": [{"role": "徴した者", "name": "順帝", "person": "shun-di"}], "evidence": ["caixuan-p03"], "links": [{"to": "caixuan-e02", "kind": "応答"}, {"to": "caixuan-e04", "kind": "経路"}]},
-  {"id": "caixuan-e04", "person": "cai-xuan", "kind": "任命", "office": "侍中・弘農太守", "layer": "本文", "summary": "侍中に遷り、弘農太守に出て在官で死んだ。", "evidence": ["caixuan-p04"]}
+  {"id": "caixuan-e04", "person": "cai-xuan", "kind": "任命", "office": "侍中・𢎞農太守", "layer": "本文", "summary": "侍中に遷り、弘農太守に出て在官で死んだ。", "evidence": ["caixuan-p04"]}
  ],
  "surveys": [
   {"person": "cai-xuan", "topic": "孝廉", "status": "記載なし", "note": "蔡玄傳と、儒林列傳の論・贊まで読んだ。徴辟に就かず、順帝の特詔。孝廉の記事は無い。"}

@@ -16,7 +16,7 @@
   {"id": "geyan-p12", "layer": "本文", "quote": "十五年薨於位"}
  ],
  "events": [
-  {"id": "geyan-e01", "person": "ge-yan", "kind": "容貌", "office": "郡列掾・州從事", "layer": "本文", "summary": "字は巨卿、漁陽要陽の人。身長八尺、三百斤の弓を引き、気をもって聞こえた。郡の列掾、州從事。", "evidence": ["geyan-p01"], "links": [{"to": "geyan-e02", "kind": "経路"}]},
+  {"id": "geyan-e01", "person": "ge-yan", "kind": "容貌", "office": "郡列掾・州従事", "layer": "本文", "summary": "字は巨卿、漁陽要陽の人。身長八尺、三百斤の弓を引き、気をもって聞こえた。郡の列掾、州從事。", "evidence": ["geyan-p01"], "links": [{"to": "geyan-e02", "kind": "経路"}]},
   {"id": "geyan-e02", "person": "ge-yan", "kind": "帰属", "office": "行護軍・偏將軍", "layer": "本文", "summary": "彭寵の護軍を行い、吳漢と謀を同じくして光武に帰した。", "participants": [{"role": "上官", "name": "彭寵", "person": "peng-chong"}, {"role": "謀った者", "name": "呉漢", "person": "wu-han"}], "evidence": ["geyan-p02"], "links": [{"to": "geyan-e03", "kind": "経路"}]},
   {"id": "geyan-e03", "person": "ge-yan", "kind": "戦功", "office": "虎牙將軍", "date_original": "建武二年", "layer": "本文", "summary": "虎牙將軍として劉永を睢陽に囲み、夜に梯子で入って破った。沛・楚・臨淮を定め、髙祖の廟を修めた。永は将に殺された。", "participants": [{"role": "敗れた者", "name": "劉永", "person": "liu-yong"}], "evidence": ["geyan-p03", "geyan-p04", "geyan-p05", "geyan-p06"], "links": [{"to": "geyan-e04", "kind": "作用"}]},
   {"id": "geyan-e04", "person": "ge-yan", "kind": "敗北", "layer": "本文", "summary": "帝の「直ちに郯を擣け」に従わず蘭陵へ先に行き、董憲に破られた。輕敵深入をしばしば書で誡められた。", "participants": [{"role": "責めた帝", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "敗った者", "name": "董憲"}], "evidence": ["geyan-p07", "geyan-p08", "geyan-p09"], "links": [{"to": "geyan-e05", "kind": "経路"}]},

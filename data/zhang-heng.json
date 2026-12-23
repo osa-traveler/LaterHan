@@ -28,7 +28,7 @@
   {"id": "zhe-p24", "layer": "本文", "quote": "且律歴卦候九宫風角數有徴效世莫肯學而競稱不占之書"}
  ],
  "events": [
-  {"id": "zhe-e01", "person": "zhang-heng", "kind": "出自", "layer": "本文", "summary": "字は平子、南陽西鄂の人。代々の著姓で、祖父の堪は蜀郡太守。", "participants": [{"role": "祖父", "name": "堪"}], "evidence": ["zhe-p01"]},
+  {"id": "zhe-e01", "person": "zhang-heng", "kind": "出自", "layer": "本文", "summary": "字は平子、南陽西鄂の人。代々の著姓で、祖父の堪は蜀郡太守。", "participants": [{"role": "祖父", "name": "堪", "person": "zhang-kan-yy", "id_certainty": "文脈", "id_reason": "南陽の人で蜀郡太守。張堪伝の人と土地・官が合う。"}], "evidence": ["zhe-p01"]},
   {"id": "zhe-e02", "person": "zhang-heng", "kind": "学業", "layer": "本文", "summary": "若くして文をよくし、三輔に遊び、京師で太學を観て、五経と六芸に通じた。才は高いが驕らず、静かで俗人と交わらなかった。", "evidence": ["zhe-p02"]},
   {"id": "zhe-e03", "person": "zhang-heng", "kind": "推薦", "category": "孝廉", "date_original": "永元中", "layer": "本文", "count_status": "1件", "summary": "孝廉に挙げられた。", "evidence": ["zhe-p03"]},
   {"id": "zhe-e04", "person": "zhang-heng", "kind": "辞退", "layer": "本文", "summary": "孝廉で行かず、公府の辟にも就かなかった。", "evidence": ["zhe-p03"], "links": [{"to": "zhe-e03", "kind": "応答"}]},

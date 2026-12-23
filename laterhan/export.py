@@ -30,6 +30,10 @@ def _events(con) -> list:
     for r in con.execute("SELECT x.* FROM event_evidence x JOIN passages p ON p.id = x.passage_id "
                          "ORDER BY p.layer DESC, p.char_offset"):
         evidence.setdefault(r["event_id"], []).append(r["passage_id"])
+    same = {}  # 別の書が書いた同じ出来事。どちらからも引けるようにする
+    for r in con.execute("SELECT from_event, to_event FROM event_links WHERE kind = '同事' ORDER BY rowid"):
+        same.setdefault(r["from_event"], []).append(r["to_event"])
+        same.setdefault(r["to_event"], []).append(r["from_event"])
     out = []
     for e in con.execute("SELECT e.*, k.grp FROM events e LEFT JOIN event_kinds k ON k.kind = e.kind "
                          "ORDER BY e.person_id, e.seq, e.id"):
@@ -45,6 +49,7 @@ def _events(con) -> list:
             "dateCertainty": e["date_certainty"], "dateReason": e["date_reason"],
             "layer": e["layer"], "certainty": e["certainty"], "summary": e["summary"], "note": e["note"],
             "review": e["review"], "participants": parts.get(e["id"], []), "evidence": evidence.get(e["id"], []),
+            **({"same": same[e["id"]]} if e["id"] in same else {}),
         })
     return out
 
@@ -177,9 +182,10 @@ def build(path: Path) -> dict:
             "tieGroups": [r["grp"] for r in con.execute("SELECT grp FROM tie_kinds GROUP BY grp ORDER BY MIN(seq)")],
             "eras": _rows(con, "SELECT id, name, start_year AS start, end_year AS end FROM eras ORDER BY seq"),
             "passages": {p["id"]: {
-                "quote": p["quote"], "juan": p["juan"], "common": p["juan_common"], "biography": p["biography"],
+                "quote": p["quote"], "book": p["book"], "juan": p["juan"], "common": p["juan_common"], "biography": p["biography"],
                 "layer": p["layer"], "work": p["cited_work"], "leaf": p["leaf_from"], "url": p["url"],
-                "checked": bool(p["scan_checked"])} for p in con.execute("SELECT * FROM passages")},
+                "checked": bool(p["scan_checked"])} for p in con.execute(
+                    "SELECT p.*, s.title AS book FROM passages p JOIN sources s ON s.id = p.source_id")},
             "places": places, "origins": origins, "originGaps": gaps,
             "sources": _rows(con, "SELECT title, edition, site, url, license FROM sources"),
         }

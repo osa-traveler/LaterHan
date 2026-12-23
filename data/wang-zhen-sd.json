@@ -6,7 +6,7 @@
   {"id": "wangzhensd-p02", "layer": "本文", "quote": "為人質謹不妄言似士君子曹操使領諸方士焉"}
  ],
  "events": [
-  {"id": "wangzhensd-e01", "person": "wang-zhen-sd", "kind": "容貌", "layer": "本文", "summary": "上黨の人。百歳に近いのに顔に光沢があり、五十前のようだった。胎息・胎食を行い、五岳を巡ったと自ら言った。", "participants": [{"role": "ともに書かれた者", "name": "郝孟節"}], "evidence": ["wangzhensd-p01"]},
+  {"id": "wangzhensd-e01", "person": "wang-zhen-sd", "kind": "容貌", "layer": "本文", "summary": "上黨の人。百歳に近いのに顔に光沢があり、五十前のようだった。胎息・胎食を行い、五岳を巡ったと自ら言った。", "participants": [{"role": "ともに書かれた者", "name": "郝孟節", "person": "hao-mengjie"}], "evidence": ["wangzhensd-p01"]},
   {"id": "wangzhensd-e02", "person": "hao-mengjie", "kind": "任用", "layer": "本文", "summary": "郝孟節は棗の核を含んで何年も食わず、息を止めて動かずにいられたという。謹直で妄言せず、曹操は方士たちを領させた。", "participants": [{"role": "用いた者", "name": "曹操", "person": "cao-cao"}], "evidence": ["wangzhensd-p02"]}
  ],
  "surveys": [

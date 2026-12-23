@@ -11,7 +11,7 @@
  "events": [
   {"id": "xudeng-e01", "person": "xu-deng", "kind": "出自", "layer": "本文", "summary": "閩中の人。もと女子で、化して丈夫となったと伝わる。巫術に善かった。", "evidence": ["xudeng-p01"]},
   {"id": "xudeng-e02", "person": "xu-deng", "kind": "交友", "layer": "本文", "summary": "兵乱と疫のなか、東陽の趙炳と烏傷の溪水で出会い、ともに術で病を療そうと約した。登は水の流れを止め、炳は枯れ木に芽を生じさせたと伝わる。", "participants": [{"role": "同志", "name": "炳", "person": "zhao-bing-dy", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xudeng-p02", "xudeng-p03"], "links": [{"to": "xudeng-e03", "kind": "経路"}]},
-  {"id": "xudeng-e03", "person": "xu-deng", "kind": "行状", "layer": "本文", "summary": "年長の登に炳は師事した。清倹を貴び、東へ流れる水を酒とし、桑の皮を脯として神を祀り、療した者はみな癒えたという。", "participants": [{"role": "弟子", "name": "炳"}], "evidence": ["xudeng-p04"]},
+  {"id": "xudeng-e03", "person": "xu-deng", "kind": "行状", "layer": "本文", "summary": "年長の登に炳は師事した。清倹を貴び、東へ流れる水を酒とし、桑の皮を脯として神を祀り、療した者はみな癒えたという。", "participants": [{"role": "弟子", "name": "炳", "person": "zhao-bing-dy"}], "evidence": ["xudeng-p04"]},
   {"id": "xudeng-e04", "person": "zhao-bing-dy", "kind": "誅", "layer": "本文", "summary": "登の死後、炳は東の章安に入り、傘を張って座り川を渡るなどして百姓が帰した。章安令は衆を惑わすのを悪んで殺し、人は永康に祠を立てた。", "participants": [{"role": "殺した者", "name": "章安令"}], "evidence": ["xudeng-p05"]}
  ],
  "surveys": [

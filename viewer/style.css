@@ -311,3 +311,7 @@ dd { margin: 0; overflow-wrap: anywhere; }
   .origin-view .places { flex: none; }
   .places dl div { grid-template-columns: 110px minmax(0, 1fr); }
 }
+
+/* 別の書が書いた、同じ出来事 */
+.parallel { margin: 10px 0; padding: 4px 0 0 12px; border-left: 3px solid currentColor; }
+.parallel h4 { margin: 0 0 4px; font-size: 14px; }

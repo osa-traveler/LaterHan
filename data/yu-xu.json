@@ -43,7 +43,8 @@
   {"id": "yux-p39", "layer": "本文", "quote": "數以此忤權戚遂九見譴考三遭刑罰而剛正之性終老不屈"},
   {"id": "yux-p40", "layer": "本文", "quote": "永和初遷尚書令以公事去官"},
   {"id": "yux-p41", "layer": "本文", "quote": "所悔者為朝歌長時殺賊𢾗百人其中何能不有寃者自此二十餘年家門不増一口斯獲罪於天也"},
-  {"id": "yux-a01", "layer": "本文", "juan": 5, "juan_common": "5", "biography": null, "quote": "大將軍鄧騭罷五年春正月庚辰朔日有食之丙戌郡國十二地震己丑太尉張禹免甲申光禄勲李脩為太尉"}
+  {"id": "yux-a01", "layer": "本文", "juan": 5, "juan_common": "5", "biography": null, "quote": "大將軍鄧騭罷五年春正月庚辰朔日有食之丙戌郡國十二地震己丑太尉張禹免甲申光禄勲李脩為太尉"},
+  {"id": "yux-v01", "layer": "本文", "quote": "以詡為朝歌長"}
  ],
  "events": [
   {"id": "yux-e01", "person": "yu-xu", "kind": "出自", "layer": "本文", "summary": "字は升卿。陳國武平の人。祖父の經は郡県の獄吏で、六十年、寛恕に務めた。「于公の子は丞相になった。わが子孫も九卿になれないことがあろうか」と、孫を升卿と字した。", "participants": [{"role": "祖父", "name": "經"}], "evidence": ["yux-p01", "yux-p02"]},
@@ -54,7 +55,7 @@
   {"id": "yux-e06", "person": "yu-xu", "kind": "辟召", "office": "郎中", "layer": "本文", "count_status": "1件", "summary": "祖母の喪が明けると、太尉の李脩の府に辟され、郎中に拝された。", "participants": [{"role": "辟した者", "name": "李脩", "person": "li-xiu"}], "evidence": ["yux-p05"]},
   {"id": "yux-e07", "person": "yu-xu", "kind": "議", "date_original": "永初四年", "layer": "本文", "summary": "羌が幷州・涼州を荒らし、大将軍の鄧騭が涼州を棄てようとし、公卿は従った。虞詡は李脩に、「關西は将を出し、關東は相を出す。涼州を棄てれば三輔が辺境になる。人を移せば必ず心が離れ、豪雄が集まって東へ席巻すれば、防げない」と説いた。", "participants": [{"role": "相手", "name": "鄧騭", "person": "deng-zhi"}], "evidence": ["yux-p06", "yux-p07", "yux-p08"], "links": [{"to": "yux-e08", "kind": "作用"}, {"to": "yux-e09", "kind": "作用"}]},
   {"id": "yux-e08", "person": "yu-xu", "kind": "人選", "layer": "本文", "summary": "四府に涼州の人を数人ずつ辟させ、牧守の子弟を冗官にして、功に報いつつ変を防ぐよう勧めた。四府はみな従い、西州の豪傑が掾屬となり、長吏の子弟が郎となった。", "note": "地方の人を官に取ることを、つなぎとめる策として使っている。", "participants": [{"role": "用いられた者", "name": "西州豪傑"}], "evidence": ["yux-p09", "yux-p10"]},
-  {"id": "yux-e09", "person": "yu-xu", "kind": "任命", "office": "朝歌長", "layer": "本文", "summary": "鄧騭兄弟に恨まれた。朝歌の賊が県令を殺し、だれも抑えられないので、朝歌長とされた。友人が悼むと、「曲がった根や入り組んだ節に遇わなければ、刃の利さは分からない」と笑った。", "participants": [{"role": "怨んだ者", "name": "鄧騭", "person": "deng-zhi"}], "evidence": ["yux-p11", "yux-p12"], "links": [{"to": "yux-e10", "kind": "作用"}]},
+  {"id": "yux-e09", "person": "yu-xu", "kind": "任命", "office": "朝歌長", "layer": "本文", "summary": "鄧騭兄弟に恨まれた。朝歌の賊が県令を殺し、だれも抑えられないので、朝歌長とされた。友人が悼むと、「曲がった根や入り組んだ節に遇わなければ、刃の利さは分からない」と笑った。", "participants": [{"role": "怨んだ者", "name": "鄧騭", "person": "deng-zhi"}], "evidence": ["yux-p11", "yux-p12", "yux-v01"], "links": [{"to": "yux-e10", "kind": "作用"}]},
   {"id": "yux-e10", "person": "yu-xu", "kind": "治績", "office": "朝歌長", "layer": "本文", "summary": "攻め劫めた者を上、盗んだ者を次、喪に服して家業をしない者を下として壮士を募り、罪を許して賊の中に入れ、誘い出して伏兵で数百人を殺した。縫える貧民を賊に雇わせ、裾に印の糸を縫わせて、市に出た者を捕えた。", "evidence": ["yux-p13", "yux-p14"]},
   {"id": "yux-e11", "person": "yu-xu", "kind": "任命", "office": "武都太守", "layer": "本文", "summary": "羌が武都を侵すと、鄧太后が将帥の略があるとして武都太守に遷し、引見して厚く賞した。", "participants": [{"role": "用いた者", "name": "鄧太后", "person": "deng-taihou"}], "evidence": ["yux-p15"], "links": [{"to": "yux-e12", "kind": "作用"}]},
   {"id": "yux-e12", "person": "yu-xu", "kind": "戦功", "office": "武都太守", "layer": "本文", "summary": "道をふさぐ羌に「援軍を待つ」と言いふらして散らし、昼夜二百里を進み、竈を毎日増やして追わせなかった。「孫臏は弱く見せ、わたしは強く見せる。勢が違うからだ」。三千に満たない兵で万余の羌と対し、弱い弩で油断させてから強い弩で射、門を出入りさせて大軍に見せ、伏兵で破った。", "evidence": ["yux-p16", "yux-p17", "yux-p18", "yux-p19", "yux-p20"]},

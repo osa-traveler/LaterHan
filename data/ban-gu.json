@@ -21,7 +21,8 @@
   {"id": "bangu-a07", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "及竇憲敗固先坐免官"},
   {"id": "bangu-a08", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "固奴干其車騎吏推呼之奴醉罵兢大怒畏憲不敢發心衘之"},
   {"id": "bangu-a09", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "兢因此捕繋固遂死獄中時年六十一"},
-  {"id": "bangu-a10", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "固傷遷博物洽聞不能以智免極刑然亦身陷大戮智及之而不能守之"}
+  {"id": "bangu-a10", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "固傷遷博物洽聞不能以智免極刑然亦身陷大戮智及之而不能守之"},
+  {"id": "bangu-v01", "layer": "本文", "juan": "70下", "juan_common": "40下", "biography": "班固傳", "quote": "遣固行中郎將事"}
  ],
  "events": [
   {"id": "bangu-e01", "person": "ban-gu", "kind": "学業", "layer": "本文", "summary": "字は孟堅。九歳で文を綴り、九流百家を窮め、章句をせず大義をとった。才で人に高ぶらず、慕われた。", "evidence": ["bangu-p01", "bangu-p02"], "links": [{"to": "bangu-e02", "kind": "経路"}, {"to": "bangu-e03", "kind": "経路"}]},
@@ -30,7 +31,7 @@
   {"id": "bangu-e04", "person": "ban-gu", "kind": "著作", "office": "郎", "date_original": "建初中", "layer": "本文", "summary": "世祖本紀などを作り、漢書を高祖から王莽の誅まで十二世二百三十年、百篇とした。永平中に詔を受け、建初中に成り、学ぶ者は諷誦した。", "evidence": ["bangu-p08", "bangu-p09"], "links": [{"to": "bangu-e05", "kind": "経路"}]},
   {"id": "bangu-e05", "person": "ban-gu", "kind": "著作", "office": "𤣥武司馬", "layer": "本文", "summary": "長安を望む関中の老人に対し、兩都賦で洛邑の制度を称えた。白虎通を撰集し、典引で漢の徳を述べた。位は郎を過ぎず、賓戲で自ら慰めた。", "evidence": ["bangu-p10", "bangu-a01", "bangu-a02"], "links": [{"to": "bangu-e06", "kind": "経路"}]},
   {"id": "bangu-e06", "person": "ban-gu", "kind": "議", "layer": "本文", "summary": "北匈奴の和親を疑う議に、「拒んで交わらなかった世は無い。害を聞かず、利を知らぬ」と使いを遣るよう述べた。", "evidence": ["bangu-a03", "bangu-a04"], "links": [{"to": "bangu-e07", "kind": "経路"}]},
-  {"id": "bangu-e07", "person": "ban-gu", "kind": "任用", "office": "中䕶軍・行中郎將事", "date_original": "永元初", "date_reading": {"era": "永元", "year": 1, "certainty": "文脈", "reason": "「永元初」。"}, "layer": "本文", "summary": "母の喪で官を去ったのち、竇憲の中護軍として匈奴を討つ議に参じ、行中郎將事として北單于を迎えに居延塞を出た。", "participants": [{"role": "用いた者", "name": "竇憲", "person": "dou-xian"}], "evidence": ["bangu-a05", "bangu-a06"]},
+  {"id": "bangu-e07", "person": "ban-gu", "kind": "任用", "office": "中䕶軍・行中郎將事", "date_original": "永元初", "date_reading": {"era": "永元", "year": 1, "certainty": "文脈", "reason": "「永元初」。"}, "layer": "本文", "summary": "母の喪で官を去ったのち、竇憲の中護軍として匈奴を討つ議に参じ、行中郎將事として北單于を迎えに居延塞を出た。", "participants": [{"role": "用いた者", "name": "竇憲", "person": "dou-xian"}], "evidence": ["bangu-a05", "bangu-a06", "bangu-v01"]},
   {"id": "bangu-e08", "person": "ban-gu", "kind": "死", "layer": "本文", "summary": "憲が敗れて免じられた。子や奴が法を守らず、かつて奴に罵られた洛陽令の种兢が捕えて、六十一で獄死した。詔は兢を責めた。", "participants": [{"role": "連坐のもと", "name": "竇憲", "person": "dou-xian"}, {"role": "相手", "name": "兢", "person": "chong-jing", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["bangu-a07", "bangu-a08", "bangu-a09"], "links": [{"to": "bangu-e07", "kind": "応答"}]}
  ],
  "notes": [

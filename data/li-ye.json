@@ -15,7 +15,8 @@
   {"id": "liye-p11", "layer": "本文", "quote": "皆託青盲以避世難"}
  ],
  "events": [
-  {"id": "liye-e01", "person": "li-ye", "kind": "推薦", "category": "明經", "office": "郎", "date_original": "元始中", "layer": "本文", "count_status": "1件", "summary": "字は巨游、廣漢梓潼の人。許晃に魯詩を習い、元始中に明經に挙げられて郎となった。", "participants": [{"role": "師", "name": "許晃"}], "evidence": ["liye-p01"], "links": [{"to": "liye-e02", "kind": "経路"}]},
+  {"id": "liye-e01", "person": "li-ye", "kind": "推薦", "category": "明經", "date_original": "元始中", "layer": "本文", "count_status": "1件", "summary": "字は巨游、廣漢梓潼の人。許晃に魯詩を習い、元始中に明經に挙げられて郎となった。", "participants": [{"role": "師", "name": "許晃"}], "evidence": ["liye-p01"], "links": [{"to": "liye-w01", "kind": "経路"}]},
+  {"id": "liye-w01", "person": "li-ye", "kind": "任命", "office": "郎", "date_original": "元始中", "layer": "本文", "summary": "郎となった。", "evidence": ["liye-p01"], "links": [{"to": "liye-e02", "kind": "経路"}]},
   {"id": "liye-e02", "person": "li-ye", "kind": "辞任", "layer": "本文", "summary": "王莽が居攝すると病で官を去り、門を閉じた。", "evidence": ["liye-p02"]},
   {"id": "liye-e03", "person": "li-ye", "kind": "下獄", "layer": "本文", "summary": "太守の劉咸に強く召され、病を載せて門に至ると、咸は怒って獄で病を養えと言い殺そうとしたが、「賢を求めるのに牢獄で脅すとは聞かない」と説く客がいて出された。", "participants": [{"role": "殺そうとした者", "name": "劉咸"}], "evidence": ["liye-p03", "liye-p04"], "links": [{"to": "liye-e02", "kind": "応答"}, {"to": "liye-e04", "kind": "経路"}]},
   {"id": "liye-e04", "person": "li-ye", "kind": "推薦", "category": "方正", "layer": "本文", "count_status": "1件", "summary": "咸は方正に挙げ、王莽は酒士としたが、病として行かず、山谷に隠れて莽の世を終えた。", "evidence": ["liye-p05"], "links": [{"to": "liye-e05", "kind": "経路"}]},

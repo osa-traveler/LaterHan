@@ -61,6 +61,7 @@ class Heading:
 class Volume:
     """1 巻ぶんの本文と注。"""
 
+    source_id: str = ""  # どの底本か（sources/ の下の置き場の名）
     text: str = ""  # 本文だけをつないだもの（注・見出しを除く）
     leaf_starts: List[tuple] = field(default_factory=list)  # (本文の位置, 葉, ページ名)
     notes: List[Note] = field(default_factory=list)
@@ -86,7 +87,7 @@ class Volume:
         return found
 
 
-FRONT_RE = re.compile(r"^(欽定四庫全書|後漢書[卷巻]|.*撰$|.*賢注$|（)|第[一二三四五六七八九十百]+[上下]?$")
+FRONT_RE = re.compile(r"^(欽定四庫全書|後漢書[卷巻]|[魏蜀吳]志[卷巻]|.*撰$|.*賢注$|.*裴松之注$|（)|第[一二三四五六七八九十百]+[上下]?$")
 
 
 def is_biography_heading(text: str) -> bool:

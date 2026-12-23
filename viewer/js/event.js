@@ -9,7 +9,7 @@ export function createRecords({ data, store }) {
 
   const quote = (id) => {
     const p = data.passage(id);
-    const where = `巻${p.juan}` + (p.common ? `（通行の巻${p.common}）` : "") + (p.leaf ?? "");
+    const where = `${p.book} ${p.juan.replace(/^([魏蜀吳])/, "$1志 巻").replace(/^(?=\d)/, "巻")}` + (p.common ? `（通行の巻${p.common}）` : "") + (p.leaf ?? "");
     return h("figure", { class: "quote" },
       h("blockquote", { lang: "zh-Hant" }, p.quote),
       h("figcaption", null,
@@ -33,9 +33,18 @@ export function createRecords({ data, store }) {
     return h("dl", null, rows.filter(Boolean).map(([k, v]) => h("div", null, h("dt", null, k), h("dd", null, v))));
   };
 
+  // 別の書が書いた、同じ出来事。書き方の違いを読むために、要約と引用を並べる
+  const parallels = (e) => (e.same ?? []).map((id) => {
+    const o = data.event(id);
+    return h("section", { class: "parallel" },
+      h("h4", null, `『${data.passage(o.evidence[0]).book}』はこう書く`),
+      h("div", null, personButton(o.person), `　${o.kind}　${o.summary}`),
+      ...o.evidence.map(quote));
+  });
+
   const eventCard = (e, { showPerson = false, now = false, open = false } = {}) => {
     const body = h("div", { class: "body" });
-    const build = () => { if (!body.childNodes.length) body.append(...e.evidence.map(quote), facts(e)); };
+    const build = () => { if (!body.childNodes.length) body.append(...e.evidence.map(quote), ...parallels(e), facts(e)); };
     const card = h("details", { class: "event" + (now ? " now" : "") + (showPerson ? " with-face" : ""), ontoggle: () => card.open && build() },
       h("summary", null,
         h("span", { class: "when" }, showPerson && avatar(data, e.person, 40), h("span", null, e.year === null ? (e.era ?? "年不明") : `${e.year}年`)),
@@ -43,6 +52,7 @@ export function createRecords({ data, store }) {
           h("div", { class: "head" },
             showPerson && h("span", { class: "who" }, data.name(e.person)),
             h("b", null, e.kind), e.category && h("span", null, e.category), e.office && h("span", null, e.office),
+            e.same && h("span", { class: "tag" }, "二つの書に見える"),
             e.layer === "注" && h("span", { class: "tag" }, "注の伝え")),
           h("div", null, e.summary))),
       body);

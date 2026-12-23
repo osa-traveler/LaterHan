@@ -11,7 +11,7 @@
   {"id": "maleng-e01", "person": "ma-leng", "kind": "推薦", "category": "孝廉", "office": "功曹・謁者", "date_original": "建初中", "layer": "本文", "count_status": "1件", "summary": "字は伯威。孤で從兄の毅に育てられ、毅が死ぬと三年心喪した。建初中、郡の功曹から孝廉に挙げられ、馬氏が廃されると行いをもって謁者に徴された。", "participants": [{"role": "兄", "name": "毅"}, {"role": "徴した者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["maleng-p01"], "links": [{"to": "maleng-e02", "kind": "経路"}]},
   {"id": "maleng-e02", "person": "ma-leng", "kind": "治績", "office": "廣陵太守", "date_original": "章和元年", "layer": "本文", "summary": "廣陵太守として飢えに鹽官を罷め、賦税を薄くし、陂湖を修めて二万余頃を溉いだ。吏民は石に刻んで頌えた。", "evidence": ["maleng-p02"], "links": [{"to": "maleng-e03", "kind": "経路"}]},
   {"id": "maleng-e03", "person": "ma-leng", "kind": "処罰", "office": "漢陽太守", "date_original": "永元二年", "layer": "本文", "summary": "漢陽太守のとき、武威に屯する竇憲に軍費を多く奉じて百姓に賦し、憲が誅されて罪に抵たった。", "participants": [{"role": "連坐のもと", "name": "竇憲", "person": "dou-xian"}], "evidence": ["maleng-p03"], "links": [{"to": "maleng-e04", "kind": "経路"}]},
-  {"id": "maleng-e04", "person": "ma-leng", "kind": "治績", "office": "丹陽太守・會稽太守・河内太守", "layer": "本文", "summary": "のち丹陽太守として劇賊を捕え、會稽、河内の太守に転じた。永初中、事に坐した。", "evidence": ["maleng-p04"]}
+  {"id": "maleng-e04", "person": "ma-leng", "kind": "治績", "office": "丹陽太守・㑹稽太守・河内太守", "layer": "本文", "summary": "のち丹陽太守として劇賊を捕え、會稽、河内の太守に転じた。永初中、事に坐した。", "evidence": ["maleng-p04"]}
  ],
  "surveys": [
   {"person": "ma-leng", "topic": "孝廉", "status": "記載あり", "note": "馬援傳の附の馬棱の記事を終わりまで読んだ。「建初中仕郡功曹舉孝廉」。"}

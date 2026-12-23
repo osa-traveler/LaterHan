@@ -15,7 +15,7 @@
  ],
  "events": [
   {"id": "fuyi-e01", "person": "fu-yi", "kind": "学業", "layer": "本文", "summary": "字は武仲、扶風茂陵の人。永平中に平陵で章句を習い、廸志詩を作って、若さの過ぎやすさと怠りを戒めた。", "evidence": ["fuyi-p01", "fuyi-p02"]},
-  {"id": "fuyi-e02", "person": "fu-yi", "kind": "著作", "layer": "本文", "summary": "顯宗の求賢が篤くなく、士が多く隠れていると見て、七激を作って諷した。", "participants": [{"role": "批判者", "name": "顯宗"}], "evidence": ["fuyi-p03"]},
+  {"id": "fuyi-e02", "person": "fu-yi", "kind": "著作", "layer": "本文", "summary": "顯宗の求賢が篤くなく、士が多く隠れていると見て、七激を作って諷した。", "participants": [{"role": "批判者", "name": "顯宗", "person": "ming-di", "id_certainty": "明記", "id_reason": "顯宗は明帝の廟号。"}], "evidence": ["fuyi-p03"]},
   {"id": "fuyi-e03", "person": "fu-yi", "kind": "任命", "office": "蘭臺令史・郎中", "date_original": "建初中", "layer": "本文", "summary": "建初中、肅宗が文学の士を召し、蘭臺令史・郎中として、班固・賈逵と書を校した。", "participants": [{"role": "命じた者", "name": "肅宗", "person": "zhang-di"}, {"role": "同僚", "name": "班固", "person": "ban-gu"}, {"role": "同僚", "name": "賈逵", "person": "jia-kui"}], "evidence": ["fuyi-p04"], "links": [{"to": "fuyi-e04", "kind": "作用"}, {"to": "fuyi-e05", "kind": "経路"}]},
   {"id": "fuyi-e04", "person": "fu-yi", "kind": "著作", "layer": "本文", "summary": "明帝の廟の頌が無いので、清廟によって顯宗頌十篇を作り、文雅が朝廷に顕れた。", "evidence": ["fuyi-p05"]},
   {"id": "fuyi-e05", "person": "fu-yi", "kind": "任用", "office": "軍司馬", "layer": "本文", "summary": "外戚の馬防が軍司馬に請い、師友の礼で遇した。馬氏が敗れて免じた。", "participants": [{"role": "用いた者", "name": "馬防", "person": "ma-fang"}], "evidence": ["fuyi-p06"], "links": [{"to": "fuyi-e06", "kind": "経路"}]},

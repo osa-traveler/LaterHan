@@ -12,7 +12,8 @@
  ],
  "events": [
   {"id": "weiying-e01", "person": "wei-ying", "kind": "学業", "date_original": "建武初", "layer": "本文", "summary": "字は君伯、任城の人。建武の初めに博士のもとで魯詩を習い、門を閉じて誦し、仲間と交わらなかった。", "evidence": ["weiying-p01"]},
-  {"id": "weiying-e02", "person": "wei-ying", "kind": "推薦", "category": "明經", "office": "濟陰王文學", "layer": "本文", "count_status": "1件", "summary": "郡吏となり、明經に挙げられて濟陰王の文學となった。", "evidence": ["weiying-p02"], "links": [{"to": "weiying-e03", "kind": "作用"}]},
+  {"id": "weiying-e02", "person": "wei-ying", "kind": "推薦", "category": "明經", "layer": "本文", "count_status": "1件", "summary": "郡吏となり、明經に挙げられて濟陰王の文學となった。", "evidence": ["weiying-p02"], "links": [{"to": "weiying-e03", "kind": "作用"}, {"to": "weiying-w01", "kind": "経路"}]},
+  {"id": "weiying-w01", "person": "wei-ying", "kind": "任命", "office": "濟陰王文學", "layer": "本文", "summary": "濟陰王文學となった。", "evidence": ["weiying-p02"]},
   {"id": "weiying-e03", "person": "wei-ying", "kind": "教授", "layer": "本文", "summary": "病で免じ、山沢で教え、門徒は常に数百人。", "evidence": ["weiying-p03"]},
   {"id": "weiying-e04", "person": "wei-ying", "kind": "任命", "office": "博士・侍中・大鴻臚・光禄大夫", "date_original": "永平初", "layer": "本文", "summary": "永平の初めに博士、侍中、十三年に大鴻臚、十八年に光禄大夫。", "evidence": ["weiying-p04"]},
   {"id": "weiying-e05", "person": "wei-ying", "kind": "任命", "office": "五官中郎將", "date_original": "建初四年", "layer": "本文", "summary": "建初四年、五官中郎將。千乗王の伉に授け、著録の弟子は数千人。肅宗は前で論難させ、特に賞した。", "participants": [{"role": "弟子", "name": "伉"}, {"role": "評価者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["weiying-p05"], "links": [{"to": "weiying-e06", "kind": "経路"}]},

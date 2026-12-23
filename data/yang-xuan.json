@@ -21,7 +21,8 @@
   {"id": "yxq-e04", "person": "yang-xuan", "kind": "戦功", "layer": "本文", "summary": "馬車数十に石灰の袋を積み、風に乗せて賊の目をくらまし、馬の尾の布に火をつけて走りこませ、弓弩で破った。", "evidence": ["yxq-p05", "yxq-p06"]},
   {"id": "yxq-e05", "person": "yang-xuan", "kind": "誣告", "layer": "本文", "summary": "荆州刺史の趙凱に、戦わずに功をかたったと誣いられ、檻車で徴された。", "participants": [{"role": "誣告者", "name": "趙凱", "person": "zhao-kai-jz"}], "evidence": ["yxq-p07", "yxq-p08"], "links": [{"to": "yxq-e04", "kind": "応答"}]},
   {"id": "yxq-e06", "person": "yang-xuan", "kind": "上書", "office": "議郎", "layer": "本文", "summary": "訴える手立てが無く、臂を噛んで血で衣に書き、親族に闕まで届けさせた。許されて議郎となり、凱は誣告の罪を受けた。", "participants": [{"role": "罰せられた者", "name": "凱", "person": "zhao-kai-jz", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["yxq-p09", "yxq-p10"], "links": [{"to": "yxq-e05", "kind": "応答"}]},
-  {"id": "yxq-e07", "person": "yang-xuan", "kind": "推薦", "category": "薦", "office": "尚書僕射", "layer": "本文", "count_status": "1件", "summary": "勃海太守を免じられたのち、尚書令の張温に薦められて尚書僕射。病で退き、家で死んだ。", "participants": [{"role": "推薦者", "name": "張温", "person": "zhang-wen"}], "evidence": ["yxq-p11"]}
+  {"id": "yxq-e07", "person": "yang-xuan", "kind": "推薦", "category": "薦", "layer": "本文", "count_status": "1件", "summary": "勃海太守を免じられたのち、尚書令の張温に薦められて尚書僕射。病で退き、家で死んだ。", "participants": [{"role": "推薦者", "name": "張温", "person": "zhang-wen"}], "evidence": ["yxq-p11"], "links": [{"to": "yxq-w01", "kind": "経路"}]},
+  {"id": "yxq-w01", "person": "yang-xuan", "kind": "任命", "office": "尚書僕射", "layer": "本文", "summary": "尚書僕射となった。", "evidence": ["yxq-p11"]}
  ],
  "relations": [
   {"id": "yxq-r01", "person": "yang-xuan", "kind": "兄", "other": "yang-qiao", "layer": "本文", "note": "喬が兄。", "evidence": ["yxq-p02"]}

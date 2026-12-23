@@ -16,7 +16,8 @@
  "events": [
   {"id": "wangtun-e01", "person": "wang-tun", "kind": "逸話", "layer": "本文", "summary": "字は少林、廣漢新都の人。空き家で病む書生に、金十斤を贈るから骸骨を葬ってくれと頼まれ、名を問う前に死なれた。金一斤で葬り、残りは棺の下に置いた。", "evidence": ["wangtun-p01", "wangtun-p02"], "links": [{"to": "wangtun-e02", "kind": "作用"}]},
   {"id": "wangtun-e02", "person": "wang-tun", "kind": "逸話", "office": "大度亭長", "layer": "本文", "summary": "大度亭長となった初日、馬が駆け込み、繡の被が風に落ちて来た。馬の走り込んだ家の主は、死んだ書生（金彦）の父だった。喪を迎えに行くと金はそのままあり、名が顕れた。", "evidence": ["wangtun-p03", "wangtun-p04", "wangtun-p05"], "links": [{"to": "wangtun-e03", "kind": "経路"}]},
-  {"id": "wangtun-e03", "person": "wang-tun", "kind": "推薦", "category": "茂才", "office": "郿令", "layer": "本文", "count_status": "1件", "summary": "郡の功曹、州の治中從事から、茂才に挙げられて郿令となった。", "evidence": ["wangtun-p06"], "links": [{"to": "wangtun-e04", "kind": "作用"}]},
+  {"id": "wangtun-e03", "person": "wang-tun", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "郡の功曹、州の治中從事から、茂才に挙げられて郿令となった。", "evidence": ["wangtun-p06"], "links": [{"to": "wangtun-e04", "kind": "作用"}, {"to": "wangtun-w01", "kind": "経路"}]},
+  {"id": "wangtun-w01", "person": "wang-tun", "kind": "任命", "office": "郿令", "layer": "本文", "summary": "郿令となった。", "evidence": ["wangtun-p06"]},
   {"id": "wangtun-e04", "person": "wang-tun", "kind": "治績", "layer": "本文", "summary": "斄亭で夜、亭長に一家十余人を殺されて埋められた女の霊の訴えを聞き、翌朝その游徼を問い詰めて服させ、一味を罪した。亭は清く安らいだとされる。", "participants": [{"role": "罰せられた者", "name": "游徼"}], "evidence": ["wangtun-p07", "wangtun-p08", "wangtun-p09"]}
  ],
  "notes": [

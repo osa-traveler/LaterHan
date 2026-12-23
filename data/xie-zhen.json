@@ -7,7 +7,7 @@
  ],
  "events": [
   {"id": "xiezhen-e01", "person": "xie-zhen", "kind": "評価", "layer": "本文", "summary": "字は子㣲。邊讓と林宗を訪ねれば夜まで連日語った。林宗は「英才余りあるが、ともに道に入らない。惜しい」と言った。", "participants": [{"role": "評価者", "name": "林宗", "person": "guo-linzong"}, {"role": "相手", "name": "邊譲", "person": "bian-rang"}], "evidence": ["xiezhen-p01"], "links": [{"to": "xiezhen-e02", "kind": "経路"}]},
-  {"id": "xiezhen-e02", "person": "xie-zhen", "kind": "評価", "layer": "本文", "summary": "のち細行に拘らず、時に毀られた。讓は曹操を軽侮して殺された。", "participants": [{"role": "殺した者", "name": "曹操", "person": "cao-cao"}, {"role": "殺された者", "name": "譲", "person": "bian-rang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xiezhen-p02"]}
+  {"id": "xiezhen-e02", "person": "xie-zhen", "kind": "評価", "layer": "本文", "summary": "のち細行に拘らず、時に毀られた。讓は曹操を軽侮して殺された。", "participants": [{"role": "ほかの人を殺した者", "name": "曹操", "person": "cao-cao"}, {"role": "殺された者", "name": "譲", "person": "bian-rang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xiezhen-p02"]}
  ],
  "surveys": [
   {"person": "xie-zhen", "topic": "孝廉", "status": "記載なし", "note": "郭太傳の附の謝甄の記事を終わりまで読んだ。孝廉の記事は無い。"}

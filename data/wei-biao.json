@@ -17,16 +17,17 @@
   {"id": "weibiao-p13", "layer": "本文", "quote": "永元元年卒"},
   {"id": "weibiao-p14", "layer": "本文", "quote": "彪清儉好施禄賜分與宗族家無餘財著書十二篇號曰韋卿子"},
   {"id": "weibiao-p15", "layer": "本文", "quote": "是時陳事者多言郡國貢舉率非功次故守職益懈而吏事寖疏咎在州郡"},
-  {"id": "weibiao-p16", "layer": "本文", "quote": "夫人才行少能相兼"}
+  {"id": "weibiao-p16", "layer": "本文", "quote": "夫人才行少能相兼"},
+  {"id": "weibiao-v01", "layer": "本文", "quote": "拜為奉車都尉"}
  ],
  "events": [
   {"id": "weibiao-e01", "person": "wei-biao", "kind": "行状", "layer": "本文", "summary": "字は孟達。前漢の丞相の子孫。父母の喪に三年廬を出ず、痩せて骨が立ち、治すのに数年かかった。", "evidence": ["weibiao-p01", "weibiao-p02"], "links": [{"to": "weibiao-e02", "kind": "作用"}]},
   {"id": "weibiao-e02", "person": "wei-biao", "kind": "推薦", "category": "孝廉", "date_original": "建武末", "layer": "本文", "count_status": "1件", "summary": "建武の末に孝廉に挙げられた。", "evidence": ["weibiao-p03"], "links": [{"to": "weibiao-e08", "kind": "経路"}]},
   {"id": "weibiao-e08", "person": "wei-biao", "kind": "任命", "office": "郎中", "layer": "本文", "summary": "郎中に除された。病で帰って教授し、三輔の儒者に慕われた。", "evidence": ["weibiao-p03"], "links": [{"to": "weibiao-e03", "kind": "経路"}, {"to": "weibiao-e05", "kind": "作用"}]},
-  {"id": "weibiao-e03", "person": "wei-biao", "kind": "任命", "office": "謁者・魏郡太守・左中郎將・長樂衛尉・奉車都尉", "date_original": "永平六年", "date_reading": {"era": "永平", "year": 6, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "顯宗に召されて謁者、魏郡太守。肅宗の左中郎將、長樂衞尉、奉車都尉。政の寛厚を説いた。", "participants": [{"role": "召した者", "name": "顯宗", "person": "ming-di"}, {"role": "命じた者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["weibiao-p04", "weibiao-p05"], "links": [{"to": "weibiao-e04", "kind": "経路"}]},
+  {"id": "weibiao-e03", "person": "wei-biao", "kind": "任命", "office": "謁者・魏郡太守・左中郎將・長樂衛尉・奉車都尉", "date_original": "永平六年", "date_reading": {"era": "永平", "year": 6, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "顯宗に召されて謁者、魏郡太守。肅宗の左中郎將、長樂衞尉、奉車都尉。政の寛厚を説いた。", "participants": [{"role": "召した者", "name": "顯宗", "person": "ming-di"}, {"role": "命じた者", "name": "肅宗", "person": "zhang-di"}], "evidence": ["weibiao-p04", "weibiao-p05", "weibiao-v01"], "links": [{"to": "weibiao-e04", "kind": "経路"}]},
   {"id": "weibiao-e04", "person": "wei-biao", "kind": "進言", "date_original": "建初七年", "date_reading": {"era": "建初", "year": 7, "certainty": "文脈", "reason": "前に出る「建初」の年の数えに続く。"}, "layer": "本文", "summary": "西巡に従い、三輔の旧事を問われて髙祖・中宗の功臣の子孫を記せと建言し、蕭何の末孫が酇侯に封じられた。", "participants": [{"role": "納れた者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["weibiao-p06", "weibiao-p07"]},
   {"id": "weibiao-e05", "person": "wei-biao", "kind": "議", "office": "大鴻臚", "layer": "本文", "summary": "郡國の貢挙が功次によらず職が怠るという議に、「忠臣は必ず孝子の門に求める」「士は才と行いを先とし、閥閲だけによるべきでない。要は二千石を選ぶこと」と答え、納れられた。", "participants": [{"role": "納れた者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["weibiao-p08", "weibiao-p09"], "links": [{"to": "weibiao-e06", "kind": "経路"}]},
-  {"id": "weibiao-e06", "person": "wei-biao", "kind": "上疏", "layer": "本文", "summary": "苛刻を能とする世に、尚書を郎から選べば小賢しいだけだ、州宰を歴た者を選べ、令史を省け、二千石は妄りに遷すなと諫めた。", "participants": [{"role": "納れた者", "name": "帝"}], "evidence": ["weibiao-p10", "weibiao-p11", "weibiao-p12"], "links": [{"to": "weibiao-e07", "kind": "経路"}]},
+  {"id": "weibiao-e06", "person": "wei-biao", "kind": "上疏", "layer": "本文", "summary": "苛刻を能とする世に、尚書を郎から選べば小賢しいだけだ、州宰を歴た者を選べ、令史を省け、二千石は妄りに遷すなと諫めた。", "participants": [{"role": "納れた者", "name": "帝", "person": "zhang-di", "id_certainty": "文脈", "id_reason": "文脈から、章帝の時のこと。"}], "evidence": ["weibiao-p10", "weibiao-p11", "weibiao-p12"], "links": [{"to": "weibiao-e07", "kind": "経路"}]},
   {"id": "weibiao-e07", "person": "wei-biao", "kind": "死", "date_original": "永元元年", "date_reading": {"era": "永元", "year": 1, "certainty": "文脈", "reason": "前に出る「永元」の年の数えに続く。"}, "layer": "本文", "summary": "病が篤いと退くのを許され、永元元年に死んだ。禄は宗族に分け、家に余財が無かった。韋卿子十二篇を著した。", "evidence": ["weibiao-p13", "weibiao-p14"]}
  ],
  "notes": [

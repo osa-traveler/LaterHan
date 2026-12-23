@@ -26,7 +26,7 @@
   {"id": "weixiao-p22", "layer": "本文", "quote": "則知其道有足懷者所以棲有四方之桀士至投死絶亢而不悔者矣"}
  ],
  "events": [
-  {"id": "weixiao-e01", "person": "wei-xiao", "kind": "出仕", "layer": "本文", "summary": "字は季孟、天水成紀の人。州郡に仕え、王莽の國師の劉歆に引かれて士となった。", "participants": [{"role": "用いた者", "name": "劉歆"}], "evidence": ["weixiao-p01"], "links": [{"to": "weixiao-e02", "kind": "作用"}]},
+  {"id": "weixiao-e01", "person": "wei-xiao", "kind": "出仕", "layer": "本文", "summary": "字は季孟、天水成紀の人。州郡に仕え、王莽の國師の劉歆に引かれて士となった。", "participants": [{"role": "用いた者", "name": "劉歆", "person": "liu-xin"}], "evidence": ["weixiao-p01"], "links": [{"to": "weixiao-e02", "kind": "作用"}]},
   {"id": "weixiao-e02", "person": "wei-xiao", "kind": "推戴", "layer": "本文", "summary": "季父の崔らの起兵を「兵は凶事、宗族に何の罪が」と止めたが、素より名があり経書を好むとして上將軍に推された。", "participants": [{"role": "立てた者", "name": "崔"}], "evidence": ["weixiao-p02", "weixiao-p03"], "links": [{"to": "weixiao-e03", "kind": "経路"}]},
   {"id": "weixiao-e03", "person": "wei-xiao", "kind": "招聘", "layer": "本文", "summary": "平陵の方望を軍師に招き、その説で漢の廟を立てて三十一将が盟い、王莽の罪を数える檄を送って隴西から敦煌まで下した。", "participants": [{"role": "招かれた者", "name": "方望"}], "evidence": ["weixiao-p04", "weixiao-p05", "weixiao-p06"], "links": [{"to": "weixiao-e04", "kind": "作用"}]},
   {"id": "weixiao-e04", "person": "wei-xiao", "kind": "徴召", "office": "御史大夫", "date_original": "更始二年", "layer": "本文", "summary": "更始に徴されると、方望は止め、聴かれずに去った。長安で、叔父の義らの叛く謀を告げて御史大夫となった。", "participants": [{"role": "去った者", "name": "方望"}], "evidence": ["weixiao-p07", "weixiao-p08"], "links": [{"to": "weixiao-e05", "kind": "作用"}]},

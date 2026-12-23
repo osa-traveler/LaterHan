@@ -11,12 +11,13 @@
   {"id": "zhishou-p07", "layer": "本文", "quote": "譏刺憲等厲音正色辭㫖甚切"},
   {"id": "zhishou-p08", "layer": "本文", "quote": "憲怒䧟壽以買公田誹謗下吏當誅侍御史何敞上疏理之"},
   {"id": "zhishou-p09", "layer": "本文", "quote": "書奏壽得減死論徙合浦未行自殺"},
-  {"id": "zhishou-p10", "layer": "本文", "quote": "子壽壽字伯孝"}
+  {"id": "zhishou-p10", "layer": "本文", "quote": "子壽壽字伯孝"},
+  {"id": "zhishou-v01", "layer": "本文", "quote": "三遷尚書令"}
  ],
  "events": [
   {"id": "zhishou-e01", "person": "zhi-shou", "kind": "推薦", "category": "孝廉", "layer": "本文", "count_status": "1件", "summary": "字は伯孝。文章を善くし、廉能で称され、孝廉に挙げられた。", "evidence": ["zhishou-p01"], "links": [{"to": "zhishou-e02", "kind": "経路"}]},
   {"id": "zhishou-e02", "person": "zhi-shou", "kind": "治績", "office": "冀州刺史", "layer": "本文", "summary": "冀州刺史として、從事を王國に専住させ督郵の舎を王宮の外に移して、動静をすぐ奏させた。三年で冀州は肅清された。", "evidence": ["zhishou-p02", "zhishou-p03"], "links": [{"to": "zhishou-e03", "kind": "経路"}]},
-  {"id": "zhishou-e03", "person": "zhi-shou", "kind": "任命", "office": "尚書令・京兆尹", "layer": "本文", "summary": "尚書令として独り進見し、肅宗に智策を奇とされて京兆尹。恐れられつつ誠で吏に下り、欺く者は無かった。", "participants": [{"role": "相手", "name": "肅宗", "person": "zhang-di"}], "evidence": ["zhishou-p04", "zhishou-p05"], "links": [{"to": "zhishou-e04", "kind": "経路"}]},
+  {"id": "zhishou-e03", "person": "zhi-shou", "kind": "任命", "office": "尚書令・京兆尹", "layer": "本文", "summary": "尚書令として独り進見し、肅宗に智策を奇とされて京兆尹。恐れられつつ誠で吏に下り、欺く者は無かった。", "participants": [{"role": "相手", "name": "肅宗", "person": "zhang-di"}], "evidence": ["zhishou-p04", "zhishou-p05", "zhishou-v01"], "links": [{"to": "zhishou-e04", "kind": "経路"}]},
   {"id": "zhishou-e04", "person": "zhi-shou", "kind": "弾劾", "office": "尚書僕射", "layer": "本文", "summary": "尚書僕射のとき、竇憲の請託の書を持った門生を獄に送り、王莽を引いて上書し、匈奴征伐と第宅を朝会で声を厲して譏った。", "participants": [{"role": "弾劾された者", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["zhishou-p06", "zhishou-p07"]},
   {"id": "zhishou-e05", "person": "zhi-shou", "kind": "死", "layer": "本文", "summary": "憲は公田を買った罪に陥れた。何敞の上疏で死を減じて合浦へ徙されることになったが、行く前に自殺した。", "participants": [{"role": "陥れた者", "name": "憲", "person": "dou-xian", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "救済者", "name": "何敞", "person": "he-chang"}], "evidence": ["zhishou-p08", "zhishou-p09"], "links": [{"to": "zhishou-e04", "kind": "応答"}]}
  ],

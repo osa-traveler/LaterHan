@@ -13,6 +13,7 @@ import unittest
 from pathlib import Path
 
 from laterhan import cli, db, export
+from laterhan.offices import Catalog
 from laterhan.wikitext import UnknownMarkup, build_volume, page_segments
 
 PAGE = (
@@ -285,6 +286,41 @@ class DatabaseTest(unittest.TestCase):
             "SELECT office, COUNT(*) AS n FROM events WHERE person_id = 'hu-guang' AND layer = '本文' "
             "AND kind IN ('任命', '昇進') AND office IN ('司空', '司徒', '太尉', '太傅') GROUP BY office").fetchall()
         self.assertEqual({r["office"]: r["n"] for r in rows}, {"司空": 1, "司徒": 2, "太尉": 3, "太傅": 1})
+
+    def test_offices_are_split_and_catalogued(self):
+        """まとめて書いた官は一つずつに割れ、任地と兼摂が分かれる。"""
+        rows = lambda e: [tuple(r) for r in self.con.execute(
+            "SELECT title, place, duty FROM event_offices WHERE event_id = ? ORDER BY seq", (e,))]
+        self.assertEqual(rows("yb-e06")[0], ("刺史", "豫州", None))
+        self.assertEqual(len([r for r in rows("yb-e06") if r[0] == "刺史"]), 4)
+        missing = self.con.execute(
+            "SELECT id FROM events WHERE office IS NOT NULL AND id NOT IN (SELECT event_id FROM event_offices)").fetchall()
+        self.assertEqual(missing, [])
+
+    def test_same_event_in_two_books(self):
+        """「同事」は、別の底本に拠る出来事どうしを結ぶ。片方の書だけの根拠では張らない。"""
+        books = lambda e: {r[0] for r in self.con.execute(
+            "SELECT DISTINCT p.source_id FROM event_evidence x JOIN passages p ON p.id = x.passage_id WHERE x.event_id = ?", (e,))}
+        rows = self.con.execute("SELECT from_event, to_event FROM event_links WHERE kind = '同事'").fetchall()
+        self.assertGreater(len(rows), 0)
+        for r in rows:
+            self.assertEqual(books(r["from_event"]), {"wikisource-skqs-sgz"}, r["from_event"])
+            self.assertEqual(books(r["to_event"]), {"wikisource-skqs"}, r["to_event"])
+
+    def test_unknown_office_is_not_read(self):
+        catalog = Catalog({"office_chars": {"禄": "祿"}, "office_groups": [
+            {"group": "中央", "titles": [{"title": "光祿大夫"}]},
+            {"group": "郡", "titles": [], "local": [{"suffix": "太守", "title": "太守"}]}]})
+        read = lambda t: [(o["title"], o["place"], o["duty"]) for o in catalog.read(t)]
+        self.assertEqual(read("守光禄大夫・行南陽太守事"), [("光祿大夫", None, "守"), ("太守", "南陽", "行")])
+        self.assertEqual(read("架空の官"), [(None, None, None)])
+
+    def test_same_name_is_linked_or_explained(self):
+        """登録した人と同じ姓名の者は、結び付けるか、別の人とした理由を残す。"""
+        rows = self.con.execute(
+            "SELECT p.event_id, p.name FROM event_participants p JOIN persons q ON q.name = p.name "
+            "WHERE p.party_kind = '未登録' AND p.mention_id IS NULL").fetchall()
+        self.assertEqual([tuple(r) for r in rows], [])
 
     def test_eras_are_continuous_and_have_evidence(self):
         rows = self.con.execute("SELECT * FROM eras ORDER BY seq").fetchall()

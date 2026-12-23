@@ -121,11 +121,12 @@ CREATE TABLE IF NOT EXISTS event_evidence (
 --   経路：from が to に進んだ（推薦→試験→任命）
 --   応答：from は to への応答（辞退→推薦）
 --   異説：from は to の別の伝え（注→本文）
+--   同事：from と to は、別の書が書いた同じ出来事（三國志→後漢書）。食い違っていてもよい
 --   作用：from が to に働いた（妨害・救済→任命）
 CREATE TABLE IF NOT EXISTS event_links (
     from_event TEXT NOT NULL REFERENCES events(id) ON DELETE CASCADE,
     to_event   TEXT NOT NULL REFERENCES events(id),
-    kind       TEXT NOT NULL CHECK (kind IN ('経路', '応答', '異説', '作用')),
+    kind       TEXT NOT NULL CHECK (kind IN ('経路', '応答', '異説', '作用', '同事')),
     certainty  TEXT NOT NULL CHECK (certainty IN ('明記', '文脈', '推定')),
     note       TEXT,
     PRIMARY KEY (from_event, to_event, kind)
@@ -179,6 +180,24 @@ CREATE TABLE IF NOT EXISTS note_refs (
     ref_kind TEXT NOT NULL CHECK (ref_kind IN ('出来事', '関係', '根拠')),
     ref_id   TEXT NOT NULL,
     PRIMARY KEY (note_id, ref_kind, ref_id)
+);
+
+-- 官の一覧（data/offices.json）。標準の官名と分類
+CREATE TABLE IF NOT EXISTS offices (
+    title TEXT PRIMARY KEY,
+    grp   TEXT NOT NULL,
+    seq   INTEGER NOT NULL
+);
+
+-- 出来事に書かれた官を、一つずつに割ったもの。events.office から作り直す
+CREATE TABLE IF NOT EXISTS event_offices (
+    event_id TEXT NOT NULL REFERENCES events(id) ON DELETE CASCADE,
+    seq      INTEGER NOT NULL,       -- 出来事の中で書かれた順
+    written  TEXT NOT NULL,          -- 記録の書き方
+    title    TEXT NOT NULL REFERENCES offices(title),
+    place    TEXT,                   -- 任地や官の頭の名（潁川、度遼 など）。字体はならしてある
+    duty     TEXT,                   -- 守・行・領・參・給事・自称・贈。ふつうの任命なら空
+    PRIMARY KEY (event_id, seq)
 );
 
 -- 出来事の種類の一覧と分類。events.kind はここに登録した名だけを使う（投入のときに確かめる）。

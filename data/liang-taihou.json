@@ -14,12 +14,13 @@
   {"id": "lth-p09", "layer": "本文", "quote": "而兄大将軍冀鴆殺質帝專權暴濫忌害忠良數以邪説疑誤太后遂立桓帝而誅李固太后又溺於宦官多所封寵以此天下失望"},
   {"id": "lth-p10", "layer": "本文", "quote": "和平元年春歸政於帝太后寝疾遂篤"},
   {"id": "lth-p11", "layer": "本文", "quote": "後二日而崩在位十九年年四十五合葬憲陵"},
-  {"id": "lth-a02", "layer": "本文", "juan": 7, "juan_common": "7", "biography": null, "quote": "甲寅皇太后梁氏崩"}
+  {"id": "lth-a02", "layer": "本文", "juan": 7, "juan_common": "7", "biography": null, "quote": "甲寅皇太后梁氏崩"},
+  {"id": "lth-v01", "layer": "本文", "quote": "遂以為貴人"}
  ],
  "events": [
   {"id": "lth-e01", "person": "liang-taihou", "kind": "出自", "layer": "本文", "summary": "諱は妠。大将軍の梁商の女。", "participants": [{"role": "父", "name": "商", "person": "liang-shang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lth-p01"]},
   {"id": "lth-e02", "person": "liang-taihou", "kind": "学業", "layer": "本文", "summary": "九歳で論語を誦し、韓詩を治めた。列女の図画を左右に置いて自ら戒めた。父の商は、一族を興すのはこの女かもしれないと、弟たちに言った。", "participants": [{"role": "評価者", "name": "商", "person": "liang-shang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["lth-p02"]},
-  {"id": "lth-e03", "person": "liang-taihou", "kind": "任命", "office": "貴人", "date_original": "永建三年", "layer": "本文", "summary": "十三歳で姑とともに掖庭に入り、貴人となった。寵を独り占めせず、均しく恩を施すよう帝に願い、帝はいっそう敬った。", "evidence": ["lth-p03", "lth-p04"]},
+  {"id": "lth-e03", "person": "liang-taihou", "kind": "任命", "office": "貴人", "date_original": "永建三年", "layer": "本文", "summary": "十三歳で姑とともに掖庭に入り、貴人となった。寵を独り占めせず、均しく恩を施すよう帝に願い、帝はいっそう敬った。", "evidence": ["lth-p03", "lth-p04", "lth-v01"]},
   {"id": "lth-e04", "person": "liang-taihou", "kind": "任命", "office": "皇后", "date_original": "陽嘉元年", "layer": "本文", "summary": "皇后に立った。日月の異変があるたび、服を改めて過ちを省みた。", "evidence": ["lth-p05", "lth-p06", "lth-a01"]},
   {"id": "lth-e05", "person": "liang-taihou", "kind": "参政", "office": "皇太后", "date_original": "建康元年", "layer": "本文", "summary": "順帝が崩じ、二歳の冲帝を立てて朝に臨んだ。冲帝も崩じ、質帝を立て、なお政を執った。", "participants": [{"role": "立てられた者", "name": "冲帝", "person": "chong-di"}, {"role": "立てられた者", "name": "質帝", "person": "zhi-di"}], "evidence": ["lth-p07"]},
   {"id": "lth-e06", "person": "liang-taihou", "kind": "任用", "layer": "本文", "summary": "各地の乱と重い賦役のなか、太尉の李固らに委ね、忠良を抜き、節約に務めた。貪る者を誅し廃し、賊を討って、海内は静まった。", "participants": [{"role": "用いられた者", "name": "李固", "person": "li-gu"}], "evidence": ["lth-p08"]},

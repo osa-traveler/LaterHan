@@ -11,7 +11,8 @@
  ],
  "events": [
   {"id": "dongjun-e01", "person": "dong-jun", "kind": "学業", "layer": "本文", "summary": "字は文伯、犍為資中の人。大鴻臚の王臨に師事して慶氏禮を習った。", "participants": [{"role": "師", "name": "王臨"}], "evidence": ["dongjun-p01"]},
-  {"id": "dongjun-e02", "person": "dong-jun", "kind": "推薦", "category": "明經", "office": "廪犧令", "date_original": "元始中", "layer": "本文", "count_status": "1件", "summary": "元始中、明經に挙げられて廪犧令に遷り、病で去った。", "evidence": ["dongjun-p02"], "links": [{"to": "dongjun-e03", "kind": "経路"}]},
+  {"id": "dongjun-e02", "person": "dong-jun", "kind": "推薦", "category": "明經", "date_original": "元始中", "layer": "本文", "count_status": "1件", "summary": "元始中、明經に挙げられて廪犧令に遷り、病で去った。", "evidence": ["dongjun-p02"], "links": [{"to": "dongjun-w01", "kind": "経路"}]},
+  {"id": "dongjun-w01", "person": "dong-jun", "kind": "任命", "office": "廪犧令", "date_original": "元始中", "layer": "本文", "summary": "廪犧令となった。", "evidence": ["dongjun-p02"], "links": [{"to": "dongjun-e03", "kind": "経路"}]},
   {"id": "dongjun-e03", "person": "dong-jun", "kind": "推薦", "category": "孝廉", "date_original": "建武中", "layer": "本文", "count_status": "1件", "summary": "建武中、孝廉に挙げられた。", "evidence": ["dongjun-p03"], "links": [{"to": "dongjun-e04", "kind": "経路"}]},
   {"id": "dongjun-e04", "person": "dong-jun", "kind": "辟召", "date_original": "建武中", "layer": "本文", "count_status": "1件", "summary": "司徒府に辟され、たびたび政を言った。", "evidence": ["dongjun-p04"], "links": [{"to": "dongjun-e05", "kind": "経路"}]},
   {"id": "dongjun-e05", "person": "dong-jun", "kind": "事績", "office": "博士", "date_original": "永平中", "layer": "本文", "summary": "永平中に博士。五郊の祭祀と宗廟の礼楽・威儀・章服を創るのに参議し、多く用いられて通儒と称された。", "evidence": ["dongjun-p05"], "links": [{"to": "dongjun-e06", "kind": "経路"}]},

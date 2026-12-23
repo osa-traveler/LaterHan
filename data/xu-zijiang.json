@@ -19,7 +19,7 @@
  ],
  "events": [
   {"id": "xsh-e01", "person": "xu-zijiang", "kind": "出自", "layer": "本文", "summary": "字は子將、汝南平輿の人。若くして名節を峻くし、人倫を好んだ。士を抜く者を言うとき、みな許・郭と称えた。", "participants": [{"role": "合わせて書かれる者", "name": "郭", "person": "guo-linzong", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xsh-p01", "xsh-p02"]},
-  {"id": "xsh-e02", "person": "xu-zijiang", "kind": "地方属吏", "office": "郡功曹", "layer": "本文", "summary": "郡の功曹となり、太守の徐璆に敬われた。府中は子將が吏になると聞き、操行を改めた。", "participants": [{"role": "用いた者", "name": "徐璆"}], "evidence": ["xsh-p03"]},
+  {"id": "xsh-e02", "person": "xu-zijiang", "kind": "地方属吏", "office": "郡功曹", "layer": "本文", "summary": "郡の功曹となり、太守の徐璆に敬われた。府中は子將が吏になると聞き、操行を改めた。", "participants": [{"role": "用いた者", "name": "徐璆", "person": "xu-qiu"}], "evidence": ["xsh-p03"]},
   {"id": "xsh-e03", "person": "xu-zijiang", "kind": "逸話", "layer": "本文", "summary": "豪俠の袁紹は、濮陽令を去って盛んな車徒で帰り、郡界に入ると「この輿服を許子將に見せられない」と賓客を帰し、一両の車で家に入った。", "participants": [{"role": "相手", "name": "袁紹", "person": "yuan-shao"}], "evidence": ["xsh-p04"]},
   {"id": "xsh-e04", "person": "xu-zijiang", "kind": "批判", "layer": "本文", "summary": "潁川で長者と遊んでも陳寔には会わず、陳蕃の妻の葬りにも独り行かなかった。「太丘は道が広く、広ければ周くしがたい。仲舉は性が峻しく、峻しければ通じにくい」と言った。", "participants": [{"role": "評された者", "name": "陳寔", "person": "chen-shi"}, {"role": "評された者", "name": "陳蕃", "person": "chen-fan"}], "evidence": ["xsh-p05", "xsh-p06"]},
   {"id": "xsh-e05", "person": "xu-zijiang", "kind": "人物評", "layer": "本文", "summary": "微賤のころの曹操が、辞を卑くし礼を厚くして評を求めた。劭は人を鄙しんで答えず、操は隙をうかがって脅した。やむをえず「君は清平の姦賊、乱世の英雄」と言うと、操は大いに悦んで去った。", "participants": [{"role": "評された者", "name": "曹操", "person": "cao-cao"}, {"role": "迫った者", "name": "操", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["xsh-p07"]},

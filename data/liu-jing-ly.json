@@ -10,7 +10,7 @@
  ],
  "events": [
   {"id": "liujingly-e01", "person": "liu-jing-ly", "kind": "行状", "layer": "本文", "summary": "恭孝で経学を好み、顯宗に最も愛された。太后の遺した金寳を悉く賜った。", "participants": [{"role": "相手", "name": "顯宗", "person": "ming-di"}, {"role": "母", "name": "光烈皇后", "person": "yin-lihua"}], "evidence": ["liujingly-p01", "liujingly-p02"], "links": [{"to": "liujingly-e02", "kind": "作用"}]},
-  {"id": "liujingly-e02", "person": "liu-jing-ly", "kind": "行状", "layer": "本文", "summary": "莒に都し、宮の壁帯まで金銀で飾った。詩賦を上して帝に嘉された。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["liujingly-p03"], "links": [{"to": "liujingly-e03", "kind": "経路"}]},
+  {"id": "liujingly-e02", "person": "liu-jing-ly", "kind": "行状", "layer": "本文", "summary": "莒に都し、宮の壁帯まで金銀で飾った。詩賦を上して帝に嘉された。", "participants": [{"role": "相手", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "文脈から、明帝の時のこと。"}], "evidence": ["liujingly-p03"], "links": [{"to": "liujingly-e03", "kind": "経路"}]},
   {"id": "liujingly-e03", "person": "liu-jing-ly", "kind": "転任", "layer": "本文", "summary": "城陽景王の祠の神が、宮中は不便と言うので、開陽へ徙ることを願って許された。三十一年で死んだ。", "participants": [{"role": "相手", "name": "肅宗", "person": "zhang-di"}], "evidence": ["liujingly-p04", "liujingly-p05"]}
  ],
  "surveys": [

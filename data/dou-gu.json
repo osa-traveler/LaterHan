@@ -10,10 +10,11 @@
   {"id": "dougu-p06", "layer": "本文", "quote": "固遂破白山降車師"},
   {"id": "dougu-p07", "layer": "本文", "quote": "秉傳固在邊數年羌胡服其恩信"},
   {"id": "dougu-p08", "layer": "本文", "quote": "徵固代魏應為大鴻臚"},
-  {"id": "dougu-p09", "layer": "本文", "quote": "七年代馬防為光祿勲明年復代馬防為衞尉固久歴大位甚見尊貴賞賜租祿貲累巨億而性謙儉愛人好施士以此稱之章和二年卒"}
+  {"id": "dougu-p09", "layer": "本文", "quote": "七年代馬防為光祿勲明年復代馬防為衞尉固久歴大位甚見尊貴賞賜租祿貲累巨億而性謙儉愛人好施士以此稱之章和二年卒"},
+  {"id": "dougu-v01", "layer": "本文", "quote": "顯宗即位遷中郎將監羽林士"}
  ],
  "events": [
-  {"id": "dougu-e01", "person": "dou-gu", "kind": "任命", "office": "黄門侍郎・中郎將", "layer": "本文", "summary": "字は孟孫。公主を尚って黄門侍郎。兵法を喜んだ。顯宗の中郎將。從兄の穆の罪で十余年廃された。", "evidence": ["dougu-p01", "dougu-p02"], "links": [{"to": "dougu-e02", "kind": "経路"}]},
+  {"id": "dougu-e01", "person": "dou-gu", "kind": "任命", "office": "黃門侍郎・中郎將", "layer": "本文", "summary": "字は孟孫。公主を尚って黄門侍郎。兵法を喜んだ。顯宗の中郎將。從兄の穆の罪で十余年廃された。", "evidence": ["dougu-p01", "dougu-p02", "dougu-v01"], "links": [{"to": "dougu-e02", "kind": "経路"}]},
   {"id": "dougu-e02", "person": "dou-gu", "kind": "戦功", "office": "奉車都尉", "date_original": "十五年冬", "date_reading": {"era": "永平", "year": 15, "certainty": "文脈", "reason": "前に出る「永平」の年の数えに続く。"}, "layer": "本文", "summary": "永平十五年に奉車都尉、翌年、天山で呼衍王を破り、蒲類海まで追って伊吾盧城に吏士を留めた。同時に出た四路のうち、固だけに功があった。", "participants": [{"role": "共同者", "name": "耿秉", "person": "geng-bing"}, {"role": "共同者", "name": "祭彤", "person": "zhai-rong"}], "evidence": ["dougu-p03", "dougu-p04", "dougu-p05"], "links": [{"to": "dougu-e03", "kind": "経路"}]},
   {"id": "dougu-e03", "person": "dou-gu", "kind": "戦功", "date_original": "明年", "date_reading": {"era": "永平", "year": 17, "certainty": "文脈", "reason": "前の天山の戦いの「明年」。"}, "layer": "本文", "summary": "翌年、耿秉と車師を降した。辺に数年いて、羌胡がその恩信に服した。", "participants": [{"role": "共同者", "name": "秉", "person": "geng-bing", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["dougu-p06", "dougu-p07"], "links": [{"to": "dougu-e04", "kind": "経路"}]},
   {"id": "dougu-e04", "person": "dou-gu", "kind": "任命", "office": "大鴻臚・光祿勲・衞尉", "layer": "本文", "summary": "大鴻臚、光祿勲、衞尉。賞賜は巨億だったが謙倹で人を愛し施しを好んだ。章和二年に死んだ。", "participants": [{"role": "前任", "name": "魏應", "person": "wei-ying"}, {"role": "前任", "name": "馬防", "person": "ma-fang"}], "evidence": ["dougu-p08", "dougu-p09"]}

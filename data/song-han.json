@@ -8,7 +8,8 @@
   {"id": "songhan-p04", "layer": "本文", "quote": "将授三事未剋而終朝廷愍悼"}
  ],
  "events": [
-  {"id": "songhan-e01", "person": "song-han", "kind": "推薦", "category": "茂才", "office": "西河太守", "layer": "本文", "count_status": "1件", "summary": "字は仲和。経と行いで名があり、茂才に挙げられて西河太守。", "evidence": ["songhan-p01"], "links": [{"to": "songhan-e02", "kind": "経路"}]},
+  {"id": "songhan-e01", "person": "song-han", "kind": "推薦", "category": "茂才", "layer": "本文", "count_status": "1件", "summary": "字は仲和。経と行いで名があり、茂才に挙げられて西河太守。", "evidence": ["songhan-p01"], "links": [{"to": "songhan-w01", "kind": "経路"}]},
+  {"id": "songhan-w01", "person": "song-han", "kind": "任命", "office": "西河太守", "count_original": "四遷", "layer": "本文", "summary": "四たび遷って西河太守となった。", "evidence": ["songhan-p01"], "links": [{"to": "songhan-e02", "kind": "経路"}]},
   {"id": "songhan-e02", "person": "song-han", "kind": "治績", "office": "東平相・度遼將軍・太僕・太中大夫", "date_original": "永建元年", "date_reading": {"era": "永建", "year": 1, "certainty": "文脈", "reason": "前に出る「永建」の年の数えに続く。"}, "layer": "本文", "summary": "東平相、度遼將軍として威恩で称され、太僕となった。病で退いて太中大夫。", "evidence": ["songhan-p02"]},
   {"id": "songhan-e03", "person": "song-han", "kind": "死", "layer": "本文", "summary": "「清修で雪のように白く、正直で邪が無い。三事を授けようとして果たせず終わった」と策書が惜しんだ。", "evidence": ["songhan-p03", "songhan-p04"], "links": [{"to": "songhan-e02", "kind": "応答"}]}
  ],

@@ -9,7 +9,8 @@
  ],
  "events": [
   {"id": "zhangxun-e01", "person": "zhang-xun", "kind": "学業", "layer": "本文", "summary": "字は子儁、濟陰定陶の人。太学に遊び、左氏春秋を誦し、大夏侯尚書を教えた。", "evidence": ["zhangxun-p01"]},
-  {"id": "zhangxun-e02", "person": "zhang-xun", "kind": "推薦", "category": "髙第", "office": "議郎", "layer": "本文", "count_status": "1件", "summary": "公府に辟され、髙第に挙げられて議郎となった。", "evidence": ["zhangxun-p02"], "links": [{"to": "zhangxun-e03", "kind": "経路"}]},
+  {"id": "zhangxun-e02", "person": "zhang-xun", "kind": "推薦", "category": "髙第", "layer": "本文", "count_status": "1件", "summary": "公府に辟され、髙第に挙げられて議郎となった。", "evidence": ["zhangxun-p02"], "links": [{"to": "zhangxun-w01", "kind": "経路"}]},
+  {"id": "zhangxun-w01", "person": "zhang-xun", "kind": "任命", "office": "議郎", "layer": "本文", "summary": "議郎となった。", "evidence": ["zhangxun-p02"], "links": [{"to": "zhangxun-e03", "kind": "経路"}]},
   {"id": "zhangxun-e03", "person": "zhang-xun", "kind": "事績", "office": "侍中", "layer": "本文", "summary": "蔡邕とともに、六経の文字を定めるよう奏した。侍中として秘書をつかさどり、政の得失を陳べた。", "participants": [{"role": "共同者", "name": "蔡邕", "person": "cai-yong"}], "evidence": ["zhangxun-p03"], "links": [{"to": "zhangxun-e04", "kind": "経路"}]},
   {"id": "zhangxun-e04", "person": "zhang-xun", "kind": "任命", "office": "丹陽太守・尚書・大司農", "layer": "本文", "summary": "丹陽太守となって恵みの教えがあり、光和七年に尚書、大司農に遷った。初平中に在官で死んだ。", "evidence": ["zhangxun-p04"]}
  ],

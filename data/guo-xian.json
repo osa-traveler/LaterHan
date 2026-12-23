@@ -14,12 +14,15 @@
  ],
  "events": [
   {"id": "guoxian-e01", "person": "guo-xian", "kind": "進言", "layer": "本文", "summary": "師の王仲子が大司馬の王莽に召されると「礼には来て学ぶがあり、往って教える義は無い」と諫め、講業を終えてから行かせた。莽はひそかに奇とした。", "participants": [{"role": "師", "name": "王仲子"}, {"role": "評価者", "name": "王莽", "person": "wang-mang"}], "evidence": ["guoxian-p01", "guoxian-p02"]},
-  {"id": "guoxian-e02", "person": "guo-xian", "kind": "辞退", "layer": "本文", "summary": "莽が簒奪して郎中とし衣服を賜うと、衣を焼いて東海の浜に逃れた。", "participants": [{"role": "命じた者", "name": "莽"}], "evidence": ["guoxian-p03"], "links": [{"to": "guoxian-e01", "kind": "応答"}]},
+  {"id": "guoxian-e02", "person": "guo-xian", "kind": "辞退", "layer": "本文", "summary": "莽が簒奪して郎中とし衣服を賜うと、衣を焼いて東海の浜に逃れた。", "participants": [{"role": "命じた者", "name": "莽", "person": "wang-mang"}], "evidence": ["guoxian-p03"], "links": [{"to": "guoxian-e01", "kind": "応答"}]},
   {"id": "guoxian-e03", "person": "guo-xian", "kind": "徴召", "category": "有道", "office": "博士", "layer": "本文", "summary": "光武が天下の有道の人を求め、博士に徴した。", "participants": [{"role": "徴した者", "name": "光武", "person": "guangwu-di"}], "evidence": ["guoxian-p04"], "links": [{"to": "guoxian-e02", "kind": "応答"}, {"to": "guoxian-e04", "kind": "経路"}]},
-  {"id": "guoxian-e04", "person": "guo-xian", "kind": "任命", "office": "光祿勲", "date_original": "建武七年", "layer": "本文", "summary": "建武七年、張堪に代わって光祿勲。", "note": "この張堪が漁陽太守の張堪かは確かめていない。", "participants": [{"role": "前任", "name": "張堪"}], "evidence": ["guoxian-p05"], "links": [{"to": "guoxian-e06", "kind": "経路"}]},
+  {"id": "guoxian-e04", "person": "guo-xian", "kind": "任命", "office": "光祿勲", "date_original": "建武七年", "layer": "本文", "summary": "建武七年、張堪に代わって光祿勲。", "note": "この張堪が漁陽太守の張堪かは確かめていない。", "participants": [{"role": "前任", "name": "張堪", "person": "zhang-kan-yy", "id_certainty": "推定", "id_reason": "張堪伝に、光祿勲になったことは無い。張湛の誤りか（guoxian-q90）。", "id_status": "取り消し"}], "evidence": ["guoxian-p05"], "links": [{"to": "guoxian-e06", "kind": "経路"}]},
   {"id": "guoxian-e05", "person": "guo-xian", "kind": "逸話", "layer": "本文", "summary": "南郊の祭で東北に酒を三度噴き「齊國で失火があるので厭勝した」と答えた。のちに齊から、郊の日に火災があったと報告が来たと伝わる。", "evidence": ["guoxian-p06"]},
   {"id": "guoxian-e06", "person": "guo-xian", "kind": "進言", "date_original": "八年", "date_reading": {"era": "建武", "year": 8, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "八年、隗囂を親征する車駕の前に立ち、佩刀で車の靷を断って諫めた。帝は従わず、潁川に兵が起こって戻り「子横の言を用いなかったのが恨めしい」と歎じた。", "participants": [{"role": "敵", "name": "隗囂", "person": "wei-xiao"}], "evidence": ["guoxian-p07"], "links": [{"to": "guoxian-e07", "kind": "作用"}]},
   {"id": "guoxian-e07", "person": "guo-xian", "kind": "議", "layer": "本文", "summary": "匈奴への出兵に反対して争い、地に伏して目が眩むと称し、もう何も言わなかった。帝は「關東の觥觥たる郭子横とは、虚言でなかった」と言った。病で退いた。", "evidence": ["guoxian-p08", "guoxian-p09"]}
+ ],
+ "notes": [
+  {"id": "guoxian-q90", "kind": "未解決点", "person": "guo-xian", "title": "光祿勲の前任は、張堪か張湛か", "detail": "郭憲伝は、建武七年に「代張堪為光祿勲」と書く。張堪伝（巻61）に、光祿勲になったことは出ない。張湛伝（巻57）は「五年拜光祿勲」「七年以病乞身」と書き、年も官も合う。「堪」は「湛」の誤りかもしれない。底本の字のまま置き、張堪とは結び付けていない。", "author": "AI", "status": "調べ中", "next_step": "影印で「堪」の字を見る。ほかの本の字を見る。", "date": "2026-12-23", "events": ["guoxian-e04"], "persons": ["zhang-kan-yy"]}
  ],
  "surveys": [
   {"person": "guo-xian", "topic": "孝廉", "status": "記載なし", "note": "郭憲傳を終わりまで読んだ。有道の徴。孝廉の記事は無い。"}

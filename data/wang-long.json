@@ -8,7 +8,7 @@
  ],
  "events": [
   {"id": "wanglong-e01", "person": "wang-long", "kind": "恩蔭", "office": "郎", "layer": "本文", "summary": "字は文山、馮翊雲陽の人。王莽の時に父の任で郎となった。", "evidence": ["wanglong-p01"], "links": [{"to": "wanglong-e02", "kind": "経路"}]},
-  {"id": "wanglong-e02", "person": "wang-long", "kind": "任用", "office": "左護軍", "layer": "本文", "summary": "河西に避け、竇融の左護軍となった。", "participants": [{"role": "用いた者", "name": "竇融", "person": "dou-rong"}], "evidence": ["wanglong-p02"], "links": [{"to": "wanglong-e03", "kind": "経路"}]},
+  {"id": "wanglong-e02", "person": "wang-long", "kind": "任用", "office": "左䕶軍", "layer": "本文", "summary": "河西に避け、竇融の左護軍となった。", "participants": [{"role": "用いた者", "name": "竇融", "person": "dou-rong"}], "evidence": ["wanglong-p02"], "links": [{"to": "wanglong-e03", "kind": "経路"}]},
   {"id": "wanglong-e03", "person": "wang-long", "kind": "任命", "office": "新汲令", "date_original": "建武中", "layer": "本文", "summary": "建武中に新汲令。詩賦銘書二十六篇を著した。", "evidence": ["wanglong-p03"]}
  ],
  "surveys": [

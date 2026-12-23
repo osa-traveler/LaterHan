@@ -10,11 +10,12 @@
   {"id": "songhong-p06", "layer": "本文", "quote": "望能以忠正導主而令朝廷耽悅鄭聲臣之罪也帝改容謝"},
   {"id": "songhong-p07", "layer": "本文", "quote": "𢎞當讌見御坐新屏風圖畫列女帝數顧視之𢎞正容言曰未見好徳如好色者帝即為徹之"},
   {"id": "songhong-p08", "layer": "本文", "quote": "諺言貴易交富易妻人情乎𢎞曰臣聞貧賤之交不可忘糟糖之妻不下堂帝顧謂主曰事不諧矣"},
-  {"id": "songhong-p09", "layer": "本文", "quote": "𢎞在位五年坐考上黨太守無所據免歸第數年卒無子國除"}
+  {"id": "songhong-p09", "layer": "本文", "quote": "𢎞在位五年坐考上黨太守無所據免歸第數年卒無子國除"},
+  {"id": "songhong-v01", "layer": "本文", "quote": "光武即位徴拜太中大夫"}
  ],
  "events": [
   {"id": "songhong-e01", "person": "song-hong", "kind": "亡命", "layer": "本文", "summary": "字は仲子。赤眉に迫られて召されると、渭橋で水に身を投げ、家人に救われて死んだふりで免れた。", "evidence": ["songhong-p01", "songhong-p02"], "links": [{"to": "songhong-e02", "kind": "経路"}]},
-  {"id": "songhong-e02", "person": "song-hong", "kind": "任命", "office": "太中大夫・大司空", "date_original": "建武二年", "date_reading": {"era": "建武", "year": 2, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "建武二年、王梁に代わって大司空。租と俸を九族に分け、家に資産が無かった。", "participants": [{"role": "前任", "name": "王梁", "person": "wang-liang-yy"}], "evidence": ["songhong-p03"], "links": [{"to": "songhong-e03", "kind": "経路"}, {"to": "songhong-e05", "kind": "経路"}, {"to": "songhong-e06", "kind": "作用"}]},
+  {"id": "songhong-e02", "person": "song-hong", "kind": "任命", "office": "太中大夫・大司空", "date_original": "建武二年", "date_reading": {"era": "建武", "year": 2, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "建武二年、王梁に代わって大司空。租と俸を九族に分け、家に資産が無かった。", "participants": [{"role": "前任", "name": "王梁", "person": "wang-liang-yy"}], "evidence": ["songhong-p03", "songhong-v01"], "links": [{"to": "songhong-e03", "kind": "経路"}, {"to": "songhong-e05", "kind": "経路"}, {"to": "songhong-e06", "kind": "作用"}]},
   {"id": "songhong-e03", "person": "song-hong", "kind": "推薦", "layer": "本文", "count_status": "1件", "summary": "帝に通博の士を問われ桓譚を薦めたが、宴で琴を弾いて帝を喜ばせると聞き、朝服で坐し、席も与えず「道徳で輔けさせるために薦めたのに、鄭聲で雅頌を乱すのか」と責めた。", "participants": [{"role": "相手", "name": "桓譚", "person": "huan-tan"}, {"role": "時の帝", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["songhong-p04", "songhong-p05", "songhong-p06"]},
   {"id": "songhong-e04", "person": "song-hong", "kind": "進言", "layer": "本文", "summary": "帝が宴で屏風の列女の絵を何度も見るのを「徳を好むこと色を好むようなのを、まだ見ません」と正し、帝はすぐ撤した。", "participants": [{"role": "諫められた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["songhong-p07"]},
   {"id": "songhong-e05", "person": "song-hong", "kind": "問答", "layer": "本文", "summary": "寡婦となった湖陽公主が弘を望み、帝は屏風の後ろに坐らせて「貴くなれば友を易え、富めば妻を易える、人情か」と問うた。弘は「貧賤の交わりは忘れられず、糟糠の妻は堂より下さず」と答えた。", "note": "底本は「糟糖」。ふつう「糟糠」とされる。", "participants": [{"role": "問うた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "主", "person": "huyang-gongzhu", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["songhong-p08"]},

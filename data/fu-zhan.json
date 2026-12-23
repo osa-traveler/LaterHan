@@ -17,17 +17,18 @@
   {"id": "fuzhan-p13", "layer": "本文", "quote": "十三年夏徴勅尚書擇拜吏曰未及就位因讌見中暑病卒"},
   {"id": "fuzhan-p14", "layer": "本文", "quote": "自伏生以後世傳經學清静無競故東州號為伏不鬭"},
   {"id": "fuzhan-p15", "layer": "本文", "quote": "質卒子完嗣尚桓帝女陽安長公主女為孝獻皇后曹操弑后誅伏氏國除"},
-  {"id": "fuzhan-p16", "layer": "本文", "quote": "徐二州招降郡國隆移檄告"}
+  {"id": "fuzhan-p16", "layer": "本文", "quote": "徐二州招降郡國隆移檄告"},
+  {"id": "fuzhan-v01", "layer": "本文", "quote": "拜為司直行大司徒事"}
  ],
  "events": [
   {"id": "fuzhan-e01", "person": "fu-zhan", "kind": "出自", "office": "後隊屬正", "layer": "本文", "summary": "字は恵公。九世の祖が濟南の伏生。代々の学を伝え、数百人に教えた。王莽の時に後隊屬正。", "evidence": ["fuzhan-p01", "fuzhan-p02"], "links": [{"to": "fuzhan-e02", "kind": "経路"}]},
   {"id": "fuzhan-e02", "person": "fu-zhan", "kind": "治績", "office": "平原太守", "layer": "本文", "summary": "更始の平原太守。兵乱のなかで教授をやめず、妻子と粗末な飯を分けて俸禄で郷里を賑わした。兵を起こそうと謀る督を斬って城に示し、平原は全うされた。", "evidence": ["fuzhan-p03", "fuzhan-p04"], "links": [{"to": "fuzhan-e03", "kind": "経路"}]},
-  {"id": "fuzhan-e03", "person": "fu-zhan", "kind": "任命", "office": "尚書・司直・大司徒", "date_original": "建武三年", "date_reading": {"era": "建武", "year": 3, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "光武に名儒の旧臣として徴され、旧制を定めた。帝の出征には常に留守を守り、建武三年、鄧禹に代わって大司徒。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}, {"role": "前任", "name": "鄧禹", "person": "deng-yu"}], "evidence": ["fuzhan-p05", "fuzhan-p06"], "links": [{"to": "fuzhan-e04", "kind": "経路"}, {"to": "fuzhan-e06", "kind": "作用"}]},
+  {"id": "fuzhan-e03", "person": "fu-zhan", "kind": "任命", "office": "尚書・司直・大司徒", "date_original": "建武三年", "date_reading": {"era": "建武", "year": 3, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "summary": "光武に名儒の旧臣として徴され、旧制を定めた。帝の出征には常に留守を守り、建武三年、鄧禹に代わって大司徒。", "participants": [{"role": "命じた者", "name": "光武", "person": "guangwu-di"}, {"role": "前任", "name": "鄧禹", "person": "deng-yu"}], "evidence": ["fuzhan-p05", "fuzhan-p06", "fuzhan-v01"], "links": [{"to": "fuzhan-e04", "kind": "経路"}, {"to": "fuzhan-e06", "kind": "作用"}]},
   {"id": "fuzhan-e04", "person": "fu-zhan", "kind": "進言", "layer": "本文", "summary": "彭寵を親征しようとする帝を「近きを捨て遠きに務め、易きを棄て難きを求める」と諫め、帝は行かなかった。", "participants": [{"role": "諫められた者", "name": "帝", "person": "guangwu-di", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["fuzhan-p07", "fuzhan-p08"]},
   {"id": "fuzhan-e05", "person": "fu-zhan", "kind": "帰属", "layer": "本文", "summary": "富平に拠る徐異卿ら一万余は「司徒の伏公にだけ降る」と言い、湛が平原へ行くとその日に降った。", "participants": [{"role": "相手", "name": "徐異卿"}], "evidence": ["fuzhan-p09"], "links": [{"to": "fuzhan-e02", "kind": "応答"}]},
   {"id": "fuzhan-e06", "person": "fu-zhan", "kind": "免職", "layer": "本文", "summary": "留守の時の高廟の祭で、河南尹と司隷校尉が争ったのを奏さなかったとして罷免され、不其侯として國に就いた。", "evidence": ["fuzhan-p10"]},
   {"id": "fuzhan-e07", "person": "fu-zhan", "kind": "推薦", "category": "薦", "date_original": "十三年夏", "date_reading": {"era": "建武", "year": 13, "certainty": "文脈", "reason": "前に出る「建武」の年の数えに続く。"}, "layer": "本文", "count_status": "1件", "summary": "南陽太守の杜詩が「柱石の臣は輔弼に居るべき」と薦めた。十三年に徴されたが、拝命の前に讌見で暑さに中り、病で死んだ。", "participants": [{"role": "推薦者", "name": "杜詩", "person": "du-shi"}], "evidence": ["fuzhan-p11", "fuzhan-p12", "fuzhan-p13"], "links": [{"to": "fuzhan-e06", "kind": "応答"}]},
-  {"id": "fuzhan-e08", "person": "fu-zhan", "kind": "出自", "layer": "本文", "summary": "伏生から代々経学を伝え、清静で競わず、東州に「伏不鬭」と呼ばれた。玄孫の完の女が獻帝の皇后となり、曹操に殺されて國も除かれた。", "participants": [{"role": "相手", "name": "完", "person": "fu-wan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "殺した者", "name": "曹操", "person": "cao-cao"}], "evidence": ["fuzhan-p14", "fuzhan-p15"], "links": [{"to": "fuzhan-e01", "kind": "応答"}]}
+  {"id": "fuzhan-e08", "person": "fu-zhan", "kind": "出自", "layer": "本文", "summary": "伏生から代々経学を伝え、清静で競わず、東州に「伏不鬭」と呼ばれた。玄孫の完の女が獻帝の皇后となり、曹操に殺されて國も除かれた。", "participants": [{"role": "相手", "name": "完", "person": "fu-wan", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "ほかの人を殺した者", "name": "曹操", "person": "cao-cao"}], "evidence": ["fuzhan-p14", "fuzhan-p15"], "links": [{"to": "fuzhan-e01", "kind": "応答"}]}
  ],
  "relations": [
   {"id": "fuzhan-r01", "person": "fu-zhan", "kind": "子", "other": "fu-long", "layer": "本文", "note": "子の隆。", "evidence": ["fuzhan-p16"]}

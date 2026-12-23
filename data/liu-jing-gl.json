@@ -12,7 +12,7 @@
  "events": [
   {"id": "liujinggl-e01", "person": "liu-jing-gl", "kind": "書", "layer": "本文", "summary": "光武の喪に、郭況の名を騙る飛書で東海王彊に「高祖は亭長、陛下は白水から興った。まして陛下の長子の王をや」と起兵を勧めた。彊は惶怖して封じて上した。", "participants": [{"role": "相手", "name": "彊", "person": "liu-qiang", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "相手", "name": "郭況", "person": "guo-kuang"}], "evidence": ["liujinggl-p01", "liujinggl-p02", "liujinggl-p03"], "links": [{"to": "liujinggl-e02", "kind": "経路"}]},
   {"id": "liujinggl-e02", "person": "liu-jing-gl", "kind": "転任", "layer": "本文", "summary": "顯宗は同母弟なので伏せ、河南宮に出した。羌が反くと変を望んで星を占わせ、廣陵王に徙された。", "participants": [{"role": "相手", "name": "顯宗", "person": "ming-di"}], "evidence": ["liujinggl-p04"], "links": [{"to": "liujinggl-e03", "kind": "経路"}]},
-  {"id": "liujinggl-e03", "person": "liu-jing-gl", "kind": "死", "layer": "本文", "summary": "相工に「先帝は三十で天下を得た。我も三十、起兵できるか」と問うて告げられ、また祝詛して誅を請われ、自殺した。二十九年立った。帝は憐れんで思王と諡した。", "participants": [{"role": "相手", "name": "帝"}], "evidence": ["liujinggl-p05", "liujinggl-p06"]}
+  {"id": "liujinggl-e03", "person": "liu-jing-gl", "kind": "死", "layer": "本文", "summary": "相工に「先帝は三十で天下を得た。我も三十、起兵できるか」と問うて告げられ、また祝詛して誅を請われ、自殺した。二十九年立った。帝は憐れんで思王と諡した。", "participants": [{"role": "相手", "name": "帝", "person": "ming-di", "id_certainty": "文脈", "id_reason": "文脈から、明帝の時のこと。"}], "evidence": ["liujinggl-p05", "liujinggl-p06"]}
  ],
  "surveys": [
   {"person": "liu-jing-gl", "topic": "孝廉", "status": "該当なし", "note": "廣陵思王荆傳を、子孫まで読んだ。藩王で、推薦の入口を通らない。"}

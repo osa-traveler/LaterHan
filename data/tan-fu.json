@@ -16,7 +16,8 @@
   {"id": "tfu-e03", "person": "tan-fu", "kind": "辞退", "layer": "本文", "summary": "孝廉にも、続けての公府の辟にも、みな就かなかった。", "evidence": ["tfu-p02"], "links": [{"to": "tfu-e02", "kind": "応答"}]},
   {"id": "tfu-e04", "person": "tan-fu", "kind": "教授", "layer": "本文", "summary": "精舍を立てて教え、遠方から来る者がいつも数百人。", "evidence": ["tfu-p03"]},
   {"id": "tfu-e05", "person": "tan-fu", "kind": "辞退", "layer": "本文", "summary": "桓帝のとき博士に徴されたが就かなかった。", "evidence": ["tfu-p04"]},
-  {"id": "tfu-e06", "person": "tan-fu", "kind": "推薦", "category": "方正", "layer": "本文", "count_status": "1件", "summary": "靈帝のとき太尉の黄瓊が方正に挙げた。対策が時宜にかない、議郎、䝉令となった。", "participants": [{"role": "推薦者", "name": "黄瓊", "person": "huang-qiong"}], "evidence": ["tfu-p05"], "links": [{"to": "tfu-e07", "kind": "作用"}]},
+  {"id": "tfu-e06", "person": "tan-fu", "kind": "推薦", "category": "方正", "layer": "本文", "count_status": "1件", "summary": "靈帝のとき太尉の黄瓊が方正に挙げた。対策が時宜にかない、議郎、䝉令となった。", "participants": [{"role": "推薦者", "name": "黄瓊", "person": "huang-qiong"}], "evidence": ["tfu-p05"], "links": [{"to": "tfu-e07", "kind": "作用"}, {"to": "tfu-w01", "kind": "経路"}]},
+  {"id": "tfu-w01", "person": "tan-fu", "kind": "任命", "office": "議郎・䝉令", "count_original": "再遷", "layer": "本文", "summary": "再び遷って議郎、䝉令となった。", "evidence": ["tfu-p05"]},
   {"id": "tfu-e07", "person": "tan-fu", "kind": "辞任", "layer": "本文", "summary": "郡守がその人でないとして去った。財産は無く、子孫は一枚の衣を代わるがわる着て出た。八十歳。", "evidence": ["tfu-p06"]}
  ],
  "notes": [
