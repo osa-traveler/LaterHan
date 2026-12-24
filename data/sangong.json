@@ -411,7 +411,7 @@
   {"id": "sg-p408", "juan": "9", "juan_common": "9", "layer": "本文", "quote": "辛丑地震司空趙温免"},
   {"id": "sg-p409", "juan": "9", "juan_common": "9", "layer": "本文", "quote": "乙巳衛尉張喜為司空"},
   {"id": "sg-p410", "juan": "9", "juan_common": "9", "layer": "本文", "quote": "丙戍曹操自為司空"},
-  {"id": "sg-p411", "juan": "9", "juan_common": "9", "layer": "本文", "quote": "罷三公官置"}
+  {"id": "sg-p411", "juan": "9", "juan_common": "9", "layer": "本文", "quote": "罷三公官置丞相御史大夫"}
  ],
  "tenures": [
   {"id": "sg-tw01", "seat": "太尉", "title": "大司馬", "name": "吴漢", "person": "wu-han", "start": {"era": "建武", "year": 1, "month": "七月", "passage": "sg-p001", "day": "壬午"}, "end": {"era": "建武", "year": 20, "month": "五月", "passage": "sg-p002", "day": "辛亥", "kind": "死"}},

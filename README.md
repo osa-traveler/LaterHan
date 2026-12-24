@@ -42,6 +42,7 @@ python3 -m laterhan text 黨錮       # 底本の本文と注を語で通しに�
 python3 -m laterhan check 曹騰      # 影印と見比べるための一覧（ページごと。巻でも絞れる。--done で照合済み）
 python3 -m laterhan view            # ビューワを手元で開く（http://127.0.0.1:8025/。止めるのは Ctrl+C）
 python3 -m laterhan export          # ビューワを build/site/ に書き出す（置けばそのまま動く）
+python3 -m laterhan site            # GitHub Pages に出すページ（site/sangong.html）を書き出す。data/sangong.json を直したら作り直す
 python3 -m unittest discover -s tests -t .
 ```
 
@@ -101,6 +102,7 @@ data/      人物・根拠・出来事の記録、本貫と場所、年号の一
 laterhan/  スキーマ、投入、照会のプログラム
 portraits/ 人物の想像図（AI生成。史料ではない）と、その作り方
 viewer/    ビューワ（素の JavaScript。ビルドは要らない）
+site/      GitHub Pages に出すページ（https://osa-traveler.github.io/LaterHan/）
 tools/     底本を取ってくる道具、肖像を作る道具、地図の下絵を作る道具
 tests/     試験
 build/     データベースと、書き出したビューワ（作り直せる。git に入れない）

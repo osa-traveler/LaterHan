@@ -185,9 +185,11 @@
 
 ### GitHub Pages（2026-12-24）
 
-- `site/` の中だけを、GitHub Pages で公開する（https://osa-traveler.github.io/LaterHan/）。main にプッシュすると、`.github/workflows/pages.yml` が出す。いまは仮のトップページだけ。
+- `site/` の中だけを、GitHub Pages で公開する（https://osa-traveler.github.io/LaterHan/）。main にプッシュすると、`.github/workflows/pages.yml` が出す。トップページ（手で書く）と、三公の在任の一覧がある。
+- 三公の一覧 `site/sangong.html` は、`python3 -m laterhan site` でデータベースから書き出し、git に入れる。データより古いと試験で止まる。じかに直さない。
+- 底本の字が書体に無くて「⊠」になることがあるので（𤣥・𢎞 など）、名は通行の字で出し、底本の字を横に添える。引用は底本のまま。
 - `docs/` から出す方法は使わない。`Docs/` があり、大文字と小文字を区別しない Mac でぶつかる。
-- 次に載せる案は、三公の在任の一覧。ビューワは肖像を含むので、肖像を他の人が使う条件を決めてから。
+- ビューワは肖像を含むので、肖像を他の人が使う条件を決めてから載せる。
 
 ### 調べものの入口（2026-12-23）
 

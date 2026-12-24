@@ -12,7 +12,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from laterhan import cli, db, export, search
+from laterhan import cli, db, export, search, site
 from laterhan.offices import Catalog
 from laterhan.wikitext import UnknownMarkup, build_volume, page_segments
 
@@ -379,6 +379,12 @@ class DatabaseTest(unittest.TestCase):
         self.assertIn("李固：144（建康元年八月）", out)
         self.assertNotIn("## 司徒", out)
         self.assertIn("司徒", self.run_cli("sangong", "胡廣", "--full"))
+
+    def test_site_page_is_up_to_date(self):
+        """site/ のページが、いまのデータから書き出したものと同じか。違えば `python3 -m laterhan site` で作り直す。"""
+        page = (db.ROOT / "site" / "sangong.html").read_text(encoding="utf-8")
+        self.assertTrue(page == site.sangong_page(self.con), "site/sangong.html が古い")
+        self.assertEqual(page.count("<li id="), self.con.execute("SELECT COUNT(*) FROM tenures").fetchone()[0])
 
     def test_year_numbers(self):
         self.assertEqual([db.year_number(x) for x in ("元", "九", "十", "十一", "二十", "二十五")], [1, 9, 10, 11, 20, 25])

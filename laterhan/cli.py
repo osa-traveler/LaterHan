@@ -16,13 +16,14 @@
   python3 -m laterhan text 黨錮          底本の本文と注を語で探す（記録に拾っていない記事も出る）
   python3 -m laterhan view               ビューワを開く（http://127.0.0.1:8025/。止めるのは Ctrl+C）
   python3 -m laterhan export             ビューワを build/site/ に書き出す（置けばそのまま動く）
+  python3 -m laterhan site               GitHub Pages に出すページを site/ に書き出す
 """
 
 import argparse
 import sys
 from pathlib import Path
 
-from . import db, export, search
+from . import db, export, search, site
 
 
 def find_person(con, key: str):
@@ -691,6 +692,8 @@ def main(argv=None) -> int:
     p.add_argument("--port", type=int, default=8025)
     p = sub.add_parser("export", help="ビューワを、置けばそのまま動くファイルに書き出す")
     p.add_argument("out", nargs="?", type=Path, default=export.DEFAULT_OUT)
+    p = sub.add_parser("site", help="GitHub Pages に出すページを書き出す")
+    p.add_argument("out", nargs="?", type=Path, default=site.DEFAULT_OUT)
     args = parser.parse_args(argv)
 
     try:
@@ -715,6 +718,9 @@ def main(argv=None) -> int:
         if args.command == "export":
             export.write_site(args.db, args.out)
             print("書き出した: %s" % args.out)
+            return 0
+        if args.command == "site":
+            print("書き出した: %s" % site.write(args.db, args.out))
             return 0
         con = db.connect(args.db)
         {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "offices": cmd_offices, "sangong": cmd_sangong, "compare": cmd_compare, "check": cmd_check, "edicts": cmd_edicts, "patrons": cmd_patrons, "text": cmd_text}[args.command](con, args)
