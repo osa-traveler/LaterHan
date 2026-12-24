@@ -2,6 +2,7 @@
 
 import { h, s } from "./dom.js";
 import { firstChar } from "./data.js";
+import { portraitTerms } from "./about.js";
 
 export const PORTRAIT_LABEL = "想像図（AI生成）";
 
@@ -36,6 +37,7 @@ export function openPortrait(data, id) {
           h("p", { class: "meta" }, "この絵が、これらの記事のとおりに描かれているとは限らない。"),
         ],
         h("h3", null, "作り方"), h("p", null, `${p.madeWith}　${p.style}　${p.receivedOn ?? ""}`),
+        h("h3", null, "使うときの条件"), portraitTerms(),
         p.prompt && h("details", null, h("summary", null, "指示文"), h("p", { class: "prompt" }, p.prompt)),
         h("button", { class: "chip", type: "button", onclick: close }, "閉じる"))));
   document.body.append(dialog);

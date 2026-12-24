@@ -1,10 +1,17 @@
-# site/ の中だけを GitHub Pages に出す
+# site/ のページとビューワを GitHub Pages に出す。データベースは、ここで記録と底本から作る
 name: Pages
 
 on:
   push:
     branches: [main]
-    paths: ["site/**", ".github/workflows/pages.yml"]
+    paths:
+      - "site/**"
+      - "viewer/**"
+      - "portraits/**"
+      - "data/**"
+      - "sources/**"
+      - "laterhan/**"
+      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
@@ -24,11 +31,13 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
-        with:
-          sparse-checkout: site
+      - run: |
+          python3 -m laterhan init
+          python3 -m laterhan load
+          python3 -m laterhan pages
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: site
+          path: build/pages
       - id: deployment
         uses: actions/deploy-pages@v5

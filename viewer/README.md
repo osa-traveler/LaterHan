@@ -5,6 +5,7 @@
 ```
 python3 -m laterhan view      # http://127.0.0.1:8025/ で開く。load し直したら、再読み込みで新しくなる
 python3 -m laterhan export    # build/site/ に書き出す
+python3 -m laterhan pages     # 公開する一式（site/ のページとビューワ）を build/pages/ に組み立てる
 ```
 
 `index.html` をじかに開いても動かない（ブラウザが data.json を読ませないため）。
@@ -19,6 +20,7 @@ python3 -m laterhan export    # build/site/ に書き出す
 | `js/panel.js` | 横の欄（記録・つながり・この年と、根拠の原文） |
 | `js/event.js` | 記録のカード（要約・引用・関わった者・確かさ）。別の書が書いた同じ出来事があれば「二つの書に見える」の札を付け、開くと並べて出す。横の欄と、「人の関係」の低い図が使う |
 | `js/mark.js` | 分類の一字印（血・師・登・評・救・協・対・他） |
+| `js/about.js` | 「この画面について」。出どころと、使うときの条件 |
 | `js/portrait.js` | 肖像（想像図）。置き方は `portraits/README.md` |
 | `js/views/layout.js` | 地図の吹き出しの置き場所を決める。乱数を使わず、いつも同じ所に置く |
 | `geo/base.json` | 地図の下絵（今の海岸線と川。Natural Earth）。`tools/make_basemap.py` が作る |

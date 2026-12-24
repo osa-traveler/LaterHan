@@ -8,6 +8,7 @@
 import contextlib
 import io
 import json
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -848,6 +849,23 @@ class DatabaseTest(unittest.TestCase):
         (other / "x").write_text("x")
         with self.assertRaises(db.DataError):  # 書き出し先でない場所は消さない
             export.write_site(self.path, other)
+        self.assertTrue((other / "x").exists())
+
+    def test_pages(self):
+        """公開する一式。トップページのリンクの先が、みな揃っているか。"""
+        out = Path(self.tmp.name) / "pages"
+        site.write_pages(self.path, out)
+        site.write_pages(self.path, out)  # 二度目は置き換える
+        top = (out / "index.html").read_text(encoding="utf-8")
+        links = [x for x in re.findall(r'href="([^"]+)"', top) if not x.startswith("http")]
+        self.assertIn("viewer/", links)
+        for x in links:
+            self.assertTrue((out / x / "index.html" if x.endswith("/") else out / x).is_file(), x)
+        other = Path(self.tmp.name) / "pages-other"
+        other.mkdir()
+        (other / "x").write_text("x")
+        with self.assertRaises(db.DataError):  # 組み立て先でない場所は消さない
+            site.write_pages(self.path, other)
         self.assertTrue((other / "x").exists())
 
 

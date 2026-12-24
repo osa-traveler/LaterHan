@@ -102,7 +102,7 @@ data/      人物・根拠・出来事の記録、本貫と場所、年号の一
 laterhan/  スキーマ、投入、照会のプログラム
 portraits/ 人物の想像図（AI生成。史料ではない）と、その作り方
 viewer/    ビューワ（素の JavaScript。ビルドは要らない）
-site/      GitHub Pages に出すページ（https://osa-traveler.github.io/LaterHan/）
+site/      GitHub Pages に出すページ（https://osa-traveler.github.io/LaterHan/ 。ビューワは公開のときに加わる）
 tools/     底本を取ってくる道具、肖像を作る道具、地図の下絵を作る道具
 tests/     試験
 build/     データベースと、書き出したビューワ（作り直せる。git に入れない）
@@ -114,7 +114,7 @@ build/     データベースと、書き出したビューワ（作り直せる
 |---|---|
 | プログラム（`laterhan/`・`viewer/`・`tools/`・`tests/`） | MIT（[LICENSE](LICENSE)） |
 | 記録と文書（`data/`・`Docs/`・`devlog/`・各 README） | CC BY 4.0（[data/LICENSE](data/LICENSE)）。`data/places.json` の座標はウィキデータ（CC0）。使うときは「LaterHan（osa-traveler）」とこのリポジトリの場所を示す |
-| 肖像（`portraits/` の絵と、`Docs/images/` の画面の写しに写る顔） | AI が描いた想像図。上の CC BY 4.0 の対象外で、使う条件はまだ決めていない（[portraits/README.md](portraits/README.md)） |
+| 肖像（`portraits/` の絵と、`Docs/images/` の画面の写しに写る顔） | AI が描いた想像図で、史料ではない。著作権が認められる範囲で CC BY 4.0。使うときは「想像図（AI生成）：LaterHan（osa-traveler）、CC BY 4.0」のように、AI が描いた想像図であることを添える（[portraits/README.md](portraits/README.md)） |
 | 地図の下絵（`viewer/geo/`） | Natural Earth（パブリックドメイン） |
 | 取ってきた底本（`sources/`） | 対象外。出どころの条件に従う（[sources/README.md](sources/README.md)） |
 
@@ -124,7 +124,7 @@ build/     データベースと、書き出したビューワ（作り直せる
 
 | 場所 | 中身 | 大きさの目安 | 消したあと |
 |---|---|---|---|
-| `build/` | `sources/` と `data/` から作ったデータベースと、書き出したビューワ（`build/site/`） | 130MB ほど | `python3 -m laterhan init` と `load`、`export` で作り直せる。ネットは要らない |
+| `build/` | `sources/` と `data/` から作ったデータベース、書き出したビューワ（`build/site/`）、公開する一式を手元で組み立てたもの（`build/pages/`） | 270MB ほど | `python3 -m laterhan init` と `load`、`export`、`pages` で作り直せる。ネットは要らない |
 
 消し方：`rm -rf build`
 

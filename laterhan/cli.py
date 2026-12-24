@@ -17,6 +17,7 @@
   python3 -m laterhan view               ビューワを開く（http://127.0.0.1:8025/。止めるのは Ctrl+C）
   python3 -m laterhan export             ビューワを build/site/ に書き出す（置けばそのまま動く）
   python3 -m laterhan site               GitHub Pages に出すページを site/ に書き出す
+  python3 -m laterhan pages              公開する一式（site/ とビューワ）を build/pages/ に組み立てる
 """
 
 import argparse
@@ -694,6 +695,8 @@ def main(argv=None) -> int:
     p.add_argument("out", nargs="?", type=Path, default=export.DEFAULT_OUT)
     p = sub.add_parser("site", help="GitHub Pages に出すページを書き出す")
     p.add_argument("out", nargs="?", type=Path, default=site.DEFAULT_OUT)
+    p = sub.add_parser("pages", help="公開する一式（site/ とビューワ）を組み立てる")
+    p.add_argument("out", nargs="?", type=Path, default=site.PAGES_OUT)
     args = parser.parse_args(argv)
 
     try:
@@ -721,6 +724,9 @@ def main(argv=None) -> int:
             return 0
         if args.command == "site":
             print("書き出した: %s" % site.write(args.db, args.out))
+            return 0
+        if args.command == "pages":
+            print("組み立てた: %s" % site.write_pages(args.db, args.out))
             return 0
         con = db.connect(args.db)
         {"people": cmd_people, "timeline": cmd_timeline, "evidence": cmd_evidence, "mentions": cmd_mentions, "notes": cmd_notes, "stats": cmd_stats, "eras": cmd_eras, "kinds": cmd_kinds, "offices": cmd_offices, "sangong": cmd_sangong, "compare": cmd_compare, "check": cmd_check, "edicts": cmd_edicts, "patrons": cmd_patrons, "text": cmd_text}[args.command](con, args)

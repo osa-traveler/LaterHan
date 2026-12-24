@@ -5,6 +5,7 @@ import { indexData } from "./data.js";
 import { createStore } from "./store.js";
 import { createPanel } from "./panel.js";
 import { createYearbar } from "./yearbar.js";
+import { openAbout } from "./about.js";
 import { VIEWS } from "./views/index.js";
 
 const $ = (id) => document.getElementById(id);
@@ -71,6 +72,9 @@ async function start() {
   };
   $("q").addEventListener("input", () => { $("q").setCustomValidity(""); pick(false); });
   $("search").addEventListener("submit", (ev) => { ev.preventDefault(); pick(true); });
+
+  $("about").addEventListener("click", () => openAbout(data));
+  $("about").hidden = false;
 
   const showPanel = createPanel($("panel"), app);
   const showYear = createYearbar($("yearbar"), app);

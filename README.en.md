@@ -93,7 +93,7 @@ build/     database and exported viewer (rebuildable; not in git)
 | Programs (`laterhan/`, `viewer/`, `tools/`, `tests/`) | MIT ([LICENSE](LICENSE)) |
 | Records and documents (`data/`, `Docs/`, `devlog/`, READMEs) | CC BY 4.0 ([data/LICENSE](data/LICENSE)). Credit "LaterHan (osa-traveler)" and give the location of this repository. Coordinates in `data/places.json` come from Wikidata (CC0) |
 | Base map (`viewer/geo/`) | Natural Earth v5.1.2 (public domain). Coastlines and rivers are modern |
-| Portraits (images in `portraits/`, and the faces shown in the screenshot in `Docs/images/`) | AI-generated imagined portraits; not covered by CC BY 4.0, terms of reuse not yet decided |
+| Portraits (images in `portraits/`, and the faces shown in the screenshot in `Docs/images/`) | AI-generated imagined portraits, not historical sources. CC BY 4.0, to the extent that copyright subsists in them. Say that they are AI-generated and imagined, for example "Imagined portrait (AI-generated): LaterHan (osa-traveler), CC BY 4.0" |
 | Retrieved base text (`sources/`) | Not covered. It follows the terms of its origin ([sources/README.md](sources/README.md)) |
 
 The text of the *Hou Hanshu* itself is in the public domain, but modern collations, punctuation and annotated translations may carry rights. The provenance of anything added here is checked before it goes in.

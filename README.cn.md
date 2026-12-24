@@ -93,7 +93,7 @@ build/     数据库与导出的浏览界面（可重建，不纳入 git）
 | 程序（`laterhan/`、`viewer/`、`tools/`、`tests/`） | MIT（[LICENSE](LICENSE)） |
 | 记录与文档（`data/`、`Docs/`、`devlog/`、各 README） | CC BY 4.0（[data/LICENSE](data/LICENSE)）。使用时请注明「LaterHan（osa-traveler）」及本仓库的地址。`data/places.json` 的坐标取自维基数据（CC0） |
 | 地图底图（`viewer/geo/`） | Natural Earth v5.1.2（公有领域）。海岸线与河流为现代的 |
-| 肖像（`portraits/` 中的图像，以及 `Docs/images/` 截图中的面容） | AI 生成的想象图；不适用上述 CC BY 4.0，使用条件尚未确定 |
+| 肖像（`portraits/` 中的图像，以及 `Docs/images/` 截图中的面容） | AI 生成的想象图，并非史料。在著作权获得承认的范围内采用 CC BY 4.0。使用时请注明是 AI 生成的想象图，例如「想象图（AI 生成）：LaterHan（osa-traveler）、CC BY 4.0」 |
 | 取得的底本（`sources/`） | 不在上述许可之内，依其来源的条件（[sources/README.md](sources/README.md)） |
 
 《后汉书》的正文本身已进入公有领域，但现代的校勘、标点、译注可能仍有权利。收入本仓库的材料，都先确认来源。

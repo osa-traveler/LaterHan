@@ -1,17 +1,20 @@
 """GitHub Pages に出すページ（site/）を、データベースから書き出す。
 
-いまは三公の在任の一覧（site/sangong.html）だけ。トップページ（site/index.html）は手で書く。
+書き出すのは三公の在任の一覧（site/sangong.html）。トップページ（site/index.html）は手で書く。
 書き出したものは git に入れる。データを直したら `python3 -m laterhan site` で作り直す（試験で古さを確かめる）。
+ビューワは大きいので git に入れず、公開のときに GitHub Actions が `pages` で組み立てる。
 """
 
 import json
+import shutil
 from html import escape
 from pathlib import Path
 
-from . import db
+from . import db, export
 from .search import fold_table
 
 DEFAULT_OUT = db.ROOT / "site"
+PAGES_OUT = db.ROOT / "build" / "pages"
 SEATS = (("太尉", "大司馬", "軍事"), ("司徒", "大司徒", "民政"), ("司空", "大司空", "土木など"))
 KINDS = {"免罷": ("k-men", "免・罷"), "死": ("k-shi", "死去"), "転任": ("k-ten", "転任"), "廃官": ("k-hai", "廃官")}
 # 探すときにだけならす字。検索用の表（search.py）に無く、三公の名に要るもの
@@ -274,3 +277,15 @@ def write(path: Path, out: Path = DEFAULT_OUT) -> Path:
     target = Path(out) / "sangong.html"
     target.write_text(page, encoding="utf-8")
     return target
+
+
+def write_pages(path: Path, out: Path = PAGES_OUT) -> Path:
+    """公開する一式を out に組み立てる。site/ をそのまま置き、viewer/ にビューワを書き出す。"""
+    out = Path(out)
+    if out.exists():
+        if any(out.iterdir()) and not (out / "viewer" / "data.json").exists():
+            raise db.DataError("%s は組み立て先ではないらしい（viewer/data.json が無い）。空の場所を指す。" % out)
+        shutil.rmtree(out)
+    shutil.copytree(DEFAULT_OUT, out, ignore=shutil.ignore_patterns(".*"))
+    export.write_site(path, out / "viewer")
+    return out
