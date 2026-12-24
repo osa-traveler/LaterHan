@@ -45,9 +45,13 @@ class PortraitToolTests(unittest.TestCase):
         entry = data["portraits"][0]
         self.assertEqual((entry["file"], data["prompts"][entry["prompt"]]), ("p/ink.jpg", "指示 1"))
         self.assertLessEqual((self.base / "p" / "ink.jpg").stat().st_size, tool.LIMIT)
+        face = self.base / "p" / "ink-face.jpg"  # 丸に使う小さな絵も一緒にできる
+        first = face.read_bytes()
+        self.assertLess(len(first), 40_000)
         with self.assertRaises(SystemExit):  # 黙って差し替えない
             self.add(2)
         data = self.add(2, replace=True)
+        self.assertNotEqual(face.read_bytes(), first)  # 差し替えたら、顔の絵も替わる
         self.assertEqual([p["person"] for p in data["portraits"]], ["p"])
         self.assertEqual(list(data["prompts"].values()), ["指示 2"])  # 使わなくなった指示文は残さない
         originals = self.base / "originals"

@@ -47,7 +47,7 @@ export function openPortrait(data, id) {
 // 吹き出しに添える小さな絵
 export const portraitThumb = (data, id) => {
   const p = data.portrait(id);
-  return p ? h("div", { class: "thumb" }, h("img", { src: p.src, alt: "" }), h("span", null, PORTRAIT_LABEL)) : null;
+  return p ? h("div", { class: "thumb" }, h("img", { src: p.face, alt: "" }), h("span", null, PORTRAIT_LABEL)) : null;
 };
 
 // 丸い顔。絵の無い人は、名の一字目。絵のある人を出すところには、PORTRAIT_LABEL を添える
@@ -56,22 +56,12 @@ export const avatar = (data, id, size) =>
     s("circle", { r: 31 }),
     portraitCircle(data, id, 30.5) ?? s("text", { y: 10 }, firstChar(data.name(id))));
 
-// 関係図の丸の中に入れる顔。face は [横の中心, 縦の中心, 半径]（README を参照）
+// 関係図の丸の中に入れる顔。丸の範囲だけを切り出した小さな絵を使う（大きな絵を何十枚も読ませない）
 let count = 0;
 export function portraitCircle(data, id, r) {
   const p = data.portrait(id);
   if (!p) return null;
-  const [cx, cy, radius] = p.face;
-  const width = r / radius;
   const clip = `face-${count++}`;
-  const image = s("image", { href: p.src, width, "clip-path": `url(#${clip})`, preserveAspectRatio: "none", "aria-hidden": "true" });
-  const size = new Image();   // 縦横の比は、絵を読んでから決まる
-  size.onload = () => {
-    const height = (width * size.naturalHeight) / size.naturalWidth;
-    image.setAttribute("height", height);
-    image.setAttribute("x", -cx * width);
-    image.setAttribute("y", -cy * height);
-  };
-  size.src = p.src;
-  return [s("clipPath", { id: clip }, s("circle", { r })), image];
+  return [s("clipPath", { id: clip }, s("circle", { r })),
+    s("image", { href: p.face, x: -r, y: -r, width: 2 * r, height: 2 * r, "clip-path": `url(#${clip})`, "aria-hidden": "true" })];
 }

@@ -145,6 +145,9 @@ def load_portraits(persons: set, events: set, base: Path = PORTRAITS_DIR) -> lis
             raise db.DataError("肖像が指す人物が無い: %s" % p["person"])
         if ".." in Path(name).parts or Path(name).is_absolute() or not (Path(base) / name).is_file():
             raise db.DataError("肖像の絵が無い: %s" % name)
+        face = Path(name).with_name(Path(name).stem + "-face.jpg")
+        if not (Path(base) / face).is_file():
+            raise db.DataError("肖像の顔の絵が無い: %s（python3 tools/portrait.py faces で作る）" % face)
         for key in ("style", "made_with", "basis", "imagined"):  # 作り方の分からない絵は出さない
             if not p.get(key):
                 raise db.DataError("肖像 %s に %s が無い" % (name, key))
@@ -153,10 +156,10 @@ def load_portraits(persons: set, events: set, base: Path = PORTRAITS_DIR) -> lis
                 raise db.DataError("肖像 %s が指す出来事が無い: %s" % (name, e))
         if p.get("prompt") and p["prompt"] not in records["prompts"]:
             raise db.DataError("肖像 %s が指す指示文が無い: %s" % (name, p["prompt"]))
-        out.append({"person": p["person"], "src": "portraits/" + name, "style": p["style"],
+        out.append({"person": p["person"], "src": "portraits/" + name, "face": "portraits/" + face.as_posix(), "style": p["style"],
                     "madeWith": p["made_with"], "receivedOn": p.get("received_on"),
                     "prompt": records["prompts"].get(p.get("prompt")), "basis": p["basis"], "imagined": p["imagined"],
-                    "relatedEvents": p.get("related_events", []), "face": p.get("face", [0.5, 0.5, 0.5])})
+                    "relatedEvents": p.get("related_events", [])})
     return out
 
 
@@ -209,8 +212,9 @@ def write_site(path: Path, out: Path) -> None:
     shutil.copytree(VIEWER_DIR, out, ignore=shutil.ignore_patterns("*.md", ".*"))
     (out / "data.json").write_bytes(data)
     for p in built["portraits"]:  # 一覧にある絵だけ。元の画像（originals/）は出さない
-        (out / p["src"]).parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(db.ROOT / p["src"], out / p["src"])
+        for name in (p["src"], p["face"]):
+            (out / name).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(db.ROOT / name, out / name)
 
 
 def make_server(path: Path, port: int) -> http.server.ThreadingHTTPServer:
@@ -218,7 +222,8 @@ def make_server(path: Path, port: int) -> http.server.ThreadingHTTPServer:
         index = PORTRAITS_DIR / "index.json"
         if not index.exists():
             return set()
-        return {"portraits/" + p["file"] for p in json.loads(index.read_text(encoding="utf-8"))["portraits"]}
+        files = [p["file"] for p in json.loads(index.read_text(encoding="utf-8"))["portraits"]]
+        return {"portraits/" + f for name in files for f in (name, name.rsplit(".", 1)[0] + "-face.jpg")}
 
     class Handler(http.server.SimpleHTTPRequestHandler):
         def __init__(self, *args, **kwargs):

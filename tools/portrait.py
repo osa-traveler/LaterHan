@@ -7,6 +7,7 @@
   python3 tools/portrait.py draw chen-fan 指示.txt    # 描く（共通の指示と画風の見本は自動で付く）
   python3 tools/portrait.py draw chen-fan 直し.txt --edit 1   # 1 枚目の案を直す
   python3 tools/portrait.py add chen-fan 記録.json --draft 2  # 選んだ案を縮めて、一覧に登録する
+  python3 tools/portrait.py faces                     # 丸に使う小さな顔の絵を、全員分作り直す
 
 draw は、ChatGPT のアプリに入っている Codex を呼ぶ（macOS だけ。ChatGPT の利用枠を使い、指示文と見本を OpenAI に送る）。
 案は portraits/originals/drafts/ に、指示文と一緒に番号をつけて置く。前の案は消さない。
@@ -20,6 +21,7 @@ import sqlite3
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
@@ -30,6 +32,7 @@ SAMPLE = "hu-guang/ink.jpg"  # 画風の見本。冠の形を直してある
 CODEX = ("/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex", "/opt/homebrew/bin/codex")
 MADE_WITH = "ChatGPT（画像生成。Codex から。指示文は Claude）"
 LIMIT = 220_000  # 公開する絵の大きさの上限（バイト）
+FACE_SIZE = 256  # 丸に使う小さな顔の絵の、一辺の画素
 FIELDS = ("basis", "imagined", "related_events", "face")
 
 # 姿・体・歳・衣冠にかかわりそうな語。拾いすぎるので、読んで選ぶ
@@ -174,6 +177,24 @@ def crop(picture, face, out):
                    check=True, capture_output=True)
 
 
+def make_face(picture, face):
+    """丸に使う小さな顔の絵を、絵の隣に作る（ink.jpg なら ink-face.jpg）。大きな絵を何十枚も読ませないため。"""
+    out = picture.with_name(picture.stem + "-face.jpg")
+    with tempfile.TemporaryDirectory() as tmp:
+        cut = Path(tmp) / "cut.jpg"
+        crop(picture, face, cut)
+        subprocess.run(["sips", "-z", str(FACE_SIZE), str(FACE_SIZE), "-s", "format", "jpeg", "-s", "formatOptions", "60",
+                        str(cut), "--out", str(out)], check=True, capture_output=True)
+    return out
+
+
+def faces(base=None):
+    base = base or PORTRAITS
+    with ThreadPoolExecutor(6) as pool:
+        made = list(pool.map(lambda p: make_face(base / p["file"], p["face"]), index(base)["portraits"]))
+    print("作った: %d 枚、%d バイト" % (len(made), sum(f.stat().st_size for f in made)))
+
+
 def add(person, record, draft, replace=False, base=None):
     base = base or PORTRAITS
     given = json.loads(Path(record).read_text(encoding="utf-8"))
@@ -216,6 +237,7 @@ def add(person, record, draft, replace=False, base=None):
     shrink(original, picture)
     face = source.with_name(person + "-face.jpg")
     crop(picture, given["face"], face)
+    make_face(picture, given["face"])
     (base / "index.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("登録した: %s（%d バイト）\n丸の範囲: %s" % (picture, picture.stat().st_size, face))
 
@@ -224,6 +246,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("todo")
+    sub.add_parser("faces")
     sub.add_parser("facts").add_argument("person")
     p = sub.add_parser("draw")
     p.add_argument("person")
@@ -237,6 +260,8 @@ def main():
     a = parser.parse_args()
     if a.command == "todo":
         todo()
+    elif a.command == "faces":
+        faces()
     elif a.command == "facts":
         facts(a.person)
     elif a.command == "draw":

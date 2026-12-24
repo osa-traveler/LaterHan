@@ -821,13 +821,14 @@ class DatabaseTest(unittest.TestCase):
         out = Path(self.tmp.name) / "site-portraits"
         export.write_site(self.path, out)
         written = {str(f.relative_to(out)) for f in (out / "portraits").rglob("*") if f.is_file()}
-        self.assertEqual(written, {p["src"] for p in data["portraits"]})  # 元の画像は出さない
+        self.assertEqual(written, {p[k] for p in data["portraits"] for k in ("src", "face")})  # 元の画像は出さない
         # 絵は史料ではない。指す先の無いもの、作り方の書かれていないものは止める
         base = Path(self.tmp.name) / "portraits"
         base.mkdir()
-        (base / "a.jpg").write_bytes(b"x")
+        for name in ("a.jpg", "a-face.jpg", "c.jpg"):  # c には顔の絵が無い
+            (base / name).write_bytes(b"x")
         good = {"person": "p", "file": "a.jpg", "style": "水墨", "made_with": "x", "basis": "x", "imagined": "x"}
-        for change, ok in (({}, True), ({"person": "q"}, False), ({"file": "b.jpg"}, False), ({"file": "../a.jpg"}, False),
+        for change, ok in (({}, True), ({"person": "q"}, False), ({"file": "b.jpg"}, False), ({"file": "c.jpg"}, False), ({"file": "../a.jpg"}, False),
                            ({"basis": ""}, False), ({"related_events": ["e9"]}, False), ({"prompt": "無い"}, False)):
             (base / "index.json").write_text(json.dumps({"prompts": {}, "portraits": [dict(good, **change)]}), encoding="utf-8")
             if ok:

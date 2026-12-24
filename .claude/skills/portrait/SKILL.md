@@ -98,4 +98,4 @@ python3 tools/portrait.py add <番号> <記録> --draft <n>    # 描き直した
 - `face` は関係図の丸の範囲 [横の中心, 縦の中心, 半径]。顔と冠が入るように決める。道具が切り出す `drafts/<番号>-face.jpg` を Read で見て、外れていれば直して `--replace` でもう一度。
 - `python3 -m unittest discover -s tests` を通し、`python3 -m laterhan export` でビューワを書き出す。
 - `devlog/YYYY-MM-DD.md` に、だれを描いたか、分かったこと、残課題を足す。
-- コミットとプッシュは、利用者に聞いてから。公開のリポジトリなので、絵も指示文も公開される。入れるのは `portraits/index.json`、`portraits/<番号>/ink.jpg`、devlog だけ。ほかの作業中の変更は混ぜない。
+- コミットとプッシュは、利用者に聞いてから。公開のリポジトリなので、絵も指示文も公開される。入れるのは `portraits/index.json`、`portraits/<番号>/ink.jpg` と `ink-face.jpg`（丸に使う小さな絵。`add` が作る）、devlog だけ。ほかの作業中の変更は混ぜない。
