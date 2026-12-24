@@ -183,6 +183,12 @@
 - 作る手順はスキル `portrait` に、描く・登録する道具は `tools/portrait.py` に置く。利用者が絵を見て確かめてから登録する。
 - 人物を足したら、そのつど肖像も足す（利用者の決定、2026-12-23）。足し終えたら `python3 tools/portrait.py todo` が空になることを確かめる。
 
+### GitHub Pages（2026-12-24）
+
+- `site/` の中だけを、GitHub Pages で公開する（https://osa-traveler.github.io/LaterHan/）。main にプッシュすると、`.github/workflows/pages.yml` が出す。いまは仮のトップページだけ。
+- `docs/` から出す方法は使わない。`Docs/` があり、大文字と小文字を区別しない Mac でぶつかる。
+- 次に載せる案は、三公の在任の一覧。ビューワは肖像を含むので、肖像を他の人が使う条件を決めてから。
+
 ### 調べものの入口（2026-12-23）
 
 - データベースに問うときは、Claude Code のスキル `research`（`.claude/skills/research/`）を使う。道具の選び方、SQL のまちがえやすいところ、答え方（原文と番号を添える、記録と推測と外の知識を分ける、母数と偏りを断る）を書いてある。
