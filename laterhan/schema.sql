@@ -122,7 +122,8 @@ CREATE TABLE IF NOT EXISTS event_evidence (
 --   経路：from が to に進んだ（推薦→試験→任命）
 --   応答：from は to への応答（辞退→推薦）
 --   異説：from は to の別の伝え（注→本文）
---   同事：from と to は、別の書が書いた同じ出来事（三國志→後漢書）。食い違っていてもよい
+--   同事：from と to は、別の伝が書いた同じ出来事。三國志→後漢書、または三國志のある巻→別の巻。
+--         食い違っていてもよい
 --   作用：from が to に働いた（妨害・救済→任命）
 CREATE TABLE IF NOT EXISTS event_links (
     from_event TEXT NOT NULL REFERENCES events(id) ON DELETE CASCADE,

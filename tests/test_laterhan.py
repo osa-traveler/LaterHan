@@ -315,14 +315,21 @@ class DatabaseTest(unittest.TestCase):
         self.assertEqual(missing, [])
 
     def test_same_event_in_two_books(self):
-        """「同事」は、別の底本に拠る出来事どうしを結ぶ。片方の書だけの根拠では張らない。"""
-        books = lambda e: {r[0] for r in self.con.execute(
-            "SELECT DISTINCT p.source_id FROM event_evidence x JOIN passages p ON p.id = x.passage_id WHERE x.event_id = ?", (e,))}
+        """「同事」は、三國志の出来事から、後漢書か、三國志の別の巻の出来事へ結ぶ。同じ巻の中では張らない。"""
+        books, juans = (lambda e, c=c: {r[0] for r in self.con.execute(
+            "SELECT DISTINCT p.%s FROM event_evidence x JOIN passages p ON p.id = x.passage_id WHERE x.event_id = ?" % c, (e,))}
+            for c in ("source_id", "juan"))
         rows = self.con.execute("SELECT from_event, to_event FROM event_links WHERE kind = '同事'").fetchall()
         self.assertGreater(len(rows), 0)
         for r in rows:
             self.assertEqual(books(r["from_event"]), {"wikisource-skqs-sgz"}, r["from_event"])
-            self.assertEqual(books(r["to_event"]), {"wikisource-skqs"}, r["to_event"])
+            self.assertEqual(len(books(r["to_event"])), 1, r["to_event"])
+            self.assertFalse(juans(r["from_event"]) & juans(r["to_event"]), r["from_event"])
+        # 往復や輪にならない
+        pairs = {(r["from_event"], r["to_event"]) for r in rows}
+        self.assertFalse({(b, a) for a, b in pairs} & pairs)
+        # 赤壁は、呉・蜀・魏の伝と後漢書の本紀の四つが結ばれる
+        self.assertLessEqual({("sqn-e19", "sbe-e48"), ("sqn-e19", "wdj-e41"), ("sbe-e48", "wdj-e41"), ("wdj-e41", "xdi-e35")}, pairs)
 
     def test_unknown_office_is_not_read(self):
         catalog = Catalog({"office_chars": {"禄": "祿"}, "office_groups": [
@@ -617,6 +624,21 @@ class DatabaseTest(unittest.TestCase):
         out = self.run_cli("offices", "相國")
         self.assertIn("三國志も書く：sdz-e29", out)
         self.assertEqual(out.count("董卓："), 1)
+
+    def test_liu_bei_and_sun_quan(self):
+        # 孫權の孝廉と茂才は、どちらも奉義校尉につながる。劉備には孝廉の記事が無い
+        self.assertEqual(cli.outcome(self.con, "sqn-e04"), "就任")
+        status = lambda p: self.con.execute(
+            "SELECT status FROM surveys WHERE topic = '孝廉' AND person_id = ?", (p,)).fetchone()[0]
+        self.assertEqual((status("sun-quan"), status("liu-bei")), ("記載あり", "記載なし"))
+        # 範囲は 220 年まで。没年は範囲の外なので付かない
+        spans = {p["id"]: p["span"] for p in export.build(self.path)["persons"]}
+        for p in ("liu-bei", "sun-quan"):
+            self.assertEqual((spans[p]["last"], spans[p]["death"]), (220, None))
+        # 赤壁を、魏・蜀・呉と後漢書で並べる
+        out = self.run_cli("compare", "孫權")
+        for i in ("sbe-e48", "wdj-e41", "xdi-e35"):
+            self.assertIn(i, out)
 
     def test_an_shun_period(self):
         # 100〜150 年ごろ：孝廉に挙げられて就かなかった二人と、行き先の書かれない一人

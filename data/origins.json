@@ -112,7 +112,8 @@
     {"id": "org-p109", "juan": 75, "juan_common": "45", "biography": "周榮傳（孫景）", "layer": "本文", "quote": "除子男興為郎中"},
     {"id": "org-p110", "juan": 114, "juan_common": "84", "biography": "周郁妻", "layer": "本文", "quote": "沛郡周郁妻者同郡趙孝之女也"},
     {"id": "org-p111", "juan": 108, "juan_common": "78", "biography": "單超傳", "layer": "本文", "quote": "左悺河南平隂人"},
-    {"id": "org-p112", "juan": 98, "juan_common": "68", "biography": "郭太𫝊", "layer": "本文", "quote": "左原者陳留人也"}
+    {"id": "org-p112", "juan": 98, "juan_common": "68", "biography": "郭太𫝊", "layer": "本文", "quote": "左原者陳留人也"},
+    {"id": "org-p113", "juan": 102, "juan_common": "72", "biography": "董卓傳", "layer": "注", "quote": "堅字文臺吳郡富春人即孫權之父也見吳志"}
   ],
   "origins": [
     {"person": "diwu-lun", "place": "jingzhao-changling", "passage": "wl-p01"},
@@ -183,6 +184,8 @@
     {"person": "yu-xu", "place": "chenguo-wuping", "passage": "yux-p01"},
     {"person": "qiao-xuan", "place": "liangguo-suiyang", "passage": "qxn-p01"},
     {"person": "cao-cao", "place": "peiguo-qiao", "passage": "wdj-p01"},
+    {"person": "liu-bei", "place": "zhuojun-zhuo", "passage": "sbe-p01"},
+    {"person": "sun-quan", "place": "wujun-fuchun", "passage": "org-p113", "variant": true, "certainty": "文脈", "note": "引用は父の堅の本貫で、權の父であることも同じ引用が書く。吳主傳は、權の本貫を書かない。字体の違い：引用は「吳郡富春」、場所の表は「呉郡富春」。"},
   {"person": "cao-teng", "place": "peiguo-qiao", "passage": "ct-p01"},
     {"person": "hua-tuo", "place": "peiguo-qiao", "passage": "htu-p01"},
     {"person": "kong-rong", "place": "luguo", "passage": "kro-p01"},

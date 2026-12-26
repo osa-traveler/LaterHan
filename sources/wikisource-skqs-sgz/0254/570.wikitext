@@ -1,0 +1,29 @@
+<noinclude><pagequality level="1" user="CollationBot" /></noinclude><section begin="葉2260a" />
+之器焉及其舉國託孤於諸葛亮而心神無貳誠君臣<br>
+之至公古今之盛軌也機權幹畧不逮魏武是以基宇<br>
+亦狭然折而不撓終不為下者仰揆彼之量必不容已<br>
+非唯競利且以避害云爾<br>
+<section end="葉2260a" />
+<section begin="葉2260b" />
+{{gap|1em}}蜀志卷二<br>
+<section end="葉2260b" />
+<section begin="葉2261a" />
+{{gap|1em}}蜀志卷二考證<br>
+先主劉備勝子貞元狩六年封涿縣陸城亭侯○{{small|臣浩}}<br>
+{{gap|1em}}按漢書王子侯表陸城侯貞元朔二年六月甲午封<br>
+{{gap|1em}}十五年元鼎五年坐酎金免此云元狩六年恐誤<br>
+遷為令注備嘗在京師復與曹公俱還沛國○復宋本<br>
+{{gap|1em}}作後<br>
+先主轉軍海西注北至下邳兵潰○北至通鑑作比至<br>
+先主還小沛注饑餓困敗○敗宋本作踧<br>
+<section end="葉2261a" />
+<section begin="葉2261b" />
+先主敗走歸曹公曹公厚遇之○厚監本訛作後今改<br>
+{{gap|1em}}正<br>
+而身還小沛注其夜開後棚與飛等輕騎俱去○棚宋<br>
+{{gap|1em}}本作柵<br>
+曹公遣蔡陽撃之○陽宋本作楊<br>
+曹公南征表㑹表卒○{{small|臣明楷}}按武帝紀建安十三年<br>
+{{gap|1em}}秋七月公南征劉表八月表卒此云南征表繋於十<br>
+{{gap|1em}}二年誤恐上更有脫文也<br>
+<section end="葉2261b" /><noinclude></noinclude>

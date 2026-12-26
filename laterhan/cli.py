@@ -332,7 +332,7 @@ def cmd_offices(con, args) -> None:
         "ORDER BY west IS NULL, west, e.rowid", (args.name,) * 3).fetchall()
     if not found:
         raise SystemExit("官が見つからない: %s" % args.name)
-    # 三國志が書いた同じ就任は、後漢書の行にまとめる
+    # 三國志が書いた同じ就任は、結んだ先（後漢書か、三國志の別の伝）の行にまとめる
     listed, also = {r["event_id"] for r in found}, {}
     for l in con.execute("SELECT from_event, to_event FROM event_links WHERE kind = '同事'"):
         if l["from_event"] in listed and l["to_event"] in listed:
@@ -388,13 +388,13 @@ def cmd_sangong(con, args) -> None:
 
 
 def cmd_compare(con, args) -> None:
-    """二つの書が書いた同じ出来事を、引用つきで並べる。"""
+    """別の書や伝が書いた同じ出来事を、引用つきで並べる。"""
     person = find_person(con, args.person)["id"] if args.person else None
     rows = [r for r in con.execute(
         "SELECT l.*, a.person_id AS ap, b.person_id AS bp FROM event_links l JOIN events a ON a.id = l.from_event "
         "JOIN events b ON b.id = l.to_event WHERE l.kind = '同事' ORDER BY a.person_id, a.seq, l.rowid")
         if person in (None, r["ap"], r["bp"])]
-    print("# 二つの書が書いた同じ出来事（%d 組）\n" % len(rows))
+    print("# 別の書・伝が書いた同じ出来事（%d 組）\n" % len(rows))
     for r in rows:
         for event_id in (r["from_event"], r["to_event"]):
             e = con.execute("SELECT e.*, p.name FROM events e JOIN persons p ON p.id = e.person_id WHERE e.id = ?", (event_id,)).fetchone()
@@ -691,7 +691,7 @@ def main(argv=None) -> int:
     p = sub.add_parser("sangong", help="三公（太尉・司徒・司空）の在任を年の順に")
     p.add_argument("name", nargs="?", help="官（太尉 など）か、人物")
     p.add_argument("--full", action="store_true", help="根拠の原文を出す")
-    p = sub.add_parser("compare", help="二つの書が書いた同じ出来事を並べる")
+    p = sub.add_parser("compare", help="別の書・伝が書いた同じ出来事を並べる")
     p.add_argument("person", nargs="?", help="人物（番号か名）")
     p = sub.add_parser("edicts", help="推薦を命じる詔と、選挙の制度の年表")
     p.add_argument("word", nargs="?", help="科目か、要約に含まれる語")

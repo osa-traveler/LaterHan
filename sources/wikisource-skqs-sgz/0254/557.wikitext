@@ -1,0 +1,26 @@
+<noinclude><pagequality level="1" user="CollationBot" /></noinclude><section begin="葉2208a" />
+{{gap|1em}}千或三百之訛也<br>
+<section end="葉2208a" />
+<section begin="葉2208b" />
+{{gap|1em}}蜀志卷一考證<br>
+<section end="葉2208b" />
+<section begin="葉2209a" />
+欽定四庫全書<br>
+{{gap|1em}}蜀志卷二<br>
+{{gap|2em}}晉著作郎巴西中正安漢陳　壽撰<br>
+{{gap|2em}}宋太中大夫國子博士聞喜裴松之注<br>
+{{gap|2em}}先主{{small|劉備}}<br>
+先主姓劉諱備字𤣥徳涿郡涿縣人漢景帝子中山靖<br>
+王勝之後也勝子貞元狩六年封涿縣陸城亭侯坐酎<br>
+金失侯因家焉{{DL|典畧曰備本臨|邑侯枝屬也}}先主祖䧺父𢎞世仕州<br>
+<section end="葉2209a" />
+<section begin="葉2209b" />
+郡䧺舉孝亷官至東郡范令先主少孤與母販履織席<br>
+為業舍東南角籬上有桑樹生髙五丈餘遥望見童童<br>
+如小車蓋徃来者皆怪此樹非凡或謂當出貴人{{DL|漢晋|春秋}}<br>
+{{DL|曰涿人李定云|此家必出貴人}}先主少時與宗中諸小兒於樹下戲言<br>
+吾必當乘此羽葆盖車叔父子敬謂曰汝勿妄語滅吾<br>
+門也年十五母使行學與同宗劉徳然遼西公孫瓉俱<br>
+事故九江太守同郡盧植徳然父元起常資給先主與<br>
+徳然等元起妻曰各自一家何能常爾邪起曰吾宗中<br>
+<section end="葉2209b" /><noinclude></noinclude>

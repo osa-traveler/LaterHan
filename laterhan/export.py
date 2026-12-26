@@ -30,7 +30,7 @@ def _events(con) -> list:
     for r in con.execute("SELECT x.* FROM event_evidence x JOIN passages p ON p.id = x.passage_id "
                          "ORDER BY p.layer DESC, p.char_offset"):
         evidence.setdefault(r["event_id"], []).append(r["passage_id"])
-    same = {}  # 別の書が書いた同じ出来事。どちらからも引けるようにする
+    same = {}  # 別の書・別の伝が書いた同じ出来事。どちらからも引けるようにする
     for r in con.execute("SELECT from_event, to_event FROM event_links WHERE kind = '同事' ORDER BY rowid"):
         same.setdefault(r["from_event"], []).append(r["to_event"])
         same.setdefault(r["to_event"], []).append(r["from_event"])

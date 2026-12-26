@@ -33,11 +33,11 @@ export function createRecords({ data, store }) {
     return h("dl", null, rows.filter(Boolean).map(([k, v]) => h("div", null, h("dt", null, k), h("dd", null, v))));
   };
 
-  // 別の書が書いた、同じ出来事。書き方の違いを読むために、要約と引用を並べる
+  // 別の書や別の伝が書いた、同じ出来事。書き方の違いを読むために、要約と引用を並べる
   const parallels = (e) => (e.same ?? []).map((id) => {
     const o = data.event(id);
     return h("section", { class: "parallel" },
-      h("h4", null, `『${data.passage(o.evidence[0]).book}』はこう書く`),
+      h("h4", null, `『${data.passage(o.evidence[0]).book}』${data.passage(o.evidence[0]).biography ?? ""}はこう書く`),
       h("div", null, personButton(o.person), `　${o.kind}　${o.summary}`),
       ...o.evidence.map(quote));
   });
@@ -52,7 +52,7 @@ export function createRecords({ data, store }) {
           h("div", { class: "head" },
             showPerson && h("span", { class: "who" }, data.name(e.person)),
             h("b", null, e.kind), e.category && h("span", null, e.category), e.office && h("span", null, e.office),
-            e.same && h("span", { class: "tag" }, "二つの書に見える"),
+            e.same && h("span", { class: "tag" }, "ほかの伝にも見える"),
             e.layer === "注" && h("span", { class: "tag" }, "注の伝え")),
           h("div", null, e.summary))),
       body);
