@@ -36,7 +36,7 @@
   {"id": "xsg-e08", "person": "xun-shuang", "kind": "辞退", "layer": "本文", "summary": "応じなかった。逄が死ぬと三年の喪に服し、当世の俗となった。", "evidence": ["xsg-p10"], "links": [{"to": "xsg-e07", "kind": "応答"}]},
   {"id": "xsg-e09", "person": "xun-shuang", "kind": "徴召", "layer": "本文", "summary": "何進の從事中郎に徴され、進は来ないのを恐れて侍中に薦めた。進が敗れて詔は絶えた。", "participants": [{"role": "招いた者", "name": "何進", "person": "he-jin"}], "evidence": ["xsg-p11"]},
   {"id": "xsg-e10", "person": "xun-shuang", "kind": "徴召", "layer": "本文", "summary": "董卓が輔政してまた徴した。遁れようとしたが、吏が急に持して去れなかった。", "participants": [{"role": "徴した者", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["xsg-p12"], "links": [{"to": "xsg-e11", "kind": "経路"}]},
-  {"id": "xsg-e11", "person": "xun-shuang", "kind": "昇進", "office": "平原相・光禄勲・司空", "layer": "本文", "summary": "平原の相に拝され、行く途中で光禄勲に、三日で司空に進んだ。徴命から九十五日で台司に登った。", "evidence": ["xsg-p13"]},
+  {"id": "xsg-e11", "person": "xun-shuang", "kind": "昇進", "office": "平原相・光禄勲・司空", "date_reading": {"era": "中平", "year": 6, "certainty": "文脈", "reason": "本紀の任免による（三公の在任 sg-sk73 の就任）。"}, "layer": "本文", "summary": "平原の相に拝され、行く途中で光禄勲に、三日で司空に進んだ。徴命から九十五日で台司に登った。", "evidence": ["xsg-p13"]},
   {"id": "xsg-e12", "person": "xun-shuang", "kind": "事件", "layer": "本文", "summary": "卓の忍暴が社稷を危うくすると見て、辟挙に才略の士を取り、王允や、卓の長史の何顒らと内に謀った。", "participants": [{"role": "同志", "name": "王允", "person": "wang-yun"}, {"role": "同志", "name": "何顒", "person": "he-yong"}, {"role": "討たれる者", "name": "董卓", "person": "dong-zhuo"}], "evidence": ["xsg-p14"]},
   {"id": "xsg-e13", "person": "xun-shuang", "kind": "死", "layer": "本文", "summary": "病で死んだ。六十三歳。", "evidence": ["xsg-p15"]},
   {"id": "xsg-e14", "person": "xun-shuang", "kind": "著作", "layer": "本文", "summary": "礼・易・詩の伝、尚書正経、春秋条例、漢の成敗を集めた『漢語』など、百余篇を著した。", "evidence": ["xsg-p16"]},

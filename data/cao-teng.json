@@ -45,7 +45,7 @@
   {"id": "ct-e15", "person": "cao-teng", "kind": "評価", "layer": "本文", "summary": "曹騰は少しも根に持たず、常に种暠を能吏とほめた。時の人はこれをたたえた。", "participants": [{"role": "評価者", "name": "時人"}, {"role": "ほめられた者", "name": "暠", "person": "chong-gao"}], "evidence": ["ct-p10"], "links": [{"to": "ct-e17", "kind": "作用", "certainty": "文脈", "note": "弾劾した相手をほめたことが、种暠の言葉につながると読める。"}]},
   {"id": "ct-e16", "person": "cao-teng", "kind": "死", "layer": "本文", "summary": "卒した。養子の嵩が嗣いだ。", "note": "年は書かれていない。", "participants": [{"role": "継いだ子", "name": "嵩", "person": "cao-song"}], "evidence": ["ct-p11"]},
   {"id": "ct-e17", "person": "cao-teng", "kind": "評価", "layer": "本文", "summary": "种暠はのち司徒となり、賓客に「いま公となったのは、曹常侍の力だ」と告げた。", "note": "孝桓帝紀の延熹四年二月の条に「大司農种暠為司徒」（ct-a05）。伝は、曹騰が何をしたかは書かない（ほめたこと以外）。", "participants": [{"role": "評価者", "name": "种暠", "person": "chong-gao"}], "evidence": ["ct-p12", "ct-a05"]},
-  {"id": "ct-e18", "person": "cao-song", "kind": "任命", "office": "太尉", "date_original": "靈帝時", "layer": "本文", "summary": "靈帝のとき、中官に賂し、西園に銭一億万を入れて、太尉に至った。", "note": "銭で官を得た記事。注は「嵩具袁紹傳」。", "evidence": ["ct-p13", "ct-n01"]},
+  {"id": "ct-e18", "person": "cao-song", "kind": "任命", "office": "太尉", "date_original": "靈帝時", "date_reading": {"era": "中平", "year": 4, "certainty": "文脈", "reason": "本紀の任免による（三公の在任 sg-tw66 の就任）。"}, "layer": "本文", "summary": "靈帝のとき、中官に賂し、西園に銭一億万を入れて、太尉に至った。", "note": "銭で官を得た記事。注は「嵩具袁紹傳」。", "evidence": ["ct-p13", "ct-n01"]},
   {"id": "ct-e19", "person": "cao-song", "kind": "死", "layer": "本文", "summary": "子の操が兵を起こしたとき従わず、末の子の疾と琅邪に乱を避け、徐州刺史の陶謙に殺された。", "participants": [{"role": "子", "name": "操", "person": "cao-cao"}, {"role": "殺した者", "name": "陶謙", "person": "tao-qian"}], "evidence": ["ct-p14"]}
  ],
  "relations": [

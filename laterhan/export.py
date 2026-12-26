@@ -83,11 +83,16 @@ def _spans(con, events: list) -> dict:
     """
     marks = {r["name"]: r for r in con.execute("SELECT * FROM tie_kinds WHERE source = '役割'")}
     deaths, years, own_death = {}, {}, set()  # own_death：本人の死の記事の番号
+    # 三國志が書いた同じ出来事は後ろに回し、没年の根拠は、後漢書に記事があればそちらを指す
+    again = {r[0] for r in con.execute("SELECT from_event FROM event_links WHERE kind = '同事'")}
+    events = sorted(events, key=lambda e: e["id"] in again)
     for e in events:
         if e["year"] is None:
             continue
         if e["kind"] == "死":
-            deaths.setdefault(e["person"], []).insert(0, (e["year"], e["id"]))  # 本人の記録を先にする
+            known = deaths.setdefault(e["person"], [])
+            behind = e["id"] in again and known and known[0][1] in own_death
+            known.insert(len(known) if behind else 0, (e["year"], e["id"]))  # 本人の記録を先にする
             own_death.add(e["id"])
         if e["kind"] not in POSTHUMOUS_KINDS:
             years.setdefault(e["person"], []).append((e["year"], e["id"]))

@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Dict, List, Optional
 
 from .offices import Catalog
-from .wikitext import Volume, build_volume
+from .wikitext import Heading, Volume, build_volume, is_biography_heading
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_DB = ROOT / "build" / "laterhan.sqlite"
@@ -59,6 +59,8 @@ def load_volumes(sources_dir: Path = SOURCES_DIR) -> Dict[str, Volume]:
     for source_id in SOURCE_IDS:
         base = Path(sources_dir) / source_id
         manifest = json.loads((base / "manifest.json").read_text(encoding="utf-8"))
+        sections = base / "sections.json"  # 底本に伝ごとの見出しが無い巻の、伝の区切り（このプロジェクトで付けたもの）
+        sections = json.loads(sections.read_text(encoding="utf-8"))["volumes"] if sections.exists() else {}
         for juan, v in manifest["volumes"].items():
             if juan in volumes:
                 raise DataError("巻の番号が、二つの底本で重なる: %s" % juan)
@@ -72,7 +74,23 @@ def load_volumes(sources_dir: Path = SOURCES_DIR) -> Dict[str, Volume]:
                 pages.append((title, text))
             volumes[juan] = build_volume(pages, v["from_leaf"], v["to_leaf"])
             volumes[juan].source_id = source_id
+            if juan in sections:
+                set_sections(volumes[juan], juan, sections[juan])
     return volumes
+
+
+def set_sections(volume: Volume, juan: str, sections: List[dict]) -> None:
+    """巻の頭に並ぶ伝の名のかわりに、書き出しの文から決めた伝の区切りを置く。"""
+    marks = []
+    for s in sections:
+        if volume.text.count(s["start"]) != 1:
+            raise DataError("伝の書き出しが一つに決まらない（巻%s）: %s" % (juan, s["start"]))
+        offset = volume.text.index(s["start"])
+        marks.append(Heading(s["title"], volume.leaf_at(offset)[0], offset))
+    if [m.offset for m in marks] != sorted(m.offset for m in marks):
+        raise DataError("伝の区切りが、本文の順でない: 巻%s" % juan)
+    kept = [h for h in volume.headings if not is_biography_heading(h.text)]
+    volume.headings = sorted(kept + marks, key=lambda h: h.offset)
 
 
 def locate(volume: Volume, passage: dict) -> dict:

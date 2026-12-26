@@ -1,0 +1,31 @@
+<noinclude><pagequality level="1" user="CollationBot" /></noinclude><section begin="葉604a" />
+布比還城已䧟皆赴敵死<br>
+評曰呂布有虓虎之勇而無英竒之略輕狡反覆唯利<br>
+是視自古及今未有若此不夷滅也昔漢光武謬於龎<br>
+萌近魏太祖亦蔽於張邈知人則哲唯帝難之信矣陳<br>
+登臧洪並有雄氣壯節登降年夙隕功業未遂洪以兵<br>
+弱敵强烈志不立惜哉<br>
+<section end="葉604a" />
+<section begin="葉604b" />
+{{gap|1em}}魏志卷七<br>
+<section end="葉604b" />
+<section begin="葉605a" />
+{{gap|1em}}魏志卷七考證<br>
+呂布以驍武給并州刺史丁原為騎都尉屯河内以布<br>
+{{gap|1em}}為主簿○何焯曰為騎都尉上當更有一原字<br>
+張邈勲大破敗注造䇿者非布先唱也○造䇿元本作<br>
+{{gap|1em}}告䇿<br>
+{{gap|1em}}又注覇畏布引還抄暴○何焯曰疑作畏布抄暴衍<br>
+{{gap|1em}}引還二字<br>
+布遣人求救于術術自將千餘騎出戰敗走○{{small|臣明楷}}<br>
+<section end="葉605a" />
+<section begin="葉605b" />
+{{gap|1em}}按此二句應作布遣人求救于術自將千餘騎出戰<br>
+{{gap|1em}}下術字疑衍<br>
+然後𦵏之注鎧甲鬬具皆精鍊齊整○監本鬬誤作闞<br>
+{{gap|1em}}今改正<br>
+臧洪洪在州二年羣盗奔走紹歎其能○後漢書作紹<br>
+{{gap|1em}}憚其能<br>
+不䝉虧除注紹與故虎牙將軍劉勲○監本訛作劉動<br>
+{{gap|1em}}今改正<br>
+<section end="葉605b" /><noinclude></noinclude>

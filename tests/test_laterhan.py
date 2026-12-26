@@ -192,6 +192,9 @@ class DatabaseTest(unittest.TestCase):
             "SELECT COUNT(DISTINCT e.person_id) FROM events e JOIN surveys s ON s.person_id = e.person_id "
             "WHERE e.kind = '推薦' AND e.category = '孝廉' AND e.layer = '本文' "
             "AND s.topic = '孝廉' AND s.status != '該当なし'").fetchone()[0]
+        # 荀彧の孝廉は二つの書が書く。一件に数え、三國志のほうは別に挙げる
+        self.assertNotIn("sxy-e04", out.split("## 数")[0])
+        self.assertIn("sxy-e04", out.split("三國志も書く同じ推薦")[1])
         self.assertIn("推薦を受けた人：%d 人 / 分母 %d 人" % (got, denom), out)
         self.assertGreater(denom, got)
         self.assertIn("李爕（li-xie）記載なし", out)
@@ -593,6 +596,27 @@ class DatabaseTest(unittest.TestCase):
         # 楊震の子の楊奉と、李傕の将だった楊奉は別の人
         self.assertEqual(self.con.execute("SELECT COUNT(*) FROM persons WHERE name = '楊奉'").fetchone()[0], 2)
         self.assertEqual(self.con.execute("SELECT status FROM notes WHERE id = 'dgz-q06'").fetchone()[0], "済み")
+
+    def test_sanguozhi_biographies(self):
+        """三國志の巻は伝ごとの見出しが無いので、sections.json の区切りで伝を決める。"""
+        v = self.volumes["魏6"]
+        self.assertEqual(v.heading_at(0), "董卓傳")
+        self.assertEqual(v.heading_at(v.text.index("紹有姿貌威容")), "袁紹傳")
+        self.assertEqual(v.heading_at(v.text.index("評曰董卓狼戾")), "評")
+        with self.assertRaises(db.DataError):
+            db.set_sections(self.volumes["魏7"], "魏7", [{"title": "無い伝", "start": "本文に無い書き出し"}])
+        # 注は、引く書の名を持つ。裴松之自身の言葉には、書の名が無い
+        work = lambda q: self.con.execute("SELECT cited_work FROM passages WHERE juan = '魏10' AND quote LIKE ?", (q,)).fetchone()[0]
+        self.assertEqual(work("太祖饋彧食%"), "魏氏春秋")
+        self.assertIsNone(work("凡諸云云%"))
+        # 没年の根拠は後漢書を先にする。後漢書で年の分からない荀彧は、三國志から分かる
+        spans = {p["id"]: p["span"] for p in export.build(self.path)["persons"]}
+        self.assertEqual(spans["lv-bu"]["death"]["event"], "lvb-e33")
+        self.assertEqual(spans["xun-yu"]["death"], {"year": 212, "event": "xyu-e17"})
+        # 二つの書が書いた同じ就任は、官の一覧で一行にする
+        out = self.run_cli("offices", "相國")
+        self.assertIn("三國志も書く：sdz-e29", out)
+        self.assertEqual(out.count("董卓："), 1)
 
     def test_an_shun_period(self):
         # 100〜150 年ごろ：孝廉に挙げられて就かなかった二人と、行き先の書かれない一人

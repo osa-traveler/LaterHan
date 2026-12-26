@@ -32,7 +32,7 @@
   {"id": "lkn-e05", "person": "liu-kuan", "kind": "治績", "layer": "本文", "summary": "三つの郡で温かく恕し、過ちのある吏は蒲の鞭で打って恥を示すだけだった。功は下に譲り、災いは自分を責めた。", "evidence": ["lkn-p06", "lkn-p07"], "links": [{"to": "lkn-e04", "kind": "応答"}]},
   {"id": "lkn-e06", "person": "liu-kuan", "kind": "教授", "layer": "本文", "summary": "県を巡るたび、学官の祭酒と処士や諸生を引いて経を執って講じ、父老には農の話、少年には孝悌を説いた。", "evidence": ["lkn-p08"]},
   {"id": "lkn-e07", "person": "liu-kuan", "kind": "召見", "office": "太中大夫・侍中・光禄勲", "layer": "本文", "summary": "靈帝の初め、華光殿で侍講し、侍中、光禄勲。", "participants": [{"role": "時の帝", "name": "靈帝", "person": "ling-di"}], "evidence": ["lkn-p09"]},
-  {"id": "lkn-e08", "person": "liu-kuan", "kind": "任命", "office": "太尉", "date_original": "嘉平五年", "layer": "本文", "summary": "許訓に代わって太尉となった。", "note": "年号は、通行の書き方では熹平。底本の字のまま置く。", "participants": [{"role": "前任者", "name": "許訓"}], "evidence": ["lkn-p10"]},
+  {"id": "lkn-e08", "person": "liu-kuan", "kind": "任命", "office": "太尉", "date_original": "嘉平五年", "date_reading": {"era": "熹平", "year": 5, "certainty": "文脈", "reason": "底本は「嘉平五年」だが、後漢にその年号は無い。本紀の任免による（三公の在任 sg-tw53 の就任）。"}, "layer": "本文", "summary": "許訓に代わって太尉となった。", "note": "年号は、通行の書き方では熹平。底本の字のまま置く。", "participants": [{"role": "前任者", "name": "許訓"}], "evidence": ["lkn-p10"]},
   {"id": "lkn-e09", "person": "liu-kuan", "kind": "問答", "layer": "本文", "summary": "講経の坐で酒に眠り、帝に「太尉は酔ったか」と問われ、「任重く責大きく、憂心醉うが如し」と答えた。", "evidence": ["lkn-p11"]},
   {"id": "lkn-e10", "person": "liu-kuan", "kind": "逸話", "layer": "本文", "summary": "夫人が怒らせようと、朝会の前に肉の羹を衣にこぼさせた。寛は「手は爛れなかったか」と言った。", "evidence": ["lkn-p12"]},
   {"id": "lkn-e11", "person": "liu-kuan", "kind": "逸話", "layer": "本文", "summary": "客が使いの蒼頭を「畜産」と罵ると、人をやって、恥じて死なないか見させた。", "evidence": ["lkn-p13"]},

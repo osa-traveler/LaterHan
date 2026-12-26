@@ -25,7 +25,7 @@
   {"id": "ljv-e05", "person": "liu-ju", "kind": "妨害", "office": "常山相", "layer": "本文", "summary": "梁冀の意を失って常山相に出され、冀の妻の兄の孫が沛相になると、鄉里に帰れず彭城の友の家に身を寄せた。", "participants": [{"role": "怨んだ者", "name": "梁冀", "person": "liang-ji"}], "evidence": ["ljv-p07", "ljv-p08"]},
   {"id": "ljv-e06", "person": "liu-ju", "kind": "任命", "office": "太尉", "date_original": "延熹四年", "layer": "本文", "summary": "延熹四年、黄瓊に代わって太尉。瓊・种暠と輔政し、賢相と号された。", "participants": [{"role": "前任", "name": "黄瓊", "person": "huang-qiong"}, {"role": "同僚", "name": "种暠", "person": "chong-gao"}], "evidence": ["ljv-p09"]},
   {"id": "ljv-e07", "person": "liu-ju", "kind": "免職", "layer": "本文", "summary": "災異で劾され、朱穆が弁じたが、蠻夷の反乱で免じられた。", "participants": [{"role": "庇護者", "name": "朱穆", "person": "zhu-mu"}], "evidence": ["ljv-p10", "ljv-p11"], "links": [{"to": "ljv-e06", "kind": "応答"}]},
-  {"id": "ljv-e08", "person": "liu-ju", "kind": "任命", "office": "太尉", "layer": "本文", "summary": "靈帝の初め、周景に代わって再び太尉。日食で免じられ、家で死んだ。", "participants": [{"role": "前任", "name": "周景", "person": "zhou-jing"}], "evidence": ["ljv-p12", "ljv-p13"]}
+  {"id": "ljv-e08", "person": "liu-ju", "kind": "任命", "office": "太尉", "date_reading": {"era": "建寜", "year": 1, "certainty": "文脈", "reason": "本紀の任免による（三公の在任 sg-tw44 の就任）。"}, "layer": "本文", "summary": "靈帝の初め、周景に代わって再び太尉。日食で免じられ、家で死んだ。", "participants": [{"role": "前任", "name": "周景", "person": "zhou-jing"}], "evidence": ["ljv-p12", "ljv-p13"]}
  ],
  "surveys": [
   {"person": "liu-ju", "topic": "孝廉", "status": "記載あり", "note": "劉矩伝を終わりまで読んだ。「矩乃舉孝亷稍遷雍丘令」。"}

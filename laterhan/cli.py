@@ -332,13 +332,21 @@ def cmd_offices(con, args) -> None:
         "ORDER BY west IS NULL, west, e.rowid", (args.name,) * 3).fetchall()
     if not found:
         raise SystemExit("官が見つからない: %s" % args.name)
+    # 三國志が書いた同じ就任は、後漢書の行にまとめる
+    listed, also = {r["event_id"] for r in found}, {}
+    for l in con.execute("SELECT from_event, to_event FROM event_links WHERE kind = '同事'"):
+        if l["from_event"] in listed and l["to_event"] in listed:
+            also.setdefault(l["to_event"], []).append(l["from_event"])
+    merged = {i for ids in also.values() for i in ids}
+    found = [r for r in found if r["event_id"] not in merged]
     print("# %s（%d 件）" % (args.name, len(found)))
     print("「ほかの官と一緒」の年は、出来事の年で、この官に就いた年とは限らない。\n")
     for r in found:
         when = "%d年ごろ" % r["west"] if r["west"] and r["era_year"] is None else "%d年" % r["west"] if r["west"] else "年不明"
         print("  %s %s：%s%s（%s、%s）%s" % (
             when, r["person_name"], r["written"], "［%s］" % r["duty"] if r["duty"] else "", r["kind"], r["event_id"],
-            " ほかの官と一緒" if r["together"] > 1 else ""))
+            (" ほかの官と一緒" if r["together"] > 1 else "")
+            + ("（三國志も書く：%s）" % "、".join(also[r["event_id"]]) if r["event_id"] in also else "")))
 
 
 SEAT_WAS = {"太尉": "大司馬", "司徒": "大司徒", "司空": "大司空"}
@@ -576,6 +584,11 @@ def cmd_stats(con, args) -> None:
         "(SELECT person_id FROM surveys WHERE topic = ? AND status != '該当なし') "
         "ORDER BY e.person_id, e.seq", (topic, topic)).fetchall()
     main = [e for e in events if e["layer"] == "本文"]
+    # 二つの書が書いた同じ推薦は、一件に数える（後漢書の側を残す）
+    twice = [e for e in main if con.execute(
+        "SELECT 1 FROM event_links l JOIN events o ON o.id = l.to_event "
+        "WHERE l.from_event = ? AND l.kind = '同事' AND o.kind = '推薦'", (e["id"],)).fetchone()]
+    main = [e for e in main if e not in twice]
     notes = [e for e in events if e["layer"] == "注"]
     results = {e["id"]: outcome(con, e["id"]) for e in main}
     # 同じ名の別人がいるので、番号で数える
@@ -602,6 +615,10 @@ def cmd_stats(con, args) -> None:
     missing = [s["name"] for s in surveyed if s["status"] == "記載あり" and s["id"] not in recommended]
     print("  欠損（記載ありとしたのに推薦の記録が無い）：%d 人%s" % (len(missing), "（%s）" % "、".join(missing) if missing else ""))
 
+    if twice:
+        print("\n## 三國志も書く同じ推薦（数に入れない）")
+        for e in twice:
+            print("  %s %s：%s" % (e["id"], e["person_name"], e["summary"]))
     print("\n## 注が引く別の伝え（数に入れない）")
     for e in notes:
         print("  %s %s：%s%s" % (e["id"], e["person_name"], e["summary"],
