@@ -640,6 +640,22 @@ class DatabaseTest(unittest.TestCase):
         for i in ("sbe-e48", "wdj-e41", "xdi-e35"):
             self.assertIn(i, out)
 
+    def test_red_cliffs_people(self):
+        # 五人の伝：没年は範囲の中の四人だけに付く。諸葛亮は 220 年のあとも生きている
+        spans = {p["id"]: p["span"] for p in export.build(self.path)["persons"]}
+        death = lambda p: (spans[p]["death"] or {}).get("year")
+        self.assertEqual([death(p) for p in ("sun-ce", "zhou-yu", "lu-su", "guan-yu", "zhuge-kongming")],
+                         [200, 210, 217, 219, None])
+        # 孫權を茂才に挙げた嚴象は、孫策傳の本文から分かる
+        r = self.con.execute("SELECT to_event FROM event_links WHERE from_event = 'sce-e20' AND kind = '同事'").fetchall()
+        self.assertEqual([x[0] for x in r], ["sqn-e05"])
+        # 周瑜は、三國志の伝と後漢書の本紀の両方で赤壁に出る
+        self.assertIn("xdi-e35", self.run_cli("compare", "周瑜"))
+        # 楊奉を斬ったのは二つの書とも劉備。韓暹は、後漢書では別の人に殺される
+        killer = lambda e: {x[0] for x in self.con.execute(
+            "SELECT name FROM event_participants WHERE event_id = ? AND role = '殺した者'", (e,))}
+        self.assertEqual((killer("dgz-e81"), killer("dgz-e82")), ({"劉備"}, {"張宣"}))
+
     def test_an_shun_period(self):
         # 100〜150 年ごろ：孝廉に挙げられて就かなかった二人と、行き先の書かれない一人
         self.assertEqual(cli.outcome(self.con, "zgn-e02"), "辞退")

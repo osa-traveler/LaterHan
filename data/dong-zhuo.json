@@ -112,7 +112,10 @@
   {"id": "dgz-a13", "layer": "本文", "juan": 9, "juan_common": "9", "biography": null, "quote": "冬十月壬戌董卓殺衛尉張温"},
   {"id": "dgz-a14", "layer": "本文", "juan": 9, "juan_common": "9", "biography": null, "quote": "夏四月辛巳誅董卓夷三族"},
   {"id": "dgz-a15", "layer": "本文", "juan": 9, "juan_common": "9", "biography": null, "quote": "六月戊午䧟長安城"},
-  {"id": "dgz-a16", "layer": "本文", "juan": 9, "juan_common": "9", "biography": null, "quote": "三年夏四月遣謁者裴茂率中郎将段煨討李傕夷三族"}
+  {"id": "dgz-a16", "layer": "本文", "juan": 9, "juan_common": "9", "biography": null, "quote": "三年夏四月遣謁者裴茂率中郎将段煨討李傕夷三族"},
+  {"id": "dgz-p86", "layer": "本文", "quote": "操以洛陽殘荒遂移帝幸許楊奉韓暹欲要遮車駕不及曹操擊之奉暹奔袁術"},
+  {"id": "dgz-p87", "layer": "本文", "quote": "明年左将軍劉備誘奉斬之暹懼走還幷州道為人所殺"},
+  {"id": "dgz-p88", "layer": "注", "cited_work": "九州春秋", "quote": "暹失奉孤特與千餘騎欲歸幷州為張宣所殺"}
  ],
  "events": [
   {"id": "dgz-e01", "person": "dong-zhuo", "kind": "出自", "layer": "本文", "summary": "字は仲穎。隴西臨洮の人。性は荒く猛々しく、謀があった。", "evidence": ["dgz-p01"]},
@@ -193,7 +196,10 @@
   {"id": "dgz-e76", "person": "li-jue", "kind": "事件", "layer": "本文", "summary": "攻め合いと天子の東帰のあと、長安の城は四十余日空になり、弱い者は食い合い、二、三年、関中に人の跡が無くなった。", "participants": [{"role": "相手", "name": "汜", "person": "guo-si", "id_certainty": "文脈", "id_reason": "「郭汜」を受ける。"}], "evidence": ["dgz-p78"]},
   {"id": "dgz-e77", "person": "li-jue", "kind": "誅", "date_original": "三年", "date_reading": {"era": "建安", "year": 3, "certainty": "文脈", "reason": "建安元年の記事に続く「三年」。孝獻帝紀の建安三年四月の条。"}, "layer": "本文", "summary": "詔を受けた段煨らに討たれ、三族を滅ぼされた。郭汜は、自分の将の伍習に殺された。", "participants": [{"role": "討った者", "name": "段煨", "person": "duan-wei"}, {"role": "殺された者", "name": "郭汜", "person": "guo-si"}], "evidence": ["dgz-p79", "dgz-a16"]},
   {"id": "dgz-e78", "person": "dong-zhuo", "kind": "評価", "layer": "本文", "summary": "范曄の論：残忍な性で、人をみな殺しても飽き足りないほどだったが、それでも縉紳に意を屈し、奪うのをためらった。まだ「盗みの道」はあった。残党が乗じて、山を倒し海を傾けた。", "evidence": ["dgz-p80"]},
-  {"id": "dgz-e79", "person": "dong-zhuo", "kind": "評価", "layer": "本文", "summary": "贊：董卓は天にはびこり、三才に逆らった。国じゅうが沸き崩れ、都は煙と塵になった。", "evidence": ["dgz-p81"]}
+  {"id": "dgz-e79", "person": "dong-zhuo", "kind": "評価", "layer": "本文", "summary": "贊：董卓は天にはびこり、三才に逆らった。国じゅうが沸き崩れ、都は煙と塵になった。", "evidence": ["dgz-p81"]},
+  {"id": "dgz-e80", "person": "yang-feng-jiang", "kind": "敗北", "layer": "本文", "date_reading": {"era": "建安", "year": 1, "certainty": "文脈", "reason": "帝を許に移した記事。獻帝紀と武帝紀の、許に都した年。"}, "summary": "曹操が帝を許に移すと、韓暹とともに車駕を遮ろうとしたが及ばず、撃たれて袁術に奔った。", "participants": [{"role": "共同者", "name": "韓暹", "person": "han-xian"}, {"role": "敗った者", "name": "曹操", "person": "cao-cao"}, {"role": "身を寄せた相手", "name": "袁術", "person": "yuan-shu"}], "evidence": ["dgz-p86"], "links": [{"to": "dgz-e81", "kind": "経路"}]},
+  {"id": "dgz-e81", "person": "yang-feng-jiang", "kind": "死", "layer": "本文", "date_original": "明年", "date_reading": {"era": "建安", "year": 2, "certainty": "文脈", "reason": "前に「建安元年」の記事があり、「明年」とある。先主傳は、同じころの記事を建安元年の下に続けて書く。"}, "summary": "袁術のもとで徐州のあたりを荒らし、翌年、左將軍の劉備に誘われて斬られた。", "participants": [{"role": "殺した者", "name": "劉備", "person": "liu-bei"}], "evidence": ["dgz-p87"]},
+  {"id": "dgz-e82", "person": "han-xian", "kind": "死", "layer": "本文", "date_reading": {"era": "建安", "year": 2, "certainty": "文脈", "reason": "前に「建安元年」の記事があり、「明年」とある。先主傳は、同じころの記事を建安元年の下に続けて書く。"}, "summary": "楊奉が斬られると懼れ、幷州へ走り還る道で人に殺された。注の『九州春秋』は、千余騎で帰ろうとして張宣に殺されたとする。", "participants": [{"role": "殺した者", "name": "張宣"}], "evidence": ["dgz-p87", "dgz-p88"], "links": [{"to": "dgz-e81", "kind": "応答"}]}
  ],
  "relations": [
   {"id": "dgz-r01", "person": "dong-zhuo", "kind": "兄弟", "other": "dong-min", "layer": "注", "note": "卓が兄、旻が弟。", "evidence": ["dgz-n01"]},

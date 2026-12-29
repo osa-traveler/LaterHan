@@ -1,0 +1,70 @@
+{
+ "review": "AI入力",
+ "passage_defaults": {"juan": "魏22", "juan_common": null, "biography": "陳羣傳"},
+ "passages": [
+  {"id": "cqn-p01", "layer": "本文", "quote": "陳羣字長文潁川許昌人也祖父寔父紀叔父諶皆有盛名"},
+  {"id": "cqn-n01", "layer": "注", "cited_work": "魏書", "quote": "寔徳冠當時紀諶並名重於世寔為太丘長遭黨錮隱居荆山遠近宗師之靈帝崩何進輔政引用天下名士徵寔欲以為參軍以老病遂不屈節"},
+  {"id": "cqn-n02", "layer": "注", "cited_work": "魏書", "quote": "寔之亡也司空荀爽太僕令韓融並制緦麻執子孫禮四方至者車數千乘自太原郭泰等無不造門"},
+  {"id": "cqn-n03", "layer": "注", "cited_work": "先賢行狀", "quote": "丞掾交至豫州百姓皆圖畫寔紀諶之形象"},
+  {"id": "cqn-p02", "layer": "本文", "quote": "羣為兒時寔常奇異之謂宗人父老曰此兒必興吾宗"},
+  {"id": "cqn-p03", "layer": "本文", "quote": "魯國孔融高才倨傲年在紀羣之間先與紀友後與羣交更為紀拜由是顯名"},
+  {"id": "cqn-p04", "layer": "本文", "quote": "劉備臨豫州辟羣為别駕"},
+  {"id": "cqn-p05", "layer": "本文", "quote": "時陶謙病死徐州迎備備欲往羣說備曰袁術尚彊今東必與之爭吕布若襲將軍之後將軍雖得徐州事必無成備遂東與袁術戰布果襲下邳遣兵助術大破備軍備恨不用羣言"},
+  {"id": "cqn-p06", "layer": "本文", "quote": "舉茂才除柘令不行隨紀避難徐州"},
+  {"id": "cqn-p07", "layer": "本文", "quote": "屬吕布破太祖辟羣為司空西曹掾屬"},
+  {"id": "cqn-p08", "layer": "本文", "quote": "時有薦樂安王模下邳周逵者太祖辟之羣封還教以為模逵穢徳終必敗太祖不聽後模逵皆坐姦宄誅太祖以謝羣"},
+  {"id": "cqn-p09", "layer": "本文", "quote": "羣薦廣陵陳矯丹陽戴乾太祖皆用之後吳人叛乾忠義死難矯遂為名臣世以羣為知人"},
+  {"id": "cqn-p10", "layer": "本文", "quote": "除蕭贊長平令父卒去官"},
+  {"id": "cqn-p11", "layer": "本文", "quote": "後以司徒掾舉高第為治書侍御史轉參丞相軍事"},
+  {"id": "cqn-p12", "layer": "本文", "quote": "魏國既建遷為御史中丞"},
+  {"id": "cqn-p13", "layer": "本文", "quote": "昔陳鴻臚以為死刑有可加於仁恩者正謂此也御史中丞能申其父之論乎"},
+  {"id": "cqn-p14", "layer": "本文", "quote": "臣父紀以為漢除肉刑而增加笞本興仁惻而死者更衆所謂名輕而實重者也"},
+  {"id": "cqn-p15", "layer": "本文", "quote": "時鍾繇與羣議同王朗及議者多以為未可行太祖深善繇羣言以軍事未罷顧衆議故且寢"},
+  {"id": "cqn-p16", "layer": "本文", "quote": "羣轉為侍中領丞相東西曹掾在朝無適無莫雅仗名義不以非道假人"},
+  {"id": "cqn-p17", "layer": "本文", "quote": "文帝在東宫深敬器焉待以交友之禮常歎曰自吾有回門人日以親"},
+  {"id": "cqn-p18", "layer": "本文", "quote": "及即王位封羣昌武亭侯徙為尚書"},
+  {"id": "cqn-p19", "layer": "本文", "quote": "制九品官人之法羣所建也"},
+  {"id": "cqn-p20", "layer": "本文", "quote": "初太祖時劉廙坐弟與魏諷謀反當誅羣言之太祖太祖曰廙名臣也吾亦欲赦之乃復位廙深徳羣羣曰夫議刑為國非為私也且自明主之意吾何知焉"},
+  {"id": "cqn-n04", "layer": "注", "cited_work": "博物記", "quote": "太丘長陳寔寔子鴻臚紀紀子司空羣羣子泰四世於漢魏二朝並有重名而其徳漸漸小減時人為其語曰公慙卿卿慙長"},
+  {"id": "cqn-p21", "layer": "本文", "quote": "陳羣動仗名義有清流雅望", "biography": "評"}
+ ],
+ "events": [
+  {"id": "cqn-e01", "person": "chen-qun", "kind": "出自", "layer": "本文", "summary": "字は長文。潁川許昌の人。祖父の寔、父の紀、叔父の諶は、みな名が高かった。", "participants": [{"role": "祖父", "name": "寔", "person": "chen-shi", "id_certainty": "文脈", "id_reason": "姓は伝の主の姓。"}, {"role": "父", "name": "紀", "person": "chen-ji", "id_certainty": "文脈", "id_reason": "姓は伝の主の姓。"}], "evidence": ["cqn-p01"]},
+  {"id": "cqn-e02", "person": "chen-qun", "kind": "評価", "layer": "本文", "summary": "子どものころ、祖父の寔はいつも奇とし、宗人と父老に「この子は必ず、わが一族を興す」と言った。", "participants": [{"role": "評価者", "name": "寔", "person": "chen-shi", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cqn-p02"]},
+  {"id": "cqn-e03", "person": "chen-qun", "kind": "交友", "layer": "本文", "summary": "魯國の孔融は才が高く、人に驕った。年は紀と羣の間で、先に紀と友となり、のちに羣と交わると、改めて紀に（友の父として）拝した。羣はこれで名を顕した。", "participants": [{"role": "友", "name": "孔融", "person": "kong-rong"}, {"role": "父", "name": "紀", "person": "chen-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cqn-p03"]},
+  {"id": "cqn-e04", "person": "chen-qun", "kind": "辟召", "office": "别駕", "institution": "州", "date_reading": {"era": "興平", "year": 1, "certainty": "推定", "reason": "先主傳の、劉備が豫州刺史となった記事（sbe-e18）と、陶謙の死の年（sbe-e19）による。"}, "layer": "本文", "summary": "劉備が豫州を治めると、辟されて別駕となった。", "participants": [{"role": "辟した者", "name": "劉備", "person": "liu-bei"}], "evidence": ["cqn-p04"], "links": [{"to": "cqn-e05", "kind": "経路"}]},
+  {"id": "cqn-e05", "person": "chen-qun", "kind": "進言", "date_reading": {"era": "興平", "year": 1, "certainty": "推定", "reason": "徐州が劉備を迎えた記事（sbe-e19）の年による。"}, "layer": "本文", "summary": "陶謙が死に、徐州が劉備を迎えた。羣は「袁術はなお強い。東へ行けば必ず争う。呂布が後ろを襲えば、徐州を得ても事は成らない」と説いた。備は東へ行って術と戦い、布は果たして下邳を襲った。備は、羣の言を用いなかったことを悔いた。", "participants": [{"role": "説かれた者", "name": "備", "person": "liu-bei", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "評された者", "name": "袁術", "person": "yuan-shu"}, {"role": "評された者", "name": "吕布", "person": "lv-bu"}], "evidence": ["cqn-p05"]},
+  {"id": "cqn-e06", "person": "chen-qun", "kind": "推薦", "category": "茂才", "count_status": "1件", "layer": "本文", "summary": "茂才に挙げられ、柘の令に除された。だれが挙げたかは書かれない。", "evidence": ["cqn-p06"], "links": [{"to": "cqn-e07", "kind": "経路"}]},
+  {"id": "cqn-e07", "person": "chen-qun", "kind": "辞退", "office": "柘令", "layer": "本文", "summary": "行かず、父の紀に随って、難を徐州に避けた。", "participants": [{"role": "父", "name": "紀", "person": "chen-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cqn-p06"], "links": [{"to": "cqn-e06", "kind": "応答"}]},
+  {"id": "cqn-e08", "person": "chen-qun", "kind": "辟召", "office": "司空西曹掾屬", "institution": "司空府", "date_reading": {"era": "建安", "year": 3, "certainty": "推定", "reason": "武帝紀の、呂布を破った年（wdj-e28）による。"}, "layer": "本文", "summary": "呂布が破れると、曹操に辟されて司空の西曹掾屬となった。後漢書の荀彧伝は、荀彧が曹操に薦めた人の中に羣を挙げる（xyu-e12）。", "participants": [{"role": "辟した者", "name": "太祖", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "太祖は曹操。"}], "evidence": ["cqn-p07"]},
+  {"id": "cqn-e09", "person": "chen-qun", "kind": "進言", "layer": "本文", "summary": "樂安の王模と下邳の周逵を薦める者があり、曹操は辟した。羣は教（命令の書）を封じて還し、「模と逵は徳が穢れている。終には必ず敗れる」としたが、聴かれなかった。のちに二人とも姦宄に坐して誅され、曹操は羣に謝した。", "participants": [{"role": "納れなかった者", "name": "太祖", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "太祖は曹操。"}, {"role": "評された者", "name": "王模"}, {"role": "評された者", "name": "周逵"}], "evidence": ["cqn-p08"]},
+  {"id": "cqn-e10", "person": "chen-qun", "kind": "人物の推薦", "layer": "本文", "summary": "廣陵の陳矯と丹陽の戴乾を薦め、曹操はどちらも用いた。のちに吳の人が叛くと、乾は忠義で難に死に、矯は名臣となった。世は、羣は人を知るとした。", "participants": [{"role": "被推薦者", "name": "陳矯"}, {"role": "被推薦者", "name": "戴乾"}, {"role": "用いた者", "name": "太祖", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "太祖は曹操。"}], "evidence": ["cqn-p09"]},
+  {"id": "cqn-e11", "person": "chen-qun", "kind": "任命", "office": "蕭令・贊令・長平令", "layer": "本文", "summary": "蕭・贊・長平の令に除された。", "evidence": ["cqn-p10"], "links": [{"to": "cqn-e12", "kind": "経路"}]},
+  {"id": "cqn-e12", "person": "chen-qun", "kind": "辞任", "layer": "本文", "summary": "父が死んで、官を去った。", "evidence": ["cqn-p10"], "links": [{"to": "cjy-e11", "kind": "同事"}]},
+  {"id": "cqn-e13", "person": "chen-qun", "kind": "推薦", "category": "髙第", "count_status": "1件", "layer": "本文", "summary": "司徒の掾として高第に挙げられた。", "evidence": ["cqn-p11"], "links": [{"to": "cqn-e14", "kind": "経路"}]},
+  {"id": "cqn-e14", "person": "chen-qun", "kind": "任命", "office": "治書侍御史・參丞相軍事", "layer": "本文", "summary": "治書侍御史となり、參丞相軍事に転じた。", "evidence": ["cqn-p11"], "links": [{"to": "cqn-e15", "kind": "経路"}]},
+  {"id": "cqn-e15", "person": "chen-qun", "kind": "任命", "office": "御史中丞", "date_reading": {"era": "建安", "year": 18, "certainty": "推定", "reason": "武帝紀の、曹操が魏公に封じられた年（wdj-e44）による。"}, "layer": "本文", "summary": "魏國が建つと、御史中丞に遷った。", "evidence": ["cqn-p12"], "links": [{"to": "cqn-e16", "kind": "経路"}]},
+  {"id": "cqn-e16", "person": "chen-qun", "kind": "議", "layer": "本文", "summary": "曹操が肉刑を復すことを議し、「昔、陳鴻臚（紀）は、死刑には仁恩を加えられるものがあるとした。御史中丞は、その父の論を申べられるか」と令した。羣は「父の紀は、漢が肉刑を除いて笞を増したのは、仁から出て、死ぬ者がかえって増えた、名は軽くて実は重い、とした」と答え、死に当たらない罪で笞に死なせるより、古の刑を用いるよう説いた。鍾繇は羣と同じ、王朗と多くの者は行うべきでないとした。曹操は二人の言を善しとしたが、戦が続くのと衆議を顧みて、しばらく寝かせた。", "participants": [{"role": "問うた者", "name": "太祖", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "太祖は曹操。"}, {"role": "父", "name": "紀", "person": "chen-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}, {"role": "ともに議した者", "name": "鍾繇", "person": "zhong-yao"}, {"role": "反対した者", "name": "王朗", "person": "wang-lang"}], "evidence": ["cqn-p13", "cqn-p14", "cqn-p15"]},
+  {"id": "cqn-e17", "person": "chen-qun", "kind": "任命", "office": "侍中・丞相東西曹掾", "layer": "本文", "summary": "侍中に転じ、丞相の東西曹掾を領した。朝では偏りが無く、名と義に仗り、道でないことを人に許さなかった。", "evidence": ["cqn-p16"], "links": [{"to": "cqn-e19", "kind": "経路"}]},
+  {"id": "cqn-e18", "person": "chen-qun", "kind": "評価", "layer": "本文", "summary": "太子のときの曹丕（文帝）は、深く敬い、友の礼で待った。いつも「わたしに回（顔回）があってから、門人は日ごとに親しむ」と歎じた。", "participants": [{"role": "評価者", "name": "文帝", "person": "wei-wendi", "id_certainty": "文脈", "id_reason": "魏の文帝。曹丕。"}], "evidence": ["cqn-p17"]},
+  {"id": "cqn-e19", "person": "chen-qun", "kind": "封爵", "office": "昌武亭侯・尚書", "date_reading": {"era": "延康", "year": 1, "certainty": "推定", "reason": "曹操の死（建安二十五年正月、wdj-e51）のあと、「及踐阼」の前。改元のあとと読んだ。"}, "layer": "本文", "summary": "曹丕が王の位に即くと、昌武亭侯に封じられ、尚書に徙った。", "participants": [{"role": "封じた者", "name": "王", "person": "wei-wendi", "id_certainty": "文脈", "id_reason": "「及即王位」は、前の「文帝」を受ける。"}], "evidence": ["cqn-p18"], "links": [{"to": "cqn-e20", "kind": "経路"}]},
+  {"id": "cqn-e20", "person": "chen-qun", "kind": "制度", "category": "九品官人", "date_reading": {"era": "延康", "year": 1, "certainty": "推定", "reason": "王の位に即いた記事と「及踐阼」の記事の間に書かれる。"}, "note": "中正を置いて人を品すること、九つの等級の付け方は、陳羣傳には書かれない。", "layer": "本文", "summary": "九品官人の法を制した。羣の建てたものだった。伝はこの一行だけで、中身も、わけも書かない。", "evidence": ["cqn-p19"]},
+  {"id": "cqn-e21", "person": "chen-qun", "kind": "救済", "date_reading": {"era": "建安", "year": 24, "certainty": "推定", "reason": "後漢の終わりの魏諷の事件の年。武帝紀は建安二十四年九月に、鍾繇が魏諷の反に坐して免じられたと書く。"}, "layer": "本文", "summary": "劉廙は、弟が魏諷の謀反に与したので、連坐で誅に当たった。羣が言うと、曹操は「廙は名臣だ。わたしも赦したい」と言い、位に復した。廙が深く恩に感じると、羣は「刑を議するのは国のためで、私のためではない。それに明主の意から出たこと。わたしが何を知ろう」と言った。", "participants": [{"role": "納れた者", "name": "太祖", "person": "cao-cao", "id_certainty": "文脈", "id_reason": "太祖は曹操。"}, {"role": "救われた者", "name": "劉廙"}], "evidence": ["cqn-p20"]},
+  {"id": "cqn-e22", "person": "chen-qun", "kind": "評価", "layer": "注", "summary": "『博物記』：陳寔、紀、羣、泰の四世は、漢と魏の二朝で名が重かったが、その徳はしだいに小さくなった。時の人は「公は卿に慙じ、卿は長に慙ず」と言った。", "participants": [{"role": "合わせて書かれる者", "name": "陳寔", "person": "chen-shi"}, {"role": "合わせて書かれる者", "name": "紀", "person": "chen-ji", "id_certainty": "文脈", "id_reason": "前の文の名を受ける。"}], "evidence": ["cqn-n04"], "links": [{"to": "cjy-e12", "kind": "同事"}]},
+  {"id": "cqn-e23", "person": "chen-qun", "kind": "評価", "layer": "本文", "summary": "陳壽の評：名と義に仗って動き、清流の雅望があった。", "evidence": ["cqn-p21"]},
+  {"id": "cqn-e24", "person": "chen-shi", "kind": "行状", "note": "後漢書は、党錮では自ら獄に就いたとし（csh-e11）、荆山に隠れたことは書かない。また靈帝の崩御は中平六年で、後漢書の寔の没年（中平四年、csh-e17）より後になる。", "layer": "注", "summary": "『魏書』：太丘の長となり、党錮に遭って荆山に隠れ、遠近の人が師と仰いだ。靈帝が崩じ、何進が政を輔けて天下の名士を用い、寔を徴して參軍としようとしたが、老病で応じなかった。", "participants": [{"role": "招いた者", "name": "何進", "person": "he-jin"}], "evidence": ["cqn-n01"], "links": [{"to": "csh-e16", "kind": "同事"}]},
+  {"id": "cqn-e25", "person": "chen-shi", "kind": "葬送", "layer": "注", "summary": "『魏書』：死ぬと、司空の荀爽と太僕令の韓融が、緦麻の喪服を着て子孫の礼を執った。四方から来る車は数千乗だった。『先賢行狀』：豫州では、寔・紀・諶の姿を百姓がみな画いた。", "participants": [{"role": "弔った者", "name": "荀爽", "person": "xun-shuang"}, {"role": "弔った者", "name": "韓融", "person": "han-rong"}, {"role": "弔った者", "name": "郭泰", "person": "guo-linzong", "id_certainty": "文脈", "id_reason": "太原の郭泰。後漢書は郭太と書く。"}], "evidence": ["cqn-n02", "cqn-n03"], "links": [{"to": "csh-e17", "kind": "同事"}]}
+ ],
+ "relations": [
+  {"id": "cqn-r01", "person": "chen-qun", "kind": "父", "other": "chen-ji", "layer": "本文", "note": "紀が父、羣が子。", "evidence": ["cqn-p01"]},
+  {"id": "cqn-r02", "person": "chen-qun", "kind": "祖父", "other": "chen-shi", "layer": "本文", "note": "寔が祖父、羣が孫。", "evidence": ["cqn-p01"]}
+ ],
+ "notes": [
+  {"id": "cqn-q01", "kind": "考察", "person": "chen-qun", "persons": ["cao-cao"], "title": "唯才の下で、徳を理由に登用を止めた", "detail": "曹操が辟した王模と周逵を、羣は「穢徳」を理由に、命令の書を封じて還した。曹操は聴かず、二人が誅されて謝した。年は書かれないが、司空西曹掾屬になったあとの記事として並ぶ。建安十五年の「唯才是舉」（wdj-e42）より前か後かは分からない。どちらでも、曹操の府の中に、行いで人を量る人がいて、その見立てが当たった話として伝は書く。羣が薦めた戴乾も「忠義」で死んだと書かれ、伝は、羣の目利きを、才より徳で示している。", "author": "AI", "certainty": "推測", "status": "未着手", "date": "2026-12-28", "events": ["cqn-e09", "cqn-e10", "wdj-e42", "wdj-e47"]},
+  {"id": "cqn-q02", "kind": "未解決点", "person": "chen-qun", "persons": ["wei-wendi", "cao-cao"], "title": "九品官人の法の中身とわけ", "detail": "陳羣傳の本文は「制九品官人之法羣所建也」の十字だけで、注も付かない。中正を置くこと、郷里の評で品を定めること、曹操の代からの続きか、唯才への反動かは、ここからは言えない。よく言われる説明（戦乱で人が流れ、郷里の選びが行えなくなったので仮に作った、など）は、別の史料による。", "author": "AI", "certainty": "文脈", "status": "未着手", "next_step": "『通典』選舉、『晉書』の衛瓘傳・劉毅傳、『宋書』恩倖傳の序の、九品の記事に当たる。出どころと権利を決めてから。", "date": "2026-12-28", "events": ["cqn-e20"]},
+  {"id": "cqn-q03", "kind": "未解決点", "person": "chen-qun", "persons": ["chen-shi", "he-jin"], "title": "陳寔の晩年：後漢書と『魏書』の食い違い", "detail": "後漢書は、中平四年に八十四歳で死に（csh-e17）、何進と袁隗の招きはその前のこととする（csh-e16）。注の『魏書』は、靈帝が崩じて（中平六年）何進が政を輔けたときに徴したとする。『魏書』のとおりなら、寔は中平六年まで生きていたことになり、合わない。党錮のときも、後漢書は自ら獄に就いたとし、『魏書』は荆山に隠れたとする。後漢書の注が引く碑文などと比べるまで決められない。", "author": "AI", "certainty": "文脈", "status": "未着手", "next_step": "csh-q02（没年の未解決点）と合わせて、文範先生の碑の文を見る。", "date": "2026-12-28", "events": ["cqn-e24", "csh-e11", "csh-e16", "csh-e17"]}
+ ],
+ "surveys": [
+  {"person": "chen-qun", "topic": "孝廉", "status": "記載なし", "note": "陳羣傳の、延康元年（九品官人の法）までと、文帝の崩じたあとに置かれた劉廙の話、評を、注も含めて読んだ。挙げられた科目は茂才（行かず）と高第。孝廉の記事は無い。「及踐阼」からあとの魏の官歴・上疏・没年（青龍四年）と、子の泰の伝は、この記録の範囲の外なので入れていない。", "group": "三國志"}
+ ]
+}

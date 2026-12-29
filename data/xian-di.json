@@ -103,7 +103,7 @@
   {"id": "xdi-e32", "person": "xian-di", "kind": "遺跡", "layer": "本文", "summary": "山陽公は孫の康、瑾、秋と継がれ、永嘉のとき胡の賊に殺されて、國が除かれた。", "evidence": ["xdi-p42"]},
   {"id": "xdi-e33", "person": "xian-di", "kind": "評価", "layer": "本文", "summary": "范曄の論：鼎は小さくても重く、神の宝で、奪い移せない。それを負って走る者が出たのは、運が窮まったからだ。天が漢の徳を厭うて久しい。山陽公に何の責めがあろう。", "evidence": ["xdi-p43"]},
   {"id": "xdi-e34", "person": "xian-di", "kind": "評価", "layer": "本文", "summary": "贊：獻帝は時を得ずに生まれ、身は流され、國は苦しんだ。漢の四百年を終え、長く虞の賓となった。", "evidence": ["xdi-p44"]},
-  {"id": "xdi-e35", "person": "cao-cao", "kind": "敗北", "date_original": "冬十月", "date_reading": {"era": "建安", "year": 13, "certainty": "文脈", "reason": "紀の並びで「建安」の13年の下にある。"}, "layer": "本文", "summary": "曹操が水軍で孫權を伐ち、孫權の将の周瑜に、烏林・赤壁で敗れた。", "participants": [{"role": "敵", "name": "孫權", "person": "sun-quan"}], "evidence": ["xdi-p45"]}
+  {"id": "xdi-e35", "person": "cao-cao", "kind": "敗北", "date_original": "冬十月", "date_reading": {"era": "建安", "year": 13, "certainty": "文脈", "reason": "紀の並びで「建安」の13年の下にある。"}, "layer": "本文", "summary": "曹操が水軍で孫權を伐ち、孫權の将の周瑜に、烏林・赤壁で敗れた。", "participants": [{"role": "敵", "name": "孫權", "person": "sun-quan"}, {"role": "敗った者", "name": "周瑜", "person": "zhou-yu"}], "evidence": ["xdi-p45"]}
  ],
  "relations": [
   {"id": "xdi-r01", "person": "xian-di", "kind": "父", "other": "ling-di", "layer": "本文", "note": "靈帝が父。", "evidence": ["xdi-p46"]},
